@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Grafana](../../apps/grafana-2fe5da1f/DESIGN.md)
-- Supporting image · [Motion 007 · Grafana by HEX](../../motion/007/DESIGN.md)
+- Supporting image · [Motion 4515687631 · Grafana by HEX](../../references/4515687631/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

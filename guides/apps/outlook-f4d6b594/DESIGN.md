@@ -8,6 +8,8 @@
 
 Outlook is a productivity app that brings email accounts and calendars into one inbox. Its interactions feature staggered menu expansions, auto-advancing onboarding stories, and multi-selection checkmarks with bouncy physics.
 
+**OpenUI reference:** 2005678945
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 4.87 s
@@ -16,26 +18,26 @@ Button (3) · Fade (3) · Grow (3) · Icon (3) · Morph (3) · Onboarding (3) ·
 
 ## Input and response
 
-- [Shots 0366](../../shots/0366/DESIGN.md) · In Microsoft Outlook&#x27;s iOS app, scrolling through the calendar view triggers a delightful micro-interaction on the active Calendar tab icon in the bottom navigation bar.
-- [Shots 0527](../../shots/0527/DESIGN.md) · The sequence of selections occurs automatically to guide the user on how the gesture works.
-- [Shots 0529](../../shots/0529/DESIGN.md) · Upon tapping the floating action button, the background blurs to focus attention on the emerging options.
-- [Shots 1088](../../shots/1088/DESIGN.md) · A lighter gray prediction &#x27;the best time to meet?&#x27; is revealed, accompanied by an animated blue dot and arrow that swipes from left to right across the screen to simulate the required gesture.
+- [Shots 1245046330](../../references/1245046330/DESIGN.md) · In Microsoft Outlook&#x27;s iOS app, scrolling through the calendar view triggers a delightful micro-interaction on the active Calendar tab icon in the bottom navigation bar.
+- [Shots 1926191954](../../references/1926191954/DESIGN.md) · The sequence of selections occurs automatically to guide the user on how the gesture works.
+- [Shots 1496420209](../../references/1496420209/DESIGN.md) · Upon tapping the floating action button, the background blurs to focus attention on the emerging options.
+- [Shots 1985145808](../../references/1985145808/DESIGN.md) · A lighter gray prediction &#x27;the best time to meet?&#x27; is revealed, accompanied by an animated blue dot and arrow that swipes from left to right across the screen to simulate the required gesture.
 
 ## Patterns to study
 
-### [Outlook Intro Story](../../shots/0335/DESIGN.md)
+### [Outlook Intro Story](../../references/1164360235/DESIGN.md)
 
 [<img src="../../../library/by-app/Outlook/shots/0335-outlook-intro-story/image-0.png" width="184" alt="Reference">](../../../library/by-app/Outlook/shots/0335-outlook-intro-story/video.mp4)
 
 This onboarding flow uses a story-style format with a segmented progress bar at the top that automatically advances. Each slide features a central vector illustration that dynamically assembles itself. For instance, email provider logos fly together to form an envelope, calendar blocks stack to form a calendar, and a protective shield builds itself piece-by-piece before a padlock snaps shut. The transitions between slides are driven by a timer, while the illustrations use playful spring physics, staggered entry, and scale/fade effects to feel energetic and welcoming.
 
-### [Outlook Swipe Right Autocomplete Tooltip Sheet Animation](../../shots/1088/DESIGN.md)
+### [Outlook Swipe Right Autocomplete Tooltip Sheet Animation](../../references/1985145808/DESIGN.md)
 
 [<img src="../../../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/video.mp4)
 
 This onboarding bottom sheet teaches users how to use text predictions in Outlook. Inside a mock text input, the word &#x27;Whats&#x27; is typed. A lighter gray prediction &#x27;the best time to meet?&#x27; is revealed, accompanied by an animated blue dot and arrow that swipes from left to right across the screen to simulate the required gesture. Once the simulated swipe completes, the predicted text turns dark, indicating successful completion, and the indicator fades away.
 
-### [Outlook Fab Button Expand](../../shots/0529/DESIGN.md)
+### [Outlook Fab Button Expand](../../references/1496420209/DESIGN.md)
 
 [<img src="../../../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/image-0.png" width="184" alt="Reference">](../../../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/video.mp4)
 
@@ -53,8 +55,8 @@ Frequently sampled colors across the clips include `#FDFBFE` `#838184` `#EFFAFD`
 
 ## All examples
 
-- [Shots 1088 · Outlook Swipe Right Autocomplete Tooltip Sheet Animation](../../shots/1088/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/video.mp4)
-- [Shots 0529 · Outlook Fab Button Expand](../../shots/0529/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/video.mp4)
-- [Shots 0527 · Outlook Select Multiple Animation](../../shots/0527/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/video.mp4)
-- [Shots 0366 · Outlook Tab Icon Animation on Swipes](../../shots/0366/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/video.mp4)
-- [Shots 0335 · Outlook Intro Story](../../shots/0335/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/0335-outlook-intro-story/video.mp4)
+- [Shots 1985145808 · Outlook Swipe Right Autocomplete Tooltip Sheet Animation](../../references/1985145808/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/video.mp4)
+- [Shots 1496420209 · Outlook Fab Button Expand](../../references/1496420209/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/video.mp4)
+- [Shots 1926191954 · Outlook Select Multiple Animation](../../references/1926191954/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/video.mp4)
+- [Shots 1245046330 · Outlook Tab Icon Animation on Swipes](../../references/1245046330/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/video.mp4)
+- [Shots 1164360235 · Outlook Intro Story](../../references/1164360235/DESIGN.md) · [Video](../../../library/by-app/Outlook/shots/0335-outlook-intro-story/video.mp4)

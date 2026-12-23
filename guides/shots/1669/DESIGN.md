@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1669)
+[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1956664147)
 
-# Shots 1669 · Alma Onboarding Cards Circular Carousel Illustration Scale Animation
+# Shots 1956664147 · Alma Onboarding Cards Circular Carousel Illustration Scale Animation
 
 [<img src="../../../library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/video.mp4)
 

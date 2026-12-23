@@ -1,4 +1,4 @@
-# Shots 0146 · How We Feel Tools Card · Poster
+# Shots 1856068634 · How We Feel Tools Card · Poster
 
 <img src="../../../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0146 · How We Feel Tools Card](../../shots/0146/DESIGN.md)
+- Poster · [Shots 1856068634 · How We Feel Tools Card](../../references/1856068634/DESIGN.md)
 
 The interaction demonstrates a vertical scroll gesture navigating a grid of vibrant, rounded-corner cards. As the user drags upward, the header elements and top row of buttons slide out of view, revealing more content cards below. The scroll behavior is fluid, mimicking native iOS physics with subtle deceleration and momentum.
 

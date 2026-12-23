@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bolulu%20Hasan%20Usta/motion/184-bolulu-hasan-usta-by-velvele/video.mp4"><img src="../library/by-app/Bolulu%20Hasan%20Usta/motion/184-bolulu-hasan-usta-by-velvele/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-bolulu-hasan-usta-f9a00cfe.md"><strong>Bolulu Hasan Usta</strong></a><br><a href="../browse/motion-5.md#entry-184">Bolulu Hasan Usta by Velvele</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bolulu%20Hasan%20Usta/motion/184-bolulu-hasan-usta-by-velvele/video.mp4"><img src="../library/by-app/Bolulu%20Hasan%20Usta/motion/184-bolulu-hasan-usta-by-velvele/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-bolulu-hasan-usta-f9a00cfe.md"><strong>Bolulu Hasan Usta</strong></a><br><a href="../browse/motion-5.md#entry-4993369773">Bolulu Hasan Usta by Velvele</a></td></tr>
 </table>
 

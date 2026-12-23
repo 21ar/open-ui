@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2073)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1144201000)
 
-# Shots 2073 · Opal Tap to Reveal Gem Interaction
+# Shots 1144201000 · Opal Tap to Reveal Gem Interaction
 
 [<img src="../../../library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/video.mp4)
 

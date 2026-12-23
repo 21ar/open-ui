@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0612)
+[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1179661504)
 
-# Shots 0612 · Captions Create Sheet Interaction
+# Shots 1179661504 · Captions Create Sheet Interaction
 
 [<img src="../../../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4)
 

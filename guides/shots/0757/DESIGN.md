@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0757)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1482807113)
 
-# Shots 0757 · Duolingo Expanded Courses Animation
+# Shots 1482807113 · Duolingo Expanded Courses Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/video.mp4)
 

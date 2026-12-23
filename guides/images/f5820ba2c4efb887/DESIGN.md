@@ -1,4 +1,4 @@
-# Shots 1267 · Apple iCloud Storage Icon Animation · Poster
+# Shots 1685187948 · Apple iCloud Storage Icon Animation · Poster
 
 <img src="../../../library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1267 · Apple iCloud Storage Icon Animation](../../shots/1267/DESIGN.md)
+- Poster · [Shots 1685187948 · Apple iCloud Storage Icon Animation](../../references/1685187948/DESIGN.md)
 
 This interaction showcases a delightful idle animation on the iOS iCloud Manage Storage screen. At the center, the iCloud logo gently pulses while circular sync arrows rotate around it. Surrounding the cloud, key app icons like WhatsApp, Photos, and Messages float with a subtle, organic bobbing motion. This continuous, low-intensity animation visually communicates active syncing and storage management in a friendly, premium manner.
 

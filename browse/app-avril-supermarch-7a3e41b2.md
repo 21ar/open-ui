@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Avril%20Supermarch%C3%A9/motion/084-avril-supermarche-by-caserne/video.mp4"><img src="../library/by-app/Avril%20Supermarch%C3%A9/motion/084-avril-supermarche-by-caserne/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-avril-supermarch-7a3e41b2.md"><strong>Avril Supermarché</strong></a><br><a href="../browse/motion.md#entry-084">Avril Supermarché by Caserne</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Avril%20Supermarch%C3%A9/motion/084-avril-supermarche-by-caserne/video.mp4"><img src="../library/by-app/Avril%20Supermarch%C3%A9/motion/084-avril-supermarche-by-caserne/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-avril-supermarch-7a3e41b2.md"><strong>Avril Supermarché</strong></a><br><a href="../browse/motion.md#entry-4848884022">Avril Supermarché by Caserne</a></td></tr>
 </table>
 

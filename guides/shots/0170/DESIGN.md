@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0170)
+[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1628485198)
 
-# Shots 0170 · Waterllama Pick Animals
+# Shots 1628485198 · Waterllama Pick Animals
 
 [<img src="../../../library/by-app/Waterllama/shots/0170-waterllama-pick-animals/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waterllama/shots/0170-waterllama-pick-animals/video.mp4)
 

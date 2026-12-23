@@ -1,4 +1,4 @@
-# Shots 2197 · Shop Surprise Me Gift Globe Interaction · Poster
+# Shots 1460297646 · Shop Surprise Me Gift Globe Interaction · Poster
 
 <img src="../../../library/by-app/Shop/shots/2197-shop-surprise-me-gift-globe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2197 · Shop Surprise Me Gift Globe Interaction](../../shots/2197/DESIGN.md)
+- Poster · [Shots 1460297646 · Shop Surprise Me Gift Globe Interaction](../../references/1460297646/DESIGN.md)
 
 Tapping the &#x27;Surprise me&#x27; action triggers a smooth camera push into a rotating 3D crystal snow globe adorned with miniaturized product tiles. As the camera dives in, the spherical projection unrolls and transitions seamlessly into an editorial product card grid. When resetting or generating new recommendations, the screen pulls back out into the sparkling 3D snow globe display before plunging into another gift category.
 

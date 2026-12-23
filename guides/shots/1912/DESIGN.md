@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1912)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1485531923)
 
-# Shots 1912 · CRED Voucher Claimed Tap Interaction
+# Shots 1485531923 · CRED Voucher Claimed Tap Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1912-cred-voucher-claimed-tap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1912-cred-voucher-claimed-tap-interaction/video.mp4)
 

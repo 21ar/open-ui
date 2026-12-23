@@ -1,4 +1,4 @@
-# Shots 1543 · Apple AirPods Live Translation Setup Sheet Interaction · Poster
+# Shots 1683741663 · Apple AirPods Live Translation Setup Sheet Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1543 · Apple AirPods Live Translation Setup Sheet Interaction](../../shots/1543/DESIGN.md)
+- Poster · [Shots 1683741663 · Apple AirPods Live Translation Setup Sheet Interaction](../../references/1683741663/DESIGN.md)
 
 This onboarding sequence for AirPods uses a series of bottom sheets to introduce new features. The &#x27;Live Translation&#x27; sheet features an idle animation where multi-lingual words fade in and out with a staggered sequence around a glowing AirPods illustration. Tapping the primary button triggers a smooth, springy transition to subsequent steps, including language selection and feature toggles. Each step is accompanied by high-quality, minimalist illustrations that use subtle pulsing and scaling effects to guide the user&#x27;s attention and create a premium feel.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0126)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1034846515)
 
-# Shots 0126 · Monopoly Go Daily Treats
+# Shots 1034846515 · Monopoly Go Daily Treats
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0126-monopoly-go-daily-treats/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0126-monopoly-go-daily-treats/video.mp4)
 

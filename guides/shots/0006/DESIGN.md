@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Haptic](../../apps/haptic-1d9a36b5/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-0006)
+[Open UI](../../../README.md) · [Haptic](../../apps/haptic-1d9a36b5/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1023212120)
 
-# Shots 0006 · Haptic Top Sheet
+# Shots 1023212120 · Haptic Top Sheet
 
 [<img src="../../../library/by-app/Haptic/shots/0006-haptic-top-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4)
 

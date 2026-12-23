@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1490)
+[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1765831678)
 
-# Shots 1490 · Namma Yatri Live Feature Empty State Vehicle Animation
+# Shots 1765831678 · Namma Yatri Live Feature Empty State Vehicle Animation
 
 [<img src="../../../library/by-app/Namma%20Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Namma%20Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/video.mp4)
 

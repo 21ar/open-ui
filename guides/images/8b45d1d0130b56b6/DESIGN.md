@@ -1,4 +1,4 @@
-# Shots 1148 · CRED Foresight Predict Score Animation · Poster
+# Shots 1431045725 · CRED Foresight Predict Score Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/1148-cred-foresight-predict-score-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1148 · CRED Foresight Predict Score Animation](../../shots/1148/DESIGN.md)
+- Poster · [Shots 1431045725 · CRED Foresight Predict Score Animation](../../references/1431045725/DESIGN.md)
 
 The animation begins with a monochromatic credit score screen. A vibrant multi-color gradient sweeps across the arc gauge, bringing it to life. Simultaneously, a secondary description and a &#x27;Get Started&#x27; button fade and slide up from the bottom in a staggered sequence. A wireframe 3D sphere rotates continuously in the center as an idle animation, before transitioning into the next step where a card slides up from the bottom.
 

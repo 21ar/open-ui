@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0096)
+[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1077993199)
 
-# Shots 0096 · Riveo Splash
+# Shots 1077993199 · Riveo Splash
 
 [<img src="../../../library/by-app/Riveo/shots/0096-riveo-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Riveo/shots/0096-riveo-splash/video.mp4)
 

@@ -1,4 +1,4 @@
-# Motion 166 · Visit Highlands by Matey · Supporting image
+# Motion 4939890815 · Visit Highlands by Matey · Supporting image
 
 <img src="../../../library/by-app/Visit%20Highlands/motion/166-visit-highlands-by-matey/image-1.jpg" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 166 · Visit Highlands by Matey](../../motion/166/DESIGN.md)
+- Supporting image · [Motion 4939890815 · Visit Highlands by Matey](../../references/4939890815/DESIGN.md)
 
 Visit Highlands features refined, high-contrast serif letterforms combined with a natural palette of deep forest green, warm cream, and earthy ochre. The visual identity incorporates full-bleed landscape and waterfall photography, a grid-aligned typography section framing archival photography, and a collection of delicate vector spot icons illustrating local wildlife such as salamanders, birds, and bloodroot iris flora.
 

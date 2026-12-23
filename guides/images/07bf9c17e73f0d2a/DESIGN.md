@@ -1,4 +1,4 @@
-# Shots 1761 · Qalta Intro Value Prop Sequence Animation · Poster
+# Shots 1642922393 · Qalta Intro Value Prop Sequence Animation · Poster
 
 <img src="../../../library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1761 · Qalta Intro Value Prop Sequence Animation](../../shots/1761/DESIGN.md)
+- Poster · [Shots 1642922393 · Qalta Intro Value Prop Sequence Animation](../../references/1642922393/DESIGN.md)
 
 This onboarding flow for the Qalta app guides users through its core value propositions using highly polished, interactive-feeling animations. The sequence begins with floating expense category icons settling into place. Tapping &#x27;Next&#x27; transitions to a voice input showcase where transaction cards slide down with a staggered spring effect. The receipt scanning screen features a continuous vertical scanning laser line. The privacy screen highlights data security with a locking animation and a popping badge. Finally, the multi-currency screen displays a continuous vertical loop of currency icons flowing smoothly through a central focal point. Each transition is triggered by a tap on the primary button, maintaining a consistent layout while animating the central illustrative elements.
 

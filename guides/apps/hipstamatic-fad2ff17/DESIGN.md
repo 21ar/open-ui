@@ -8,6 +8,8 @@
 
 Hipstamatic is an analog film camera app for the iPhone. Its interactions feature a skeuomorphic onboarding sequence where camera parts assemble into place.
 
+**OpenUI reference:** 2944573521
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 22.88 s
@@ -16,11 +18,11 @@ Hipstamatic is an analog film camera app for the iPhone. Its interactions featur
 
 ## Input and response
 
-- [Shots 0447](../../shots/0447/DESIGN.md) · When the user taps &#x27;Continue&#x27;, the camera rotates in 3D space to highlight a specific area.
+- [Shots 1209251188](../../references/1209251188/DESIGN.md) · When the user taps &#x27;Continue&#x27;, the camera rotates in 3D space to highlight a specific area.
 
 ## Patterns to study
 
-### [Hipstamatic Permissions Sequence](../../shots/0447/DESIGN.md)
+### [Hipstamatic Permissions Sequence](../../references/1209251188/DESIGN.md)
 
 [<img src="../../../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/image-0.png" width="184" alt="Reference">](../../../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#010002` `#000000` `#010101`
 
 ## All examples
 
-- [Shots 0447 · Hipstamatic Permissions Sequence](../../shots/0447/DESIGN.md) · [Video](../../../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4)
+- [Shots 1209251188 · Hipstamatic Permissions Sequence](../../references/1209251188/DESIGN.md) · [Video](../../../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4)

@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 063](../../appsites/063/DESIGN.md) · In an overview mini-map mode, the user scrubs vertically through miniaturized pages of the digital book.
+- [App Sites 3356728670](../../references/3356728670/DESIGN.md) · In an overview mini-map mode, the user scrubs vertically through miniaturized pages of the digital book.
 
 ## Patterns to study
 
-### [The Steve Jobs Archive Chapter Scroll Zoom Interaction](../../appsites/063/DESIGN.md)
+### [The Steve Jobs Archive Chapter Scroll Zoom Interaction](../../references/3356728670/DESIGN.md)
 
 [<img src="../../../library/by-app/The%20Steve%20Jobs%20Archive/appsites/063-the-steve-jobs-archive-chapter-scroll-zoom-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/The%20Steve%20Jobs%20Archive/appsites/063-the-steve-jobs-archive-chapter-scroll-zoom-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#EBEBEB` `#FDFDFD` `#FCFCFC`
 
 ## All examples
 
-- [App Sites 063 · The Steve Jobs Archive Chapter Scroll Zoom Interaction](../../appsites/063/DESIGN.md) · [Video](../../../library/by-app/The%20Steve%20Jobs%20Archive/appsites/063-the-steve-jobs-archive-chapter-scroll-zoom-interaction/video.mp4)
+- [App Sites 3356728670 · The Steve Jobs Archive Chapter Scroll Zoom Interaction](../../references/3356728670/DESIGN.md) · [Video](../../../library/by-app/The%20Steve%20Jobs%20Archive/appsites/063-the-steve-jobs-archive-chapter-scroll-zoom-interaction/video.mp4)

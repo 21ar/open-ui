@@ -1,4 +1,4 @@
-# Shots 0293 · Study Snacks Shop Interaction · Poster
+# Shots 1955065080 · Study Snacks Shop Interaction · Poster
 
 <img src="../../../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0293 · Study Snacks Shop Interaction](../../shots/0293/DESIGN.md)
+- Poster · [Shots 1955065080 · Study Snacks Shop Interaction](../../references/1955065080/DESIGN.md)
 
 The interaction begins with a horizontal swipe gesture to cycle through language categories, where the header illustrations slide with a subtle parallax effect and the list items fade in. Tapping the &#x27;Change&#x27; button transitions the interface into a full-screen card selector. The current category scales down into a card, while other language cards slide up from the bottom with a staggered spring animation. As the user scrolls vertically through this list, the cards dynamically tilt and rotate based on scroll velocity. Selecting &#x27;Dutch&#x27; expands the card back to full screen, seamlessly updating the main view&#x27;s theme, illustration, and list items.
 

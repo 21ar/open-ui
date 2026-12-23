@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0257)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1936014169)
 
-# Shots 0257 · CRED Invite Card Gyroscope
+# Shots 1936014169 · CRED Invite Card Gyroscope
 
 [<img src="../../../library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/video.mp4)
 

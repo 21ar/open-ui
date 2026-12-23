@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2166)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1351229245)
 
-# Shots 2166 · Plasma Card Details Reveal Interaction
+# Shots 1351229245 · Plasma Card Details Reveal Interaction
 
 [<img src="../../../library/by-app/Plasma/shots/2166-plasma-card-details-reveal-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2166-plasma-card-details-reveal-interaction/video.mp4)
 

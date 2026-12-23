@@ -8,6 +8,8 @@
 
 Suno is a music creation app that uses artificial intelligence to generate full songs from text prompts or audio recordings. Its motion style includes vertical scrolling background streams, organic color shifts in modals, and a collapsing header navigation bar.
 
+**OpenUI reference:** 2501962320
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 7.92 s
@@ -16,25 +18,25 @@ AI (2) · Button (2) · Card (2) · Color (2) · Get Started (2) · Idle Animati
 
 ## Input and response
 
-- [Shots 1405](../../shots/1405/DESIGN.md) · This continuous movement serves to draw the user&#x27;s eye to the call-to-action while reinforcing the app&#x27;s creative, AI-driven identity.
-- [Shots 1407](../../shots/1407/DESIGN.md) · As the user scrolls through song lyrics and descriptions, the expansive player header, containing the album art, title, and primary controls, smoothly collapses.
-- [Shots 1688](../../shots/1688/DESIGN.md) · The Suno app onboarding screen features an automatic endless vertical scroll of media cards in the background.
+- [Shots 1731231183](../../references/1731231183/DESIGN.md) · This continuous movement serves to draw the user&#x27;s eye to the call-to-action while reinforcing the app&#x27;s creative, AI-driven identity.
+- [Shots 1303159745](../../references/1303159745/DESIGN.md) · As the user scrolls through song lyrics and descriptions, the expansive player header, containing the album art, title, and primary controls, smoothly collapses.
+- [Shots 1549992735](../../references/1549992735/DESIGN.md) · The Suno app onboarding screen features an automatic endless vertical scroll of media cards in the background.
 
 ## Patterns to study
 
-### [Suno Create Song Popup Background Animation](../../shots/1405/DESIGN.md)
+### [Suno Create Song Popup Background Animation](../../references/1731231183/DESIGN.md)
 
 [<img src="../../../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4)
 
 The interaction features a persistent idle animation in the background of a &#x27;Create your first song&#x27; onboarding modal. The background consists of soft, organic shapes that morph and blend into one another with a liquid-like quality. The colors shift between deep reds, purples, and pinks, creating a sense of depth and creativity. A subtle film grain or noise texture is applied over the colors to give it a tactile, analog feel. This continuous movement serves to draw the user&#x27;s eye to the call-to-action while reinforcing the app&#x27;s creative, AI-driven identity.
 
-### [Suno Mini Player Drop on Scroll Interaction](../../shots/1407/DESIGN.md)
+### [Suno Mini Player Drop on Scroll Interaction](../../references/1303159745/DESIGN.md)
 
 [<img src="../../../library/by-app/Suno/shots/1407-suno-mini-player-drop-on-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Suno/shots/1407-suno-mini-player-drop-on-scroll-interaction/video.mp4)
 
 As the user scrolls through song lyrics and descriptions, the expansive player header, containing the album art, title, and primary controls, smoothly collapses. The song title and a compact play/pause button transition into a sticky navigation bar at the top of the screen. This scroll-driven animation uses a combination of fading, sliding, and blurring to maintain playback accessibility while maximizing the viewable area for text content.
 
-### [Suno Intro Background Video Animation](../../shots/1688/DESIGN.md)
+### [Suno Intro Background Video Animation](../../references/1549992735/DESIGN.md)
 
 [<img src="../../../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#3E3A3B` `#3F3B3C` `#2A2226`
 
 ## All examples
 
-- [Shots 1688 · Suno Intro Background Video Animation](../../shots/1688/DESIGN.md) · [Video](../../../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4)
-- [Shots 1407 · Suno Mini Player Drop on Scroll Interaction](../../shots/1407/DESIGN.md) · [Video](../../../library/by-app/Suno/shots/1407-suno-mini-player-drop-on-scroll-interaction/video.mp4)
-- [Shots 1405 · Suno Create Song Popup Background Animation](../../shots/1405/DESIGN.md) · [Video](../../../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4)
+- [Shots 1549992735 · Suno Intro Background Video Animation](../../references/1549992735/DESIGN.md) · [Video](../../../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4)
+- [Shots 1303159745 · Suno Mini Player Drop on Scroll Interaction](../../references/1303159745/DESIGN.md) · [Video](../../../library/by-app/Suno/shots/1407-suno-mini-player-drop-on-scroll-interaction/video.mp4)
+- [Shots 1731231183 · Suno Create Song Popup Background Animation](../../references/1731231183/DESIGN.md) · [Video](../../../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4)

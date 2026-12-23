@@ -4,7 +4,7 @@
 
 # Julienne
 
-[Read DESIGN.md](../guides/apps/julienne-e65bca3d/DESIGN.md)
+**Reference 2369447877** · [Read DESIGN.md](../guides/references/2369447877/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4"><img src="../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-julienne-e65bca3d.md"><strong>Julienne</strong></a><br><a href="../browse/shots-73.md#entry-1244">Julienne Swipe Cards Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4"><img src="../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-julienne-e65bca3d.md"><strong>Julienne</strong></a><br><a href="../browse/shots-73.md#entry-1984773191">Julienne Swipe Cards Interaction</a></td></tr>
 </table>
 

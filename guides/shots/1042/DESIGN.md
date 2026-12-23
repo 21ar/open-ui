@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Licious](../../apps/licious-ae9b1129/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1042)
+[Open UI](../../../README.md) · [Licious](../../apps/licious-ae9b1129/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1784919575)
 
-# Shots 1042 · Licious Out for Delivery Animation
+# Shots 1784919575 · Licious Out for Delivery Animation
 
 [<img src="../../../library/by-app/Licious/shots/1042-licious-out-for-delivery-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Licious/shots/1042-licious-out-for-delivery-animation/video.mp4)
 

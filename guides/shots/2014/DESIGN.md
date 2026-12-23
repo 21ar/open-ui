@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-2014)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1724410756)
 
-# Shots 2014 · Bevel New Features Story Interaction
+# Shots 1724410756 · Bevel New Features Story Interaction
 
 [<img src="../../../library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/video.mp4)
 

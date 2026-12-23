@@ -14,7 +14,7 @@ Blue (1) · Box (1) · Brown (1) · Children (1) · Coated Paper (1) · Colourfu
 
 ## Patterns to study
 
-### [GrowHappy by Wedge](../../motion/017/DESIGN.md)
+### [GrowHappy by Wedge](../../references/4793997841/DESIGN.md)
 
 [<img src="../../../library/by-app/GrowHappy/motion/017-growhappy-by-wedge/image-2.png" width="184" alt="Reference">](../../../library/by-app/GrowHappy/motion/017-growhappy-by-wedge/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#A9BADE` `#F8F3E3` `#ACB9DE`
 
 ## All examples
 
-- [Motion 017 · GrowHappy by Wedge](../../motion/017/DESIGN.md) · [Video](../../../library/by-app/GrowHappy/motion/017-growhappy-by-wedge/video.mp4)
+- [Motion 4793997841 · GrowHappy by Wedge](../../references/4793997841/DESIGN.md) · [Video](../../../library/by-app/GrowHappy/motion/017-growhappy-by-wedge/video.mp4)

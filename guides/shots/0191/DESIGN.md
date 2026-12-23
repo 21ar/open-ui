@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0191)
+[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1903781410)
 
-# Shots 0191 · Not Boring Vibes Stops at Timer Slider
+# Shots 1903781410 · Not Boring Vibes Stops at Timer Slider
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/video.mp4)
 

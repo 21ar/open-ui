@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Ubisoft Anno by Wolff Olins](../../motion/185/DESIGN.md)
+### [Ubisoft Anno by Wolff Olins](../../references/4002422875/DESIGN.md)
 
 [<img src="../../../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/image-2.png" width="184" alt="Reference">](../../../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#554B73` `#B09F95`
 
 ## All examples
 
-- [Motion 185 · Ubisoft Anno by Wolff Olins](../../motion/185/DESIGN.md) · [Video](../../../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/video.mp4)
+- [Motion 4002422875 · Ubisoft Anno by Wolff Olins](../../references/4002422875/DESIGN.md) · [Video](../../../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/video.mp4)

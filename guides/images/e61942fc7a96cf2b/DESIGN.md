@@ -1,4 +1,4 @@
-# Motion 086 · Two Blocks by Thinking Room Inc. · Poster
+# Motion 4320778108 · Two Blocks by Thinking Room Inc. · Poster
 
 <img src="../../../library/by-app/Two%20Blocks/motion/086-two-blocks-by-thinking-room-inc/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 086 · Two Blocks by Thinking Room Inc.](../../motion/086/DESIGN.md)
+- Poster · [Motion 4320778108 · Two Blocks by Thinking Room Inc.](../../references/4320778108/DESIGN.md)
 
 Built around a deep forest green and warm cream palette, Two Blocks employs modular typography where block elements slide, reveal, and align across physical menu cards, paper cups, and mini block signage. The motion emphasizes tactile physical movement, sliding wooden blocks, lifting cups, and extending pull-tabs, translating the blocky structure of the wordmark into tangible design touches.
 

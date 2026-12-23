@@ -1,4 +1,4 @@
-# App Sites 094 · Apple HomeView Scroll Interaction · Poster
+# App Sites 3835798664 · Apple HomeView Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Apple/appsites/094-apple-homeview-scroll-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 094 · Apple HomeView Scroll Interaction](../../appsites/094/DESIGN.md)
+- Poster · [App Sites 3835798664 · Apple HomeView Scroll Interaction](../../references/3835798664/DESIGN.md)
 
 As the user scrolls down the Apple HomeView webpage, a 3D model or high-resolution product render of the smart display device dynamically zooms, pans, and tilts. It transitions seamlessly from a wide view showing music UI controls down to a close-up detail shot of the display UI, and finally tilts to showcase the speaker hardware alongside corresponding copy blocks.
 

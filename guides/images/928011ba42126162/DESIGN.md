@@ -1,4 +1,4 @@
-# Shots 1026 · Zomato 2025 Splash · Poster
+# Shots 1247708814 · Zomato 2025 Splash · Poster
 
 <img src="../../../library/by-app/Zomato/shots/1026-zomato-2025-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1026 · Zomato 2025 Splash](../../shots/1026/DESIGN.md)
+- Poster · [Shots 1247708814 · Zomato 2025 Splash](../../references/1247708814/DESIGN.md)
 
 Upon launching the app, the splash screen initiates a playful sequence. A cute tomato mascot at the top waves its hand with a subtle wiggle. Simultaneously, stylized outline numbers representing the year &#x27;2025&#x27; animate into place: the &#x27;20&#x27; is static while the &#x27;25&#x27; slides up from the bottom, settling with a springy bounce. In the background, minimalist white firework bursts expand and fade, adding a celebratory feel to the New Year themed intro.
 

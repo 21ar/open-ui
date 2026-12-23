@@ -1,4 +1,4 @@
-# Motion 034 · Cursor by Kimera · Poster
+# Motion 4359499513 · Cursor by Kimera · Poster
 
 <img src="../../../library/by-app/Cursor/motion/034-kimera/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 034 · Cursor by Kimera](../../motion/034/DESIGN.md)
+- Poster · [Motion 4359499513 · Cursor by Kimera](../../references/4359499513/DESIGN.md)
 
 Kimera&#x27;s identity system for Cursor centers on a geometric isometric cube embedding an arrow cursor, executed in a strict monochrome palette with sharp international orange accents. Motion demonstrates the mathematical construction of the mark via expanding wireframes, 3D rotations, and dock-like interactive icon spring physics alongside developer UI mockups.
 

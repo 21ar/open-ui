@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0626)
+[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1653911243)
 
-# Shots 0626 · Shuffles Animator Fine Tune Layer Tooltip Animation
+# Shots 1653911243 · Shuffles Animator Fine Tune Layer Tooltip Animation
 
 [<img src="../../../library/by-app/Shuffles/shots/0626-shuffles-animator-fine-tune-layer-tooltip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shuffles/shots/0626-shuffles-animator-fine-tune-layer-tooltip-animation/video.mp4)
 

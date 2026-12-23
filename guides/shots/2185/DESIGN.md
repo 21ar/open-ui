@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CMRA](../../apps/cmra-90c240e6/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2185)
+[Open UI](../../../README.md) · [CMRA](../../apps/cmra-90c240e6/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1376132590)
 
-# Shots 2185 · CMRA Bottom Sheet Logo Variant Flip Interaction
+# Shots 1376132590 · CMRA Bottom Sheet Logo Variant Flip Interaction
 
 [<img src="../../../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-0060)
+[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1369211201)
 
-# Shots 0060 · Jupiter Splash
+# Shots 1369211201 · Jupiter Splash
 
 [<img src="../../../library/by-app/Jupiter/shots/0060-jupiter-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Jupiter/shots/0060-jupiter-splash/video.mp4)
 

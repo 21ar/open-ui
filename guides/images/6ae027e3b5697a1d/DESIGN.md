@@ -1,4 +1,4 @@
-# Shots 0844 · MD Vinyl Player Play Pause Interaction · Poster
+# Shots 1451016817 · MD Vinyl Player Play Pause Interaction · Poster
 
 <img src="../../../library/by-app/MD%20Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0844 · MD Vinyl Player Play Pause Interaction](../../shots/0844/DESIGN.md)
+- Poster · [Shots 1451016817 · MD Vinyl Player Play Pause Interaction](../../references/1451016817/DESIGN.md)
 
 When the user triggers play, the tonearm smoothly rotates from its resting position and lands onto the vinyl record with a subtle, realistic spring bounce. As soon as the stylus makes contact, the vinyl record begins to spin, bringing the album artwork and music to life. This skeuomorphic transition perfectly mimics the physical mechanics of a real turntable.
 

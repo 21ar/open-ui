@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-2197)
+[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1460297646)
 
-# Shots 2197 · Shop Surprise Me Gift Globe Interaction
+# Shots 1460297646 · Shop Surprise Me Gift Globe Interaction
 
 [<img src="../../../library/by-app/Shop/shots/2197-shop-surprise-me-gift-globe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shop/shots/2197-shop-surprise-me-gift-globe-interaction/video.mp4)
 

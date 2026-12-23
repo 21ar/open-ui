@@ -1,4 +1,4 @@
-# Shots 2123 · Circle New Wallet Claim Balance Interaction · Poster
+# Shots 1681446578 · Circle New Wallet Claim Balance Interaction · Poster
 
 <img src="../../../library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2123 · Circle New Wallet Claim Balance Interaction](../../shots/2123/DESIGN.md)
+- Poster · [Shots 1681446578 · Circle New Wallet Claim Balance Interaction](../../references/1681446578/DESIGN.md)
 
 On an onboarding screen for Circle wallet, the user taps the &#x27;Claim welcome balance&#x27; button. The primary button transitions to a subtle &#x27;loading wallet...&#x27; state while the digital card animates a rolling number ticker with vertical motion blur, rapidly counting up to &#x27;₹1,450&#x27;. Once the counter settles, the &#x27;WALLET BALANCE&#x27; caption fades in beneath the amount. Concurrently, the screen copy crossfades to &#x27;Your wallet is ready. Use this for your first conversation&#x27;, and the action button updates to &#x27;Continue&#x27;.
 

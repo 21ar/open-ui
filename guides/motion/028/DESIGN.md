@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Magnific](../../apps/magnific-4fce3fa3/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-028)
+[Open UI](../../../README.md) · [Magnific](../../apps/magnific-4fce3fa3/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4048176466)
 
-# Motion 028 · Magnific by AREA 17
+# Motion 4048176466 · Magnific by AREA 17
 
 [<img src="../../../library/by-app/Magnific/motion/028-magnific-by-area-17/image-2.png" width="260" alt="Reference">](../../../library/by-app/Magnific/motion/028-magnific-by-area-17/video.mp4)
 

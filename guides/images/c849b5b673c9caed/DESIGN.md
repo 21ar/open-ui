@@ -1,4 +1,4 @@
-# Shots 0314 · Slack Intro Splash · Poster
+# Shots 1741086154 · Slack Intro Splash · Poster
 
 <img src="../../../library/by-app/Slack/shots/0314-slack-intro-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0314 · Slack Intro Splash](../../shots/0314/DESIGN.md)
+- Poster · [Shots 1741086154 · Slack Intro Splash](../../references/1741086154/DESIGN.md)
 
 Upon transitioning from the initial splash state, the central Slack logo and a secondary vertical pill element scale down and fade out. Simultaneously, a series of colorful character illustrations and chat bubbles spring into view. The elements enter with a highly pronounced stagger and a bouncy spring easing, creating a lively and welcoming introduction to the app&#x27;s collaborative concept.
 

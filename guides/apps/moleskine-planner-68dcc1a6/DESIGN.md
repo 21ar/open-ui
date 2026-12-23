@@ -8,6 +8,8 @@
 
 Moleskine Planner is a productivity tool for students and professionals to manage calendars, tasks, and reminders. Its interface features dynamic background video reels and crossfading headline text on paywalls.
 
+**OpenUI reference:** 2873007194
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 51.67 s
@@ -16,7 +18,7 @@ Button (1) · Fade (1) · Modal (1) · Onboarding (1) · Pricing (1) · Sequence
 
 ## Patterns to study
 
-### [Moleskine Planner Expired Feature Video](../../shots/1532/DESIGN.md)
+### [Moleskine Planner Expired Feature Video](../../references/1794152408/DESIGN.md)
 
 [<img src="../../../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/image-0.png" width="184" alt="Reference">](../../../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#151111` `#6C4E4D` `#B59C7B`
 
 ## All examples
 
-- [Shots 1532 · Moleskine Planner Expired Feature Video](../../shots/1532/DESIGN.md) · [Video](../../../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/video.mp4)
+- [Shots 1794152408 · Moleskine Planner Expired Feature Video](../../references/1794152408/DESIGN.md) · [Video](../../../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/video.mp4)

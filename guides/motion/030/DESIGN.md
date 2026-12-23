@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-030)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4419835632)
 
-# Motion 030 · Threads by Studio NARI
+# Motion 4419835632 · Threads by Studio NARI
 
 [<img src="../../../library/by-app/Threads/motion/030-threads-by-studio-nari/image-2.png" width="260" alt="Reference">](../../../library/by-app/Threads/motion/030-threads-by-studio-nari/video.mp4)
 

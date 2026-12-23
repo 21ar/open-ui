@@ -1,4 +1,4 @@
-# Shots 1617 · I am Daily Habit Sheet Check and Illustration Animation · Poster
+# Shots 1355388995 · I am Daily Habit Sheet Check and Illustration Animation · Poster
 
 <img src="../../../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1617 · I am Daily Habit Sheet Check and Illustration Animation](../../shots/1617/DESIGN.md)
+- Poster · [Shots 1355388995 · I am Daily Habit Sheet Check and Illustration Animation](../../references/1355388995/DESIGN.md)
 
 When the habit sheet loads, a minimalist line-art leaf dynamically draws its paths from the base. Delicate sparkle accents scale and fade in around the growing leaf, while the calendar streak below highlights the active day.
 

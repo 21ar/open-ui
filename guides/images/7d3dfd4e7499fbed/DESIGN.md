@@ -1,4 +1,4 @@
-# Shots 0023 · Stoic Feeling Slider · Poster
+# Shots 1564101302 · Stoic Feeling Slider · Poster
 
 <img src="../../../library/by-app/Stoic/shots/0023-stoic-feeling-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0023 · Stoic Feeling Slider](../../shots/0023/DESIGN.md)
+- Poster · [Shots 1564101302 · Stoic Feeling Slider](../../references/1564101302/DESIGN.md)
 
 In this onboarding or daily check-in screen, the user interacts with a minimalist slider to log their current mood. Dragging the slider thumb dynamically changes the header text from &#x27;How are you feeling&#x27; to &#x27;I&#x27;m feeling&#x27; followed by a descriptive mood label (e.g., &#x27;Not great&#x27;, &#x27;Good&#x27;, &#x27;Great&#x27;). The text labels transition with a swift, elegant crossfade and subtle vertical shift, matching the direction of the slider&#x27;s movement. The slider track itself fills with a solid black color, providing clear visual feedback of the selected intensity.
 

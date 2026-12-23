@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Jesko Jets](../../apps/jesko-jets-22a7f046/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-060)
+[Open UI](../../../README.md) · [Jesko Jets](../../apps/jesko-jets-22a7f046/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3320822172)
 
-# App Sites 060 · Jesko Jets 3D Flight Window Parallax Scroll Interaction
+# App Sites 3320822172 · Jesko Jets 3D Flight Window Parallax Scroll Interaction
 
 [<img src="../../../library/by-app/Jesko%20Jets/appsites/060-jesko-jets-3d-flight-window-parallax-scroll-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Jesko%20Jets/appsites/060-jesko-jets-3d-flight-window-parallax-scroll-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Motion 102 · Gaidelis by Sons &amp; Daughters ID · Poster
+# Motion 4474634344 · Gaidelis by Sons &amp; Daughters ID · Poster
 
 <img src="../../../library/by-app/Gaidelis/motion/102-gaidelis-by-sons-daughters-id/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 102 · Gaidelis by Sons &amp; Daughters ID](../../motion/102/DESIGN.md)
+- Poster · [Motion 4474634344 · Gaidelis by Sons &amp; Daughters ID](../../references/4474634344/DESIGN.md)
 
 The identity centers on a stylized rooster icon that subtly shifts and blinks, paired with a bold serif wordmark that scales and slides into frame. The motion explores the brand&#x27;s &#x27;classic but classy&#x27; positioning through rhythmic text reveals, grid-based layout shifts, and a technical breakdown of the logo&#x27;s geometric construction. High-contrast orange and deep brown tones emphasize the product&#x27;s baked nature, while the motion maintains a steady, confident rhythm across packaging and digital applications.
 

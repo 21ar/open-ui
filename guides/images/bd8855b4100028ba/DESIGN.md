@@ -1,4 +1,4 @@
-# Shots 1490 · Namma Yatri Live Feature Empty State Vehicle Animation · Poster
+# Shots 1765831678 · Namma Yatri Live Feature Empty State Vehicle Animation · Poster
 
 <img src="../../../library/by-app/Namma%20Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1490 · Namma Yatri Live Feature Empty State Vehicle Animation](../../shots/1490/DESIGN.md)
+- Poster · [Shots 1765831678 · Namma Yatri Live Feature Empty State Vehicle Animation](../../references/1765831678/DESIGN.md)
 
 The interaction features a continuous, looping 3D animation of transport vehicles including a bus, an auto-rickshaw, and a train moving across the screen. This idle animation serves as the visual centerpiece for an empty state when no active journeys are found. The vehicles move in a choreographed sequence, entering from the sides and traveling along a path that creates a sense of depth and activity, effectively filling the negative space with brand-relevant motion.
 

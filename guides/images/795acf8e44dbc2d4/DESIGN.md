@@ -1,4 +1,4 @@
-# Shots 0917 · Apple Messages Send With Balloons Animation · Poster
+# Shots 1151514968 · Apple Messages Send With Balloons Animation · Poster
 
 <img src="../../../library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0917 · Apple Messages Send With Balloons Animation](../../shots/0917/DESIGN.md)
+- Poster · [Shots 1151514968 · Apple Messages Send With Balloons Animation](../../references/1151514968/DESIGN.md)
 
 When previewing or sending a message with the Balloons effect in Apple Messages, a cluster of vibrant, semi-translucent 3D balloons floats up from the bottom of the screen. The balloons rise at varying speeds and drift slightly sideways, mimicking natural helium physics. They scale up as they enter the screen and stagger their ascent, creating a deep, layered sense of celebration before floating completely out of view at the top.
 

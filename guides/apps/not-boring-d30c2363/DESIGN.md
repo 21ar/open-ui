@@ -8,6 +8,8 @@
 
 Not Boring provides utilities and habits tracking through bold 3D visuals and gamified designs. The interactions include tactile rewards that burst with confetti and rapid intro sequences.
 
+**OpenUI reference:** 2985673765
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.95 s
@@ -16,17 +18,17 @@ Not Boring provides utilities and habits tracking through bold 3D visuals and ga
 
 ## Input and response
 
-- [Shots 1052](../../shots/1052/DESIGN.md) · This interaction showcases a gamified reward screen where users can repeatedly tap (or rage click) a 3D trophy.
+- [Shots 1449411304](../../references/1449411304/DESIGN.md) · This interaction showcases a gamified reward screen where users can repeatedly tap (or rage click) a 3D trophy.
 
 ## Patterns to study
 
-### [Not Boring Apps Splash](../../shots/0108/DESIGN.md)
+### [Not Boring Apps Splash](../../references/1003551370/DESIGN.md)
 
 [<img src="../../../library/by-app/Not%20Boring/shots/0108-not-boring-apps-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Not%20Boring/shots/0108-not-boring-apps-splash/video.mp4)
 
 The splash screen sequence begins with a minimalist blinking face logo on a black background. It rapidly cycles through a series of beautifully animated, high-contrast scenes representing different Not Boring apps: a dark forest watchtower with falling leaves, a vibrant painterly landscape, a weather dial interface, a playful character, a deer with a streak counter, a thermometer icon, and finally an expanding, spinning color wheel. Each transition is fast and seamless, utilizing scale, fade, and rotation to maintain a high-energy rhythm that introduces the brand&#x27;s signature aesthetic.
 
-### [Not Boring Habits Reward Rage Click Interaction](../../shots/1052/DESIGN.md)
+### [Not Boring Habits Reward Rage Click Interaction](../../references/1449411304/DESIGN.md)
 
 [<img src="../../../library/by-app/Not%20Boring/shots/1052-not-boring-habits-reward-rage-click-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Not%20Boring/shots/1052-not-boring-habits-reward-rage-click-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#E1D4CA` `#000001` `#020002`
 
 ## All examples
 
-- [Shots 1052 · Not Boring Habits Reward Rage Click Interaction](../../shots/1052/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring/shots/1052-not-boring-habits-reward-rage-click-interaction/video.mp4)
-- [Shots 0108 · Not Boring Apps Splash](../../shots/0108/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring/shots/0108-not-boring-apps-splash/video.mp4)
+- [Shots 1449411304 · Not Boring Habits Reward Rage Click Interaction](../../references/1449411304/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring/shots/1052-not-boring-habits-reward-rage-click-interaction/video.mp4)
+- [Shots 1003551370 · Not Boring Apps Splash](../../references/1003551370/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring/shots/0108-not-boring-apps-splash/video.mp4)

@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 089](../../appsites/089/DESIGN.md) · As the user touches or drags across the text area, nearby letterforms dynamically shift, tilt, and spring away from the touch position before smoothly settling back into place once the contact point moves away.
+- [App Sites 3237013852](../../references/3237013852/DESIGN.md) · As the user touches or drags across the text area, nearby letterforms dynamically shift, tilt, and spring away from the touch position before smoothly settling back into place once the contact point moves away.
 
 ## Patterns to study
 
-### [Hermeus Text Reaction Effect Interaction](../../appsites/089/DESIGN.md)
+### [Hermeus Text Reaction Effect Interaction](../../references/3237013852/DESIGN.md)
 
 [<img src="../../../library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#CCCCCC` `#2D2929` `#5E5E5E`
 
 ## All examples
 
-- [App Sites 089 · Hermeus Text Reaction Effect Interaction](../../appsites/089/DESIGN.md) · [Video](../../../library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/video.mp4)
+- [App Sites 3237013852 · Hermeus Text Reaction Effect Interaction](../../references/3237013852/DESIGN.md) · [Video](../../../library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/video.mp4)

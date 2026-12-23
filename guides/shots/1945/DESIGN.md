@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Avec](../../apps/avec-1c71daf7/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1945)
+[Open UI](../../../README.md) · [Avec](../../apps/avec-1c71daf7/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1469223142)
 
-# Shots 1945 · Avec Hold and Speak Interaction
+# Shots 1469223142 · Avec Hold and Speak Interaction
 
 [<img src="../../../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4)
 

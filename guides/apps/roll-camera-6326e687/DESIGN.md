@@ -8,6 +8,8 @@
 
 Roll Camera gives you a single film roll every day with the same filter for everyone. 3D elements spin and scale into view as users open a film box and view metadata.
 
+**OpenUI reference:** 2895965084
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 12.43 s
@@ -16,17 +18,17 @@ Roll Camera gives you a single film roll every day with the same filter for ever
 
 ## Input and response
 
-- [Shots 2006](../../shots/2006/DESIGN.md) · Tapping the Unbox Filter button triggers a 3D box animation where the top flaps pop open.
+- [Shots 1507244484](../../references/1507244484/DESIGN.md) · Tapping the Unbox Filter button triggers a 3D box animation where the top flaps pop open.
 
 ## Patterns to study
 
-### [Roll Camera 3D Film Box Open Interaction](../../shots/2006/DESIGN.md)
+### [Roll Camera 3D Film Box Open Interaction](../../references/1507244484/DESIGN.md)
 
 [<img src="../../../library/by-app/Roll%20Camera/shots/2006-roll-camera-3d-film-box-open-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Roll%20Camera/shots/2006-roll-camera-3d-film-box-open-interaction/video.mp4)
 
 Tapping the Unbox Filter button triggers a 3D box animation where the top flaps pop open. The scene seamlessly transitions into displaying a floating, interactive 3D film canister alongside filter specifications. Tapping Load Film scales down the canister, animating it downward into the shutter button to immediately open the camera with the filter active.
 
-### [Roll Camera 3D Film Spin Animation](../../shots/2004/DESIGN.md)
+### [Roll Camera 3D Film Spin Animation](../../references/1505817858/DESIGN.md)
 
 [<img src="../../../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#000000` `#0E0E0C` `#0A0A0B`
 
 ## All examples
 
-- [Shots 2006 · Roll Camera 3D Film Box Open Interaction](../../shots/2006/DESIGN.md) · [Video](../../../library/by-app/Roll%20Camera/shots/2006-roll-camera-3d-film-box-open-interaction/video.mp4)
-- [Shots 2004 · Roll Camera 3D Film Spin Animation](../../shots/2004/DESIGN.md) · [Video](../../../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/video.mp4)
+- [Shots 1507244484 · Roll Camera 3D Film Box Open Interaction](../../references/1507244484/DESIGN.md) · [Video](../../../library/by-app/Roll%20Camera/shots/2006-roll-camera-3d-film-box-open-interaction/video.mp4)
+- [Shots 1505817858 · Roll Camera 3D Film Spin Animation](../../references/1505817858/DESIGN.md) · [Video](../../../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/video.mp4)

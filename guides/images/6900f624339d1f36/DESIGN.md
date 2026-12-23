@@ -1,4 +1,4 @@
-# Shots 1450 · Airbnb Services Empty State Tab Transistion · Poster
+# Shots 1854314348 · Airbnb Services Empty State Tab Transistion · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1450 · Airbnb Services Empty State Tab Transistion](../../shots/1450/DESIGN.md)
+- Poster · [Shots 1854314348 · Airbnb Services Empty State Tab Transistion](../../references/1854314348/DESIGN.md)
 
 When switching between service categories in the horizontal carousel, each zero-inventory or upcoming category displays a custom 3D illustration that scales in with an energetic spring bounce. As tabs are tapped, the previous empty state fades or scales down while the newly selected service&#x27;s 3D asset pops into view with a playful overshoot, accompanied by updated explanatory text and call-to-action buttons.
 

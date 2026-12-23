@@ -1,4 +1,4 @@
-# Shots 0776 · Microsoft Excel Notification Empty State Bell Animation · Poster
+# Shots 1136436165 · Microsoft Excel Notification Empty State Bell Animation · Poster
 
 <img src="../../../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0776 · Microsoft Excel Notification Empty State Bell Animation](../../shots/0776/DESIGN.md)
+- Poster · [Shots 1136436165 · Microsoft Excel Notification Empty State Bell Animation](../../references/1136436165/DESIGN.md)
 
 An elegant empty state screen for Microsoft Excel notifications featuring a looping, playful animation of a green notification bell. The bell gently swings back and forth from its top anchor point, mimicking a physical ringing motion. This micro-interaction draws the user&#x27;s eye to the center of the screen, reinforcing the prompt to turn on push notifications for shared workbooks and collaboration.
 

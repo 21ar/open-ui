@@ -8,6 +8,8 @@
 
 Globetrotter turns photo libraries into visual travel timelines and statistics for travelers. The interactions include search bars that expand upon tap and vertical swipe gestures on virtual airplane window shades to change themes.
 
+**OpenUI reference:** 2235690839
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 4.56 s
@@ -16,18 +18,18 @@ Button (2) · Color (2) · Show/Hide (2) · Slide (2) · Bottom Sheet (1) · Car
 
 ## Input and response
 
-- [Shots 0024](../../shots/0024/DESIGN.md) · During this onboarding step, the user is prompted to &#x27;prepare for landing by raising your window shade&#x27;.
-- [Shots 0088](../../shots/0088/DESIGN.md) · When the user taps the search icon in the top-left corner, it smoothly expands horizontally into a rounded search input bar.
+- [Shots 1822927345](../../references/1822927345/DESIGN.md) · During this onboarding step, the user is prompted to &#x27;prepare for landing by raising your window shade&#x27;.
+- [Shots 1130451690](../../references/1130451690/DESIGN.md) · When the user taps the search icon in the top-left corner, it smoothly expands horizontally into a rounded search input bar.
 
 ## Patterns to study
 
-### [Globetrotter Onboarding](../../shots/0024/DESIGN.md)
+### [Globetrotter Onboarding](../../references/1822927345/DESIGN.md)
 
 [<img src="../../../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/video.mp4)
 
 During this onboarding step, the user is prompted to &#x27;prepare for landing by raising your window shade&#x27;. Swiping up on the window shade illustration drags it upward in a scrubbed, interactive motion. As the shade rises, it reveals an airplane wing against a soft pastel sky, while the entire screen&#x27;s background smoothly transitions from a dark, shaded state to a bright, clean light mode. The instructional text and skip button fade out as the transition completes, creating a delightful, tactile metaphor for entering the app.
 
-### [Globetrotter Search Interaction](../../shots/0088/DESIGN.md)
+### [Globetrotter Search Interaction](../../references/1130451690/DESIGN.md)
 
 [<img src="../../../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#545356` `#686566` `#79726C`
 
 ## All examples
 
-- [Shots 0088 · Globetrotter Search Interaction](../../shots/0088/DESIGN.md) · [Video](../../../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/video.mp4)
-- [Shots 0024 · Globetrotter Onboarding](../../shots/0024/DESIGN.md) · [Video](../../../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/video.mp4)
+- [Shots 1130451690 · Globetrotter Search Interaction](../../references/1130451690/DESIGN.md) · [Video](../../../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/video.mp4)
+- [Shots 1822927345 · Globetrotter Onboarding](../../references/1822927345/DESIGN.md) · [Video](../../../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/video.mp4)

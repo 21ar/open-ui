@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0986)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1877330335)
 
-# Shots 0986 · Brilliant Lesson Complete Stats to XP Animation
+# Shots 1877330335 · Brilliant Lesson Complete Stats to XP Animation
 
 [<img src="../../../library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/video.mp4)
 

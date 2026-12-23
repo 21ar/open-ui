@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LinkedIn](../../apps/linkedin-6b6390a4/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1767)
+[Open UI](../../../README.md) · [LinkedIn](../../apps/linkedin-6b6390a4/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1505912930)
 
-# Shots 1767 · LinkedIn Year in Review Connections Profile Search Premium Follow Badge Animation
+# Shots 1505912930 · LinkedIn Year in Review Connections Profile Search Premium Follow Badge Animation
 
 [<img src="../../../library/by-app/LinkedIn/shots/1767-linkedin-year-in-review-connections-profile-search-premium-follow-badge-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/LinkedIn/shots/1767-linkedin-year-in-review-connections-profile-search-premium-follow-badge-animation/video.mp4)
 

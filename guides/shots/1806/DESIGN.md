@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Usage](../../apps/usage-0bb18642/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1806)
+[Open UI](../../../README.md) · [Usage](../../apps/usage-0bb18642/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1657627534)
 
-# Shots 1806 · Usage Value Prop Pop Carousel Scroll Interaction
+# Shots 1657627534 · Usage Value Prop Pop Carousel Scroll Interaction
 
 [<img src="../../../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/video.mp4)
 

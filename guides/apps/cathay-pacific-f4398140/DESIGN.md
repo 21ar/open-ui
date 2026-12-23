@@ -8,6 +8,8 @@
 
 Cathay Pacific is an airline app for booking flights, managing travel, and accessing boarding passes. The interface includes an educational looping illustration that guides users through passport scanning.
 
+**OpenUI reference:** 2573315951
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.50 s
@@ -16,11 +18,11 @@ Fade (1) · Get Started (1) · Idle Animation (1) · Illustration (1) · Loading
 
 ## Input and response
 
-- [Shots 1203](../../shots/1203/DESIGN.md) · This visual guide sets clear expectations before the user initiates the camera.
+- [Shots 1159151982](../../references/1159151982/DESIGN.md) · This visual guide sets clear expectations before the user initiates the camera.
 
 ## Patterns to study
 
-### [Cathay Pacific Scan Passport Animation](../../shots/1203/DESIGN.md)
+### [Cathay Pacific Scan Passport Animation](../../references/1159151982/DESIGN.md)
 
 [<img src="../../../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#F3F7F8`
 
 ## All examples
 
-- [Shots 1203 · Cathay Pacific Scan Passport Animation](../../shots/1203/DESIGN.md) · [Video](../../../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/video.mp4)
+- [Shots 1159151982 · Cathay Pacific Scan Passport Animation](../../references/1159151982/DESIGN.md) · [Video](../../../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/video.mp4)

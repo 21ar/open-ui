@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0997)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1776041012)
 
-# Shots 0997 · Gentler Streak Activity Recap Heart Beat
+# Shots 1776041012 · Gentler Streak Activity Recap Heart Beat
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0997-gentler-streak-activity-recap-heart-beat/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0997-gentler-streak-activity-recap-heart-beat/video.mp4)
 

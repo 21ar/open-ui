@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Days](../../apps/days-f6bb0f46/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0576)
+[Open UI](../../../README.md) · [Days](../../apps/days-f6bb0f46/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1695851188)
 
-# Shots 0576 · Days Event Card Morph
+# Shots 1695851188 · Days Event Card Morph
 
 [<img src="../../../library/by-app/Days/shots/0576-days-event-card-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Days/shots/0576-days-event-card-morph/video.mp4)
 

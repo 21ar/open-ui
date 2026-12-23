@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Browserbase](../../apps/browserbase-43f7313d/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-114)
+[Open UI](../../../README.md) · [Browserbase](../../apps/browserbase-43f7313d/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4079131267)
 
-# Motion 114 · Browserbase by Family Style
+# Motion 4079131267 · Browserbase by Family Style
 
 [<img src="../../../library/by-app/Browserbase/motion/114-browserbase-by-family-style/image-2.png" width="260" alt="Reference">](../../../library/by-app/Browserbase/motion/114-browserbase-by-family-style/video.mp4)
 

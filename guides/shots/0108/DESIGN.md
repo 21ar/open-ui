@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring](../../apps/not-boring-d30c2363/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0108)
+[Open UI](../../../README.md) · [Not Boring](../../apps/not-boring-d30c2363/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1003551370)
 
-# Shots 0108 · Not Boring Apps Splash
+# Shots 1003551370 · Not Boring Apps Splash
 
 [<img src="../../../library/by-app/Not%20Boring/shots/0108-not-boring-apps-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring/shots/0108-not-boring-apps-splash/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1516)
+[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1582512395)
 
-# Shots 1516 · MD Vinyl Splash
+# Shots 1582512395 · MD Vinyl Splash
 
 [<img src="../../../library/by-app/MD%20Vinyl/shots/1516-md-vinyl-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Vinyl/shots/1516-md-vinyl-splash/video.mp4)
 

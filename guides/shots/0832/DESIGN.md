@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0832)
+[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1625202146)
 
-# Shots 0832 · Pokémon TCG Pocket Booster Pack Floating
+# Shots 1625202146 · Pokémon TCG Pocket Booster Pack Floating
 
 [<img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/image-0.png" width="260" alt="Reference">](../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/video.mp4)
 

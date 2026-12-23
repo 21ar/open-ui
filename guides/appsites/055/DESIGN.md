@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dropbox Dash](../../apps/dropbox-dash-738165f7/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-055)
+[Open UI](../../../README.md) · [Dropbox Dash](../../apps/dropbox-dash-738165f7/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3395662415)
 
-# App Sites 055 · Dropbox Dash Scroll Animation
+# App Sites 3395662415 · Dropbox Dash Scroll Animation
 
 [<img src="../../../library/by-app/Dropbox%20Dash/appsites/055-dropbox-dash-scroll-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Dropbox%20Dash/appsites/055-dropbox-dash-scroll-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0893 · Duolingo 5 in a Row Thunder Animation · Poster
+# Shots 1601022019 · Duolingo 5 in a Row Thunder Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0893 · Duolingo 5 in a Row Thunder Animation](../../shots/0893/DESIGN.md)
+- Poster · [Shots 1601022019 · Duolingo 5 in a Row Thunder Animation](../../references/1601022019/DESIGN.md)
 
 Upon selecting the correct answer, a &#x27;5 IN A ROW&#x27; streak badge pops in at the top of the screen with a subtle bounce. Immediately, a vibrant yellow lightning bolt draws itself downward, striking from the streak badge, passing directly through the selected green answer card, and terminating at the bottom &#x27;CONTINUE&#x27; button. This electric path crackles briefly before fading out, while a success bottom sheet slides up from the bottom of the screen to reward the user.
 

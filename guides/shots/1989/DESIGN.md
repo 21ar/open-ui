@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1989)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1614609234)
 
-# Shots 1989 · X Boost Post Feature Intro in Sheet Animation
+# Shots 1614609234 · X Boost Post Feature Intro in Sheet Animation
 
 [<img src="../../../library/by-app/X/shots/1989-x-boost-post-feature-intro-in-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/1989-x-boost-post-feature-intro-in-sheet-animation/video.mp4)
 

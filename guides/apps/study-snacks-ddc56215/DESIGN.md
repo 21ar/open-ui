@@ -8,6 +8,8 @@
 
 Study Snacks turns study lists and vocabulary into interactive games with bite-sized lessons. The interface features physics based letter bubbles, confetti bursts, and springy card transitions.
 
+**OpenUI reference:** 2748168855
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 11.48 s
@@ -16,24 +18,24 @@ Button (4) · Grow (4) · Tap (3) · Text (3) · Bounce (2) · Card (2) · Fade 
 
 ## Input and response
 
-- [Shots 0293](../../shots/0293/DESIGN.md) · The interaction begins with a horizontal swipe gesture to cycle through language categories, where the header illustrations slide with a subtle parallax effect and the list items fade in.
-- [Shots 0297](../../shots/0297/DESIGN.md) · Tapping a bubble triggers a springy scale-up highlight and duplicates its content into a spelling sequence at the bottom.
+- [Shots 1955065080](../../references/1955065080/DESIGN.md) · The interaction begins with a horizontal swipe gesture to cycle through language categories, where the header illustrations slide with a subtle parallax effect and the list items fade in.
+- [Shots 1781442942](../../references/1781442942/DESIGN.md) · Tapping a bubble triggers a springy scale-up highlight and duplicates its content into a spelling sequence at the bottom.
 
 ## Patterns to study
 
-### [Study Snacks Shop Interaction](../../shots/0293/DESIGN.md)
+### [Study Snacks Shop Interaction](../../references/1955065080/DESIGN.md)
 
 [<img src="../../../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/video.mp4)
 
 The interaction begins with a horizontal swipe gesture to cycle through language categories, where the header illustrations slide with a subtle parallax effect and the list items fade in. Tapping the &#x27;Change&#x27; button transitions the interface into a full-screen card selector. The current category scales down into a card, while other language cards slide up from the bottom with a staggered spring animation. As the user scrolls vertically through this list, the cards dynamically tilt and rotate based on scroll velocity. Selecting &#x27;Dutch&#x27; expands the card back to full screen, seamlessly updating the main view&#x27;s theme, illustration, and list items.
 
-### [Study Snacks Well Done Confetti](../../shots/0298/DESIGN.md)
+### [Study Snacks Well Done Confetti](../../references/1844401057/DESIGN.md)
 
 [<img src="../../../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/image-0.png" width="184" alt="Reference">](../../../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/video.mp4)
 
 Upon completing the final word-matching puzzle, a large purple checkmark badge scales up with a springy overshoot, instantly triggering an energetic burst of orange and purple confetti that radiates outward and drifts downward. Shortly after, a success message fades in, followed by a bottom sheet card containing next steps and action buttons that slides up from the bottom of the screen with a staggered, springy animation.
 
-### [Study Snacks Splash](../../shots/0294/DESIGN.md)
+### [Study Snacks Splash](../../references/1338565100/DESIGN.md)
 
 [<img src="../../../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/video.mp4)
 
@@ -51,7 +53,7 @@ Frequently sampled colors across the clips include `#1A181B` `#241820` `#623061`
 
 ## All examples
 
-- [Shots 0298 · Study Snacks Well Done Confetti](../../shots/0298/DESIGN.md) · [Video](../../../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/video.mp4)
-- [Shots 0297 · Study Snacks Word Bubble Interaction](../../shots/0297/DESIGN.md) · [Video](../../../library/by-app/Study%20Snacks/shots/0297-study-snacks-word-bubble-interaction/video.mp4)
-- [Shots 0294 · Study Snacks Splash](../../shots/0294/DESIGN.md) · [Video](../../../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/video.mp4)
-- [Shots 0293 · Study Snacks Shop Interaction](../../shots/0293/DESIGN.md) · [Video](../../../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/video.mp4)
+- [Shots 1844401057 · Study Snacks Well Done Confetti](../../references/1844401057/DESIGN.md) · [Video](../../../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/video.mp4)
+- [Shots 1781442942 · Study Snacks Word Bubble Interaction](../../references/1781442942/DESIGN.md) · [Video](../../../library/by-app/Study%20Snacks/shots/0297-study-snacks-word-bubble-interaction/video.mp4)
+- [Shots 1338565100 · Study Snacks Splash](../../references/1338565100/DESIGN.md) · [Video](../../../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/video.mp4)
+- [Shots 1955065080 · Study Snacks Shop Interaction](../../references/1955065080/DESIGN.md) · [Video](../../../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/video.mp4)

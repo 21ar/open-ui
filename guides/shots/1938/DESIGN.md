@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Strava](../../apps/strava-c13d939b/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1938)
+[Open UI](../../../README.md) · [Strava](../../apps/strava-c13d939b/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1516094944)
 
-# Shots 1938 · Strava Year in Sports Review Story Interaction Sequence
+# Shots 1516094944 · Strava Year in Sports Review Story Interaction Sequence
 
 [<img src="../../../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/video.mp4)
 

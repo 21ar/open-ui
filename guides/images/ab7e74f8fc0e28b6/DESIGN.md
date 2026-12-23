@@ -1,4 +1,4 @@
-# Shots 1826 · Duolingo Like Feed Heart Pop Animation · Poster
+# Shots 1331010684 · Duolingo Like Feed Heart Pop Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1826 · Duolingo Like Feed Heart Pop Animation](../../shots/1826/DESIGN.md)
+- Poster · [Shots 1331010684 · Duolingo Like Feed Heart Pop Animation](../../references/1331010684/DESIGN.md)
 
 When the user taps the already active feed tab icon (the pink heart) in the bottom navigation bar, it triggers a delightful micro-interaction. The icon quickly shrinks, then springs upward with a pronounced scale overshoot and a subtle rotational wiggle before settling back into place. This bouncy feedback reinforces the playful, gamified brand identity of Duolingo, providing satisfying tactile feedback even when tapping an already active state.
 

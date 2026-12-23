@@ -4,7 +4,7 @@
 
 # Clay
 
-[Read DESIGN.md](../guides/apps/clay-e00d5664/DESIGN.md)
+**Reference 2445178365** · [Read DESIGN.md](../guides/references/2445178365/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Clay/shots/0154-clay-splash/video.mp4"><img src="../library/by-app/Clay/shots/0154-clay-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clay-e00d5664.md"><strong>Clay</strong></a><br><a href="../browse/shots-40.md#entry-0154">Clay Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Clay/shots/0154-clay-splash/video.mp4"><img src="../library/by-app/Clay/shots/0154-clay-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clay-e00d5664.md"><strong>Clay</strong></a><br><a href="../browse/shots-40.md#entry-1733302840">Clay Splash</a></td></tr>
 </table>
 

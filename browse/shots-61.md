@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/video.mp4"><img src="../library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-61.md#entry-0839">Google Chrome Tabs Switch Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/video.mp4"><img src="../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-61.md#entry-0841">Google Chrome Drag Tab to Pin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/0842-md-vinyl-intro/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/0842-md-vinyl-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-61.md#entry-0842">MD Vinyl Intro</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-61.md#entry-0843">MD Vinyl Widgets Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-61.md#entry-0844">MD Vinyl Player Play Pause Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/0845-md-vinyl-player-next-song-interaction/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/0845-md-vinyl-player-next-song-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-61.md#entry-0845">MD Vinyl Player Next Song Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4"><img src="../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-countly-78f37b9e.md"><strong>Countly</strong></a><br><a href="../browse/shots-61.md#entry-0846">Countly Intro Widget Card Stack Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-0847">Revolut Welcome 3D Phone Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-0848">Revolut Welcome Money Protected Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-0849">Revolut Welcome 3D Company Coins Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-0850">Revolut Welcome Plane Globe Orbit Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-0851">Revolut Welcome Grow Savings Plant Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-0853">Revolut Welcome Card Zoom In Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/video.mp4"><img src="../library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-61.md#entry-0854">Bump Scratch Map Into Animation Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/video.mp4"><img src="../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-61.md#entry-0856">Miles Hold to Finish Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/video.mp4"><img src="../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-61.md#entry-0857">Miles Numbers Countdown Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/video.mp4"><img src="../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-61.md#entry-0858">Miles App Gestures Tooltip Animation in Sheets</a></td><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/video.mp4"><img src="../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots-61.md#entry-0859">Clear Pull Up to Clear Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/video.mp4"><img src="../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-up-ahead-85d5e50e.md"><strong>Up Ahead</strong></a><br><a href="../browse/shots-61.md#entry-0860">Up Ahead Add Widget Tooltip Animation in Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0863-unwind-scenery-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0863-unwind-scenery-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-0863">Unwind Scenery Breathing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0865-unwind-flower-of-life-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0865-unwind-flower-of-life-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-0865">Unwind Flower of Life Breathing Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0866-unwind-progress-ring-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0866-unwind-progress-ring-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-0866">Unwind Progress Ring Breathing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-0867">Unwind Lotus Breathing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0868-unwind-circles-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0868-unwind-circles-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-0868">Unwind Circles Breathing Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/video.mp4"><img src="../library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-61.md#entry-1586101568">Google Chrome Tabs Switch Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/video.mp4"><img src="../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-61.md#entry-1876583241">Google Chrome Drag Tab to Pin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/0842-md-vinyl-intro/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/0842-md-vinyl-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-61.md#entry-1707981710">MD Vinyl Intro</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-61.md#entry-1023799728">MD Vinyl Widgets Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-61.md#entry-1451016817">MD Vinyl Player Play Pause Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/0845-md-vinyl-player-next-song-interaction/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/0845-md-vinyl-player-next-song-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-61.md#entry-1915608423">MD Vinyl Player Next Song Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4"><img src="../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-countly-78f37b9e.md"><strong>Countly</strong></a><br><a href="../browse/shots-61.md#entry-1997968627">Countly Intro Widget Card Stack Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-1119784598">Revolut Welcome 3D Phone Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-1198747888">Revolut Welcome Money Protected Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-1718572631">Revolut Welcome 3D Company Coins Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-1755986575">Revolut Welcome Plane Globe Orbit Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-1485295355">Revolut Welcome Grow Savings Plant Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-61.md#entry-1779341267">Revolut Welcome Card Zoom In Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/video.mp4"><img src="../library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-61.md#entry-1242784149">Bump Scratch Map Into Animation Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/video.mp4"><img src="../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-61.md#entry-1325274470">Miles Hold to Finish Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/video.mp4"><img src="../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-61.md#entry-1527480514">Miles Numbers Countdown Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/video.mp4"><img src="../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-61.md#entry-1136704824">Miles App Gestures Tooltip Animation in Sheets</a></td><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/video.mp4"><img src="../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots-61.md#entry-1779917968">Clear Pull Up to Clear Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/video.mp4"><img src="../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-up-ahead-85d5e50e.md"><strong>Up Ahead</strong></a><br><a href="../browse/shots-61.md#entry-1216973363">Up Ahead Add Widget Tooltip Animation in Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0863-unwind-scenery-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0863-unwind-scenery-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-1158594838">Unwind Scenery Breathing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0865-unwind-flower-of-life-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0865-unwind-flower-of-life-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-1136895728">Unwind Flower of Life Breathing Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0866-unwind-progress-ring-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0866-unwind-progress-ring-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-1149404891">Unwind Progress Ring Breathing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-1948395460">Unwind Lotus Breathing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0868-unwind-circles-breathing-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0868-unwind-circles-breathing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-61.md#entry-1112076499">Unwind Circles Breathing Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [58](shots-58.md)　 [59](shots-59.md)　 [60](shots-60.md)　 **61**　 [62](shots-62.md)　 [63](shots-63.md)　 [64](shots-64.md)　 [91](shots-91.md)
 
-## Entry 0839
+<a id="entry-0839"></a>
+## Entry 1586101568
 
 **Google Chrome Tabs Switch Scale Interaction**　 ·　 [Play video](../library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0839/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1586101568/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Tabs Switch Scale Interaction” for my current project. Read Shots ID 0839 in library/index/shots.json and inspect library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/video.mp4. Review guides/shots/0839/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Tabs Switch Scale Interaction” for my current project. Look up OpenUI reference 1586101568 in library/index/shots.json and inspect library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/video.mp4. Review guides/references/1586101568/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ When the user taps the tab switcher button, the active web page smoothly shrinks
 
 </details>
 
-## Entry 0841
+<a id="entry-0841"></a>
+## Entry 1876583241
 
 **Google Chrome Drag Tab to Pin Interaction**　 ·　 [Play video](../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0841/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1876583241/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Drag Tab to Pin Interaction” for my current project. Read Shots ID 0841 in library/index/shots.json and inspect library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/video.mp4. Review guides/shots/0841/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Drag Tab to Pin Interaction” for my current project. Look up OpenUI reference 1876583241 in library/index/shots.json and inspect library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/video.mp4. Review guides/references/1876583241/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ In Google Chrome&#x27;s tab switcher, users can drag any regular tab card down t
 
 </details>
 
-## Entry 0842
+<a id="entry-0842"></a>
+## Entry 1707981710
 
 **MD Vinyl Intro**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/0842-md-vinyl-intro/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0842/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/references/1707981710/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Intro” for my current project. Read Shots ID 0842 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/0842-md-vinyl-intro/video.mp4. Review guides/shots/0842/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Intro” for my current project. Look up OpenUI reference 1707981710 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/0842-md-vinyl-intro/video.mp4. Review guides/references/1707981710/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ An onboarding screen for MD Vinyl features a realistic vinyl record that spins c
 
 </details>
 
-## Entry 0843
+<a id="entry-0843"></a>
+## Entry 1023799728
 
 **MD Vinyl Widgets Carousel Animation**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/0843/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/references/1023799728/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Widgets Carousel Animation” for my current project. Read Shots ID 0843 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/video.mp4. Review guides/shots/0843/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Widgets Carousel Animation” for my current project. Look up OpenUI reference 1023799728 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/video.mp4. Review guides/references/1023799728/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This onboarding screen features a continuous, auto-scrolling showcase of various
 
 </details>
 
-## Entry 0844
+<a id="entry-0844"></a>
+## Entry 1451016817
 
 **MD Vinyl Player Play Pause Interaction**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0844/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/references/1451016817/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Player Play Pause Interaction” for my current project. Read Shots ID 0844 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/video.mp4. Review guides/shots/0844/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Player Play Pause Interaction” for my current project. Look up OpenUI reference 1451016817 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/video.mp4. Review guides/references/1451016817/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ When the user triggers play, the tonearm smoothly rotates from its resting posit
 
 </details>
 
-## Entry 0845
+<a id="entry-0845"></a>
+## Entry 1915608423
 
 **MD Vinyl Player Next Song Interaction**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/0845-md-vinyl-player-next-song-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0845/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/references/1915608423/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Player Next Song Interaction” for my current project. Read Shots ID 0845 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/0845-md-vinyl-player-next-song-interaction/video.mp4. Review guides/shots/0845/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Player Next Song Interaction” for my current project. Look up OpenUI reference 1915608423 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/0845-md-vinyl-player-next-song-interaction/video.mp4. Review guides/references/1915608423/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ When the user taps the next song button, the tonearm realistically lifts off the
 
 </details>
 
-## Entry 0846
+<a id="entry-0846"></a>
+## Entry 1997968627
 
 **Countly Intro Widget Card Stack Swipe Interaction**　 ·　 [Play video](../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0846/DESIGN.md) · [App design](../guides/apps/countly-78f37b9e/DESIGN.md)
+[Design guide](../guides/references/1997968627/DESIGN.md) · [App design](../guides/apps/countly-78f37b9e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Countly Intro Widget Card Stack Swipe Interaction” for my current project. Read Shots ID 0846 in library/index/shots.json and inspect library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4. Review guides/shots/0846/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Countly Intro Widget Card Stack Swipe Interaction” for my current project. Look up OpenUI reference 1997968627 in library/index/shots.json and inspect library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4. Review guides/references/1997968627/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ Engagement
 
 </details>
 
-## Entry 0847
+<a id="entry-0847"></a>
+## Entry 1119784598
 
 **Revolut Welcome 3D Phone Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0847/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1119784598/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome 3D Phone Animation” for my current project. Read Shots ID 0847 in library/index/shots.json and inspect library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/video.mp4. Review guides/shots/0847/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome 3D Phone Animation” for my current project. Look up OpenUI reference 1119784598 in library/index/shots.json and inspect library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/video.mp4. Review guides/references/1119784598/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ On the Revolut &lt;18 welcome screen, a vibrant stack of 3D phone models in cont
 
 </details>
 
-## Entry 0848
+<a id="entry-0848"></a>
+## Entry 1198747888
 
 **Revolut Welcome Money Protected Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0848/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1198747888/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Money Protected Animation” for my current project. Read Shots ID 0848 in library/index/shots.json and inspect library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/video.mp4. Review guides/shots/0848/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Money Protected Animation” for my current project. Look up OpenUI reference 1198747888 in library/index/shots.json and inspect library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/video.mp4. Review guides/references/1198747888/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ On the Revolut welcome screen, a central 3D isometric illustration plays a conti
 
 </details>
 
-## Entry 0849
+<a id="entry-0849"></a>
+## Entry 1718572631
 
 **Revolut Welcome 3D Company Coins Flip Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0849/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1718572631/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome 3D Company Coins Flip Animation” for my current project. Read Shots ID 0849 in library/index/shots.json and inspect library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/video.mp4. Review guides/shots/0849/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome 3D Company Coins Flip Animation” for my current project. Look up OpenUI reference 1718572631 in library/index/shots.json and inspect library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/video.mp4. Review guides/references/1718572631/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ On the Revolut welcome screen, a vertical stack of three 3D coins representing v
 
 </details>
 
-## Entry 0850
+<a id="entry-0850"></a>
+## Entry 1755986575
 
 **Revolut Welcome Plane Globe Orbit Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0850/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1755986575/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Plane Globe Orbit Animation” for my current project. Read Shots ID 0850 in library/index/shots.json and inspect library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/video.mp4. Review guides/shots/0850/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Plane Globe Orbit Animation” for my current project. Look up OpenUI reference 1755986575 in library/index/shots.json and inspect library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/video.mp4. Review guides/references/1755986575/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This onboarding screen features an auto-playing 3D idle animation. A stylized bl
 
 </details>
 
-## Entry 0851
+<a id="entry-0851"></a>
+## Entry 1485295355
 
 **Revolut Welcome Grow Savings Plant Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0851/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1485295355/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Grow Savings Plant Animation” for my current project. Read Shots ID 0851 in library/index/shots.json and inspect library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/video.mp4. Review guides/shots/0851/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Grow Savings Plant Animation” for my current project. Look up OpenUI reference 1485295355 in library/index/shots.json and inspect library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/video.mp4. Review guides/references/1485295355/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ On the welcome screen of the Revolut app, a central 3D illustration inside a gla
 
 </details>
 
-## Entry 0853
+<a id="entry-0853"></a>
+## Entry 1779341267
 
 **Revolut Welcome Card Zoom In Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0853/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1779341267/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Card Zoom In Animation” for my current project. Read Shots ID 0853 in library/index/shots.json and inspect library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/video.mp4. Review guides/shots/0853/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Card Zoom In Animation” for my current project. Look up OpenUI reference 1779341267 in library/index/shots.json and inspect library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/video.mp4. Review guides/references/1779341267/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ Upon launching the onboarding screen, a giant yellow debit card zooms out from a
 
 </details>
 
-## Entry 0854
+<a id="entry-0854"></a>
+## Entry 1242784149
 
 **Bump Scratch Map Into Animation Sequence**　 ·　 [Play video](../library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 12.1 s
 
-[Design guide](../guides/shots/0854/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/references/1242784149/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Scratch Map Into Animation Sequence” for my current project. Read Shots ID 0854 in library/index/shots.json and inspect library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/video.mp4. Review guides/shots/0854/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Scratch Map Into Animation Sequence” for my current project. Look up OpenUI reference 1242784149 in library/index/shots.json and inspect library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/video.mp4. Review guides/references/1242784149/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ This intro sequence uses a series of auto-playing animations to demonstrate the 
 
 </details>
 
-## Entry 0856
+<a id="entry-0856"></a>
+## Entry 1325274470
 
 **Miles Hold to Finish Interaction**　 ·　 [Play video](../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0856/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
+[Design guide](../guides/references/1325274470/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles Hold to Finish Interaction” for my current project. Read Shots ID 0856 in library/index/shots.json and inspect library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/video.mp4. Review guides/shots/0856/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles Hold to Finish Interaction” for my current project. Look up OpenUI reference 1325274470 in library/index/shots.json and inspect library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/video.mp4. Review guides/references/1325274470/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The interaction begins with a dark-mode active workout screen. Tapping the &#x27
 
 </details>
 
-## Entry 0857
+<a id="entry-0857"></a>
+## Entry 1527480514
 
 **Miles Numbers Countdown Flip Animation**　 ·　 [Play video](../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0857/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
+[Design guide](../guides/references/1527480514/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles Numbers Countdown Flip Animation” for my current project. Read Shots ID 0857 in library/index/shots.json and inspect library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/video.mp4. Review guides/shots/0857/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles Numbers Countdown Flip Animation” for my current project. Look up OpenUI reference 1527480514 in library/index/shots.json and inspect library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/video.mp4. Review guides/references/1527480514/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ The interaction begins with a fullscreen countdown timer. Large, minimalist numb
 
 </details>
 
-## Entry 0858
+<a id="entry-0858"></a>
+## Entry 1136704824
 
 **Miles App Gestures Tooltip Animation in Sheets**　 ·　 [Play video](../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/video.mp4)　 ·　 2000 × 2000　 ·　 21.7 s
 
-[Design guide](../guides/shots/0858/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
+[Design guide](../guides/references/1136704824/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles App Gestures Tooltip Animation in Sheets” for my current project. Read Shots ID 0858 in library/index/shots.json and inspect library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/video.mp4. Review guides/shots/0858/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles App Gestures Tooltip Animation in Sheets” for my current project. Look up OpenUI reference 1136704824 in library/index/shots.json and inspect library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/video.mp4. Review guides/references/1136704824/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Upon tapping the &#x27;Done&#x27; button, the onboarding bottom sheet slides dow
 
 </details>
 
-## Entry 0859
+<a id="entry-0859"></a>
+## Entry 1779917968
 
 **Clear Pull Up to Clear Interaction**　 ·　 [Play video](../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0859/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
+[Design guide](../guides/references/1779917968/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Pull Up to Clear Interaction” for my current project. Read Shots ID 0859 in library/index/shots.json and inspect library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/video.mp4. Review guides/shots/0859/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Pull Up to Clear Interaction” for my current project. Look up OpenUI reference 1779917968 in library/index/shots.json and inspect library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/video.mp4. Review guides/references/1779917968/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ In the Clear app, pulling up from the bottom of the list triggers a &#x27;Pull t
 
 </details>
 
-## Entry 0860
+<a id="entry-0860"></a>
+## Entry 1216973363
 
 **Up Ahead Add Widget Tooltip Animation in Sheet**　 ·　 [Play video](../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/0860/DESIGN.md) · [App design](../guides/apps/up-ahead-85d5e50e/DESIGN.md)
+[Design guide](../guides/references/1216973363/DESIGN.md) · [App design](../guides/apps/up-ahead-85d5e50e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Up Ahead Add Widget Tooltip Animation in Sheet” for my current project. Read Shots ID 0860 in library/index/shots.json and inspect library/by-app/Up Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/video.mp4. Review guides/shots/0860/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Up Ahead Add Widget Tooltip Animation in Sheet” for my current project. Look up OpenUI reference 1216973363 in library/index/shots.json and inspect library/by-app/Up Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/video.mp4. Review guides/references/1216973363/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ This onboarding guide uses a simulated iOS Home Screen to walk users through add
 
 </details>
 
-## Entry 0863
+<a id="entry-0863"></a>
+## Entry 1158594838
 
 **Unwind Scenery Breathing Animation**　 ·　 [Play video](../library/by-app/Unwind/shots/0863-unwind-scenery-breathing-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0863/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
+[Design guide](../guides/references/1158594838/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Scenery Breathing Animation” for my current project. Read Shots ID 0863 in library/index/shots.json and inspect library/by-app/Unwind/shots/0863-unwind-scenery-breathing-animation/video.mp4. Review guides/shots/0863/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Scenery Breathing Animation” for my current project. Look up OpenUI reference 1158594838 in library/index/shots.json and inspect library/by-app/Unwind/shots/0863-unwind-scenery-breathing-animation/video.mp4. Review guides/references/1158594838/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ The interface features a stylized landscape with a sailboat floating on water ag
 
 </details>
 
-## Entry 0865
+<a id="entry-0865"></a>
+## Entry 1136895728
 
 **Unwind Flower of Life Breathing Animation**　 ·　 [Play video](../library/by-app/Unwind/shots/0865-unwind-flower-of-life-breathing-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0865/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
+[Design guide](../guides/references/1136895728/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Flower of Life Breathing Animation” for my current project. Read Shots ID 0865 in library/index/shots.json and inspect library/by-app/Unwind/shots/0865-unwind-flower-of-life-breathing-animation/video.mp4. Review guides/shots/0865/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Flower of Life Breathing Animation” for my current project. Look up OpenUI reference 1136895728 in library/index/shots.json and inspect library/by-app/Unwind/shots/0865-unwind-flower-of-life-breathing-animation/video.mp4. Review guides/references/1136895728/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This idle animation serves as a breathing guide within the Unwind app. A geometr
 
 </details>
 
-## Entry 0866
+<a id="entry-0866"></a>
+## Entry 1149404891
 
 **Unwind Progress Ring Breathing Animation**　 ·　 [Play video](../library/by-app/Unwind/shots/0866-unwind-progress-ring-breathing-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0866/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
+[Design guide](../guides/references/1149404891/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Progress Ring Breathing Animation” for my current project. Read Shots ID 0866 in library/index/shots.json and inspect library/by-app/Unwind/shots/0866-unwind-progress-ring-breathing-animation/video.mp4. Review guides/shots/0866/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Progress Ring Breathing Animation” for my current project. Look up OpenUI reference 1149404891 in library/index/shots.json and inspect library/by-app/Unwind/shots/0866-unwind-progress-ring-breathing-animation/video.mp4. Review guides/references/1149404891/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ This looping breathing animation uses a central progress ring to guide the user&
 
 </details>
 
-## Entry 0867
+<a id="entry-0867"></a>
+## Entry 1948395460
 
 **Unwind Lotus Breathing Animation**　 ·　 [Play video](../library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0867/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
+[Design guide](../guides/references/1948395460/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Lotus Breathing Animation” for my current project. Read Shots ID 0867 in library/index/shots.json and inspect library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/video.mp4. Review guides/shots/0867/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Lotus Breathing Animation” for my current project. Look up OpenUI reference 1948395460 in library/index/shots.json and inspect library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/video.mp4. Review guides/references/1948395460/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ An elegant, looping breathing guide animation featuring a stylized lotus flower.
 
 </details>
 
-## Entry 0868
+<a id="entry-0868"></a>
+## Entry 1112076499
 
 **Unwind Circles Breathing Animation**　 ·　 [Play video](../library/by-app/Unwind/shots/0868-unwind-circles-breathing-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0868/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
+[Design guide](../guides/references/1112076499/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Circles Breathing Animation” for my current project. Read Shots ID 0868 in library/index/shots.json and inspect library/by-app/Unwind/shots/0868-unwind-circles-breathing-animation/video.mp4. Review guides/shots/0868/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Circles Breathing Animation” for my current project. Look up OpenUI reference 1112076499 in library/index/shots.json and inspect library/by-app/Unwind/shots/0868-unwind-circles-breathing-animation/video.mp4. Review guides/references/1112076499/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

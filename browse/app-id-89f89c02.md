@@ -4,7 +4,7 @@
 
 # ID
 
-[Read DESIGN.md](../guides/apps/id-89f89c02/DESIGN.md)
+**Reference 2915536875** · [Read DESIGN.md](../guides/references/2915536875/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4"><img src="../library/by-app/ID/shots/0249-id-splash-permission-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-id-89f89c02.md"><strong>ID</strong></a><br><a href="../browse/shots-43.md#entry-0249">ID Splash Permission Popup</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4"><img src="../library/by-app/ID/shots/0249-id-splash-permission-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-id-89f89c02.md"><strong>ID</strong></a><br><a href="../browse/shots-43.md#entry-1003574554">ID Splash Permission Popup</a></td></tr>
 </table>
 

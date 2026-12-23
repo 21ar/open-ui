@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/video.mp4"><img src="../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-5.md#entry-0708">Perplexity Loader Animation Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-5.md#entry-0706">Airbnb Price Toggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4"><img src="../library/by-app/Speechify/shots/0505-speechify-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-speechify-e748ffd0.md"><strong>Speechify</strong></a><br><a href="../browse/shots-5.md#entry-0505">Speechify Onboarding</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4"><img src="../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-macrofactor-1a41d039.md"><strong>MacroFactor</strong></a><br><a href="../browse/shots-5.md#entry-0480">MacroFactor Value Prop Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4"><img src="../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mimo-b03d802b.md"><strong>Mimo</strong></a><br><a href="../browse/shots-5.md#entry-0456">Mimo End of Chapter Reward Unlock Streak</a></td><td width="33%" valign="top"><a href="../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/video.mp4"><img src="../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nowplaying-11f32d5c.md"><strong>NowPlaying</strong></a><br><a href="../browse/shots-5.md#entry-0374">NowPlaying Loader Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4"><img src="../library/by-app/Kayak/shots/0054-kayak-price-check-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kayak-62df9fe4.md"><strong>Kayak</strong></a><br><a href="../browse/shots-5.md#entry-0054">Kayak Price Check Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0040-apple-music-share-onboarding/video.mp4"><img src="../library/by-app/Music/shots/0040-apple-music-share-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-5.md#entry-0040">Apple Music Share Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-5.md#entry-0009">Arc Search Long Press Assistant</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-5.md#entry-2186">Plasma Referral Code Input Box Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/video.mp4"><img src="../library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-5.md#entry-2148">Plasma Flags Circle Shuffle Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2128-runmo-drag-to-adjust-distance-wheel-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2128-runmo-drag-to-adjust-distance-wheel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-5.md#entry-2128">Runmo Drag to Adjust Distance Wheel Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4"><img src="../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-microsoft-teams-2be02b41.md"><strong>Microsoft Teams</strong></a><br><a href="../browse/shots-5.md#entry-2051">Microsoft Teams Catch up Feature Intro Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/video.mp4"><img src="../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-binsoo-899fb172.md"><strong>Binsoo</strong></a><br><a href="../browse/shots-5.md#entry-2022">Binsoo Filter 3D Camera Images Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4"><img src="../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-adidas-a968db3c.md"><strong>Adidas</strong></a><br><a href="../browse/shots-5.md#entry-1900">Adidas Intro Story Video Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4"><img src="../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-adidas-a968db3c.md"><strong>Adidas</strong></a><br><a href="../browse/shots-5.md#entry-1897">Adidas Onboarding Story Stepper Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/video.mp4"><img src="../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-5.md#entry-1889">Elevate Wrong Answer Words Collapse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-5.md#entry-1888">CRED Offer Cashback Animation Story Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/video.mp4"><img src="../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-5.md#entry-1867">Alma Hold to Commit Button Fill Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-5.md#entry-1856">Airbnb Review Button Morph to Razorpay on Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1852-eimi-card-scale-screen-morph-interaction/video.mp4"><img src="../library/by-app/Eimi/shots/1852-eimi-card-scale-screen-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-5.md#entry-1852">Eimi Card Scale Screen Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-5.md#entry-1798">Duolingo Mascot Mustache Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/video.mp4"><img src="../library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qalta-d739219a.md"><strong>Qalta</strong></a><br><a href="../browse/shots-5.md#entry-1761">Qalta Intro Value Prop Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/video.mp4"><img src="../library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mirror-74adc578.md"><strong>Mirror</strong></a><br><a href="../browse/shots-5.md#entry-1745">Mirror Circle Pulse Loading Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/video.mp4"><img src="../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-5.md#entry-1973556916">Perplexity Loader Animation Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-5.md#entry-1084764030">Airbnb Price Toggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4"><img src="../library/by-app/Speechify/shots/0505-speechify-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-speechify-e748ffd0.md"><strong>Speechify</strong></a><br><a href="../browse/shots-5.md#entry-1079206688">Speechify Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4"><img src="../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-macrofactor-1a41d039.md"><strong>MacroFactor</strong></a><br><a href="../browse/shots-5.md#entry-1061044130">MacroFactor Value Prop Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4"><img src="../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mimo-b03d802b.md"><strong>Mimo</strong></a><br><a href="../browse/shots-5.md#entry-1504645525">Mimo End of Chapter Reward Unlock Streak</a></td><td width="33%" valign="top"><a href="../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/video.mp4"><img src="../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nowplaying-11f32d5c.md"><strong>NowPlaying</strong></a><br><a href="../browse/shots-5.md#entry-1437603915">NowPlaying Loader Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4"><img src="../library/by-app/Kayak/shots/0054-kayak-price-check-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kayak-62df9fe4.md"><strong>Kayak</strong></a><br><a href="../browse/shots-5.md#entry-1326873838">Kayak Price Check Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0040-apple-music-share-onboarding/video.mp4"><img src="../library/by-app/Music/shots/0040-apple-music-share-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-5.md#entry-1993678510">Apple Music Share Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-5.md#entry-1497118728">Arc Search Long Press Assistant</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-5.md#entry-1988990744">Plasma Referral Code Input Box Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/video.mp4"><img src="../library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-5.md#entry-1152978417">Plasma Flags Circle Shuffle Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2128-runmo-drag-to-adjust-distance-wheel-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2128-runmo-drag-to-adjust-distance-wheel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-5.md#entry-1295500284">Runmo Drag to Adjust Distance Wheel Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4"><img src="../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-microsoft-teams-2be02b41.md"><strong>Microsoft Teams</strong></a><br><a href="../browse/shots-5.md#entry-1109991401">Microsoft Teams Catch up Feature Intro Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/video.mp4"><img src="../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-binsoo-899fb172.md"><strong>Binsoo</strong></a><br><a href="../browse/shots-5.md#entry-1907824407">Binsoo Filter 3D Camera Images Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4"><img src="../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-adidas-a968db3c.md"><strong>Adidas</strong></a><br><a href="../browse/shots-5.md#entry-1292658349">Adidas Intro Story Video Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4"><img src="../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-adidas-a968db3c.md"><strong>Adidas</strong></a><br><a href="../browse/shots-5.md#entry-1333912452">Adidas Onboarding Story Stepper Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/video.mp4"><img src="../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-5.md#entry-1630284011">Elevate Wrong Answer Words Collapse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-5.md#entry-1406143062">CRED Offer Cashback Animation Story Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/video.mp4"><img src="../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-5.md#entry-1380146659">Alma Hold to Commit Button Fill Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-5.md#entry-1294438621">Airbnb Review Button Morph to Razorpay on Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1852-eimi-card-scale-screen-morph-interaction/video.mp4"><img src="../library/by-app/Eimi/shots/1852-eimi-card-scale-screen-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-5.md#entry-1825355648">Eimi Card Scale Screen Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-5.md#entry-1936691379">Duolingo Mascot Mustache Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/video.mp4"><img src="../library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qalta-d739219a.md"><strong>Qalta</strong></a><br><a href="../browse/shots-5.md#entry-1642922393">Qalta Intro Value Prop Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/video.mp4"><img src="../library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mirror-74adc578.md"><strong>Mirror</strong></a><br><a href="../browse/shots-5.md#entry-1983913165">Mirror Circle Pulse Loading Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [2](shots-2.md)　 [3](shots-3.md)　 [4](shots-4.md)　 **5**　 [6](shots-6.md)　 [7](shots-7.md)　 [8](shots-8.md)　 [91](shots-91.md)
 
-## Entry 0708
+<a id="entry-0708"></a>
+## Entry 1973556916
 
 **Perplexity Loader Animation Morph**　 ·　 [Play video](../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0708/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1973556916/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Loader Animation Morph” for my current project. Read Shots ID 0708 in library/index/shots.json and inspect library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/video.mp4. Review guides/shots/0708/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Loader Animation Morph” for my current project. Look up OpenUI reference 1973556916 in library/index/shots.json and inspect library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/video.mp4. Review guides/references/1973556916/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -44,15 +45,16 @@ Focus, Trust, Perception of Intelligence
 
 </details>
 
-## Entry 0706
+<a id="entry-0706"></a>
+## Entry 1084764030
 
 **Airbnb Price Toggle Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0706/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1084764030/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Price Toggle Interaction” for my current project. Read Shots ID 0706 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/video.mp4. Review guides/shots/0706/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Price Toggle Interaction” for my current project. Look up OpenUI reference 1084764030 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/video.mp4. Review guides/references/1084764030/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -63,15 +65,16 @@ This interaction showcases Airbnb&#x27;s custom toggle switch design. When tappe
 
 </details>
 
-## Entry 0505
+<a id="entry-0505"></a>
+## Entry 1079206688
 
 **Speechify Onboarding**　 ·　 [Play video](../library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/0505/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md)
+[Design guide](../guides/references/1079206688/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Speechify Onboarding” for my current project. Read Shots ID 0505 in library/index/shots.json and inspect library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4. Review guides/shots/0505/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Speechify Onboarding” for my current project. Look up OpenUI reference 1079206688 in library/index/shots.json and inspect library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4. Review guides/references/1079206688/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -82,15 +85,16 @@ The onboarding experience uses delightful, high-energy animations to communicate
 
 </details>
 
-## Entry 0480
+<a id="entry-0480"></a>
+## Entry 1061044130
 
 **MacroFactor Value Prop Story Interaction**　 ·　 [Play video](../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 46.0 s
 
-[Design guide](../guides/shots/0480/DESIGN.md) · [App design](../guides/apps/macrofactor-1a41d039/DESIGN.md)
+[Design guide](../guides/references/1061044130/DESIGN.md) · [App design](../guides/apps/macrofactor-1a41d039/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MacroFactor Value Prop Story Interaction” for my current project. Read Shots ID 0480 in library/index/shots.json and inspect library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4. Review guides/shots/0480/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MacroFactor Value Prop Story Interaction” for my current project. Look up OpenUI reference 1061044130 in library/index/shots.json and inspect library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4. Review guides/references/1061044130/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ This onboarding flow introduces the app&#x27;s value proposition using a story-l
 
 </details>
 
-## Entry 0456
+<a id="entry-0456"></a>
+## Entry 1504645525
 
 **Mimo End of Chapter Reward Unlock Streak**　 ·　 [Play video](../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4)　 ·　 2000 × 2000　 ·　 17.0 s
 
-[Design guide](../guides/shots/0456/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md)
+[Design guide](../guides/references/1504645525/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mimo End of Chapter Reward Unlock Streak” for my current project. Read Shots ID 0456 in library/index/shots.json and inspect library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4. Review guides/shots/0456/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mimo End of Chapter Reward Unlock Streak” for my current project. Look up OpenUI reference 1504645525 in library/index/shots.json and inspect library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4. Review guides/references/1504645525/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ This gamified reward sequence guides the user through unlocking a daily goal, st
 
 </details>
 
-## Entry 0374
+<a id="entry-0374"></a>
+## Entry 1437603915
 
 **NowPlaying Loader Animation**　 ·　 [Play video](../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0374/DESIGN.md) · [App design](../guides/apps/nowplaying-11f32d5c/DESIGN.md)
+[Design guide](../guides/references/1437603915/DESIGN.md) · [App design](../guides/apps/nowplaying-11f32d5c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “NowPlaying Loader Animation” for my current project. Read Shots ID 0374 in library/index/shots.json and inspect library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/video.mp4. Review guides/shots/0374/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “NowPlaying Loader Animation” for my current project. Look up OpenUI reference 1437603915 in library/index/shots.json and inspect library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/video.mp4. Review guides/references/1437603915/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ This loading animation features the NowPlaying app logo rotating continuously in
 
 </details>
 
-## Entry 0054
+<a id="entry-0054"></a>
+## Entry 1326873838
 
 **Kayak Price Check Intro**　 ·　 [Play video](../library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/0054/DESIGN.md) · [App design](../guides/apps/kayak-62df9fe4/DESIGN.md)
+[Design guide](../guides/references/1326873838/DESIGN.md) · [App design](../guides/apps/kayak-62df9fe4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kayak Price Check Intro” for my current project. Read Shots ID 0054 in library/index/shots.json and inspect library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4. Review guides/shots/0054/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kayak Price Check Intro” for my current project. Look up OpenUI reference 1326873838 in library/index/shots.json and inspect library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4. Review guides/references/1326873838/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ Upon tapping the PriceCheck tool from the home screen, an onboarding screen open
 
 </details>
 
-## Entry 0040
+<a id="entry-0040"></a>
+## Entry 1993678510
 
 **Apple Music Share Onboarding**　 ·　 [Play video](../library/by-app/Music/shots/0040-apple-music-share-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0040/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1993678510/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Share Onboarding” for my current project. Read Shots ID 0040 in library/index/shots.json and inspect library/by-app/Music/shots/0040-apple-music-share-onboarding/video.mp4. Review guides/shots/0040/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Share Onboarding” for my current project. Look up OpenUI reference 1993678510 in library/index/shots.json and inspect library/by-app/Music/shots/0040-apple-music-share-onboarding/video.mp4. Review guides/references/1993678510/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -181,15 +189,16 @@ Learning and Recall
 
 </details>
 
-## Entry 0009
+<a id="entry-0009"></a>
+## Entry 1497118728
 
 **Arc Search Long Press Assistant**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0009/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1497118728/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Long Press Assistant” for my current project. Read Shots ID 0009 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0009-arc-search-long-press-assistant/video.mp4. Review guides/shots/0009/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Long Press Assistant” for my current project. Look up OpenUI reference 1497118728 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0009-arc-search-long-press-assistant/video.mp4. Review guides/references/1497118728/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -200,15 +209,16 @@ Triggered by a long press, the web page content dims and blurs as a full-screen 
 
 </details>
 
-## Entry 2186
+<a id="entry-2186"></a>
+## Entry 1988990744
 
 **Plasma Referral Code Input Box Animation**　 ·　 [Play video](../library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.1 s
 
-[Design guide](../guides/shots/2186/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1988990744/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Referral Code Input Box Animation” for my current project. Read Shots ID 2186 in library/index/shots.json and inspect library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/video.mp4. Review guides/shots/2186/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Referral Code Input Box Animation” for my current project. Look up OpenUI reference 1988990744 in library/index/shots.json and inspect library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/video.mp4. Review guides/references/1988990744/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -219,15 +229,16 @@ During onboarding, tapping the keyboard populates a 6-character referral code in
 
 </details>
 
-## Entry 2148
+<a id="entry-2148"></a>
+## Entry 1152978417
 
 **Plasma Flags Circle Shuffle Spin Interaction**　 ·　 [Play video](../library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 14.6 s
 
-[Design guide](../guides/shots/2148/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1152978417/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Flags Circle Shuffle Spin Interaction” for my current project. Read Shots ID 2148 in library/index/shots.json and inspect library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/video.mp4. Review guides/shots/2148/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Flags Circle Shuffle Spin Interaction” for my current project. Look up OpenUI reference 1152978417 in library/index/shots.json and inspect library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/video.mp4. Review guides/references/1152978417/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -238,15 +249,16 @@ This idle animation occurs within a small circular badge in the top-right corner
 
 </details>
 
-## Entry 2128
+<a id="entry-2128"></a>
+## Entry 1295500284
 
 **Runmo Drag to Adjust Distance Wheel Interaction**　 ·　 [Play video](../library/by-app/Runmo/shots/2128-runmo-drag-to-adjust-distance-wheel-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 27.1 s
 
-[Design guide](../guides/shots/2128/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
+[Design guide](../guides/references/1295500284/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Drag to Adjust Distance Wheel Interaction” for my current project. Read Shots ID 2128 in library/index/shots.json and inspect library/by-app/Runmo/shots/2128-runmo-drag-to-adjust-distance-wheel-interaction/video.mp4. Review guides/shots/2128/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Drag to Adjust Distance Wheel Interaction” for my current project. Look up OpenUI reference 1295500284 in library/index/shots.json and inspect library/by-app/Runmo/shots/2128-runmo-drag-to-adjust-distance-wheel-interaction/video.mp4. Review guides/references/1295500284/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -257,15 +269,16 @@ In a dark-themed fitness app, users adjust target distance by dragging a circula
 
 </details>
 
-## Entry 2051
+<a id="entry-2051"></a>
+## Entry 1109991401
 
 **Microsoft Teams Catch up Feature Intro Sheet Animation**　 ·　 [Play video](../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.0 s
 
-[Design guide](../guides/shots/2051/DESIGN.md) · [App design](../guides/apps/microsoft-teams-2be02b41/DESIGN.md)
+[Design guide](../guides/references/1109991401/DESIGN.md) · [App design](../guides/apps/microsoft-teams-2be02b41/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Microsoft Teams Catch up Feature Intro Sheet Animation” for my current project. Read Shots ID 2051 in library/index/shots.json and inspect library/by-app/Microsoft Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4. Review guides/shots/2051/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Microsoft Teams Catch up Feature Intro Sheet Animation” for my current project. Look up OpenUI reference 1109991401 in library/index/shots.json and inspect library/by-app/Microsoft Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4. Review guides/references/1109991401/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -276,15 +289,16 @@ Within a presentation bottom sheet titled &#x27;Catch up on key messages&#x27;, 
 
 </details>
 
-## Entry 2022
+<a id="entry-2022"></a>
+## Entry 1907824407
 
 **Binsoo Filter 3D Camera Images Spin Interaction**　 ·　 [Play video](../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 14.5 s
 
-[Design guide](../guides/shots/2022/DESIGN.md) · [App design](../guides/apps/binsoo-899fb172/DESIGN.md)
+[Design guide](../guides/references/1907824407/DESIGN.md) · [App design](../guides/apps/binsoo-899fb172/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Binsoo Filter 3D Camera Images Spin Interaction” for my current project. Read Shots ID 2022 in library/index/shots.json and inspect library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/video.mp4. Review guides/shots/2022/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Binsoo Filter 3D Camera Images Spin Interaction” for my current project. Look up OpenUI reference 1907824407 in library/index/shots.json and inspect library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/video.mp4. Review guides/references/1907824407/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -295,15 +309,16 @@ In this camera filter interface, users switch between presets by tapping icons i
 
 </details>
 
-## Entry 1900
+<a id="entry-1900"></a>
+## Entry 1292658349
 
 **Adidas Intro Story Video Interaction**　 ·　 [Play video](../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 22.0 s
 
-[Design guide](../guides/shots/1900/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md)
+[Design guide](../guides/references/1292658349/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Adidas Intro Story Video Interaction” for my current project. Read Shots ID 1900 in library/index/shots.json and inspect library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4. Review guides/shots/1900/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Adidas Intro Story Video Interaction” for my current project. Look up OpenUI reference 1292658349 in library/index/shots.json and inspect library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4. Review guides/references/1292658349/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -314,15 +329,16 @@ An onboarding intro sequence styled like social media stories. A segmented progr
 
 </details>
 
-## Entry 1897
+<a id="entry-1897"></a>
+## Entry 1333912452
 
 **Adidas Onboarding Story Stepper Interaction**　 ·　 [Play video](../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 24.9 s
 
-[Design guide](../guides/shots/1897/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md)
+[Design guide](../guides/references/1333912452/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Adidas Onboarding Story Stepper Interaction” for my current project. Read Shots ID 1897 in library/index/shots.json and inspect library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4. Review guides/shots/1897/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Adidas Onboarding Story Stepper Interaction” for my current project. Look up OpenUI reference 1333912452 in library/index/shots.json and inspect library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4. Review guides/references/1333912452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -333,15 +349,16 @@ The onboarding flow uses a segmented progress bar at the top, reminiscent of soc
 
 </details>
 
-## Entry 1889
+<a id="entry-1889"></a>
+## Entry 1630284011
 
 **Elevate Wrong Answer Words Collapse Interaction**　 ·　 [Play video](../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/1889/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1630284011/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Wrong Answer Words Collapse Interaction” for my current project. Read Shots ID 1889 in library/index/shots.json and inspect library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/video.mp4. Review guides/shots/1889/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Wrong Answer Words Collapse Interaction” for my current project. Look up OpenUI reference 1630284011 in library/index/shots.json and inspect library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/video.mp4. Review guides/references/1630284011/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -352,15 +369,16 @@ This interaction showcases a gamified feedback loop in a language learning conte
 
 </details>
 
-## Entry 1888
+<a id="entry-1888"></a>
+## Entry 1406143062
 
 **CRED Offer Cashback Animation Story Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 42.0 s
 
-[Design guide](../guides/shots/1888/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1406143062/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Offer Cashback Animation Story Interaction” for my current project. Read Shots ID 1888 in library/index/shots.json and inspect library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/video.mp4. Review guides/shots/1888/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Offer Cashback Animation Story Interaction” for my current project. Look up OpenUI reference 1406143062 in library/index/shots.json and inspect library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/video.mp4. Review guides/references/1406143062/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -371,15 +389,16 @@ An interactive explanatory story feature introducing CRED groupbuy. The sequence
 
 </details>
 
-## Entry 1867
+<a id="entry-1867"></a>
+## Entry 1380146659
 
 **Alma Hold to Commit Button Fill Interaction**　 ·　 [Play video](../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.1 s
 
-[Design guide](../guides/shots/1867/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/references/1380146659/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Hold to Commit Button Fill Interaction” for my current project. Read Shots ID 1867 in library/index/shots.json and inspect library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/video.mp4. Review guides/shots/1867/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Hold to Commit Button Fill Interaction” for my current project. Look up OpenUI reference 1380146659 in library/index/shots.json and inspect library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/video.mp4. Review guides/references/1380146659/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -390,15 +409,16 @@ On a goal confirmation screen, the user presses and holds the &#x27;Hold to comm
 
 </details>
 
-## Entry 1856
+<a id="entry-1856"></a>
+## Entry 1294438621
 
 **Airbnb Review Button Morph to Razorpay on Scroll Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.0 s
 
-[Design guide](../guides/shots/1856/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1294438621/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Review Button Morph to Razorpay on Scroll Interaction” for my current project. Read Shots ID 1856 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/video.mp4. Review guides/shots/1856/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Review Button Morph to Razorpay on Scroll Interaction” for my current project. Look up OpenUI reference 1294438621 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/video.mp4. Review guides/references/1294438621/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -409,15 +429,16 @@ In the Airbnb checkout flow, a primary &#x27;Review&#x27; button is initially po
 
 </details>
 
-## Entry 1852
+<a id="entry-1852"></a>
+## Entry 1825355648
 
 **Eimi Card Scale Screen Morph Interaction**　 ·　 [Play video](../library/by-app/Eimi/shots/1852-eimi-card-scale-screen-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.3 s
 
-[Design guide](../guides/shots/1852/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
+[Design guide](../guides/references/1825355648/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Card Scale Screen Morph Interaction” for my current project. Read Shots ID 1852 in library/index/shots.json and inspect library/by-app/Eimi/shots/1852-eimi-card-scale-screen-morph-interaction/video.mp4. Review guides/shots/1852/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Card Scale Screen Morph Interaction” for my current project. Look up OpenUI reference 1825355648 in library/index/shots.json and inspect library/by-app/Eimi/shots/1852-eimi-card-scale-screen-morph-interaction/video.mp4. Review guides/references/1825355648/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -428,15 +449,16 @@ Within a full-screen dark brown card view titled &#x27;Munger&#x27;s Mental Mode
 
 </details>
 
-## Entry 1798
+<a id="entry-1798"></a>
+## Entry 1936691379
 
 **Duolingo Mascot Mustache Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.2 s
 
-[Design guide](../guides/shots/1798/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1936691379/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Mascot Mustache Animation” for my current project. Read Shots ID 1798 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/video.mp4. Review guides/shots/1798/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Mascot Mustache Animation” for my current project. Look up OpenUI reference 1936691379 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/video.mp4. Review guides/references/1936691379/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ Upon solving a puzzle in Duolingo Chess, a &#x27;COMBO x2&#x27; badge springs in
 
 </details>
 
-## Entry 1761
+<a id="entry-1761"></a>
+## Entry 1642922393
 
 **Qalta Intro Value Prop Sequence Animation**　 ·　 [Play video](../library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/video.mp4)　 ·　 2160 × 2160　 ·　 26.2 s
 
-[Design guide](../guides/shots/1761/DESIGN.md) · [App design](../guides/apps/qalta-d739219a/DESIGN.md)
+[Design guide](../guides/references/1642922393/DESIGN.md) · [App design](../guides/apps/qalta-d739219a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qalta Intro Value Prop Sequence Animation” for my current project. Read Shots ID 1761 in library/index/shots.json and inspect library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/video.mp4. Review guides/shots/1761/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qalta Intro Value Prop Sequence Animation” for my current project. Look up OpenUI reference 1642922393 in library/index/shots.json and inspect library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/video.mp4. Review guides/references/1642922393/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ This onboarding flow for the Qalta app guides users through its core value propo
 
 </details>
 
-## Entry 1745
+<a id="entry-1745"></a>
+## Entry 1983913165
 
 **Mirror Circle Pulse Loading Animation**　 ·　 [Play video](../library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.3 s
 
-[Design guide](../guides/shots/1745/DESIGN.md) · [App design](../guides/apps/mirror-74adc578/DESIGN.md)
+[Design guide](../guides/references/1983913165/DESIGN.md) · [App design](../guides/apps/mirror-74adc578/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mirror Circle Pulse Loading Animation” for my current project. Read Shots ID 1745 in library/index/shots.json and inspect library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/video.mp4. Review guides/shots/1745/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mirror Circle Pulse Loading Animation” for my current project. Look up OpenUI reference 1983913165 in library/index/shots.json and inspect library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/video.mp4. Review guides/references/1983913165/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

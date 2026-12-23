@@ -1,4 +1,4 @@
-# Shots 1324 · Honk Chat Typing Interaction · Poster
+# Shots 1613228360 · Honk Chat Typing Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1324-honk-chat-typing-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1324 · Honk Chat Typing Interaction](../../shots/1324/DESIGN.md)
+- Poster · [Shots 1613228360 · Honk Chat Typing Interaction](../../references/1613228360/DESIGN.md)
 
 In this live messaging interaction from Honk, text renders in real-time character by character inside the active chat bubble as the user types on the keyboard. The chat bubble fluidly expands, shrinks, and morphs with spring physics to match the current length of the text string, while the recipient&#x27;s typing is simultaneously visible at the top.
 

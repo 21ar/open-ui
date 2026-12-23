@@ -1,4 +1,4 @@
-# Shots 2086 · Sudoku Complete Confetti Animation · Poster
+# Shots 1885326727 · Sudoku Complete Confetti Animation · Poster
 
 <img src="../../../library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2086 · Sudoku Complete Confetti Animation](../../shots/2086/DESIGN.md)
+- Poster · [Shots 1885326727 · Sudoku Complete Confetti Animation](../../references/1885326727/DESIGN.md)
 
 Upon completing the final tile in a Sudoku puzzle, gold and dark confetti particles explode across the display. The interactive grid shrinks downward into a framed card on a game summary screen presenting completion statistics and replay options. Shortly after, an Achievement Unlocked toast banner slides down from the top edge and automatically dismisses. Finally, the summary view collapses inward, returning the interface to the main calendar daily view.
 

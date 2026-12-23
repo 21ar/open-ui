@@ -1,4 +1,4 @@
-# Shots 1224 · CapWords Practice Complete Confetti Interaction · Poster
+# Shots 1991710727 · CapWords Practice Complete Confetti Interaction · Poster
 
 <img src="../../../library/by-app/CapWords/shots/1224-capwords-practice-complete-confetti-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1224 · CapWords Practice Complete Confetti Interaction](../../shots/1224/DESIGN.md)
+- Poster · [Shots 1991710727 · CapWords Practice Complete Confetti Interaction](../../references/1991710727/DESIGN.md)
 
 Upon completing a practice session, a circular wheel of icons appears and spins rapidly while a central percentage counter ticks up from 0% to 60%. Once the count finishes, the outer wheel fades away, and a motivational message fades in at the top. Simultaneously, categorized cards (&#x27;Got it!&#x27; and &#x27;Needs review&#x27;) slide up from the bottom with a subtle spring bounce. A colorful burst of confetti then explodes from behind the central score, scattering across the screen to celebrate the user&#x27;s achievement.
 

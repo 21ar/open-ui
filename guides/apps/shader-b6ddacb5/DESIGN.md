@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 079](../../appsites/079/DESIGN.md) · On the mobile site for Shader, scrolling through a retro corporate newspaper-style document brings up a vintage office paper shredder accompanied by the prompt &#x27;Had Enough Reading?
+- [App Sites 3674018822](../../references/3674018822/DESIGN.md) · On the mobile site for Shader, scrolling through a retro corporate newspaper-style document brings up a vintage office paper shredder accompanied by the prompt &#x27;Had Enough Reading?
 
 ## Patterns to study
 
-### [Shader Paper Shred Scroll Parallax Interaction](../../appsites/079/DESIGN.md)
+### [Shader Paper Shred Scroll Parallax Interaction](../../references/3674018822/DESIGN.md)
 
 [<img src="../../../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#131313` `#131317` `#C3BAA4`
 
 ## All examples
 
-- [App Sites 079 · Shader Paper Shred Scroll Parallax Interaction](../../appsites/079/DESIGN.md) · [Video](../../../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4)
+- [App Sites 3674018822 · Shader Paper Shred Scroll Parallax Interaction](../../references/3674018822/DESIGN.md) · [Video](../../../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4)

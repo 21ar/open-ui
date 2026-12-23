@@ -1,4 +1,4 @@
-# Shots 0662 · Marathon Turn on Notifications Pop Up Interaction · Poster
+# Shots 1795140110 · Marathon Turn on Notifications Pop Up Interaction · Poster
 
 <img src="../../../library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0662 · Marathon Turn on Notifications Pop Up Interaction](../../shots/0662/DESIGN.md)
+- Poster · [Shots 1795140110 · Marathon Turn on Notifications Pop Up Interaction](../../references/1795140110/DESIGN.md)
 
 This interaction demonstrates a notification permission prompt that visually previews incoming alerts. Upon opening, a green notification badge pops onto the title. Subsequently, four notification cards slide up and fade in one by one, pushing the previous cards upward with a subtle springy bounce. This staggered sequence simulates real-time activity to encourage the user to enable notifications.
 

@@ -1,4 +1,4 @@
-# Shots 0063 · Uber Splash · Poster
+# Shots 1769003978 · Uber Splash · Poster
 
 <img src="../../../library/by-app/Uber/shots/0063-uber-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0063 · Uber Splash](../../shots/0063/DESIGN.md)
+- Poster · [Shots 1769003978 · Uber Splash](../../references/1769003978/DESIGN.md)
 
 The interaction begins on a black splash screen featuring two vertical white lines that evoke a road. This graphic smoothly expands outward horizontally, acting as a mask that transitions the background from black to white. As the white background fills the screen, the home screen UI elements, including the Uber logo, search input, skeleton loading cards, and bottom navigation bar, fade and slide into place with a subtle stagger.
 

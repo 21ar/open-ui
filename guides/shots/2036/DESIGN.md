@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2036)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1590015945)
 
-# Shots 2036 · Opal Hold to Commit Button Interaction
+# Shots 1590015945 · Opal Hold to Commit Button Interaction
 
 [<img src="../../../library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1616 · Endless Summer Intro Video · Poster
+# Shots 1457214583 · Endless Summer Intro Video · Poster
 
 <img src="../../../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1616 · Endless Summer Intro Video](../../shots/1616/DESIGN.md)
+- Poster · [Shots 1457214583 · Endless Summer Intro Video](../../references/1457214583/DESIGN.md)
 
 The onboarding screen for Endless Summer features a static header, description text, and a &#x27;Continue with Apple&#x27; button. The central focus is a looping video container that showcases the app&#x27;s interface and photobooth generation process in action, providing immediate context to the user without requiring manual interaction.
 

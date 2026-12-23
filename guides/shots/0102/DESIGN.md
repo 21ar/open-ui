@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Universe](../../apps/universe-3ea47af5/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0102)
+[Open UI](../../../README.md) · [Universe](../../apps/universe-3ea47af5/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1552551360)
 
-# Shots 0102 · Universe Splash
+# Shots 1552551360 · Universe Splash
 
 [<img src="../../../library/by-app/Universe/shots/0102-universe-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Universe/shots/0102-universe-splash/video.mp4)
 

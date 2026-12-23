@@ -1,4 +1,4 @@
-# Shots 2077 · Bevel Health Personality Avatar Animation · Poster
+# Shots 1199711133 · Bevel Health Personality Avatar Animation · Poster
 
 <img src="../../../library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2077 · Bevel Health Personality Avatar Animation](../../shots/2077/DESIGN.md)
+- Poster · [Shots 1199711133 · Bevel Health Personality Avatar Animation](../../references/1199711133/DESIGN.md)
 
 In the Bevel app, selecting an AI intelligence personality presents a modal carousel where users swipe horizontally across distinct companion personas (Friend, Commander, Guardian, and Data Nerd). Swiping slides the glowing spherical orbs in parallax across the screen, triggers a smooth background gradient transition matching each persona&#x27;s accent color, and crossfades the associated speech bubble quote, title, trait badges, and descriptive copy. The active avatar features continuous idle animation including soft pulsing, hovering, and character-specific eye blinks and movements.
 

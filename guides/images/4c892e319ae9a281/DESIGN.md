@@ -1,4 +1,4 @@
-# Shots 2075 · District Spiderman Movie Feature Interstitial Animation · Poster
+# Shots 1950248049 · District Spiderman Movie Feature Interstitial Animation · Poster
 
 <img src="../../../library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2075 · District Spiderman Movie Feature Interstitial Animation](../../shots/2075/DESIGN.md)
+- Poster · [Shots 1950248049 · District Spiderman Movie Feature Interstitial Animation](../../references/1950248049/DESIGN.md)
 
 A promotional movie detail and ticketing screen enhanced with themed Spider-Man artwork. Layered character illustrations pop out beyond standard card boundaries, overlapping interactive components like filter pills and date selectors to create an immersive, depth-filled experience.
 

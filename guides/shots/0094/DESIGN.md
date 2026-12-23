@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-0094)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1098468286)
 
-# Shots 0094 · Honk Finding Someone Interaction
+# Shots 1098468286 · Honk Finding Someone Interaction
 
 [<img src="../../../library/by-app/Honk/shots/0094-honk-finding-someone-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/0094-honk-finding-someone-interaction/video.mp4)
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sprint%20Valley/motion/004-sprint-valley-by-ohmy/video.mp4"><img src="../library/by-app/Sprint%20Valley/motion/004-sprint-valley-by-ohmy/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-sprint-valley-52a77803.md"><strong>Sprint Valley</strong></a><br><a href="../browse/motion-4.md#entry-004">Sprint Valley by OHMY</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sprint%20Valley/motion/004-sprint-valley-by-ohmy/video.mp4"><img src="../library/by-app/Sprint%20Valley/motion/004-sprint-valley-by-ohmy/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-sprint-valley-52a77803.md"><strong>Sprint Valley</strong></a><br><a href="../browse/motion-4.md#entry-4117573274">Sprint Valley by OHMY</a></td></tr>
 </table>
 

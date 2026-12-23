@@ -8,6 +8,8 @@
 
 GetYourGuide helps you discover and book tours, day trips, and travel activities around the world. The splash screen morphs the company logo directly into text to reveal the home screen.
 
+**OpenUI reference:** 2278528243
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 4.35 s
@@ -16,7 +18,7 @@ Fade (1) · Intro (1) · Logo (1) · Morph (1) · Reveal (1) · Sequence (1) · 
 
 ## Patterns to study
 
-### [GetYourGuide Logo Splash Animation](../../shots/1976/DESIGN.md)
+### [GetYourGuide Logo Splash Animation](../../references/1380898383/DESIGN.md)
 
 [<img src="../../../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#F73B1F` `#EF5F49` `#EE4229`
 
 ## All examples
 
-- [Shots 1976 · GetYourGuide Logo Splash Animation](../../shots/1976/DESIGN.md) · [Video](../../../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4)
+- [Shots 1380898383 · GetYourGuide Logo Splash Animation](../../references/1380898383/DESIGN.md) · [Video](../../../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4)

@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/video.mp4"><img src="../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-easlo-experiments-5d1ebf8b.md"><strong>Easlo Experiments</strong></a><br><a href="../browse/shots-24.md#entry-1520">Easlo Experiments Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1519-duolingo-64-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1519-duolingo-64-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-24.md#entry-1519">Duolingo 64 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/video.mp4"><img src="../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-easlo-experiments-5d1ebf8b.md"><strong>Easlo Experiments</strong></a><br><a href="../browse/shots-24.md#entry-1518">Easlo Experiments Upgrade Sheet Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1517-spielwerk-pricing-button-text-animation/video.mp4"><img src="../library/by-app/Spielwerk/shots/1517-spielwerk-pricing-button-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-24.md#entry-1517">Spielwerk Pricing Button Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/1516-md-vinyl-splash/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/1516-md-vinyl-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-24.md#entry-1516">MD Vinyl Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1515-duolingo-53-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1515-duolingo-53-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-24.md#entry-1515">Duolingo 53 Day Streak Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1514-duolingo-50-day-streak-goal-checkpoint-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1514-duolingo-50-day-streak-goal-checkpoint-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-24.md#entry-1514">Duolingo 50 Day Streak Goal Checkpoint Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4"><img src="../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-folo-ba54d580.md"><strong>FOLO</strong></a><br><a href="../browse/shots-24.md#entry-1513">FOLO Onboarding Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-24.md#entry-1512">Duolingo 50 Day Streak Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/FOLO/shots/1511-folo-splash/video.mp4"><img src="../library/by-app/FOLO/shots/1511-folo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-folo-ba54d580.md"><strong>FOLO</strong></a><br><a href="../browse/shots-24.md#entry-1511">FOLO Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1510-spielwerk-splash-cards-scale-animation/video.mp4"><img src="../library/by-app/Spielwerk/shots/1510-spielwerk-splash-cards-scale-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-24.md#entry-1510">Spielwerk Splash Cards Scale Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/video.mp4"><img src="../library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-photos-c8b2e864.md"><strong>Photos</strong></a><br><a href="../browse/shots-24.md#entry-1509">Apple Photos Pinch to Zoom Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-24.md#entry-1508">Yume 3D Book Scale In Slide Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/video.mp4"><img src="../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-24.md#entry-1507">Timepage Pinch to Resize Calendar Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4"><img src="../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-24.md#entry-1506">Timepage Intro Bonobo App Icons Morph Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/video.mp4"><img src="../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-foodllama-3252411c.md"><strong>Foodllama</strong></a><br><a href="../browse/shots-24.md#entry-1504">Foodllama Goal Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Waymo/shots/1503-waymo-pulse-animation/video.mp4"><img src="../library/by-app/Waymo/shots/1503-waymo-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waymo-ab3d54dd.md"><strong>Waymo</strong></a><br><a href="../browse/shots-24.md#entry-1503">Waymo Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-24.md#entry-1502">CRED Travel 3D Carousel Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1501-namma-yatri-nammatransit-feature-intro-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1501-namma-yatri-nammatransit-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-24.md#entry-1501">Namma Yatri NammaTransit Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4"><img src="../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-24.md#entry-1500">AllTrails Achievements Badges Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1499-namma-yatri-ticket-feature-empty-state-train-hover-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1499-namma-yatri-ticket-feature-empty-state-train-hover-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-24.md#entry-1499">Namma Yatri Ticket Feature Empty State Train Hover Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google/shots/1496-google-todo-check-interaction/video.mp4"><img src="../library/by-app/Google/shots/1496-google-todo-check-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-24.md#entry-1496">Google Todo Check Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Google/shots/1494-google-add-widget-animation/video.mp4"><img src="../library/by-app/Google/shots/1494-google-add-widget-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-24.md#entry-1494">Google Add Widget Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/video.mp4"><img src="../library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wise-a5b171d7.md"><strong>Wise</strong></a><br><a href="../browse/shots-24.md#entry-1493">Wise Numbers Scale Up Down Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/video.mp4"><img src="../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-easlo-experiments-5d1ebf8b.md"><strong>Easlo Experiments</strong></a><br><a href="../browse/shots-24.md#entry-1780271599">Easlo Experiments Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1519-duolingo-64-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1519-duolingo-64-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-24.md#entry-1590518564">Duolingo 64 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/video.mp4"><img src="../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-easlo-experiments-5d1ebf8b.md"><strong>Easlo Experiments</strong></a><br><a href="../browse/shots-24.md#entry-1473447157">Easlo Experiments Upgrade Sheet Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1517-spielwerk-pricing-button-text-animation/video.mp4"><img src="../library/by-app/Spielwerk/shots/1517-spielwerk-pricing-button-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-24.md#entry-1919537183">Spielwerk Pricing Button Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/1516-md-vinyl-splash/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/1516-md-vinyl-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-24.md#entry-1582512395">MD Vinyl Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1515-duolingo-53-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1515-duolingo-53-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-24.md#entry-1940173378">Duolingo 53 Day Streak Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1514-duolingo-50-day-streak-goal-checkpoint-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1514-duolingo-50-day-streak-goal-checkpoint-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-24.md#entry-1927582961">Duolingo 50 Day Streak Goal Checkpoint Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4"><img src="../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-folo-ba54d580.md"><strong>FOLO</strong></a><br><a href="../browse/shots-24.md#entry-1694931812">FOLO Onboarding Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-24.md#entry-1398628701">Duolingo 50 Day Streak Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/FOLO/shots/1511-folo-splash/video.mp4"><img src="../library/by-app/FOLO/shots/1511-folo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-folo-ba54d580.md"><strong>FOLO</strong></a><br><a href="../browse/shots-24.md#entry-1067185484">FOLO Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1510-spielwerk-splash-cards-scale-animation/video.mp4"><img src="../library/by-app/Spielwerk/shots/1510-spielwerk-splash-cards-scale-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-24.md#entry-1432767247">Spielwerk Splash Cards Scale Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/video.mp4"><img src="../library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-photos-c8b2e864.md"><strong>Photos</strong></a><br><a href="../browse/shots-24.md#entry-1157047073">Apple Photos Pinch to Zoom Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-24.md#entry-1502617222">Yume 3D Book Scale In Slide Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/video.mp4"><img src="../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-24.md#entry-1634000356">Timepage Pinch to Resize Calendar Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4"><img src="../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-24.md#entry-1169770040">Timepage Intro Bonobo App Icons Morph Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/video.mp4"><img src="../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-foodllama-3252411c.md"><strong>Foodllama</strong></a><br><a href="../browse/shots-24.md#entry-1303138059">Foodllama Goal Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Waymo/shots/1503-waymo-pulse-animation/video.mp4"><img src="../library/by-app/Waymo/shots/1503-waymo-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waymo-ab3d54dd.md"><strong>Waymo</strong></a><br><a href="../browse/shots-24.md#entry-1103703644">Waymo Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-24.md#entry-1326743440">CRED Travel 3D Carousel Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1501-namma-yatri-nammatransit-feature-intro-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1501-namma-yatri-nammatransit-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-24.md#entry-1641712966">Namma Yatri NammaTransit Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4"><img src="../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-24.md#entry-1492781262">AllTrails Achievements Badges Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1499-namma-yatri-ticket-feature-empty-state-train-hover-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1499-namma-yatri-ticket-feature-empty-state-train-hover-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-24.md#entry-1813483474">Namma Yatri Ticket Feature Empty State Train Hover Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google/shots/1496-google-todo-check-interaction/video.mp4"><img src="../library/by-app/Google/shots/1496-google-todo-check-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-24.md#entry-1548189896">Google Todo Check Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Google/shots/1494-google-add-widget-animation/video.mp4"><img src="../library/by-app/Google/shots/1494-google-add-widget-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-24.md#entry-1946671638">Google Add Widget Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/video.mp4"><img src="../library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wise-a5b171d7.md"><strong>Wise</strong></a><br><a href="../browse/shots-24.md#entry-1761313715">Wise Numbers Scale Up Down Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [21](shots-21.md)　 [22](shots-22.md)　 [23](shots-23.md)　 **24**　 [25](shots-25.md)　 [26](shots-26.md)　 [27](shots-27.md)　 [91](shots-91.md)
 
-## Entry 1520
+<a id="entry-1520"></a>
+## Entry 1780271599
 
 **Easlo Experiments Onboarding**　 ·　 [Play video](../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1520/DESIGN.md) · [App design](../guides/apps/easlo-experiments-5d1ebf8b/DESIGN.md)
+[Design guide](../guides/references/1780271599/DESIGN.md) · [App design](../guides/apps/easlo-experiments-5d1ebf8b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Easlo Experiments Onboarding” for my current project. Read Shots ID 1520 in library/index/shots.json and inspect library/by-app/Easlo Experiments/shots/1520-easlo-experiments-onboarding/video.mp4. Review guides/shots/1520/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Easlo Experiments Onboarding” for my current project. Look up OpenUI reference 1780271599 in library/index/shots.json and inspect library/by-app/Easlo Experiments/shots/1520-easlo-experiments-onboarding/video.mp4. Review guides/references/1780271599/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Starting from an introductory screen with a flask icon and category badges, tapp
 
 </details>
 
-## Entry 1519
+<a id="entry-1519"></a>
+## Entry 1590518564
 
 **Duolingo 64 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1519-duolingo-64-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/1519/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1590518564/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 64 Day Streak Animation” for my current project. Read Shots ID 1519 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1519-duolingo-64-day-streak-animation/video.mp4. Review guides/shots/1519/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 64 Day Streak Animation” for my current project. Look up OpenUI reference 1590518564 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1519-duolingo-64-day-streak-animation/video.mp4. Review guides/references/1590518564/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Upon completing a daily goal, a dim inactive flame icon spins up into a luminous
 
 </details>
 
-## Entry 1518
+<a id="entry-1518"></a>
+## Entry 1473447157
 
 **Easlo Experiments Upgrade Sheet Text Animation**　 ·　 [Play video](../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/1518/DESIGN.md) · [App design](../guides/apps/easlo-experiments-5d1ebf8b/DESIGN.md)
+[Design guide](../guides/references/1473447157/DESIGN.md) · [App design](../guides/apps/easlo-experiments-5d1ebf8b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Easlo Experiments Upgrade Sheet Text Animation” for my current project. Read Shots ID 1518 in library/index/shots.json and inspect library/by-app/Easlo Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/video.mp4. Review guides/shots/1518/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Easlo Experiments Upgrade Sheet Text Animation” for my current project. Look up OpenUI reference 1473447157 in library/index/shots.json and inspect library/by-app/Easlo Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/video.mp4. Review guides/references/1473447157/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ When the upgrade sheet presents, the Pro feature list items animate sequentially
 
 </details>
 
-## Entry 1517
+<a id="entry-1517"></a>
+## Entry 1919537183
 
 **Spielwerk Pricing Button Text Animation**　 ·　 [Play video](../library/by-app/Spielwerk/shots/1517-spielwerk-pricing-button-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1517/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
+[Design guide](../guides/references/1919537183/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Pricing Button Text Animation” for my current project. Read Shots ID 1517 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1517-spielwerk-pricing-button-text-animation/video.mp4. Review guides/shots/1517/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Pricing Button Text Animation” for my current project. Look up OpenUI reference 1919537183 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1517-spielwerk-pricing-button-text-animation/video.mp4. Review guides/references/1919537183/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ When selecting different pricing tier cards on the paywall screen, the sticky pr
 
 </details>
 
-## Entry 1516
+<a id="entry-1516"></a>
+## Entry 1582512395
 
 **MD Vinyl Splash**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/1516-md-vinyl-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/1516/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/references/1582512395/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Splash” for my current project. Read Shots ID 1516 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/1516-md-vinyl-splash/video.mp4. Review guides/shots/1516/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Splash” for my current project. Look up OpenUI reference 1582512395 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/1516-md-vinyl-splash/video.mp4. Review guides/references/1582512395/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon opening the app, a dark splash screen displays a minimal white vector logo 
 
 </details>
 
-## Entry 1515
+<a id="entry-1515"></a>
+## Entry 1940173378
 
 **Duolingo 53 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1515-duolingo-53-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/1515/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1940173378/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 53 Day Streak Animation” for my current project. Read Shots ID 1515 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1515-duolingo-53-day-streak-animation/video.mp4. Review guides/shots/1515/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 53 Day Streak Animation” for my current project. Look up OpenUI reference 1940173378 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1515-duolingo-53-day-streak-animation/video.mp4. Review guides/references/1940173378/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Upon completing a daily activity, the app presents a vibrant full-screen streak 
 
 </details>
 
-## Entry 1514
+<a id="entry-1514"></a>
+## Entry 1927582961
 
 **Duolingo 50 Day Streak Goal Checkpoint Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1514-duolingo-50-day-streak-goal-checkpoint-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/1514/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1927582961/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 50 Day Streak Goal Checkpoint Reveal Animation” for my current project. Read Shots ID 1514 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1514-duolingo-50-day-streak-goal-checkpoint-reveal-animation/video.mp4. Review guides/shots/1514/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 50 Day Streak Goal Checkpoint Reveal Animation” for my current project. Look up OpenUI reference 1927582961 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1514-duolingo-50-day-streak-goal-checkpoint-reveal-animation/video.mp4. Review guides/references/1927582961/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ Upon reaching a 50-day streak milestone, a reward badge pops up announcing +50 g
 
 </details>
 
-## Entry 1513
+<a id="entry-1513"></a>
+## Entry 1694931812
 
 **FOLO Onboarding Text Animation**　 ·　 [Play video](../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 17.9 s
 
-[Design guide](../guides/shots/1513/DESIGN.md) · [App design](../guides/apps/folo-ba54d580/DESIGN.md)
+[Design guide](../guides/references/1694931812/DESIGN.md) · [App design](../guides/apps/folo-ba54d580/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FOLO Onboarding Text Animation” for my current project. Read Shots ID 1513 in library/index/shots.json and inspect library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4. Review guides/shots/1513/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FOLO Onboarding Text Animation” for my current project. Look up OpenUI reference 1694931812 in library/index/shots.json and inspect library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4. Review guides/references/1694931812/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ During the onboarding intro, a minimal line-art illustration of a hand holding a
 
 </details>
 
-## Entry 1512
+<a id="entry-1512"></a>
+## Entry 1398628701
 
 **Duolingo 50 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.7 s
 
-[Design guide](../guides/shots/1512/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1398628701/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 50 Day Streak Animation” for my current project. Read Shots ID 1512 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/video.mp4. Review guides/shots/1512/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 50 Day Streak Animation” for my current project. Look up OpenUI reference 1398628701 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/video.mp4. Review guides/references/1398628701/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ An egg motif cracks open and bursts into Duo the mascot wrapped in flames, trans
 
 </details>
 
-## Entry 1511
+<a id="entry-1511"></a>
+## Entry 1067185484
 
 **FOLO Splash**　 ·　 [Play video](../library/by-app/FOLO/shots/1511-folo-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1511/DESIGN.md) · [App design](../guides/apps/folo-ba54d580/DESIGN.md)
+[Design guide](../guides/references/1067185484/DESIGN.md) · [App design](../guides/apps/folo-ba54d580/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FOLO Splash” for my current project. Read Shots ID 1511 in library/index/shots.json and inspect library/by-app/FOLO/shots/1511-folo-splash/video.mp4. Review guides/shots/1511/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FOLO Splash” for my current project. Look up OpenUI reference 1067185484 in library/index/shots.json and inspect library/by-app/FOLO/shots/1511-folo-splash/video.mp4. Review guides/references/1067185484/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ An app startup animation beginning with two pulsing blue loading dots centered o
 
 </details>
 
-## Entry 1510
+<a id="entry-1510"></a>
+## Entry 1432767247
 
 **Spielwerk Splash Cards Scale Animation**　 ·　 [Play video](../library/by-app/Spielwerk/shots/1510-spielwerk-splash-cards-scale-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/1510/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
+[Design guide](../guides/references/1432767247/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Splash Cards Scale Animation” for my current project. Read Shots ID 1510 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1510-spielwerk-splash-cards-scale-animation/video.mp4. Review guides/shots/1510/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Splash Cards Scale Animation” for my current project. Look up OpenUI reference 1432767247 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1510-spielwerk-splash-cards-scale-animation/video.mp4. Review guides/references/1432767247/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Upon app launch, a central game card is highlighted. It quickly scales down and 
 
 </details>
 
-## Entry 1509
+<a id="entry-1509"></a>
+## Entry 1157047073
 
 **Apple Photos Pinch to Zoom Interaction**　 ·　 [Play video](../library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/1509/DESIGN.md) · [App design](../guides/apps/photos-c8b2e864/DESIGN.md)
+[Design guide](../guides/references/1157047073/DESIGN.md) · [App design](../guides/apps/photos-c8b2e864/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Photos Pinch to Zoom Interaction” for my current project. Read Shots ID 1509 in library/index/shots.json and inspect library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/video.mp4. Review guides/shots/1509/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Photos Pinch to Zoom Interaction” for my current project. Look up OpenUI reference 1157047073 in library/index/shots.json and inspect library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/video.mp4. Review guides/references/1157047073/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ Pinching in and out on the photo gallery seamlessly transforms the layout densit
 
 </details>
 
-## Entry 1508
+<a id="entry-1508"></a>
+## Entry 1502617222
 
 **Yume 3D Book Scale In Slide Out Interaction**　 ·　 [Play video](../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/1508/DESIGN.md) · [App design](../guides/apps/yume-eb6f93c9/DESIGN.md)
+[Design guide](../guides/references/1502617222/DESIGN.md) · [App design](../guides/apps/yume-eb6f93c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yume 3D Book Scale In Slide Out Interaction” for my current project. Read Shots ID 1508 in library/index/shots.json and inspect library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4. Review guides/shots/1508/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yume 3D Book Scale In Slide Out Interaction” for my current project. Look up OpenUI reference 1502617222 in library/index/shots.json and inspect library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4. Review guides/references/1502617222/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ When transitioning out of the single journal entry view, the open 3D book card s
 
 </details>
 
-## Entry 1507
+<a id="entry-1507"></a>
+## Entry 1634000356
 
 **Timepage Pinch to Resize Calendar Interaction**　 ·　 [Play video](../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/1507/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/references/1634000356/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Pinch to Resize Calendar Interaction” for my current project. Read Shots ID 1507 in library/index/shots.json and inspect library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/video.mp4. Review guides/shots/1507/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Pinch to Resize Calendar Interaction” for my current project. Look up OpenUI reference 1634000356 in library/index/shots.json and inspect library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/video.mp4. Review guides/references/1634000356/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ In Timepage, a two-finger pinch gesture on the main view dynamically adjusts the
 
 </details>
 
-## Entry 1506
+<a id="entry-1506"></a>
+## Entry 1169770040
 
 **Timepage Intro Bonobo App Icons Morph Animation**　 ·　 [Play video](../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.9 s
 
-[Design guide](../guides/shots/1506/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/references/1169770040/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Intro Bonobo App Icons Morph Animation” for my current project. Read Shots ID 1506 in library/index/shots.json and inspect library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4. Review guides/shots/1506/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Intro Bonobo App Icons Morph Animation” for my current project. Look up OpenUI reference 1169770040 in library/index/shots.json and inspect library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4. Review guides/references/1169770040/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ This onboarding sequence features a central app icon that fluidly morphs between
 
 </details>
 
-## Entry 1504
+<a id="entry-1504"></a>
+## Entry 1303138059
 
 **Foodllama Goal Slider Interaction**　 ·　 [Play video](../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1504/DESIGN.md) · [App design](../guides/apps/foodllama-3252411c/DESIGN.md)
+[Design guide](../guides/references/1303138059/DESIGN.md) · [App design](../guides/apps/foodllama-3252411c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Foodllama Goal Slider Interaction” for my current project. Read Shots ID 1504 in library/index/shots.json and inspect library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/video.mp4. Review guides/shots/1504/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Foodllama Goal Slider Interaction” for my current project. Look up OpenUI reference 1303138059 in library/index/shots.json and inspect library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/video.mp4. Review guides/references/1303138059/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ In this onboarding step for Foodllama, users adjust their weekly weight goal usi
 
 </details>
 
-## Entry 1503
+<a id="entry-1503"></a>
+## Entry 1103703644
 
 **Waymo Pulse Animation**　 ·　 [Play video](../library/by-app/Waymo/shots/1503-waymo-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/1503/DESIGN.md) · [App design](../guides/apps/waymo-ab3d54dd/DESIGN.md)
+[Design guide](../guides/references/1103703644/DESIGN.md) · [App design](../guides/apps/waymo-ab3d54dd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waymo Pulse Animation” for my current project. Read Shots ID 1503 in library/index/shots.json and inspect library/by-app/Waymo/shots/1503-waymo-pulse-animation/video.mp4. Review guides/shots/1503/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waymo Pulse Animation” for my current project. Look up OpenUI reference 1103703644 in library/index/shots.json and inspect library/by-app/Waymo/shots/1503-waymo-pulse-animation/video.mp4. Review guides/references/1103703644/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This idle animation features a 3D Waymo vehicle positioned on a dark, hexagonal 
 
 </details>
 
-## Entry 1502
+<a id="entry-1502"></a>
+## Entry 1326743440
 
 **CRED Travel 3D Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/1502/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1326743440/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Travel 3D Carousel Swipe Interaction” for my current project. Read Shots ID 1502 in library/index/shots.json and inspect library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/video.mp4. Review guides/shots/1502/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Travel 3D Carousel Swipe Interaction” for my current project. Look up OpenUI reference 1326743440 in library/index/shots.json and inspect library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/video.mp4. Review guides/references/1326743440/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ This interaction features an immersive 3D cube transition triggered by a horizon
 
 </details>
 
-## Entry 1501
+<a id="entry-1501"></a>
+## Entry 1641712966
 
 **Namma Yatri NammaTransit Feature Intro Animation**　 ·　 [Play video](../library/by-app/Namma%20Yatri/shots/1501-namma-yatri-nammatransit-feature-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 18.4 s
 
-[Design guide](../guides/shots/1501/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
+[Design guide](../guides/references/1641712966/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri NammaTransit Feature Intro Animation” for my current project. Read Shots ID 1501 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1501-namma-yatri-nammatransit-feature-intro-animation/video.mp4. Review guides/shots/1501/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri NammaTransit Feature Intro Animation” for my current project. Look up OpenUI reference 1641712966 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1501-namma-yatri-nammatransit-feature-intro-animation/video.mp4. Review guides/references/1641712966/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ The animation begins with a driver mascot on a map background. A speech bubble a
 
 </details>
 
-## Entry 1500
+<a id="entry-1500"></a>
+## Entry 1492781262
 
 **AllTrails Achievements Badges Swipe Interaction**　 ·　 [Play video](../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1500/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
+[Design guide](../guides/references/1492781262/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AllTrails Achievements Badges Swipe Interaction” for my current project. Read Shots ID 1500 in library/index/shots.json and inspect library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4. Review guides/shots/1500/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AllTrails Achievements Badges Swipe Interaction” for my current project. Look up OpenUI reference 1492781262 in library/index/shots.json and inspect library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4. Review guides/references/1492781262/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ This interaction features a horizontal carousel of achievement badges. As the us
 
 </details>
 
-## Entry 1499
+<a id="entry-1499"></a>
+## Entry 1813483474
 
 **Namma Yatri Ticket Feature Empty State Train Hover Animation**　 ·　 [Play video](../library/by-app/Namma%20Yatri/shots/1499-namma-yatri-ticket-feature-empty-state-train-hover-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/1499/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
+[Design guide](../guides/references/1813483474/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Ticket Feature Empty State Train Hover Animation” for my current project. Read Shots ID 1499 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1499-namma-yatri-ticket-feature-empty-state-train-hover-animation/video.mp4. Review guides/shots/1499/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Ticket Feature Empty State Train Hover Animation” for my current project. Look up OpenUI reference 1813483474 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1499-namma-yatri-ticket-feature-empty-state-train-hover-animation/video.mp4. Review guides/references/1813483474/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ The interaction starts with a loading state where a 3D metro train illustration 
 
 </details>
 
-## Entry 1496
+<a id="entry-1496"></a>
+## Entry 1548189896
 
 **Google Todo Check Interaction**　 ·　 [Play video](../library/by-app/Google/shots/1496-google-todo-check-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.1 s
 
-[Design guide](../guides/shots/1496/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/references/1548189896/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Todo Check Interaction” for my current project. Read Shots ID 1496 in library/index/shots.json and inspect library/by-app/Google/shots/1496-google-todo-check-interaction/video.mp4. Review guides/shots/1496/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Todo Check Interaction” for my current project. Look up OpenUI reference 1548189896 in library/index/shots.json and inspect library/by-app/Google/shots/1496-google-todo-check-interaction/video.mp4. Review guides/references/1548189896/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This interaction demonstrates a setup flow within the Google app. It features a 
 
 </details>
 
-## Entry 1494
+<a id="entry-1494"></a>
+## Entry 1946671638
 
 **Google Add Widget Animation**　 ·　 [Play video](../library/by-app/Google/shots/1494-google-add-widget-animation/video.mp4)　 ·　 2000 × 2000　 ·　 35.1 s
 
-[Design guide](../guides/shots/1494/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/references/1946671638/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Add Widget Animation” for my current project. Read Shots ID 1494 in library/index/shots.json and inspect library/by-app/Google/shots/1494-google-add-widget-animation/video.mp4. Review guides/shots/1494/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Add Widget Animation” for my current project. Look up OpenUI reference 1946671638 in library/index/shots.json and inspect library/by-app/Google/shots/1494-google-add-widget-animation/video.mp4. Review guides/references/1946671638/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ This onboarding animation guides users through two methods of adding a Google wi
 
 </details>
 
-## Entry 1493
+<a id="entry-1493"></a>
+## Entry 1761313715
 
 **Wise Numbers Scale Up Down Interaction**　 ·　 [Play video](../library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.7 s
 
-[Design guide](../guides/shots/1493/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/references/1761313715/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wise Numbers Scale Up Down Interaction” for my current project. Read Shots ID 1493 in library/index/shots.json and inspect library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/video.mp4. Review guides/shots/1493/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wise Numbers Scale Up Down Interaction” for my current project. Look up OpenUI reference 1761313715 in library/index/shots.json and inspect library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/video.mp4. Review guides/references/1761313715/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

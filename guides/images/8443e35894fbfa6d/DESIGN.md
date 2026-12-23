@@ -1,4 +1,4 @@
-# Motion 043 · Cob by Saint-Urbain · Poster
+# Motion 4523751555 · Cob by Saint-Urbain · Poster
 
 <img src="../../../library/by-app/Cob/motion/043-cob-by-saint-urbain/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 043 · Cob by Saint-Urbain](../../motion/043/DESIGN.md)
+- Poster · [Motion 4523751555 · Cob by Saint-Urbain](../../references/4523751555/DESIGN.md)
 
 Saint-Urbain&#x27;s identity for Cob centers on rounded, bulbous display typography and modular floral kernel geometry that evokes popped sorghum. The motion system pairs quick rhythmic cuts with springy scale pops, rotating 3D snack bags, and floating popcorn clusters set against bold, contrasting blocks of yellow, plum, lilac, and lime green.
 

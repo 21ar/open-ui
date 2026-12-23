@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1830)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1935681941)
 
-# Shots 1830 · Instagram Story Multiple Captions Spin Animation
+# Shots 1935681941 · Instagram Story Multiple Captions Spin Animation
 
 [<img src="../../../library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/video.mp4)
 

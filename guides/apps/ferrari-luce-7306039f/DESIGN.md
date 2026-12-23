@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Ferrari Luce Multigraph Tabs Fade Interaction](../../appsites/067/DESIGN.md)
+### [Ferrari Luce Multigraph Tabs Fade Interaction](../../references/3325970406/DESIGN.md)
 
 [<img src="../../../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#0C0C0C` `#1A1A19`
 
 ## All examples
 
-- [App Sites 067 · Ferrari Luce Multigraph Tabs Fade Interaction](../../appsites/067/DESIGN.md) · [Video](../../../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/video.mp4)
+- [App Sites 3325970406 · Ferrari Luce Multigraph Tabs Fade Interaction](../../references/3325970406/DESIGN.md) · [Video](../../../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/video.mp4)

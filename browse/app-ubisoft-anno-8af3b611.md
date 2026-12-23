@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/video.mp4"><img src="../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-ubisoft-anno-8af3b611.md"><strong>Ubisoft Anno</strong></a><br><a href="../browse/motion-5.md#entry-185">Ubisoft Anno by Wolff Olins</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/video.mp4"><img src="../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-ubisoft-anno-8af3b611.md"><strong>Ubisoft Anno</strong></a><br><a href="../browse/motion-5.md#entry-4002422875">Ubisoft Anno by Wolff Olins</a></td></tr>
 </table>
 

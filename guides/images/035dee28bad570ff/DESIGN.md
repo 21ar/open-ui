@@ -1,4 +1,4 @@
-# Motion 017 · GrowHappy by Wedge · Poster
+# Motion 4793997841 · GrowHappy by Wedge · Poster
 
 <img src="../../../library/by-app/GrowHappy/motion/017-growhappy-by-wedge/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 017 · GrowHappy by Wedge](../../motion/017/DESIGN.md)
+- Poster · [Motion 4793997841 · GrowHappy by Wedge](../../references/4793997841/DESIGN.md)
 
 GrowHappy frames early allergen introduction through a warm, child-friendly palette of nutty beige, egg yolk yellow, strawberry pink, and kale green. Expressive typography weaves playfully around photorealistic cutouts of peanuts, cashews, and soft-boiled eggs, complemented by simple line-drawn mascot characters and concentric rainbow color swatches. The motion reel alternates rapidly through packaging pouches, typographic statements, and statistic counters using snappy rhythmic jump cuts and micro-interactions.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Klima](../../apps/klima-4f8f1761/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0403)
+[Open UI](../../../README.md) · [Klima](../../apps/klima-4f8f1761/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1369116636)
 
-# Shots 0403 · Klima Intro Swipes
+# Shots 1369116636 · Klima Intro Swipes
 
 [<img src="../../../library/by-app/Klima/shots/0403-klima-intro-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4)
 

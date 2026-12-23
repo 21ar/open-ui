@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0927)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1628062630)
 
-# Shots 0927 · Apple Widget Sheet Swipes
+# Shots 1628062630 · Apple Widget Sheet Swipes
 
 [<img src="../../../library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/video.mp4)
 

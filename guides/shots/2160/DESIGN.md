@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2160)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1174798272)
 
-# Shots 2160 · Opal Setup Complete Welcome Gem Animation
+# Shots 1174798272 · Opal Setup Complete Welcome Gem Animation
 
 [<img src="../../../library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/video.mp4)
 

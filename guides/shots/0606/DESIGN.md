@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0606)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1868520227)
 
-# Shots 0606 · Spotify Speed Slider Interaction
+# Shots 1868520227 · Spotify Speed Slider Interaction
 
 [<img src="../../../library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/video.mp4)
 

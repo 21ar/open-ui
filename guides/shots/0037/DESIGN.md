@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0037)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1448344645)
 
-# Shots 0037 · Perplexity Getting Started Options
+# Shots 1448344645 · Perplexity Getting Started Options
 
 [<img src="../../../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/video.mp4)
 

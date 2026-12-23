@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Composio by HEX](../../motion/026/DESIGN.md)
+### [Composio by HEX](../../references/4466292462/DESIGN.md)
 
 [<img src="../../../library/by-app/Composio/motion/026-composio-by-hex/image-2.png" width="184" alt="Reference">](../../../library/by-app/Composio/motion/026-composio-by-hex/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#555D69`
 
 ## All examples
 
-- [Motion 026 · Composio by HEX](../../motion/026/DESIGN.md) · [Video](../../../library/by-app/Composio/motion/026-composio-by-hex/video.mp4)
+- [Motion 4466292462 · Composio by HEX](../../references/4466292462/DESIGN.md) · [Video](../../../library/by-app/Composio/motion/026-composio-by-hex/video.mp4)

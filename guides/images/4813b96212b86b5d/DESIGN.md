@@ -1,4 +1,4 @@
-# Shots 0963 · Remy AI Energy Graph Animation · Poster
+# Shots 1608547876 · Remy AI Energy Graph Animation · Poster
 
 <img src="../../../library/by-app/Remy%20AI/shots/0963-remy-ai-energy-graph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0963 · Remy AI Energy Graph Animation](../../shots/0963/DESIGN.md)
+- Poster · [Shots 1608547876 · Remy AI Energy Graph Animation](../../references/1608547876/DESIGN.md)
 
 The interaction begins with an ambient intro where stars connect via curved paths, morphing into a fluid wave graph. Users can scrub through time-of-day tabs (night, morning, midday, evening) to see their energy levels change, accompanied by shifting gradient glows and contextual text. A percentage counter then ticks up to 67% inside a pill badge, followed by a bottom sheet sliding up from the bottom to present the final onboarding step and action buttons.
 

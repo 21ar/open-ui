@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Black](../../apps/black-b406fb57/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0103)
+[Open UI](../../../README.md) · [Black](../../apps/black-b406fb57/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1667525811)
 
-# Shots 0103 · Black Splash
+# Shots 1667525811 · Black Splash
 
 [<img src="../../../library/by-app/Black/shots/0103-black-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Black/shots/0103-black-splash/video.mp4)
 

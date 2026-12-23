@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [Tula Louise](../../apps/tula-louise-c9ad311f/DESIGN.md)
-- Supporting image · [Motion 168 · Tula Louise by Twice Shy](../../motion/168/DESIGN.md)
+- Supporting image · [Motion 4699706212 · Tula Louise by Twice Shy](../../references/4699706212/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

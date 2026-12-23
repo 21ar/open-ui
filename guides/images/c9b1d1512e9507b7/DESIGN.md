@@ -1,4 +1,4 @@
-# Shots 1246 · Edits Zoom Curve Tab Interaction · Poster
+# Shots 1160340539 · Edits Zoom Curve Tab Interaction · Poster
 
 <img src="../../../library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1246 · Edits Zoom Curve Tab Interaction](../../shots/1246/DESIGN.md)
+- Poster · [Shots 1160340539 · Edits Zoom Curve Tab Interaction](../../references/1160340539/DESIGN.md)
 
 In this camera interface, the zoom selection is designed as a curved arc above the shutter button. Tapping different zoom levels (.5x, 1x, 2x, 5x) triggers a white pill-shaped indicator to slide along the curved path to the selected option. The transition uses a smooth spring animation, making the selection indicator feel fluid and responsive as it conforms to the curved layout.
 

@@ -1,4 +1,4 @@
-# App Sites 031 · Framer Awards 3D Cash Spin Animation · Poster
+# App Sites 3868620622 · Framer Awards 3D Cash Spin Animation · Poster
 
 <img src="../../../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 031 · Framer Awards 3D Cash Spin Animation](../../appsites/031/DESIGN.md)
+- Poster · [App Sites 3868620622 · Framer Awards 3D Cash Spin Animation](../../references/3868620622/DESIGN.md)
 
 A promotional hero card featuring a 3D animated ring of US dollar bills rotating seamlessly in 3D space behind large &#x27;$10K&#x27; typography. The continuous looping motion adds high-energy visual flair to the Framer Awards announcement, drawing immediate attention to the prize amount.
 

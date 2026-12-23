@@ -8,6 +8,8 @@
 
 ABY is a smart journal and mood tracker designed for deep thinkers who want to turn daily reflections into insights. The interface includes interactive scratch to reveal effects and springy pop out menus that fan out media options.
 
+**OpenUI reference:** 2618813275
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 9.38 s
@@ -16,17 +18,17 @@ Blur (2) · Button (2) · Grow (2) · Illustration (2) · Reveal (2) · Slide (2
 
 ## Input and response
 
-- [Shots 0964](../../shots/0964/DESIGN.md) · The onboarding flow begins with a heavily blurred screen prompting the user to &#x27;Scrub around to begin&#x27;.
+- [Shots 1427616630](../../references/1427616630/DESIGN.md) · The onboarding flow begins with a heavily blurred screen prompting the user to &#x27;Scrub around to begin&#x27;.
 
 ## Patterns to study
 
-### [ABY Scratch Interaction Splash](../../shots/0964/DESIGN.md)
+### [ABY Scratch Interaction Splash](../../references/1427616630/DESIGN.md)
 
 [<img src="../../../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4)
 
 The onboarding flow begins with a heavily blurred screen prompting the user to &#x27;Scrub around to begin&#x27;. As the user drags their finger, a scratch-off mask reveals the colorful UI elements underneath. Once completed, the blur lifts entirely, and a series of cards, images, and tags cascade into place with bouncy spring physics. Finally, these elements scale down and fade out to focus on the central logo and &#x27;Get started&#x27; button.
 
-### [ABY New Thought Add Items Pop Interaction](../../shots/0969/DESIGN.md)
+### [ABY New Thought Add Items Pop Interaction](../../references/1657395766/DESIGN.md)
 
 [<img src="../../../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#EBEBEC` `#B5B3B3`
 
 ## All examples
 
-- [Shots 0969 · ABY New Thought Add Items Pop Interaction](../../shots/0969/DESIGN.md) · [Video](../../../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4)
-- [Shots 0964 · ABY Scratch Interaction Splash](../../shots/0964/DESIGN.md) · [Video](../../../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4)
+- [Shots 1657395766 · ABY New Thought Add Items Pop Interaction](../../references/1657395766/DESIGN.md) · [Video](../../../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4)
+- [Shots 1427616630 · ABY Scratch Interaction Splash](../../references/1427616630/DESIGN.md) · [Video](../../../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4)

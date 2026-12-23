@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fitness Wrapped](../../apps/fitness-wrapped-af42c040/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0909)
+[Open UI](../../../README.md) · [Fitness Wrapped](../../apps/fitness-wrapped-af42c040/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1411828184)
 
-# Shots 0909 · Fitness Wrapped Steps Count Up Animation
+# Shots 1411828184 · Fitness Wrapped Steps Count Up Animation
 
 [<img src="../../../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4)
 

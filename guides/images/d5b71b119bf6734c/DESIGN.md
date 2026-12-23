@@ -1,4 +1,4 @@
-# Shots 1307 · Honk Button Tap Stickers Burst Interaction · Poster
+# Shots 1615665869 · Honk Button Tap Stickers Burst Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1307-honk-button-tap-stickers-burst-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1307 · Honk Button Tap Stickers Burst Interaction](../../shots/1307/DESIGN.md)
+- Poster · [Shots 1615665869 · Honk Button Tap Stickers Burst Interaction](../../references/1615665869/DESIGN.md)
 
 When the user taps the &#x27;HONK&#x27; button located above the keyboard, it triggers an energetic burst of emoji stickers. These stickers erupt from the button itself, scattering outward with springy physics, scaling up, and floating upwards before fading away. Simultaneously, a matching miniature burst of stickers erupts from the recipient&#x27;s avatar at the top of the screen, providing a delightful, synchronized visual feedback loop that reinforces the real-time nature of the app.
 

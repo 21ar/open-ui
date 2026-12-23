@@ -1,4 +1,4 @@
-# Shots 0627 · Shuffles Animator Make Changes Tooltip Animation · Poster
+# Shots 1986137049 · Shuffles Animator Make Changes Tooltip Animation · Poster
 
 <img src="../../../library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0627 · Shuffles Animator Make Changes Tooltip Animation](../../shots/0627/DESIGN.md)
+- Poster · [Shots 1986137049 · Shuffles Animator Make Changes Tooltip Animation](../../references/1986137049/DESIGN.md)
 
 In this onboarding or tutorial sequence, tapping a frame in the animation timeline triggers a springy tooltip menu with &#x27;Duplicate&#x27; and &#x27;Delete&#x27; options. The tooltip scales up quickly from its anchor point. Tapping a different frame dismisses the active tooltip and springs open a new one. When &#x27;Delete&#x27; is tapped, the selected frame vanishes with a tiny, colorful confetti burst, and the adjacent frames slide smoothly to fill the empty space.
 

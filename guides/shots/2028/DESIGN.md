@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2028)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1211636507)
 
-# Shots 2028 · Duolingo Foam Finger Mascot Combo Animation
+# Shots 1211636507 · Duolingo Foam Finger Mascot Combo Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2028-duolingo-foam-finger-mascot-combo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2028-duolingo-foam-finger-mascot-combo-animation/video.mp4)
 

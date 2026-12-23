@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Compass](../../apps/compass-9d5c8e51/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0437)
+[Open UI](../../../README.md) · [Compass](../../apps/compass-9d5c8e51/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1787026837)
 
-# Shots 0437 · Apple Compass Watch Gyroscope
+# Shots 1787026837 · Apple Compass Watch Gyroscope
 
 [<img src="../../../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4)
 

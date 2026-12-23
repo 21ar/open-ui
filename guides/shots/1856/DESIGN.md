@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1856)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1294438621)
 
-# Shots 1856 · Airbnb Review Button Morph to Razorpay on Scroll Interaction
+# Shots 1294438621 · Airbnb Review Button Morph to Razorpay on Scroll Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1856-airbnb-review-button-morph-to-razorpay-on-scroll-interaction/video.mp4)
 

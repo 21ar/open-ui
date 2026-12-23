@@ -1,4 +1,4 @@
-# Shots 1639 · Bop Custom Music Instruments Drag and Drop Interaction · Poster
+# Shots 1526404840 · Bop Custom Music Instruments Drag and Drop Interaction · Poster
 
 <img src="../../../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1639 · Bop Custom Music Instruments Drag and Drop Interaction](../../shots/1639/DESIGN.md)
+- Poster · [Shots 1526404840 · Bop Custom Music Instruments Drag and Drop Interaction](../../references/1526404840/DESIGN.md)
 
 Users tap instrument slots to open a grid of options, then drag and drop their choice onto a central spinning vinyl record. Selected instruments float playfully around the turntable with springy physics, subtle wiggles, and idle levitation.
 

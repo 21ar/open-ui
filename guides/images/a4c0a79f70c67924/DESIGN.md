@@ -1,4 +1,4 @@
-# App Sites 018 · Dub Slide to Compare Interaction · Poster
+# App Sites 3693817377 · Dub Slide to Compare Interaction · Poster
 
 <img src="../../../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 018 · Dub Slide to Compare Interaction](../../appsites/018/DESIGN.md)
+- Poster · [App Sites 3693817377 · Dub Slide to Compare Interaction](../../references/3693817377/DESIGN.md)
 
 A product comparison card on the Dub marketing site that allows users to interactively compare Dub and Bitly UI features. Users can drag the floating slider handle across the screen to reveal a side-by-side or masked comparison, as well as toggle between &#x27;Links&#x27;, &#x27;Analytics&#x27;, and &#x27;API&#x27; tabs with smooth spring motion.
 

@@ -1,4 +1,4 @@
-# Shots 1457 · Duolingo League Promotion Zone Move Up Animation · Poster
+# Shots 1507074058 · Duolingo League Promotion Zone Move Up Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1457 · Duolingo League Promotion Zone Move Up Animation](../../shots/1457/DESIGN.md)
+- Poster · [Shots 1507074058 · Duolingo League Promotion Zone Move Up Animation](../../references/1507074058/DESIGN.md)
 
 In the Duolingo leaderboard view, a user&#x27;s rank row moves upward from rank 6 to rank 5, passing across the Promotion Zone boundary line. As the row glides up, the surrounding list items automatically displace downward to make room. Upon crossing into the top section, the row adopts a green highlighted state to signify reaching the promotion tier.
 

@@ -1,4 +1,4 @@
-# Shots 1247 · Edits Resolution Menu Tab Interaction · Poster
+# Shots 1125356806 · Edits Resolution Menu Tab Interaction · Poster
 
 <img src="../../../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1247 · Edits Resolution Menu Tab Interaction](../../shots/1247/DESIGN.md)
+- Poster · [Shots 1125356806 · Edits Resolution Menu Tab Interaction](../../references/1125356806/DESIGN.md)
 
 In this camera interface, tapping options within the resolution, frame rate, and color menu triggers a springy sliding selection pill that smoothly transitions between states. As selections change, a status badge in the bottom right corner updates in real-time. Tapping outside the menu collapses the entire overlay container, shrinking and morphing it directly down into the status badge, establishing a clear spatial relationship between the controller and the indicator.
 

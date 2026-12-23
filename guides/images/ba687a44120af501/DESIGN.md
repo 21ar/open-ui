@@ -1,4 +1,4 @@
-# Shots 1894 · Sarvam Indus Splash Zoom Animation · Poster
+# Shots 1763649636 · Sarvam Indus Splash Zoom Animation · Poster
 
 <img src="../../../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1894 · Sarvam Indus Splash Zoom Animation](../../shots/1894/DESIGN.md)
+- Poster · [Shots 1763649636 · Sarvam Indus Splash Zoom Animation](../../references/1763649636/DESIGN.md)
 
 Upon launching the app, the central layered orange logo on a white background scales up dramatically. The zoom is so intense that the outer layers of the geometric logo expand beyond the viewport, seamlessly transitioning the screen into a full-bleed orange patterned background. This creates a bold and immersive entry into the application.
 

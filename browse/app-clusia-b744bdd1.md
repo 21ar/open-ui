@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Clusia/motion/141-clusia-by-together/video.mp4"><img src="../library/by-app/Clusia/motion/141-clusia-by-together/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-clusia-b744bdd1.md"><strong>Clusia</strong></a><br><a href="../browse/motion-7.md#entry-141">Clusia by Together</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Clusia/motion/141-clusia-by-together/video.mp4"><img src="../library/by-app/Clusia/motion/141-clusia-by-together/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-clusia-b744bdd1.md"><strong>Clusia</strong></a><br><a href="../browse/motion-7.md#entry-4354121260">Clusia by Together</a></td></tr>
 </table>
 

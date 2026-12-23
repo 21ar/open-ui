@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mia](../../apps/mia-3aa06745/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-088)
+[Open UI](../../../README.md) · [Mia](../../apps/mia-3aa06745/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3815375427)
 
-# App Sites 088 · Mia Headshot Stop Motion Pick Brain Explode Interaction
+# App Sites 3815375427 · Mia Headshot Stop Motion Pick Brain Explode Interaction
 
 [<img src="../../../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4)
 

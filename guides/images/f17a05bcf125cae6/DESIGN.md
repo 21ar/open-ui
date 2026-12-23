@@ -1,4 +1,4 @@
-# Shots 1325 · Chess Daily Solver Level Jump Fireworks Animation · Poster
+# Shots 1019343200 · Chess Daily Solver Level Jump Fireworks Animation · Poster
 
 <img src="../../../library/by-app/Chess/shots/1325-chess-daily-solver-level-jump-fireworks-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1325 · Chess Daily Solver Level Jump Fireworks Animation](../../shots/1325/DESIGN.md)
+- Poster · [Shots 1019343200 · Chess Daily Solver Level Jump Fireworks Animation](../../references/1019343200/DESIGN.md)
 
 Upon solving a chess puzzle, a multi-stage reward sequence triggers. First, score points fly up and a progress bar fills, accompanied by a ticking counter. Next, an overlay shows puzzle pieces connecting to represent a daily streak, which then morphs into a point badge and flies down into the score bar. The app then transitions to a skeuomorphic path map where a green pawn advances to the next level. Finally, a &#x27;Level Completed!&#x27; modal appears, featuring a central puzzle piece that bursts with glowing, floating particle fireworks.
 

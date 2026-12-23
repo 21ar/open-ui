@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Caixa/motion/094-caixa-by-tatil/video.mp4"><img src="../library/by-app/Caixa/motion/094-caixa-by-tatil/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-caixa-36757c92.md"><strong>Caixa</strong></a><br><a href="../browse/motion.md#entry-094">Caixa by Tátil</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Caixa/motion/094-caixa-by-tatil/video.mp4"><img src="../library/by-app/Caixa/motion/094-caixa-by-tatil/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-caixa-36757c92.md"><strong>Caixa</strong></a><br><a href="../browse/motion.md#entry-4090835260">Caixa by Tátil</a></td></tr>
 </table>
 

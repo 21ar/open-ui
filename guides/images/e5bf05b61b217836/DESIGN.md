@@ -1,4 +1,4 @@
-# Shots 1900 · Adidas Intro Story Video Interaction · Poster
+# Shots 1292658349 · Adidas Intro Story Video Interaction · Poster
 
 <img src="../../../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1900 · Adidas Intro Story Video Interaction](../../shots/1900/DESIGN.md)
+- Poster · [Shots 1292658349 · Adidas Intro Story Video Interaction](../../references/1292658349/DESIGN.md)
 
 An onboarding intro sequence styled like social media stories. A segmented progress bar at the top fills sequentially, triggering transitions between different brand value propositions. Each transition crossfades a looping background video while the central icon, title, and subtitle fade and scale subtly. The bottom action buttons remain static, anchoring the experience.
 

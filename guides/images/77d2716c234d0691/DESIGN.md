@@ -1,4 +1,4 @@
-# Shots 1712 · Wabi Animated App Icons in Featured Cards · Poster
+# Shots 1851637143 · Wabi Animated App Icons in Featured Cards · Poster
 
 <img src="../../../library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1712 · Wabi Animated App Icons in Featured Cards](../../shots/1712/DESIGN.md)
+- Poster · [Shots 1851637143 · Wabi Animated App Icons in Featured Cards](../../references/1851637143/DESIGN.md)
 
 A horizontal carousel of featured cards showcases 3D glass-morphic icons. As the user swipes to scroll through the cards, the 3D illustrations inside the glass spheres dynamically rotate and tilt, creating a rich parallax effect tied directly to the scroll gesture. The cards snap smoothly into place upon release.
 

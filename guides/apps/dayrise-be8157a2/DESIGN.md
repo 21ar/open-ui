@@ -8,6 +8,8 @@
 
 Dayrise is a habit tracker that visualizes daily routine progress through a simulated sunrise. Each logged habit advances the sky from night to full daylight.
 
+**OpenUI reference:** 2213685243
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 25.12 s
@@ -16,11 +18,11 @@ Bottom Sheet (1) · Button (1) · Card (1) · Checkmark (1) · Fade (1) · Graph
 
 ## Input and response
 
-- [Shots 2201](../../shots/2201/DESIGN.md) · As the user advances via the &#x27;Next&#x27; button, slides showcase animated micro-interactions: week date selection with inline stepper counters, staggered bar chart growth, and tap-triggered completion checkmarks.
+- [Shots 1128074908](../../references/1128074908/DESIGN.md) · As the user advances via the &#x27;Next&#x27; button, slides showcase animated micro-interactions: week date selection with inline stepper counters, staggered bar chart growth, and tap-triggered completion checkmarks.
 
 ## Patterns to study
 
-### [Dayrise Onboarding Animation](../../shots/2201/DESIGN.md)
+### [Dayrise Onboarding Animation](../../references/1128074908/DESIGN.md)
 
 [<img src="../../../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#181818` `#171818` `#201F21`
 
 ## All examples
 
-- [Shots 2201 · Dayrise Onboarding Animation](../../shots/2201/DESIGN.md) · [Video](../../../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4)
+- [Shots 1128074908 · Dayrise Onboarding Animation](../../references/1128074908/DESIGN.md) · [Video](../../../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4)

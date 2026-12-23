@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [TwelveLabs](../../apps/twelvelabs-9d67c0b0/DESIGN.md)
-- Supporting image · [Motion 051 · TwelveLabs by Pentagram](../../motion/051/DESIGN.md)
+- Supporting image · [Motion 4856368463 · TwelveLabs by Pentagram](../../references/4856368463/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

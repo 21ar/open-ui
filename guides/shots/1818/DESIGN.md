@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1818)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1276549882)
 
-# Shots 1818 · The Outsiders Sleep Expand Value Prop Interaction
+# Shots 1276549882 · The Outsiders Sleep Expand Value Prop Interaction
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Kann](../../apps/kann-c7f24db7/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-0998)
+[Open UI](../../../README.md) · [Kann](../../apps/kann-c7f24db7/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1203630138)
 
-# Shots 0998 · Kann Curvy Bottom Tab Interaction
+# Shots 1203630138 · Kann Curvy Bottom Tab Interaction
 
 [<img src="../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4)
 

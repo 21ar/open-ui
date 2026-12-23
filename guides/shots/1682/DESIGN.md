@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Walk](../../apps/walk-e0c705d1/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1682)
+[Open UI](../../../README.md) · [Walk](../../apps/walk-e0c705d1/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1501387041)
 
-# Shots 1682 · Walk Intro Shoes Bounce Gyro Interaction
+# Shots 1501387041 · Walk Intro Shoes Bounce Gyro Interaction
 
 [<img src="../../../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4)
 

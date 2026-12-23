@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Asana](../../apps/asana-409f3527/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0309)
+[Open UI](../../../README.md) · [Asana](../../apps/asana-409f3527/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1799135501)
 
-# Shots 0309 · Asana Task Done Unicorn
+# Shots 1799135501 · Asana Task Done Unicorn
 
 [<img src="../../../library/by-app/Asana/shots/0309-asana-task-done-unicorn/image-0.png" width="260" alt="Reference">](../../../library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4)
 

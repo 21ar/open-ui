@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-0212)
+[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1036995372)
 
-# Shots 0212 · Mindllama Sparkle Text Effect
+# Shots 1036995372 · Mindllama Sparkle Text Effect
 
 [<img src="../../../library/by-app/Mindllama/shots/0212-mindllama-sparkle-text-effect/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mindllama/shots/0212-mindllama-sparkle-text-effect/video.mp4)
 

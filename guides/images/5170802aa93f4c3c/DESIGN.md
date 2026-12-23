@@ -1,4 +1,4 @@
-# Shots 1173 · Moonlitt Time Scroll Interaction · Poster
+# Shots 1960639940 · Moonlitt Time Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Moonlitt/shots/1173-moonlitt-time-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1173 · Moonlitt Time Scroll Interaction](../../shots/1173/DESIGN.md)
+- Poster · [Shots 1960639940 · Moonlitt Time Scroll Interaction](../../references/1960639940/DESIGN.md)
 
 In the Moonlitt app, dragging to scrub through time triggers a highly responsive, real-time animation of the lunar cycle. As the user scrubs, a floating time badge updates its values while the 3D moon orbits around a central geometric earth model. Simultaneously, the background dynamically transitions through a rich color gradient, shifting from a bright daytime blue to a deep, star-speckled night-sky indigo. The smooth, direct mapping of the gesture to the orbital position and background theme provides a tactile and delightful way to visualize astronomical data.
 

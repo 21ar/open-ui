@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1380)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1379863166)
 
-# Shots 1380 · Family Backup Card Scale on Page Transition
+# Shots 1379863166 · Family Backup Card Scale on Page Transition
 
 [<img src="../../../library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1863 · H&amp;M Header Swipe Interaction · Poster
+# Shots 1183965233 · H&amp;M Header Swipe Interaction · Poster
 
 <img src="../../../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1863 · H&amp;M Header Swipe Interaction](../../shots/1863/DESIGN.md)
+- Poster · [Shots 1183965233 · H&amp;M Header Swipe Interaction](../../references/1183965233/DESIGN.md)
 
 The interaction uses a vertical swipe gesture to page through a series of full-bleed media cards featuring images and videos. As the user scrolls, the interface snaps to each card. A key detail is the top-left category label (e.g., BABY, HOME, BEAUTY), which transitions with a subtle fade and slide effect to update the context as the content changes. The bottom navigation bar remains fixed, while the main content area acts as an editorial showcase.
 

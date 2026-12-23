@@ -4,7 +4,7 @@
 
 # Urban Company
 
-[Read DESIGN.md](../guides/apps/urban-company-d48bc040/DESIGN.md)
+**Reference 2663990700** · [Read DESIGN.md](../guides/references/2663990700/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/video.mp4"><img src="../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-urban-company-d48bc040.md"><strong>Urban Company</strong></a><br><a href="../browse/shots-82.md#entry-1929">Urban Company Campaign Banner Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/video.mp4"><img src="../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-urban-company-d48bc040.md"><strong>Urban Company</strong></a><br><a href="../browse/shots-82.md#entry-1132914629">Urban Company Campaign Banner Text Animation</a></td></tr>
 </table>
 

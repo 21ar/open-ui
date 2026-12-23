@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Northern%20Pasta%20Co/motion/190-northern-pasta-co-by-roleplay/video.mp4"><img src="../library/by-app/Northern%20Pasta%20Co/motion/190-northern-pasta-co-by-roleplay/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-northern-pasta-co-c4a12e22.md"><strong>Northern Pasta Co.</strong></a><br><a href="../browse/motion-4.md#entry-190">Northern Pasta Co. by Roleplay</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Northern%20Pasta%20Co/motion/190-northern-pasta-co-by-roleplay/video.mp4"><img src="../library/by-app/Northern%20Pasta%20Co/motion/190-northern-pasta-co-by-roleplay/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-northern-pasta-co-c4a12e22.md"><strong>Northern Pasta Co.</strong></a><br><a href="../browse/motion-4.md#entry-4903759280">Northern Pasta Co. by Roleplay</a></td></tr>
 </table>
 

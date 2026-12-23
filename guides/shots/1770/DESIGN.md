@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1770)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1304053667)
 
-# Shots 1770 · Duolingo Combo Thunder Mascot Fall Animation
+# Shots 1304053667 · Duolingo Combo Thunder Mascot Fall Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/video.mp4)
 

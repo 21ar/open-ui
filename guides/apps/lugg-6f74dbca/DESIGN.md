@@ -8,6 +8,8 @@
 
 Lugg connects users with professional movers for on-demand delivery and residential relocations. The onboarding screen features floating delivery icons that slide up and fade out in a continuous loop.
 
+**OpenUI reference:** 2747162671
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.10 s
@@ -16,7 +18,7 @@ Fade (1) · Get Started (1) · Grow (1) · Icon (1) · Idle Animation (1) · Ill
 
 ## Patterns to study
 
-### [Lugg Get Started Icons Slide Up Transition](../../shots/1270/DESIGN.md)
+### [Lugg Get Started Icons Slide Up Transition](../../references/1200822474/DESIGN.md)
 
 [<img src="../../../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/image-0.png" width="184" alt="Reference">](../../../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#C7C2D5` `#FEF071`
 
 ## All examples
 
-- [Shots 1270 · Lugg Get Started Icons Slide Up Transition](../../shots/1270/DESIGN.md) · [Video](../../../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4)
+- [Shots 1200822474 · Lugg Get Started Icons Slide Up Transition](../../references/1200822474/DESIGN.md) · [Video](../../../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4)

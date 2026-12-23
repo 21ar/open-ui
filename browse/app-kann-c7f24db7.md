@@ -4,7 +4,7 @@
 
 # Kann
 
-[Read DESIGN.md](../guides/apps/kann-c7f24db7/DESIGN.md)
+**Reference 2197063693** · [Read DESIGN.md](../guides/references/2197063693/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4"><img src="../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kann-c7f24db7.md"><strong>Kann</strong></a><br><a href="../browse/shots-13.md#entry-0998">Kann Curvy Bottom Tab Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4"><img src="../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kann-c7f24db7.md"><strong>Kann</strong></a><br><a href="../browse/shots-17.md#entry-0987">Kann Track Progress Sparkle Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4"><img src="../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kann-c7f24db7.md"><strong>Kann</strong></a><br><a href="../browse/shots-13.md#entry-1203630138">Kann Curvy Bottom Tab Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4"><img src="../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kann-c7f24db7.md"><strong>Kann</strong></a><br><a href="../browse/shots-17.md#entry-1572990635">Kann Track Progress Sparkle Animation</a></td></tr>
 </table>
 

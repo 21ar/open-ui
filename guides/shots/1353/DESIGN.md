@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cobot](../../apps/cobot-10ec2a14/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1353)
+[Open UI](../../../README.md) · [Cobot](../../apps/cobot-10ec2a14/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1047086058)
 
-# Shots 1353 · Cobot Intro Unbox Peal Seal Interaction
+# Shots 1047086058 · Cobot Intro Unbox Peal Seal Interaction
 
 [<img src="../../../library/by-app/Cobot/shots/1353-cobot-intro-unbox-peal-seal-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cobot/shots/1353-cobot-intro-unbox-peal-seal-interaction/video.mp4)
 

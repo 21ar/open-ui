@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1036)
+[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1458585794)
 
-# Shots 1036 · BLKJCK Bet Chips Interaction
+# Shots 1458585794 · BLKJCK Bet Chips Interaction
 
 [<img src="../../../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/video.mp4)
 

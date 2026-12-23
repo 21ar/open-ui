@@ -1,4 +1,4 @@
-# Shots 1981 · X Themed Like Animation · Poster
+# Shots 1430661930 · X Themed Like Animation · Poster
 
 <img src="../../../library/by-app/X/shots/1981-x-themed-like-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1981 · X Themed Like Animation](../../shots/1981/DESIGN.md)
+- Poster · [Shots 1430661930 · X Themed Like Animation](../../references/1430661930/DESIGN.md)
 
 Tapping the like button triggers a custom SpaceX themed easter egg animation. The heart icon instantly turns pink and bounces with spring physics. As it turns active, a rocket icon emerges from the button, tilts slightly, and travels along a curved trajectory upward off the screen while emitting expanding circular smoke particles that dissipate smoothly.
 

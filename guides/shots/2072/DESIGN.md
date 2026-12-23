@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2072)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1906697064)
 
-# Shots 2072 · Apple Music Share Audio Devices Swipe Animation
+# Shots 1906697064 · Apple Music Share Audio Devices Swipe Animation
 
 [<img src="../../../library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/video.mp4)
 

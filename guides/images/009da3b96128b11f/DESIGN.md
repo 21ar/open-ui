@@ -1,4 +1,4 @@
-# Motion 163 · Aptos by Ashfall Studio · Poster
+# Motion 4612260317 · Aptos by Ashfall Studio · Poster
 
 <img src="../../../library/by-app/Aptos/motion/163-aptos-by-asfall-studio/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 163 · Aptos by Ashfall Studio](../../motion/163/DESIGN.md)
+- Poster · [Motion 4612260317 · Aptos by Ashfall Studio](../../references/4612260317/DESIGN.md)
 
 The visual system centers on a logo mark composed of horizontal slashes that animate with a precise sliding reveal, complemented by the clean &#x27;Season Sans&#x27; typeface. Motion is characterized by rhythmic cuts between environmental mockups, such as oversized building wraps and interior signage, and digital screens where geometric patterns expand, collapse, and shift with a technical, architectural feel.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0688)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1841990521)
 
-# Shots 0688 · Duolingo Practice Reminders Notification Nudge
+# Shots 1841990521 · Duolingo Practice Reminders Notification Nudge
 
 [<img src="../../../library/by-app/Duolingo/shots/0688-duolingo-practice-reminders-notification-nudge/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0688-duolingo-practice-reminders-notification-nudge/video.mp4)
 

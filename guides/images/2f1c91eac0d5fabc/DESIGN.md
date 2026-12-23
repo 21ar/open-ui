@@ -1,4 +1,4 @@
-# Shots 0673 · Duolingo Daily Quest Complete Trail Animation · Poster
+# Shots 1981064437 · Duolingo Daily Quest Complete Trail Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0673-duolingo-daily-quest-complete-trail-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0673 · Duolingo Daily Quest Complete Trail Animation](../../shots/0673/DESIGN.md)
+- Poster · [Shots 1981064437 · Duolingo Daily Quest Complete Trail Animation](../../references/1981064437/DESIGN.md)
 
 Upon completing a daily quest, the chest icon on the progress card pops open, releasing a sequence of blue gems. These gems fly along an arched trajectory toward the gem counter in the top-right corner of the screen. As each gem arrives, the counter scales up with a springy pulse, a &#x27;+5&#x27; indicator fades in and floats upward, and the numerical value increments in real-time, creating a highly satisfying reward loop.
 

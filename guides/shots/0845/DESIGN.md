@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0845)
+[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1915608423)
 
-# Shots 0845 · MD Vinyl Player Next Song Interaction
+# Shots 1915608423 · MD Vinyl Player Next Song Interaction
 
 [<img src="../../../library/by-app/MD%20Vinyl/shots/0845-md-vinyl-player-next-song-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Vinyl/shots/0845-md-vinyl-player-next-song-interaction/video.mp4)
 

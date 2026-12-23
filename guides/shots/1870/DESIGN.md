@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1870)
+[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1223918576)
 
-# Shots 1870 · Smallcase Wealth Office Setup Check Animation
+# Shots 1223918576 · Smallcase Wealth Office Setup Check Animation
 
 [<img src="../../../library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/video.mp4)
 

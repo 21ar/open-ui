@@ -1,4 +1,4 @@
-# Shots 1652 · Apple Podcasts Playback Speed Slider Interaction · Poster
+# Shots 1594240226 · Apple Podcasts Playback Speed Slider Interaction · Poster
 
 <img src="../../../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1652 · Apple Podcasts Playback Speed Slider Interaction](../../shots/1652/DESIGN.md)
+- Poster · [Shots 1594240226 · Apple Podcasts Playback Speed Slider Interaction](../../references/1594240226/DESIGN.md)
 
 In Apple Podcasts, dragging the speed selector morphs a row of discrete speed buttons into a high-precision scrollable dial. The transition fluidly converts text labels into vertical tick marks. Releasing the drag snaps the interface back to the standard button layout, combining quick presets and fine-tuned control.
 

@@ -1,4 +1,4 @@
-# Shots 0670 · Reddit Swipe to Tab Switch · Poster
+# Shots 1230630793 · Reddit Swipe to Tab Switch · Poster
 
 <img src="../../../library/by-app/Reddit/shots/0670-reddit-swipe-to-tab-switch/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0670 · Reddit Swipe to Tab Switch](../../shots/0670/DESIGN.md)
+- Poster · [Shots 1230630793 · Reddit Swipe to Tab Switch](../../references/1230630793/DESIGN.md)
 
 Swiping horizontally anywhere on the screen transitions between different content feeds (Latest, News, Watch). The active feed slides out of view while the adjacent feed slides in, tracking the user&#x27;s finger directly. Simultaneously, the header title crossfades and slides horizontally to match the active tab. If the swipe gesture is released past the threshold, the view snaps smoothly into place; otherwise, it bounces back to the original state.
 

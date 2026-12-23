@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Munchie Stash](../../apps/munchie-stash-bc924cc0/DESIGN.md)
-- Supporting image · [Motion 198 · Munchie Stash by Bandit® Branding &amp; Design Project](../../motion/198/DESIGN.md)
+- Supporting image · [Motion 4755201841 · Munchie Stash by Bandit® Branding &amp; Design Project](../../references/4755201841/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

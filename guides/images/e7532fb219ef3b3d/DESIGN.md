@@ -1,4 +1,4 @@
-# Shots 1506 · Timepage Intro Bonobo App Icons Morph Animation · Poster
+# Shots 1169770040 · Timepage Intro Bonobo App Icons Morph Animation · Poster
 
 <img src="../../../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1506 · Timepage Intro Bonobo App Icons Morph Animation](../../shots/1506/DESIGN.md)
+- Poster · [Shots 1169770040 · Timepage Intro Bonobo App Icons Morph Animation](../../references/1169770040/DESIGN.md)
 
 This onboarding sequence features a central app icon that fluidly morphs between several distinct visual identities. It transitions from a simple teal split-screen to a detailed skeuomorphic flashlight, then to a red grid where dots scatter and reassemble, before finally landing on a teal success state with a checkmark. The animation is continuous and automatic, providing a high-polish introduction to the app&#x27;s brand and aesthetic.
 

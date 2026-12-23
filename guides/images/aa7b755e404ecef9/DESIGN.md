@@ -1,4 +1,4 @@
-# Shots 1749 · Duolingo Play a Person Match Animation · Poster
+# Shots 1355173816 · Duolingo Play a Person Match Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1749-duolingo-play-a-person-match-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1749 · Duolingo Play a Person Match Animation](../../shots/1749/DESIGN.md)
+- Poster · [Shots 1355173816 · Duolingo Play a Person Match Animation](../../references/1355173816/DESIGN.md)
 
 The interaction begins on a vibrant green loading screen where a mascot sits at a chessboard, tapping his fingers in a playful idle animation. Once an opponent is found, the screen briefly cuts to dark before two stylized player cards slide in rapidly from opposite horizontal directions, meeting in the center to build anticipation. This versus screen then transitions smoothly as the cards slide away and the chessboard UI fades and drops into place, ready for the game to begin.
 

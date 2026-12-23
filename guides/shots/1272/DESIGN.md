@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Particle News](../../apps/particle-news-7810f6e5/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1272)
+[Open UI](../../../README.md) · [Particle News](../../apps/particle-news-7810f6e5/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1427013010)
 
-# Shots 1272 · Particle News Onboarding Carousel Dots Animation
+# Shots 1427013010 · Particle News Onboarding Carousel Dots Animation
 
 [<img src="../../../library/by-app/Particle%20News/shots/1272-particle-news-onboarding-carousel-dots-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Particle%20News/shots/1272-particle-news-onboarding-carousel-dots-animation/video.mp4)
 

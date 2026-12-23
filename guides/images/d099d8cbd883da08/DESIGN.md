@@ -1,4 +1,4 @@
-# Shots 2157 · Duolingo Year in Review Streak Card Animation · Poster
+# Shots 1731209968 · Duolingo Year in Review Streak Card Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2157 · Duolingo Year in Review Streak Card Animation](../../shots/2157/DESIGN.md)
+- Poster · [Shots 1731209968 · Duolingo Year in Review Streak Card Animation](../../references/1731209968/DESIGN.md)
 
 A delightful ambient UI state from Duolingo&#x27;s Year in Review card sequence featuring the owl mascot Duo wrapped in a hooded blanket beside a campfire. Continuous micro-animations bring the scene to life, including gentle flickering fire flames, subtle floating embers drifting upward, and soft background warmth.
 

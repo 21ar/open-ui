@@ -1,4 +1,4 @@
-# Shots 0672 · Smallcase Interest Rate Illustration Shimmer Animation · Poster
+# Shots 1435972342 · Smallcase Interest Rate Illustration Shimmer Animation · Poster
 
 <img src="../../../library/by-app/Smallcase/shots/0672-smallcase-interest-rate-illustration-shimmer-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0672 · Smallcase Interest Rate Illustration Shimmer Animation](../../shots/0672/DESIGN.md)
+- Poster · [Shots 1435972342 · Smallcase Interest Rate Illustration Shimmer Animation](../../references/1435972342/DESIGN.md)
 
 The illustration features a green upward-trending arrow, a bank building, and a blue safe box. A diagonal light-streak shimmer sweeps across the surfaces of the green arrow and the safe box in a continuous, gentle loop. This idle animation adds a premium, polished feel to the onboarding or informational screen without distracting the user.
 

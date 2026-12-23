@@ -1,4 +1,4 @@
-# Shots 0207 · Zero Break Your Fast Timer · Poster
+# Shots 1748257577 · Zero Break Your Fast Timer · Poster
 
 <img src="../../../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0207 · Zero Break Your Fast Timer](../../shots/0207/DESIGN.md)
+- Poster · [Shots 1748257577 · Zero Break Your Fast Timer](../../references/1748257577/DESIGN.md)
 
 Upon tapping the &#x27;Break Your Fast&#x27; button, the circular timer morphs into a completed state with a checkmark. This is immediately followed by a full-screen celebratory modal with falling confetti and a springy badge reveal, marking the completion of a fasting streak.
 

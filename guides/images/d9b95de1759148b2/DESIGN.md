@@ -1,4 +1,4 @@
-# Shots 0753 · Mist Messy Switch Interaction · Poster
+# Shots 1499201736 · Mist Messy Switch Interaction · Poster
 
 <img src="../../../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0753 · Mist Messy Switch Interaction](../../shots/0753/DESIGN.md)
+- Poster · [Shots 1499201736 · Mist Messy Switch Interaction](../../references/1499201736/DESIGN.md)
 
 When tapping a different category tab (from &#x27;PEACE&#x27; to &#x27;MESSY&#x27;), the retro CRT display undergoes a dramatic glitch transition. The screen color shifts from yellow to purple, the pixelated face expression morphs from a happy smile to a confused squint, and the terminal text types out a new message with a digital typewriter effect. The transition is accompanied by scanline flickering and a brief glitch distortion, creating a highly tactile, nostalgic digital aesthetic.
 

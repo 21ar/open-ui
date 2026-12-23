@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bread](../../apps/bread-c61eb5df/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-076)
+[Open UI](../../../README.md) · [Bread](../../apps/bread-c61eb5df/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3291901830)
 
-# App Sites 076 · Bread Daily Points Card Scratch Interaction
+# App Sites 3291901830 · Bread Daily Points Card Scratch Interaction
 
 [<img src="../../../library/by-app/Bread/appsites/076-bread-daily-points-card-scratch-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Bread/appsites/076-bread-daily-points-card-scratch-interaction/video.mp4)
 

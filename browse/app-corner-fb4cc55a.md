@@ -4,7 +4,7 @@
 
 # Corner
 
-[Read DESIGN.md](../guides/apps/corner-fb4cc55a/DESIGN.md)
+**Reference 2758626417** · [Read DESIGN.md](../guides/references/2758626417/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/video.mp4"><img src="../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-90.md#entry-1825">Corner Map Getting Ready Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/1708-corner-splash-intro-animation/video.mp4"><img src="../library/by-app/Corner/shots/1708-corner-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-87.md#entry-1708">Corner Splash Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/video.mp4"><img src="../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-48.md#entry-0404">Corner Intro Background Shuffle</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/video.mp4"><img src="../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-90.md#entry-1947666006">Corner Map Getting Ready Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/1708-corner-splash-intro-animation/video.mp4"><img src="../library/by-app/Corner/shots/1708-corner-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-87.md#entry-1140476141">Corner Splash Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/video.mp4"><img src="../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-48.md#entry-1811155843">Corner Intro Background Shuffle</a></td></tr>
 </table>
 

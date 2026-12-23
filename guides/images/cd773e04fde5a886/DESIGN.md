@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Cursor](../../apps/cursor-2239943c/DESIGN.md)
-- Supporting image · [App Sites 035 · Cursor Year in Review Timeline Animations](../../appsites/035/DESIGN.md)
+- Supporting image · [App Sites 3487210426 · Cursor Year in Review Timeline Animations](../../references/3487210426/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

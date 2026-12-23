@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Run Receipt](../../apps/run-receipt-96d02f7f/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1968)
+[Open UI](../../../README.md) · [Run Receipt](../../apps/run-receipt-96d02f7f/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1826243389)
 
-# Shots 1968 · Run Receipt Scroll Animation
+# Shots 1826243389 · Run Receipt Scroll Animation
 
 [<img src="../../../library/by-app/Run%20Receipt/shots/1968-run-receipt-scroll-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Run%20Receipt/shots/1968-run-receipt-scroll-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0428)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1626494941)
 
-# Shots 0428 · Apple Watch Solar Dial Watch Face
+# Shots 1626494941 · Apple Watch Solar Dial Watch Face
 
 [<img src="../../../library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/video.mp4)
 

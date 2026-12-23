@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Banam](../../apps/banam-ef0c75ab/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-124)
+[Open UI](../../../README.md) · [Banam](../../apps/banam-ef0c75ab/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4069680508)
 
-# Motion 124 · Banam by White Bear
+# Motion 4069680508 · Banam by White Bear
 
 [<img src="../../../library/by-app/Banam/motion/124-banam-by-white-bear/image-2.png" width="260" alt="Reference">](../../../library/by-app/Banam/motion/124-banam-by-white-bear/video.mp4)
 

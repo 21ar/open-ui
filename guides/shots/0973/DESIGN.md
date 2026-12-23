@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Portal](../../apps/portal-b55223c7/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0973)
+[Open UI](../../../README.md) · [Portal](../../apps/portal-b55223c7/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1163484050)
 
-# Shots 0973 · Portal White Noise Swipe Interaction
+# Shots 1163484050 · Portal White Noise Swipe Interaction
 
 [<img src="../../../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1591 · Dot Pinch to Shrink Interaction · Poster
+# Shots 1521281083 · Dot Pinch to Shrink Interaction · Poster
 
 <img src="../../../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1591 · Dot Pinch to Shrink Interaction](../../shots/1591/DESIGN.md)
+- Poster · [Shots 1521281083 · Dot Pinch to Shrink Interaction](../../references/1521281083/DESIGN.md)
 
 In the Dot AI companion app, a pinch gesture collapses the full-screen chat into an overview of past conversation days represented as rounded cards in a vertical stack. Tapping a card initiates an expanding spring transition, morphing the card through a minimalist date title screen before smoothly blooming back into the full conversation view with its persistent subtle gradient lighting.
 

@@ -1,4 +1,4 @@
-# App Sites 084 · Zero Interactive Story Scroll Tap Interaction · Poster
+# App Sites 3322050537 · Zero Interactive Story Scroll Tap Interaction · Poster
 
 <img src="../../../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 084 · Zero Interactive Story Scroll Tap Interaction](../../appsites/084/DESIGN.md)
+- Poster · [App Sites 3322050537 · Zero Interactive Story Scroll Tap Interaction](../../references/3322050537/DESIGN.md)
 
 This interactive website experience guides users through a multi-stage brand story using a blend of micro-interactions and scroll-linked WebGL 3D scenes. The journey starts with a gesture prompt where users draw a zero on-screen to earn XP points. As the user scrolls, pinned 3D scenes scrub through surrealistic visual narratives, including floating company logos, shattered glass statistics, and burning dollar bill shaders. Interactive TAP &amp; HOLD checkpoints trigger energetic page transitions and warp effects, advancing the top gamified XP progress bar. The experience culminates in a fully interactive 3D city map with branded company skyscrapers and a sticky Join Beta CTA drawer.
 

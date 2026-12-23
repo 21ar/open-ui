@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Fundable](../../apps/fundable-6fbe68f6/DESIGN.md)
-- Supporting image · [App Sites 059 · Fundable Header Logos Reveal Spin Animation](../../appsites/059/DESIGN.md)
+- Supporting image · [App Sites 3780109292 · Fundable Header Logos Reveal Spin Animation](../../references/3780109292/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

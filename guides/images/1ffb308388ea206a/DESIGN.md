@@ -1,4 +1,4 @@
-# Shots 2156 · Duolingo Year in Review Learning Minutes Card Animation · Poster
+# Shots 1331000747 · Duolingo Year in Review Learning Minutes Card Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2156 · Duolingo Year in Review Learning Minutes Card Animation](../../shots/2156/DESIGN.md)
+- Poster · [Shots 1331000747 · Duolingo Year in Review Learning Minutes Card Animation](../../references/1331000747/DESIGN.md)
 
 A screen from Duolingo&#x27;s annual Year in Review presentation displays total learning minutes statistics. The mascot illustration in the center performs a continuous subtle idle animation, swaying while interacting with a tablet device. In the background, soft purple gradients and geometric clock elements gently float and rotate, adding visual depth and charm to the statistics overview card.
 

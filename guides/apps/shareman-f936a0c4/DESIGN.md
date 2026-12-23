@@ -14,7 +14,7 @@ Black (1) · Blue (1) · Book (1) · Cartoon (1) · Cleaning (1) · Colourful (1
 
 ## Patterns to study
 
-### [Shareman by Hymn](../../motion/020/DESIGN.md)
+### [Shareman by Hymn](../../references/4426515303/DESIGN.md)
 
 [<img src="../../../library/by-app/Shareman/motion/020-shareman-by-hymn/image-2.png" width="184" alt="Reference">](../../../library/by-app/Shareman/motion/020-shareman-by-hymn/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E5E5E5` `#EEFBEA` `#F1F3F1`
 
 ## All examples
 
-- [Motion 020 · Shareman by Hymn](../../motion/020/DESIGN.md) · [Video](../../../library/by-app/Shareman/motion/020-shareman-by-hymn/video.mp4)
+- [Motion 4426515303 · Shareman by Hymn](../../references/4426515303/DESIGN.md) · [Video](../../../library/by-app/Shareman/motion/020-shareman-by-hymn/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Persist](../../apps/persist-e481064d/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0794)
+[Open UI](../../../README.md) · [Persist](../../apps/persist-e481064d/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1726361128)
 
-# Shots 0794 · Persist Day Timer Slider Interaction
+# Shots 1726361128 · Persist Day Timer Slider Interaction
 
 [<img src="../../../library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/video.mp4)
 

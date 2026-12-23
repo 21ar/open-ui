@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0837)
+[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1077198376)
 
-# Shots 0837 · Pinterest Add Widget Tooltip Animation in Sheet
+# Shots 1077198376 · Pinterest Add Widget Tooltip Animation in Sheet
 
 [<img src="../../../library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/video.mp4)
 

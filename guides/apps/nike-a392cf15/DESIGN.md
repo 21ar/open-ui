@@ -8,6 +8,8 @@
 
 Nike is a shopping app for athletes and fans to buy apparel, shoes, and gear. The interface features a minimal splash screen with a scaling logo to transition into the main view.
 
+**OpenUI reference:** 2931754317
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.82 s
@@ -16,7 +18,7 @@ Fade (1) · Grow (1) · Icon (1) · Illustration (1) · Intro (1) · Logo (1) ·
 
 ## Patterns to study
 
-### [Nike Jordan Logo Scale Splash](../../shots/1464/DESIGN.md)
+### [Nike Jordan Logo Scale Splash](../../references/1701994487/DESIGN.md)
 
 [<img src="../../../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#030305` `#020204` `#030104`
 
 ## All examples
 
-- [Shots 1464 · Nike Jordan Logo Scale Splash](../../shots/1464/DESIGN.md) · [Video](../../../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4)
+- [Shots 1701994487 · Nike Jordan Logo Scale Splash](../../references/1701994487/DESIGN.md) · [Video](../../../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4)

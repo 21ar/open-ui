@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Masani Pizza](../../apps/masani-pizza-a3f55c1c/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-120)
+[Open UI](../../../README.md) · [Masani Pizza](../../apps/masani-pizza-a3f55c1c/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4008506982)
 
-# Motion 120 · Masani Pizza by Saint-Urbain
+# Motion 4008506982 · Masani Pizza by Saint-Urbain
 
 [<img src="../../../library/by-app/Masani%20Pizza/motion/120-masani-pizza-by-saint-urbain/image-1.png" width="260" alt="Reference">](../../../library/by-app/Masani%20Pizza/motion/120-masani-pizza-by-saint-urbain/video.mp4)
 

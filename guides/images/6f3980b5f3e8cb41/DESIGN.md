@@ -1,4 +1,4 @@
-# Shots 0401 · Carrot Personality Slider · Poster
+# Shots 1889865617 · Carrot Personality Slider · Poster
 
 <img src="../../../library/by-app/Carrot/shots/0401-carrot-personality-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0401 · Carrot Personality Slider](../../shots/0401/DESIGN.md)
+- Poster · [Shots 1889865617 · Carrot Personality Slider](../../references/1889865617/DESIGN.md)
 
 In this onboarding screen, dragging the slider thumb across five discrete steps changes the assistant&#x27;s personality from Professional to Overkill. As the slider advances, a tooltip above snaps to position and updates its copy. Concurrently, additional configuration tags (Speech, Politics, Profanity) spring into view below the slider with a staggered, scale-up animation, visually signaling the unlocked features of each personality level.
 

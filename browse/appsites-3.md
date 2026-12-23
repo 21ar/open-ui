@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lando%20Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/video.mp4"><img src="../library/by-app/Lando%20Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-lando-norris-3f25097d.md"><strong>Lando Norris</strong></a><br><a href="../browse/appsites-3.md#entry-001">Lando Norris Helmet Reveal Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4"><img src="../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-visitors-f8f3b6f9.md"><strong>Visitors</strong></a><br><a href="../browse/appsites-3.md#entry-046">Visitors 3D Globe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Real%20Food/appsites/052-real-food-scroll-morph-animation/video.mp4"><img src="../library/by-app/Real%20Food/appsites/052-real-food-scroll-morph-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-real-food-d858c17f.md"><strong>Real Food</strong></a><br><a href="../browse/appsites-3.md#entry-052">Real Food Scroll Morph Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Aave/appsites/051-aave-tab-scale-interaction/video.mp4"><img src="../library/by-app/Aave/appsites/051-aave-tab-scale-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-aave-0df21ad0.md"><strong>Aave</strong></a><br><a href="../browse/appsites-3.md#entry-051">Aave Tab Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4"><img src="../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-agentic-ui-95607f41.md"><strong>Agentic UI</strong></a><br><a href="../browse/appsites-3.md#entry-050">Agentic UI Logo Glitch Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/video.mp4"><img src="../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-3.md#entry-049">Apple iMac Morph Zoom Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/video.mp4"><img src="../library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-linear-af502f2b.md"><strong>Linear</strong></a><br><a href="../browse/appsites-3.md#entry-047">Linear Logo Blur Scale Glow Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/video.mp4"><img src="../library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-3.md#entry-095">Apple Safari 3D Perspective Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/094-apple-homeview-scroll-interaction/video.mp4"><img src="../library/by-app/Apple/appsites/094-apple-homeview-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-3.md#entry-094">Apple HomeView Scroll Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4"><img src="../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-graphical-f6ec1d00.md"><strong>Graphical</strong></a><br><a href="../browse/appsites-3.md#entry-093">Graphical Header Pill Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/video.mp4"><img src="../library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-openai-a19ee5a9.md"><strong>OpenAI</strong></a><br><a href="../browse/appsites-3.md#entry-092">OpenAI Dots Intro Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4"><img src="../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-mike-barton-f9d67ba5.md"><strong>Mike Barton</strong></a><br><a href="../browse/appsites-3.md#entry-091">Mike Barton Swipe Boarding Pass to Enter Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/video.mp4"><img src="../library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-3.md#entry-090">Apple Mac Mini Hero Intro Logo Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/video.mp4"><img src="../library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-hermeus-81031876.md"><strong>Hermeus</strong></a><br><a href="../browse/appsites-3.md#entry-089">Hermeus Text Reaction Effect Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4"><img src="../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mia-3aa06745.md"><strong>Mia</strong></a><br><a href="../browse/appsites-3.md#entry-088">Mia Headshot Stop Motion Pick Brain Explode Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4"><img src="../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-money-2595a7e3.md"><strong>X Money</strong></a><br><a href="../browse/appsites-3.md#entry-087">X Money Card Envelop Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/video.mp4"><img src="../library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-vercel-4a7b27e9.md"><strong>Vercel</strong></a><br><a href="../browse/appsites-3.md#entry-086">Vercel Sticker Darg and Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/video.mp4"><img src="../library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/appsites-3.md#entry-085">Wabi Hero Intro Asset Swap Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/video.mp4"><img src="../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/appsites-3.md#entry-084">Zero Interactive Story Scroll Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/video.mp4"><img src="../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-lightspark-6956ecf9.md"><strong>Lightspark</strong></a><br><a href="../browse/appsites-3.md#entry-083">Lightspark Hero Assets Slide Scale Blur Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/video.mp4"><img src="../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-system-bc0792d8.md"><strong>System</strong></a><br><a href="../browse/appsites-3.md#entry-082">System Edge Scroll Distortion Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/video.mp4"><img src="../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-dia-8fb2bb1a.md"><strong>Dia</strong></a><br><a href="../browse/appsites-3.md#entry-081">Dia Footer Gradient on Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4"><img src="../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-melius-6927bfae.md"><strong>Melius</strong></a><br><a href="../browse/appsites-3.md#entry-080">Melius Hero 3D Assets Explode Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4"><img src="../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shader-b6ddacb5.md"><strong>Shader</strong></a><br><a href="../browse/appsites-3.md#entry-079">Shader Paper Shred Scroll Parallax Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lando%20Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/video.mp4"><img src="../library/by-app/Lando%20Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-lando-norris-3f25097d.md"><strong>Lando Norris</strong></a><br><a href="../browse/appsites-3.md#entry-3495615181">Lando Norris Helmet Reveal Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4"><img src="../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-visitors-f8f3b6f9.md"><strong>Visitors</strong></a><br><a href="../browse/appsites-3.md#entry-3769060802">Visitors 3D Globe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Real%20Food/appsites/052-real-food-scroll-morph-animation/video.mp4"><img src="../library/by-app/Real%20Food/appsites/052-real-food-scroll-morph-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-real-food-d858c17f.md"><strong>Real Food</strong></a><br><a href="../browse/appsites-3.md#entry-3782346455">Real Food Scroll Morph Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Aave/appsites/051-aave-tab-scale-interaction/video.mp4"><img src="../library/by-app/Aave/appsites/051-aave-tab-scale-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-aave-0df21ad0.md"><strong>Aave</strong></a><br><a href="../browse/appsites-3.md#entry-3776165833">Aave Tab Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4"><img src="../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-agentic-ui-95607f41.md"><strong>Agentic UI</strong></a><br><a href="../browse/appsites-3.md#entry-3912296678">Agentic UI Logo Glitch Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/video.mp4"><img src="../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-3.md#entry-3389742517">Apple iMac Morph Zoom Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/video.mp4"><img src="../library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-linear-af502f2b.md"><strong>Linear</strong></a><br><a href="../browse/appsites-3.md#entry-3568748736">Linear Logo Blur Scale Glow Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/video.mp4"><img src="../library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-3.md#entry-3109192285">Apple Safari 3D Perspective Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/094-apple-homeview-scroll-interaction/video.mp4"><img src="../library/by-app/Apple/appsites/094-apple-homeview-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-3.md#entry-3835798664">Apple HomeView Scroll Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4"><img src="../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-graphical-f6ec1d00.md"><strong>Graphical</strong></a><br><a href="../browse/appsites-3.md#entry-3974087381">Graphical Header Pill Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/video.mp4"><img src="../library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-openai-a19ee5a9.md"><strong>OpenAI</strong></a><br><a href="../browse/appsites-3.md#entry-3432678482">OpenAI Dots Intro Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4"><img src="../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-mike-barton-f9d67ba5.md"><strong>Mike Barton</strong></a><br><a href="../browse/appsites-3.md#entry-3817714693">Mike Barton Swipe Boarding Pass to Enter Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/video.mp4"><img src="../library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-3.md#entry-3523010820">Apple Mac Mini Hero Intro Logo Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/video.mp4"><img src="../library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-hermeus-81031876.md"><strong>Hermeus</strong></a><br><a href="../browse/appsites-3.md#entry-3237013852">Hermeus Text Reaction Effect Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4"><img src="../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mia-3aa06745.md"><strong>Mia</strong></a><br><a href="../browse/appsites-3.md#entry-3815375427">Mia Headshot Stop Motion Pick Brain Explode Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4"><img src="../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-money-2595a7e3.md"><strong>X Money</strong></a><br><a href="../browse/appsites-3.md#entry-3294980213">X Money Card Envelop Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/video.mp4"><img src="../library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-vercel-4a7b27e9.md"><strong>Vercel</strong></a><br><a href="../browse/appsites-3.md#entry-3798036480">Vercel Sticker Darg and Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/video.mp4"><img src="../library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/appsites-3.md#entry-3469774452">Wabi Hero Intro Asset Swap Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/video.mp4"><img src="../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/appsites-3.md#entry-3322050537">Zero Interactive Story Scroll Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/video.mp4"><img src="../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-lightspark-6956ecf9.md"><strong>Lightspark</strong></a><br><a href="../browse/appsites-3.md#entry-3109309627">Lightspark Hero Assets Slide Scale Blur Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/video.mp4"><img src="../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-system-bc0792d8.md"><strong>System</strong></a><br><a href="../browse/appsites-3.md#entry-3888902502">System Edge Scroll Distortion Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/video.mp4"><img src="../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-dia-8fb2bb1a.md"><strong>Dia</strong></a><br><a href="../browse/appsites-3.md#entry-3637010134">Dia Footer Gradient on Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4"><img src="../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-melius-6927bfae.md"><strong>Melius</strong></a><br><a href="../browse/appsites-3.md#entry-3162257272">Melius Hero 3D Assets Explode Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4"><img src="../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shader-b6ddacb5.md"><strong>Shader</strong></a><br><a href="../browse/appsites-3.md#entry-3674018822">Shader Paper Shred Scroll Parallax Interaction</a></td></tr>
 </table>
 
 [1](appsites.md)　 [2](appsites-2.md)　 **3**　 [4](appsites-4.md)　 [5](appsites-5.md)
 
-## Entry 001
+<a id="entry-001"></a>
+## Entry 3495615181
 
 **Lando Norris Helmet Reveal Swipe Interaction**　 ·　 [Play video](../library/by-app/Lando%20Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.1 s
 
-[Design guide](../guides/appsites/001/DESIGN.md) · [App design](../guides/apps/lando-norris-3f25097d/DESIGN.md)
+[Design guide](../guides/references/3495615181/DESIGN.md) · [App design](../guides/apps/lando-norris-3f25097d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lando Norris Helmet Reveal Swipe Interaction” for my current project. Read App Sites ID 001 in library/index/appsites.json and inspect library/by-app/Lando Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/video.mp4. Review guides/appsites/001/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lando Norris Helmet Reveal Swipe Interaction” for my current project. Look up OpenUI reference 3495615181 in library/index/appsites.json and inspect library/by-app/Lando Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/video.mp4. Review guides/references/3495615181/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ On the Lando Norris official site, tapping the bottom-right &#x27;TAP TO LOCK&#x
 
 </details>
 
-## Entry 046
+<a id="entry-046"></a>
+## Entry 3769060802
 
 **Visitors 3D Globe Interaction**　 ·　 [Play video](../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/appsites/046/DESIGN.md) · [App design](../guides/apps/visitors-f8f3b6f9/DESIGN.md)
+[Design guide](../guides/references/3769060802/DESIGN.md) · [App design](../guides/apps/visitors-f8f3b6f9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Visitors 3D Globe Interaction” for my current project. Read App Sites ID 046 in library/index/appsites.json and inspect library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4. Review guides/appsites/046/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Visitors 3D Globe Interaction” for my current project. Look up OpenUI reference 3769060802 in library/index/appsites.json and inspect library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4. Review guides/references/3769060802/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This mobile web experience features a light 3D WebGL globe that continuously rot
 
 </details>
 
-## Entry 052
+<a id="entry-052"></a>
+## Entry 3782346455
 
 **Real Food Scroll Morph Animation**　 ·　 [Play video](../library/by-app/Real%20Food/appsites/052-real-food-scroll-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.7 s
 
-[Design guide](../guides/appsites/052/DESIGN.md) · [App design](../guides/apps/real-food-d858c17f/DESIGN.md)
+[Design guide](../guides/references/3782346455/DESIGN.md) · [App design](../guides/apps/real-food-d858c17f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Real Food Scroll Morph Animation” for my current project. Read App Sites ID 052 in library/index/appsites.json and inspect library/by-app/Real Food/appsites/052-real-food-scroll-morph-animation/video.mp4. Review guides/appsites/052/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Real Food Scroll Morph Animation” for my current project. Look up OpenUI reference 3782346455 in library/index/appsites.json and inspect library/by-app/Real Food/appsites/052-real-food-scroll-morph-animation/video.mp4. Review guides/references/3782346455/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ On the realfood.gov mobile site, scrolling down dynamically assembles an inverte
 
 </details>
 
-## Entry 051
+<a id="entry-051"></a>
+## Entry 3776165833
 
 **Aave Tab Scale Interaction**　 ·　 [Play video](../library/by-app/Aave/appsites/051-aave-tab-scale-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.7 s
 
-[Design guide](../guides/appsites/051/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
+[Design guide](../guides/references/3776165833/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Aave Tab Scale Interaction” for my current project. Read App Sites ID 051 in library/index/appsites.json and inspect library/by-app/Aave/appsites/051-aave-tab-scale-interaction/video.mp4. Review guides/appsites/051/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Aave Tab Scale Interaction” for my current project. Look up OpenUI reference 3776165833 in library/index/appsites.json and inspect library/by-app/Aave/appsites/051-aave-tab-scale-interaction/video.mp4. Review guides/references/3776165833/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ In this web brand guide view for Aave, selecting different options in the segmen
 
 </details>
 
-## Entry 050
+<a id="entry-050"></a>
+## Entry 3912296678
 
 **Agentic UI Logo Glitch Spin Animation**　 ·　 [Play video](../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.5 s
 
-[Design guide](../guides/appsites/050/DESIGN.md) · [App design](../guides/apps/agentic-ui-95607f41/DESIGN.md)
+[Design guide](../guides/references/3912296678/DESIGN.md) · [App design](../guides/apps/agentic-ui-95607f41/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Agentic UI Logo Glitch Spin Animation” for my current project. Read App Sites ID 050 in library/index/appsites.json and inspect library/by-app/Agentic UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4. Review guides/appsites/050/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Agentic UI Logo Glitch Spin Animation” for my current project. Look up OpenUI reference 3912296678 in library/index/appsites.json and inspect library/by-app/Agentic UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4. Review guides/references/3912296678/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In the center of a monochrome web hero section, a 3D WebGL emblem rotates contin
 
 </details>
 
-## Entry 049
+<a id="entry-049"></a>
+## Entry 3389742517
 
 **Apple iMac Morph Zoom Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.8 s
 
-[Design guide](../guides/appsites/049/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/3389742517/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iMac Morph Zoom Animation” for my current project. Read App Sites ID 049 in library/index/appsites.json and inspect library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/video.mp4. Review guides/appsites/049/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iMac Morph Zoom Animation” for my current project. Look up OpenUI reference 3389742517 in library/index/appsites.json and inspect library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/video.mp4. Review guides/references/3389742517/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ On loading the landing page, a standalone 3D pink iMac display smoothly rotates 
 
 </details>
 
-## Entry 047
+<a id="entry-047"></a>
+## Entry 3568748736
 
 **Linear Logo Blur Scale Glow Animation**　 ·　 [Play video](../library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.0 s
 
-[Design guide](../guides/appsites/047/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
+[Design guide](../guides/references/3568748736/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Linear Logo Blur Scale Glow Animation” for my current project. Read App Sites ID 047 in library/index/appsites.json and inspect library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/video.mp4. Review guides/appsites/047/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Linear Logo Blur Scale Glow Animation” for my current project. Look up OpenUI reference 3568748736 in library/index/appsites.json and inspect library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/video.mp4. Review guides/references/3568748736/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ On Linear&#x27;s release landing page, the large dark 3D Linear logo embedded in
 
 </details>
 
-## Entry 095
+<a id="entry-095"></a>
+## Entry 3109192285
 
 **Apple Safari 3D Perspective Logo Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.0 s
 
-[Design guide](../guides/appsites/095/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/3109192285/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Safari 3D Perspective Logo Animation” for my current project. Read App Sites ID 095 in library/index/appsites.json and inspect library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/video.mp4. Review guides/appsites/095/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Safari 3D Perspective Logo Animation” for my current project. Look up OpenUI reference 3109192285 in library/index/appsites.json and inspect library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/video.mp4. Review guides/references/3109192285/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ On Apple&#x27;s Safari website hero section, the headline text automatically cyc
 
 </details>
 
-## Entry 094
+<a id="entry-094"></a>
+## Entry 3835798664
 
 **Apple HomeView Scroll Interaction**　 ·　 [Play video](../library/by-app/Apple/appsites/094-apple-homeview-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.0 s
 
-[Design guide](../guides/appsites/094/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/3835798664/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple HomeView Scroll Interaction” for my current project. Read App Sites ID 094 in library/index/appsites.json and inspect library/by-app/Apple/appsites/094-apple-homeview-scroll-interaction/video.mp4. Review guides/appsites/094/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple HomeView Scroll Interaction” for my current project. Look up OpenUI reference 3835798664 in library/index/appsites.json and inspect library/by-app/Apple/appsites/094-apple-homeview-scroll-interaction/video.mp4. Review guides/references/3835798664/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ As the user scrolls down the Apple HomeView webpage, a 3D model or high-resoluti
 
 </details>
 
-## Entry 093
+<a id="entry-093"></a>
+## Entry 3974087381
 
 **Graphical Header Pill Tap Interaction**　 ·　 [Play video](../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.8 s
 
-[Design guide](../guides/appsites/093/DESIGN.md) · [App design](../guides/apps/graphical-f6ec1d00/DESIGN.md)
+[Design guide](../guides/references/3974087381/DESIGN.md) · [App design](../guides/apps/graphical-f6ec1d00/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Graphical Header Pill Tap Interaction” for my current project. Read App Sites ID 093 in library/index/appsites.json and inspect library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4. Review guides/appsites/093/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Graphical Header Pill Tap Interaction” for my current project. Look up OpenUI reference 3974087381 in library/index/appsites.json and inspect library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4. Review guides/references/3974087381/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ In this dynamic hero text section, key words within the statement are enclosed i
 
 </details>
 
-## Entry 092
+<a id="entry-092"></a>
+## Entry 3432678482
 
 **OpenAI Dots Intro Mascot Animation**　 ·　 [Play video](../library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.8 s
 
-[Design guide](../guides/appsites/092/DESIGN.md) · [App design](../guides/apps/openai-a19ee5a9/DESIGN.md)
+[Design guide](../guides/references/3432678482/DESIGN.md) · [App design](../guides/apps/openai-a19ee5a9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenAI Dots Intro Mascot Animation” for my current project. Read App Sites ID 092 in library/index/appsites.json and inspect library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/video.mp4. Review guides/appsites/092/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenAI Dots Intro Mascot Animation” for my current project. Look up OpenUI reference 3432678482 in library/index/appsites.json and inspect library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/video.mp4. Review guides/references/3432678482/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ In the hero section of the landing page, a central 3D animated canvas element dy
 
 </details>
 
-## Entry 091
+<a id="entry-091"></a>
+## Entry 3817714693
 
 **Mike Barton Swipe Boarding Pass to Enter Interaction**　 ·　 [Play video](../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/appsites/091/DESIGN.md) · [App design](../guides/apps/mike-barton-f9d67ba5/DESIGN.md)
+[Design guide](../guides/references/3817714693/DESIGN.md) · [App design](../guides/apps/mike-barton-f9d67ba5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mike Barton Swipe Boarding Pass to Enter Interaction” for my current project. Read App Sites ID 091 in library/index/appsites.json and inspect library/by-app/Mike Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4. Review guides/appsites/091/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mike Barton Swipe Boarding Pass to Enter Interaction” for my current project. Look up OpenUI reference 3817714693 in library/index/appsites.json and inspect library/by-app/Mike Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4. Review guides/references/3817714693/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ On page load, an interactive boarding pass floats diagonally above a skeuomorphi
 
 </details>
 
-## Entry 090
+<a id="entry-090"></a>
+## Entry 3523010820
 
 **Apple Mac Mini Hero Intro Logo Text Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/appsites/090/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/3523010820/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Mac Mini Hero Intro Logo Text Animation” for my current project. Read App Sites ID 090 in library/index/appsites.json and inspect library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/video.mp4. Review guides/appsites/090/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Mac Mini Hero Intro Logo Text Animation” for my current project. Look up OpenUI reference 3523010820 in library/index/appsites.json and inspect library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/video.mp4. Review guides/references/3523010820/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ On page load, animated code symbols and graphic glyphs dynamically cycle and mor
 
 </details>
 
-## Entry 089
+<a id="entry-089"></a>
+## Entry 3237013852
 
 **Hermeus Text Reaction Effect Interaction**　 ·　 [Play video](../library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.5 s
 
-[Design guide](../guides/appsites/089/DESIGN.md) · [App design](../guides/apps/hermeus-81031876/DESIGN.md)
+[Design guide](../guides/references/3237013852/DESIGN.md) · [App design](../guides/apps/hermeus-81031876/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hermeus Text Reaction Effect Interaction” for my current project. Read App Sites ID 089 in library/index/appsites.json and inspect library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/video.mp4. Review guides/appsites/089/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hermeus Text Reaction Effect Interaction” for my current project. Look up OpenUI reference 3237013852 in library/index/appsites.json and inspect library/by-app/Hermeus/appsites/089-hermeus-text-reaction-effect-interaction/video.mp4. Review guides/references/3237013852/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ On the Hermeus landing page, the hero headline text &#x27;Building Fast Planes, 
 
 </details>
 
-## Entry 088
+<a id="entry-088"></a>
+## Entry 3815375427
 
 **Mia Headshot Stop Motion Pick Brain Explode Interaction**　 ·　 [Play video](../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.5 s
 
-[Design guide](../guides/appsites/088/DESIGN.md) · [App design](../guides/apps/mia-3aa06745/DESIGN.md)
+[Design guide](../guides/references/3815375427/DESIGN.md) · [App design](../guides/apps/mia-3aa06745/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mia Headshot Stop Motion Pick Brain Explode Interaction” for my current project. Read App Sites ID 088 in library/index/appsites.json and inspect library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4. Review guides/appsites/088/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mia Headshot Stop Motion Pick Brain Explode Interaction” for my current project. Look up OpenUI reference 3815375427 in library/index/appsites.json and inspect library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4. Review guides/references/3815375427/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ On Mia&#x27;s portfolio website, clicking her central headshot photo triggers a 
 
 </details>
 
-## Entry 087
+<a id="entry-087"></a>
+## Entry 3294980213
 
 **X Money Card Envelop Reveal Animation**　 ·　 [Play video](../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/appsites/087/DESIGN.md) · [App design](../guides/apps/x-money-2595a7e3/DESIGN.md)
+[Design guide](../guides/references/3294980213/DESIGN.md) · [App design](../guides/apps/x-money-2595a7e3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Money Card Envelop Reveal Animation” for my current project. Read App Sites ID 087 in library/index/appsites.json and inspect library/by-app/X Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4. Review guides/appsites/087/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Money Card Envelop Reveal Animation” for my current project. Look up OpenUI reference 3294980213 in library/index/appsites.json and inspect library/by-app/X Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4. Review guides/references/3294980213/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ On the X Money web page, an unboxing animation unfolds in a 3D context. A closed
 
 </details>
 
-## Entry 086
+<a id="entry-086"></a>
+## Entry 3798036480
 
 **Vercel Sticker Darg and Drop Interaction**　 ·　 [Play video](../library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.3 s
 
-[Design guide](../guides/appsites/086/DESIGN.md) · [App design](../guides/apps/vercel-4a7b27e9/DESIGN.md)
+[Design guide](../guides/references/3798036480/DESIGN.md) · [App design](../guides/apps/vercel-4a7b27e9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vercel Sticker Darg and Drop Interaction” for my current project. Read App Sites ID 086 in library/index/appsites.json and inspect library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/video.mp4. Review guides/appsites/086/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vercel Sticker Darg and Drop Interaction” for my current project. Look up OpenUI reference 3798036480 in library/index/appsites.json and inspect library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/video.mp4. Review guides/references/3798036480/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ In Vercel&#x27;s Open Source Software hero section, users can drag framework log
 
 </details>
 
-## Entry 085
+<a id="entry-085"></a>
+## Entry 3469774452
 
 **Wabi Hero Intro Asset Swap Animation**　 ·　 [Play video](../library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/appsites/085/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/references/3469774452/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Hero Intro Asset Swap Animation” for my current project. Read App Sites ID 085 in library/index/appsites.json and inspect library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/video.mp4. Review guides/appsites/085/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Hero Intro Asset Swap Animation” for my current project. Look up OpenUI reference 3469774452 in library/index/appsites.json and inspect library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/video.mp4. Review guides/references/3469774452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ In the hero section of the Wabi website, a timed dynamic sequence automatically 
 
 </details>
 
-## Entry 084
+<a id="entry-084"></a>
+## Entry 3322050537
 
 **Zero Interactive Story Scroll Tap Interaction**　 ·　 [Play video](../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 105.1 s
 
-[Design guide](../guides/appsites/084/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
+[Design guide](../guides/references/3322050537/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zero Interactive Story Scroll Tap Interaction” for my current project. Read App Sites ID 084 in library/index/appsites.json and inspect library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/video.mp4. Review guides/appsites/084/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zero Interactive Story Scroll Tap Interaction” for my current project. Look up OpenUI reference 3322050537 in library/index/appsites.json and inspect library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/video.mp4. Review guides/references/3322050537/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ This interactive website experience guides users through a multi-stage brand sto
 
 </details>
 
-## Entry 083
+<a id="entry-083"></a>
+## Entry 3109309627
 
 **Lightspark Hero Assets Slide Scale Blur Interaction**　 ·　 [Play video](../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 18.9 s
 
-[Design guide](../guides/appsites/083/DESIGN.md) · [App design](../guides/apps/lightspark-6956ecf9/DESIGN.md)
+[Design guide](../guides/references/3109309627/DESIGN.md) · [App design](../guides/apps/lightspark-6956ecf9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lightspark Hero Assets Slide Scale Blur Interaction” for my current project. Read App Sites ID 083 in library/index/appsites.json and inspect library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/video.mp4. Review guides/appsites/083/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lightspark Hero Assets Slide Scale Blur Interaction” for my current project. Look up OpenUI reference 3109309627 in library/index/appsites.json and inspect library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/video.mp4. Review guides/references/3109309627/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ On the Lightspark mobile site hero section, a grid of product UI component cards
 
 </details>
 
-## Entry 082
+<a id="entry-082"></a>
+## Entry 3888902502
 
 **System Edge Scroll Distortion Interaction**　 ·　 [Play video](../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.0 s
 
-[Design guide](../guides/appsites/082/DESIGN.md) · [App design](../guides/apps/system-bc0792d8/DESIGN.md)
+[Design guide](../guides/references/3888902502/DESIGN.md) · [App design](../guides/apps/system-bc0792d8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “System Edge Scroll Distortion Interaction” for my current project. Read App Sites ID 082 in library/index/appsites.json and inspect library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/video.mp4. Review guides/appsites/082/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “System Edge Scroll Distortion Interaction” for my current project. Look up OpenUI reference 3888902502 in library/index/appsites.json and inspect library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/video.mp4. Review guides/references/3888902502/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ A horizontal portfolio case study where layout content scrolls smoothly across t
 
 </details>
 
-## Entry 081
+<a id="entry-081"></a>
+## Entry 3637010134
 
 **Dia Footer Gradient on Scroll Interaction**　 ·　 [Play video](../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.3 s
 
-[Design guide](../guides/appsites/081/DESIGN.md) · [App design](../guides/apps/dia-8fb2bb1a/DESIGN.md)
+[Design guide](../guides/references/3637010134/DESIGN.md) · [App design](../guides/apps/dia-8fb2bb1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dia Footer Gradient on Scroll Interaction” for my current project. Read App Sites ID 081 in library/index/appsites.json and inspect library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/video.mp4. Review guides/appsites/081/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dia Footer Gradient on Scroll Interaction” for my current project. Look up OpenUI reference 3637010134 in library/index/appsites.json and inspect library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/video.mp4. Review guides/references/3637010134/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ In the footer section of the Dia browser website, a stark monochromatic typograp
 
 </details>
 
-## Entry 080
+<a id="entry-080"></a>
+## Entry 3162257272
 
 **Melius Hero 3D Assets Explode Animation**　 ·　 [Play video](../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.1 s
 
-[Design guide](../guides/appsites/080/DESIGN.md) · [App design](../guides/apps/melius-6927bfae/DESIGN.md)
+[Design guide](../guides/references/3162257272/DESIGN.md) · [App design](../guides/apps/melius-6927bfae/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Melius Hero 3D Assets Explode Animation” for my current project. Read App Sites ID 080 in library/index/appsites.json and inspect library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4. Review guides/appsites/080/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Melius Hero 3D Assets Explode Animation” for my current project. Look up OpenUI reference 3162257272 in library/index/appsites.json and inspect library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4. Review guides/references/3162257272/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ On page load, Melius introduces its creative platform through an explosive 3D he
 
 </details>
 
-## Entry 079
+<a id="entry-079"></a>
+## Entry 3674018822
 
 **Shader Paper Shred Scroll Parallax Interaction**　 ·　 [Play video](../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 23.0 s
 
-[Design guide](../guides/appsites/079/DESIGN.md) · [App design](../guides/apps/shader-b6ddacb5/DESIGN.md)
+[Design guide](../guides/references/3674018822/DESIGN.md) · [App design](../guides/apps/shader-b6ddacb5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shader Paper Shred Scroll Parallax Interaction” for my current project. Read App Sites ID 079 in library/index/appsites.json and inspect library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4. Review guides/appsites/079/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shader Paper Shred Scroll Parallax Interaction” for my current project. Look up OpenUI reference 3674018822 in library/index/appsites.json and inspect library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4. Review guides/references/3674018822/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

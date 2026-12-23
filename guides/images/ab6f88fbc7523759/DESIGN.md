@@ -1,4 +1,4 @@
-# Shots 1854 · Tapestry Onboarding Header Icons Morph Animation · Poster
+# Shots 1837202381 · Tapestry Onboarding Header Icons Morph Animation · Poster
 
 <img src="../../../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1854 · Tapestry Onboarding Header Icons Morph Animation](../../shots/1854/DESIGN.md)
+- Poster · [Shots 1837202381 · Tapestry Onboarding Header Icons Morph Animation](../../references/1837202381/DESIGN.md)
 
 During the onboarding flow of Tapestry, tapping the &#x27;Next&#x27; button triggers a seamless morphing animation of the header illustration. The initial woven logo lines extend into horizontal colored bars, which then morph into three distinct content cards (RSS, chat, and video). In the final step, these cards collapse and morph into a globe, a connector badge, and a question-mark button. The transitions are highly fluid, using vector path morphing to maintain visual continuity and delight the user as they progress through the setup steps.
 

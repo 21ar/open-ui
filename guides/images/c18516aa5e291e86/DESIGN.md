@@ -1,4 +1,4 @@
-# Shots 0683 · Duolingo Practice Complete Dance · Poster
+# Shots 1859730142 · Duolingo Practice Complete Dance · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0683-duolingo-practice-complete-dance/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0683 · Duolingo Practice Complete Dance](../../shots/0683/DESIGN.md)
+- Poster · [Shots 1859730142 · Duolingo Practice Complete Dance](../../references/1859730142/DESIGN.md)
 
 On practice completion, animated characters dance while three stat cards slide up sequentially from the bottom with a springy overshoot. Confetti bursts pop in the background, accompanied by celebratory audio.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Home](../../apps/home-70f8bb9a/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0148)
+[Open UI](../../../README.md) · [Home](../../apps/home-70f8bb9a/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1707900816)
 
-# Shots 0148 · Apple Home Lamp Slider
+# Shots 1707900816 · Apple Home Lamp Slider
 
 [<img src="../../../library/by-app/Home/shots/0148-apple-home-lamp-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4)
 

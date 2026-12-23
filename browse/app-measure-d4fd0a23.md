@@ -4,7 +4,7 @@
 
 # Measure
 
-[Read DESIGN.md](../guides/apps/measure-d4fd0a23/DESIGN.md)
+**Reference 2703931680** · [Read DESIGN.md](../guides/references/2703931680/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/video.mp4"><img src="../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-measure-d4fd0a23.md"><strong>Measure</strong></a><br><a href="../browse/shots-82.md#entry-1683">Apple Measure Liquid Glass Level Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4"><img src="../library/by-app/Measure/shots/0070-apple-measure-level-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-measure-d4fd0a23.md"><strong>Measure</strong></a><br><a href="../browse/shots-78.md#entry-0070">Apple Measure Level Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/video.mp4"><img src="../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-measure-d4fd0a23.md"><strong>Measure</strong></a><br><a href="../browse/shots-82.md#entry-1290337858">Apple Measure Liquid Glass Level Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4"><img src="../library/by-app/Measure/shots/0070-apple-measure-level-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-measure-d4fd0a23.md"><strong>Measure</strong></a><br><a href="../browse/shots-78.md#entry-1412845561">Apple Measure Level Interaction</a></td></tr>
 </table>
 

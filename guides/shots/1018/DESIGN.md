@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1018)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1301567963)
 
-# Shots 1018 · Blinkit 2024 Badges Intro Sequence
+# Shots 1301567963 · Blinkit 2024 Badges Intro Sequence
 
 [<img src="../../../library/by-app/Blinkit/shots/1018-blinkit-2024-badges-intro-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/1018-blinkit-2024-badges-intro-sequence/video.mp4)
 

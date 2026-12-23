@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [GOB](../../apps/gob-fc94d077/DESIGN.md)
-- Supporting image · [Motion 179 · GOB by Walk A Thought](../../motion/179/DESIGN.md)
+- Supporting image · [Motion 4138649288 · GOB by Walk A Thought](../../references/4138649288/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

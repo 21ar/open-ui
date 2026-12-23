@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0970)
+[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1937503809)
 
-# Shots 0970 · Pinterest Shared Sheet Swipe Interaction
+# Shots 1937503809 · Pinterest Shared Sheet Swipe Interaction
 
 [<img src="../../../library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/video.mp4)
 

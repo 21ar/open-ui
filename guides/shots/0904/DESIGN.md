@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0904)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1915177781)
 
-# Shots 0904 · Airbnb Rare Find Pop Animation
+# Shots 1915177781 · Airbnb Rare Find Pop Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/video.mp4)
 

@@ -4,7 +4,7 @@
 
 # Apple Maps
 
-[Read DESIGN.md](../guides/apps/apple-maps-204a9876/DESIGN.md)
+**Reference 2771494592** · [Read DESIGN.md](../guides/references/2771494592/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4"><img src="../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-maps-204a9876.md"><strong>Apple Maps</strong></a><br><a href="../browse/shots-49.md#entry-0474">Apple Maps Route Direction Top Sheet Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4"><img src="../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-maps-204a9876.md"><strong>Apple Maps</strong></a><br><a href="../browse/shots-49.md#entry-1552325629">Apple Maps Route Direction Top Sheet Interaction</a></td></tr>
 </table>
 

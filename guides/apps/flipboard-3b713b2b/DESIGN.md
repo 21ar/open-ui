@@ -8,6 +8,8 @@
 
 Flipboard brings together news stories and custom content feeds from publishers and creators. Its interface features a tactile 3D page-flip transition and sequential loading animations.
 
+**OpenUI reference:** 2056087073
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.72 s
@@ -16,17 +18,17 @@ Card (2) · 3D (1) · Drag (1) · Fade (1) · Flip (1) · Loading (1) · Reveal 
 
 ## Input and response
 
-- [Shots 1060](../../shots/1060/DESIGN.md) · When the user drags upwards from the bottom of the screen, the current article card begins to fold and lift in three-dimensional space, revealing the next page underneath.
+- [Shots 1705084623](../../references/1705084623/DESIGN.md) · When the user drags upwards from the bottom of the screen, the current article card begins to fold and lift in three-dimensional space, revealing the next page underneath.
 
 ## Patterns to study
 
-### [Flipboard Splash Loading Feed Animation](../../shots/1044/DESIGN.md)
+### [Flipboard Splash Loading Feed Animation](../../references/1787384067/DESIGN.md)
 
 [<img src="../../../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/video.mp4)
 
 The loading screen begins with a dark background and a static message. In the bottom-left corner, a sequence of interest hashtags fades in and out one by one, simulating personalization. The final hashtag, &#x27;#FOR YOU&#x27;, transitions smoothly into the &#x27;FOR YOU&#x27; tab header of the main interface. As this happens, the background shifts to light, and the remaining tab bar items along with the content cards slide up and fade in from the bottom, creating a seamless transition from loading to the active feed.
 
-### [Flipboard Page Flip Interaction](../../shots/1060/DESIGN.md)
+### [Flipboard Page Flip Interaction](../../references/1705084623/DESIGN.md)
 
 [<img src="../../../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#141216` `#FDFBFE` `#0F1026`
 
 ## All examples
 
-- [Shots 1060 · Flipboard Page Flip Interaction](../../shots/1060/DESIGN.md) · [Video](../../../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/video.mp4)
-- [Shots 1044 · Flipboard Splash Loading Feed Animation](../../shots/1044/DESIGN.md) · [Video](../../../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/video.mp4)
+- [Shots 1705084623 · Flipboard Page Flip Interaction](../../references/1705084623/DESIGN.md) · [Video](../../../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/video.mp4)
+- [Shots 1787384067 · Flipboard Splash Loading Feed Animation](../../references/1787384067/DESIGN.md) · [Video](../../../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/video.mp4)

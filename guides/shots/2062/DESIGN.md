@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sabbath](../../apps/sabbath-ec97f77c/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2062)
+[Open UI](../../../README.md) · [Sabbath](../../apps/sabbath-ec97f77c/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1228019258)
 
-# Shots 2062 · Sabbath Intro Video Animation
+# Shots 1228019258 · Sabbath Intro Video Animation
 
 [<img src="../../../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/video.mp4)
 

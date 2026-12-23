@@ -1,4 +1,4 @@
-# Shots 2112 · Run Receipt Signature Interaction · Poster
+# Shots 1973615540 · Run Receipt Signature Interaction · Poster
 
 <img src="../../../library/by-app/Run%20Receipt/shots/2112-run-receipt-signature-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2112 · Run Receipt Signature Interaction](../../shots/2112/DESIGN.md)
+- Poster · [Shots 1973615540 · Run Receipt Signature Interaction](../../references/1973615540/DESIGN.md)
 
 The user finishes drawing a signature (&#x27;60&#x27;) on a landscape canvas. Tapping the Confirm button triggers a view transition back to portrait orientation, revealing a skeuomorphic receipt where the drawn signature is seamlessly applied inside the bottom stamp section.
 

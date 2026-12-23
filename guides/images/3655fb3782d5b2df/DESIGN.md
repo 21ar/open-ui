@@ -1,4 +1,4 @@
-# Shots 1885 · Currency Simple Converter Draw Symbol Interaction · Poster
+# Shots 1879570296 · Currency Simple Converter Draw Symbol Interaction · Poster
 
 <img src="../../../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1885 · Currency Simple Converter Draw Symbol Interaction](../../shots/1885/DESIGN.md)
+- Poster · [Shots 1879570296 · Currency Simple Converter Draw Symbol Interaction](../../references/1879570296/DESIGN.md)
 
 The interaction allows users to search for currencies by drawing their symbols directly onto a canvas area. As the user draws with a textured, pencil-like stroke, the background placeholder fades. Once the gesture is completed, the canvas displays a close button, and the list of currencies below smoothly transitions, fading and sliding up, to display search results that match the recognized hand-drawn symbol.
 

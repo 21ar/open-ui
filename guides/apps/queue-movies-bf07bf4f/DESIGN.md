@@ -8,6 +8,8 @@
 
 Queue is an entertainment app for tracking movies and finding where to stream them. The interactions include wheel spins, 3D orbit loaders, and card swiping.
 
+**OpenUI reference:** 2720824578
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 29.43 s
@@ -16,25 +18,25 @@ Card (3) · Slide (3) · Spring Physics (3) · Button (2) · Counter (2) · Fade
 
 ## Input and response
 
-- [Shots 1566](../../shots/1566/DESIGN.md) · This interaction features a fast-paced movie discovery flow where users swipe through a card stack.
-- [Shots 1567](../../shots/1567/DESIGN.md) · In this AI movie search assistant, tapping a prompt suggestion or entering text populates the prompt into the chat thread.
-- [Shots 1570](../../shots/1570/DESIGN.md) · A swipe-up gesture initiates a high-velocity spin animation characterized by motion blur and rapid cycling of movie posters.
+- [Shots 1003793425](../../references/1003793425/DESIGN.md) · This interaction features a fast-paced movie discovery flow where users swipe through a card stack.
+- [Shots 1327996219](../../references/1327996219/DESIGN.md) · In this AI movie search assistant, tapping a prompt suggestion or entering text populates the prompt into the chat thread.
+- [Shots 1421888499](../../references/1421888499/DESIGN.md) · A swipe-up gesture initiates a high-velocity spin animation characterized by motion blur and rapid cycling of movie posters.
 
 ## Patterns to study
 
-### [Queue Seen Haven&#x27;t Seen Swipe Interaction](../../shots/1566/DESIGN.md)
+### [Queue Seen Haven&#x27;t Seen Swipe Interaction](../../references/1003793425/DESIGN.md)
 
 [<img src="../../../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/video.mp4)
 
 This interaction features a fast-paced movie discovery flow where users swipe through a card stack. Swiping left or right triggers directional feedback icons that fade and scale. When a movie is marked as &#x27;Seen it&#x27; (swiped right), the card thumbnail shrinks and flies toward a counter in the bottom right corner. A circular timer in the bottom left pulses as it counts down. Upon completion, the collected thumbnails transition from the bottom corner into a vertical list using a shared-element animation, accompanied by a burst of confetti and staggered list entry.
 
-### [Queue Swipe Up to Spin Interaction](../../shots/1570/DESIGN.md)
+### [Queue Swipe Up to Spin Interaction](../../references/1421888499/DESIGN.md)
 
 [<img src="../../../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/video.mp4)
 
 The interaction centers on a theater-inspired wheel at the bottom of the screen. A swipe-up gesture initiates a high-velocity spin animation characterized by motion blur and rapid cycling of movie posters. As the wheel loses momentum, it uses spring physics to snap precisely onto a selected movie card. Following the selection, a video player and movie metadata fade and slide into the center of the frame. The UI is enhanced by glowing button states and a spotlight effect on the chosen card, creating a polished, gamified discovery experience.
 
-### [Queue Ask AI Chat Random Prompt Interaction](../../shots/1567/DESIGN.md)
+### [Queue Ask AI Chat Random Prompt Interaction](../../references/1327996219/DESIGN.md)
 
 [<img src="../../../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#0A0B17` `#04020B` `#0E0A1E`
 
 ## All examples
 
-- [Shots 1570 · Queue Swipe Up to Spin Interaction](../../shots/1570/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/video.mp4)
-- [Shots 1567 · Queue Ask AI Chat Random Prompt Interaction](../../shots/1567/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/video.mp4)
-- [Shots 1566 · Queue Seen Haven&#x27;t Seen Swipe Interaction](../../shots/1566/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/video.mp4)
+- [Shots 1421888499 · Queue Swipe Up to Spin Interaction](../../references/1421888499/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/video.mp4)
+- [Shots 1327996219 · Queue Ask AI Chat Random Prompt Interaction](../../references/1327996219/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/video.mp4)
+- [Shots 1003793425 · Queue Seen Haven&#x27;t Seen Swipe Interaction](../../references/1003793425/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/video.mp4)

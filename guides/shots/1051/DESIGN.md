@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [UNO](../../apps/uno-e85bdb62/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1051)
+[Open UI](../../../README.md) · [UNO](../../apps/uno-e85bdb62/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1290836936)
 
-# Shots 1051 · UNO Win Animation
+# Shots 1290836936 · UNO Win Animation
 
 [<img src="../../../library/by-app/UNO/shots/1051-uno-win-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/UNO/shots/1051-uno-win-animation/video.mp4)
 

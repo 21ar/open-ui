@@ -14,7 +14,7 @@ Bold (1) · Brand Identity (1) · Brand Strategy (1) · Consumer Brands (1) · E
 
 ## Patterns to study
 
-### [Blank Street by Wolff Olins](../../motion/182/DESIGN.md)
+### [Blank Street by Wolff Olins](../../references/4057770435/DESIGN.md)
 
 [<img src="../../../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/image-2.png" width="184" alt="Reference">](../../../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#719461` `#BCAEA2` `#9C5B49`
 
 ## All examples
 
-- [Motion 182 · Blank Street by Wolff Olins](../../motion/182/DESIGN.md) · [Video](../../../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/video.mp4)
+- [Motion 4057770435 · Blank Street by Wolff Olins](../../references/4057770435/DESIGN.md) · [Video](../../../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/video.mp4)

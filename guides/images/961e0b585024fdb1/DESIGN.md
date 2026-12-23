@@ -1,4 +1,4 @@
-# App Sites 037 · Cash App 3D Card Spin on Scroll Interaction · Supporting image
+# App Sites 3213771819 · Cash App 3D Card Spin on Scroll Interaction · Supporting image
 
 <img src="../../../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,8 +8,8 @@
 
 ## Context
 
-- Supporting image · [App Sites 037 · Cash App 3D Card Spin on Scroll Interaction](../../appsites/037/DESIGN.md)
-- Supporting image · [App Sites 033 · Cash App Canvas Scroll Interaction](../../appsites/033/DESIGN.md)
+- Supporting image · [App Sites 3213771819 · Cash App 3D Card Spin on Scroll Interaction](../../references/3213771819/DESIGN.md)
+- Supporting image · [App Sites 3197234573 · Cash App Canvas Scroll Interaction](../../references/3197234573/DESIGN.md)
 
 On design.cash.app, scrolling vertically navigates through a stack of custom Cash App debit cards. As each card moves through the viewport, its 3D pitch and tilt rotate in perspective along the X and Y axes in direct response to scroll position. The interactive 3D rotation reveals both front and back card details with real-time lighting and shadow effects.
 

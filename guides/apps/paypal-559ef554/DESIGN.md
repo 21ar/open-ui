@@ -14,7 +14,7 @@ Brand Identity (1) · Consumer Brands (1) · Finance (1) · Technology (1)
 
 ## Patterns to study
 
-### [PayPal by Pentagram](../../motion/052/DESIGN.md)
+### [PayPal by Pentagram](../../references/4740421785/DESIGN.md)
 
 [<img src="../../../library/by-app/PayPal/motion/052-paypal-by-pentagram/image-2.png" width="184" alt="Reference">](../../../library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#12151A` `#B0D9EC`
 
 ## All examples
 
-- [Motion 052 · PayPal by Pentagram](../../motion/052/DESIGN.md) · [Video](../../../library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4)
+- [Motion 4740421785 · PayPal by Pentagram](../../references/4740421785/DESIGN.md) · [Video](../../../library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0711)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1715021538)
 
-# Shots 0711 · Revolut Card Flip Animation
+# Shots 1715021538 · Revolut Card Flip Animation
 
 [<img src="../../../library/by-app/Revolut/shots/0711-revolut-card-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/0711-revolut-card-flip-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Premier League](../../apps/premier-league-9d72afc4/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-056)
+[Open UI](../../../README.md) · [Premier League](../../apps/premier-league-9d72afc4/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4619533048)
 
-# Motion 056 · Premier League by Nomad Studio
+# Motion 4619533048 · Premier League by Nomad Studio
 
 [<img src="../../../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/video.mp4)
 

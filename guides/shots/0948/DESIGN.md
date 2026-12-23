@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0948)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1096602624)
 
-# Shots 0948 · ShutEye Time Picker Interaction
+# Shots 1096602624 · ShutEye Time Picker Interaction
 
 [<img src="../../../library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/video.mp4)
 

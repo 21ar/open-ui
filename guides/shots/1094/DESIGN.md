@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1094)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1954126822)
 
-# Shots 1094 · Telegram Slide to Adjust Video Speed Interaction
+# Shots 1954126822 · Telegram Slide to Adjust Video Speed Interaction
 
 [<img src="../../../library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/video.mp4)
 

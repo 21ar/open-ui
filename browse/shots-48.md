@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4"><img src="../library/by-app/Loo%CC%81na/shots/0400-loona-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loo-na-f1c9be2b.md"><strong>Loóna</strong></a><br><a href="../browse/shots-48.md#entry-0400">Loóna Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Carrot/shots/0401-carrot-personality-slider/video.mp4"><img src="../library/by-app/Carrot/shots/0401-carrot-personality-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-carrot-617fec0e.md"><strong>Carrot</strong></a><br><a href="../browse/shots-48.md#entry-0401">Carrot Personality Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4"><img src="../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loo-na-f1c9be2b.md"><strong>Loóna</strong></a><br><a href="../browse/shots-48.md#entry-0402">Loóna Setup Escapes Progress</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4"><img src="../library/by-app/Klima/shots/0403-klima-intro-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-klima-4f8f1761.md"><strong>Klima</strong></a><br><a href="../browse/shots-48.md#entry-0403">Klima Intro Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/video.mp4"><img src="../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-48.md#entry-0404">Corner Intro Background Shuffle</a></td><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/video.mp4"><img src="../library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-48.md#entry-0407">Dropset Workout Scroll Picker</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/video.mp4"><img src="../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-48.md#entry-0408">Elevate Matched Tick Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0409-elevate-streak-animation/video.mp4"><img src="../library/by-app/Elevate/shots/0409-elevate-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-48.md#entry-0409">Elevate Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4"><img src="../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-48.md#entry-0411">Elevate Workout Pull String Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Daylights/shots/0413-daylights-color-picker/video.mp4"><img src="../library/by-app/Daylights/shots/0413-daylights-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-daylights-bf9eefe6.md"><strong>Daylights</strong></a><br><a href="../browse/shots-48.md#entry-0413">Daylights Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0414-arc-search-scroll-morph/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0414-arc-search-scroll-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-48.md#entry-0414">Arc Search Scroll Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0415-cred-distance-picker-slider/video.mp4"><img src="../library/by-app/CRED/shots/0415-cred-distance-picker-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-48.md#entry-0415">CRED Distance Picker Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/video.mp4"><img src="../library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-48.md#entry-0416">Dropset Onboarding Scroll Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0417-cred-loading-animation/video.mp4"><img src="../library/by-app/CRED/shots/0417-cred-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-48.md#entry-0417">CRED Loading Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0418-cred-tyre-slider/video.mp4"><img src="../library/by-app/CRED/shots/0418-cred-tyre-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-48.md#entry-0418">CRED Tyre Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/video.mp4"><img src="../library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-48.md#entry-0420">Mymind Share Sheet Interstitial Nudge</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/video.mp4"><img src="../library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-48.md#entry-0421">Mymind Spaces Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/video.mp4"><img src="../library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-48.md#entry-0422">Mymind Tab Icon Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Health/shots/0426-apple-health-watch-section-scroll/video.mp4"><img src="../library/by-app/Health/shots/0426-apple-health-watch-section-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-health-3703cd21.md"><strong>Health</strong></a><br><a href="../browse/shots-48.md#entry-0426">Apple Health Watch Section Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4"><img src="../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ladder-0bf3d1de.md"><strong>Ladder</strong></a><br><a href="../browse/shots-48.md#entry-0425">Ladder Send Cheers Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/video.mp4"><img src="../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ketchup-60e27650.md"><strong>Ketchup</strong></a><br><a href="../browse/shots-48.md#entry-0427">Ketchup Wheel Picker</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0431-nike-run-club-watch-end-workout/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0431-nike-run-club-watch-end-workout/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-48.md#entry-0431">Nike Run Club Watch End Workout</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/video.mp4"><img src="../library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-48.md#entry-0432">Apple AirPods Pro Noise Control Slider Settings</a></td><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0433-push-workout-count-up-animation/video.mp4"><img src="../library/by-app/Push/shots/0433-push-workout-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-48.md#entry-0433">Push Workout Count Up Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4"><img src="../library/by-app/Loo%CC%81na/shots/0400-loona-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loo-na-f1c9be2b.md"><strong>Loóna</strong></a><br><a href="../browse/shots-48.md#entry-1579588261">Loóna Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Carrot/shots/0401-carrot-personality-slider/video.mp4"><img src="../library/by-app/Carrot/shots/0401-carrot-personality-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-carrot-617fec0e.md"><strong>Carrot</strong></a><br><a href="../browse/shots-48.md#entry-1889865617">Carrot Personality Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4"><img src="../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loo-na-f1c9be2b.md"><strong>Loóna</strong></a><br><a href="../browse/shots-48.md#entry-1150809668">Loóna Setup Escapes Progress</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4"><img src="../library/by-app/Klima/shots/0403-klima-intro-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-klima-4f8f1761.md"><strong>Klima</strong></a><br><a href="../browse/shots-48.md#entry-1369116636">Klima Intro Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/video.mp4"><img src="../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-48.md#entry-1811155843">Corner Intro Background Shuffle</a></td><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/video.mp4"><img src="../library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-48.md#entry-1738005928">Dropset Workout Scroll Picker</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/video.mp4"><img src="../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-48.md#entry-1069916381">Elevate Matched Tick Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0409-elevate-streak-animation/video.mp4"><img src="../library/by-app/Elevate/shots/0409-elevate-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-48.md#entry-1742829425">Elevate Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4"><img src="../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-48.md#entry-1669787052">Elevate Workout Pull String Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Daylights/shots/0413-daylights-color-picker/video.mp4"><img src="../library/by-app/Daylights/shots/0413-daylights-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-daylights-bf9eefe6.md"><strong>Daylights</strong></a><br><a href="../browse/shots-48.md#entry-1019454266">Daylights Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0414-arc-search-scroll-morph/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0414-arc-search-scroll-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-48.md#entry-1575585293">Arc Search Scroll Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0415-cred-distance-picker-slider/video.mp4"><img src="../library/by-app/CRED/shots/0415-cred-distance-picker-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-48.md#entry-1150393508">CRED Distance Picker Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/video.mp4"><img src="../library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-48.md#entry-1883367528">Dropset Onboarding Scroll Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0417-cred-loading-animation/video.mp4"><img src="../library/by-app/CRED/shots/0417-cred-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-48.md#entry-1797121178">CRED Loading Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0418-cred-tyre-slider/video.mp4"><img src="../library/by-app/CRED/shots/0418-cred-tyre-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-48.md#entry-1062376303">CRED Tyre Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/video.mp4"><img src="../library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-48.md#entry-1195437320">Mymind Share Sheet Interstitial Nudge</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/video.mp4"><img src="../library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-48.md#entry-1018001810">Mymind Spaces Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/video.mp4"><img src="../library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-48.md#entry-1048914910">Mymind Tab Icon Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Health/shots/0426-apple-health-watch-section-scroll/video.mp4"><img src="../library/by-app/Health/shots/0426-apple-health-watch-section-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-health-3703cd21.md"><strong>Health</strong></a><br><a href="../browse/shots-48.md#entry-1164932888">Apple Health Watch Section Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4"><img src="../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ladder-0bf3d1de.md"><strong>Ladder</strong></a><br><a href="../browse/shots-48.md#entry-1640483822">Ladder Send Cheers Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/video.mp4"><img src="../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ketchup-60e27650.md"><strong>Ketchup</strong></a><br><a href="../browse/shots-48.md#entry-1472711901">Ketchup Wheel Picker</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0431-nike-run-club-watch-end-workout/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0431-nike-run-club-watch-end-workout/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-48.md#entry-1344618804">Nike Run Club Watch End Workout</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/video.mp4"><img src="../library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-48.md#entry-1488210347">Apple AirPods Pro Noise Control Slider Settings</a></td><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0433-push-workout-count-up-animation/video.mp4"><img src="../library/by-app/Push/shots/0433-push-workout-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-48.md#entry-1675788339">Push Workout Count Up Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [45](shots-45.md)　 [46](shots-46.md)　 [47](shots-47.md)　 **48**　 [49](shots-49.md)　 [50](shots-50.md)　 [51](shots-51.md)　 [91](shots-91.md)
 
-## Entry 0400
+<a id="entry-0400"></a>
+## Entry 1579588261
 
 **Loóna Intro**　 ·　 [Play video](../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0400/DESIGN.md) · [App design](../guides/apps/loo-na-f1c9be2b/DESIGN.md)
+[Design guide](../guides/references/1579588261/DESIGN.md) · [App design](../guides/apps/loo-na-f1c9be2b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Loóna Intro” for my current project. Read Shots ID 0400 in library/index/shots.json and inspect library/by-app/Loóna/shots/0400-loona-intro/video.mp4. Review guides/shots/0400/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Loóna Intro” for my current project. Look up OpenUI reference 1579588261 in library/index/shots.json and inspect library/by-app/Loóna/shots/0400-loona-intro/video.mp4. Review guides/references/1579588261/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The intro sequence begins with the Loóna logo fading in and out against a dark,
 
 </details>
 
-## Entry 0401
+<a id="entry-0401"></a>
+## Entry 1889865617
 
 **Carrot Personality Slider**　 ·　 [Play video](../library/by-app/Carrot/shots/0401-carrot-personality-slider/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0401/DESIGN.md) · [App design](../guides/apps/carrot-617fec0e/DESIGN.md)
+[Design guide](../guides/references/1889865617/DESIGN.md) · [App design](../guides/apps/carrot-617fec0e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Carrot Personality Slider” for my current project. Read Shots ID 0401 in library/index/shots.json and inspect library/by-app/Carrot/shots/0401-carrot-personality-slider/video.mp4. Review guides/shots/0401/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Carrot Personality Slider” for my current project. Look up OpenUI reference 1889865617 in library/index/shots.json and inspect library/by-app/Carrot/shots/0401-carrot-personality-slider/video.mp4. Review guides/references/1889865617/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ In this onboarding screen, dragging the slider thumb across five discrete steps 
 
 </details>
 
-## Entry 0402
+<a id="entry-0402"></a>
+## Entry 1150809668
 
 **Loóna Setup Escapes Progress**　 ·　 [Play video](../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4)　 ·　 2000 × 2000　 ·　 15.8 s
 
-[Design guide](../guides/shots/0402/DESIGN.md) · [App design](../guides/apps/loo-na-f1c9be2b/DESIGN.md)
+[Design guide](../guides/references/1150809668/DESIGN.md) · [App design](../guides/apps/loo-na-f1c9be2b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Loóna Setup Escapes Progress” for my current project. Read Shots ID 0402 in library/index/shots.json and inspect library/by-app/Loóna/shots/0402-loona-setup-escapes-progress/video.mp4. Review guides/shots/0402/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Loóna Setup Escapes Progress” for my current project. Look up OpenUI reference 1150809668 in library/index/shots.json and inspect library/by-app/Loóna/shots/0402-loona-setup-escapes-progress/video.mp4. Review guides/references/1150809668/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This onboarding setup screen features a series of stacked progress bars that loa
 
 </details>
 
-## Entry 0403
+<a id="entry-0403"></a>
+## Entry 1369116636
 
 **Klima Intro Swipes**　 ·　 [Play video](../library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/0403/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md)
+[Design guide](../guides/references/1369116636/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Klima Intro Swipes” for my current project. Read Shots ID 0403 in library/index/shots.json and inspect library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4. Review guides/shots/0403/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Klima Intro Swipes” for my current project. Look up OpenUI reference 1369116636 in library/index/shots.json and inspect library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4. Review guides/references/1369116636/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This onboarding flow guides users through Klima&#x27;s features using a horizont
 
 </details>
 
-## Entry 0404
+<a id="entry-0404"></a>
+## Entry 1811155843
 
 **Corner Intro Background Shuffle**　 ·　 [Play video](../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0404/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md)
+[Design guide](../guides/references/1811155843/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Corner Intro Background Shuffle” for my current project. Read Shots ID 0404 in library/index/shots.json and inspect library/by-app/Corner/shots/0404-corner-intro-background-shuffle/video.mp4. Review guides/shots/0404/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Corner Intro Background Shuffle” for my current project. Look up OpenUI reference 1811155843 in library/index/shots.json and inspect library/by-app/Corner/shots/0404-corner-intro-background-shuffle/video.mp4. Review guides/references/1811155843/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ The onboarding screen for the Corner app features a background video sequence th
 
 </details>
 
-## Entry 0407
+<a id="entry-0407"></a>
+## Entry 1738005928
 
 **Dropset Workout Scroll Picker**　 ·　 [Play video](../library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/0407/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
+[Design guide](../guides/references/1738005928/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Workout Scroll Picker” for my current project. Read Shots ID 0407 in library/index/shots.json and inspect library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/video.mp4. Review guides/shots/0407/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Workout Scroll Picker” for my current project. Look up OpenUI reference 1738005928 in library/index/shots.json and inspect library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/video.mp4. Review guides/references/1738005928/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ A vertical scroll picker designed for selecting workout types. As the user scrol
 
 </details>
 
-## Entry 0408
+<a id="entry-0408"></a>
+## Entry 1069916381
 
 **Elevate Matched Tick Animation**　 ·　 [Play video](../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0408/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1069916381/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Matched Tick Animation” for my current project. Read Shots ID 0408 in library/index/shots.json and inspect library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/video.mp4. Review guides/shots/0408/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Matched Tick Animation” for my current project. Look up OpenUI reference 1069916381 in library/index/shots.json and inspect library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/video.mp4. Review guides/references/1069916381/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The animation begins on a dark purple background with subtle glowing particles. 
 
 </details>
 
-## Entry 0409
+<a id="entry-0409"></a>
+## Entry 1742829425
 
 **Elevate Streak Animation**　 ·　 [Play video](../library/by-app/Elevate/shots/0409-elevate-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0409/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1742829425/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Streak Animation” for my current project. Read Shots ID 0409 in library/index/shots.json and inspect library/by-app/Elevate/shots/0409-elevate-streak-animation/video.mp4. Review guides/shots/0409/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Streak Animation” for my current project. Look up OpenUI reference 1742829425 in library/index/shots.json and inspect library/by-app/Elevate/shots/0409-elevate-streak-animation/video.mp4. Review guides/references/1742829425/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The animation starts with a full-screen transition revealing a success badge. Th
 
 </details>
 
-## Entry 0411
+<a id="entry-0411"></a>
+## Entry 1669787052
 
 **Elevate Workout Pull String Interaction**　 ·　 [Play video](../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.7 s
 
-[Design guide](../guides/shots/0411/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1669787052/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Workout Pull String Interaction” for my current project. Read Shots ID 0411 in library/index/shots.json and inspect library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4. Review guides/shots/0411/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Workout Pull String Interaction” for my current project. Look up OpenUI reference 1669787052 in library/index/shots.json and inspect library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4. Review guides/references/1669787052/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ In this vocabulary workout, players select answers by pulling down on elastic st
 
 </details>
 
-## Entry 0413
+<a id="entry-0413"></a>
+## Entry 1019454266
 
 **Daylights Color Picker**　 ·　 [Play video](../library/by-app/Daylights/shots/0413-daylights-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0413/DESIGN.md) · [App design](../guides/apps/daylights-bf9eefe6/DESIGN.md)
+[Design guide](../guides/references/1019454266/DESIGN.md) · [App design](../guides/apps/daylights-bf9eefe6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Daylights Color Picker” for my current project. Read Shots ID 0413 in library/index/shots.json and inspect library/by-app/Daylights/shots/0413-daylights-color-picker/video.mp4. Review guides/shots/0413/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Daylights Color Picker” for my current project. Look up OpenUI reference 1019454266 in library/index/shots.json and inspect library/by-app/Daylights/shots/0413-daylights-color-picker/video.mp4. Review guides/references/1019454266/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ When the user taps a color option in the theme picker, a checkmark animates to t
 
 </details>
 
-## Entry 0414
+<a id="entry-0414"></a>
+## Entry 1575585293
 
 **Arc Search Scroll Morph**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0414-arc-search-scroll-morph/video.mp4)　 ·　 2000 × 2000　 ·　 8.5 s
 
-[Design guide](../guides/shots/0414/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1575585293/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Scroll Morph” for my current project. Read Shots ID 0414 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0414-arc-search-scroll-morph/video.mp4. Review guides/shots/0414/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Scroll Morph” for my current project. Look up OpenUI reference 1575585293 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0414-arc-search-scroll-morph/video.mp4. Review guides/references/1575585293/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ In Arc Search, scrolling through the autocomplete suggestions list dynamically u
 
 </details>
 
-## Entry 0415
+<a id="entry-0415"></a>
+## Entry 1150393508
 
 **CRED Distance Picker Slider**　 ·　 [Play video](../library/by-app/CRED/shots/0415-cred-distance-picker-slider/video.mp4)　 ·　 2000 × 2000　 ·　 17.3 s
 
-[Design guide](../guides/shots/0415/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1150393508/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Distance Picker Slider” for my current project. Read Shots ID 0415 in library/index/shots.json and inspect library/by-app/CRED/shots/0415-cred-distance-picker-slider/video.mp4. Review guides/shots/0415/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Distance Picker Slider” for my current project. Look up OpenUI reference 1150393508 in library/index/shots.json and inspect library/by-app/CRED/shots/0415-cred-distance-picker-slider/video.mp4. Review guides/references/1150393508/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ This interaction features a horizontal ruler-style distance picker used during c
 
 </details>
 
-## Entry 0416
+<a id="entry-0416"></a>
+## Entry 1883367528
 
 **Dropset Onboarding Scroll Picker**　 ·　 [Play video](../library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/video.mp4)　 ·　 2000 × 2000　 ·　 12.3 s
 
-[Design guide](../guides/shots/0416/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
+[Design guide](../guides/references/1883367528/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Onboarding Scroll Picker” for my current project. Read Shots ID 0416 in library/index/shots.json and inspect library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/video.mp4. Review guides/shots/0416/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Onboarding Scroll Picker” for my current project. Look up OpenUI reference 1883367528 in library/index/shots.json and inspect library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/video.mp4. Review guides/references/1883367528/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This onboarding flow features a vertical scroll picker for entering height, weig
 
 </details>
 
-## Entry 0417
+<a id="entry-0417"></a>
+## Entry 1797121178
 
 **CRED Loading Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0417-cred-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0417/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1797121178/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Loading Animation” for my current project. Read Shots ID 0417 in library/index/shots.json and inspect library/by-app/CRED/shots/0417-cred-loading-animation/video.mp4. Review guides/shots/0417/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Loading Animation” for my current project. Look up OpenUI reference 1797121178 in library/index/shots.json and inspect library/by-app/CRED/shots/0417-cred-loading-animation/video.mp4. Review guides/references/1797121178/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This loading screen features a sleek, dark-mode isometric illustration of a spee
 
 </details>
 
-## Entry 0418
+<a id="entry-0418"></a>
+## Entry 1062376303
 
 **CRED Tyre Slider**　 ·　 [Play video](../library/by-app/CRED/shots/0418-cred-tyre-slider/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0418/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1062376303/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Tyre Slider” for my current project. Read Shots ID 0418 in library/index/shots.json and inspect library/by-app/CRED/shots/0418-cred-tyre-slider/video.mp4. Review guides/shots/0418/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Tyre Slider” for my current project. Look up OpenUI reference 1062376303 in library/index/shots.json and inspect library/by-app/CRED/shots/0418-cred-tyre-slider/video.mp4. Review guides/references/1062376303/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ This onboarding screen features a custom slider for selecting the number of tyre
 
 </details>
 
-## Entry 0420
+<a id="entry-0420"></a>
+## Entry 1195437320
 
 **Mymind Share Sheet Interstitial Nudge**　 ·　 [Play video](../library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0420/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/references/1195437320/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Share Sheet Interstitial Nudge” for my current project. Read Shots ID 0420 in library/index/shots.json and inspect library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/video.mp4. Review guides/shots/0420/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Share Sheet Interstitial Nudge” for my current project. Look up OpenUI reference 1195437320 in library/index/shots.json and inspect library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/video.mp4. Review guides/references/1195437320/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ When the user taps the mymind icon in the iOS share sheet, a full-screen interst
 
 </details>
 
-## Entry 0421
+<a id="entry-0421"></a>
+## Entry 1018001810
 
 **Mymind Spaces Color Picker**　 ·　 [Play video](../library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0421/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/references/1018001810/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Spaces Color Picker” for my current project. Read Shots ID 0421 in library/index/shots.json and inspect library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/video.mp4. Review guides/shots/0421/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Spaces Color Picker” for my current project. Look up OpenUI reference 1018001810 in library/index/shots.json and inspect library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/video.mp4. Review guides/references/1018001810/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This color picker interaction features a ring of small color swatches surroundin
 
 </details>
 
-## Entry 0422
+<a id="entry-0422"></a>
+## Entry 1048914910
 
 **Mymind Tab Icon Animation**　 ·　 [Play video](../library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0422/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/references/1048914910/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Tab Icon Animation” for my current project. Read Shots ID 0422 in library/index/shots.json and inspect library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/video.mp4. Review guides/shots/0422/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Tab Icon Animation” for my current project. Look up OpenUI reference 1048914910 in library/index/shots.json and inspect library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/video.mp4. Review guides/references/1048914910/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ A bottom tab bar featuring custom micro-interactions for each icon when selected
 
 </details>
 
-## Entry 0426
+<a id="entry-0426"></a>
+## Entry 1164932888
 
 **Apple Health Watch Section Scroll**　 ·　 [Play video](../library/by-app/Health/shots/0426-apple-health-watch-section-scroll/video.mp4)　 ·　 960 × 960　 ·　 13.5 s
 
-[Design guide](../guides/shots/0426/DESIGN.md) · [App design](../guides/apps/health-3703cd21/DESIGN.md)
+[Design guide](../guides/references/1164932888/DESIGN.md) · [App design](../guides/apps/health-3703cd21/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Health Watch Section Scroll” for my current project. Read Shots ID 0426 in library/index/shots.json and inspect library/by-app/Health/shots/0426-apple-health-watch-section-scroll/video.mp4. Review guides/shots/0426/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Health Watch Section Scroll” for my current project. Look up OpenUI reference 1164932888 in library/index/shots.json and inspect library/by-app/Health/shots/0426-apple-health-watch-section-scroll/video.mp4. Review guides/references/1164932888/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ This interaction showcases the vertical scrolling navigation within the Apple Wa
 
 </details>
 
-## Entry 0425
+<a id="entry-0425"></a>
+## Entry 1640483822
 
 **Ladder Send Cheers Interaction**　 ·　 [Play video](../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0425/DESIGN.md) · [App design](../guides/apps/ladder-0bf3d1de/DESIGN.md)
+[Design guide](../guides/references/1640483822/DESIGN.md) · [App design](../guides/apps/ladder-0bf3d1de/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ladder Send Cheers Interaction” for my current project. Read Shots ID 0425 in library/index/shots.json and inspect library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4. Review guides/shots/0425/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ladder Send Cheers Interaction” for my current project. Look up OpenUI reference 1640483822 in library/index/shots.json and inspect library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4. Review guides/references/1640483822/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ When a user taps on a teammate&#x27;s avatar in the &#x27;Teammates Working Out&
 
 </details>
 
-## Entry 0427
+<a id="entry-0427"></a>
+## Entry 1472711901
 
 **Ketchup Wheel Picker**　 ·　 [Play video](../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0427/DESIGN.md) · [App design](../guides/apps/ketchup-60e27650/DESIGN.md)
+[Design guide](../guides/references/1472711901/DESIGN.md) · [App design](../guides/apps/ketchup-60e27650/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ketchup Wheel Picker” for my current project. Read Shots ID 0427 in library/index/shots.json and inspect library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/video.mp4. Review guides/shots/0427/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ketchup Wheel Picker” for my current project. Look up OpenUI reference 1472711901 in library/index/shots.json and inspect library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/video.mp4. Review guides/references/1472711901/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ This interaction features a vertical wheel picker designed for selecting Pokémo
 
 </details>
 
-## Entry 0431
+<a id="entry-0431"></a>
+## Entry 1344618804
 
 **Nike Run Club Watch End Workout**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0431-nike-run-club-watch-end-workout/video.mp4)　 ·　 960 × 960　 ·　 16.1 s
 
-[Design guide](../guides/shots/0431/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/references/1344618804/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Watch End Workout” for my current project. Read Shots ID 0431 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0431-nike-run-club-watch-end-workout/video.mp4. Review guides/shots/0431/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Watch End Workout” for my current project. Look up OpenUI reference 1344618804 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0431-nike-run-club-watch-end-workout/video.mp4. Review guides/references/1344618804/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ The interaction begins with an active workout screen on Apple Watch. Swiping fro
 
 </details>
 
-## Entry 0432
+<a id="entry-0432"></a>
+## Entry 1488210347
 
 **Apple AirPods Pro Noise Control Slider Settings**　 ·　 [Play video](../library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0432/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1488210347/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple AirPods Pro Noise Control Slider Settings” for my current project. Read Shots ID 0432 in library/index/shots.json and inspect library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/video.mp4. Review guides/shots/0432/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple AirPods Pro Noise Control Slider Settings” for my current project. Look up OpenUI reference 1488210347 in library/index/shots.json and inspect library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/video.mp4. Review guides/references/1488210347/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ When switching between noise control modes (Off, Transparency, Adaptive, Noise C
 
 </details>
 
-## Entry 0433
+<a id="entry-0433"></a>
+## Entry 1675788339
 
 **Push Workout Count Up Animation**　 ·　 [Play video](../library/by-app/Push/shots/0433-push-workout-count-up-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0433/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
+[Design guide](../guides/references/1675788339/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Workout Count Up Animation” for my current project. Read Shots ID 0433 in library/index/shots.json and inspect library/by-app/Push/shots/0433-push-workout-count-up-animation/video.mp4. Review guides/shots/0433/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Workout Count Up Animation” for my current project. Look up OpenUI reference 1675788339 in library/index/shots.json and inspect library/by-app/Push/shots/0433-push-workout-count-up-animation/video.mp4. Review guides/references/1675788339/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

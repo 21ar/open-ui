@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 002](../../appsites/002/DESIGN.md) · When dragged or flicked by the user, momentum and angular velocity cause the elements to roll, collide into one another, bounce off the screen boundaries, and settle into randomized visual arrangements.
+- [App Sites 3883806761](../../references/3883806761/DESIGN.md) · When dragged or flicked by the user, momentum and angular velocity cause the elements to roll, collide into one another, bounce off the screen boundaries, and settle into randomized visual arrangements.
 
 ## Patterns to study
 
-### [Superlocal Playful Footer Elements Flick Interaction](../../appsites/002/DESIGN.md)
+### [Superlocal Playful Footer Elements Flick Interaction](../../references/3883806761/DESIGN.md)
 
 [<img src="../../../library/by-app/Superlocal/appsites/002-superlocal-playful-footer-elements-flick-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Superlocal/appsites/002-superlocal-playful-footer-elements-flick-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#2D1E01` `#C7672F` `#2A1F00`
 
 ## All examples
 
-- [App Sites 002 · Superlocal Playful Footer Elements Flick Interaction](../../appsites/002/DESIGN.md) · [Video](../../../library/by-app/Superlocal/appsites/002-superlocal-playful-footer-elements-flick-interaction/video.mp4)
+- [App Sites 3883806761 · Superlocal Playful Footer Elements Flick Interaction](../../references/3883806761/DESIGN.md) · [Video](../../../library/by-app/Superlocal/appsites/002-superlocal-playful-footer-elements-flick-interaction/video.mp4)

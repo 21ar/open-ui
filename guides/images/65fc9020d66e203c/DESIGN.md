@@ -1,4 +1,4 @@
-# Motion 039 · Yazio by Koto · Poster
+# Motion 4237786072 · Yazio by Koto · Poster
 
 <img src="../../../library/by-app/Yazio/motion/039-yazio-by-koto/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 039 · Yazio by Koto](../../motion/039/DESIGN.md)
+- Poster · [Motion 4237786072 · Yazio by Koto](../../references/4237786072/DESIGN.md)
 
 Koto rebrands nutrition app Yazio around an energetic monster mascot that bounces, eats, and lifts weights across mobile UI, dynamic app icons, and promotional graphics. The motion system pairs squashing and stretching character animation with snappy numeric counters, weight-scrubbing sliders, and lively typography transitions in warm cream, mint, and vivid teal palettes.
 

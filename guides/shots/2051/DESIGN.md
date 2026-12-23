@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Microsoft Teams](../../apps/microsoft-teams-2be02b41/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-2051)
+[Open UI](../../../README.md) · [Microsoft Teams](../../apps/microsoft-teams-2be02b41/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1109991401)
 
-# Shots 2051 · Microsoft Teams Catch up Feature Intro Sheet Animation
+# Shots 1109991401 · Microsoft Teams Catch up Feature Intro Sheet Animation
 
 [<img src="../../../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4)
 

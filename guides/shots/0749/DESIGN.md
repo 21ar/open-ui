@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0749)
+[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1971383590)
 
-# Shots 0749 · Mist Rage Tap Interaction
+# Shots 1971383590 · Mist Rage Tap Interaction
 
 [<img src="../../../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/video.mp4)
 

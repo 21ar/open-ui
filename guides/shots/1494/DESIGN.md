@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1494)
+[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1946671638)
 
-# Shots 1494 · Google Add Widget Animation
+# Shots 1946671638 · Google Add Widget Animation
 
 [<img src="../../../library/by-app/Google/shots/1494-google-add-widget-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google/shots/1494-google-add-widget-animation/video.mp4)
 

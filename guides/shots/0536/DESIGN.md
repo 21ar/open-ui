@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0536)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1482787264)
 
-# Shots 0536 · Telegram Business 3D Rotate Interaction
+# Shots 1482787264 · Telegram Business 3D Rotate Interaction
 
 [<img src="../../../library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/video.mp4)
 

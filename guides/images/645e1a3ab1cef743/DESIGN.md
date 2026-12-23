@@ -1,4 +1,4 @@
-# Shots 2045 · X Tabs Text Morph Swipe Interaction · Poster
+# Shots 1519153889 · X Tabs Text Morph Swipe Interaction · Poster
 
 <img src="../../../library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2045 · X Tabs Text Morph Swipe Interaction](../../shots/2045/DESIGN.md)
+- Poster · [Shots 1519153889 · X Tabs Text Morph Swipe Interaction](../../references/1519153889/DESIGN.md)
 
 When swiping horizontally between profile sub-tabs (Posts, Replies, Reposts, Videos, Articles), the active tab indicator morphs and slides seamlessly. Inactive tabs display only their icons, but upon receiving active focus, the pill expands in width to reveal the text label alongside the icon with smooth morphing and crossfading.
 

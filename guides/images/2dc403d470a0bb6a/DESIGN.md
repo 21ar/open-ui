@@ -1,4 +1,4 @@
-# Motion 081 · MachineX by Koto · Poster
+# Motion 4722159544 · MachineX by Koto · Poster
 
 <img src="../../../library/by-app/MachineX/motion/081-machinex-by-koto/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 081 · MachineX by Koto](../../motion/081/DESIGN.md)
+- Poster · [Motion 4722159544 · MachineX by Koto](../../references/4722159544/DESIGN.md)
 
 MachineX pairs a heavy geometric wordmark and tactile mechanical counter displays with vibrant, 3D-rendered retro-futuristic landscapes populated by drones and robot characters. The motion coordinates snappy mechanical numeric flips, smooth headline transitions, and subtle floating 3D mascot animations.
 

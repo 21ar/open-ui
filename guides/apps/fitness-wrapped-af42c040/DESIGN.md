@@ -8,6 +8,8 @@
 
 Fitness Wrapped turns Apple Health data into shareable workout stories and monthly recaps for active users. The interface uses orbital icon animations and rolling ticker counters to display statistics during onboarding and progress reviews.
 
+**OpenUI reference:** 2792665780
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 5.20 s
@@ -16,23 +18,23 @@ Fade (3) · Recap (3) · Reveal (3) · Sequence (3) · Stagger (3) · Text (3) �
 
 ## Input and response
 
-- [Shots 0906](../../shots/0906/DESIGN.md) · Once the counter settles, additional contextual text blocks fade and slide up slightly in a staggered sequence, guiding the user&#x27;s eye down the screen.
+- [Shots 1401802095](../../references/1401802095/DESIGN.md) · Once the counter settles, additional contextual text blocks fade and slide up slightly in a staggered sequence, guiding the user&#x27;s eye down the screen.
 
 ## Patterns to study
 
-### [Fitness Wrapped Into Circle Icon Formation Animation](../../shots/0915/DESIGN.md)
+### [Fitness Wrapped Into Circle Icon Formation Animation](../../references/1311617203/DESIGN.md)
 
 [<img src="../../../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4)
 
 This onboarding animation begins with a dark gradient screen where neon green fitness icons fade in, scale up, and orbit into a perfect circle. Once the circular icon formation is complete, the main copy slides up and fades in from the bottom. Finally, the primary call-to-action button and a security disclaimer stagger in from below, completing the setup screen with a premium, high-fidelity feel.
 
-### [Fitness Wrapped Minutes Count Up Animation](../../shots/0906/DESIGN.md)
+### [Fitness Wrapped Minutes Count Up Animation](../../references/1401802095/DESIGN.md)
 
 [<img src="../../../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4)
 
 This interaction showcases a fitness recap story screen where a major statistic is revealed. It starts with a blurred, rolling odometer-style ticker that spins rapidly in neon green. As it slows down, the blur clears, and the numbers snap sharply into place to reveal &#x27;5,151&#x27;. Once the counter settles, additional contextual text blocks fade and slide up slightly in a staggered sequence, guiding the user&#x27;s eye down the screen.
 
-### [Fitness Wrapped Steps Count Up Animation](../../shots/0909/DESIGN.md)
+### [Fitness Wrapped Steps Count Up Animation](../../references/1411828184/DESIGN.md)
 
 [<img src="../../../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4)
 
@@ -50,6 +52,6 @@ Frequently sampled colors across the clips include `#030201` `#030202` `#192101`
 
 ## All examples
 
-- [Shots 0915 · Fitness Wrapped Into Circle Icon Formation Animation](../../shots/0915/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4)
-- [Shots 0909 · Fitness Wrapped Steps Count Up Animation](../../shots/0909/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4)
-- [Shots 0906 · Fitness Wrapped Minutes Count Up Animation](../../shots/0906/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4)
+- [Shots 1311617203 · Fitness Wrapped Into Circle Icon Formation Animation](../../references/1311617203/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4)
+- [Shots 1411828184 · Fitness Wrapped Steps Count Up Animation](../../references/1411828184/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4)
+- [Shots 1401802095 · Fitness Wrapped Minutes Count Up Animation](../../references/1401802095/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4)

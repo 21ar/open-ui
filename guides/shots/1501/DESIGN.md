@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1501)
+[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1641712966)
 
-# Shots 1501 · Namma Yatri NammaTransit Feature Intro Animation
+# Shots 1641712966 · Namma Yatri NammaTransit Feature Intro Animation
 
 [<img src="../../../library/by-app/Namma%20Yatri/shots/1501-namma-yatri-nammatransit-feature-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Namma%20Yatri/shots/1501-namma-yatri-nammatransit-feature-intro-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1163 · Toss Verification Code Shimmer Animation · Poster
+# Shots 1390079480 · Toss Verification Code Shimmer Animation · Poster
 
 <img src="../../../library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1163 · Toss Verification Code Shimmer Animation](../../shots/1163/DESIGN.md)
+- Poster · [Shots 1390079480 · Toss Verification Code Shimmer Animation](../../references/1390079480/DESIGN.md)
 
 On the verification code entry screen, the six empty input boxes feature a continuous, soft horizontal shimmer sweep from left to right. This idle animation, paired with a blinking blue cursor in the first slot, provides a highly polished visual cue that the interface is active and ready for user input without being distracting.
 

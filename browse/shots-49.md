@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4"><img src="../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-haptic-1d9a36b5.md"><strong>Haptic</strong></a><br><a href="../browse/shots-49.md#entry-0434">Haptic Onboarding Cards</a></td><td width="33%" valign="top"><a href="../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4"><img src="../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-weather-284af3e8.md"><strong>Weather</strong></a><br><a href="../browse/shots-49.md#entry-0436">Apple Weather Watch Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4"><img src="../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-compass-9d5c8e51.md"><strong>Compass</strong></a><br><a href="../browse/shots-49.md#entry-0437">Apple Compass Watch Gyroscope</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-49.md#entry-0438">Telegram Pull Up to Jump Channel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4"><img src="../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-soundcloud-8720319e.md"><strong>SoundCloud</strong></a><br><a href="../browse/shots-49.md#entry-0448">SoundCloud Drag Waveform Seekbar</a></td><td width="33%" valign="top"><a href="../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/video.mp4"><img src="../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-music-59d0dc19.md"><strong>YouTube Music</strong></a><br><a href="../browse/shots-49.md#entry-0439">YouTube Music Tab Switch Background</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4"><img src="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hipstamatic-fad2ff17.md"><strong>Hipstamatic</strong></a><br><a href="../browse/shots-49.md#entry-0447">Hipstamatic Permissions Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/video.mp4"><img src="../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-thrum-22ecb547.md"><strong>Thrum</strong></a><br><a href="../browse/shots-49.md#entry-0441">Thrum Get Started Steps Story Slides</a></td><td width="33%" valign="top"><a href="../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/video.mp4"><img src="../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-thrum-22ecb547.md"><strong>Thrum</strong></a><br><a href="../browse/shots-49.md#entry-0442">Thrum Browse Feelings Carousel</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4"><img src="../library/by-app/Medium/shots/0443-medium-clap-count-pop/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-medium-d404968e.md"><strong>Medium</strong></a><br><a href="../browse/shots-49.md#entry-0443">Medium Clap Count Pop</a></td><td width="33%" valign="top"><a href="../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/video.mp4"><img src="../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-five-cents-b08a19b4.md"><strong>Five Cents</strong></a><br><a href="../browse/shots-49.md#entry-0444">Five Cents Add Expense Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/video.mp4"><img src="../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-five-cents-b08a19b4.md"><strong>Five Cents</strong></a><br><a href="../browse/shots-49.md#entry-0446">Five Cents Delete Transaction Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/video.mp4"><img src="../library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-canopi-57c80978.md"><strong>Canopi</strong></a><br><a href="../browse/shots-49.md#entry-0445">Canopi Add Stickers to Date</a></td><td width="33%" valign="top"><a href="../library/by-app/GrowPal/shots/0449-growpal-watch-scroll/video.mp4"><img src="../library/by-app/GrowPal/shots/0449-growpal-watch-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-growpal-387cce32.md"><strong>GrowPal</strong></a><br><a href="../browse/shots-49.md#entry-0449">GrowPal Watch Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/video.mp4"><img src="../library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-49.md#entry-0451">Apple Watch Apps Switch Scroll</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/video.mp4"><img src="../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindfulness-19303e1f.md"><strong>Mindfulness</strong></a><br><a href="../browse/shots-49.md#entry-0452">Mindfulness Inhale Exhale Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/video.mp4"><img src="../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunlitt-af97d34c.md"><strong>Sunlitt</strong></a><br><a href="../browse/shots-49.md#entry-0454">Sunlit Watch Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4"><img src="../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mimo-b03d802b.md"><strong>Mimo</strong></a><br><a href="../browse/shots-49.md#entry-0455">Mimo Onboarding Step Progress Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4"><img src="../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-maps-204a9876.md"><strong>Apple Maps</strong></a><br><a href="../browse/shots-49.md#entry-0474">Apple Maps Route Direction Top Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Happier/shots/0473-happier-splash-to-get-started/video.mp4"><img src="../library/by-app/Happier/shots/0473-happier-splash-to-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happier-06156745.md"><strong>Happier</strong></a><br><a href="../browse/shots-49.md#entry-0473">Happier Splash to Get Started</a></td><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0457-breathwrk-hold-to-inhale-exhale-interaction/video.mp4"><img src="../library/by-app/Breathwrk/shots/0457-breathwrk-hold-to-inhale-exhale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-49.md#entry-0457">Breathwrk Hold to Inhale Exhale Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Agora/shots/0472-agora-podcast-player-interaction/video.mp4"><img src="../library/by-app/Agora/shots/0472-agora-podcast-player-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agora-809cae57.md"><strong>Agora</strong></a><br><a href="../browse/shots-49.md#entry-0472">Agora Podcast Player Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4"><img src="../library/by-app/Mimo/shots/0458-mimo-experience-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mimo-b03d802b.md"><strong>Mimo</strong></a><br><a href="../browse/shots-49.md#entry-0458">Mimo Experience Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/video.mp4"><img src="../library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-49.md#entry-0459">Spotify for Podcasters Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4"><img src="../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-haptic-1d9a36b5.md"><strong>Haptic</strong></a><br><a href="../browse/shots-49.md#entry-1176663592">Haptic Onboarding Cards</a></td><td width="33%" valign="top"><a href="../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4"><img src="../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-weather-284af3e8.md"><strong>Weather</strong></a><br><a href="../browse/shots-49.md#entry-1109437125">Apple Weather Watch Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4"><img src="../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-compass-9d5c8e51.md"><strong>Compass</strong></a><br><a href="../browse/shots-49.md#entry-1787026837">Apple Compass Watch Gyroscope</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-49.md#entry-1031079627">Telegram Pull Up to Jump Channel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4"><img src="../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-soundcloud-8720319e.md"><strong>SoundCloud</strong></a><br><a href="../browse/shots-49.md#entry-1365151233">SoundCloud Drag Waveform Seekbar</a></td><td width="33%" valign="top"><a href="../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/video.mp4"><img src="../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-music-59d0dc19.md"><strong>YouTube Music</strong></a><br><a href="../browse/shots-49.md#entry-1311556708">YouTube Music Tab Switch Background</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4"><img src="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hipstamatic-fad2ff17.md"><strong>Hipstamatic</strong></a><br><a href="../browse/shots-49.md#entry-1209251188">Hipstamatic Permissions Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/video.mp4"><img src="../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-thrum-22ecb547.md"><strong>Thrum</strong></a><br><a href="../browse/shots-49.md#entry-1636684736">Thrum Get Started Steps Story Slides</a></td><td width="33%" valign="top"><a href="../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/video.mp4"><img src="../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-thrum-22ecb547.md"><strong>Thrum</strong></a><br><a href="../browse/shots-49.md#entry-1430513115">Thrum Browse Feelings Carousel</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4"><img src="../library/by-app/Medium/shots/0443-medium-clap-count-pop/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-medium-d404968e.md"><strong>Medium</strong></a><br><a href="../browse/shots-49.md#entry-1100685695">Medium Clap Count Pop</a></td><td width="33%" valign="top"><a href="../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/video.mp4"><img src="../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-five-cents-b08a19b4.md"><strong>Five Cents</strong></a><br><a href="../browse/shots-49.md#entry-1539304572">Five Cents Add Expense Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/video.mp4"><img src="../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-five-cents-b08a19b4.md"><strong>Five Cents</strong></a><br><a href="../browse/shots-49.md#entry-1373608042">Five Cents Delete Transaction Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/video.mp4"><img src="../library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-canopi-57c80978.md"><strong>Canopi</strong></a><br><a href="../browse/shots-49.md#entry-1084052920">Canopi Add Stickers to Date</a></td><td width="33%" valign="top"><a href="../library/by-app/GrowPal/shots/0449-growpal-watch-scroll/video.mp4"><img src="../library/by-app/GrowPal/shots/0449-growpal-watch-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-growpal-387cce32.md"><strong>GrowPal</strong></a><br><a href="../browse/shots-49.md#entry-1810721124">GrowPal Watch Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/video.mp4"><img src="../library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-49.md#entry-1983475997">Apple Watch Apps Switch Scroll</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/video.mp4"><img src="../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindfulness-19303e1f.md"><strong>Mindfulness</strong></a><br><a href="../browse/shots-49.md#entry-1829105567">Mindfulness Inhale Exhale Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/video.mp4"><img src="../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunlitt-af97d34c.md"><strong>Sunlitt</strong></a><br><a href="../browse/shots-49.md#entry-1225061830">Sunlit Watch Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4"><img src="../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mimo-b03d802b.md"><strong>Mimo</strong></a><br><a href="../browse/shots-49.md#entry-1046264606">Mimo Onboarding Step Progress Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4"><img src="../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-maps-204a9876.md"><strong>Apple Maps</strong></a><br><a href="../browse/shots-49.md#entry-1552325629">Apple Maps Route Direction Top Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Happier/shots/0473-happier-splash-to-get-started/video.mp4"><img src="../library/by-app/Happier/shots/0473-happier-splash-to-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happier-06156745.md"><strong>Happier</strong></a><br><a href="../browse/shots-49.md#entry-1602914566">Happier Splash to Get Started</a></td><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0457-breathwrk-hold-to-inhale-exhale-interaction/video.mp4"><img src="../library/by-app/Breathwrk/shots/0457-breathwrk-hold-to-inhale-exhale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-49.md#entry-1221219222">Breathwrk Hold to Inhale Exhale Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Agora/shots/0472-agora-podcast-player-interaction/video.mp4"><img src="../library/by-app/Agora/shots/0472-agora-podcast-player-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agora-809cae57.md"><strong>Agora</strong></a><br><a href="../browse/shots-49.md#entry-1916179756">Agora Podcast Player Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4"><img src="../library/by-app/Mimo/shots/0458-mimo-experience-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mimo-b03d802b.md"><strong>Mimo</strong></a><br><a href="../browse/shots-49.md#entry-1232315753">Mimo Experience Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/video.mp4"><img src="../library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-49.md#entry-1657347007">Spotify for Podcasters Splash</a></td></tr>
 </table>
 
 [1](shots.md)　 [46](shots-46.md)　 [47](shots-47.md)　 [48](shots-48.md)　 **49**　 [50](shots-50.md)　 [51](shots-51.md)　 [52](shots-52.md)　 [91](shots-91.md)
 
-## Entry 0434
+<a id="entry-0434"></a>
+## Entry 1176663592
 
 **Haptic Onboarding Cards**　 ·　 [Play video](../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0434/DESIGN.md) · [App design](../guides/apps/haptic-1d9a36b5/DESIGN.md)
+[Design guide](../guides/references/1176663592/DESIGN.md) · [App design](../guides/apps/haptic-1d9a36b5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Haptic Onboarding Cards” for my current project. Read Shots ID 0434 in library/index/shots.json and inspect library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4. Review guides/shots/0434/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Haptic Onboarding Cards” for my current project. Look up OpenUI reference 1176663592 in library/index/shots.json and inspect library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4. Review guides/references/1176663592/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This onboarding flow uses a horizontal card carousel where upcoming steps peek f
 
 </details>
 
-## Entry 0436
+<a id="entry-0436"></a>
+## Entry 1109437125
 
 **Apple Weather Watch Scroll**　 ·　 [Play video](../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4)　 ·　 946 × 960　 ·　 24.7 s
 
-[Design guide](../guides/shots/0436/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md)
+[Design guide](../guides/references/1109437125/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Weather Watch Scroll” for my current project. Read Shots ID 0436 in library/index/shots.json and inspect library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4. Review guides/shots/0436/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Weather Watch Scroll” for my current project. Look up OpenUI reference 1109437125 in library/index/shots.json and inspect library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4. Review guides/references/1109437125/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases the watchOS Weather app&#x27;s navigation model. Tapp
 
 </details>
 
-## Entry 0437
+<a id="entry-0437"></a>
+## Entry 1787026837
 
 **Apple Compass Watch Gyroscope**　 ·　 [Play video](../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4)　 ·　 942 × 960　 ·　 20.2 s
 
-[Design guide](../guides/shots/0437/DESIGN.md) · [App design](../guides/apps/compass-9d5c8e51/DESIGN.md)
+[Design guide](../guides/references/1787026837/DESIGN.md) · [App design](../guides/apps/compass-9d5c8e51/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Compass Watch Gyroscope” for my current project. Read Shots ID 0437 in library/index/shots.json and inspect library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4. Review guides/shots/0437/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Compass Watch Gyroscope” for my current project. Look up OpenUI reference 1787026837 in library/index/shots.json and inspect library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4. Review guides/references/1787026837/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction showcases the fluid transitions within the Apple Watch Compass 
 
 </details>
 
-## Entry 0438
+<a id="entry-0438"></a>
+## Entry 1031079627
 
 **Telegram Pull Up to Jump Channel Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0438/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1031079627/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Pull Up to Jump Channel Interaction” for my current project. Read Shots ID 0438 in library/index/shots.json and inspect library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/video.mp4. Review guides/shots/0438/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Pull Up to Jump Channel Interaction” for my current project. Look up OpenUI reference 1031079627 in library/index/shots.json and inspect library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/video.mp4. Review guides/references/1031079627/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ When a user reaches the bottom of a Telegram channel and continues to drag upwar
 
 </details>
 
-## Entry 0448
+<a id="entry-0448"></a>
+## Entry 1365151233
 
 **SoundCloud Drag Waveform Seekbar**　 ·　 [Play video](../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4)　 ·　 2000 × 2000　 ·　 11.2 s
 
-[Design guide](../guides/shots/0448/DESIGN.md) · [App design](../guides/apps/soundcloud-8720319e/DESIGN.md)
+[Design guide](../guides/references/1365151233/DESIGN.md) · [App design](../guides/apps/soundcloud-8720319e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “SoundCloud Drag Waveform Seekbar” for my current project. Read Shots ID 0448 in library/index/shots.json and inspect library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4. Review guides/shots/0448/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “SoundCloud Drag Waveform Seekbar” for my current project. Look up OpenUI reference 1365151233 in library/index/shots.json and inspect library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4. Review guides/references/1365151233/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ When dragging the waveform seekbar, the player interface dynamically transitions
 
 </details>
 
-## Entry 0439
+<a id="entry-0439"></a>
+## Entry 1311556708
 
 **YouTube Music Tab Switch Background**　 ·　 [Play video](../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/video.mp4)　 ·　 2000 × 2000　 ·　 12.4 s
 
-[Design guide](../guides/shots/0439/DESIGN.md) · [App design](../guides/apps/youtube-music-59d0dc19/DESIGN.md)
+[Design guide](../guides/references/1311556708/DESIGN.md) · [App design](../guides/apps/youtube-music-59d0dc19/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “YouTube Music Tab Switch Background” for my current project. Read Shots ID 0439 in library/index/shots.json and inspect library/by-app/YouTube Music/shots/0439-youtube-music-tab-switch-background/video.mp4. Review guides/shots/0439/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “YouTube Music Tab Switch Background” for my current project. Look up OpenUI reference 1311556708 in library/index/shots.json and inspect library/by-app/YouTube Music/shots/0439-youtube-music-tab-switch-background/video.mp4. Review guides/references/1311556708/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ In YouTube Music, tapping different mood filter chips at the top of the screen t
 
 </details>
 
-## Entry 0447
+<a id="entry-0447"></a>
+## Entry 1209251188
 
 **Hipstamatic Permissions Sequence**　 ·　 [Play video](../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 22.9 s
 
-[Design guide](../guides/shots/0447/DESIGN.md) · [App design](../guides/apps/hipstamatic-fad2ff17/DESIGN.md)
+[Design guide](../guides/references/1209251188/DESIGN.md) · [App design](../guides/apps/hipstamatic-fad2ff17/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hipstamatic Permissions Sequence” for my current project. Read Shots ID 0447 in library/index/shots.json and inspect library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4. Review guides/shots/0447/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hipstamatic Permissions Sequence” for my current project. Look up OpenUI reference 1209251188 in library/index/shots.json and inspect library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4. Review guides/references/1209251188/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ Focus, Engagement
 
 </details>
 
-## Entry 0441
+<a id="entry-0441"></a>
+## Entry 1636684736
 
 **Thrum Get Started Steps Story Slides**　 ·　 [Play video](../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/video.mp4)　 ·　 2000 × 2000　 ·　 13.6 s
 
-[Design guide](../guides/shots/0441/DESIGN.md) · [App design](../guides/apps/thrum-22ecb547/DESIGN.md)
+[Design guide](../guides/references/1636684736/DESIGN.md) · [App design](../guides/apps/thrum-22ecb547/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Thrum Get Started Steps Story Slides” for my current project. Read Shots ID 0441 in library/index/shots.json and inspect library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/video.mp4. Review guides/shots/0441/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Thrum Get Started Steps Story Slides” for my current project. Look up OpenUI reference 1636684736 in library/index/shots.json and inspect library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/video.mp4. Review guides/references/1636684736/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ This onboarding flow guides users through a setup process using a series of sequ
 
 </details>
 
-## Entry 0442
+<a id="entry-0442"></a>
+## Entry 1430513115
 
 **Thrum Browse Feelings Carousel**　 ·　 [Play video](../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/video.mp4)　 ·　 2000 × 2000　 ·　 23.4 s
 
-[Design guide](../guides/shots/0442/DESIGN.md) · [App design](../guides/apps/thrum-22ecb547/DESIGN.md)
+[Design guide](../guides/references/1430513115/DESIGN.md) · [App design](../guides/apps/thrum-22ecb547/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Thrum Browse Feelings Carousel” for my current project. Read Shots ID 0442 in library/index/shots.json and inspect library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/video.mp4. Review guides/shots/0442/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Thrum Browse Feelings Carousel” for my current project. Look up OpenUI reference 1430513115 in library/index/shots.json and inspect library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/video.mp4. Review guides/references/1430513115/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ This interaction showcases a horizontal carousel used to browse ambient soundsca
 
 </details>
 
-## Entry 0443
+<a id="entry-0443"></a>
+## Entry 1100685695
 
 **Medium Clap Count Pop**　 ·　 [Play video](../library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0443/DESIGN.md) · [App design](../guides/apps/medium-d404968e/DESIGN.md)
+[Design guide](../guides/references/1100685695/DESIGN.md) · [App design](../guides/apps/medium-d404968e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Medium Clap Count Pop” for my current project. Read Shots ID 0443 in library/index/shots.json and inspect library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4. Review guides/shots/0443/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Medium Clap Count Pop” for my current project. Look up OpenUI reference 1100685695 in library/index/shots.json and inspect library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4. Review guides/references/1100685695/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ When holding down the clap button, a green circular badge emerges above the icon
 
 </details>
 
-## Entry 0444
+<a id="entry-0444"></a>
+## Entry 1539304572
 
 **Five Cents Add Expense Sheet**　 ·　 [Play video](../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0444/DESIGN.md) · [App design](../guides/apps/five-cents-b08a19b4/DESIGN.md)
+[Design guide](../guides/references/1539304572/DESIGN.md) · [App design](../guides/apps/five-cents-b08a19b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Five Cents Add Expense Sheet” for my current project. Read Shots ID 0444 in library/index/shots.json and inspect library/by-app/Five Cents/shots/0444-five-cents-add-expense-sheet/video.mp4. Review guides/shots/0444/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Five Cents Add Expense Sheet” for my current project. Look up OpenUI reference 1539304572 in library/index/shots.json and inspect library/by-app/Five Cents/shots/0444-five-cents-add-expense-sheet/video.mp4. Review guides/references/1539304572/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ When the user taps the bottom sheet, it slides up to reveal a custom keypad and 
 
 </details>
 
-## Entry 0446
+<a id="entry-0446"></a>
+## Entry 1373608042
 
 **Five Cents Delete Transaction Sheet**　 ·　 [Play video](../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0446/DESIGN.md) · [App design](../guides/apps/five-cents-b08a19b4/DESIGN.md)
+[Design guide](../guides/references/1373608042/DESIGN.md) · [App design](../guides/apps/five-cents-b08a19b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Five Cents Delete Transaction Sheet” for my current project. Read Shots ID 0446 in library/index/shots.json and inspect library/by-app/Five Cents/shots/0446-five-cents-delete-transaction-sheet/video.mp4. Review guides/shots/0446/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Five Cents Delete Transaction Sheet” for my current project. Look up OpenUI reference 1373608042 in library/index/shots.json and inspect library/by-app/Five Cents/shots/0446-five-cents-delete-transaction-sheet/video.mp4. Review guides/references/1373608042/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ Upon tapping the delete button inside the transaction detail bottom sheet, the s
 
 </details>
 
-## Entry 0445
+<a id="entry-0445"></a>
+## Entry 1084052920
 
 **Canopi Add Stickers to Date**　 ·　 [Play video](../library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/video.mp4)　 ·　 2000 × 2000　 ·　 17.1 s
 
-[Design guide](../guides/shots/0445/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
+[Design guide](../guides/references/1084052920/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Canopi Add Stickers to Date” for my current project. Read Shots ID 0445 in library/index/shots.json and inspect library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/video.mp4. Review guides/shots/0445/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Canopi Add Stickers to Date” for my current project. Look up OpenUI reference 1084052920 in library/index/shots.json and inspect library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/video.mp4. Review guides/references/1084052920/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ Tapping the plus button slides up an emoji keyboard bottom sheet. Selecting emoj
 
 </details>
 
-## Entry 0449
+<a id="entry-0449"></a>
+## Entry 1810721124
 
 **GrowPal Watch Scroll**　 ·　 [Play video](../library/by-app/GrowPal/shots/0449-growpal-watch-scroll/video.mp4)　 ·　 960 × 960　 ·　 14.8 s
 
-[Design guide](../guides/shots/0449/DESIGN.md) · [App design](../guides/apps/growpal-387cce32/DESIGN.md)
+[Design guide](../guides/references/1810721124/DESIGN.md) · [App design](../guides/apps/growpal-387cce32/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GrowPal Watch Scroll” for my current project. Read Shots ID 0449 in library/index/shots.json and inspect library/by-app/GrowPal/shots/0449-growpal-watch-scroll/video.mp4. Review guides/shots/0449/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GrowPal Watch Scroll” for my current project. Look up OpenUI reference 1810721124 in library/index/shots.json and inspect library/by-app/GrowPal/shots/0449-growpal-watch-scroll/video.mp4. Review guides/references/1810721124/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ This watch interaction showcases a vertical paging scroll between colorful healt
 
 </details>
 
-## Entry 0451
+<a id="entry-0451"></a>
+## Entry 1983475997
 
 **Apple Watch Apps Switch Scroll**　 ·　 [Play video](../library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/video.mp4)　 ·　 960 × 960　 ·　 6.7 s
 
-[Design guide](../guides/shots/0451/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1983475997/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Watch Apps Switch Scroll” for my current project. Read Shots ID 0451 in library/index/shots.json and inspect library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/video.mp4. Review guides/shots/0451/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Watch Apps Switch Scroll” for my current project. Look up OpenUI reference 1983475997 in library/index/shots.json and inspect library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/video.mp4. Review guides/references/1983475997/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ This interaction showcases the watchOS app switcher, where users scroll vertical
 
 </details>
 
-## Entry 0452
+<a id="entry-0452"></a>
+## Entry 1829105567
 
 **Mindfulness Inhale Exhale Animation**　 ·　 [Play video](../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/video.mp4)　 ·　 950 × 960　 ·　 20.8 s
 
-[Design guide](../guides/shots/0452/DESIGN.md) · [App design](../guides/apps/mindfulness-19303e1f/DESIGN.md)
+[Design guide](../guides/references/1829105567/DESIGN.md) · [App design](../guides/apps/mindfulness-19303e1f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindfulness Inhale Exhale Animation” for my current project. Read Shots ID 0452 in library/index/shots.json and inspect library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/video.mp4. Review guides/shots/0452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindfulness Inhale Exhale Animation” for my current project. Look up OpenUI reference 1829105567 in library/index/shots.json and inspect library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/video.mp4. Review guides/references/1829105567/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ This animation guides breathing through a central geometric flower that expands 
 
 </details>
 
-## Entry 0454
+<a id="entry-0454"></a>
+## Entry 1225061830
 
 **Sunlit Watch Gyroscope**　 ·　 [Play video](../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/video.mp4)　 ·　 960 × 960　 ·　 13.8 s
 
-[Design guide](../guides/shots/0454/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
+[Design guide](../guides/references/1225061830/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sunlit Watch Gyroscope” for my current project. Read Shots ID 0454 in library/index/shots.json and inspect library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/video.mp4. Review guides/shots/0454/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sunlit Watch Gyroscope” for my current project. Look up OpenUI reference 1225061830 in library/index/shots.json and inspect library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/video.mp4. Review guides/references/1225061830/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ The interaction showcases a sun-tracking watch face where tilting the device dyn
 
 </details>
 
-## Entry 0455
+<a id="entry-0455"></a>
+## Entry 1046264606
 
 **Mimo Onboarding Step Progress Animation**　 ·　 [Play video](../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/0455/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md)
+[Design guide](../guides/references/1046264606/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mimo Onboarding Step Progress Animation” for my current project. Read Shots ID 0455 in library/index/shots.json and inspect library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4. Review guides/shots/0455/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mimo Onboarding Step Progress Animation” for my current project. Look up OpenUI reference 1046264606 in library/index/shots.json and inspect library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4. Review guides/references/1046264606/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -371,15 +389,16 @@ Engagement, Improved Learning Outcomes
 
 </details>
 
-## Entry 0474
+<a id="entry-0474"></a>
+## Entry 1552325629
 
 **Apple Maps Route Direction Top Sheet Interaction**　 ·　 [Play video](../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 18.6 s
 
-[Design guide](../guides/shots/0474/DESIGN.md) · [App design](../guides/apps/apple-maps-204a9876/DESIGN.md)
+[Design guide](../guides/references/1552325629/DESIGN.md) · [App design](../guides/apps/apple-maps-204a9876/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Maps Route Direction Top Sheet Interaction” for my current project. Read Shots ID 0474 in library/index/shots.json and inspect library/by-app/Apple Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4. Review guides/shots/0474/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Maps Route Direction Top Sheet Interaction” for my current project. Look up OpenUI reference 1552325629 in library/index/shots.json and inspect library/by-app/Apple Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4. Review guides/references/1552325629/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -390,15 +409,16 @@ When a user taps the top navigation banner, it smoothly expands downwards to rev
 
 </details>
 
-## Entry 0473
+<a id="entry-0473"></a>
+## Entry 1602914566
 
 **Happier Splash to Get Started**　 ·　 [Play video](../library/by-app/Happier/shots/0473-happier-splash-to-get-started/video.mp4)　 ·　 2000 × 2000　 ·　 10.3 s
 
-[Design guide](../guides/shots/0473/DESIGN.md) · [App design](../guides/apps/happier-06156745/DESIGN.md)
+[Design guide](../guides/references/1602914566/DESIGN.md) · [App design](../guides/apps/happier-06156745/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Happier Splash to Get Started” for my current project. Read Shots ID 0473 in library/index/shots.json and inspect library/by-app/Happier/shots/0473-happier-splash-to-get-started/video.mp4. Review guides/shots/0473/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Happier Splash to Get Started” for my current project. Look up OpenUI reference 1602914566 in library/index/shots.json and inspect library/by-app/Happier/shots/0473-happier-splash-to-get-started/video.mp4. Review guides/references/1602914566/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -409,15 +429,16 @@ The interaction begins with a vibrant yellow and pink gradient splash screen dis
 
 </details>
 
-## Entry 0457
+<a id="entry-0457"></a>
+## Entry 1221219222
 
 **Breathwrk Hold to Inhale Exhale Interaction**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0457-breathwrk-hold-to-inhale-exhale-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 27.5 s
 
-[Design guide](../guides/shots/0457/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/references/1221219222/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Hold to Inhale Exhale Interaction” for my current project. Read Shots ID 0457 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0457-breathwrk-hold-to-inhale-exhale-interaction/video.mp4. Review guides/shots/0457/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Hold to Inhale Exhale Interaction” for my current project. Look up OpenUI reference 1221219222 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0457-breathwrk-hold-to-inhale-exhale-interaction/video.mp4. Review guides/references/1221219222/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -428,15 +449,16 @@ This interaction guides users through a lung capacity test. It begins with an in
 
 </details>
 
-## Entry 0472
+<a id="entry-0472"></a>
+## Entry 1916179756
 
 **Agora Podcast Player Interaction**　 ·　 [Play video](../library/by-app/Agora/shots/0472-agora-podcast-player-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 19.3 s
 
-[Design guide](../guides/shots/0472/DESIGN.md) · [App design](../guides/apps/agora-809cae57/DESIGN.md)
+[Design guide](../guides/references/1916179756/DESIGN.md) · [App design](../guides/apps/agora-809cae57/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Agora Podcast Player Interaction” for my current project. Read Shots ID 0472 in library/index/shots.json and inspect library/by-app/Agora/shots/0472-agora-podcast-player-interaction/video.mp4. Review guides/shots/0472/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Agora Podcast Player Interaction” for my current project. Look up OpenUI reference 1916179756 in library/index/shots.json and inspect library/by-app/Agora/shots/0472-agora-podcast-player-interaction/video.mp4. Review guides/references/1916179756/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ This interaction showcases a podcast player interface where scrubbing anywhere o
 
 </details>
 
-## Entry 0458
+<a id="entry-0458"></a>
+## Entry 1232315753
 
 **Mimo Experience Slider**　 ·　 [Play video](../library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0458/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md)
+[Design guide](../guides/references/1232315753/DESIGN.md) · [App design](../guides/apps/mimo-b03d802b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mimo Experience Slider” for my current project. Read Shots ID 0458 in library/index/shots.json and inspect library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4. Review guides/shots/0458/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mimo Experience Slider” for my current project. Look up OpenUI reference 1232315753 in library/index/shots.json and inspect library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4. Review guides/references/1232315753/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ This onboarding screen features a three-step experience slider. As the user drag
 
 </details>
 
-## Entry 0459
+<a id="entry-0459"></a>
+## Entry 1657347007
 
 **Spotify for Podcasters Splash**　 ·　 [Play video](../library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/0459/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1657347007/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify for Podcasters Splash” for my current project. Read Shots ID 0459 in library/index/shots.json and inspect library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/video.mp4. Review guides/shots/0459/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify for Podcasters Splash” for my current project. Look up OpenUI reference 1657347007 in library/index/shots.json and inspect library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/video.mp4. Review guides/references/1657347007/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

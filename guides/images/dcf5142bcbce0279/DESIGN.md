@@ -1,4 +1,4 @@
-# Shots 1722 · Apple Music Replay 2025 Summary Background Animation · Poster
+# Shots 1841634931 · Apple Music Replay 2025 Summary Background Animation · Poster
 
 <img src="../../../library/by-app/Music/shots/1722-apple-music-replay-2025-summary-background-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1722 · Apple Music Replay 2025 Summary Background Animation](../../shots/1722/DESIGN.md)
+- Poster · [Shots 1841634931 · Apple Music Replay 2025 Summary Background Animation](../../references/1841634931/DESIGN.md)
 
 During the Apple Music Replay recap story, content automatically advances through top artists, genres, songs, and albums. As each highlight changes, the fluid background gradient morphs seamlessly through vibrant color palettes (yellow, magenta, cobalt blue, and monochrome). Concurrently, a cluster of circular and rounded-rectangular album art tiles subtly shifts and cycles in the foreground collage, accompanied by typography crossfades.
 

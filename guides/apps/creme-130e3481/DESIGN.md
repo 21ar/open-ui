@@ -8,6 +8,8 @@
 
 Creme is a food and drink app for discovering recipes. The interface features scroll-driven video morphs, inline card expansions, and hand-drawn logo animations.
 
+**OpenUI reference:** 2328776654
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 7.02 s
@@ -16,24 +18,24 @@ Morph (3) · Reveal (3) · Card (2) · Fade (2) · Grow (2) · Player (2) · Tap
 
 ## Input and response
 
-- [Shots 0394](../../shots/0394/DESIGN.md) · This interaction showcases a highly polished scroll-driven transition in a recipe app.
-- [Shots 0395](../../shots/0395/DESIGN.md) · In the Creme recipe app, tapping an inline step preview card triggers a smooth transition where the video card expands to fill the entire screen, transforming into a full-screen video player.
+- [Shots 1449846157](../../references/1449846157/DESIGN.md) · This interaction showcases a highly polished scroll-driven transition in a recipe app.
+- [Shots 1242079948](../../references/1242079948/DESIGN.md) · In the Creme recipe app, tapping an inline step preview card triggers a smooth transition where the video card expands to fill the entire screen, transforming into a full-screen video player.
 
 ## Patterns to study
 
-### [Creme Scroll Recipe Steps Morph](../../shots/0394/DESIGN.md)
+### [Creme Scroll Recipe Steps Morph](../../references/1449846157/DESIGN.md)
 
 [<img src="../../../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/image-0.png" width="184" alt="Reference">](../../../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4)
 
 This interaction showcases a highly polished scroll-driven transition in a recipe app. As the user scrolls through the cooking instructions, a single video player seamlessly morphs, scales, and travels vertically to anchor itself to the currently active step. The video continues playing uninterrupted during this transition. Non-active steps dim in opacity to keep the focus on the current instruction, while the active step is fully lit. This fluid motion guides the reader&#x27;s eye naturally down the page without jarring jumps.
 
-### [Creme Splash](../../shots/0118/DESIGN.md)
+### [Creme Splash](../../references/1215011262/DESIGN.md)
 
 [<img src="../../../library/by-app/Creme/shots/0118-creme-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Creme/shots/0118-creme-splash/video.mp4)
 
 Upon launching the app, a black splash screen displays an abstract, organic white shape in the center. This shape quickly morphs and wiggles, expanding into the playful, hand-drawn &#x27;CREME&#x27; wordmark logo. The movement is fluid and springy, giving the logo a squishy, liquid-like elasticity as it settles into its final stacked form.
 
-### [Creme Recipe Preview Minimise](../../shots/0395/DESIGN.md)
+### [Creme Recipe Preview Minimise](../../references/1242079948/DESIGN.md)
 
 [<img src="../../../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/image-0.png" width="184" alt="Reference">](../../../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#000001` `#0F0C10` `#141215`
 
 ## All examples
 
-- [Shots 0395 · Creme Recipe Preview Minimise](../../shots/0395/DESIGN.md) · [Video](../../../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4)
-- [Shots 0394 · Creme Scroll Recipe Steps Morph](../../shots/0394/DESIGN.md) · [Video](../../../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4)
-- [Shots 0118 · Creme Splash](../../shots/0118/DESIGN.md) · [Video](../../../library/by-app/Creme/shots/0118-creme-splash/video.mp4)
+- [Shots 1242079948 · Creme Recipe Preview Minimise](../../references/1242079948/DESIGN.md) · [Video](../../../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4)
+- [Shots 1449846157 · Creme Scroll Recipe Steps Morph](../../references/1449846157/DESIGN.md) · [Video](../../../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4)
+- [Shots 1215011262 · Creme Splash](../../references/1215011262/DESIGN.md) · [Video](../../../library/by-app/Creme/shots/0118-creme-splash/video.mp4)

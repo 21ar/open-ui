@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1733)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1860638970)
 
-# Shots 1733 · Spotify 2025 Wrapped Badge Reveal Animation
+# Shots 1860638970 · Spotify 2025 Wrapped Badge Reveal Animation
 
 [<img src="../../../library/by-app/Spotify/shots/1733-spotify-2025-wrapped-badge-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1733-spotify-2025-wrapped-badge-reveal-animation/video.mp4)
 

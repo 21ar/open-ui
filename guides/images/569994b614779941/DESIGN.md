@@ -1,4 +1,4 @@
-# Shots 1669 · Alma Onboarding Cards Circular Carousel Illustration Scale Animation · Poster
+# Shots 1956664147 · Alma Onboarding Cards Circular Carousel Illustration Scale Animation · Poster
 
 <img src="../../../library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1669 · Alma Onboarding Cards Circular Carousel Illustration Scale Animation](../../shots/1669/DESIGN.md)
+- Poster · [Shots 1956664147 · Alma Onboarding Cards Circular Carousel Illustration Scale Animation](../../references/1956664147/DESIGN.md)
 
 During onboarding, the app showcases different tracking goals using a central card carousel. As the cards transition automatically, the active card scales down and fades out while the next card scales up and fades in. Simultaneously, a circular background containing food illustrations rotates, bringing new ingredients into view to match the theme. This creates a cohesive, organic, and dynamic transition that makes the onboarding process feel alive and engaging.
 

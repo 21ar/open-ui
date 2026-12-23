@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0213)
+[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1594871292)
 
-# Shots 0213 · Supersonic Achievements Gyroscope
+# Shots 1594871292 · Supersonic Achievements Gyroscope
 
 [<img src="../../../library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/video.mp4)
 

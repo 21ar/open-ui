@@ -14,7 +14,7 @@ Bold (1) · Condensed (1) · Digital (1) · Editorial (1) · Identity (1) · Log
 
 ## Patterns to study
 
-### [Carnilove by Ashfall Studio](../../motion/092/DESIGN.md)
+### [Carnilove by Ashfall Studio](../../references/4495431503/DESIGN.md)
 
 [<img src="../../../library/by-app/Carnilove/motion/092-carnilove-by-ashfall-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Carnilove/motion/092-carnilove-by-ashfall-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#72003E` `#72003B` `#75003E`
 
 ## All examples
 
-- [Motion 092 · Carnilove by Ashfall Studio](../../motion/092/DESIGN.md) · [Video](../../../library/by-app/Carnilove/motion/092-carnilove-by-ashfall-studio/video.mp4)
+- [Motion 4495431503 · Carnilove by Ashfall Studio](../../references/4495431503/DESIGN.md) · [Video](../../../library/by-app/Carnilove/motion/092-carnilove-by-ashfall-studio/video.mp4)

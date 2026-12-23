@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-0382)
+[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1603302094)
 
-# Shots 0382 · Clear Back Screen Morph
+# Shots 1603302094 · Clear Back Screen Morph
 
 [<img src="../../../library/by-app/Clear/shots/0382-clear-back-screen-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4)
 

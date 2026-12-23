@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1257)
+[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1030083020)
 
-# Shots 1257 · Finma Demo Account Setup Check Animation
+# Shots 1030083020 · Finma Demo Account Setup Check Animation
 
 [<img src="../../../library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/video.mp4)
 

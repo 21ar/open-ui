@@ -1,4 +1,4 @@
-# Shots 0089 · Timepage Day View Expand · Poster
+# Shots 1815092257 · Timepage Day View Expand · Poster
 
 <img src="../../../library/by-app/Timepage/shots/0089-timepage-day-view-expand/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0089 · Timepage Day View Expand](../../shots/0089/DESIGN.md)
+- Poster · [Shots 1815092257 · Timepage Day View Expand](../../references/1815092257/DESIGN.md)
 
 When a user taps a day block in the calendar view, the block smoothly expands horizontally to fill the entire screen. This expansion pushes the vertical date sidebar off-screen to the left with an elastic, springy motion. Simultaneously, the floating action button and side menu icon gracefully slide out of view, while the detailed hourly timeline slots fade and slide up into place. The fluid transition uses a highly responsive spring curve, giving the interface a tactile, premium feel characteristic of Moleskine&#x27;s design language.
 

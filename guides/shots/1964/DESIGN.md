@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1964)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1746725157)
 
-# Shots 1964 · Threads Play Audio Vinyl Interaction
+# Shots 1746725157 · Threads Play Audio Vinyl Interaction
 
 [<img src="../../../library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/video.mp4)
 

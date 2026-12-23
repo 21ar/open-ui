@@ -8,6 +8,8 @@
 
 Lottiefiles is a design utility for creators, marketers, designers, and developers to access and animate vector graphics. The interface features multi-step onboarding carousels and typographic splash screen animations.
 
+**OpenUI reference:** 2306086375
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 8.55 s
@@ -16,17 +18,17 @@ Fade (2) · Slide (2) · Text (2) · Button (1) · Carousel (1) · Color (1) · 
 
 ## Input and response
 
-- [Shots 0696](../../shots/0696/DESIGN.md) · Tapping the &#x27;Next&#x27; button triggers a seamless background color transition (shifting from green to blue, yellow, and purple) while the central phone mockup&#x27;s screen content slides and crossfades to showcase different features.
+- [Shots 1109855559](../../references/1109855559/DESIGN.md) · Tapping the &#x27;Next&#x27; button triggers a seamless background color transition (shifting from green to blue, yellow, and purple) while the central phone mockup&#x27;s screen content slides and crossfades to showcase different features.
 
 ## Patterns to study
 
-### [LottieFiles Value Prop Swipes](../../shots/0696/DESIGN.md)
+### [LottieFiles Value Prop Swipes](../../references/1109855559/DESIGN.md)
 
 [<img src="../../../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/image-0.png" width="184" alt="Reference">](../../../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/video.mp4)
 
 This onboarding flow guides users through LottieFiles&#x27; value propositions. Tapping the &#x27;Next&#x27; button triggers a seamless background color transition (shifting from green to blue, yellow, and purple) while the central phone mockup&#x27;s screen content slides and crossfades to showcase different features. Inside the mockup, simulated user interactions, such as dragging stickers or scrolling a grid, bring the product&#x27;s capabilities to life, paired with staggered text transitions and updating page indicators.
 
-### [LottieFiles Splash](../../shots/0702/DESIGN.md)
+### [LottieFiles Splash](../../references/1252077177/DESIGN.md)
 
 [<img src="../../../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#01D2A0` `#E8EAE6`
 
 ## All examples
 
-- [Shots 0702 · LottieFiles Splash](../../shots/0702/DESIGN.md) · [Video](../../../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/video.mp4)
-- [Shots 0696 · LottieFiles Value Prop Swipes](../../shots/0696/DESIGN.md) · [Video](../../../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/video.mp4)
+- [Shots 1252077177 · LottieFiles Splash](../../references/1252077177/DESIGN.md) · [Video](../../../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/video.mp4)
+- [Shots 1109855559 · LottieFiles Value Prop Swipes](../../references/1109855559/DESIGN.md) · [Video](../../../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/video.mp4)

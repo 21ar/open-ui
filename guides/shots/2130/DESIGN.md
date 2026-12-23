@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brick](../../apps/brick-26abf7a4/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2130)
+[Open UI](../../../README.md) · [Brick](../../apps/brick-26abf7a4/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1682315104)
 
-# Shots 2130 · Brick Intro Value Prop Text Flip Interaction
+# Shots 1682315104 · Brick Intro Value Prop Text Flip Interaction
 
 [<img src="../../../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Tinder helps you meet new people nearby and around the world based on your shared interests. Its launch sequence uses a fast diagonal color block transition.
 
+**OpenUI reference:** 2116639714
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 3.47 s
@@ -16,13 +18,13 @@ Logo (2) · 3D (1) · App (1) · Bold (1) · Color (1) · Consumer Brands (1) ·
 
 ## Patterns to study
 
-### [Tinder by Porto Rocha](../../motion/080/DESIGN.md)
+### [Tinder by Porto Rocha](../../references/4238167080/DESIGN.md)
 
 [<img src="../../../library/by-app/Tinder/motion/080-tinder-by-porto-rocha/image-2.png" width="184" alt="Reference">](../../../library/by-app/Tinder/motion/080-tinder-by-porto-rocha/video.mp4)
 
 Porto Rocha&#x27;s identity for Tinder blends editorial serif headlines and raw photography with the iconic flame glyph and punchy red-and-white palette. The motion system pairs rapid photographic cutdowns with tactile 3D elements, such as a revolving chrome flame charm, fluid typography transitions, and in-app interaction previews.
 
-### [Tinder Splash](../../shots/1053/DESIGN.md)
+### [Tinder Splash](../../references/1615522117/DESIGN.md)
 
 [<img src="../../../library/by-app/Tinder/shots/1053-tinder-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tinder/shots/1053-tinder-splash/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#550111` `#B61427`
 
 ## All examples
 
-- [Shots 1053 · Tinder Splash](../../shots/1053/DESIGN.md) · [Video](../../../library/by-app/Tinder/shots/1053-tinder-splash/video.mp4)
-- [Motion 080 · Tinder by Porto Rocha](../../motion/080/DESIGN.md) · [Video](../../../library/by-app/Tinder/motion/080-tinder-by-porto-rocha/video.mp4)
+- [Shots 1615522117 · Tinder Splash](../../references/1615522117/DESIGN.md) · [Video](../../../library/by-app/Tinder/shots/1053-tinder-splash/video.mp4)
+- [Motion 4238167080 · Tinder by Porto Rocha](../../references/4238167080/DESIGN.md) · [Video](../../../library/by-app/Tinder/motion/080-tinder-by-porto-rocha/video.mp4)

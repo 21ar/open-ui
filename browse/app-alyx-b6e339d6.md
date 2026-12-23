@@ -4,7 +4,7 @@
 
 # Alyx
 
-[Read DESIGN.md](../guides/apps/alyx-b6e339d6/DESIGN.md)
+**Reference 2080363176** · [Read DESIGN.md](../guides/references/2080363176/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4"><img src="../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alyx-b6e339d6.md"><strong>Alyx</strong></a><br><a href="../browse/shots.md#entry-1868">Alyx Intro Value Prop Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4"><img src="../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alyx-b6e339d6.md"><strong>Alyx</strong></a><br><a href="../browse/shots-87.md#entry-1865">Alyx Limit Picker Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4"><img src="../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alyx-b6e339d6.md"><strong>Alyx</strong></a><br><a href="../browse/shots.md#entry-1742059759">Alyx Intro Value Prop Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4"><img src="../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alyx-b6e339d6.md"><strong>Alyx</strong></a><br><a href="../browse/shots-87.md#entry-1275814792">Alyx Limit Picker Interaction</a></td></tr>
 </table>
 

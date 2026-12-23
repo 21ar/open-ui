@@ -1,4 +1,4 @@
-# Shots 0867 · Unwind Lotus Breathing Animation · Poster
+# Shots 1948395460 · Unwind Lotus Breathing Animation · Poster
 
 <img src="../../../library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0867 · Unwind Lotus Breathing Animation](../../shots/0867/DESIGN.md)
+- Poster · [Shots 1948395460 · Unwind Lotus Breathing Animation](../../references/1948395460/DESIGN.md)
 
 An elegant, looping breathing guide animation featuring a stylized lotus flower. The petals smoothly scale outward and increase in opacity during the inhale phase, then gently contract and fade during the exhale phase. The background features a serene landscape with a sailboat silhouette, creating a calming atmosphere for mindfulness and meditation.
 

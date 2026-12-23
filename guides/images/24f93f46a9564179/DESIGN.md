@@ -1,4 +1,4 @@
-# Shots 0370 · Push Start Workout Timer Countdown Animation · Poster
+# Shots 1293477807 · Push Start Workout Timer Countdown Animation · Poster
 
 <img src="../../../library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0370 · Push Start Workout Timer Countdown Animation](../../shots/0370/DESIGN.md)
+- Poster · [Shots 1293477807 · Push Start Workout Timer Countdown Animation](../../references/1293477807/DESIGN.md)
 
 When the user taps the start workout button, the dashboard smoothly blurs into the background, bringing a setup prompt into focus. Tapping start workout again triggers a full-screen countdown (3, 2, 1) that flashes between high-contrast light and dark states. This rhythmic flashing creates a strong visual cue that prepares the user to begin their exercise, culminating in a smooth fade-in of the active workout tracking interface.
 

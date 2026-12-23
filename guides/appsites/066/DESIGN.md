@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WebHaptics](../../apps/webhaptics-7281a34c/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-066)
+[Open UI](../../../README.md) · [WebHaptics](../../apps/webhaptics-7281a34c/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3984465446)
 
-# App Sites 066 · WebHaptics Emoji Burst Interaction
+# App Sites 3984465446 · WebHaptics Emoji Burst Interaction
 
 [<img src="../../../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/video.mp4)
 

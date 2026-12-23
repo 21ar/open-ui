@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0838)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1583022289)
 
-# Shots 0838 · Duolingo Ruler Drag Interaction
+# Shots 1583022289 · Duolingo Ruler Drag Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/video.mp4)
 

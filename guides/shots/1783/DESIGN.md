@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1783)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1122731057)
 
-# Shots 1783 · Swiggy Dineout DineCash Toggle Interaction
+# Shots 1122731057 · Swiggy Dineout DineCash Toggle Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/video.mp4)
 

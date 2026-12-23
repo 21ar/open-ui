@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0982)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1158371687)
 
-# Shots 0982 · Monopoly Go Shelf Unlock Animation
+# Shots 1158371687 · Monopoly Go Shelf Unlock Animation
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0982-monopoly-go-shelf-unlock-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0982-monopoly-go-shelf-unlock-animation/video.mp4)
 

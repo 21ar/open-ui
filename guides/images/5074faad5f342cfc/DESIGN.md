@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [AgentMail](../../apps/agentmail-cabf7a9f/DESIGN.md)
-- Supporting image · [Motion 126 · AgentMail by HEX](../../motion/126/DESIGN.md)
+- Supporting image · [Motion 4343041138 · AgentMail by HEX](../../references/4343041138/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0217)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1579220942)
 
-# Shots 0217 · CRED Rewards Wheel
+# Shots 1579220942 · CRED Rewards Wheel
 
 [<img src="../../../library/by-app/CRED/shots/0217-cred-rewards-wheel/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0217-cred-rewards-wheel/video.mp4)
 

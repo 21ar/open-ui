@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0127)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1712959032)
 
-# Shots 0127 · Monopoly Go Free Cash
+# Shots 1712959032 · Monopoly Go Free Cash
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0127-monopoly-go-free-cash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0127-monopoly-go-free-cash/video.mp4)
 

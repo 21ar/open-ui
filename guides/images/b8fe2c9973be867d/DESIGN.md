@@ -1,4 +1,4 @@
-# Shots 0028 · Ather Splash · Poster
+# Shots 1094543957 · Ather Splash · Poster
 
 <img src="../../../library/by-app/Ather/shots/0028-ather-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0028 · Ather Splash](../../shots/0028/DESIGN.md)
+- Poster · [Shots 1094543957 · Ather Splash](../../references/1094543957/DESIGN.md)
 
 The interaction begins with a black splash screen featuring the white &#x27;ATHER&#x27; logo. A white block slides up from the bottom, transitioning the screen to white, where the text &#x27;A whole New Experience&#x27; fades in. This is followed by a rapid transition to a pink screen displaying abstract wireframe blocks that scale and slide into place. Finally, the pink interface scales down and recedes as the dark-themed main dashboard slides up, revealing the fully populated vehicle status, map navigation bar, and a bottom sheet.
 

@@ -4,7 +4,7 @@
 
 # Superchat
 
-[Read DESIGN.md](../guides/apps/superchat-9097dcd1/DESIGN.md)
+**Reference 2715522624** · [Read DESIGN.md](../guides/references/2715522624/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4"><img src="../library/by-app/Superchat/shots/0569-superchat-welcome-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superchat-9097dcd1.md"><strong>Superchat</strong></a><br><a href="../browse/shots-18.md#entry-0569">Superchat Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4"><img src="../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superchat-9097dcd1.md"><strong>Superchat</strong></a><br><a href="../browse/shots-53.md#entry-0568">Superchat Message Text Size Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4"><img src="../library/by-app/Superchat/shots/0569-superchat-welcome-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superchat-9097dcd1.md"><strong>Superchat</strong></a><br><a href="../browse/shots-18.md#entry-1090677313">Superchat Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4"><img src="../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superchat-9097dcd1.md"><strong>Superchat</strong></a><br><a href="../browse/shots-53.md#entry-1031163873">Superchat Message Text Size Slider</a></td></tr>
 </table>
 

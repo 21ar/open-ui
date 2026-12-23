@@ -1,4 +1,4 @@
-# Shots 1202 · CRED Collected Badges Animation · Poster
+# Shots 1321843188 · CRED Collected Badges Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/1202-cred-collected-badges-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1202 · CRED Collected Badges Animation](../../shots/1202/DESIGN.md)
+- Poster · [Shots 1321843188 · CRED Collected Badges Animation](../../references/1321843188/DESIGN.md)
 
 This intro sequence showcases earned badges before revealing the user&#x27;s credit score. It starts with a series of highly detailed, skeuomorphic 3D metallic badges that rapidly scale down, rotate, and morph into one another with springy physics. Once the badge sequence completes, the final badge expands and dissolves into a circular progress gauge that draws in with a multi-colored gradient. Simultaneously, the credit score numbers drop in with a subtle 3D metallic bounce, creating a rewarding and premium gamified experience.
 

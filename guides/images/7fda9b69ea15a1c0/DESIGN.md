@@ -1,4 +1,4 @@
-# Shots 1162 · Neuecast Snap Scroll Convert to Mini Player Interaction · Poster
+# Shots 1255459263 · Neuecast Snap Scroll Convert to Mini Player Interaction · Poster
 
 <img src="../../../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1162 · Neuecast Snap Scroll Convert to Mini Player Interaction](../../shots/1162/DESIGN.md)
+- Poster · [Shots 1255459263 · Neuecast Snap Scroll Convert to Mini Player Interaction](../../references/1255459263/DESIGN.md)
 
 When the user scrolls down on the podcast episode notes, the full-screen player smoothly collapses. The large title and playback controls slide up and fade out, while the yellow progress bar and compact artwork morph into a sticky mini-player docked at the top of the screen. Scrolling back up reverses this transition, expanding the mini-player back into the full-screen view with a fluid, springy snap.
 

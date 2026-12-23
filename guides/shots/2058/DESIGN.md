@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2058)
+[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1071241581)
 
-# Shots 2058 · Pool Grid to Screenshot Morph Interaction
+# Shots 1071241581 · Pool Grid to Screenshot Morph Interaction
 
 [<img src="../../../library/by-app/Pool/shots/2058-pool-grid-to-screenshot-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pool/shots/2058-pool-grid-to-screenshot-morph-interaction/video.mp4)
 

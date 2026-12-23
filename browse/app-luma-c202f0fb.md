@@ -4,7 +4,7 @@
 
 # Luma
 
-[Read DESIGN.md](../guides/apps/luma-c202f0fb/DESIGN.md)
+**Reference 2998653369** · [Read DESIGN.md](../guides/references/2998653369/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4"><img src="../library/by-app/Luma/shots/0117-luma-create-event-random-theme/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luma-c202f0fb.md"><strong>Luma</strong></a><br><a href="../browse/shots-91.md#entry-0117">Luma Create Event Random Theme</a></td><td width="33%" valign="top"><a href="../library/by-app/Luma/shots/0020-luma-splash/video.mp4"><img src="../library/by-app/Luma/shots/0020-luma-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luma-c202f0fb.md"><strong>Luma</strong></a><br><a href="../browse/shots-15.md#entry-0020">Luma Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4"><img src="../library/by-app/Luma/shots/0117-luma-create-event-random-theme/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luma-c202f0fb.md"><strong>Luma</strong></a><br><a href="../browse/shots-91.md#entry-1432511689">Luma Create Event Random Theme</a></td><td width="33%" valign="top"><a href="../library/by-app/Luma/shots/0020-luma-splash/video.mp4"><img src="../library/by-app/Luma/shots/0020-luma-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luma-c202f0fb.md"><strong>Luma</strong></a><br><a href="../browse/shots-15.md#entry-1003411745">Luma Splash</a></td></tr>
 </table>
 

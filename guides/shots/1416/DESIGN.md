@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1416)
+[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1250525198)
 
-# Shots 1416 · Google Gemini Share Camera Screen Feature Popup Animation
+# Shots 1250525198 · Google Gemini Share Camera Screen Feature Popup Animation
 
 [<img src="../../../library/by-app/Google%20Gemini/shots/1416-google-gemini-share-camera-screen-feature-popup-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Gemini/shots/1416-google-gemini-share-camera-screen-feature-popup-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1820)
+[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1455614462)
 
-# Shots 1820 · Quartr Selection Liquid Glass Pulse Interaction
+# Shots 1455614462 · Quartr Selection Liquid Glass Pulse Interaction
 
 [<img src="../../../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2110)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1958657462)
 
-# Shots 2110 · X Campaign Hashtag Based Grok Bot Like Button Interaction
+# Shots 1958657462 · X Campaign Hashtag Based Grok Bot Like Button Interaction
 
 [<img src="../../../library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/video.mp4)
 

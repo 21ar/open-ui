@@ -1,4 +1,4 @@
-# Shots 1199 · Smallcase Credit Limit Black Hole Button Animation · Poster
+# Shots 1842857576 · Smallcase Credit Limit Black Hole Button Animation · Poster
 
 <img src="../../../library/by-app/Smallcase/shots/1199-smallcase-credit-limit-black-hole-button-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1199 · Smallcase Credit Limit Black Hole Button Animation](../../shots/1199/DESIGN.md)
+- Poster · [Shots 1842857576 · Smallcase Credit Limit Black Hole Button Animation](../../references/1842857576/DESIGN.md)
 
 This idle button animation features a primary call-to-action button that acts like a gravitational center. Small, glowing blue particles float in from the surrounding space, accelerating as they get sucked into the button. A soft, radial blue glow pulses gently behind the button, creating depth and drawing the user&#x27;s eye to the primary action without being overly distracting.
 

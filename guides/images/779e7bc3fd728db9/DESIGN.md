@@ -1,4 +1,4 @@
-# Shots 1061 · Stompers Baseball Bat Hit Jump Back Animation · Poster
+# Shots 1717284817 · Stompers Baseball Bat Hit Jump Back Animation · Poster
 
 <img src="../../../library/by-app/Stompers/shots/1061-stompers-baseball-bat-hit-jump-back-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1061 · Stompers Baseball Bat Hit Jump Back Animation](../../shots/1061/DESIGN.md)
+- Poster · [Shots 1717284817 · Stompers Baseball Bat Hit Jump Back Animation](../../references/1717284817/DESIGN.md)
 
 Upon tapping the orange &#x27;BONK!&#x27; button inside the bottom sheet, a dynamic, multi-panel comic-book style sequence is triggered. The panels slide and scale into view with high energy, illustrating a baseball bat swing and impact. Once the sequence finishes, the view returns to the main map screen where the target character is animated flying backward through the air before landing, visually representing the impact of the action.
 

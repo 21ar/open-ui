@@ -4,7 +4,7 @@
 
 # Black
 
-[Read DESIGN.md](../guides/apps/black-b406fb57/DESIGN.md)
+**Reference 2402521567** · [Read DESIGN.md](../guides/references/2402521567/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Black/shots/0103-black-splash/video.mp4"><img src="../library/by-app/Black/shots/0103-black-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-black-b406fb57.md"><strong>Black</strong></a><br><a href="../browse/shots-29.md#entry-0103">Black Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Black/shots/0103-black-splash/video.mp4"><img src="../library/by-app/Black/shots/0103-black-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-black-b406fb57.md"><strong>Black</strong></a><br><a href="../browse/shots-29.md#entry-1667525811">Black Splash</a></td></tr>
 </table>
 

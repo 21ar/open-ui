@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spark](../../apps/spark-85f5955f/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1997)
+[Open UI](../../../README.md) · [Spark](../../apps/spark-85f5955f/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1343942209)
 
-# Shots 1997 · Spark Correct Card Slide Animation
+# Shots 1343942209 · Spark Correct Card Slide Animation
 
 [<img src="../../../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/video.mp4)
 

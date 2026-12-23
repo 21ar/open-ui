@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1934)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1228134877)
 
-# Shots 1934 · Fold Spaces Empty State Animation
+# Shots 1228134877 · Fold Spaces Empty State Animation
 
 [<img src="../../../library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/video.mp4)
 

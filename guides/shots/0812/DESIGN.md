@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0812)
+[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1067033526)
 
-# Shots 0812 · Airlearn Pro Black Friday Pill Text Animation
+# Shots 1067033526 · Airlearn Pro Black Friday Pill Text Animation
 
 [<img src="../../../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1590)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1970897918)
 
-# Shots 1590 · Swiggy One Blck Upgrade Header Animation
+# Shots 1970897918 · Swiggy One Blck Upgrade Header Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/video.mp4)
 

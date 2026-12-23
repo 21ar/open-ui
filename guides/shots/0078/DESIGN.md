@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0078)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1664839028)
 
-# Shots 0078 · Gentler Streak Wellbeing Header
+# Shots 1664839028 · Gentler Streak Wellbeing Header
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0078-gentler-streak-wellbeing-header/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0078-gentler-streak-wellbeing-header/video.mp4)
 

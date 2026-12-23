@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0844)
+[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1451016817)
 
-# Shots 0844 · MD Vinyl Player Play Pause Interaction
+# Shots 1451016817 · MD Vinyl Player Play Pause Interaction
 
 [<img src="../../../library/by-app/MD%20Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Vinyl/shots/0844-md-vinyl-player-play-pause-interaction/video.mp4)
 

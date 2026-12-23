@@ -4,7 +4,7 @@
 
 # MacroFactor
 
-[Read DESIGN.md](../guides/apps/macrofactor-1a41d039/DESIGN.md)
+**Reference 2410761778** · [Read DESIGN.md](../guides/references/2410761778/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4"><img src="../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-macrofactor-1a41d039.md"><strong>MacroFactor</strong></a><br><a href="../browse/shots-5.md#entry-0480">MacroFactor Value Prop Story Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4"><img src="../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-macrofactor-1a41d039.md"><strong>MacroFactor</strong></a><br><a href="../browse/shots-5.md#entry-1061044130">MacroFactor Value Prop Story Interaction</a></td></tr>
 </table>
 

@@ -8,6 +8,8 @@
 
 Zara is a fashion and shopping app for browsing and purchasing clothing collections for women, men, and kids. The interactions include horizontal swipe gestures for department navigation alongside dramatic logo zoom transitions and story style permission sequences.
 
+**OpenUI reference:** 2667838381
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 13.57 s
@@ -16,18 +18,18 @@ Fade (2) · Text (2) · Button (1) · Card (1) · Drag (1) · Logo (1) · Menu (
 
 ## Input and response
 
-- [Shots 1899](../../shots/1899/DESIGN.md) · Tapping &#x27;Enter&#x27; on a black splash screen triggers a dramatic scale-up and fade-out of the Zara logo as the background inverts to white.
-- [Shots 1901](../../shots/1901/DESIGN.md) · The Zara app features a highly tactile menu navigation system where users can swipe horizontally anywhere on the screen to switch between major categories like Woman, Man, Kids, and Perfumes.
+- [Shots 1470933757](../../references/1470933757/DESIGN.md) · Tapping &#x27;Enter&#x27; on a black splash screen triggers a dramatic scale-up and fade-out of the Zara logo as the background inverts to white.
+- [Shots 1344559938](../../references/1344559938/DESIGN.md) · The Zara app features a highly tactile menu navigation system where users can swipe horizontally anywhere on the screen to switch between major categories like Woman, Man, Kids, and Perfumes.
 
 ## Patterns to study
 
-### [Zara Logo Splash to Permissions Story Interaction](../../shots/1899/DESIGN.md)
+### [Zara Logo Splash to Permissions Story Interaction](../../references/1470933757/DESIGN.md)
 
 [<img src="../../../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4)
 
 Tapping &#x27;Enter&#x27; on a black splash screen triggers a dramatic scale-up and fade-out of the Zara logo as the background inverts to white. The app then guides the user through permission screens structured like social media stories, using a segmented progress bar, elegant text fades, and delayed button reveals.
 
-### [Zara Menu Swipe Interaction](../../shots/1901/DESIGN.md)
+### [Zara Menu Swipe Interaction](../../references/1344559938/DESIGN.md)
 
 [<img src="../../../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#FDFDFD` `#070707` `#D8D8D8`
 
 ## All examples
 
-- [Shots 1901 · Zara Menu Swipe Interaction](../../shots/1901/DESIGN.md) · [Video](../../../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4)
-- [Shots 1899 · Zara Logo Splash to Permissions Story Interaction](../../shots/1899/DESIGN.md) · [Video](../../../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4)
+- [Shots 1344559938 · Zara Menu Swipe Interaction](../../references/1344559938/DESIGN.md) · [Video](../../../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4)
+- [Shots 1470933757 · Zara Logo Splash to Permissions Story Interaction](../../references/1470933757/DESIGN.md) · [Video](../../../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4)

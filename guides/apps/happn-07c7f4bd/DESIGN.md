@@ -8,6 +8,8 @@
 
 Happn is a dating lifestyle app for people who want to connect with others based on daily geographical proximity. The interactions use orbiting profile cards in idle animations and vector path expansions during screen transitions.
 
+**OpenUI reference:** 2893965061
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 8.37 s
@@ -16,13 +18,13 @@ Grow (2) · Intro (2) · Logo (2) · Badge (1) · Card (1) · Draw (1) · Empty 
 
 ## Patterns to study
 
-### [Happn Daily Feature Intro Animation](../../shots/1152/DESIGN.md)
+### [Happn Daily Feature Intro Animation](../../references/1426835374/DESIGN.md)
 
 [<img src="../../../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4)
 
 An automated intro sequence transitions a hot air balloon into a bold &#x27;Daily&#x27; logo. Profile cards fade in with a staggered scale, entering a continuous floating orbit. A countdown timer and descriptive text fade in below to complete the empty state.
 
-### [Happn Splash](../../shots/1141/DESIGN.md)
+### [Happn Splash](../../references/1095222906/DESIGN.md)
 
 [<img src="../../../library/by-app/Happn/shots/1141-happn-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Happn/shots/1141-happn-splash/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#100D0C` `#100D0F` `#0F0F0C`
 
 ## All examples
 
-- [Shots 1152 · Happn Daily Feature Intro Animation](../../shots/1152/DESIGN.md) · [Video](../../../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4)
-- [Shots 1141 · Happn Splash](../../shots/1141/DESIGN.md) · [Video](../../../library/by-app/Happn/shots/1141-happn-splash/video.mp4)
+- [Shots 1426835374 · Happn Daily Feature Intro Animation](../../references/1426835374/DESIGN.md) · [Video](../../../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4)
+- [Shots 1095222906 · Happn Splash](../../references/1095222906/DESIGN.md) · [Video](../../../library/by-app/Happn/shots/1141-happn-splash/video.mp4)

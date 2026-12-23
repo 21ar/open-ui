@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gaidelis/motion/102-gaidelis-by-sons-daughters-id/video.mp4"><img src="../library/by-app/Gaidelis/motion/102-gaidelis-by-sons-daughters-id/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-gaidelis-06ef01f5.md"><strong>Gaidelis</strong></a><br><a href="../browse/motion-9.md#entry-102">Gaidelis by Sons &amp; Daughters ID</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gaidelis/motion/102-gaidelis-by-sons-daughters-id/video.mp4"><img src="../library/by-app/Gaidelis/motion/102-gaidelis-by-sons-daughters-id/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-gaidelis-06ef01f5.md"><strong>Gaidelis</strong></a><br><a href="../browse/motion-9.md#entry-4474634344">Gaidelis by Sons &amp; Daughters ID</a></td></tr>
 </table>
 

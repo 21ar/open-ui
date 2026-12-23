@@ -1,4 +1,4 @@
-# Motion 021 · Olla by Recent · Supporting image
+# Motion 4763188253 · Olla by Recent · Supporting image
 
 <img src="../../../library/by-app/Olla/motion/021-olla-by-recent/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 021 · Olla by Recent](../../motion/021/DESIGN.md)
+- Supporting image · [Motion 4763188253 · Olla by Recent](../../references/4763188253/DESIGN.md)
 
 Built around three foundational primitives, circle, square, and triangle, Olla&#x27;s decentralized finance identity establishes a modular visual language across liquid staking web UI, kinetic type, and digital cards. Motion pairs snappy shape morphing and rolling ticker counters with clean typographic cuts to deliver a friendly, accessible entry into crypto staking.
 

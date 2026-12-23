@@ -8,6 +8,8 @@
 
 Sunlitt helps photographers, architects, and outdoor enthusiasts track the sun and analyze shadows. The app uses device tilt and drag gestures to rotate 3D paths, update watch dials, and preview lighting changes.
 
+**OpenUI reference:** 2200861190
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 7.95 s
@@ -16,26 +18,26 @@ Weather (5) · Orbit (4) · 3D (3) · Color (3) · Gyroscope (3) · Icon (3) · 
 
 ## Input and response
 
-- [Shots 0122](../../shots/0122/DESIGN.md) · As the user tilts their device, the gyroscope trigger rotates and tilts the isometric camera perspective.
-- [Shots 0123](../../shots/0123/DESIGN.md) · During onboarding, dragging a vertical slider scrubs a sun icon along a 3D orbital path around a central house.
-- [Shots 0502](../../shots/0502/DESIGN.md) · This interaction showcases a watchOS interface where scrolling or scrubbing through time dynamically updates the UI.
-- [Shots 1331](../../shots/1331/DESIGN.md) · As the user tilts and pans the device in space, a floating 3D directional arrow continuously rotates toward the sun position while spatial time badges and trajectory lines adjust with smooth parallax.
+- [Shots 1432497754](../../references/1432497754/DESIGN.md) · As the user tilts their device, the gyroscope trigger rotates and tilts the isometric camera perspective.
+- [Shots 1739347842](../../references/1739347842/DESIGN.md) · During onboarding, dragging a vertical slider scrubs a sun icon along a 3D orbital path around a central house.
+- [Shots 1960830538](../../references/1960830538/DESIGN.md) · This interaction showcases a watchOS interface where scrolling or scrubbing through time dynamically updates the UI.
+- [Shots 1197240917](../../references/1197240917/DESIGN.md) · As the user tilts and pans the device in space, a floating 3D directional arrow continuously rotates toward the sun position while spatial time badges and trajectory lines adjust with smooth parallax.
 
 ## Patterns to study
 
-### [Sunlitt Scroll Time Tooltip](../../shots/0123/DESIGN.md)
+### [Sunlitt Scroll Time Tooltip](../../references/1739347842/DESIGN.md)
 
 [<img src="../../../library/by-app/Sunlitt/shots/0123-sunlitt-scroll-time-tooltip/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sunlitt/shots/0123-sunlitt-scroll-time-tooltip/video.mp4)
 
 During onboarding, dragging a vertical slider scrubs a sun icon along a 3D orbital path around a central house. The background color transitions seamlessly through daylight, sunset, and night tones, while the time tooltip updates in real-time.
 
-### [Sunlit Arrow Gyroscope Interaction](../../shots/1331/DESIGN.md)
+### [Sunlit Arrow Gyroscope Interaction](../../references/1197240917/DESIGN.md)
 
 [<img src="../../../library/by-app/Sunlitt/shots/1331-sunlit-arrow-gyroscope-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sunlitt/shots/1331-sunlit-arrow-gyroscope-interaction/video.mp4)
 
 This interaction showcases real-time solar positioning using device motion and gyroscope tracking. As the user tilts and pans the device in space, a floating 3D directional arrow continuously rotates toward the sun position while spatial time badges and trajectory lines adjust with smooth parallax.
 
-### [Sunlit Watch Dial Scroll](../../shots/0502/DESIGN.md)
+### [Sunlit Watch Dial Scroll](../../references/1960830538/DESIGN.md)
 
 [<img src="../../../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4)
 
@@ -53,8 +55,8 @@ Frequently sampled colors across the clips include `#FDCC21` `#FAC922` `#78641D`
 
 ## All examples
 
-- [Shots 1331 · Sunlit Arrow Gyroscope Interaction](../../shots/1331/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/1331-sunlit-arrow-gyroscope-interaction/video.mp4)
-- [Shots 0502 · Sunlit Watch Dial Scroll](../../shots/0502/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4)
-- [Shots 0454 · Sunlit Watch Gyroscope](../../shots/0454/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/video.mp4)
-- [Shots 0123 · Sunlitt Scroll Time Tooltip](../../shots/0123/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/0123-sunlitt-scroll-time-tooltip/video.mp4)
-- [Shots 0122 · Sunlitt Gyroscope Sun Position Onboarding](../../shots/0122/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/video.mp4)
+- [Shots 1197240917 · Sunlit Arrow Gyroscope Interaction](../../references/1197240917/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/1331-sunlit-arrow-gyroscope-interaction/video.mp4)
+- [Shots 1960830538 · Sunlit Watch Dial Scroll](../../references/1960830538/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4)
+- [Shots 1225061830 · Sunlit Watch Gyroscope](../../references/1225061830/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/video.mp4)
+- [Shots 1739347842 · Sunlitt Scroll Time Tooltip](../../references/1739347842/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/0123-sunlitt-scroll-time-tooltip/video.mp4)
+- [Shots 1432497754 · Sunlitt Gyroscope Sun Position Onboarding](../../references/1432497754/DESIGN.md) · [Video](../../../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/video.mp4)

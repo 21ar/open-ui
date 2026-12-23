@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Habits](../../apps/not-boring-habits-e22db8d3/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0161)
+[Open UI](../../../README.md) · [Not Boring Habits](../../apps/not-boring-habits-e22db8d3/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1599373911)
 
-# Shots 0161 · Not Boring Habits Onboarding
+# Shots 1599373911 · Not Boring Habits Onboarding
 
 [<img src="../../../library/by-app/Not%20Boring%20Habits/shots/0161-not-boring-habits-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Habits/shots/0161-not-boring-habits-onboarding/video.mp4)
 

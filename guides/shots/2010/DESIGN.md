@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pico Cam](../../apps/pico-cam-dfdc3016/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2010)
+[Open UI](../../../README.md) · [Pico Cam](../../apps/pico-cam-dfdc3016/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1356910711)
 
-# Shots 2010 · Pico Cam Pull Down Notch Camera Interaction
+# Shots 1356910711 · Pico Cam Pull Down Notch Camera Interaction
 
 [<img src="../../../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4)
 

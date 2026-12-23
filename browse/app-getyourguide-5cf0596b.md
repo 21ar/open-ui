@@ -4,7 +4,7 @@
 
 # GetYourGuide
 
-[Read DESIGN.md](../guides/apps/getyourguide-5cf0596b/DESIGN.md)
+**Reference 2278528243** · [Read DESIGN.md](../guides/references/2278528243/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4"><img src="../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-getyourguide-5cf0596b.md"><strong>GetYourGuide</strong></a><br><a href="../browse/shots-89.md#entry-1976">GetYourGuide Logo Splash Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4"><img src="../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-getyourguide-5cf0596b.md"><strong>GetYourGuide</strong></a><br><a href="../browse/shots-89.md#entry-1380898383">GetYourGuide Logo Splash Animation</a></td></tr>
 </table>
 

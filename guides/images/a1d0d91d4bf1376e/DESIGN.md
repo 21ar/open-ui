@@ -1,4 +1,4 @@
-# Shots 0045 · Must Leaderboard Sheet · Poster
+# Shots 1051048809 · Must Leaderboard Sheet · Poster
 
 <img src="../../../library/by-app/Must/shots/0045-must-leaderboard-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0045 · Must Leaderboard Sheet](../../shots/0045/DESIGN.md)
+- Poster · [Shots 1051048809 · Must Leaderboard Sheet](../../references/1051048809/DESIGN.md)
 
 Tapping a user profile on the leaderboard triggers a bottom sheet to slide up from the bottom of the screen. Initially, the sheet displays a loading spinner. Once the data is fetched, the profile information, including the user&#x27;s avatar, stats, tabs, and a grid of movie posters, fades and slides upward into view with a coordinated, staggered animation. A floating &#x27;Compare&#x27; button also slides up into place at the bottom of the sheet.
 

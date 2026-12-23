@@ -1,4 +1,4 @@
-# Shots 1604 · Trip Way Intro Carousel Swipe Interaction · Poster
+# Shots 1702434913 · Trip Way Intro Carousel Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1604 · Trip Way Intro Carousel Swipe Interaction](../../shots/1604/DESIGN.md)
+- Poster · [Shots 1702434913 · Trip Way Intro Carousel Swipe Interaction](../../references/1702434913/DESIGN.md)
 
 This onboarding flow transitions smoothly between slides using a swipe gesture. As the user moves to the next screen, the background fluidly transitions from a cool blue to a warm orange. The central illustration morphs from a clean stack of colored cards into a scattered layout of polaroid travel photos with a playful spring bounce. Simultaneously, the typography fades and slides upward, the primary button shifts its color to match the new theme, and the page indicator advances with a snappy slide.
 

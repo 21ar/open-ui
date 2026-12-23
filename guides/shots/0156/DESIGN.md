@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alfread](../../apps/alfread-44f9e176/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0156)
+[Open UI](../../../README.md) · [Alfread](../../apps/alfread-44f9e176/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1748810498)
 
-# Shots 0156 · Alfread Left Right Cards Swipe Tooltip
+# Shots 1748810498 · Alfread Left Right Cards Swipe Tooltip
 
 [<img src="../../../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4)
 

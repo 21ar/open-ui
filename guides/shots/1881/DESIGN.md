@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1881)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1701563220)
 
-# Shots 1881 · Apple Astronomy Wallpaper 3D Planets Morph Swipe Interaction
+# Shots 1701563220 · Apple Astronomy Wallpaper 3D Planets Morph Swipe Interaction
 
 [<img src="../../../library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/video.mp4)
 

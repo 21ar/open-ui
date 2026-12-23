@@ -1,4 +1,4 @@
-# Shots 0832 · Pokémon TCG Pocket Booster Pack Floating · Poster
+# Shots 1625202146 · Pokémon TCG Pocket Booster Pack Floating · Poster
 
 <img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0832 · Pokémon TCG Pocket Booster Pack Floating](../../shots/0832/DESIGN.md)
+- Poster · [Shots 1625202146 · Pokémon TCG Pocket Booster Pack Floating](../../references/1625202146/DESIGN.md)
 
 In the booster pack selection screen of Pokémon TCG Pocket, three packs are displayed in a layered 3D fan layout. To make the interface feel alive and tactile, the packs undergo a continuous, gentle idle floating animation. Each pack bobs up and down along the Y-axis with slightly offset timing, preventing them from moving in perfect unison and enhancing the organic, physical feel of the cards before the user makes a selection.
 

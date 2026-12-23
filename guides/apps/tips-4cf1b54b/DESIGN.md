@@ -8,6 +8,8 @@
 
 Tips is an education app that helps users learn about Apple devices and built-in apps. An onboarding animation showcases features through morphing shapes, gradients, and floating elements.
 
+**OpenUI reference:** 2050756471
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 15.72 s
@@ -16,7 +18,7 @@ AI (1) · Apple (1) · Blur (1) · Fade (1) · Glow (1) · Icon (1) · Illustrat
 
 ## Patterns to study
 
-### [Tips Discover Apple Intelligence Animation](../../shots/0934/DESIGN.md)
+### [Tips Discover Apple Intelligence Animation](../../references/1073039619/DESIGN.md)
 
 [<img src="../../../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#F2F0F4` `#FDFBFF`
 
 ## All examples
 
-- [Shots 0934 · Tips Discover Apple Intelligence Animation](../../shots/0934/DESIGN.md) · [Video](../../../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/video.mp4)
+- [Shots 1073039619 · Tips Discover Apple Intelligence Animation](../../references/1073039619/DESIGN.md) · [Video](../../../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/video.mp4)

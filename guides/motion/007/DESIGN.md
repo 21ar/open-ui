@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grafana](../../apps/grafana-2fe5da1f/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-007)
+[Open UI](../../../README.md) · [Grafana](../../apps/grafana-2fe5da1f/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4515687631)
 
-# Motion 007 · Grafana by HEX
+# Motion 4515687631 · Grafana by HEX
 
 [<img src="../../../library/by-app/Grafana/motion/007-grafana-by-hex/image-2.png" width="260" alt="Reference">](../../../library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4)
 

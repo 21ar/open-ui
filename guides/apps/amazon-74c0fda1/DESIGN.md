@@ -14,11 +14,11 @@ Black (1) · Blue (1) · Bold (1) · Consumer Brands (1) · Digital (1) · Icons
 
 ## Input and response
 
-- [Motion 035](../../motion/035/DESIGN.md) · Transitions snap crisply on an implied rhythmic tempo, combining technical vector-line drawing with tactile product renders and punchy typographic scrolls across a palette of Amazon orange, deep ink black, electric Prime blue, and crisp white.
+- [Motion 4598318240](../../references/4598318240/DESIGN.md) · Transitions snap crisply on an implied rhythmic tempo, combining technical vector-line drawing with tactile product renders and punchy typographic scrolls across a palette of Amazon orange, deep ink black, electric Prime blue, and crisp white.
 
 ## Patterns to study
 
-### [Amazon by Koto](../../motion/035/DESIGN.md)
+### [Amazon by Koto](../../references/4598318240/DESIGN.md)
 
 [<img src="../../../library/by-app/Amazon/motion/035-amazon-by-koto/image-2.png" width="184" alt="Reference">](../../../library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F5F3F1` `#0D1318` `#1D222D`
 
 ## All examples
 
-- [Motion 035 · Amazon by Koto](../../motion/035/DESIGN.md) · [Video](../../../library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4)
+- [Motion 4598318240 · Amazon by Koto](../../references/4598318240/DESIGN.md) · [Video](../../../library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4)

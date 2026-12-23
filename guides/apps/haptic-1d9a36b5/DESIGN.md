@@ -8,6 +8,8 @@
 
 Haptic is a lifestyle app that helps users monitor habit formation, record actions, and track daily progress. The interface features a horizontal card carousel for onboarding with peeking cards and a drawer triggered by dragging down the main content card.
 
+**OpenUI reference:** 2739109408
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 15.17 s
@@ -16,18 +18,18 @@ Card (2) · Slide (2) · Spring Physics (2) · Swipe (2) · Bottom Sheet (1) · 
 
 ## Input and response
 
-- [Shots 0006](../../shots/0006/DESIGN.md) · The main white content card slides down smoothly with spring physics when dragged, revealing a dark, horizontally-scrollable category dashboard underneath.
-- [Shots 0434](../../shots/0434/DESIGN.md) · This onboarding flow uses a horizontal card carousel where upcoming steps peek from the right edge of the screen, prompting the user to swipe.
+- [Shots 1023212120](../../references/1023212120/DESIGN.md) · The main white content card slides down smoothly with spring physics when dragged, revealing a dark, horizontally-scrollable category dashboard underneath.
+- [Shots 1176663592](../../references/1176663592/DESIGN.md) · This onboarding flow uses a horizontal card carousel where upcoming steps peek from the right edge of the screen, prompting the user to swipe.
 
 ## Patterns to study
 
-### [Haptic Top Sheet](../../shots/0006/DESIGN.md)
+### [Haptic Top Sheet](../../references/1023212120/DESIGN.md)
 
 [<img src="../../../library/by-app/Haptic/shots/0006-haptic-top-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4)
 
 The main white content card slides down smoothly with spring physics when dragged, revealing a dark, horizontally-scrollable category dashboard underneath. Dragging the card back up covers the dashboard. The transition uses a responsive spring that tracks the user&#x27;s finger and snaps satisfyingly into place upon release, creating a clear spatial hierarchy between the foreground card and background utility panel.
 
-### [Haptic Onboarding Cards](../../shots/0434/DESIGN.md)
+### [Haptic Onboarding Cards](../../references/1176663592/DESIGN.md)
 
 [<img src="../../../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/image-0.png" width="184" alt="Reference">](../../../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#FAF7FB` `#FDFBFE` `#F5F2F6`
 
 ## All examples
 
-- [Shots 0434 · Haptic Onboarding Cards](../../shots/0434/DESIGN.md) · [Video](../../../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4)
-- [Shots 0006 · Haptic Top Sheet](../../shots/0006/DESIGN.md) · [Video](../../../library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4)
+- [Shots 1176663592 · Haptic Onboarding Cards](../../references/1176663592/DESIGN.md) · [Video](../../../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4)
+- [Shots 1023212120 · Haptic Top Sheet](../../references/1023212120/DESIGN.md) · [Video](../../../library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4)

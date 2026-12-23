@@ -1,4 +1,4 @@
-# Shots 0093 · Unwind Rain Drops Effect · Poster
+# Shots 1591911642 · Unwind Rain Drops Effect · Poster
 
 <img src="../../../library/by-app/Unwind/shots/0093-unwind-rain-drops-effect/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0093 · Unwind Rain Drops Effect](../../shots/0093/DESIGN.md)
+- Poster · [Shots 1591911642 · Unwind Rain Drops Effect](../../references/1591911642/DESIGN.md)
 
 A continuous, ambient background animation featuring soft rain drops that create expanding ripple effects. Each drop lands at a random coordinate, producing a circular ripple that scales outward while gradually fading in opacity. This subtle motion creates a calming, atmospheric backdrop for the breathing exercise card, enhancing the app&#x27;s relaxing theme without distracting the user.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1437)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1603188233)
 
-# Shots 1437 · Duolingo Emerald League Reveal Animation
+# Shots 1603188233 · Duolingo Emerald League Reveal Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/video.mp4)
 

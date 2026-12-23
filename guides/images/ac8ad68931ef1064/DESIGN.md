@@ -1,4 +1,4 @@
-# Shots 0409 · Elevate Streak Animation · Poster
+# Shots 1742829425 · Elevate Streak Animation · Poster
 
 <img src="../../../library/by-app/Elevate/shots/0409-elevate-streak-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0409 · Elevate Streak Animation](../../shots/0409/DESIGN.md)
+- Poster · [Shots 1742829425 · Elevate Streak Animation](../../references/1742829425/DESIGN.md)
 
 The animation starts with a full-screen transition revealing a success badge. This badge shrinks to introduce a streak counter that increments from zero to one, triggering a layered, springy flame burst. A calendar day below updates with a pulsing checkmark, followed by staggered fade-ins of motivational text and action buttons.
 

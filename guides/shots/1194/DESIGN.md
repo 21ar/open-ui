@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1194)
+[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1984843996)
 
-# Shots 1194 · Superlist Splash Tagline Animation
+# Shots 1984843996 · Superlist Splash Tagline Animation
 
 [<img src="../../../library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/video.mp4)
 

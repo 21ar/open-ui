@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1236)
+[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1525975733)
 
-# Shots 1236 · Abode Enable Contacts Animation
+# Shots 1525975733 · Abode Enable Contacts Animation
 
 [<img src="../../../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/video.mp4)
 

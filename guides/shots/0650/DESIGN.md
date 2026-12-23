@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0650)
+[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1431960976)
 
-# Shots 0650 · Canopi Welcome Moments Carousel Animation
+# Shots 1431960976 · Canopi Welcome Moments Carousel Animation
 
 [<img src="../../../library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/video.mp4)
 

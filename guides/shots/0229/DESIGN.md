@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0229)
+[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1423528579)
 
-# Shots 0229 · Spoil Me Invite Accept and Birthday
+# Shots 1423528579 · Spoil Me Invite Accept and Birthday
 
 [<img src="../../../library/by-app/Spoil%20Me/shots/0229-spoil-me-invite-accept-and-birthday/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spoil%20Me/shots/0229-spoil-me-invite-accept-and-birthday/video.mp4)
 

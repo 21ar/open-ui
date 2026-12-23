@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1793)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1912144819)
 
-# Shots 1793 · Duolingo Shock Mascot Animation
+# Shots 1912144819 · Duolingo Shock Mascot Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/video.mp4)
 

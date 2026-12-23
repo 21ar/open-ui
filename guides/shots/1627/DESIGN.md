@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Linear](../../apps/linear-af502f2b/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1627)
+[Open UI](../../../README.md) · [Linear](../../apps/linear-af502f2b/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1379141033)
 
-# Shots 1627 · Linear Issue Actions Popup Interaction
+# Shots 1379141033 · Linear Issue Actions Popup Interaction
 
 [<img src="../../../library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/video.mp4)
 

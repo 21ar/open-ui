@@ -1,4 +1,4 @@
-# Shots 1323 · Honk Clear Chat Tooltip Bubble Interaction · Poster
+# Shots 1581313525 · Honk Clear Chat Tooltip Bubble Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1323 · Honk Clear Chat Tooltip Bubble Interaction](../../shots/1323/DESIGN.md)
+- Poster · [Shots 1581313525 · Honk Clear Chat Tooltip Bubble Interaction](../../references/1581313525/DESIGN.md)
 
 In this onboarding flow for Honk, a tooltip guides the user to tap the erase button on the custom toolbar. Triggering the action causes the chat bubble to spring-scale into a larger blue container while clearing its text content. Upon completion, a party popper reaction triggers, bursting confetti particles to reward the user.
 

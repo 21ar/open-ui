@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0084)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1016164426)
 
-# Shots 0084 · Gentler Streak Pricing
+# Shots 1016164426 · Gentler Streak Pricing
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0084-gentler-streak-pricing/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0084-gentler-streak-pricing/video.mp4)
 

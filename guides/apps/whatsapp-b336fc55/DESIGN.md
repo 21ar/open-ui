@@ -8,6 +8,8 @@
 
 WhatsApp is a messaging and calling app for friends and family groups. Its interactions include looping vector illustration animations, scaling logo transitions, and icon morphing sequences inside bottom sheets.
 
+**OpenUI reference:** 2430986219
+
 ## Interaction vocabulary
 
 8 distinct recordings · median clip length 5.83 s
@@ -16,24 +18,24 @@ Idle Animation (7) · Illustration (7) · Empty State (5) · Icon (5) · Onboard
 
 ## Input and response
 
-- [Shots 1059](../../shots/1059/DESIGN.md) · This targeted micro-interaction draws the user&#x27;s eye to the illustration, making the onboarding flow feel friendly and polished without being overly distracting.
-- [Shots 1079](../../shots/1079/DESIGN.md) · Tapping it triggers a delightful Easter egg animation.
+- [Shots 1636916686](../../references/1636916686/DESIGN.md) · This targeted micro-interaction draws the user&#x27;s eye to the illustration, making the onboarding flow feel friendly and polished without being overly distracting.
+- [Shots 1830744372](../../references/1830744372/DESIGN.md) · Tapping it triggers a delightful Easter egg animation.
 
 ## Patterns to study
 
-### [WhatsApp Welcome Logo Illustration Morph Animation](../../shots/1646/DESIGN.md)
+### [WhatsApp Welcome Logo Illustration Morph Animation](../../references/1130091377/DESIGN.md)
 
 [<img src="../../../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4)
 
 On the welcome screen, the central WhatsApp logo smoothly morphs into a rich, green line-art illustration depicting global connectivity, security, and messaging (featuring a globe, chat bubbles, a padlock, and a handset). After a brief pause, the illustration seamlessly collapses and morphs back into the clean, single-icon WhatsApp logo. This looping sequence uses fluid scaling, path morphing, and subtle spring physics to create an engaging and polished onboarding experience.
 
-### [WhatsApp Meta AI Logo Animation](../../shots/1948/DESIGN.md)
+### [WhatsApp Meta AI Logo Animation](../../references/1752741261/DESIGN.md)
 
 [<img src="../../../library/by-app/WhatsApp/shots/1948-whatsapp-meta-ai-logo-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/WhatsApp/shots/1948-whatsapp-meta-ai-logo-animation/video.mp4)
 
 The Meta AI logo, composed of eight teardrop-shaped petals arranged in a circle, undergoes a continuous looping animation. Each petal scales up and down in a staggered clockwise sequence, creating a wave-like ripple effect. Simultaneously, the entire logo rotates slowly, giving the impression of a living, thinking assistant. The gradient shifts from purple to blue, enhancing the futuristic and intelligent feel of the interface.
 
-### [WhatsApp Plus Theme Illustration Animation](../../shots/2057/DESIGN.md)
+### [WhatsApp Plus Theme Illustration Animation](../../references/1236427190/DESIGN.md)
 
 [<img src="../../../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4)
 
@@ -51,11 +53,11 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#F3F0F4`
 
 ## All examples
 
-- [Shots 2057 · WhatsApp Plus Theme Illustration Animation](../../shots/2057/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4)
-- [Shots 2035 · WhatsApp Usernames Features Intro Illustration Animation](../../shots/2035/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/video.mp4)
-- [Shots 1948 · WhatsApp Meta AI Logo Animation](../../shots/1948/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1948-whatsapp-meta-ai-logo-animation/video.mp4)
-- [Shots 1646 · WhatsApp Welcome Logo Illustration Morph Animation](../../shots/1646/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4)
-- [Shots 1279 · WhatsApp Camera Sheet Illustration Morph Animation](../../shots/1279/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/video.mp4)
-- [Shots 1079 · WhatsApp Illustration Morph Animation](../../shots/1079/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1079-whatsapp-illustration-morph-animation/video.mp4)
-- [Shots 1059 · WhatsApp Privacy Sheet Animation](../../shots/1059/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1059-whatsapp-privacy-sheet-animation/video.mp4)
-- [Shots 1056 · WhatsApp Communities Intro Animation](../../shots/1056/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1056-whatsapp-communities-intro-animation/video.mp4)
+- [Shots 1236427190 · WhatsApp Plus Theme Illustration Animation](../../references/1236427190/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4)
+- [Shots 1522811099 · WhatsApp Usernames Features Intro Illustration Animation](../../references/1522811099/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/video.mp4)
+- [Shots 1752741261 · WhatsApp Meta AI Logo Animation](../../references/1752741261/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1948-whatsapp-meta-ai-logo-animation/video.mp4)
+- [Shots 1130091377 · WhatsApp Welcome Logo Illustration Morph Animation](../../references/1130091377/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4)
+- [Shots 1810984113 · WhatsApp Camera Sheet Illustration Morph Animation](../../references/1810984113/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/video.mp4)
+- [Shots 1830744372 · WhatsApp Illustration Morph Animation](../../references/1830744372/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1079-whatsapp-illustration-morph-animation/video.mp4)
+- [Shots 1636916686 · WhatsApp Privacy Sheet Animation](../../references/1636916686/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1059-whatsapp-privacy-sheet-animation/video.mp4)
+- [Shots 1143156941 · WhatsApp Communities Intro Animation](../../references/1143156941/DESIGN.md) · [Video](../../../library/by-app/WhatsApp/shots/1056-whatsapp-communities-intro-animation/video.mp4)

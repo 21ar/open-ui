@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [X Money Card Envelop Reveal Animation](../../appsites/087/DESIGN.md)
+### [X Money Card Envelop Reveal Animation](../../references/3294980213/DESIGN.md)
 
 [<img src="../../../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#232323` `#FBFBFB`
 
 ## All examples
 
-- [App Sites 087 · X Money Card Envelop Reveal Animation](../../appsites/087/DESIGN.md) · [Video](../../../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4)
+- [App Sites 3294980213 · X Money Card Envelop Reveal Animation](../../references/3294980213/DESIGN.md) · [Video](../../../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4)

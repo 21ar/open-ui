@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-0882)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1968847408)
 
-# Shots 0882 · Blinkit Shared Activity Interaction
+# Shots 1968847408 · Blinkit Shared Activity Interaction
 
 [<img src="../../../library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/video.mp4)
 

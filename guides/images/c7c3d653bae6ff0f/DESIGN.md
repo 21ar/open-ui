@@ -1,4 +1,4 @@
-# Shots 0663 · Marathon Show Thumbnail Scroll Stretch Interaction · Poster
+# Shots 1820916430 · Marathon Show Thumbnail Scroll Stretch Interaction · Poster
 
 <img src="../../../library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0663 · Marathon Show Thumbnail Scroll Stretch Interaction](../../shots/0663/DESIGN.md)
+- Poster · [Shots 1820916430 · Marathon Show Thumbnail Scroll Stretch Interaction](../../references/1820916430/DESIGN.md)
 
 When pulling down at the top of the show detail page, the header banner image scales and stretches downwards with an elastic rubber-band effect, creating an immersive sense of depth. Additionally, tapping the &#x27;Read more&#x27; button smoothly expands the description text, pushing the metadata and action buttons down with a fluid transition.
 

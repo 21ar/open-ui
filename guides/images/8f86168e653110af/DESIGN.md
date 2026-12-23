@@ -1,4 +1,4 @@
-# Shots 0780 · Family Approvals Empty State Floating Lock Animation · Poster
+# Shots 1119899933 · Family Approvals Empty State Floating Lock Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0780 · Family Approvals Empty State Floating Lock Animation](../../shots/0780/DESIGN.md)
+- Poster · [Shots 1119899933 · Family Approvals Empty State Floating Lock Animation](../../references/1119899933/DESIGN.md)
 
 An empty state screen for approvals features a central lock illustration with a checkmark inside. The entire illustration, along with its surrounding decorative elements like plus signs and dots, gently bobs up and down and tilts slightly in a continuous, looping idle animation. This subtle movement adds life to an otherwise static empty state, making the interface feel active and friendly.
 

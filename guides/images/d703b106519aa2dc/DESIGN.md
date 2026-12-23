@@ -1,4 +1,4 @@
-# Shots 1609 · Must Feed Preview Cards Snap Interaction · Poster
+# Shots 1016576245 · Must Feed Preview Cards Snap Interaction · Poster
 
 <img src="../../../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1609 · Must Feed Preview Cards Snap Interaction](../../shots/1609/DESIGN.md)
+- Poster · [Shots 1016576245 · Must Feed Preview Cards Snap Interaction](../../references/1016576245/DESIGN.md)
 
 In the Must app, scrolling through the &#x27;New and trending&#x27; feed features large movie cards that snap to the top of the screen. As the user scrolls vertically, the active card&#x27;s video preview plays automatically. The transition between cards is governed by a snapping mechanism, ensuring one card is always fully focused. Text elements like movie titles and release dates smoothly transition, and the header area collapses as scrolling begins, maximizing the screen space for the video content.
 

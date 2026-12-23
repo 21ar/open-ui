@@ -14,7 +14,7 @@ Bag (1) · Black (1) · Blue (1) · Custom Typeface (1) · Food (1) · Geometric
 
 ## Patterns to study
 
-### [Byron by Interstate](../../motion/140/DESIGN.md)
+### [Byron by Interstate](../../references/4306189187/DESIGN.md)
 
 [<img src="../../../library/by-app/Byron/motion/140-byron-by-interstate/image-2.png" width="184" alt="Reference">](../../../library/by-app/Byron/motion/140-byron-by-interstate/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#EBEBE5` `#ECECEA` `#ECEBE6`
 
 ## All examples
 
-- [Motion 140 · Byron by Interstate](../../motion/140/DESIGN.md) · [Video](../../../library/by-app/Byron/motion/140-byron-by-interstate/video.mp4)
+- [Motion 4306189187 · Byron by Interstate](../../references/4306189187/DESIGN.md) · [Video](../../../library/by-app/Byron/motion/140-byron-by-interstate/video.mp4)

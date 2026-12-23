@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1544)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1364224040)
 
-# Shots 1544 · Revolut Donate Heart Animation
+# Shots 1364224040 · Revolut Donate Heart Animation
 
 [<img src="../../../library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/video.mp4)
 

@@ -9,7 +9,7 @@
 ## Context
 
 - App or product icon · [Jesko Jets](../../apps/jesko-jets-22a7f046/DESIGN.md)
-- Supporting image · [App Sites 061 · Jesko Jets 3D Flight Overlay Scroll Interaction](../../appsites/061/DESIGN.md)
-- Supporting image · [App Sites 060 · Jesko Jets 3D Flight Window Parallax Scroll Interaction](../../appsites/060/DESIGN.md)
+- Supporting image · [App Sites 3460395425 · Jesko Jets 3D Flight Overlay Scroll Interaction](../../references/3460395425/DESIGN.md)
+- Supporting image · [App Sites 3320822172 · Jesko Jets 3D Flight Window Parallax Scroll Interaction](../../references/3320822172/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

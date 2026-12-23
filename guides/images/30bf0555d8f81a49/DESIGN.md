@@ -1,4 +1,4 @@
-# Shots 0072 · Hotstar Splash · Poster
+# Shots 1795211849 · Hotstar Splash · Poster
 
 <img src="../../../library/by-app/JioHotstar/shots/0072-hotstar-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0072 · Hotstar Splash](../../shots/0072/DESIGN.md)
+- Poster · [Shots 1795211849 · Hotstar Splash](../../references/1795211849/DESIGN.md)
 
 Upon launching the app, a dark screen is illuminated by a vibrant teal light orb that sweeps horizontally from left to right. This glowing sweep acts as a mask, revealing the Disney+ logo outline. As the light finishes its sweep, the full &#x27;Disney+ hotstar&#x27; logo fades into a solid white, while the background transitions from near-black to a rich, deep teal gradient, creating a premium and cinematic entrance.
 

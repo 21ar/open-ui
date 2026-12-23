@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [H&amp;M](../../apps/h-m-61e49403/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1863)
+[Open UI](../../../README.md) · [H&amp;M](../../apps/h-m-61e49403/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1183965233)
 
-# Shots 1863 · H&amp;M Header Swipe Interaction
+# Shots 1183965233 · H&amp;M Header Swipe Interaction
 
 [<img src="../../../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/video.mp4)
 

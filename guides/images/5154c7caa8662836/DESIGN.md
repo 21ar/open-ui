@@ -1,4 +1,4 @@
-# Motion 063 · Headspace by Metalab · Poster
+# Motion 4841128188 · Headspace by Metalab · Poster
 
 <img src="../../../library/by-app/Headspace/motion/063-headspace-by-metalab/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 063 · Headspace by Metalab](../../motion/063/DESIGN.md)
+- Poster · [Motion 4841128188 · Headspace by Metalab](../../references/4841128188/DESIGN.md)
 
 Headspace&#x27;s visual identity, designed by Metalab, comes alive through soft pastel yellows, rich orange tones, and playful rounded UI components. Charming vector characters, including a gently breathing sun and a bobbing balancing bird, express the brand&#x27;s calm and approachable tone across mobile application screens, navigation menus, and category pill tags.
 

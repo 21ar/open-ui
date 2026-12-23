@@ -14,7 +14,7 @@ Bold (1) · Digital (1) · Food (1) · Identity (1) · Illustration (1) · Logo 
 
 ## Patterns to study
 
-### [Omega Yeast by Love and Money](../../motion/107/DESIGN.md)
+### [Omega Yeast by Love and Money](../../references/4894027840/DESIGN.md)
 
 [<img src="../../../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/image-2.png" width="184" alt="Reference">](../../../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#9E241C` `#EAE9E4` `#A95752`
 
 ## All examples
 
-- [Motion 107 · Omega Yeast by Love and Money](../../motion/107/DESIGN.md) · [Video](../../../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/video.mp4)
+- [Motion 4894027840 · Omega Yeast by Love and Money](../../references/4894027840/DESIGN.md) · [Video](../../../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/video.mp4)

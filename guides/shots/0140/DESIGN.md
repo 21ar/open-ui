@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-0140)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1433109020)
 
-# Shots 0140 · Retro New Album Creation
+# Shots 1433109020 · Retro New Album Creation
 
 [<img src="../../../library/by-app/Retro/shots/0140-retro-new-album-creation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/0140-retro-new-album-creation/video.mp4)
 

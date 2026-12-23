@@ -4,7 +4,7 @@
 
 # Flipboard
 
-[Read DESIGN.md](../guides/apps/flipboard-3b713b2b/DESIGN.md)
+**Reference 2056087073** · [Read DESIGN.md](../guides/references/2056087073/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/video.mp4"><img src="../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flipboard-3b713b2b.md"><strong>Flipboard</strong></a><br><a href="../browse/shots-67.md#entry-1060">Flipboard Page Flip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/video.mp4"><img src="../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flipboard-3b713b2b.md"><strong>Flipboard</strong></a><br><a href="../browse/shots-67.md#entry-1044">Flipboard Splash Loading Feed Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/video.mp4"><img src="../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flipboard-3b713b2b.md"><strong>Flipboard</strong></a><br><a href="../browse/shots-67.md#entry-1705084623">Flipboard Page Flip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/video.mp4"><img src="../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flipboard-3b713b2b.md"><strong>Flipboard</strong></a><br><a href="../browse/shots-67.md#entry-1787384067">Flipboard Splash Loading Feed Animation</a></td></tr>
 </table>
 

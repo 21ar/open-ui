@@ -1,4 +1,4 @@
-# Shots 1909 · Swiggy Instamart Curve Swipe Bottom Navigation Interaction · Poster
+# Shots 1406216614 · Swiggy Instamart Curve Swipe Bottom Navigation Interaction · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1909 · Swiggy Instamart Curve Swipe Bottom Navigation Interaction](../../shots/1909/DESIGN.md)
+- Poster · [Shots 1406216614 · Swiggy Instamart Curve Swipe Bottom Navigation Interaction](../../references/1406216614/DESIGN.md)
 
 This interaction features a unique curved bottom navigation bar displaying product thumbnails. Swiping horizontally on the main product cards or dragging the bottom carousel scrubs through the items. As a thumbnail approaches the center of the curve, it scales up, increases in opacity, and is highlighted by a white circular border. The adjacent thumbnails scale down and follow the downward slope of the curve, creating a physical, dial-like feel that makes browsing multiple items highly tactile and engaging.
 

@@ -1,4 +1,4 @@
-# Shots 0388 · Endel Pricing Screen Pop · Poster
+# Shots 1402544899 · Endel Pricing Screen Pop · Poster
 
 <img src="../../../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0388 · Endel Pricing Screen Pop](../../shots/0388/DESIGN.md)
+- Poster · [Shots 1402544899 · Endel Pricing Screen Pop](../../references/1402544899/DESIGN.md)
 
 This interaction showcases a calming, ambient idle animation on a dark-themed subscription pricing screen. The central mascot character gently breathes with a slow scale-up and scale-down motion, while glowing, star-like particles continuously spawn from its hands, float upwards, and fade away. The background clouds also shift subtly, creating a deeply immersive and relaxing atmosphere that aligns with the app&#x27;s mindfulness focus.
 

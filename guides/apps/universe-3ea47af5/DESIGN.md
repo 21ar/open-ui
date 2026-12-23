@@ -8,6 +8,8 @@
 
 Universe lets users build and edit websites directly from their mobile devices. The interface features spring physics for bottom sheets and minimalist fade transitions for loading screens.
 
+**OpenUI reference:** 2027790191
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 5.31 s
@@ -16,18 +18,18 @@ Icon (2) · Bottom Sheet (1) · Button (1) · Fade (1) · Intro (1) · Logo (1) 
 
 ## Input and response
 
-- [Shots 0102](../../shots/0102/DESIGN.md) · Finally, the logo and text smoothly fade out entirely, transitioning the user into the main application interface.
-- [Shots 0423](../../shots/0423/DESIGN.md) · Tapping the plus button opens a grid of content blocks that can be scrolled smoothly.
+- [Shots 1552551360](../../references/1552551360/DESIGN.md) · Finally, the logo and text smoothly fade out entirely, transitioning the user into the main application interface.
+- [Shots 1594607722](../../references/1594607722/DESIGN.md) · Tapping the plus button opens a grid of content blocks that can be scrolled smoothly.
 
 ## Patterns to study
 
-### [Universe Add Blocks Sheet](../../shots/0423/DESIGN.md)
+### [Universe Add Blocks Sheet](../../references/1594607722/DESIGN.md)
 
 [<img src="../../../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/video.mp4)
 
 This interaction demonstrates a highly responsive bottom sheet system. Tapping the plus button opens a grid of content blocks that can be scrolled smoothly. When dismissed, the sheet slides down elegantly to reveal a compact, pill-shaped floating menu with toggle options. Tapping the ellipsis button on this floating menu slides up a different bottom sheet containing page and site controls. The transitions utilize a snappy spring animation with subtle overshoot, ensuring the interface feels tactile and immediate.
 
-### [Universe Splash](../../shots/0102/DESIGN.md)
+### [Universe Splash](../../references/1552551360/DESIGN.md)
 
 [<img src="../../../library/by-app/Universe/shots/0102-universe-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Universe/shots/0102-universe-splash/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#033CFA` `#2759F9`
 
 ## All examples
 
-- [Shots 0423 · Universe Add Blocks Sheet](../../shots/0423/DESIGN.md) · [Video](../../../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/video.mp4)
-- [Shots 0102 · Universe Splash](../../shots/0102/DESIGN.md) · [Video](../../../library/by-app/Universe/shots/0102-universe-splash/video.mp4)
+- [Shots 1594607722 · Universe Add Blocks Sheet](../../references/1594607722/DESIGN.md) · [Video](../../../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/video.mp4)
+- [Shots 1552551360 · Universe Splash](../../references/1552551360/DESIGN.md) · [Video](../../../library/by-app/Universe/shots/0102-universe-splash/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 1679 · Liquid Cats Change Amount Input Interaction · Poster
+# Shots 1492709419 · Liquid Cats Change Amount Input Interaction · Poster
 
 <img src="../../../library/by-app/Liquid%20Cats/shots/1679-liquid-cats-change-amount-input-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1679 · Liquid Cats Change Amount Input Interaction](../../shots/1679/DESIGN.md)
+- Poster · [Shots 1492709419 · Liquid Cats Change Amount Input Interaction](../../references/1492709419/DESIGN.md)
 
 The interaction begins with a tap on the custom amount button, which slides up a bottom sheet containing a custom numeric keypad and drink options. After typing &#x27;500&#x27; and tapping &#x27;Save&#x27;, the bottom sheet slides down to reveal the main screen. The cat-shaped liquid container dynamically fills up, with the liquid level rising and exhibiting a wavy, springy sloshing motion before settling. Concurrently, the progress text updates from 1890 ml to 1390 ml, and the vertical progress bar on the left slides upward to match the new percentage.
 

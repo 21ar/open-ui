@@ -14,7 +14,7 @@ Art & Design (1) · Black (1) · Bold (1) · Geometric (1) · Green (1) · Ident
 
 ## Patterns to study
 
-### [BMG by Wolff Olins](../../motion/143/DESIGN.md)
+### [BMG by Wolff Olins](../../references/4590815740/DESIGN.md)
 
 [<img src="../../../library/by-app/BMG/motion/143-bmg-by-wolff-olins/image-2.png" width="184" alt="Reference">](../../../library/by-app/BMG/motion/143-bmg-by-wolff-olins/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#2A2123` `#E9F58D` `#A9B84F`
 
 ## All examples
 
-- [Motion 143 · BMG by Wolff Olins](../../motion/143/DESIGN.md) · [Video](../../../library/by-app/BMG/motion/143-bmg-by-wolff-olins/video.mp4)
+- [Motion 4590815740 · BMG by Wolff Olins](../../references/4590815740/DESIGN.md) · [Video](../../../library/by-app/BMG/motion/143-bmg-by-wolff-olins/video.mp4)

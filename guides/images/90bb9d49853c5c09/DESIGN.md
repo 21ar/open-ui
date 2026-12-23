@@ -1,4 +1,4 @@
-# Motion 111 · Maison Hertig by FF studio · Poster
+# Motion 4503151329 · Maison Hertig by FF studio · Poster
 
 <img src="../../../library/by-app/Maison%20Hertig/motion/111-maison-hertig-by-ff-studio/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 111 · Maison Hertig by FF studio](../../motion/111/DESIGN.md)
+- Poster · [Motion 4503151329 · Maison Hertig by FF studio](../../references/4503151329/DESIGN.md)
 
 The identity features a sophisticated &#x27;MH&#x27; monogram that animates through delicate line-drawing and symmetrical expansion, reflecting the structure of a flower. Motion is applied to high-end touchpoints including embossed stationery, glass textures, and wax seals, often using soft masks and light-play to reveal the brand elements. The reel uses a rhythmic pace, alternating between sharp graphic patterns and soft-focus photography to bridge the gap between nature and luxury design.
 

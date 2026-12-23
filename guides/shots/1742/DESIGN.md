@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mirror](../../apps/mirror-74adc578/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1742)
+[Open UI](../../../README.md) · [Mirror](../../apps/mirror-74adc578/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1579871032)
 
-# Shots 1742 · Mirror Invite Friends Sheet Gradient Background Animation
+# Shots 1579871032 · Mirror Invite Friends Sheet Gradient Background Animation
 
 [<img src="../../../library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/video.mp4)
 

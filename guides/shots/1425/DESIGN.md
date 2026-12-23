@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1425)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1057786713)
 
-# Shots 1425 · Duolingo Unlimited Heart Sparkle Drop Animation
+# Shots 1057786713 · Duolingo Unlimited Heart Sparkle Drop Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1425-duolingo-unlimited-heart-sparkle-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1425-duolingo-unlimited-heart-sparkle-drop-animation/video.mp4)
 

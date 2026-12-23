@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Calendly](../../apps/calendly-0d7a676c/DESIGN.md)
-- Supporting image · [Motion 041 · Calendly by Smith &amp; Diction](../../motion/041/DESIGN.md)
+- Supporting image · [Motion 4959504450 · Calendly by Smith &amp; Diction](../../references/4959504450/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

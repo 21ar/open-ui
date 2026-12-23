@@ -1,4 +1,4 @@
-# Shots 1509 · Apple Photos Pinch to Zoom Interaction · Poster
+# Shots 1157047073 · Apple Photos Pinch to Zoom Interaction · Poster
 
 <img src="../../../library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1509 · Apple Photos Pinch to Zoom Interaction](../../shots/1509/DESIGN.md)
+- Poster · [Shots 1157047073 · Apple Photos Pinch to Zoom Interaction](../../references/1157047073/DESIGN.md)
 
 Pinching in and out on the photo gallery seamlessly transforms the layout density across multiple levels of detail. The grid thumbnails smoothly scale, morph, and reflow while interactive spatial feedback responds directly to finger velocity and position.
 

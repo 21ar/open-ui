@@ -1,4 +1,4 @@
-# Shots 1434 · Duolingo 8 Day Streak Animation · Poster
+# Shots 1623661529 · Duolingo 8 Day Streak Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1434-duolingo-8-day-streak-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1434 · Duolingo 8 Day Streak Animation](../../shots/1434/DESIGN.md)
+- Poster · [Shots 1623661529 · Duolingo 8 Day Streak Animation](../../references/1623661529/DESIGN.md)
 
 The interaction begins with a dormant streak icon that ignites through a spinning sunburst effect. The counter ticks from 7 to 8 using a vertical roll animation. This is followed by a shower of confetti and a staggered reveal of supporting UI elements: the &#x27;day streak&#x27; label, a weekly progress tracker, a motivational message, and a call-to-action button. The progress bar smoothly fills to reflect the new streak status, using spring physics for a tactile feel.
 

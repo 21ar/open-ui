@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0780)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1119899933)
 
-# Shots 0780 · Family Approvals Empty State Floating Lock Animation
+# Shots 1119899933 · Family Approvals Empty State Floating Lock Animation
 
 [<img src="../../../library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/video.mp4)
 

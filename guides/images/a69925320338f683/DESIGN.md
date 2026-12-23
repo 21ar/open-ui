@@ -1,4 +1,4 @@
-# Shots 1430 · Duolingo How to Add Widget Gesture Animation · Poster
+# Shots 1369993358 · Duolingo How to Add Widget Gesture Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1430 · Duolingo How to Add Widget Gesture Animation](../../shots/1430/DESIGN.md)
+- Poster · [Shots 1369993358 · Duolingo How to Add Widget Gesture Animation](../../references/1369993358/DESIGN.md)
 
 An onboarding tutorial sequence that visually demonstrates how to add a widget to an iOS lock screen. Using simulated device graphics, animated blue gesture dots represent user finger taps and press-and-hold interactions. Tapping the primary action button advances through sequential steps, showing simulated lock screen shrink effects, customize button taps, widget frame selections, and bottom sheet drawer reveals.
 

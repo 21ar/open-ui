@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Binsoo](../../apps/binsoo-899fb172/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2023)
+[Open UI](../../../README.md) · [Binsoo](../../apps/binsoo-899fb172/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1630156196)
 
-# Shots 2023 · Binsoo 3D Camera Spin Interaction
+# Shots 1630156196 · Binsoo 3D Camera Spin Interaction
 
 [<img src="../../../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/video.mp4)
 

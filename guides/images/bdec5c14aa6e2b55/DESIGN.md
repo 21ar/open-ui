@@ -1,4 +1,4 @@
-# Shots 0358 · Elevate Workout Detail Morph · Poster
+# Shots 1473827573 · Elevate Workout Detail Morph · Poster
 
 <img src="../../../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0358 · Elevate Workout Detail Morph](../../shots/0358/DESIGN.md)
+- Poster · [Shots 1473827573 · Elevate Workout Detail Morph](../../references/1473827573/DESIGN.md)
 
 Upon tapping a workout card, the card morphs and expands to occupy the entire screen. The background color smoothly transitions from a vibrant blue to a deep purple that matches the card&#x27;s theme. Inside the expanding container, the header elements scale up and reposition, while additional details like stats, benefits, and action buttons slide up and fade in with a subtle staggered timing, creating a highly polished and integrated transition.
 

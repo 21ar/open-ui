@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1102)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1140094502)
 
-# Shots 1102 · Revolut 3D Card Rotate Interaction
+# Shots 1140094502 · Revolut 3D Card Rotate Interaction
 
 [<img src="../../../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/video.mp4)
 

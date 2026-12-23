@@ -8,6 +8,8 @@
 
 Seven provides short daily workouts based on scientific studies for people who want to get fit without equipment. Its interface uses pulsing numbers, custom loaders, and circular progress indicators to guide users through exercises.
 
+**OpenUI reference:** 2687821446
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 4.23 s
@@ -16,17 +18,17 @@ Progress (2) · Sequence (2) · Text (2) · Workout (2) · Counter (1) · Fade (
 
 ## Input and response
 
-- [Shots 0385](../../shots/0385/DESIGN.md) · The central character illustration performs a looping jumping jack animation, visually preparing the user for the upcoming exercise before transitioning smoothly into the active workout timer.
+- [Shots 1616904668](../../references/1616904668/DESIGN.md) · The central character illustration performs a looping jumping jack animation, visually preparing the user for the upcoming exercise before transitioning smoothly into the active workout timer.
 
 ## Patterns to study
 
-### [Seven Plan Creation Loader](../../shots/0386/DESIGN.md)
+### [Seven Plan Creation Loader](../../references/1064146878/DESIGN.md)
 
 [<img src="../../../library/by-app/Seven/shots/0386-seven-plan-creation-loader/image-0.png" width="184" alt="Reference">](../../../library/by-app/Seven/shots/0386-seven-plan-creation-loader/video.mp4)
 
 This onboarding loader visualizes the creation of a personalized workout plan. A grid of light blue fitness icons continuously streams upward in the background, creating a sense of active data processing. In the center, a circular badge displays rotating icons (plus, runner, arrows) that represent different stages of plan generation. Once complete, the background icons fade away, the header text updates to show the plan summary, and the central badge morphs into a sneaker icon, signaling readiness.
 
-### [Seven Workout Start Timer](../../shots/0385/DESIGN.md)
+### [Seven Workout Start Timer](../../references/1616904668/DESIGN.md)
 
 [<img src="../../../library/by-app/Seven/shots/0385-seven-workout-start-timer/image-0.png" width="184" alt="Reference">](../../../library/by-app/Seven/shots/0385-seven-workout-start-timer/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFDFD` `#0673ED` `#0372EF`
 
 ## All examples
 
-- [Shots 0386 · Seven Plan Creation Loader](../../shots/0386/DESIGN.md) · [Video](../../../library/by-app/Seven/shots/0386-seven-plan-creation-loader/video.mp4)
-- [Shots 0385 · Seven Workout Start Timer](../../shots/0385/DESIGN.md) · [Video](../../../library/by-app/Seven/shots/0385-seven-workout-start-timer/video.mp4)
+- [Shots 1064146878 · Seven Plan Creation Loader](../../references/1064146878/DESIGN.md) · [Video](../../../library/by-app/Seven/shots/0386-seven-plan-creation-loader/video.mp4)
+- [Shots 1616904668 · Seven Workout Start Timer](../../references/1616904668/DESIGN.md) · [Video](../../../library/by-app/Seven/shots/0385-seven-workout-start-timer/video.mp4)

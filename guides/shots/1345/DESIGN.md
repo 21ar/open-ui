@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1345)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1946261202)
 
-# Shots 1345 · Duolingo 14 Day Streak Goal Checkpoint Reveal Animation
+# Shots 1946261202 · Duolingo 14 Day Streak Goal Checkpoint Reveal Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1345-duolingo-14-day-streak-goal-checkpoint-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1345-duolingo-14-day-streak-goal-checkpoint-reveal-animation/video.mp4)
 

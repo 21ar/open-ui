@@ -1,4 +1,4 @@
-# Shots 0211 · Mindllama Deep Breath · Poster
+# Shots 1691445763 · Mindllama Deep Breath · Poster
 
 <img src="../../../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0211 · Mindllama Deep Breath](../../shots/0211/DESIGN.md)
+- Poster · [Shots 1691445763 · Mindllama Deep Breath](../../references/1691445763/DESIGN.md)
 
 The interaction begins with a tap on the &#x27;Take 1 breath&#x27; button, which dims the screen and drops the llama mascot out of view to start a countdown. As the countdown finishes, the screen brightens and the llama scales up smoothly to guide the user&#x27;s inhale (&#x27;Breathe in&#x27;), holds its expanded state (&#x27;Hold&#x27;), and then deflates and sinks down to guide the exhale (&#x27;Breathe out&#x27;). The transition is paced deliberately to mirror natural breathing rhythms.
 

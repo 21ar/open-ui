@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Hostelworld](../../apps/hostelworld-a2c5e535/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1804)
+[Open UI](../../../README.md) · [Hostelworld](../../apps/hostelworld-a2c5e535/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1765511423)
 
-# Shots 1804 · Hostelworld Bottom Tab Coachmark Interaction
+# Shots 1765511423 · Hostelworld Bottom Tab Coachmark Interaction
 
 [<img src="../../../library/by-app/Hostelworld/shots/1804-hostelworld-bottom-tab-coachmark-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Hostelworld/shots/1804-hostelworld-bottom-tab-coachmark-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0137 · Ahead Splash and Promise · Poster
+# Shots 1365005768 · Ahead Splash and Promise · Poster
 
 <img src="../../../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0137 · Ahead Splash and Promise](../../shots/0137/DESIGN.md)
+- Poster · [Shots 1365005768 · Ahead Splash and Promise](../../references/1365005768/DESIGN.md)
 
 The interaction begins with a calming splash screen where a cute purple ghost mascot and sun gently pulse to simulate breathing. Tapping forward transitions the screen horizontally to an introduction page featuring floating, subtly wiggling emotion icons. The next step presents a commitment screen where the user must physically draw a checkmark on a canvas to unlock the primary action button, which then triggers a smooth slide transition to the next state.
 

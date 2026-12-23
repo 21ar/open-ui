@@ -1,4 +1,4 @@
-# Shots 2008 · Pool Widgets Size Swipe Interaction · Poster
+# Shots 1649654424 · Pool Widgets Size Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2008 · Pool Widgets Size Swipe Interaction](../../shots/2008/DESIGN.md)
+- Poster · [Shots 1649654424 · Pool Widgets Size Swipe Interaction](../../references/1649654424/DESIGN.md)
 
 Swiping horizontally across the widget preview carousel transitions smoothly between different widget layouts (such as Long Pool and Big Pool). The active widget card snaps cleanly into the center frame, accompanied by updating title typography and pagination indicator dots in real time.
 

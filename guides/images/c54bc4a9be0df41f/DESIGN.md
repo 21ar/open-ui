@@ -1,4 +1,4 @@
-# Shots 0289 · Monopoly Go Community Chest · Poster
+# Shots 1951888103 · Monopoly Go Community Chest · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0289-monopoly-go-community-chest/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0289 · Monopoly Go Community Chest](../../shots/0289/DESIGN.md)
+- Poster · [Shots 1951888103 · Monopoly Go Community Chest](../../references/1951888103/DESIGN.md)
 
 The interaction begins when the player taps the Community Chest tile on the board. Blue stage curtains part to reveal a 3D chest, which transitions into a mini-game screen. Friend avatars stagger-drop into a grid with bouncy spring physics. An automated selection sequence highlights slots, flying avatars to the chest to increase the reward multiplier. Once complete, the 3D chest bursts open with stars and cash, presenting a congratulatory modal. Tapping &#x27;Collect&#x27; triggers a dramatic curtain-close transition, returning to the main board where a massive fountain of cash animates directly into the player&#x27;s balance.
 

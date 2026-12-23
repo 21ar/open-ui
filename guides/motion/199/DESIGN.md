@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LG Electronics](../../apps/lg-electronics-2c166568/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-199)
+[Open UI](../../../README.md) · [LG Electronics](../../apps/lg-electronics-2c166568/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4425726747)
 
-# Motion 199 · LG Electronics by Wolff Olins
+# Motion 4425726747 · LG Electronics by Wolff Olins
 
 [<img src="../../../library/by-app/LG%20Electronics/motion/199-lg-electronics-by-brand-strategy-and-more/image-1.png" width="260" alt="Reference">](../../../library/by-app/LG%20Electronics/motion/199-lg-electronics-by-brand-strategy-and-more/video.mp4)
 

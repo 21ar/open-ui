@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Super](../../apps/super-f6889fc9/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0303)
+[Open UI](../../../README.md) · [Super](../../apps/super-f6889fc9/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1975280723)
 
-# Shots 0303 · Super Story Slides Picker Sheet
+# Shots 1975280723 · Super Story Slides Picker Sheet
 
 [<img src="../../../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/video.mp4)
 

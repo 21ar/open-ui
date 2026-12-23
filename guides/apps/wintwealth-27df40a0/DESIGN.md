@@ -8,6 +8,8 @@
 
 WintWealth is an investment platform for people to earn fixed returns from corporate bonds. The app features a logo animation that transforms a chart icon into a fist.
 
+**OpenUI reference:** 2143810474
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.67 s
@@ -16,7 +18,7 @@ Graph (1) · Icon (1) · Loading (1) · Logo (1) · Morph (1) · Sequence (1) ·
 
 ## Patterns to study
 
-### [WintWealth Splash Logo Morph Animation](../../shots/1183/DESIGN.md)
+### [WintWealth Splash Logo Morph Animation](../../references/1900734063/DESIGN.md)
 
 [<img src="../../../library/by-app/WintWealth/shots/1183-wintwealth-splash-logo-morph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/WintWealth/shots/1183-wintwealth-splash-logo-morph-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#121013` `#111113` `#131114`
 
 ## All examples
 
-- [Shots 1183 · WintWealth Splash Logo Morph Animation](../../shots/1183/DESIGN.md) · [Video](../../../library/by-app/WintWealth/shots/1183-wintwealth-splash-logo-morph-animation/video.mp4)
+- [Shots 1900734063 · WintWealth Splash Logo Morph Animation](../../references/1900734063/DESIGN.md) · [Video](../../../library/by-app/WintWealth/shots/1183-wintwealth-splash-logo-morph-animation/video.mp4)

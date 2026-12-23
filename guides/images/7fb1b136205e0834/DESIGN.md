@@ -1,4 +1,4 @@
-# App Sites 011 · Collins Tab Icon Animation · Poster
+# App Sites 3725261252 · Collins Tab Icon Animation · Poster
 
 <img src="../../../library/by-app/Collins/appsites/011-collins-tab-icon-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 011 · Collins Tab Icon Animation](../../appsites/011/DESIGN.md)
+- Poster · [App Sites 3725261252 · Collins Tab Icon Animation](../../references/3725261252/DESIGN.md)
 
 On the Collins mobile portfolio website, a floating navigation bar at the bottom allows users to switch case study views between &#x27;Shelf&#x27; and &#x27;Spines&#x27;. Tapping &#x27;Spines&#x27; morphs the two-column image card grid into stacked full-width horizontal banners featuring brand logos. Tapping &#x27;Shelf&#x27; expands the stacked rows back into rectangular poster cards with fluid layout spring physics.
 

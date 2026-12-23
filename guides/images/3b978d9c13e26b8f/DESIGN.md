@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Air](../../apps/air-ddd06810/DESIGN.md)
-- Supporting image · [App Sites 016 · Air Logo Flip to Footer Path Animation](../../appsites/016/DESIGN.md)
+- Supporting image · [App Sites 3609711044 · Air Logo Flip to Footer Path Animation](../../references/3609711044/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

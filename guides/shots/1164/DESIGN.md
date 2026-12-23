@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1164)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1317191534)
 
-# Shots 1164 · Perplexity Number Flip Animation
+# Shots 1317191534 · Perplexity Number Flip Animation
 
 [<img src="../../../library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/video.mp4)
 

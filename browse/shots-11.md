@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-11.md#entry-1461">Duolingo Chess Hard Puzzle Cloud Burst Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/video.mp4"><img src="../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-11.md#entry-1460">Fold Widget Size in Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4"><img src="../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-11.md#entry-1456">Shop Add to Cart Image Drop Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4"><img src="../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-11.md#entry-1441">Google Photos Logo Spin to Backup Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Peaks/shots/1412-peaks-splash/video.mp4"><img src="../library/by-app/Peaks/shots/1412-peaks-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peaks-d11a8856.md"><strong>Peaks</strong></a><br><a href="../browse/shots-11.md#entry-1412">Peaks Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenCam/shots/1406-opencam-camera-controls-interaction/video.mp4"><img src="../library/by-app/OpenCam/shots/1406-opencam-camera-controls-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opencam-cc653703.md"><strong>OpenCam</strong></a><br><a href="../browse/shots-11.md#entry-1406">OpenCam Camera Controls Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4"><img src="../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-suno-7b41c451.md"><strong>Suno</strong></a><br><a href="../browse/shots-11.md#entry-1405">Suno Create Song Popup Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/video.mp4"><img src="../library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1382">Family Wallet Card Morph to Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/video.mp4"><img src="../library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1381">Family Backup Card Scale on Button Click Transition</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/video.mp4"><img src="../library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1380">Family Backup Card Scale on Page Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1379-family-contextual-sheet-buttom-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1379-family-contextual-sheet-buttom-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1379">Family Contextual Sheet Buttom Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-11.md#entry-1374">Duolingo Daily Quest Chest Progress Fill Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-11.md#entry-1372">CRED Spin the Wheel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1369-family-buttons-icons-morph-between-sheet-screen-transition/video.mp4"><img src="../library/by-app/Family/shots/1369-family-buttons-icons-morph-between-sheet-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1369">Family Buttons Icons Morph Between Sheet Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1368-family-share-feedback-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1368-family-share-feedback-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1368">Family Share Feedback Sheet Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1367-family-sequence-of-sheets-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1367-family-sequence-of-sheets-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1367">Family Sequence of Sheets Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1363-family-list-to-screen-morph-fluid-graph-transition/video.mp4"><img src="../library/by-app/Family/shots/1363-family-list-to-screen-morph-fluid-graph-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1363">Family List to Screen Morph Fluid Graph Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1362-family-contextual-continuity-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1362-family-contextual-continuity-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1362">Family Contextual Continuity Sheet Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1361-family-fluid-tab-switch-text-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1361-family-fluid-tab-switch-text-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1361">Family Fluid Tab Switch Text Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1359-family-button-morph-to-sheet-button-interaction/video.mp4"><img src="../library/by-app/Family/shots/1359-family-button-morph-to-sheet-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1359">Family Button Morph to Sheet Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/video.mp4"><img src="../library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1358">Family Transfer Options Sheet Checkbox Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1357-family-button-to-sheet-blend-interaction/video.mp4"><img src="../library/by-app/Family/shots/1357-family-button-to-sheet-blend-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1357">Family Button to Sheet Blend Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/0140-retro-new-album-creation/video.mp4"><img src="../library/by-app/Retro/shots/0140-retro-new-album-creation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-11.md#entry-0140">Retro New Album Creation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/video.mp4"><img src="../library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1356">Family Bottom Navigation Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-11.md#entry-1126898972">Duolingo Chess Hard Puzzle Cloud Burst Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/video.mp4"><img src="../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-11.md#entry-1367429543">Fold Widget Size in Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4"><img src="../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-11.md#entry-1661625660">Shop Add to Cart Image Drop Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4"><img src="../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-11.md#entry-1798839735">Google Photos Logo Spin to Backup Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Peaks/shots/1412-peaks-splash/video.mp4"><img src="../library/by-app/Peaks/shots/1412-peaks-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peaks-d11a8856.md"><strong>Peaks</strong></a><br><a href="../browse/shots-11.md#entry-1086759814">Peaks Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenCam/shots/1406-opencam-camera-controls-interaction/video.mp4"><img src="../library/by-app/OpenCam/shots/1406-opencam-camera-controls-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opencam-cc653703.md"><strong>OpenCam</strong></a><br><a href="../browse/shots-11.md#entry-1271698947">OpenCam Camera Controls Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4"><img src="../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-suno-7b41c451.md"><strong>Suno</strong></a><br><a href="../browse/shots-11.md#entry-1731231183">Suno Create Song Popup Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/video.mp4"><img src="../library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1379546130">Family Wallet Card Morph to Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/video.mp4"><img src="../library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1185122968">Family Backup Card Scale on Button Click Transition</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/video.mp4"><img src="../library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1379863166">Family Backup Card Scale on Page Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1379-family-contextual-sheet-buttom-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1379-family-contextual-sheet-buttom-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1253444312">Family Contextual Sheet Buttom Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-11.md#entry-1957144768">Duolingo Daily Quest Chest Progress Fill Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-11.md#entry-1298293380">CRED Spin the Wheel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1369-family-buttons-icons-morph-between-sheet-screen-transition/video.mp4"><img src="../library/by-app/Family/shots/1369-family-buttons-icons-morph-between-sheet-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1038973268">Family Buttons Icons Morph Between Sheet Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1368-family-share-feedback-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1368-family-share-feedback-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1151880988">Family Share Feedback Sheet Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1367-family-sequence-of-sheets-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1367-family-sequence-of-sheets-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1832175196">Family Sequence of Sheets Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1363-family-list-to-screen-morph-fluid-graph-transition/video.mp4"><img src="../library/by-app/Family/shots/1363-family-list-to-screen-morph-fluid-graph-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1987989784">Family List to Screen Morph Fluid Graph Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1362-family-contextual-continuity-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1362-family-contextual-continuity-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1281629461">Family Contextual Continuity Sheet Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1361-family-fluid-tab-switch-text-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1361-family-fluid-tab-switch-text-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1010964595">Family Fluid Tab Switch Text Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1359-family-button-morph-to-sheet-button-interaction/video.mp4"><img src="../library/by-app/Family/shots/1359-family-button-morph-to-sheet-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1924532225">Family Button Morph to Sheet Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/video.mp4"><img src="../library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1564737683">Family Transfer Options Sheet Checkbox Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1357-family-button-to-sheet-blend-interaction/video.mp4"><img src="../library/by-app/Family/shots/1357-family-button-to-sheet-blend-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1663932420">Family Button to Sheet Blend Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/0140-retro-new-album-creation/video.mp4"><img src="../library/by-app/Retro/shots/0140-retro-new-album-creation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-11.md#entry-1433109020">Retro New Album Creation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/video.mp4"><img src="../library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-11.md#entry-1975833472">Family Bottom Navigation Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [8](shots-8.md)　 [9](shots-9.md)　 [10](shots-10.md)　 **11**　 [12](shots-12.md)　 [13](shots-13.md)　 [14](shots-14.md)　 [91](shots-91.md)
 
-## Entry 1461
+<a id="entry-1461"></a>
+## Entry 1126898972
 
 **Duolingo Chess Hard Puzzle Cloud Burst Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/video.mp4)　 ·　 2000 × 2000　 ·　 11.2 s
 
-[Design guide](../guides/shots/1461/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1126898972/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chess Hard Puzzle Cloud Burst Animation” for my current project. Read Shots ID 1461 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/video.mp4. Review guides/shots/1461/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chess Hard Puzzle Cloud Burst Animation” for my current project. Look up OpenUI reference 1126898972 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/video.mp4. Review guides/references/1126898972/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon completing a correct chess puzzle move, a subtle cloud particle burst explo
 
 </details>
 
-## Entry 1460
+<a id="entry-1460"></a>
+## Entry 1367429543
 
 **Fold Widget Size in Sheet Animation**　 ·　 [Play video](../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1460/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1367429543/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Widget Size in Sheet Animation” for my current project. Read Shots ID 1460 in library/index/shots.json and inspect library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/video.mp4. Review guides/shots/1460/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Widget Size in Sheet Animation” for my current project. Look up OpenUI reference 1367429543 in library/index/shots.json and inspect library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/video.mp4. Review guides/references/1367429543/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ In an onboarding modal sheet, a widget representation smoothly morphs and resize
 
 </details>
 
-## Entry 1456
+<a id="entry-1456"></a>
+## Entry 1661625660
 
 **Shop Add to Cart Image Drop Interaction**　 ·　 [Play video](../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1456/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/references/1661625660/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Add to Cart Image Drop Interaction” for my current project. Read Shots ID 1456 in library/index/shots.json and inspect library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4. Review guides/shots/1456/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Add to Cart Image Drop Interaction” for my current project. Look up OpenUI reference 1661625660 in library/index/shots.json and inspect library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4. Review guides/references/1661625660/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Tapping the primary CTA triggers a spinner inside the button. Once the request s
 
 </details>
 
-## Entry 1441
+<a id="entry-1441"></a>
+## Entry 1798839735
 
 **Google Photos Logo Spin to Backup Loader Animation**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1441/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/references/1798839735/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Photos Logo Spin to Backup Loader Animation” for my current project. Read Shots ID 1441 in library/index/shots.json and inspect library/by-app/Google Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4. Review guides/shots/1441/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Photos Logo Spin to Backup Loader Animation” for my current project. Look up OpenUI reference 1798839735 in library/index/shots.json and inspect library/by-app/Google Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4. Review guides/references/1798839735/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ In the Google Photos header, a small dark status pill displays backup status acc
 
 </details>
 
-## Entry 1412
+<a id="entry-1412"></a>
+## Entry 1086759814
 
 **Peaks Splash**　 ·　 [Play video](../library/by-app/Peaks/shots/1412-peaks-splash/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1412/DESIGN.md) · [App design](../guides/apps/peaks-d11a8856/DESIGN.md)
+[Design guide](../guides/references/1086759814/DESIGN.md) · [App design](../guides/apps/peaks-d11a8856/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Peaks Splash” for my current project. Read Shots ID 1412 in library/index/shots.json and inspect library/by-app/Peaks/shots/1412-peaks-splash/video.mp4. Review guides/shots/1412/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Peaks Splash” for my current project. Look up OpenUI reference 1086759814 in library/index/shots.json and inspect library/by-app/Peaks/shots/1412-peaks-splash/video.mp4. Review guides/references/1086759814/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon opening the app, a vibrant 3D app icon scales up from the center using subt
 
 </details>
 
-## Entry 1406
+<a id="entry-1406"></a>
+## Entry 1271698947
 
 **OpenCam Camera Controls Interaction**　 ·　 [Play video](../library/by-app/OpenCam/shots/1406-opencam-camera-controls-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 37.7 s
 
-[Design guide](../guides/shots/1406/DESIGN.md) · [App design](../guides/apps/opencam-cc653703/DESIGN.md)
+[Design guide](../guides/references/1271698947/DESIGN.md) · [App design](../guides/apps/opencam-cc653703/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenCam Camera Controls Interaction” for my current project. Read Shots ID 1406 in library/index/shots.json and inspect library/by-app/OpenCam/shots/1406-opencam-camera-controls-interaction/video.mp4. Review guides/shots/1406/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenCam Camera Controls Interaction” for my current project. Look up OpenUI reference 1271698947 in library/index/shots.json and inspect library/by-app/OpenCam/shots/1406-opencam-camera-controls-interaction/video.mp4. Review guides/references/1271698947/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction demonstrates a sophisticated manual camera control system. Tapp
 
 </details>
 
-## Entry 1405
+<a id="entry-1405"></a>
+## Entry 1731231183
 
 **Suno Create Song Popup Background Animation**　 ·　 [Play video](../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/1405/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md)
+[Design guide](../guides/references/1731231183/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Suno Create Song Popup Background Animation” for my current project. Read Shots ID 1405 in library/index/shots.json and inspect library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4. Review guides/shots/1405/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Suno Create Song Popup Background Animation” for my current project. Look up OpenUI reference 1731231183 in library/index/shots.json and inspect library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4. Review guides/references/1731231183/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction features a persistent idle animation in the background of a &#x2
 
 </details>
 
-## Entry 1382
+<a id="entry-1382"></a>
+## Entry 1379546130
 
 **Family Wallet Card Morph to Screen Transition**　 ·　 [Play video](../library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/1382/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1379546130/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Wallet Card Morph to Screen Transition” for my current project. Read Shots ID 1382 in library/index/shots.json and inspect library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/video.mp4. Review guides/shots/1382/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Wallet Card Morph to Screen Transition” for my current project. Look up OpenUI reference 1379546130 in library/index/shots.json and inspect library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/video.mp4. Review guides/references/1379546130/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Tapping the overflow menu on a wallet card triggers a shared element morph trans
 
 </details>
 
-## Entry 1381
+<a id="entry-1381"></a>
+## Entry 1185122968
 
 **Family Backup Card Scale on Button Click Transition**　 ·　 [Play video](../library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1381/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1185122968/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Backup Card Scale on Button Click Transition” for my current project. Read Shots ID 1381 in library/index/shots.json and inspect library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/video.mp4. Review guides/shots/1381/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Backup Card Scale on Button Click Transition” for my current project. Look up OpenUI reference 1185122968 in library/index/shots.json and inspect library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/video.mp4. Review guides/references/1185122968/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ On the iCloud Backup screen, tapping the &#x27;Continue&#x27; CTA button on the 
 
 </details>
 
-## Entry 1380
+<a id="entry-1380"></a>
+## Entry 1379863166
 
 **Family Backup Card Scale on Page Transition**　 ·　 [Play video](../library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1380/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1379863166/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Backup Card Scale on Page Transition” for my current project. Read Shots ID 1380 in library/index/shots.json and inspect library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/video.mp4. Review guides/shots/1380/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Backup Card Scale on Page Transition” for my current project. Look up OpenUI reference 1379863166 in library/index/shots.json and inspect library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/video.mp4. Review guides/references/1379863166/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Upon tapping the acknowledgment button on the bottom sheet modal, the sheet slid
 
 </details>
 
-## Entry 1379
+<a id="entry-1379"></a>
+## Entry 1253444312
 
 **Family Contextual Sheet Buttom Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1379-family-contextual-sheet-buttom-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1379/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1253444312/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Contextual Sheet Buttom Morph Interaction” for my current project. Read Shots ID 1379 in library/index/shots.json and inspect library/by-app/Family/shots/1379-family-contextual-sheet-buttom-morph-interaction/video.mp4. Review guides/shots/1379/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Contextual Sheet Buttom Morph Interaction” for my current project. Look up OpenUI reference 1253444312 in library/index/shots.json and inspect library/by-app/Family/shots/1379-family-contextual-sheet-buttom-morph-interaction/video.mp4. Review guides/references/1253444312/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Upon tapping the bottom action button on a transfer screen, a dark contextual bo
 
 </details>
 
-## Entry 1374
+<a id="entry-1374"></a>
+## Entry 1957144768
 
 **Duolingo Daily Quest Chest Progress Fill Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/1374/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1957144768/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Daily Quest Chest Progress Fill Animation” for my current project. Read Shots ID 1374 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/video.mp4. Review guides/shots/1374/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Daily Quest Chest Progress Fill Animation” for my current project. Look up OpenUI reference 1957144768 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/video.mp4. Review guides/references/1957144768/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ On Duolingo&#x27;s Daily Quests screen, a quest item tracking learning time fill
 
 </details>
 
-## Entry 1372
+<a id="entry-1372"></a>
+## Entry 1298293380
 
 **CRED Spin the Wheel Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.3 s
 
-[Design guide](../guides/shots/1372/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1298293380/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Spin the Wheel Interaction” for my current project. Read Shots ID 1372 in library/index/shots.json and inspect library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/video.mp4. Review guides/shots/1372/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Spin the Wheel Interaction” for my current project. Look up OpenUI reference 1298293380 in library/index/shots.json and inspect library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/video.mp4. Review guides/references/1298293380/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ From the home feed, a spin-the-wheel card transitions open into a dedicated gami
 
 </details>
 
-## Entry 1369
+<a id="entry-1369"></a>
+## Entry 1038973268
 
 **Family Buttons Icons Morph Between Sheet Screen Transition**　 ·　 [Play video](../library/by-app/Family/shots/1369-family-buttons-icons-morph-between-sheet-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/1369/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1038973268/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Buttons Icons Morph Between Sheet Screen Transition” for my current project. Read Shots ID 1369 in library/index/shots.json and inspect library/by-app/Family/shots/1369-family-buttons-icons-morph-between-sheet-screen-transition/video.mp4. Review guides/shots/1369/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Buttons Icons Morph Between Sheet Screen Transition” for my current project. Look up OpenUI reference 1038973268 in library/index/shots.json and inspect library/by-app/Family/shots/1369-family-buttons-icons-morph-between-sheet-screen-transition/video.mp4. Review guides/references/1038973268/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ Upon selecting &#x27;New Group&#x27;, a confirmation bottom sheet slides up with
 
 </details>
 
-## Entry 1368
+<a id="entry-1368"></a>
+## Entry 1151880988
 
 **Family Share Feedback Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1368-family-share-feedback-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/1368/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1151880988/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Share Feedback Sheet Morph Interaction” for my current project. Read Shots ID 1368 in library/index/shots.json and inspect library/by-app/Family/shots/1368-family-share-feedback-sheet-morph-interaction/video.mp4. Review guides/shots/1368/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Share Feedback Sheet Morph Interaction” for my current project. Look up OpenUI reference 1151880988 in library/index/shots.json and inspect library/by-app/Family/shots/1368-family-share-feedback-sheet-morph-interaction/video.mp4. Review guides/references/1151880988/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ A feedback flow presented inside an interactive bottom sheet that seamlessly res
 
 </details>
 
-## Entry 1367
+<a id="entry-1367"></a>
+## Entry 1832175196
 
 **Family Sequence of Sheets Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1367-family-sequence-of-sheets-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/1367/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1832175196/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Sequence of Sheets Morph Interaction” for my current project. Read Shots ID 1367 in library/index/shots.json and inspect library/by-app/Family/shots/1367-family-sequence-of-sheets-morph-interaction/video.mp4. Review guides/shots/1367/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Sequence of Sheets Morph Interaction” for my current project. Look up OpenUI reference 1832175196 in library/index/shots.json and inspect library/by-app/Family/shots/1367-family-sequence-of-sheets-morph-interaction/video.mp4. Review guides/references/1832175196/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ In the Family crypto wallet app, tapping through nested detail views inside a fl
 
 </details>
 
-## Entry 1363
+<a id="entry-1363"></a>
+## Entry 1987989784
 
 **Family List to Screen Morph Fluid Graph Transition**　 ·　 [Play video](../library/by-app/Family/shots/1363-family-list-to-screen-morph-fluid-graph-transition/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1363/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1987989784/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family List to Screen Morph Fluid Graph Transition” for my current project. Read Shots ID 1363 in library/index/shots.json and inspect library/by-app/Family/shots/1363-family-list-to-screen-morph-fluid-graph-transition/video.mp4. Review guides/shots/1363/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family List to Screen Morph Fluid Graph Transition” for my current project. Look up OpenUI reference 1987989784 in library/index/shots.json and inspect library/by-app/Family/shots/1363-family-list-to-screen-morph-fluid-graph-transition/video.mp4. Review guides/references/1987989784/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ Tapping a crypto asset item triggers a seamless shared element morph expansion f
 
 </details>
 
-## Entry 1362
+<a id="entry-1362"></a>
+## Entry 1281629461
 
 **Family Contextual Continuity Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1362-family-contextual-continuity-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1362/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1281629461/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Contextual Continuity Sheet Morph Interaction” for my current project. Read Shots ID 1362 in library/index/shots.json and inspect library/by-app/Family/shots/1362-family-contextual-continuity-sheet-morph-interaction/video.mp4. Review guides/shots/1362/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Contextual Continuity Sheet Morph Interaction” for my current project. Look up OpenUI reference 1281629461 in library/index/shots.json and inspect library/by-app/Family/shots/1362-family-contextual-continuity-sheet-morph-interaction/video.mp4. Review guides/references/1281629461/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ Tapping &#x27;Continue&#x27; on the token swap screen dismisses the numeric keyp
 
 </details>
 
-## Entry 1361
+<a id="entry-1361"></a>
+## Entry 1010964595
 
 **Family Fluid Tab Switch Text Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1361-family-fluid-tab-switch-text-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1361/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1010964595/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Fluid Tab Switch Text Morph Interaction” for my current project. Read Shots ID 1361 in library/index/shots.json and inspect library/by-app/Family/shots/1361-family-fluid-tab-switch-text-morph-interaction/video.mp4. Review guides/shots/1361/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Fluid Tab Switch Text Morph Interaction” for my current project. Look up OpenUI reference 1010964595 in library/index/shots.json and inspect library/by-app/Family/shots/1361-family-fluid-tab-switch-text-morph-interaction/video.mp4. Review guides/references/1010964595/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Tapping between the Tokens and Collectibles tabs triggers a fluid state transiti
 
 </details>
 
-## Entry 1359
+<a id="entry-1359"></a>
+## Entry 1924532225
 
 **Family Button Morph to Sheet Button Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1359-family-button-morph-to-sheet-button-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1359/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1924532225/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Button Morph to Sheet Button Interaction” for my current project. Read Shots ID 1359 in library/index/shots.json and inspect library/by-app/Family/shots/1359-family-button-morph-to-sheet-button-interaction/video.mp4. Review guides/shots/1359/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Button Morph to Sheet Button Interaction” for my current project. Look up OpenUI reference 1924532225 in library/index/shots.json and inspect library/by-app/Family/shots/1359-family-button-morph-to-sheet-button-interaction/video.mp4. Review guides/references/1924532225/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ In Family&#x27;s swap confirmation screen, tapping the slippage pill triggers a 
 
 </details>
 
-## Entry 1358
+<a id="entry-1358"></a>
+## Entry 1564737683
 
 **Family Transfer Options Sheet Checkbox Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1358/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1564737683/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Transfer Options Sheet Checkbox Interaction” for my current project. Read Shots ID 1358 in library/index/shots.json and inspect library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/video.mp4. Review guides/shots/1358/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Transfer Options Sheet Checkbox Interaction” for my current project. Look up OpenUI reference 1564737683 in library/index/shots.json and inspect library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/video.mp4. Review guides/references/1564737683/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ Tapping the &#x27;Options&#x27; pill button on the transaction confirmation scre
 
 </details>
 
-## Entry 1357
+<a id="entry-1357"></a>
+## Entry 1663932420
 
 **Family Button to Sheet Blend Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1357-family-button-to-sheet-blend-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/1357/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1663932420/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Button to Sheet Blend Interaction” for my current project. Read Shots ID 1357 in library/index/shots.json and inspect library/by-app/Family/shots/1357-family-button-to-sheet-blend-interaction/video.mp4. Review guides/shots/1357/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Button to Sheet Blend Interaction” for my current project. Look up OpenUI reference 1663932420 in library/index/shots.json and inspect library/by-app/Family/shots/1357-family-button-to-sheet-blend-interaction/video.mp4. Review guides/references/1663932420/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ On a crypto token approval sheet, tapping the &#x27;Confirm&#x27; button trigger
 
 </details>
 
-## Entry 0140
+<a id="entry-0140"></a>
+## Entry 1433109020
 
 **Retro New Album Creation**　 ·　 [Play video](../library/by-app/Retro/shots/0140-retro-new-album-creation/video.mp4)　 ·　 2000 × 2000　 ·　 10.7 s
 
-[Design guide](../guides/shots/0140/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/references/1433109020/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro New Album Creation” for my current project. Read Shots ID 0140 in library/index/shots.json and inspect library/by-app/Retro/shots/0140-retro-new-album-creation/video.mp4. Review guides/shots/0140/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro New Album Creation” for my current project. Look up OpenUI reference 1433109020 in library/index/shots.json and inspect library/by-app/Retro/shots/0140-retro-new-album-creation/video.mp4. Review guides/references/1433109020/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ During the album creation process, typing in the input field dynamically renders
 
 </details>
 
-## Entry 1356
+<a id="entry-1356"></a>
+## Entry 1975833472
 
 **Family Bottom Navigation Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1356/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1975833472/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Bottom Navigation Interaction” for my current project. Read Shots ID 1356 in library/index/shots.json and inspect library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/video.mp4. Review guides/shots/1356/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Bottom Navigation Interaction” for my current project. Look up OpenUI reference 1975833472 in library/index/shots.json and inspect library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/video.mp4. Review guides/references/1975833472/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

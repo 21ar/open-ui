@@ -14,7 +14,7 @@ Blue (1) · Bold (1) · Brand Identity (1) · Editorial (1) · Geometric (1) · 
 
 ## Patterns to study
 
-### [GOB by Walk A Thought](../../motion/179/DESIGN.md)
+### [GOB by Walk A Thought](../../references/4138649288/DESIGN.md)
 
 [<img src="../../../library/by-app/GOB/motion/179-gob-by-walk-a-thought/image-2.png" width="184" alt="Reference">](../../../library/by-app/GOB/motion/179-gob-by-walk-a-thought/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#020407` `#124C71` `#5D7C90`
 
 ## All examples
 
-- [Motion 179 · GOB by Walk A Thought](../../motion/179/DESIGN.md) · [Video](../../../library/by-app/GOB/motion/179-gob-by-walk-a-thought/video.mp4)
+- [Motion 4138649288 · GOB by Walk A Thought](../../references/4138649288/DESIGN.md) · [Video](../../../library/by-app/GOB/motion/179-gob-by-walk-a-thought/video.mp4)

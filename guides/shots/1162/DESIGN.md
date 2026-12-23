@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Neuecast](../../apps/neuecast-c87256b6/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1162)
+[Open UI](../../../README.md) · [Neuecast](../../apps/neuecast-c87256b6/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1255459263)
 
-# Shots 1162 · Neuecast Snap Scroll Convert to Mini Player Interaction
+# Shots 1255459263 · Neuecast Snap Scroll Convert to Mini Player Interaction
 
 [<img src="../../../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4)
 

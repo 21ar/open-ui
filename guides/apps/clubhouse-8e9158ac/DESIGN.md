@@ -8,6 +8,8 @@
 
 Clubhouse is a social audio app for users to join live conversation rooms and connect with communities. The interface includes springy tab bar transitions and card swipe previews triggered by button taps.
 
+**OpenUI reference:** 2791526097
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 10.85 s
@@ -16,17 +18,17 @@ Button (2) · Grow (2) · Quick Actions (2) · Spring Physics (2) · Tap (2) · 
 
 ## Input and response
 
-- [Shots 0693](../../shots/0693/DESIGN.md) · When the user taps the &#x27;not now&#x27; or &#x27;add&#x27; buttons at the bottom of the profile card, the card dynamically tilts and shifts in the corresponding direction (left for &#x27;not now&#x27;, right for &#x27;add&#x27;).
+- [Shots 1823170855](../../references/1823170855/DESIGN.md) · When the user taps the &#x27;not now&#x27; or &#x27;add&#x27; buttons at the bottom of the profile card, the card dynamically tilts and shifts in the corresponding direction (left for &#x27;not now&#x27;, right for &#x27;add&#x27;).
 
 ## Patterns to study
 
-### [Clubhouse Make Friends Card Swipe Interaction](../../shots/0693/DESIGN.md)
+### [Clubhouse Make Friends Card Swipe Interaction](../../references/1823170855/DESIGN.md)
 
 [<img src="../../../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4)
 
 When the user taps the &#x27;not now&#x27; or &#x27;add&#x27; buttons at the bottom of the profile card, the card dynamically tilts and shifts in the corresponding direction (left for &#x27;not now&#x27;, right for &#x27;add&#x27;). Simultaneously, a large, stylized text overlay (&#x27;nah&#x27; in pink or &#x27;add&#x27; in blue) scales up and fades in over the card. The card then springs back to its resting state with a satisfying bounce, providing a highly tactile, playful preview of the swiping action before the user commits or transitions to the next profile.
 
-### [Clubhouse Tab Icon Animation](../../shots/0694/DESIGN.md)
+### [Clubhouse Tab Icon Animation](../../references/1120301160/DESIGN.md)
 
 [<img src="../../../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FCFCFC` `#F9F7F1`
 
 ## All examples
 
-- [Shots 0694 · Clubhouse Tab Icon Animation](../../shots/0694/DESIGN.md) · [Video](../../../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4)
-- [Shots 0693 · Clubhouse Make Friends Card Swipe Interaction](../../shots/0693/DESIGN.md) · [Video](../../../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4)
+- [Shots 1120301160 · Clubhouse Tab Icon Animation](../../references/1120301160/DESIGN.md) · [Video](../../../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4)
+- [Shots 1823170855 · Clubhouse Make Friends Card Swipe Interaction](../../references/1823170855/DESIGN.md) · [Video](../../../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1478)
+[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1910752690)
 
-# Shots 1478 · Spielwerk Game Template Gallery
+# Shots 1910752690 · Spielwerk Game Template Gallery
 
 [<img src="../../../library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/video.mp4)
 

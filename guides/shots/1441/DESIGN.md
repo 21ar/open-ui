@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1441)
+[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1798839735)
 
-# Shots 1441 · Google Photos Logo Spin to Backup Loader Animation
+# Shots 1798839735 · Google Photos Logo Spin to Backup Loader Animation
 
 [<img src="../../../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4)
 

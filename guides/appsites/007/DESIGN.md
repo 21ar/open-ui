@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stripe Press](../../apps/stripe-press-e658abed/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-007)
+[Open UI](../../../README.md) · [Stripe Press](../../apps/stripe-press-e658abed/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3256296579)
 
-# App Sites 007 · Stripe Press 3D Book Navigation Scale Interaction
+# App Sites 3256296579 · Stripe Press 3D Book Navigation Scale Interaction
 
 [<img src="../../../library/by-app/Stripe%20Press/appsites/007-stripe-press-3d-book-navigation-scale-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Stripe%20Press/appsites/007-stripe-press-3d-book-navigation-scale-interaction/video.mp4)
 

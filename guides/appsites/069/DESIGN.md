@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Avara](../../apps/avara-63819239/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-069)
+[Open UI](../../../README.md) · [Avara](../../apps/avara-63819239/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3818276127)
 
-# App Sites 069 · Avara Product Tap Scale Sheet Info Transition
+# App Sites 3818276127 · Avara Product Tap Scale Sheet Info Transition
 
 [<img src="../../../library/by-app/Avara/appsites/069-avara-product-tap-scale-sheet-info-transition/image-1.png" width="260" alt="Reference">](../../../library/by-app/Avara/appsites/069-avara-product-tap-scale-sheet-info-transition/video.mp4)
 

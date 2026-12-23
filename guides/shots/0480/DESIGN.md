@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MacroFactor](../../apps/macrofactor-1a41d039/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-0480)
+[Open UI](../../../README.md) · [MacroFactor](../../apps/macrofactor-1a41d039/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1061044130)
 
-# Shots 0480 · MacroFactor Value Prop Story Interaction
+# Shots 1061044130 · MacroFactor Value Prop Story Interaction
 
 [<img src="../../../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4)
 

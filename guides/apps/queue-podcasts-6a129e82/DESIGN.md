@@ -8,6 +8,8 @@
 
 Queue is a simple podcast app that organizes new episodes from your subscriptions into one list. The interface uses springy dropdown menus, 3D parallax card tilts, and horizontal timeline scrubbers.
 
+**OpenUI reference:** 2510293598
+
 ## Interaction vocabulary
 
 12 distinct recordings · median clip length 4.06 s
@@ -16,26 +18,26 @@ Button (10) · Fade (10) · Spring Physics (8) · Card (6) · Color (6) · Slide
 
 ## Input and response
 
-- [Shots 0717](../../shots/0717/DESIGN.md) · This staggered reveal creates a polished, premium feel that guides the user&#x27;s eye naturally down the page.
-- [Shots 0718](../../shots/0718/DESIGN.md) · Tapping the chapter title opens a bottom-sheet style menu listing all chapters.
-- [Shots 0724](../../shots/0724/DESIGN.md) · When the user taps the green &#x27;Subscribe&#x27; button, it transitions into a light gray &#x27;Subscribed&#x27; state.
-- [Shots 0725](../../shots/0725/DESIGN.md) · As the user scrolls through the page, the header containing the logo and navigation tabs remains sticky at the top of the sheet.
+- [Shots 1653210219](../../references/1653210219/DESIGN.md) · This staggered reveal creates a polished, premium feel that guides the user&#x27;s eye naturally down the page.
+- [Shots 1687966263](../../references/1687966263/DESIGN.md) · Tapping the chapter title opens a bottom-sheet style menu listing all chapters.
+- [Shots 1995888454](../../references/1995888454/DESIGN.md) · When the user taps the green &#x27;Subscribe&#x27; button, it transitions into a light gray &#x27;Subscribed&#x27; state.
+- [Shots 1411541574](../../references/1411541574/DESIGN.md) · As the user scrolls through the page, the header containing the logo and navigation tabs remains sticky at the top of the sheet.
 
 ## Patterns to study
 
-### [Queue Chapter Switch Interaction](../../shots/0718/DESIGN.md)
+### [Queue Chapter Switch Interaction](../../references/1687966263/DESIGN.md)
 
 [<img src="../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4)
 
 This interaction showcases a refined podcast player interface. Users can skip chapters inline using forward/backward arrows, which triggers a smooth horizontal slide-and-fade transition of the chapter title while updating the segmented progress bar. Tapping the chapter title opens a bottom-sheet style menu listing all chapters. The menu slides up with a subtle spring, allowing users to scroll and select a chapter, which instantly updates the player state and progress indicator.
 
-### [Queue Subscribed Logo Flip Animation](../../shots/1099/DESIGN.md)
+### [Queue Subscribed Logo Flip Animation](../../references/1707062919/DESIGN.md)
 
 [<img src="../../../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4)
 
 The podcast artwork card in the top-left corner reacts to device movement using a gyroscope-driven 3D tilt effect. As the card rotates on its X and Y axes, the layers within the artwork shift slightly to create a sense of depth (parallax). A soft, glossy light reflection sweeps across the surface of the card in response to the tilt, enhancing its tactile, skeuomorphic quality and making the interface feel alive and premium.
 
-### [Queue Splash](../../shots/0730/DESIGN.md)
+### [Queue Splash](../../references/1378060524/DESIGN.md)
 
 [<img src="../../../library/by-app/Queue/shots/0730-queue-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Queue/shots/0730-queue-splash/video.mp4)
 
@@ -53,15 +55,15 @@ Frequently sampled colors across the clips include `#F6F4F7` `#EFEDF0` `#F9F4F7`
 
 ## All examples
 
-- [Shots 1207 · Queue Update Button Shimmer Animation](../../shots/1207/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/video.mp4)
-- [Shots 1107 · Queue Subscribe Button Animation](../../shots/1107/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/video.mp4)
-- [Shots 1099 · Queue Subscribed Logo Flip Animation](../../shots/1099/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4)
-- [Shots 1098 · Queue Dropdown Wiggle Animation](../../shots/1098/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/video.mp4)
-- [Shots 0730 · Queue Splash](../../shots/0730/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0730-queue-splash/video.mp4)
-- [Shots 0727 · Queue Podcast Timeline Scroll](../../shots/0727/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/video.mp4)
-- [Shots 0726 · Queue Bottom Mini Player Morph](../../shots/0726/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/video.mp4)
-- [Shots 0725 · Queue Podcast Detail Sheet Scroll](../../shots/0725/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/video.mp4)
-- [Shots 0724 · Queue Subscribe Podcast Logo Flip Animation](../../shots/0724/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/video.mp4)
-- [Shots 0719 · Queue Emoji Pop Animation](../../shots/0719/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4)
-- [Shots 0718 · Queue Chapter Switch Interaction](../../shots/0718/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4)
-- [Shots 0717 · Queue Podcast Detail Sheet](../../shots/0717/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/video.mp4)
+- [Shots 1010749802 · Queue Update Button Shimmer Animation](../../references/1010749802/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/video.mp4)
+- [Shots 1162096301 · Queue Subscribe Button Animation](../../references/1162096301/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/video.mp4)
+- [Shots 1707062919 · Queue Subscribed Logo Flip Animation](../../references/1707062919/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4)
+- [Shots 1555439028 · Queue Dropdown Wiggle Animation](../../references/1555439028/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/video.mp4)
+- [Shots 1378060524 · Queue Splash](../../references/1378060524/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0730-queue-splash/video.mp4)
+- [Shots 1436989863 · Queue Podcast Timeline Scroll](../../references/1436989863/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/video.mp4)
+- [Shots 1436629275 · Queue Bottom Mini Player Morph](../../references/1436629275/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/video.mp4)
+- [Shots 1411541574 · Queue Podcast Detail Sheet Scroll](../../references/1411541574/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/video.mp4)
+- [Shots 1995888454 · Queue Subscribe Podcast Logo Flip Animation](../../references/1995888454/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/video.mp4)
+- [Shots 1813007753 · Queue Emoji Pop Animation](../../references/1813007753/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4)
+- [Shots 1687966263 · Queue Chapter Switch Interaction](../../references/1687966263/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4)
+- [Shots 1653210219 · Queue Podcast Detail Sheet](../../references/1653210219/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/video.mp4)

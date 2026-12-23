@@ -4,7 +4,7 @@
 
 # Behance
 
-[Read DESIGN.md](../guides/apps/behance-5659a8dc/DESIGN.md)
+**Reference 2064662588** · [Read DESIGN.md](../guides/references/2064662588/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4"><img src="../library/by-app/Behance/shots/0328-behance-profile-featured-projects/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-behance-5659a8dc.md"><strong>Behance</strong></a><br><a href="../browse/shots-45.md#entry-0328">Behance Profile Featured Projects</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4"><img src="../library/by-app/Behance/shots/0328-behance-profile-featured-projects/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-behance-5659a8dc.md"><strong>Behance</strong></a><br><a href="../browse/shots-45.md#entry-1593511360">Behance Profile Featured Projects</a></td></tr>
 </table>
 

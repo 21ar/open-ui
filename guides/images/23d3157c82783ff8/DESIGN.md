@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [BIXI](../../apps/bixi-431f6e1d/DESIGN.md)
-- Supporting image · [Motion 058 · BIXI by Principal](../../motion/058/DESIGN.md)
+- Supporting image · [Motion 4717227383 · BIXI by Principal](../../references/4717227383/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

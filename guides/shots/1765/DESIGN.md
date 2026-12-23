@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1765)
+[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1323836442)
 
-# Shots 1765 · Methods Notifications Pop Animation
+# Shots 1323836442 · Methods Notifications Pop Animation
 
 [<img src="../../../library/by-app/Methods/shots/1765-methods-notifications-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Methods/shots/1765-methods-notifications-pop-animation/video.mp4)
 

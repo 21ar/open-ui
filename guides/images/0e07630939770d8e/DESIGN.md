@@ -1,4 +1,4 @@
-# Shots 1950 · Avec How to Card Left Right Wrong Swipe Interaction · Poster
+# Shots 1369090170 · Avec How to Card Left Right Wrong Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1950 · Avec How to Card Left Right Wrong Swipe Interaction](../../shots/1950/DESIGN.md)
+- Poster · [Shots 1369090170 · Avec How to Card Left Right Wrong Swipe Interaction](../../references/1369090170/DESIGN.md)
 
 This onboarding flow guides users on how to swipe cards. Swiping in the wrong direction (right) triggers a red warning card that slides in from the right edge with a springy bounce, displaying &#x27;The other way!&#x27;. Swiping in the correct direction (left) allows the user to drag and flick the card off-screen to the left with a natural rotation, seamlessly revealing the next setup screen underneath.
 

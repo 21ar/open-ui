@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0211)
+[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1691445763)
 
-# Shots 0211 · Mindllama Deep Breath
+# Shots 1691445763 · Mindllama Deep Breath
 
 [<img src="../../../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/video.mp4)
 

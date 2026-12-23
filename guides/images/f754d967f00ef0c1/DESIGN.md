@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [YES](../../apps/yes-8fff0398/DESIGN.md)
-- Supporting image · [Motion 193 · YES by We Want More Studio](../../motion/193/DESIGN.md)
+- Supporting image · [Motion 4729671159 · YES by We Want More Studio](../../references/4729671159/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

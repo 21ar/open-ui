@@ -8,6 +8,8 @@
 
 Abode helps friends and small groups stay connected through shared spaces and activities. The interface relies on playful card swipes, springy bottom sheets, and bouncing avatars that pop into view.
 
+**OpenUI reference:** 2471876757
+
 ## Interaction vocabulary
 
 6 distinct recordings · median clip length 10.97 s
@@ -16,26 +18,26 @@ Onboarding (6) · Spring Physics (6) · Button (5) · Illustration (5) · Mascot
 
 ## Input and response
 
-- [Shots 1233](../../shots/1233/DESIGN.md) · When the user taps the refresh icon next to the &#x27;choose your own&#x27; button, the icon spins rapidly.
-- [Shots 1234](../../shots/1234/DESIGN.md) · Tapping a theme pill triggers a springy expansion of the pill, revealing a unique animated mascot that pops out from behind it.
-- [Shots 1237](../../shots/1237/DESIGN.md) · During the onboarding setup, users swipe through starting widget packs designed as postage stamps.
-- [Shots 1242](../../shots/1242/DESIGN.md) · A multi-tap onboarding flow featuring a blue mascot.
+- [Shots 1019682318](../../references/1019682318/DESIGN.md) · When the user taps the refresh icon next to the &#x27;choose your own&#x27; button, the icon spins rapidly.
+- [Shots 1831620286](../../references/1831620286/DESIGN.md) · Tapping a theme pill triggers a springy expansion of the pill, revealing a unique animated mascot that pops out from behind it.
+- [Shots 1028537421](../../references/1028537421/DESIGN.md) · During the onboarding setup, users swipe through starting widget packs designed as postage stamps.
+- [Shots 1794444263](../../references/1794444263/DESIGN.md) · A multi-tap onboarding flow featuring a blue mascot.
 
 ## Patterns to study
 
-### [Abode Theme Picker Interaction](../../shots/1234/DESIGN.md)
+### [Abode Theme Picker Interaction](../../references/1831620286/DESIGN.md)
 
 [<img src="../../../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4)
 
 In this onboarding screen, users choose a color theme. Tapping a theme pill triggers a springy expansion of the pill, revealing a unique animated mascot that pops out from behind it. Simultaneously, the unselected pill shrinks back, and the primary button at the bottom smoothly transitions its background color to match the newly selected theme.
 
-### [Abode Swipe Widgets Interaction](../../shots/1237/DESIGN.md)
+### [Abode Swipe Widgets Interaction](../../references/1028537421/DESIGN.md)
 
 [<img src="../../../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4)
 
 During the onboarding setup, users swipe through starting widget packs designed as postage stamps. As the user swipes, the cards slide horizontally with a subtle 3D tilt, scaling down as they exit the center and scaling up as they snap into focus. Simultaneously, the small category icons at the top spin, scale, and transition to reflect the currently selected card, providing a delightful and tactile feedback loop.
 
-### [Abode Invite Friends Pop Animation](../../shots/1235/DESIGN.md)
+### [Abode Invite Friends Pop Animation](../../references/1138185379/DESIGN.md)
 
 [<img src="../../../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4)
 
@@ -53,9 +55,9 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#0D5FFD`
 
 ## All examples
 
-- [Shots 1242 · Abode Tap to Create Interaction](../../shots/1242/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/video.mp4)
-- [Shots 1237 · Abode Swipe Widgets Interaction](../../shots/1237/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4)
-- [Shots 1236 · Abode Enable Contacts Animation](../../shots/1236/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/video.mp4)
-- [Shots 1235 · Abode Invite Friends Pop Animation](../../shots/1235/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4)
-- [Shots 1234 · Abode Theme Picker Interaction](../../shots/1234/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4)
-- [Shots 1233 · Abode Shuffle Names Interaction](../../shots/1233/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/video.mp4)
+- [Shots 1794444263 · Abode Tap to Create Interaction](../../references/1794444263/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/video.mp4)
+- [Shots 1028537421 · Abode Swipe Widgets Interaction](../../references/1028537421/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4)
+- [Shots 1525975733 · Abode Enable Contacts Animation](../../references/1525975733/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/video.mp4)
+- [Shots 1138185379 · Abode Invite Friends Pop Animation](../../references/1138185379/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4)
+- [Shots 1831620286 · Abode Theme Picker Interaction](../../references/1831620286/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4)
+- [Shots 1019682318 · Abode Shuffle Names Interaction](../../references/1019682318/DESIGN.md) · [Video](../../../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/video.mp4)

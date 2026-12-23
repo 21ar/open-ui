@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Replit](../../apps/replit-8f5d7a29/DESIGN.md)
-- Supporting image · [Motion 040 · Replit by Oddfellows](../../motion/040/DESIGN.md)
+- Supporting image · [Motion 4740856235 · Replit by Oddfellows](../../references/4740856235/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

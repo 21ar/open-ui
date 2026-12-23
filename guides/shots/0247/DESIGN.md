@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Halide Mark II](../../apps/halide-mark-ii-2b16ac56/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0247)
+[Open UI](../../../README.md) · [Halide Mark II](../../apps/halide-mark-ii-2b16ac56/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1233510147)
 
-# Shots 0247 · Halide Page Flip Onboarding
+# Shots 1233510147 · Halide Page Flip Onboarding
 
 [<img src="../../../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/video.mp4)
 

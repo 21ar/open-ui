@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0307)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1043561399)
 
-# Shots 0307 · Fold Slide to Connect Account Interaction
+# Shots 1043561399 · Fold Slide to Connect Account Interaction
 
 [<img src="../../../library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/video.mp4)
 

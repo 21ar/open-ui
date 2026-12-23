@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Detail](../../apps/detail-7c9a7c06/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1703)
+[Open UI](../../../README.md) · [Detail](../../apps/detail-7c9a7c06/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1471171147)
 
-# Shots 1703 · Detail Tab Switch Morph Interaction
+# Shots 1471171147 · Detail Tab Switch Morph Interaction
 
 [<img src="../../../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0268)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1716544442)
 
-# Shots 0268 · Duolingo Try Super Page
+# Shots 1716544442 · Duolingo Try Super Page
 
 [<img src="../../../library/by-app/Duolingo/shots/0268-duolingo-try-super-page/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0268-duolingo-try-super-page/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 2100 · X NFL Games Tab Switch Interaction · Poster
+# Shots 1601041007 · X NFL Games Tab Switch Interaction · Poster
 
 <img src="../../../library/by-app/X/shots/2100-x-nfl-games-tab-switch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2100 · X NFL Games Tab Switch Interaction](../../shots/2100/DESIGN.md)
+- Poster · [Shots 1601041007 · X NFL Games Tab Switch Interaction](../../references/1601041007/DESIGN.md)
 
 When switching between sports games in X using the top score bar, the UI transitions fluidly. Tapping or dragging across game chips updates team logos and scores while crossfading the ambient background gradient to match the selected team colors. Below the custom field visual, tabs and social feed content transition smoothly to display context for the selected game.
 

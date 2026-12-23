@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [PayPal](../../apps/paypal-559ef554/DESIGN.md)
-- Supporting image · [Motion 052 · PayPal by Pentagram](../../motion/052/DESIGN.md)
+- Supporting image · [Motion 4740421785 · PayPal by Pentagram](../../references/4740421785/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

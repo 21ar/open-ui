@@ -1,4 +1,4 @@
-# Motion 119 · Ojala by Wedge · Poster
+# Motion 4434307167 · Ojala by Wedge · Poster
 
 <img src="../../../library/by-app/Ojala/motion/119-ojala-by-wedge/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 119 · Ojala by Wedge](../../motion/119/DESIGN.md)
+- Poster · [Motion 4434307167 · Ojala by Wedge](../../references/4434307167/DESIGN.md)
 
 Ojalá&#x27;s brand identity draws heavily from traditional Mexican rotulistas (street sign painters) and lively taqueria culture, combining heavy grotesque display type, vernacular hand-painted script, and rich food illustrations across packaging and signage. Rapid, rhythmic jump cuts cycle through printed takeout boxes, painted metal shop shutters, illuminated backlit acrylic signs, and kinetic ingredient labels. Kinetic text elements punch into place with brisk slide and snap transitions, contrasting tactile cardboard textures with clean screen-printed typography.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0583)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1067250776)
 
-# Shots 0583 · Family Bottom Modal to Card Morph
+# Shots 1067250776 · Family Bottom Modal to Card Morph
 
 [<img src="../../../library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/video.mp4)
 

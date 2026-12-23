@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-68.md#entry-1068">Revolut Feature Hero Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-68.md#entry-1069">Revolut Card Reader Hero Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1070">Ultrahuman Consistent Sleeper Mascot Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1071">Ultrahuman Late Sleeper Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1072">Ultrahuman Winding Down Timer Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chess/shots/1073-chess-splash/video.mp4"><img src="../library/by-app/Chess/shots/1073-chess-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chess-f95715a8.md"><strong>Chess</strong></a><br><a href="../browse/shots-68.md#entry-1073">Chess Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/video.mp4"><img src="../library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-68.md#entry-1075">Zomato Intro Card Swipe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4"><img src="../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-68.md#entry-1091">Slack Swipe Cards to Read Unread Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1076">Ultrahuman Something&#x27;s Wrong Mascot Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1090">Ultrahuman Sleep Analysis Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-68.md#entry-1077">Revolut Trust Hero Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1078-ultrahuman-positive-recovery-text-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1078-ultrahuman-positive-recovery-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1078">Ultrahuman Positive Recovery Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1080">Ultrahuman Hardware Scan Connecting Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/video.mp4"><img src="../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-train-3b278ea9.md"><strong>Train</strong></a><br><a href="../browse/shots-68.md#entry-1081">Train Shake to Report Bug Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/video.mp4"><img src="../library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-68.md#entry-1089">Zomato Swipe Full Screen Tooltip</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/video.mp4"><img src="../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-co-star-945c7bb5.md"><strong>Co–Star</strong></a><br><a href="../browse/shots-68.md#entry-1082">Co-Star Loading Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1084">Ultrahuman Room Score Ring Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1086">Ultrahuman Nap Detected Pulse Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Chess/shots/1087-chess-premium-swipe-icon-animation/video.mp4"><img src="../library/by-app/Chess/shots/1087-chess-premium-swipe-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chess-f95715a8.md"><strong>Chess</strong></a><br><a href="../browse/shots-68.md#entry-1087">Chess Premium Swipe Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/video.mp4"><img src="../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-68.md#entry-1088">Outlook Swipe Right Autocomplete Tooltip Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-68.md#entry-1094">Telegram Slide to Adjust Video Speed Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/video.mp4"><img src="../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-one-year-f9241a88.md"><strong>One Year</strong></a><br><a href="../browse/shots-68.md#entry-1109">One Year Launch Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/video.mp4"><img src="../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-68.md#entry-1098">Queue Dropdown Wiggle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4"><img src="../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-68.md#entry-1099">Queue Subscribed Logo Flip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-68.md#entry-1391007156">Revolut Feature Hero Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-68.md#entry-1657702599">Revolut Card Reader Hero Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1745890236">Ultrahuman Consistent Sleeper Mascot Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1603922621">Ultrahuman Late Sleeper Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1395430546">Ultrahuman Winding Down Timer Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chess/shots/1073-chess-splash/video.mp4"><img src="../library/by-app/Chess/shots/1073-chess-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chess-f95715a8.md"><strong>Chess</strong></a><br><a href="../browse/shots-68.md#entry-1908438283">Chess Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/video.mp4"><img src="../library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-68.md#entry-1390799828">Zomato Intro Card Swipe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4"><img src="../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-68.md#entry-1281036628">Slack Swipe Cards to Read Unread Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1232903934">Ultrahuman Something&#x27;s Wrong Mascot Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1204600447">Ultrahuman Sleep Analysis Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-68.md#entry-1551197572">Revolut Trust Hero Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1078-ultrahuman-positive-recovery-text-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1078-ultrahuman-positive-recovery-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1439215599">Ultrahuman Positive Recovery Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1453362939">Ultrahuman Hardware Scan Connecting Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/video.mp4"><img src="../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-train-3b278ea9.md"><strong>Train</strong></a><br><a href="../browse/shots-68.md#entry-1365528239">Train Shake to Report Bug Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/video.mp4"><img src="../library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-68.md#entry-1823118132">Zomato Swipe Full Screen Tooltip</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/video.mp4"><img src="../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-co-star-945c7bb5.md"><strong>Co–Star</strong></a><br><a href="../browse/shots-68.md#entry-1442910542">Co-Star Loading Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1314768063">Ultrahuman Room Score Ring Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/video.mp4"><img src="../library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ultrahuman-1a460f53.md"><strong>Ultrahuman</strong></a><br><a href="../browse/shots-68.md#entry-1660902615">Ultrahuman Nap Detected Pulse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Chess/shots/1087-chess-premium-swipe-icon-animation/video.mp4"><img src="../library/by-app/Chess/shots/1087-chess-premium-swipe-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chess-f95715a8.md"><strong>Chess</strong></a><br><a href="../browse/shots-68.md#entry-1320324711">Chess Premium Swipe Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/video.mp4"><img src="../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-68.md#entry-1985145808">Outlook Swipe Right Autocomplete Tooltip Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-68.md#entry-1954126822">Telegram Slide to Adjust Video Speed Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/video.mp4"><img src="../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-one-year-f9241a88.md"><strong>One Year</strong></a><br><a href="../browse/shots-68.md#entry-1599526615">One Year Launch Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/video.mp4"><img src="../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-68.md#entry-1555439028">Queue Dropdown Wiggle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4"><img src="../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-68.md#entry-1707062919">Queue Subscribed Logo Flip Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [65](shots-65.md)　 [66](shots-66.md)　 [67](shots-67.md)　 **68**　 [69](shots-69.md)　 [70](shots-70.md)　 [71](shots-71.md)　 [91](shots-91.md)
 
-## Entry 1068
+<a id="entry-1068"></a>
+## Entry 1391007156
 
 **Revolut Feature Hero Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/1068/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1391007156/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Feature Hero Animation” for my current project. Read Shots ID 1068 in library/index/shots.json and inspect library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/video.mp4. Review guides/shots/1068/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Feature Hero Animation” for my current project. Look up OpenUI reference 1391007156 in library/index/shots.json and inspect library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/video.mp4. Review guides/references/1391007156/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This hero animation features a glossy, transparent 3D sphere that continuously s
 
 </details>
 
-## Entry 1069
+<a id="entry-1069"></a>
+## Entry 1657702599
 
 **Revolut Card Reader Hero Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1069/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1657702599/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Card Reader Hero Animation” for my current project. Read Shots ID 1069 in library/index/shots.json and inspect library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/video.mp4. Review guides/shots/1069/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Card Reader Hero Animation” for my current project. Look up OpenUI reference 1657702599 in library/index/shots.json and inspect library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/video.mp4. Review guides/references/1657702599/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ A looping 3D hero animation showing a card tapping a reader to trigger a green &
 
 </details>
 
-## Entry 1070
+<a id="entry-1070"></a>
+## Entry 1745890236
 
 **Ultrahuman Consistent Sleeper Mascot Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/1070/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/references/1745890236/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Consistent Sleeper Mascot Animation” for my current project. Read Shots ID 1070 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/video.mp4. Review guides/shots/1070/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Consistent Sleeper Mascot Animation” for my current project. Look up OpenUI reference 1745890236 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/video.mp4. Review guides/references/1745890236/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ A 3D meditating mascot floats and breathes in a continuous loop inside a dashboa
 
 </details>
 
-## Entry 1071
+<a id="entry-1071"></a>
+## Entry 1603922621
 
 **Ultrahuman Late Sleeper Mascot Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1071/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/references/1603922621/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Late Sleeper Mascot Animation” for my current project. Read Shots ID 1071 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/video.mp4. Review guides/shots/1071/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Late Sleeper Mascot Animation” for my current project. Look up OpenUI reference 1603922621 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/video.mp4. Review guides/references/1603922621/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ A 3D mascot representing a late sleeper gently floats and breathes in a looping 
 
 </details>
 
-## Entry 1072
+<a id="entry-1072"></a>
+## Entry 1395430546
 
 **Ultrahuman Winding Down Timer Text Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1072/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/references/1395430546/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Winding Down Timer Text Animation” for my current project. Read Shots ID 1072 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/video.mp4. Review guides/shots/1072/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Winding Down Timer Text Animation” for my current project. Look up OpenUI reference 1395430546 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/video.mp4. Review guides/references/1395430546/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ The countdown timer features a smooth vertical rolling ticker effect. As each se
 
 </details>
 
-## Entry 1073
+<a id="entry-1073"></a>
+## Entry 1908438283
 
 **Chess Splash**　 ·　 [Play video](../library/by-app/Chess/shots/1073-chess-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/1073/DESIGN.md) · [App design](../guides/apps/chess-f95715a8/DESIGN.md)
+[Design guide](../guides/references/1908438283/DESIGN.md) · [App design](../guides/apps/chess-f95715a8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Chess Splash” for my current project. Read Shots ID 1073 in library/index/shots.json and inspect library/by-app/Chess/shots/1073-chess-splash/video.mp4. Review guides/shots/1073/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Chess Splash” for my current project. Look up OpenUI reference 1908438283 in library/index/shots.json and inspect library/by-app/Chess/shots/1073-chess-splash/video.mp4. Review guides/references/1908438283/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Upon launching the app, the splash screen displays a dark background with a prom
 
 </details>
 
-## Entry 1075
+<a id="entry-1075"></a>
+## Entry 1390799828
 
 **Zomato Intro Card Swipe Animation**　 ·　 [Play video](../library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/1075/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1390799828/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Intro Card Swipe Animation” for my current project. Read Shots ID 1075 in library/index/shots.json and inspect library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/video.mp4. Review guides/shots/1075/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Intro Card Swipe Animation” for my current project. Look up OpenUI reference 1390799828 in library/index/shots.json and inspect library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/video.mp4. Review guides/references/1390799828/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ An onboarding screen designed to encourage users to enable contact permissions. 
 
 </details>
 
-## Entry 1091
+<a id="entry-1091"></a>
+## Entry 1281036628
 
 **Slack Swipe Cards to Read Unread Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.5 s
 
-[Design guide](../guides/shots/1091/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/references/1281036628/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Swipe Cards to Read Unread Interaction” for my current project. Read Shots ID 1091 in library/index/shots.json and inspect library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4. Review guides/shots/1091/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Swipe Cards to Read Unread Interaction” for my current project. Look up OpenUI reference 1281036628 in library/index/shots.json and inspect library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4. Review guides/references/1281036628/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This interaction allows users to quickly clear their unread messages using a car
 
 </details>
 
-## Entry 1076
+<a id="entry-1076"></a>
+## Entry 1232903934
 
 **Ultrahuman Something&#x27;s Wrong Mascot Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/1076/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/references/1232903934/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Something's Wrong Mascot Animation” for my current project. Read Shots ID 1076 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/video.mp4. Review guides/shots/1076/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Something's Wrong Mascot Animation” for my current project. Look up OpenUI reference 1232903934 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/video.mp4. Review guides/references/1232903934/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ A dark error screen features a 3D cat mascot holding a server block. The mascot 
 
 </details>
 
-## Entry 1090
+<a id="entry-1090"></a>
+## Entry 1204600447
 
 **Ultrahuman Sleep Analysis Pulse Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.0 s
 
-[Design guide](../guides/shots/1090/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/references/1204600447/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Sleep Analysis Pulse Animation” for my current project. Read Shots ID 1090 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/video.mp4. Review guides/shots/1090/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Sleep Analysis Pulse Animation” for my current project. Look up OpenUI reference 1204600447 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/video.mp4. Review guides/references/1204600447/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ Motivation, Retention, Sense of Progress
 
 </details>
 
-## Entry 1077
+<a id="entry-1077"></a>
+## Entry 1551197572
 
 **Revolut Trust Hero Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/1077/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1551197572/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Trust Hero Animation” for my current project. Read Shots ID 1077 in library/index/shots.json and inspect library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/video.mp4. Review guides/shots/1077/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Trust Hero Animation” for my current project. Look up OpenUI reference 1551197572 in library/index/shots.json and inspect library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/video.mp4. Review guides/references/1551197572/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This idle animation features a series of translucent, glass-like cards arranged 
 
 </details>
 
-## Entry 1078
+<a id="entry-1078"></a>
+## Entry 1439215599
 
 **Ultrahuman Positive Recovery Text Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1078-ultrahuman-positive-recovery-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.3 s
 
-[Design guide](../guides/shots/1078/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/references/1439215599/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Positive Recovery Text Animation” for my current project. Read Shots ID 1078 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1078-ultrahuman-positive-recovery-text-animation/video.mp4. Review guides/shots/1078/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Positive Recovery Text Animation” for my current project. Look up OpenUI reference 1439215599 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1078-ultrahuman-positive-recovery-text-animation/video.mp4. Review guides/references/1439215599/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ The recovery score animates from 71 (red) to 78 (orange) as a &#x27;+7&#x27; ind
 
 </details>
 
-## Entry 1080
+<a id="entry-1080"></a>
+## Entry 1453362939
 
 **Ultrahuman Hardware Scan Connecting Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/1080/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/references/1453362939/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Hardware Scan Connecting Animation” for my current project. Read Shots ID 1080 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/video.mp4. Review guides/shots/1080/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Hardware Scan Connecting Animation” for my current project. Look up OpenUI reference 1453362939 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/video.mp4. Review guides/references/1453362939/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ During a hardware connection process, a central 3D illustration of a ring&#x27;s
 
 </details>
 
-## Entry 1081
+<a id="entry-1081"></a>
+## Entry 1365528239
 
 **Train Shake to Report Bug Animation**　 ·　 [Play video](../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1081/DESIGN.md) · [App design](../guides/apps/train-3b278ea9/DESIGN.md)
+[Design guide](../guides/references/1365528239/DESIGN.md) · [App design](../guides/apps/train-3b278ea9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Train Shake to Report Bug Animation” for my current project. Read Shots ID 1081 in library/index/shots.json and inspect library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/video.mp4. Review guides/shots/1081/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Train Shake to Report Bug Animation” for my current project. Look up OpenUI reference 1365528239 in library/index/shots.json and inspect library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/video.mp4. Review guides/references/1365528239/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ This feature-introduction bottom sheet uses a looping wiggle animation on a phon
 
 </details>
 
-## Entry 1089
+<a id="entry-1089"></a>
+## Entry 1823118132
 
 **Zomato Swipe Full Screen Tooltip**　 ·　 [Play video](../library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1089/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1823118132/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Swipe Full Screen Tooltip” for my current project. Read Shots ID 1089 in library/index/shots.json and inspect library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/video.mp4. Review guides/shots/1089/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Swipe Full Screen Tooltip” for my current project. Look up OpenUI reference 1823118132 in library/index/shots.json and inspect library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/video.mp4. Review guides/references/1823118132/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ Upon tapping the &#x27;Got it!&#x27; button, the full-width onboarding tooltip c
 
 </details>
 
-## Entry 1082
+<a id="entry-1082"></a>
+## Entry 1442910542
 
 **Co-Star Loading Animation**　 ·　 [Play video](../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/1082/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md)
+[Design guide](../guides/references/1442910542/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Co-Star Loading Animation” for my current project. Read Shots ID 1082 in library/index/shots.json and inspect library/by-app/Co–Star/shots/1082-co-star-loading-animation/video.mp4. Review guides/shots/1082/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Co-Star Loading Animation” for my current project. Look up OpenUI reference 1442910542 in library/index/shots.json and inspect library/by-app/Co–Star/shots/1082-co-star-loading-animation/video.mp4. Review guides/references/1442910542/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ This loading screen uses a minimalist aesthetic to engage users during wait time
 
 </details>
 
-## Entry 1084
+<a id="entry-1084"></a>
+## Entry 1314768063
 
 **Ultrahuman Room Score Ring Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1084/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/references/1314768063/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Room Score Ring Animation” for my current project. Read Shots ID 1084 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/video.mp4. Review guides/shots/1084/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Room Score Ring Animation” for my current project. Look up OpenUI reference 1314768063 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/video.mp4. Review guides/references/1314768063/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ The circular progress ring and central score counter transition from green (91) 
 
 </details>
 
-## Entry 1086
+<a id="entry-1086"></a>
+## Entry 1660902615
 
 **Ultrahuman Nap Detected Pulse Animation**　 ·　 [Play video](../library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1086/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
+[Design guide](../guides/references/1660902615/DESIGN.md) · [App design](../guides/apps/ultrahuman-1a460f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Nap Detected Pulse Animation” for my current project. Read Shots ID 1086 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/video.mp4. Review guides/shots/1086/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ultrahuman Nap Detected Pulse Animation” for my current project. Look up OpenUI reference 1660902615 in library/index/shots.json and inspect library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/video.mp4. Review guides/references/1660902615/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ A breathing blue glow expands and fades outward from an &#x27;Add +&#x27; button
 
 </details>
 
-## Entry 1087
+<a id="entry-1087"></a>
+## Entry 1320324711
 
 **Chess Premium Swipe Icon Animation**　 ·　 [Play video](../library/by-app/Chess/shots/1087-chess-premium-swipe-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/1087/DESIGN.md) · [App design](../guides/apps/chess-f95715a8/DESIGN.md)
+[Design guide](../guides/references/1320324711/DESIGN.md) · [App design](../guides/apps/chess-f95715a8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Chess Premium Swipe Icon Animation” for my current project. Read Shots ID 1087 in library/index/shots.json and inspect library/by-app/Chess/shots/1087-chess-premium-swipe-icon-animation/video.mp4. Review guides/shots/1087/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Chess Premium Swipe Icon Animation” for my current project. Look up OpenUI reference 1320324711 in library/index/shots.json and inspect library/by-app/Chess/shots/1087-chess-premium-swipe-icon-animation/video.mp4. Review guides/references/1320324711/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ This interaction showcases a premium pricing tier selector where users swipe hor
 
 </details>
 
-## Entry 1088
+<a id="entry-1088"></a>
+## Entry 1985145808
 
 **Outlook Swipe Right Autocomplete Tooltip Sheet Animation**　 ·　 [Play video](../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1088/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
+[Design guide](../guides/references/1985145808/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Swipe Right Autocomplete Tooltip Sheet Animation” for my current project. Read Shots ID 1088 in library/index/shots.json and inspect library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/video.mp4. Review guides/shots/1088/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Swipe Right Autocomplete Tooltip Sheet Animation” for my current project. Look up OpenUI reference 1985145808 in library/index/shots.json and inspect library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/video.mp4. Review guides/references/1985145808/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This onboarding bottom sheet teaches users how to use text predictions in Outloo
 
 </details>
 
-## Entry 1094
+<a id="entry-1094"></a>
+## Entry 1954126822
 
 **Telegram Slide to Adjust Video Speed Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1094/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1954126822/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Slide to Adjust Video Speed Interaction” for my current project. Read Shots ID 1094 in library/index/shots.json and inspect library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/video.mp4. Review guides/shots/1094/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Slide to Adjust Video Speed Interaction” for my current project. Look up OpenUI reference 1954126822 in library/index/shots.json and inspect library/by-app/Telegram/shots/1094-telegram-slide-to-adjust-video-speed-interaction/video.mp4. Review guides/references/1954126822/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ A fluid gesture-based interaction within Telegram&#x27;s video player that allow
 
 </details>
 
-## Entry 1109
+<a id="entry-1109"></a>
+## Entry 1599526615
 
 **One Year Launch Pop Animation**　 ·　 [Play video](../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/1109/DESIGN.md) · [App design](../guides/apps/one-year-f9241a88/DESIGN.md)
+[Design guide](../guides/references/1599526615/DESIGN.md) · [App design](../guides/apps/one-year-f9241a88/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “One Year Launch Pop Animation” for my current project. Read Shots ID 1109 in library/index/shots.json and inspect library/by-app/One Year/shots/1109-one-year-launch-pop-animation/video.mp4. Review guides/shots/1109/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “One Year Launch Pop Animation” for my current project. Look up OpenUI reference 1599526615 in library/index/shots.json and inspect library/by-app/One Year/shots/1109-one-year-launch-pop-animation/video.mp4. Review guides/references/1599526615/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ Upon launching the app, a dense row of hand-drawn purple illustrations pops into
 
 </details>
 
-## Entry 1098
+<a id="entry-1098"></a>
+## Entry 1555439028
 
 **Queue Dropdown Wiggle Animation**　 ·　 [Play video](../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/1098/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1555439028/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Dropdown Wiggle Animation” for my current project. Read Shots ID 1098 in library/index/shots.json and inspect library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/video.mp4. Review guides/shots/1098/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Dropdown Wiggle Animation” for my current project. Look up OpenUI reference 1555439028 in library/index/shots.json and inspect library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/video.mp4. Review guides/references/1555439028/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ When the user taps the profile icon button in the top right corner, a dropdown m
 
 </details>
 
-## Entry 1099
+<a id="entry-1099"></a>
+## Entry 1707062919
 
 **Queue Subscribed Logo Flip Animation**　 ·　 [Play video](../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/1099/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1707062919/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Subscribed Logo Flip Animation” for my current project. Read Shots ID 1099 in library/index/shots.json and inspect library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4. Review guides/shots/1099/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Subscribed Logo Flip Animation” for my current project. Look up OpenUI reference 1707062919 in library/index/shots.json and inspect library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4. Review guides/references/1707062919/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

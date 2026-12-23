@@ -1,4 +1,4 @@
-# Shots 1236 · Abode Enable Contacts Animation · Poster
+# Shots 1525975733 · Abode Enable Contacts Animation · Poster
 
 <img src="../../../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1236 · Abode Enable Contacts Animation](../../shots/1236/DESIGN.md)
+- Poster · [Shots 1525975733 · Abode Enable Contacts Animation](../../references/1525975733/DESIGN.md)
 
 This onboarding screen features a looping idle animation designed to encourage users to enable contacts. A stylized 3D slot reveals three colorful contact avatars (green, orange, and magenta) that bob up and down with a staggered, springy motion. The continuous, playful movement draws the eye to the center illustration, making the permission request feel friendly and engaging rather than intrusive.
 

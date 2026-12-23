@@ -8,6 +8,8 @@
 
 Chrome is a web browser for searching the internet, translating pages, and managing passwords. Its interface relies on pull down reload gestures, grid based tab dragging, and animated feature sheet introductions.
 
+**OpenUI reference:** 2472688357
+
 ## Interaction vocabulary
 
 10 distinct recordings · median clip length 4.96 s
@@ -16,26 +18,26 @@ Google (10) · Fade (6) · Card (5) · Grow (5) · Slide (5) · Tabs (5) · Tap 
 
 ## Input and response
 
-- [Shots 0338](../../shots/0338/DESIGN.md) · This interaction showcases Google Chrome&#x27;s elegant pull-to-action gesture on iOS.
-- [Shots 0709](../../shots/0709/DESIGN.md) · When offline, tapping the dinosaur mascot triggers the classic side-scrolling runner game.
-- [Shots 0839](../../shots/0839/DESIGN.md) · When the user taps the tab switcher button, the active web page smoothly shrinks and scales down, morphing directly into its corresponding tab pill in the bottom carousel.
-- [Shots 0840](../../shots/0840/DESIGN.md) · In Google Chrome&#x27;s tab switcher, users can long-press and drag a tab card to rearrange its position within the grid.
+- [Shots 1832147650](../../references/1832147650/DESIGN.md) · This interaction showcases Google Chrome&#x27;s elegant pull-to-action gesture on iOS.
+- [Shots 1629626510](../../references/1629626510/DESIGN.md) · When offline, tapping the dinosaur mascot triggers the classic side-scrolling runner game.
+- [Shots 1586101568](../../references/1586101568/DESIGN.md) · When the user taps the tab switcher button, the active web page smoothly shrinks and scales down, morphing directly into its corresponding tab pill in the bottom carousel.
+- [Shots 1405450282](../../references/1405450282/DESIGN.md) · In Google Chrome&#x27;s tab switcher, users can long-press and drag a tab card to rearrange its position within the grid.
 
 ## Patterns to study
 
-### [Google Chrome Pull Down to Reload and New Tab](../../shots/0338/DESIGN.md)
+### [Google Chrome Pull Down to Reload and New Tab](../../references/1832147650/DESIGN.md)
 
 [<img src="../../../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/image-0.png" width="184" alt="Reference">](../../../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/video.mp4)
 
 This interaction showcases Google Chrome&#x27;s elegant pull-to-action gesture on iOS. Dragging down from the top of the page reveals three options: New Tab (+), Reload (circular arrow), and Close Tab (X). As the user drags downward, these elements slide and fade into view. Sliding horizontally scrubs the selection, causing a fluid gray circular background to morph and slide between the icons, accompanied by a fading text label indicating the active action. Releasing the drag triggers the highlighted action with a snappy transition.
 
-### [Google Chrome IPL Live Score Illustration Animation](../../shots/1960/DESIGN.md)
+### [Google Chrome IPL Live Score Illustration Animation](../../references/1709078722/DESIGN.md)
 
 [<img src="../../../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/video.mp4)
 
 Upon loading the IPL search results, a celebratory cricket-themed illustration dynamically expands from behind the live score card. Colorful vector elements, including a cricket ball, bat, wickets, and abstract shapes, scale up and float outwards with a springy, layered stagger. Simultaneously, a small &#x27;+1&#x27; badge floats upwards from the score, adding to the playful, gamified feel of the search result page.
 
-### [Google Chrome Gemini Feature Intro Sheet Animation](../../shots/1949/DESIGN.md)
+### [Google Chrome Gemini Feature Intro Sheet Animation](../../references/1777652546/DESIGN.md)
 
 [<img src="../../../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/video.mp4)
 
@@ -53,13 +55,13 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#000001`
 
 ## All examples
 
-- [Shots 1960 · Google Chrome IPL Live Score Illustration Animation](../../shots/1960/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/video.mp4)
-- [Shots 1951 · Google Chrome Customize Homepage Background Interaction](../../shots/1951/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/video.mp4)
-- [Shots 1949 · Google Chrome Gemini Feature Intro Sheet Animation](../../shots/1949/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/video.mp4)
-- [Shots 1699 · Google Chrome Close Tabs Pulse Animation](../../shots/1699/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/video.mp4)
-- [Shots 0841 · Google Chrome Drag Tab to Pin Interaction](../../shots/0841/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/video.mp4)
-- [Shots 0840 · Google Chrome Drag Tabs to Arrange Interaction](../../shots/0840/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/video.mp4)
-- [Shots 0839 · Google Chrome Tabs Switch Scale Interaction](../../shots/0839/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/video.mp4)
-- [Shots 0709 · Google Chrome No Internet Dinosaur Game](../../shots/0709/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/video.mp4)
-- [Shots 0552 · Google Chrome Voice Search Animation](../../shots/0552/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/video.mp4)
-- [Shots 0338 · Google Chrome Pull Down to Reload and New Tab](../../shots/0338/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/video.mp4)
+- [Shots 1709078722 · Google Chrome IPL Live Score Illustration Animation](../../references/1709078722/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/video.mp4)
+- [Shots 1149389086 · Google Chrome Customize Homepage Background Interaction](../../references/1149389086/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/video.mp4)
+- [Shots 1777652546 · Google Chrome Gemini Feature Intro Sheet Animation](../../references/1777652546/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/video.mp4)
+- [Shots 1273267264 · Google Chrome Close Tabs Pulse Animation](../../references/1273267264/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/video.mp4)
+- [Shots 1876583241 · Google Chrome Drag Tab to Pin Interaction](../../references/1876583241/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/video.mp4)
+- [Shots 1405450282 · Google Chrome Drag Tabs to Arrange Interaction](../../references/1405450282/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/video.mp4)
+- [Shots 1586101568 · Google Chrome Tabs Switch Scale Interaction](../../references/1586101568/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/video.mp4)
+- [Shots 1629626510 · Google Chrome No Internet Dinosaur Game](../../references/1629626510/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/video.mp4)
+- [Shots 1010904590 · Google Chrome Voice Search Animation](../../references/1010904590/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/video.mp4)
+- [Shots 1832147650 · Google Chrome Pull Down to Reload and New Tab](../../references/1832147650/DESIGN.md) · [Video](../../../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/video.mp4)

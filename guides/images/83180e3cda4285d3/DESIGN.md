@@ -1,4 +1,4 @@
-# Shots 0785 · Family Graph Up Down Arrow Animation · Poster
+# Shots 1461887963 · Family Graph Up Down Arrow Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0785 · Family Graph Up Down Arrow Animation](../../shots/0785/DESIGN.md)
+- Poster · [Shots 1461887963 · Family Graph Up Down Arrow Animation](../../references/1461887963/DESIGN.md)
 
 When dragging or scrubbing across the Ethereum price chart, the price and percentage change values update in real-time. Crucially, when the trend shifts from negative to positive, the arrow icon spins 180 degrees to point upwards, and the percentage badge smoothly transitions from red to green. When scrubbing back to a negative trend, the arrow spins back down and the badge returns to red. This micro-interaction provides instant, delightful visual feedback on price direction.
 

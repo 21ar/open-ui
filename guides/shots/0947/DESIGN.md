@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0947)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1707855712)
 
-# Shots 0947 · ShutEye Sleep Demo Recordings and Patterns Tip Overlay
+# Shots 1707855712 · ShutEye Sleep Demo Recordings and Patterns Tip Overlay
 
 [<img src="../../../library/by-app/ShutEye/shots/0947-shuteye-sleep-demo-recordings-and-patterns-tip-overlay/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0947-shuteye-sleep-demo-recordings-and-patterns-tip-overlay/video.mp4)
 

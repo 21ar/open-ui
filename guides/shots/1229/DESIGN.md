@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1229)
+[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1578464168)
 
-# Shots 1229 · Starbucks Splash
+# Shots 1578464168 · Starbucks Splash
 
 [<img src="../../../library/by-app/Starbucks/shots/1229-starbucks-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4)
 

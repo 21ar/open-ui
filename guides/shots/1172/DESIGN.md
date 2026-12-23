@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1172)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1037939039)
 
-# Shots 1172 · Telegram Devices Header Illustration Animation
+# Shots 1037939039 · Telegram Devices Header Illustration Animation
 
 [<img src="../../../library/by-app/Telegram/shots/1172-telegram-devices-header-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/1172-telegram-devices-header-illustration-animation/video.mp4)
 

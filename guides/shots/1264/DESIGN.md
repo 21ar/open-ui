@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clocks](../../apps/clocks-0dea3f5e/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1264)
+[Open UI](../../../README.md) · [Clocks](../../apps/clocks-0dea3f5e/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1816821286)
 
-# Shots 1264 · Clocks Get Started Page Transition
+# Shots 1816821286 · Clocks Get Started Page Transition
 
 [<img src="../../../library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/video.mp4)
 

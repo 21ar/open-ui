@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0852)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1670310540)
 
-# Shots 0852 · Revolut Welcome Personalized 3D Card Flip Animation
+# Shots 1670310540 · Revolut Welcome Personalized 3D Card Flip Animation
 
 [<img src="../../../library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/video.mp4)
 

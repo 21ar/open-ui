@@ -8,6 +8,8 @@
 
 Tapestry combines blogs, social media, and podcasts into one chronological timeline for easy reading. The app features vector illustrations that transform into source cards and icons during onboarding.
 
+**OpenUI reference:** 2872999797
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 13.25 s
@@ -16,11 +18,11 @@ Bottom Sheet (1) · Button (1) · Fade (1) · Gallery (1) · Get Started (1) · 
 
 ## Input and response
 
-- [Shots 1854](../../shots/1854/DESIGN.md) · During the onboarding flow of Tapestry, tapping the &#x27;Next&#x27; button triggers a seamless morphing animation of the header illustration.
+- [Shots 1837202381](../../references/1837202381/DESIGN.md) · During the onboarding flow of Tapestry, tapping the &#x27;Next&#x27; button triggers a seamless morphing animation of the header illustration.
 
 ## Patterns to study
 
-### [Tapestry Onboarding Header Icons Morph Animation](../../shots/1854/DESIGN.md)
+### [Tapestry Onboarding Header Icons Morph Animation](../../references/1837202381/DESIGN.md)
 
 [<img src="../../../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#463185` `#131313` `#171718`
 
 ## All examples
 
-- [Shots 1854 · Tapestry Onboarding Header Icons Morph Animation](../../shots/1854/DESIGN.md) · [Video](../../../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/video.mp4)
+- [Shots 1837202381 · Tapestry Onboarding Header Icons Morph Animation](../../references/1837202381/DESIGN.md) · [Video](../../../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/video.mp4)

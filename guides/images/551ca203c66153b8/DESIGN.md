@@ -1,4 +1,4 @@
-# Shots 1565 · Perplexity Voice Mode Chat Stroke Animation · Poster
+# Shots 1579413407 · Perplexity Voice Mode Chat Stroke Animation · Poster
 
 <img src="../../../library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1565 · Perplexity Voice Mode Chat Stroke Animation](../../shots/1565/DESIGN.md)
+- Poster · [Shots 1579413407 · Perplexity Voice Mode Chat Stroke Animation](../../references/1579413407/DESIGN.md)
 
 When voice mode is active, the chat input field&#x27;s border transforms into a dynamic, multi-colored gradient stroke. This stroke continuously flows around the perimeter of the rounded rectangular input box, creating a glowing &#x27;drawing&#x27; effect. The motion is fluid and rhythmic, using a spectrum of colors that shift as they travel, providing a clear but non-intrusive visual indicator that the AI assistant is listening for input.
 

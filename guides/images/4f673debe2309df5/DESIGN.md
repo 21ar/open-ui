@@ -1,4 +1,4 @@
-# Shots 0596 · Monopoly Go Age Slider · Poster
+# Shots 1541738303 · Monopoly Go Age Slider · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0596-monopoly-go-age-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0596 · Monopoly Go Age Slider](../../shots/0596/DESIGN.md)
+- Poster · [Shots 1541738303 · Monopoly Go Age Slider](../../references/1541738303/DESIGN.md)
 
 During the onboarding setup, the user drags a horizontal slider to select their age. As the slider thumb is scrubbed, the numeric age value above it updates instantly. When the age is set to any value greater than 0, the &#x27;I Agree&#x27; button transitions from a disabled grey state to an active, vibrant green state, signaling that the user can proceed.
 

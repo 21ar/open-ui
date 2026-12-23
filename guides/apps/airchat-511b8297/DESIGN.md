@@ -8,6 +8,8 @@
 
 Airchat is a social networking app that connects people through voice conversations. The interface uses bottom sheets that slide up with spring physics and audio views that shift colors and scroll automatically.
 
+**OpenUI reference:** 2015722546
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 12.78 s
@@ -16,18 +18,18 @@ Chat (2) · Fade (2) · Scroll (2) · Spring Physics (2) · Tap (2) · Voice (2)
 
 ## Input and response
 
-- [Shots 0198](../../shots/0198/DESIGN.md) · When the user taps the reply icon on a post, a bottom sheet slides up from the bottom of the screen with a subtle spring easing.
-- [Shots 0199](../../shots/0199/DESIGN.md) · Tapping a feed card triggers a seamless morph transition into a full-screen audio player.
+- [Shots 1903852759](../../references/1903852759/DESIGN.md) · When the user taps the reply icon on a post, a bottom sheet slides up from the bottom of the screen with a subtle spring easing.
+- [Shots 1996783893](../../references/1996783893/DESIGN.md) · Tapping a feed card triggers a seamless morph transition into a full-screen audio player.
 
 ## Patterns to study
 
-### [Airchat Audio View](../../shots/0199/DESIGN.md)
+### [Airchat Audio View](../../references/1996783893/DESIGN.md)
 
 [<img src="../../../library/by-app/Airchat/shots/0199-airchat-audio-view/image-0.png" width="184" alt="Reference">](../../../library/by-app/Airchat/shots/0199-airchat-audio-view/video.mp4)
 
 Tapping a feed card triggers a seamless morph transition into a full-screen audio player. The player auto-scrolls vertically through messages, displaying active waveforms. The background dynamically shifts between vibrant gradients matching each speaker, then shrinks back into the feed upon collapse.
 
-### [Airchat Reply Sheet](../../shots/0198/DESIGN.md)
+### [Airchat Reply Sheet](../../references/1903852759/DESIGN.md)
 
 [<img src="../../../library/by-app/Airchat/shots/0198-airchat-reply-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Airchat/shots/0198-airchat-reply-sheet/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#171418` `#26282D` `#42444A`
 
 ## All examples
 
-- [Shots 0199 · Airchat Audio View](../../shots/0199/DESIGN.md) · [Video](../../../library/by-app/Airchat/shots/0199-airchat-audio-view/video.mp4)
-- [Shots 0198 · Airchat Reply Sheet](../../shots/0198/DESIGN.md) · [Video](../../../library/by-app/Airchat/shots/0198-airchat-reply-sheet/video.mp4)
+- [Shots 1996783893 · Airchat Audio View](../../references/1996783893/DESIGN.md) · [Video](../../../library/by-app/Airchat/shots/0199-airchat-audio-view/video.mp4)
+- [Shots 1903852759 · Airchat Reply Sheet](../../references/1903852759/DESIGN.md) · [Video](../../../library/by-app/Airchat/shots/0198-airchat-reply-sheet/video.mp4)

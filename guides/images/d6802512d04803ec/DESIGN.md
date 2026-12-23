@@ -1,4 +1,4 @@
-# Motion 067 · Conduit by Hex · Poster
+# Motion 4751416611 · Conduit by Hex · Poster
 
 <img src="../../../library/by-app/Conduit/motion/067-conduit-by-hex/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 067 · Conduit by Hex](../../motion/067/DESIGN.md)
+- Poster · [Motion 4751416611 · Conduit by Hex](../../references/4751416611/DESIGN.md)
 
 The identity for Conduit pairs a clean lowercase wordmark with dynamic vector agent symbols that continuously morph between floral, node, and gear formations. Rendered over glassmorphic interface cards and lush, out-of-focus natural backdrops, the motion combines smooth icon shape-shifting with light springy card reveals.
 

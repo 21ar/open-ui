@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [StressWatch](../../apps/stresswatch-5ddade3a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0481)
+[Open UI](../../../README.md) · [StressWatch](../../apps/stresswatch-5ddade3a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1029150579)
 
-# Shots 0481 · StressWatch Value Prop Animation
+# Shots 1029150579 · StressWatch Value Prop Animation
 
 [<img src="../../../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/video.mp4)
 

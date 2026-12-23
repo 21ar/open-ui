@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nike](../../apps/nike-a392cf15/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1464)
+[Open UI](../../../README.md) · [Nike](../../apps/nike-a392cf15/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1701994487)
 
-# Shots 1464 · Nike Jordan Logo Scale Splash
+# Shots 1701994487 · Nike Jordan Logo Scale Splash
 
 [<img src="../../../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Peace Out](../../apps/peace-out-62bb4dd0/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0412)
+[Open UI](../../../README.md) · [Peace Out](../../apps/peace-out-62bb4dd0/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1676497328)
 
-# Shots 0412 · Peace Out Timer Screen Animation
+# Shots 1676497328 · Peace Out Timer Screen Animation
 
 [<img src="../../../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/video.mp4)
 

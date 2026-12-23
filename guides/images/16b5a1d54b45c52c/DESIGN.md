@@ -1,4 +1,4 @@
-# Shots 0233 · Apple Shortcuts Select Wiggle · Poster
+# Shots 1074063651 · Apple Shortcuts Select Wiggle · Poster
 
 <img src="../../../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0233 · Apple Shortcuts Select Wiggle](../../shots/0233/DESIGN.md)
+- Poster · [Shots 1074063651 · Apple Shortcuts Select Wiggle](../../references/1074063651/DESIGN.md)
 
 When entering the selection or edit mode in Apple Shortcuts, the grid of shortcut cards begins a continuous, subtle rotational wiggle. Each card oscillates slightly left and right, with their phases offset to create an organic, lively feel rather than a rigid, synchronized movement. Circular selection checkboxes appear in the top-right corner of each card, and a bottom toolbar becomes active with actions like Duplicate, Move, and Delete. This draws directly on the familiar iOS home screen jiggle mode to instantly communicate editability.
 

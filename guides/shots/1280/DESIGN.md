@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1280)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1418019681)
 
-# Shots 1280 · Airbnb Tab Icon Animation
+# Shots 1418019681 · Airbnb Tab Icon Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/video.mp4)
 

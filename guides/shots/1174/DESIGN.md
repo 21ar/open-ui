@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1174)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1150888246)
 
-# Shots 1174 · Apple Playground Scroll Blur Scale Down Interaction
+# Shots 1150888246 · Apple Playground Scroll Blur Scale Down Interaction
 
 [<img src="../../../library/by-app/Apple/shots/1174-apple-playground-scroll-blur-scale-down-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/1174-apple-playground-scroll-blur-scale-down-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mailchimp](../../apps/mailchimp-af789924/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-069)
+[Open UI](../../../README.md) · [Mailchimp](../../apps/mailchimp-af789924/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4039433258)
 
-# Motion 069 · Mailchimp by COLLINS
+# Motion 4039433258 · Mailchimp by COLLINS
 
 [<img src="../../../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/image-2.png" width="260" alt="Reference">](../../../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/video.mp4)
 

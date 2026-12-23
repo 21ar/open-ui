@@ -1,4 +1,4 @@
-# Shots 2015 · Pool Intro Features Carousel Swipe Interaction · Poster
+# Shots 1407024099 · Pool Intro Features Carousel Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2015 · Pool Intro Features Carousel Swipe Interaction](../../shots/2015/DESIGN.md)
+- Poster · [Shots 1407024099 · Pool Intro Features Carousel Swipe Interaction](../../references/1407024099/DESIGN.md)
 
 An onboarding showcase feature that presents cards with title copy and embedded mock UI previews. As the user moves through the carousel, cards horizontally slide with soft physics, text and graphics transition, and the page dot indicator smoothly animates to show current progress above fixed sign-in actions.
 

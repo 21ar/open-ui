@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1181)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1338191312)
 
-# Shots 1181 · Swiggy Restaurant Voted Check Animation
+# Shots 1338191312 · Swiggy Restaurant Voted Check Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1181-swiggy-restaurant-voted-check-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1181-swiggy-restaurant-voted-check-animation/video.mp4)
 

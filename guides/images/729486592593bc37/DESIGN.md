@@ -1,4 +1,4 @@
-# Shots 0515 · Pinterest Onboarding Tooltip · Poster
+# Shots 1694157082 · Pinterest Onboarding Tooltip · Poster
 
 <img src="../../../library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0515 · Pinterest Onboarding Tooltip](../../shots/0515/DESIGN.md)
+- Poster · [Shots 1694157082 · Pinterest Onboarding Tooltip](../../references/1694157082/DESIGN.md)
 
 This onboarding guide uses an animated hand illustration to demonstrate a long-press gesture. The hand slides in from the bottom right, taps and holds the image layer, triggering a green layer indicator pill to spring up from behind the top edge of the image. This visual cue guides users on how to interact with collage cutouts.
 

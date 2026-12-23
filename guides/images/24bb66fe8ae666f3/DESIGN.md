@@ -1,4 +1,4 @@
-# Shots 1487 · PhonePe Onboarding New Bottom Tabs Intro Animation · Poster
+# Shots 1556495629 · PhonePe Onboarding New Bottom Tabs Intro Animation · Poster
 
 <img src="../../../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1487 · PhonePe Onboarding New Bottom Tabs Intro Animation](../../shots/1487/DESIGN.md)
+- Poster · [Shots 1556495629 · PhonePe Onboarding New Bottom Tabs Intro Animation](../../references/1556495629/DESIGN.md)
 
 The interaction features a sequence of large feature icons (History, Alerts, Search) that appear in the center of the screen. Each icon transitions to the next with a scale-up and fade-in effect, accompanied by a colorful particle burst. In the final stage, the Search icon scales down and slides vertically into its designated position within a newly revealed bottom navigation bar. The navigation bar appears with a springy motion, and its individual icons stagger into view, creating a clear visual connection between the onboarding concepts and the app&#x27;s actual interface.
 

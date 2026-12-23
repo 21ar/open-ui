@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0956)
+[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1502531612)
 
-# Shots 0956 · Remy AI Bedroom Tap Dots Interaction
+# Shots 1502531612 · Remy AI Bedroom Tap Dots Interaction
 
 [<img src="../../../library/by-app/Remy%20AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Remy%20AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/video.mp4)
 

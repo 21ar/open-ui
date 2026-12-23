@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1797)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1591731778)
 
-# Shots 1797 · Duolingo Duo Pop from Mascot Head Animation
+# Shots 1591731778 · Duolingo Duo Pop from Mascot Head Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/video.mp4)
 

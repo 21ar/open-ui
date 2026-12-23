@@ -1,4 +1,4 @@
-# Shots 1047 · Stompers Permission Popup Interaction · Poster
+# Shots 1288518783 · Stompers Permission Popup Interaction · Poster
 
 <img src="../../../library/by-app/Stompers/shots/1047-stompers-permission-popup-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1047 · Stompers Permission Popup Interaction](../../shots/1047/DESIGN.md)
+- Poster · [Shots 1288518783 · Stompers Permission Popup Interaction](../../references/1288518783/DESIGN.md)
 
 During the onboarding flow of the Stompers app, the user is prompted to enable notifications. Tapping the custom &#x27;Continue&#x27; button triggers the native iOS permission dialog. Once &#x27;Allow&#x27; is selected, the header illustration card instantly scales up with a dramatic, bouncy spring animation, transitioning the user to the next step by expanding the artwork to fill the viewport.
 

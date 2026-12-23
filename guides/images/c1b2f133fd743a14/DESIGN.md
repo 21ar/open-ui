@@ -1,4 +1,4 @@
-# Shots 1498 · Namma Yatri Payment Processing Spinner Train Loader Animation · Poster
+# Shots 1431087212 · Namma Yatri Payment Processing Spinner Train Loader Animation · Poster
 
 <img src="../../../library/by-app/Namma%20Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1498 · Namma Yatri Payment Processing Spinner Train Loader Animation](../../shots/1498/DESIGN.md)
+- Poster · [Shots 1431087212 · Namma Yatri Payment Processing Spinner Train Loader Animation](../../references/1431087212/DESIGN.md)
 
 During the payment processing state in Namma Yatri, a dark modal screen displays two ongoing loading indicators. At the center, a bright orange arc rotates smoothly. Surrounding it on a subtle circular guide track, a vector metro train moves along an arc path, continuously looping to provide engaging visual feedback tied to transit.
 

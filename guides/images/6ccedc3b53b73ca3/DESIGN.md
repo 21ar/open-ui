@@ -1,4 +1,4 @@
-# Shots 1740 · Spotify 2025 Wrapped Top Songs Transitions · Poster
+# Shots 1915774054 · Spotify 2025 Wrapped Top Songs Transitions · Poster
 
 <img src="../../../library/by-app/Spotify/shots/1740-spotify-2025-wrapped-top-songs-transitions/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1740 · Spotify 2025 Wrapped Top Songs Transitions](../../shots/1740/DESIGN.md)
+- Poster · [Shots 1915774054 · Spotify 2025 Wrapped Top Songs Transitions](../../references/1915774054/DESIGN.md)
 
 This interaction demonstrates the Spotify Wrapped experience, characterized by a series of fast-paced, rhythmic transitions. It utilizes staggered entry animations for list items and text blocks, creating a sense of momentum. Large numerical data points scale up with subtle spring physics to emphasize personal stats. The transition between the &#x27;Make your pick&#x27; screen and the &#x27;Top songs&#x27; reveal uses a collage-like parallax effect where album art fragments slide and settle into place. The final ranked list enters with a pronounced top-to-bottom stagger, ensuring each item is briefly highlighted as it appears.
 

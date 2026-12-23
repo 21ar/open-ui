@@ -8,6 +8,8 @@
 
 Crouton is a recipe manager and meal planner app for users to organize recipes from websites or cookbooks. The interface uses context menus that expand inline submenus and animate items into lists.
 
+**OpenUI reference:** 2144758357
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.70 s
@@ -16,11 +18,11 @@ Apple (1) · Button (1) · Card (1) · Fade (1) · Grow (1) · Menu (1) · Picke
 
 ## Input and response
 
-- [Shots 0205](../../shots/0205/DESIGN.md) · When the user taps the plus button on a meal plan day, a custom context menu appears.
+- [Shots 1925281100](../../references/1925281100/DESIGN.md) · When the user taps the plus button on a meal plan day, a custom context menu appears.
 
 ## Patterns to study
 
-### [Crouton Pick Meal Type Menu](../../shots/0205/DESIGN.md)
+### [Crouton Pick Meal Type Menu](../../references/1925281100/DESIGN.md)
 
 [<img src="../../../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/image-0.png" width="184" alt="Reference">](../../../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#010001` `#252327` `#18181A`
 
 ## All examples
 
-- [Shots 0205 · Crouton Pick Meal Type Menu](../../shots/0205/DESIGN.md) · [Video](../../../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4)
+- [Shots 1925281100 · Crouton Pick Meal Type Menu](../../references/1925281100/DESIGN.md) · [Video](../../../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4)

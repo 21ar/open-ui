@@ -1,4 +1,4 @@
-# Shots 0461 · Agora Podcast Card Details Expand · Poster
+# Shots 1129464228 · Agora Podcast Card Details Expand · Poster
 
 <img src="../../../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0461 · Agora Podcast Card Details Expand](../../shots/0461/DESIGN.md)
+- Poster · [Shots 1129464228 · Agora Podcast Card Details Expand](../../references/1129464228/DESIGN.md)
 
 Upon tapping the podcast card, it seamlessly morphs and expands to occupy the full screen. The transition uses a fluid spring animation that maintains visual continuity. As the card container grows, the inner content, including detailed show notes, links, and metadata, fades and slides up into view. The user can then scroll through the extensive text. Tapping the collapse button reverses the animation with the same springy physics, returning the card to its original position in the list.
 

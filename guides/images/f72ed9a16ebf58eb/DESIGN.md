@@ -1,4 +1,4 @@
-# Shots 0070 · Apple Measure Level Interaction · Poster
+# Shots 1412845561 · Apple Measure Level Interaction · Poster
 
 <img src="../../../library/by-app/Measure/shots/0070-apple-measure-level-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0070 · Apple Measure Level Interaction](../../shots/0070/DESIGN.md)
+- Poster · [Shots 1412845561 · Apple Measure Level Interaction](../../references/1412845561/DESIGN.md)
 
 This interaction showcases the iOS Measure app&#x27;s level tool. As the user tilts the device, two large white circles slide in from the top and bottom of the screen, representing the alignment of the phone&#x27;s axes. The circles dynamically track the physical movement of the device via the gyroscope. As the tilt angle approaches zero, the circles overlap and merge seamlessly. Upon reaching exactly zero degrees, they snap into a single, thin white circular outline, providing clear, elegant, and immediate visual feedback of perfect alignment.
 

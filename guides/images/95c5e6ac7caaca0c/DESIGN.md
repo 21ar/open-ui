@@ -1,4 +1,4 @@
-# Motion 065 · Perplexity Comet Browser by Studio Freight · Poster
+# Motion 4493638805 · Perplexity Comet Browser by Studio Freight · Poster
 
 <img src="../../../library/by-app/Perplexity/motion/065-perplexity-comet-browser-by-studio-freight/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 065 · Perplexity Comet Browser by Studio Freight](../../motion/065/DESIGN.md)
+- Poster · [Motion 4493638805 · Perplexity Comet Browser by Studio Freight](../../references/4493638805/DESIGN.md)
 
 The identity features a geometric spiral emblem morphing into a clean sans-serif wordmark, set alongside high-contrast serif typography and cosmic planetary art across light cream and dark space backgrounds. Motion across the presentation uses fluid path morphing, smooth line drawing, and rhythmic editorial text cuts to express an atmosphere of curious exploration and intelligence.
 

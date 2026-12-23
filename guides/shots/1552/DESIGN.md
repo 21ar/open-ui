@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1552)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1858483399)
 
-# Shots 1552 · Opal Streak Fire Focus Hourglass Icon Animation
+# Shots 1858483399 · Opal Streak Fire Focus Hourglass Icon Animation
 
 [<img src="../../../library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/video.mp4)
 

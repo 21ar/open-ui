@@ -14,7 +14,7 @@ Black (1) · Brand Guidelines (1) · Editorial (1) · Identity (1) · Illustrati
 
 ## Patterns to study
 
-### [Mailchimp by COLLINS](../../motion/069/DESIGN.md)
+### [Mailchimp by COLLINS](../../references/4039433258/DESIGN.md)
 
 [<img src="../../../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/image-2.png" width="184" alt="Reference">](../../../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFB` `#F9DA1E` `#76633E`
 
 ## All examples
 
-- [Motion 069 · Mailchimp by COLLINS](../../motion/069/DESIGN.md) · [Video](../../../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/video.mp4)
+- [Motion 4039433258 · Mailchimp by COLLINS](../../references/4039433258/DESIGN.md) · [Video](../../../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/video.mp4)

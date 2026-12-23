@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [855-HOW-TO-QUIT by Raw Materials](../../motion/015/DESIGN.md)
+### [855-HOW-TO-QUIT by Raw Materials](../../references/4667708716/DESIGN.md)
 
 [<img src="../../../library/by-app/855-HOW-TO-QUIT/motion/015-855-how-to-quit-by-raw-materials/image-2.png" width="184" alt="Reference">](../../../library/by-app/855-HOW-TO-QUIT/motion/015-855-how-to-quit-by-raw-materials/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E8E8E8` `#D6D6CD` `#4A4243`
 
 ## All examples
 
-- [Motion 015 · 855-HOW-TO-QUIT by Raw Materials](../../motion/015/DESIGN.md) · [Video](../../../library/by-app/855-HOW-TO-QUIT/motion/015-855-how-to-quit-by-raw-materials/video.mp4)
+- [Motion 4667708716 · 855-HOW-TO-QUIT by Raw Materials](../../references/4667708716/DESIGN.md) · [Video](../../../library/by-app/855-HOW-TO-QUIT/motion/015-855-how-to-quit-by-raw-materials/video.mp4)

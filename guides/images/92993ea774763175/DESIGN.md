@@ -1,4 +1,4 @@
-# Motion 061 · Cash App · Poster
+# Motion 4010567736 · Cash App · Poster
 
 <img src="../../../library/by-app/Cash%20App/motion/061-cash-app/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 061 · Cash App](../../motion/061/DESIGN.md)
+- Poster · [Motion 4010567736 · Cash App](../../references/4010567736/DESIGN.md)
 
 Cash App showcases personalized card designs rotating seamlessly in 3D space alongside kinetic typography and fluid $ symbol variations. High-contrast neon green and black palettes pair with fast-paced visual cuts to highlight continuous financial customization.
 

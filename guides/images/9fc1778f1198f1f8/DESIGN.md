@@ -1,4 +1,4 @@
-# Shots 1257 · Finma Demo Account Setup Check Animation · Poster
+# Shots 1030083020 · Finma Demo Account Setup Check Animation · Poster
 
 <img src="../../../library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1257 · Finma Demo Account Setup Check Animation](../../shots/1257/DESIGN.md)
+- Poster · [Shots 1030083020 · Finma Demo Account Setup Check Animation](../../references/1030083020/DESIGN.md)
 
 This interaction showcases a setup sequence for a demo account. It begins with a central, gently animated illustration of a globe and credit card. Below, a checklist of setup tasks is revealed sequentially. Each task starts in a dimmed state with a loading spinner. Upon completion, the text brightens to white, the spinner transforms into a green checkmark badge with a subtle springy scale-up, and the next task slides up and fades in below it. This step-by-step progression keeps the user engaged during a background process.
 

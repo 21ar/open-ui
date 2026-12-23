@@ -1,4 +1,4 @@
-# Shots 1991 · Grok Tool Connected Pulse Animation · Poster
+# Shots 1256782441 · Grok Tool Connected Pulse Animation · Poster
 
 <img src="../../../library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1991 · Grok Tool Connected Pulse Animation](../../shots/1991/DESIGN.md)
+- Poster · [Shots 1256782441 · Grok Tool Connected Pulse Animation](../../references/1256782441/DESIGN.md)
 
 When connecting a service like Gmail to Grok, a modal sheet displays the service icon centered on an elevated card. A soft, blurred glow pulse expands outward around the logo card to signify confirmation. As the pulse dissipates, status text (&#x27;Gmail is connected&#x27;) and context details stagger into view alongside a full-width action button.
 

@@ -1,4 +1,4 @@
-# Motion 007 · Grafana by HEX · Supporting image
+# Motion 4515687631 · Grafana by HEX · Supporting image
 
 <img src="../../../library/by-app/Grafana/motion/007-grafana-by-hex/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 007 · Grafana by HEX](../../motion/007/DESIGN.md)
+- Supporting image · [Motion 4515687631 · Grafana by HEX](../../references/4515687631/DESIGN.md)
 
 HEX translates observability infrastructure into a kinetic system of bright geometric blocks set against dark UI planes and high-contrast neon fields. Colored square primitives snap, scale, and march across coordinate axes, animating data telemetry through rhythmic stepped layouts, poster formats, and dashboard interfaces.
 

@@ -1,4 +1,4 @@
-# App Sites 092 · OpenAI Dots Intro Mascot Animation · Poster
+# App Sites 3432678482 · OpenAI Dots Intro Mascot Animation · Poster
 
 <img src="../../../library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 092 · OpenAI Dots Intro Mascot Animation](../../appsites/092/DESIGN.md)
+- Poster · [App Sites 3432678482 · OpenAI Dots Intro Mascot Animation](../../references/3432678482/DESIGN.md)
 
 In the hero section of the landing page, a central 3D animated canvas element dynamically morphs between a minimal abstract ring shape and several whimsical character avatars, including a yellow triangle with glasses, a blue character wearing a beret, a pink heart, and a green frog with a bow tie. The 3D meshes fluidly expand, squish, and rotate with bouncy physics, seamlessly transforming colors and accessories on an continuous looping timeline.
 

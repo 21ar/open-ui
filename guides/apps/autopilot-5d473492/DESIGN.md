@@ -14,7 +14,7 @@ Digital (1) · Geometric (1) · Icons (1) · Identity (1) · Illustration (1) ·
 
 ## Patterns to study
 
-### [Autopilot by Microsoft Design](../../motion/152/DESIGN.md)
+### [Autopilot by Microsoft Design](../../references/4252103133/DESIGN.md)
 
 [<img src="../../../library/by-app/Autopilot/motion/152-the-art-of-playing-a-supporting-role-by-microsoft-design/image-1.png" width="184" alt="Reference">](../../../library/by-app/Autopilot/motion/152-the-art-of-playing-a-supporting-role-by-microsoft-design/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FFFFFF` `#F9FBFC` `#E3F3FA`
 
 ## All examples
 
-- [Motion 152 · Autopilot by Microsoft Design](../../motion/152/DESIGN.md) · [Video](../../../library/by-app/Autopilot/motion/152-the-art-of-playing-a-supporting-role-by-microsoft-design/video.mp4)
+- [Motion 4252103133 · Autopilot by Microsoft Design](../../references/4252103133/DESIGN.md) · [Video](../../../library/by-app/Autopilot/motion/152-the-art-of-playing-a-supporting-role-by-microsoft-design/video.mp4)

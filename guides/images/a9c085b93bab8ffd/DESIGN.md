@@ -1,4 +1,4 @@
-# Shots 1560 · Whistle Plan Selection Interaction · Poster
+# Shots 1606983070 · Whistle Plan Selection Interaction · Poster
 
 <img src="../../../library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1560 · Whistle Plan Selection Interaction](../../shots/1560/DESIGN.md)
+- Poster · [Shots 1606983070 · Whistle Plan Selection Interaction](../../references/1606983070/DESIGN.md)
 
 In the Whistle paywall, the user scrolls through plan features, pricing cards, and founder stories before switching between tier options using a segmented tab control. Tapping between &#x27;Pro&#x27; and &#x27;Ultra&#x27; triggers an orchestrated theme shift: the background gradient, badges, CTA button color, and top mockup carousel dynamically morph and crossfade between warm orange and cool purple themes while updating pricing and benefit details.
 

@@ -8,6 +8,8 @@
 
 FocusFlight is a productivity timer and app blocker that uses an aviation theme to help users concentrate. The interface features slide up bottom sheets, interactive duration scrubbers, and map zoom animations.
 
+**OpenUI reference:** 2360584752
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 7.53 s
@@ -16,25 +18,25 @@ Map (5) · Slide (5) · Button (4) · Fade (4) · Reveal (4) · Sequence (4) · 
 
 ## Input and response
 
-- [Shots 1555](../../shots/1555/DESIGN.md) · When a user taps the primary action button, the current text content scales down and fades out, appearing to recede into the background.
-- [Shots 1705](../../shots/1705/DESIGN.md) · Horizontal drag interaction on a time duration ruler slider that dynamically expands a radar distance overlay on a satellite map.
-- [Shots 1799](../../shots/1799/DESIGN.md) · Dragging or scrolling the card upwards smoothly expands it into a full boarding pass bottom sheet.
+- [Shots 1351666229](../../references/1351666229/DESIGN.md) · When a user taps the primary action button, the current text content scales down and fades out, appearing to recede into the background.
+- [Shots 1172592418](../../references/1172592418/DESIGN.md) · Horizontal drag interaction on a time duration ruler slider that dynamically expands a radar distance overlay on a satellite map.
+- [Shots 1311582383](../../references/1311582383/DESIGN.md) · Dragging or scrolling the card upwards smoothly expands it into a full boarding pass bottom sheet.
 
 ## Patterns to study
 
-### [FocusFlight Animated Text and Video Background Onboarding](../../shots/1689/DESIGN.md)
+### [FocusFlight Animated Text and Video Background Onboarding](../../references/1598591177/DESIGN.md)
 
 [<img src="../../../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4)
 
 This onboarding flow guides users through new features with a series of highly polished transitions. Each screen uses a staggered entrance where the main visual element (a video of an airplane window, a live-panning map, a 3D-like puzzle piece, or a version badge) enters first, followed by the text and call-to-action button sliding up and fading in. A notable transition occurs on the second screen, where a map background seamlessly shifts from day to night mode while a plane icon follows a flight path. The overall motion is smooth, using subtle spring physics to settle elements into place.
 
-### [FocusFlight Duration Slider Swipe Interaction](../../shots/1705/DESIGN.md)
+### [FocusFlight Duration Slider Swipe Interaction](../../references/1172592418/DESIGN.md)
 
 [<img src="../../../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4)
 
 Horizontal drag interaction on a time duration ruler slider that dynamically expands a radar distance overlay on a satellite map. As the user scrubs through flight duration times, map pins dynamically reveal, flight vector lines draw, and the bottom card carousel scrolls smoothly to highlight destinations matching the selected flight time.
 
-### [FocusFlight Boarding Pass Check in Scroll Interaction](../../shots/1799/DESIGN.md)
+### [FocusFlight Boarding Pass Check in Scroll Interaction](../../references/1311582383/DESIGN.md)
 
 [<img src="../../../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4)
 
@@ -52,8 +54,8 @@ Frequently sampled colors across the clips include `#000001` `#000000` `#141717`
 
 ## All examples
 
-- [Shots 1799 · FocusFlight Boarding Pass Check in Scroll Interaction](../../shots/1799/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4)
-- [Shots 1705 · FocusFlight Duration Slider Swipe Interaction](../../shots/1705/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4)
-- [Shots 1689 · FocusFlight Animated Text and Video Background Onboarding](../../shots/1689/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4)
-- [Shots 1569 · FocusFlight Get Started Map Zoom In Animation](../../shots/1569/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4)
-- [Shots 1555 · FocusFlight Onboarding Sequence Scale Back Interaction](../../shots/1555/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4)
+- [Shots 1311582383 · FocusFlight Boarding Pass Check in Scroll Interaction](../../references/1311582383/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4)
+- [Shots 1172592418 · FocusFlight Duration Slider Swipe Interaction](../../references/1172592418/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4)
+- [Shots 1598591177 · FocusFlight Animated Text and Video Background Onboarding](../../references/1598591177/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4)
+- [Shots 1343577782 · FocusFlight Get Started Map Zoom In Animation](../../references/1343577782/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4)
+- [Shots 1351666229 · FocusFlight Onboarding Sequence Scale Back Interaction](../../references/1351666229/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4)

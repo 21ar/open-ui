@@ -1,4 +1,4 @@
-# Motion 110 · Signor Fox by Boldly · Poster
+# Motion 4865582458 · Signor Fox by Boldly · Poster
 
 <img src="../../../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 110 · Signor Fox by Boldly](../../motion/110/DESIGN.md)
+- Poster · [Motion 4865582458 · Signor Fox by Boldly](../../references/4865582458/DESIGN.md)
 
 The brand identity features a bold orange mustache logo, a high-contrast persimmon and ultramarine palette, and whimsical vector illustrations of pasta, citrus, and cutlery that assemble into a delivery scooter. Motion across the presentation uses rapid cuts, bouncy shape assemblies, and stacked kinetic text transitions (revealing descriptors like &#x27;CHEEKY&#x27;, &#x27;WITTY&#x27;, and &#x27;FOXY&#x27;) to communicate a playful Italian dining personality. The identity system is applied across diverse touchpoints including street posters, outdoor billboards, packaging, and responsive screen mockups.
 

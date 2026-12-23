@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0959)
+[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1959035330)
 
-# Shots 0959 · Remy AI Analysis Checklist Animation
+# Shots 1959035330 · Remy AI Analysis Checklist Animation
 
 [<img src="../../../library/by-app/Remy%20AI/shots/0959-remy-ai-analysis-checklist-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Remy%20AI/shots/0959-remy-ai-analysis-checklist-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0359)
+[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1384434801)
 
-# Shots 0359 · Elevate Math Workout Input
+# Shots 1384434801 · Elevate Math Workout Input
 
 [<img src="../../../library/by-app/Elevate/shots/0359-elevate-math-workout-input/image-0.png" width="260" alt="Reference">](../../../library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4)
 

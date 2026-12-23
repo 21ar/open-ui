@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0008)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1041435445)
 
-# Shots 0008 · Uber Green CO2
+# Shots 1041435445 · Uber Green CO2
 
 [<img src="../../../library/by-app/Uber/shots/0008-uber-green-co2/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/0008-uber-green-co2/video.mp4)
 

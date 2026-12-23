@@ -1,4 +1,4 @@
-# Shots 2009 · Avec Email Clean Stack Up Timeline Animation · Poster
+# Shots 1196311687 · Avec Email Clean Stack Up Timeline Animation · Poster
 
 <img src="../../../library/by-app/Avec/shots/2009-avec-email-clean-stack-up-timeline-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2009 · Avec Email Clean Stack Up Timeline Animation](../../shots/2009/DESIGN.md)
+- Poster · [Shots 1196311687 · Avec Email Clean Stack Up Timeline Animation](../../references/1196311687/DESIGN.md)
 
 Upon tapping the prompt card, the screen transitions into an auto-scrolling scale feature. At the top, a counter rapidly increments the number of emails cleared. The viewport moves vertically upwards past a series of humorous physical height comparisons (such as a hedgehog, corgi, Bigfoot, and inflatable tube man) aligned along a vertical ruler scale. A dashed red horizontal measurement line with an attached height callout badge dynamically tracks the current height during the scroll. Once the counter reaches its final number, the motion smoothly decelerates and a bottom sheet slides up with summary statistics and action buttons.
 

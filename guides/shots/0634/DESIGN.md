@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ECG](../../apps/ecg-c5be730b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0634)
+[Open UI](../../../README.md) · [ECG](../../apps/ecg-c5be730b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1005110291)
 
-# Shots 0634 · Apple ECG Heart Animation to Graph
+# Shots 1005110291 · Apple ECG Heart Animation to Graph
 
 [<img src="../../../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/image-0.png" width="260" alt="Reference">](../../../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/video.mp4)
 

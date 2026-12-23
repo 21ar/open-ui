@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Placify](../../apps/placify-27ebefe2/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1063)
+[Open UI](../../../README.md) · [Placify](../../apps/placify-27ebefe2/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1592041499)
 
-# Shots 1063 · Placify Intro Sequence
+# Shots 1592041499 · Placify Intro Sequence
 
 [<img src="../../../library/by-app/Placify/shots/1063-placify-intro-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Placify/shots/1063-placify-intro-sequence/video.mp4)
 

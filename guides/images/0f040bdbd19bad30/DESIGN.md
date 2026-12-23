@@ -1,4 +1,4 @@
-# Shots 1184 · Telegram Appearance Picker Illustration Animation · Poster
+# Shots 1911592020 · Telegram Appearance Picker Illustration Animation · Poster
 
 <img src="../../../library/by-app/Telegram/shots/1184-telegram-appearance-picker-illustration-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1184 · Telegram Appearance Picker Illustration Animation](../../shots/1184/DESIGN.md)
+- Poster · [Shots 1911592020 · Telegram Appearance Picker Illustration Animation](../../references/1911592020/DESIGN.md)
 
 In Telegram&#x27;s appearance settings, users can scroll through a horizontal carousel of chat themes. Tapping a theme card smoothly moves the selection border to it. Simultaneously, the custom vector illustration inside the selected card plays a delightful, unique micro-animation (e.g., a chick wiggling, a snowman jumping, a heart beating). The chat preview above dynamically transitions its background pattern, bubble colors, and accent colors to match the selected theme, providing instant visual feedback.
 

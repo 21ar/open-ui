@@ -1,4 +1,4 @@
-# Motion 165 · Nubank by Koto · Supporting image
+# Motion 4072764008 · Nubank by Koto · Supporting image
 
 <img src="../../../library/by-app/Nubank/motion/165-nubank-by-koto/image-1.svg" width="320" alt="Reference">
 
@@ -8,15 +8,15 @@ Inspect the linked image for color and proportion.
 
 ## Context
 
-- Supporting image · [Motion 165 · Nubank by Koto](../../motion/165/DESIGN.md)
-- Supporting image · [Motion 121 · Instagram by Koto](../../motion/121/DESIGN.md)
-- Supporting image · [Motion 081 · MachineX by Koto](../../motion/081/DESIGN.md)
-- Supporting image · [Motion 078 · Lyft by Koto](../../motion/078/DESIGN.md)
-- Supporting image · [Motion 073 · Coinbase by Koto](../../motion/073/DESIGN.md)
-- Supporting image · [Motion 039 · Yazio by Koto](../../motion/039/DESIGN.md)
-- Supporting image · [Motion 038 · Coda by Koto](../../motion/038/DESIGN.md)
-- Supporting image · [Motion 035 · Amazon by Koto](../../motion/035/DESIGN.md)
-- Supporting image · [Motion 032 · Stack Overflow by Koto](../../motion/032/DESIGN.md)
+- Supporting image · [Motion 4072764008 · Nubank by Koto](../../references/4072764008/DESIGN.md)
+- Supporting image · [Motion 4642041935 · Instagram by Koto](../../references/4642041935/DESIGN.md)
+- Supporting image · [Motion 4722159544 · MachineX by Koto](../../references/4722159544/DESIGN.md)
+- Supporting image · [Motion 4593454112 · Lyft by Koto](../../references/4593454112/DESIGN.md)
+- Supporting image · [Motion 4624788832 · Coinbase by Koto](../../references/4624788832/DESIGN.md)
+- Supporting image · [Motion 4237786072 · Yazio by Koto](../../references/4237786072/DESIGN.md)
+- Supporting image · [Motion 4460941963 · Coda by Koto](../../references/4460941963/DESIGN.md)
+- Supporting image · [Motion 4598318240 · Amazon by Koto](../../references/4598318240/DESIGN.md)
+- Supporting image · [Motion 4450103577 · Stack Overflow by Koto](../../references/4450103577/DESIGN.md)
 
 Koto&#x27;s brand identity system for Nubank centers around a signature electric purple palette, expressive typographic cuts, and fluid modular layouts. Kinetic text phrases such as &#x27;A Nu way&#x27; and &#x27;Say hello to a Nu way of banking&#x27; animate seamlessly alongside sliding photo strips, physical credit card renders, and real-time fintech UI components like currency exchange badges and virtual cards.
 

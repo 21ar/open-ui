@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1179)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1466726810)
 
-# Shots 1179 · Uber Ride Picker Card Morph Interaction
+# Shots 1466726810 · Uber Ride Picker Card Morph Interaction
 
 [<img src="../../../library/by-app/Uber/shots/1179-uber-ride-picker-card-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/1179-uber-ride-picker-card-morph-interaction/video.mp4)
 

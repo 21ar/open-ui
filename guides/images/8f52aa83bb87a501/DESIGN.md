@@ -1,4 +1,4 @@
-# Shots 0609 · Threads Likes Count Up Animation · Poster
+# Shots 1645499024 · Threads Likes Count Up Animation · Poster
 
 <img src="../../../library/by-app/Threads/shots/0609-threads-likes-count-up-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0609 · Threads Likes Count Up Animation](../../shots/0609/DESIGN.md)
+- Poster · [Shots 1645499024 · Threads Likes Count Up Animation](../../references/1645499024/DESIGN.md)
 
 When the user taps the heart icon to like a post, the heart scales up and down with a bouncy spring animation while changing from an outline to a filled red state. Simultaneously, the changing digit of the like count slides upward and fades out, replaced by the new digit sliding up from below, creating a smooth vertical ticker effect.
 

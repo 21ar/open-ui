@@ -4,7 +4,7 @@
 
 # Gulpo
 
-[Read DESIGN.md](../guides/apps/gulpo-77a0cd3a/DESIGN.md)
+**Reference 2197187356** · [Read DESIGN.md](../guides/references/2197187356/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4"><img src="../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gulpo-77a0cd3a.md"><strong>Gulpo</strong></a><br><a href="../browse/shots-81.md#entry-2190">Gulpo Apple Health Badge Water Drop Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4"><img src="../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gulpo-77a0cd3a.md"><strong>Gulpo</strong></a><br><a href="../browse/shots-81.md#entry-1956202376">Gulpo Apple Health Badge Water Drop Animation</a></td></tr>
 </table>
 

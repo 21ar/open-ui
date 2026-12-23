@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Study Snacks](../../apps/study-snacks-ddc56215/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0298)
+[Open UI](../../../README.md) · [Study Snacks](../../apps/study-snacks-ddc56215/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1844401057)
 
-# Shots 0298 · Study Snacks Well Done Confetti
+# Shots 1844401057 · Study Snacks Well Done Confetti
 
 [<img src="../../../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/image-0.png" width="260" alt="Reference">](../../../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/video.mp4)
 

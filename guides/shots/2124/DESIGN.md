@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2124)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1005115470)
 
-# Shots 2124 · Duolingo Sparkle Sculpt Pop Interaction
+# Shots 1005115470 · Duolingo Sparkle Sculpt Pop Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/2124-duolingo-sparkle-sculpt-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2124-duolingo-sparkle-sculpt-pop-interaction/video.mp4)
 

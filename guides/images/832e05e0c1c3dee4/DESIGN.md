@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Findest](../../apps/findest-95921663/DESIGN.md)
-- Supporting image · [Motion 002 · Findest by Verve](../../motion/002/DESIGN.md)
+- Supporting image · [Motion 4178395511 · Findest by Verve](../../references/4178395511/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -8,6 +8,8 @@
 
 Citymapper provides real-time public transit directions and compares travel options across multiple transport modes. It uses a vertical scroll interaction to reveal hidden line art illustrations on empty states.
 
+**OpenUI reference:** 2555637321
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 8.32 s
@@ -16,11 +18,11 @@ Drag (1) · Easter Egg (1) · Empty State (1) · Illustration (1) · Map (1) · 
 
 ## Input and response
 
-- [Shots 0111](../../shots/0111/DESIGN.md) · When scrolling down on the &#x27;outside our coverage&#x27; screen, the top header card slides out of view while a continuous vertical scroll reveals a sequence of playful, hand-drawn line-art illustrations.
+- [Shots 1497370029](../../references/1497370029/DESIGN.md) · When scrolling down on the &#x27;outside our coverage&#x27; screen, the top header card slides out of view while a continuous vertical scroll reveals a sequence of playful, hand-drawn line-art illustrations.
 
 ## Patterns to study
 
-### [Citymapper Scroll to View Hidden Art](../../shots/0111/DESIGN.md)
+### [Citymapper Scroll to View Hidden Art](../../references/1497370029/DESIGN.md)
 
 [<img src="../../../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/image-0.png" width="184" alt="Reference">](../../../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#21661D` `#2C9023` `#2EA128`
 
 ## All examples
 
-- [Shots 0111 · Citymapper Scroll to View Hidden Art](../../shots/0111/DESIGN.md) · [Video](../../../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/video.mp4)
+- [Shots 1497370029 · Citymapper Scroll to View Hidden Art](../../references/1497370029/DESIGN.md) · [Video](../../../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lightspark](../../apps/lightspark-6956ecf9/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-083)
+[Open UI](../../../README.md) · [Lightspark](../../apps/lightspark-6956ecf9/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3109309627)
 
-# App Sites 083 · Lightspark Hero Assets Slide Scale Blur Interaction
+# App Sites 3109309627 · Lightspark Hero Assets Slide Scale Blur Interaction
 
 [<img src="../../../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/video.mp4)
 

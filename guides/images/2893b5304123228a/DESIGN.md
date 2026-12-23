@@ -1,4 +1,4 @@
-# Shots 0562 · Lake Loading Animation · Poster
+# Shots 1082625596 · Lake Loading Animation · Poster
 
 <img src="../../../library/by-app/Lake/shots/0562-lake-loading-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0562 · Lake Loading Animation](../../shots/0562/DESIGN.md)
+- Poster · [Shots 1082625596 · Lake Loading Animation](../../references/1082625596/DESIGN.md)
 
 This loading animation features a minimalist onboarding screen with elegant serif typography. Below the welcome text, a simple vector wavy line gently ripples in a continuous, fluid loop. The motion is extremely subtle and organic, designed to evoke the calming presence of water (fitting the app&#x27;s name, Lake) while the system curates the user&#x27;s experience in the background.
 

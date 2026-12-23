@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ather](../../apps/ather-4c53ca8c/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0029)
+[Open UI](../../../README.md) · [Ather](../../apps/ather-4c53ca8c/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1181002554)
 
-# Shots 0029 · Ather Tutorial
+# Shots 1181002554 · Ather Tutorial
 
 [<img src="../../../library/by-app/Ather/shots/0029-ather-tutorial/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ather/shots/0029-ather-tutorial/video.mp4)
 

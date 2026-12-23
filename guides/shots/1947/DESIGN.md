@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Avec](../../apps/avec-1c71daf7/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1947)
+[Open UI](../../../README.md) · [Avec](../../apps/avec-1c71daf7/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1945692766)
 
-# Shots 1947 · Avec Button Morph Scale to Video Interaction
+# Shots 1945692766 · Avec Button Morph Scale to Video Interaction
 
 [<img src="../../../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4)
 

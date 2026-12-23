@@ -1,4 +1,4 @@
-# Shots 1978 · Apple Music Album Art Illustration Pattern Animation · Poster
+# Shots 1897577299 · Apple Music Album Art Illustration Pattern Animation · Poster
 
 <img src="../../../library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1978 · Apple Music Album Art Illustration Pattern Animation](../../shots/1978/DESIGN.md)
+- Poster · [Shots 1897577299 · Apple Music Album Art Illustration Pattern Animation](../../references/1897577299/DESIGN.md)
 
 An animated album artwork illustration for a workout playlist on Apple Music. The outer outline of the running figure remains static while vibrant, geometric line patterns continuously move and shift inside its masked silhouette, creating an ambient motion effect that brings energy to the screen without disrupting the static player UI controls below.
 

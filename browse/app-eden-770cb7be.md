@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Eden/motion/101-eden-by-clay/video.mp4"><img src="../library/by-app/Eden/motion/101-eden-by-clay/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-eden-770cb7be.md"><strong>Eden</strong></a><br><a href="../browse/motion-9.md#entry-101">Eden by Clay</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Eden/motion/101-eden-by-clay/video.mp4"><img src="../library/by-app/Eden/motion/101-eden-by-clay/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-eden-770cb7be.md"><strong>Eden</strong></a><br><a href="../browse/motion-9.md#entry-4087423494">Eden by Clay</a></td></tr>
 </table>
 

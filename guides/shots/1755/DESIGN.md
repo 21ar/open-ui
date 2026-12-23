@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Flip Phone](../../apps/flip-phone-2589f262/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1755)
+[Open UI](../../../README.md) · [Flip Phone](../../apps/flip-phone-2589f262/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1981684072)
 
-# Shots 1755 · Flip Phone Splash to Home Spin Animation
+# Shots 1981684072 · Flip Phone Splash to Home Spin Animation
 
 [<img src="../../../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/video.mp4)
 

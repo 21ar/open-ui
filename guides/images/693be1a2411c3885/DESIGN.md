@@ -1,4 +1,4 @@
-# Shots 1869 · Shop Back Navigation Pop Interaction · Poster
+# Shots 1803198245 · Shop Back Navigation Pop Interaction · Poster
 
 <img src="../../../library/by-app/Shop/shots/1869-shop-back-navigation-pop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1869 · Shop Back Navigation Pop Interaction](../../shots/1869/DESIGN.md)
+- Poster · [Shots 1803198245 · Shop Back Navigation Pop Interaction](../../references/1803198245/DESIGN.md)
 
 When tapping the back navigation button in the floating bottom toolbar, the full-screen store view scales down smoothly and recedes into a card context within a vertical store feed layout. The transition uses spring physics to make the zoom-out scale effect feel spatial, continuous, and tactile as the page shrinks into its card representation.
 

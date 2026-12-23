@@ -1,4 +1,4 @@
-# Shots 1032 · Currency Converter Graph Interaction · Poster
+# Shots 1539098790 · Currency Converter Graph Interaction · Poster
 
 <img src="../../../library/by-app/Currency%20Converter/shots/1032-currency-converter-graph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1032 · Currency Converter Graph Interaction](../../shots/1032/DESIGN.md)
+- Poster · [Shots 1539098790 · Currency Converter Graph Interaction](../../references/1539098790/DESIGN.md)
 
 This interaction demonstrates a smooth, responsive scrubbing gesture on a financial line graph. When the user drags their finger across the red chart card, a vertical guide line and a circular indicator track the movement. A floating date badge appears directly above the indicator, while the main currency value and percentage change text at the top of the card dynamically update in real time to match the selected historical data point.
 

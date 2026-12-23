@@ -1,4 +1,4 @@
-# Shots 0690 · CRED Check Animation · Poster
+# Shots 1635602299 · CRED Check Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0690-cred-check-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0690 · CRED Check Animation](../../shots/0690/DESIGN.md)
+- Poster · [Shots 1635602299 · CRED Check Animation](../../references/1635602299/DESIGN.md)
 
 This success state animation features a central green badge with a checkmark icon. Concentric circular rings expand outward in a pulsing rhythm, creating a sense of depth and completion. Tiny star-shaped sparkles burst around the perimeter of the badge, adding a celebratory feel. The entire composition then smoothly fades out into the dark background, signaling the transition to the next state.
 

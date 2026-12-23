@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1371)
+[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1562994373)
 
-# Shots 1371 · Namma Yatri Driver Greet Animation
+# Shots 1562994373 · Namma Yatri Driver Greet Animation
 
 [<img src="../../../library/by-app/Namma%20Yatri/shots/1371-namma-yatri-driver-greet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Namma%20Yatri/shots/1371-namma-yatri-driver-greet-animation/video.mp4)
 

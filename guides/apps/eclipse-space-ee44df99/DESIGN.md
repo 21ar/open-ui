@@ -14,7 +14,7 @@ Black (1) · Brand Identity (1) · Digital (1) · Editorial (1) · Identity (1) 
 
 ## Patterns to study
 
-### [Eclipse Space by Omoi](../../motion/156/DESIGN.md)
+### [Eclipse Space by Omoi](../../references/4902206891/DESIGN.md)
 
 [<img src="../../../library/by-app/Eclipse%20Space/motion/156-eclipse-space-by-omoi/image-2.png" width="184" alt="Reference">](../../../library/by-app/Eclipse%20Space/motion/156-eclipse-space-by-omoi/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#23292D` `#918C96` `#E2E0E2`
 
 ## All examples
 
-- [Motion 156 · Eclipse Space by Omoi](../../motion/156/DESIGN.md) · [Video](../../../library/by-app/Eclipse%20Space/motion/156-eclipse-space-by-omoi/video.mp4)
+- [Motion 4902206891 · Eclipse Space by Omoi](../../references/4902206891/DESIGN.md) · [Video](../../../library/by-app/Eclipse%20Space/motion/156-eclipse-space-by-omoi/video.mp4)

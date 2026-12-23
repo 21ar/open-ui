@@ -8,6 +8,8 @@
 
 Lovi is a skin care assistant app that provides expert guidance, face yoga videos, and product recommendations. It opens with a sequential splash screen featuring a drawing logo reveal and a staggered onboarding entrance.
 
+**OpenUI reference:** 2997306391
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 4.94 s
@@ -16,11 +18,11 @@ AI (1) · Blur (1) · Button (1) · Draw (1) · Fade (1) · Get Started (1) · I
 
 ## Input and response
 
-- [Shots 1882](../../shots/1882/DESIGN.md) · The tagline and a primary sign-in button then fade and slide into view from the bottom using a subtle staggered timing, creating a smooth transition from brand intro to user action.
+- [Shots 1925903246](../../references/1925903246/DESIGN.md) · The tagline and a primary sign-in button then fade and slide into view from the bottom using a subtle staggered timing, creating a smooth transition from brand intro to user action.
 
 ## Patterns to study
 
-### [Lovi Splash Logo Animation](../../shots/1882/DESIGN.md)
+### [Lovi Splash Logo Animation](../../references/1925903246/DESIGN.md)
 
 [<img src="../../../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#4661DE` `#5669DC` `#5662D5`
 
 ## All examples
 
-- [Shots 1882 · Lovi Splash Logo Animation](../../shots/1882/DESIGN.md) · [Video](../../../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4)
+- [Shots 1925903246 · Lovi Splash Logo Animation](../../references/1925903246/DESIGN.md) · [Video](../../../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4)

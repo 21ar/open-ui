@@ -1,4 +1,4 @@
-# Shots 0588 · CRED Paid Check Animation · Poster
+# Shots 1621499982 · CRED Paid Check Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0588-cred-paid-check-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0588 · CRED Paid Check Animation](../../shots/0588/DESIGN.md)
+- Poster · [Shots 1621499982 · CRED Paid Check Animation](../../references/1621499982/DESIGN.md)
 
 Upon successful payment completion, the central target-like graphic transitions into a success state. The outer crosshair lines retract and fade away while a green circle containing a white checkmark scales up from the center with a springy overshoot. The checkmark itself is drawn dynamically, providing a highly polished and reassuring confirmation of the transaction.
 

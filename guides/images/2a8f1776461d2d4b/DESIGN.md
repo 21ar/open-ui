@@ -1,4 +1,4 @@
-# Shots 1743 · Habitastic Sleep Hours Counter Text Flip Interaction · Poster
+# Shots 1986908826 · Habitastic Sleep Hours Counter Text Flip Interaction · Poster
 
 <img src="../../../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1743 · Habitastic Sleep Hours Counter Text Flip Interaction](../../shots/1743/DESIGN.md)
+- Poster · [Shots 1986908826 · Habitastic Sleep Hours Counter Text Flip Interaction](../../references/1986908826/DESIGN.md)
 
 When the user changes the hour count using either the plus/minus buttons or the numeric keypad, the counter number animates with a vertical slide-and-fade transition. Incrementing the value causes the old number to slide up and out while the new number slides up and in from the bottom. Decrementing reverses this direction, sliding the numbers downward. This directional motion mimics a physical rolling wheel, providing intuitive spatial feedback.
 

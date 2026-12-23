@@ -9,7 +9,7 @@
 ## Context
 
 - App or product icon · [Apex](../../apps/apex-4c459601/DESIGN.md)
-- Supporting image · [Motion 164 · Apex by Gold Front](../../motion/164/DESIGN.md)
-- Supporting image · [Motion 048 · Silo by Gold Front](../../motion/048/DESIGN.md)
+- Supporting image · [Motion 4026602654 · Apex by Gold Front](../../references/4026602654/DESIGN.md)
+- Supporting image · [Motion 4213976471 · Silo by Gold Front](../../references/4213976471/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

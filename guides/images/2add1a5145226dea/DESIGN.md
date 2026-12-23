@@ -1,4 +1,4 @@
-# Shots 1744 · Mirror Invite Friends Button Gradient Background Animation · Poster
+# Shots 1584056787 · Mirror Invite Friends Button Gradient Background Animation · Poster
 
 <img src="../../../library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1744 · Mirror Invite Friends Button Gradient Background Animation](../../shots/1744/DESIGN.md)
+- Poster · [Shots 1584056787 · Mirror Invite Friends Button Gradient Background Animation](../../references/1584056787/DESIGN.md)
 
 An idle animation applied to the background of an &#x27;Invite Friends&#x27; button. The background features a fluid, multi-colored holographic gradient that slowly shifts and blends over time, creating a subtle, eye-catching effect that draws attention to the call to action without being overly distracting.
 

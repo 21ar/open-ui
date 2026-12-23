@@ -1,4 +1,4 @@
-# Shots 2103 · Uber Loading Animation · Poster
+# Shots 1711826430 · Uber Loading Animation · Poster
 
 <img src="../../../library/by-app/Uber/shots/2103-uber-loading-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2103 · Uber Loading Animation](../../shots/2103/DESIGN.md)
+- Poster · [Shots 1711826430 · Uber Loading Animation](../../references/1711826430/DESIGN.md)
 
 A clean, high-contrast loading screen displays geometric black shapes, a small dot, a square, and a circle, sliding horizontally back and forth past one another in a smooth continuous loop. Below the primary header &#x27;Loading buses and trains&#x27;, the secondary status copy periodically fades out and transitions to a new message to keep the user informed during wait times.
 

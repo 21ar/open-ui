@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Daze](../../apps/daze-d2612687/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0761)
+[Open UI](../../../README.md) · [Daze](../../apps/daze-d2612687/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1797777527)
 
-# Shots 0761 · Daze Intro Animation
+# Shots 1797777527 · Daze Intro Animation
 
 [<img src="../../../library/by-app/Daze/shots/0761-daze-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Daze/shots/0761-daze-intro-animation/video.mp4)
 

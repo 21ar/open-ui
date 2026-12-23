@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Numo](../../apps/numo-21c064b0/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1127)
+[Open UI](../../../README.md) · [Numo](../../apps/numo-21c064b0/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1948942812)
 
-# Shots 1127 · Numo Toast Slide Interaction
+# Shots 1948942812 · Numo Toast Slide Interaction
 
 [<img src="../../../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/video.mp4)
 

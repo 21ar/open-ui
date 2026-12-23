@@ -1,4 +1,4 @@
-# Shots 2194 · Baristro Grind Dial Rotation Interaction · Poster
+# Shots 1090674730 · Baristro Grind Dial Rotation Interaction · Poster
 
 <img src="../../../library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2194 · Baristro Grind Dial Rotation Interaction](../../shots/2194/DESIGN.md)
+- Poster · [Shots 1090674730 · Baristro Grind Dial Rotation Interaction](../../references/1090674730/DESIGN.md)
 
 Users adjust coffee grind settings by horizontally dragging or scrubbing a realistic 3D cylindrical dial. As the cylinder rotates, tick marks move with accurate cylindrical perspective shading and depth. The numerical counter above updates fluidly in real-time, exhibiting subtle vertical motion blur during rapid adjustments before settling cleanly when rotation stops.
 

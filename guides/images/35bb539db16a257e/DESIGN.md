@@ -1,4 +1,4 @@
-# Motion 073 · Coinbase by Koto · Poster
+# Motion 4624788832 · Coinbase by Koto · Poster
 
 <img src="../../../library/by-app/Coinbase/motion/073-coinbase-by-koto/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 073 · Coinbase by Koto](../../motion/073/DESIGN.md)
+- Poster · [Motion 4624788832 · Coinbase by Koto](../../references/4624788832/DESIGN.md)
 
 Built around an electric blue and dark high-contrast palette, Coinbase&#x27;s identity pairs crisp typography with playful vector illustrations of oversized hands dropping coins into piggy banks and fanning out like cards. The motion employs snappy spring easing, rotational coin spins, and rhythmic pops to render abstract digital currency as friendly, tactile financial actions.
 

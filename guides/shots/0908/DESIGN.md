@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0908)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1406669000)
 
-# Shots 0908 · ChatGPT Export Button Fill Animation
+# Shots 1406669000 · ChatGPT Export Button Fill Animation
 
 [<img src="../../../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/video.mp4)
 

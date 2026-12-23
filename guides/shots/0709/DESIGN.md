@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0709)
+[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1629626510)
 
-# Shots 0709 · Google Chrome No Internet Dinosaur Game
+# Shots 1629626510 · Google Chrome No Internet Dinosaur Game
 
 [<img src="../../../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dayrise](../../apps/dayrise-be8157a2/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-2201)
+[Open UI](../../../README.md) · [Dayrise](../../apps/dayrise-be8157a2/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1128074908)
 
-# Shots 2201 · Dayrise Onboarding Animation
+# Shots 1128074908 · Dayrise Onboarding Animation
 
 [<img src="../../../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4)
 

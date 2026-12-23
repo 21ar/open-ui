@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1460)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1367429543)
 
-# Shots 1460 · Fold Widget Size in Sheet Animation
+# Shots 1367429543 · Fold Widget Size in Sheet Animation
 
 [<img src="../../../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0410 · Elevate Solved Tick Animation · Poster
+# Shots 1367164204 · Elevate Solved Tick Animation · Poster
 
 <img src="../../../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0410 · Elevate Solved Tick Animation](../../shots/0410/DESIGN.md)
+- Poster · [Shots 1367164204 · Elevate Solved Tick Animation](../../references/1367164204/DESIGN.md)
 
 On puzzle completion, the central checkmark tile scales up with a springy overshoot. The surrounding grid tiles shrink and fade to emphasize the success. The completion text and action buttons then slide up into place.
 

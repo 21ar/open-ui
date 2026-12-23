@@ -4,7 +4,7 @@
 
 # Zerocam
 
-[Read DESIGN.md](../guides/apps/zerocam-a87ffa21/DESIGN.md)
+**Reference 2352937945** · [Read DESIGN.md](../guides/references/2352937945/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4"><img src="../library/by-app/Zerocam/shots/0169-zerocam-permissions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zerocam-a87ffa21.md"><strong>Zerocam</strong></a><br><a href="../browse/shots-23.md#entry-0169">Zerocam Permissions</a></td><td width="33%" valign="top"><a href="../library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4"><img src="../library/by-app/Zerocam/shots/0168-zerocam-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zerocam-a87ffa21.md"><strong>Zerocam</strong></a><br><a href="../browse/shots-41.md#entry-0168">Zerocam Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4"><img src="../library/by-app/Zerocam/shots/0169-zerocam-permissions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zerocam-a87ffa21.md"><strong>Zerocam</strong></a><br><a href="../browse/shots-23.md#entry-1748364597">Zerocam Permissions</a></td><td width="33%" valign="top"><a href="../library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4"><img src="../library/by-app/Zerocam/shots/0168-zerocam-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zerocam-a87ffa21.md"><strong>Zerocam</strong></a><br><a href="../browse/shots-41.md#entry-1760634963">Zerocam Splash</a></td></tr>
 </table>
 

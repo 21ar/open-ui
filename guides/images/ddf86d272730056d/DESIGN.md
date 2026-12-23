@@ -1,4 +1,4 @@
-# Shots 1573 · GOAT Top Tabs Swipe Interaction · Poster
+# Shots 1754656754 · GOAT Top Tabs Swipe Interaction · Poster
 
 <img src="../../../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1573 · GOAT Top Tabs Swipe Interaction](../../shots/1573/DESIGN.md)
+- Poster · [Shots 1754656754 · GOAT Top Tabs Swipe Interaction](../../references/1754656754/DESIGN.md)
 
 In the GOAT app, the top navigation tabs are arranged along a circular arc. Swiping horizontally anywhere on the screen transitions between different editorial and product feeds. As the user drags, the tab text rotates and slides along this curved path, mimicking a physical dial or wheel. The main content cards slide in and out of frame horizontally with a slight parallax effect. Once the swipe gesture is released, the interface snaps cleanly into the next state with a subtle spring settling effect.
 

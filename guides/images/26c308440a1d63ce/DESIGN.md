@@ -1,4 +1,4 @@
-# Shots 2170 · Plasma Card Tier Switch Interaction · Poster
+# Shots 1775320981 · Plasma Card Tier Switch Interaction · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2170-plasma-card-tier-switch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2170 · Plasma Card Tier Switch Interaction](../../shots/2170/DESIGN.md)
+- Poster · [Shots 1775320981 · Plasma Card Tier Switch Interaction](../../references/1775320981/DESIGN.md)
 
 In the Plasma fintech app, users toggle between card subscription tiers (Lite, Core, Platinum) using a top segmented tab bar. Tapping a tab triggers a fluid sequence where the card visual scales and slides, the ambient background blur shifts color theme to match the selected tier, and the benefit details crossfade with a subtle staggered slide. Scrolling down reveals the full feature comparison table.
 

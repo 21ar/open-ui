@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1106)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1375534182)
 
-# Shots 1106 · Revolut Graph Glow Load Animation
+# Shots 1375534182 · Revolut Graph Glow Load Animation
 
 [<img src="../../../library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/video.mp4)
 

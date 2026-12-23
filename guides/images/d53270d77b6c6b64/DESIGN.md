@@ -1,4 +1,4 @@
-# Shots 1789 · Duolingo Friends Streak Celebration Emoji Scale Sheet Animation · Poster
+# Shots 1247123667 · Duolingo Friends Streak Celebration Emoji Scale Sheet Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1789 · Duolingo Friends Streak Celebration Emoji Scale Sheet Animation](../../shots/1789/DESIGN.md)
+- Poster · [Shots 1247123667 · Duolingo Friends Streak Celebration Emoji Scale Sheet Animation](../../references/1247123667/DESIGN.md)
 
 A dark overlay dims the background as a bottom sheet slides up. Two user avatars are displayed, from which a heart emoji and decorative stars pop out, scaling up with a playful spring overshoot. Tapping the primary button slides the sheet down.
 

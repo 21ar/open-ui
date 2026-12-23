@@ -1,4 +1,4 @@
-# App Sites 082 · System Edge Scroll Distortion Interaction · Poster
+# App Sites 3888902502 · System Edge Scroll Distortion Interaction · Poster
 
 <img src="../../../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 082 · System Edge Scroll Distortion Interaction](../../appsites/082/DESIGN.md)
+- Poster · [App Sites 3888902502 · System Edge Scroll Distortion Interaction](../../references/3888902502/DESIGN.md)
 
 A horizontal portfolio case study where layout content scrolls smoothly across the screen. As text, graphics, and image cards enter and exit the viewport edges, they pass through a WebGL refraction shader that distorts geometry and produces an iridescent RGB chromatic aberration effect, creating a physical glass-lens aesthetic.
 

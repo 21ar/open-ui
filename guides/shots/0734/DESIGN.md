@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Droplay](../../apps/droplay-bc904b87/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0734)
+[Open UI](../../../README.md) · [Droplay](../../apps/droplay-bc904b87/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1989009952)
 
-# Shots 0734 · Droplay Drag and Drop Swap Album Interaction
+# Shots 1989009952 · Droplay Drag and Drop Swap Album Interaction
 
 [<img src="../../../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4)
 

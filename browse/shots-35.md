@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-35.md#entry-1772">Swiggy Santa Banner Celebration Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/video.mp4"><img src="../library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-linkedin-6b6390a4.md"><strong>LinkedIn</strong></a><br><a href="../browse/shots-35.md#entry-1766">LinkedIn Year in Review Joined Day Members Daytime Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/video.mp4"><img src="../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-methods-7e4ac680.md"><strong>Methods</strong></a><br><a href="../browse/shots-35.md#entry-1756">Methods Posts Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-35.md#entry-1753">ChatGPT Your Year Chat Stats Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/video.mp4"><img src="../library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1741">Spotify 2025 Wrapped Top Artists Transitions</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1740-spotify-2025-wrapped-top-songs-transitions/video.mp4"><img src="../library/by-app/Spotify/shots/1740-spotify-2025-wrapped-top-songs-transitions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1740">Spotify 2025 Wrapped Top Songs Transitions</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1738">Spotify 2025 Wrapped Listened to Numbers Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1737">Spotify 2025 Wrapped Highlights Transition Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/video.mp4"><img src="../library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1736">Spotify 2025 Wrapped Top Album Podcast Transition</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1734">Spotify 2025 Wrapped Artist Race Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/video.mp4"><img src="../library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-35.md#entry-1732">Apple Music Replay 2025 Album Art Transitions</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1727-apple-music-replay-2025-loading-text-pulse-animation/video.mp4"><img src="../library/by-app/Music/shots/1727-apple-music-replay-2025-loading-text-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-35.md#entry-1727">Apple Music Replay 2025 Loading Text Pulse Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1724-apple-music-replay-2025-top-artist-table-animation/video.mp4"><img src="../library/by-app/Music/shots/1724-apple-music-replay-2025-top-artist-table-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-35.md#entry-1724">Apple Music Replay 2025 Top Artist Table Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1723-apple-music-replay-2025-genre-stack-animation/video.mp4"><img src="../library/by-app/Music/shots/1723-apple-music-replay-2025-genre-stack-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-35.md#entry-1723">Apple Music Replay 2025 Genre Stack Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4"><img src="../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-insight-timer-13093953.md"><strong>Insight Timer</strong></a><br><a href="../browse/shots-35.md#entry-1715">Insight Timer Notification Permission Arrow Pulse Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4"><img src="../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-35.md#entry-1696">Exoplan Splash to Plus Fab Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/video.mp4"><img src="../library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-toss-94a4ce7d.md"><strong>Toss</strong></a><br><a href="../browse/shots-35.md#entry-1692">Toss 3D Face ID Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4"><img src="../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-suno-7b41c451.md"><strong>Suno</strong></a><br><a href="../browse/shots-35.md#entry-1688">Suno Intro Background Video Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/video.mp4"><img src="../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-joi-41f37e7a.md"><strong>Joi</strong></a><br><a href="../browse/shots-35.md#entry-1686">Joi Pricing Plan Accordion Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0171-waterllama-add-water-slider/video.mp4"><img src="../library/by-app/Waterllama/shots/0171-waterllama-add-water-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-35.md#entry-0171">Waterllama Add Water Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/video.mp4"><img src="../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-35.md#entry-1632">Alma Hold to Accept Goals Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/video.mp4"><img src="../library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-35.md#entry-1629">Alma Intro Value Prop Carousel Swipe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4"><img src="../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-35.md#entry-1623">Cosmos Cluster Drag and Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4"><img src="../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dot-46856bf7.md"><strong>Dot</strong></a><br><a href="../browse/shots-35.md#entry-1591">Dot Pinch to Shrink Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-35.md#entry-1725502889">Swiggy Santa Banner Celebration Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/video.mp4"><img src="../library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-linkedin-6b6390a4.md"><strong>LinkedIn</strong></a><br><a href="../browse/shots-35.md#entry-1387476639">LinkedIn Year in Review Joined Day Members Daytime Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/video.mp4"><img src="../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-methods-7e4ac680.md"><strong>Methods</strong></a><br><a href="../browse/shots-35.md#entry-1842505874">Methods Posts Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-35.md#entry-1940858377">ChatGPT Your Year Chat Stats Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/video.mp4"><img src="../library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1614094277">Spotify 2025 Wrapped Top Artists Transitions</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1740-spotify-2025-wrapped-top-songs-transitions/video.mp4"><img src="../library/by-app/Spotify/shots/1740-spotify-2025-wrapped-top-songs-transitions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1915774054">Spotify 2025 Wrapped Top Songs Transitions</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1309186892">Spotify 2025 Wrapped Listened to Numbers Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1856229615">Spotify 2025 Wrapped Highlights Transition Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/video.mp4"><img src="../library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1786520585">Spotify 2025 Wrapped Top Album Podcast Transition</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-35.md#entry-1221795117">Spotify 2025 Wrapped Artist Race Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/video.mp4"><img src="../library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-35.md#entry-1281934237">Apple Music Replay 2025 Album Art Transitions</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1727-apple-music-replay-2025-loading-text-pulse-animation/video.mp4"><img src="../library/by-app/Music/shots/1727-apple-music-replay-2025-loading-text-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-35.md#entry-1650698619">Apple Music Replay 2025 Loading Text Pulse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1724-apple-music-replay-2025-top-artist-table-animation/video.mp4"><img src="../library/by-app/Music/shots/1724-apple-music-replay-2025-top-artist-table-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-35.md#entry-1341145888">Apple Music Replay 2025 Top Artist Table Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1723-apple-music-replay-2025-genre-stack-animation/video.mp4"><img src="../library/by-app/Music/shots/1723-apple-music-replay-2025-genre-stack-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-35.md#entry-1756856940">Apple Music Replay 2025 Genre Stack Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4"><img src="../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-insight-timer-13093953.md"><strong>Insight Timer</strong></a><br><a href="../browse/shots-35.md#entry-1614613445">Insight Timer Notification Permission Arrow Pulse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4"><img src="../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-35.md#entry-1162983390">Exoplan Splash to Plus Fab Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/video.mp4"><img src="../library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-toss-94a4ce7d.md"><strong>Toss</strong></a><br><a href="../browse/shots-35.md#entry-1192965054">Toss 3D Face ID Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4"><img src="../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-suno-7b41c451.md"><strong>Suno</strong></a><br><a href="../browse/shots-35.md#entry-1549992735">Suno Intro Background Video Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/video.mp4"><img src="../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-joi-41f37e7a.md"><strong>Joi</strong></a><br><a href="../browse/shots-35.md#entry-1191553532">Joi Pricing Plan Accordion Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0171-waterllama-add-water-slider/video.mp4"><img src="../library/by-app/Waterllama/shots/0171-waterllama-add-water-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-35.md#entry-1684678452">Waterllama Add Water Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/video.mp4"><img src="../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-35.md#entry-1598977408">Alma Hold to Accept Goals Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/video.mp4"><img src="../library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-35.md#entry-1351854052">Alma Intro Value Prop Carousel Swipe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4"><img src="../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-35.md#entry-1827049989">Cosmos Cluster Drag and Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4"><img src="../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dot-46856bf7.md"><strong>Dot</strong></a><br><a href="../browse/shots-35.md#entry-1521281083">Dot Pinch to Shrink Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [32](shots-32.md)　 [33](shots-33.md)　 [34](shots-34.md)　 **35**　 [36](shots-36.md)　 [37](shots-37.md)　 [38](shots-38.md)　 [91](shots-91.md)
 
-## Entry 1772
+<a id="entry-1772"></a>
+## Entry 1725502889
 
 **Swiggy Santa Banner Celebration Text Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.0 s
 
-[Design guide](../guides/shots/1772/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1725502889/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Santa Banner Celebration Text Animation” for my current project. Read Shots ID 1772 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/video.mp4. Review guides/shots/1772/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Santa Banner Celebration Text Animation” for my current project. Look up OpenUI reference 1725502889 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/video.mp4. Review guides/references/1725502889/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The interaction showcases an auto-playing promotional banner on the home screen 
 
 </details>
 
-## Entry 1766
+<a id="entry-1766"></a>
+## Entry 1387476639
 
 **LinkedIn Year in Review Joined Day Members Daytime Animation**　 ·　 [Play video](../library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/video.mp4)　 ·　 2160 × 2160　 ·　 16.4 s
 
-[Design guide](../guides/shots/1766/DESIGN.md) · [App design](../guides/apps/linkedin-6b6390a4/DESIGN.md)
+[Design guide](../guides/references/1387476639/DESIGN.md) · [App design](../guides/apps/linkedin-6b6390a4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LinkedIn Year in Review Joined Day Members Daytime Animation” for my current project. Read Shots ID 1766 in library/index/shots.json and inspect library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/video.mp4. Review guides/shots/1766/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LinkedIn Year in Review Joined Day Members Daytime Animation” for my current project. Look up OpenUI reference 1387476639 in library/index/shots.json and inspect library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/video.mp4. Review guides/references/1387476639/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases a personalized year-in-review story sequence. As each
 
 </details>
 
-## Entry 1756
+<a id="entry-1756"></a>
+## Entry 1842505874
 
 **Methods Posts Slider Interaction**　 ·　 [Play video](../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.6 s
 
-[Design guide](../guides/shots/1756/DESIGN.md) · [App design](../guides/apps/methods-7e4ac680/DESIGN.md)
+[Design guide](../guides/references/1842505874/DESIGN.md) · [App design](../guides/apps/methods-7e4ac680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Methods Posts Slider Interaction” for my current project. Read Shots ID 1756 in library/index/shots.json and inspect library/by-app/Methods/shots/1756-methods-posts-slider-interaction/video.mp4. Review guides/shots/1756/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Methods Posts Slider Interaction” for my current project. Look up OpenUI reference 1842505874 in library/index/shots.json and inspect library/by-app/Methods/shots/1756-methods-posts-slider-interaction/video.mp4. Review guides/references/1842505874/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ In this onboarding screen, dragging the slider thumb across the custom tick-mark
 
 </details>
 
-## Entry 1753
+<a id="entry-1753"></a>
+## Entry 1940858377
 
 **ChatGPT Your Year Chat Stats Flip Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.5 s
 
-[Design guide](../guides/shots/1753/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1940858377/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Your Year Chat Stats Flip Animation” for my current project. Read Shots ID 1753 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4. Review guides/shots/1753/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Your Year Chat Stats Flip Animation” for my current project. Look up OpenUI reference 1940858377 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4. Review guides/references/1940858377/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ Curiosity, Personalization, Pride, Engagement, Memorability.
 
 </details>
 
-## Entry 1741
+<a id="entry-1741"></a>
+## Entry 1614094277
 
 **Spotify 2025 Wrapped Top Artists Transitions**　 ·　 [Play video](../library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/video.mp4)　 ·　 2160 × 2160　 ·　 34.8 s
 
-[Design guide](../guides/shots/1741/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1614094277/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Top Artists Transitions” for my current project. Read Shots ID 1741 in library/index/shots.json and inspect library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/video.mp4. Review guides/shots/1741/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Top Artists Transitions” for my current project. Look up OpenUI reference 1614094277 in library/index/shots.json and inspect library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/video.mp4. Review guides/references/1614094277/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ The interaction begins with a rhythmic reveal of the top five artists using conc
 
 </details>
 
-## Entry 1740
+<a id="entry-1740"></a>
+## Entry 1915774054
 
 **Spotify 2025 Wrapped Top Songs Transitions**　 ·　 [Play video](../library/by-app/Spotify/shots/1740-spotify-2025-wrapped-top-songs-transitions/video.mp4)　 ·　 2160 × 2160　 ·　 28.1 s
 
-[Design guide](../guides/shots/1740/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1915774054/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Top Songs Transitions” for my current project. Read Shots ID 1740 in library/index/shots.json and inspect library/by-app/Spotify/shots/1740-spotify-2025-wrapped-top-songs-transitions/video.mp4. Review guides/shots/1740/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Top Songs Transitions” for my current project. Look up OpenUI reference 1915774054 in library/index/shots.json and inspect library/by-app/Spotify/shots/1740-spotify-2025-wrapped-top-songs-transitions/video.mp4. Review guides/references/1915774054/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ This interaction demonstrates the Spotify Wrapped experience, characterized by a
 
 </details>
 
-## Entry 1738
+<a id="entry-1738"></a>
+## Entry 1309186892
 
 **Spotify 2025 Wrapped Listened to Numbers Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.8 s
 
-[Design guide](../guides/shots/1738/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1309186892/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Listened to Numbers Animation” for my current project. Read Shots ID 1738 in library/index/shots.json and inspect library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/video.mp4. Review guides/shots/1738/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Listened to Numbers Animation” for my current project. Look up OpenUI reference 1309186892 in library/index/shots.json and inspect library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/video.mp4. Review guides/references/1309186892/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ This interaction showcases a series of &#x27;Wrapped&#x27; story cards. The firs
 
 </details>
 
-## Entry 1737
+<a id="entry-1737"></a>
+## Entry 1856229615
 
 **Spotify 2025 Wrapped Highlights Transition Text Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 38.0 s
 
-[Design guide](../guides/shots/1737/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1856229615/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Highlights Transition Text Animation” for my current project. Read Shots ID 1737 in library/index/shots.json and inspect library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/video.mp4. Review guides/shots/1737/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Highlights Transition Text Animation” for my current project. Look up OpenUI reference 1856229615 in library/index/shots.json and inspect library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/video.mp4. Review guides/references/1856229615/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ This interaction showcases the Spotify Wrapped experience, characterized by bold
 
 </details>
 
-## Entry 1736
+<a id="entry-1736"></a>
+## Entry 1786520585
 
 **Spotify 2025 Wrapped Top Album Podcast Transition**　 ·　 [Play video](../library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/video.mp4)　 ·　 2160 × 2160　 ·　 15.3 s
 
-[Design guide](../guides/shots/1736/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1786520585/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Top Album Podcast Transition” for my current project. Read Shots ID 1736 in library/index/shots.json and inspect library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/video.mp4. Review guides/shots/1736/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Top Album Podcast Transition” for my current project. Look up OpenUI reference 1786520585 in library/index/shots.json and inspect library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/video.mp4. Review guides/references/1786520585/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ This interaction demonstrates a rhythmic sequence within a year-in-review featur
 
 </details>
 
-## Entry 1734
+<a id="entry-1734"></a>
+## Entry 1221795117
 
 **Spotify 2025 Wrapped Artist Race Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/video.mp4)　 ·　 2160 × 2160　 ·　 18.3 s
 
-[Design guide](../guides/shots/1734/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1221795117/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Artist Race Animation” for my current project. Read Shots ID 1734 in library/index/shots.json and inspect library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/video.mp4. Review guides/shots/1734/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Artist Race Animation” for my current project. Look up OpenUI reference 1221795117 in library/index/shots.json and inspect library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/video.mp4. Review guides/references/1221795117/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ This interaction visualizes a user&#x27;s top artists over time through a compet
 
 </details>
 
-## Entry 1732
+<a id="entry-1732"></a>
+## Entry 1281934237
 
 **Apple Music Replay 2025 Album Art Transitions**　 ·　 [Play video](../library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/video.mp4)　 ·　 2160 × 2160　 ·　 6.9 s
 
-[Design guide](../guides/shots/1732/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1281934237/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Album Art Transitions” for my current project. Read Shots ID 1732 in library/index/shots.json and inspect library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/video.mp4. Review guides/shots/1732/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Album Art Transitions” for my current project. Look up OpenUI reference 1281934237 in library/index/shots.json and inspect library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/video.mp4. Review guides/references/1281934237/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This interaction demonstrates the transition logic in Apple Music Replay. As the
 
 </details>
 
-## Entry 1727
+<a id="entry-1727"></a>
+## Entry 1650698619
 
 **Apple Music Replay 2025 Loading Text Pulse Animation**　 ·　 [Play video](../library/by-app/Music/shots/1727-apple-music-replay-2025-loading-text-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1727/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1650698619/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Loading Text Pulse Animation” for my current project. Read Shots ID 1727 in library/index/shots.json and inspect library/by-app/Music/shots/1727-apple-music-replay-2025-loading-text-pulse-animation/video.mp4. Review guides/shots/1727/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Loading Text Pulse Animation” for my current project. Look up OpenUI reference 1650698619 in library/index/shots.json and inspect library/by-app/Music/shots/1727-apple-music-replay-2025-loading-text-pulse-animation/video.mp4. Review guides/references/1650698619/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This loading sequence for Apple Music Replay uses a gentle breathing animation o
 
 </details>
 
-## Entry 1724
+<a id="entry-1724"></a>
+## Entry 1341145888
 
 **Apple Music Replay 2025 Top Artist Table Animation**　 ·　 [Play video](../library/by-app/Music/shots/1724-apple-music-replay-2025-top-artist-table-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.9 s
 
-[Design guide](../guides/shots/1724/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1341145888/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Top Artist Table Animation” for my current project. Read Shots ID 1724 in library/index/shots.json and inspect library/by-app/Music/shots/1724-apple-music-replay-2025-top-artist-table-animation/video.mp4. Review guides/shots/1724/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Top Artist Table Animation” for my current project. Look up OpenUI reference 1341145888 in library/index/shots.json and inspect library/by-app/Music/shots/1724-apple-music-replay-2025-top-artist-table-animation/video.mp4. Review guides/references/1341145888/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ This interaction occurs within the Apple Music Replay story interface. As the se
 
 </details>
 
-## Entry 1723
+<a id="entry-1723"></a>
+## Entry 1756856940
 
 **Apple Music Replay 2025 Genre Stack Animation**　 ·　 [Play video](../library/by-app/Music/shots/1723-apple-music-replay-2025-genre-stack-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.3 s
 
-[Design guide](../guides/shots/1723/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1756856940/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Genre Stack Animation” for my current project. Read Shots ID 1723 in library/index/shots.json and inspect library/by-app/Music/shots/1723-apple-music-replay-2025-genre-stack-animation/video.mp4. Review guides/shots/1723/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Genre Stack Animation” for my current project. Look up OpenUI reference 1756856940 in library/index/shots.json and inspect library/by-app/Music/shots/1723-apple-music-replay-2025-genre-stack-animation/video.mp4. Review guides/references/1756856940/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ During Apple Music&#x27;s Replay year-in-review story format, graphics and album
 
 </details>
 
-## Entry 1715
+<a id="entry-1715"></a>
+## Entry 1614613445
 
 **Insight Timer Notification Permission Arrow Pulse Animation**　 ·　 [Play video](../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/1715/DESIGN.md) · [App design](../guides/apps/insight-timer-13093953/DESIGN.md)
+[Design guide](../guides/references/1614613445/DESIGN.md) · [App design](../guides/apps/insight-timer-13093953/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Insight Timer Notification Permission Arrow Pulse Animation” for my current project. Read Shots ID 1715 in library/index/shots.json and inspect library/by-app/Insight Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4. Review guides/shots/1715/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Insight Timer Notification Permission Arrow Pulse Animation” for my current project. Look up OpenUI reference 1614613445 in library/index/shots.json and inspect library/by-app/Insight Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4. Review guides/references/1614613445/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ On the notification permission onboarding step, a mock permission dialog is pres
 
 </details>
 
-## Entry 1696
+<a id="entry-1696"></a>
+## Entry 1162983390
 
 **Exoplan Splash to Plus Fab Morph Animation**　 ·　 [Play video](../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.7 s
 
-[Design guide](../guides/shots/1696/DESIGN.md) · [App design](../guides/apps/exoplan-2c466e3c/DESIGN.md)
+[Design guide](../guides/references/1162983390/DESIGN.md) · [App design](../guides/apps/exoplan-2c466e3c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Exoplan Splash to Plus Fab Morph Animation” for my current project. Read Shots ID 1696 in library/index/shots.json and inspect library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4. Review guides/shots/1696/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Exoplan Splash to Plus Fab Morph Animation” for my current project. Look up OpenUI reference 1162983390 in library/index/shots.json and inspect library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4. Review guides/references/1162983390/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ The interaction begins with a dark splash screen featuring a soft, multi-colored
 
 </details>
 
-## Entry 1692
+<a id="entry-1692"></a>
+## Entry 1192965054
 
 **Toss 3D Face ID Morph Animation**　 ·　 [Play video](../library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/1692/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/references/1192965054/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Toss 3D Face ID Morph Animation” for my current project. Read Shots ID 1692 in library/index/shots.json and inspect library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/video.mp4. Review guides/shots/1692/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Toss 3D Face ID Morph Animation” for my current project. Look up OpenUI reference 1192965054 in library/index/shots.json and inspect library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/video.mp4. Review guides/references/1192965054/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ During the app splash or onboarding sequence, a glowing 3D logo rotates at the c
 
 </details>
 
-## Entry 1688
+<a id="entry-1688"></a>
+## Entry 1549992735
 
 **Suno Intro Background Video Animation**　 ·　 [Play video](../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.1 s
 
-[Design guide](../guides/shots/1688/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md)
+[Design guide](../guides/references/1549992735/DESIGN.md) · [App design](../guides/apps/suno-7b41c451/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Suno Intro Background Video Animation” for my current project. Read Shots ID 1688 in library/index/shots.json and inspect library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4. Review guides/shots/1688/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Suno Intro Background Video Animation” for my current project. Look up OpenUI reference 1549992735 in library/index/shots.json and inspect library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4. Review guides/references/1549992735/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ The Suno app onboarding screen features an automatic endless vertical scroll of 
 
 </details>
 
-## Entry 1686
+<a id="entry-1686"></a>
+## Entry 1191553532
 
 **Joi Pricing Plan Accordion Scale Interaction**　 ·　 [Play video](../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.0 s
 
-[Design guide](../guides/shots/1686/DESIGN.md) · [App design](../guides/apps/joi-41f37e7a/DESIGN.md)
+[Design guide](../guides/references/1191553532/DESIGN.md) · [App design](../guides/apps/joi-41f37e7a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Joi Pricing Plan Accordion Scale Interaction” for my current project. Read Shots ID 1686 in library/index/shots.json and inspect library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/video.mp4. Review guides/shots/1686/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Joi Pricing Plan Accordion Scale Interaction” for my current project. Look up OpenUI reference 1191553532 in library/index/shots.json and inspect library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/video.mp4. Review guides/references/1191553532/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ On the pricing screen of the Joi app, tapping a subscription tier (Monthly, Annu
 
 </details>
 
-## Entry 0171
+<a id="entry-0171"></a>
+## Entry 1684678452
 
 **Waterllama Add Water Slider**　 ·　 [Play video](../library/by-app/Waterllama/shots/0171-waterllama-add-water-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/0171/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/references/1684678452/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Add Water Slider” for my current project. Read Shots ID 0171 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0171-waterllama-add-water-slider/video.mp4. Review guides/shots/0171/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Add Water Slider” for my current project. Look up OpenUI reference 1684678452 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0171-waterllama-add-water-slider/video.mp4. Review guides/references/1684678452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ The interaction begins with a tap on the glass icon, which expands into a full-s
 
 </details>
 
-## Entry 1632
+<a id="entry-1632"></a>
+## Entry 1598977408
 
 **Alma Hold to Accept Goals Interaction**　 ·　 [Play video](../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.2 s
 
-[Design guide](../guides/shots/1632/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/references/1598977408/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Hold to Accept Goals Interaction” for my current project. Read Shots ID 1632 in library/index/shots.json and inspect library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/video.mp4. Review guides/shots/1632/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Hold to Accept Goals Interaction” for my current project. Look up OpenUI reference 1598977408 in library/index/shots.json and inspect library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/video.mp4. Review guides/references/1598977408/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ The interaction begins with a smooth scroll through a personalized health goals 
 
 </details>
 
-## Entry 1629
+<a id="entry-1629"></a>
+## Entry 1351854052
 
 **Alma Intro Value Prop Carousel Swipe Animation**　 ·　 [Play video](../library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1629/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/references/1351854052/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Intro Value Prop Carousel Swipe Animation” for my current project. Read Shots ID 1629 in library/index/shots.json and inspect library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/video.mp4. Review guides/shots/1629/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Intro Value Prop Carousel Swipe Animation” for my current project. Look up OpenUI reference 1351854052 in library/index/shots.json and inspect library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/video.mp4. Review guides/references/1351854052/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ This onboarding flow showcases a value proposition carousel. Swiping horizontall
 
 </details>
 
-## Entry 1623
+<a id="entry-1623"></a>
+## Entry 1827049989
 
 **Cosmos Cluster Drag and Drop Interaction**　 ·　 [Play video](../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.5 s
 
-[Design guide](../guides/shots/1623/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/references/1827049989/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos Cluster Drag and Drop Interaction” for my current project. Read Shots ID 1623 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4. Review guides/shots/1623/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos Cluster Drag and Drop Interaction” for my current project. Look up OpenUI reference 1827049989 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4. Review guides/references/1827049989/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ In the Cosmos app, long-pressing and dragging a cluster card activates a dynamic
 
 </details>
 
-## Entry 1591
+<a id="entry-1591"></a>
+## Entry 1521281083
 
 **Dot Pinch to Shrink Interaction**　 ·　 [Play video](../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1591/DESIGN.md) · [App design](../guides/apps/dot-46856bf7/DESIGN.md)
+[Design guide](../guides/references/1521281083/DESIGN.md) · [App design](../guides/apps/dot-46856bf7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dot Pinch to Shrink Interaction” for my current project. Read Shots ID 1591 in library/index/shots.json and inspect library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4. Review guides/shots/1591/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dot Pinch to Shrink Interaction” for my current project. Look up OpenUI reference 1521281083 in library/index/shots.json and inspect library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4. Review guides/references/1521281083/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

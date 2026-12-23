@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1562)
+[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1618983255)
 
-# Shots 1562 · Whistle Text Fade Pulse Animation
+# Shots 1618983255 · Whistle Text Fade Pulse Animation
 
 [<img src="../../../library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/video.mp4)
 

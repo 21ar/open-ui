@@ -1,4 +1,4 @@
-# Shots 0876 · Duolingo Button Tactile Interaction · Poster
+# Shots 1737040752 · Duolingo Button Tactile Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0876 · Duolingo Button Tactile Interaction](../../shots/0876/DESIGN.md)
+- Poster · [Shots 1737040752 · Duolingo Button Tactile Interaction](../../references/1737040752/DESIGN.md)
 
 When the user taps the Keep Learning button, it physically compresses downwards, flattening its 3D depth to simulate a real-world tactile button press. Upon release, the button springs back to its original state as the entire bottom sheet smoothly slides down off-screen, accompanied by a fading background scrim.
 

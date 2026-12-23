@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Talq](../../apps/talq-01d3c7b9/DESIGN.md)
-- Supporting image · [Motion 018 · Talq by Area Studio](../../motion/018/DESIGN.md)
+- Supporting image · [Motion 4184192848 · Talq by Area Studio](../../references/4184192848/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

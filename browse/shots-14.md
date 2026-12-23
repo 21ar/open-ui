@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4"><img src="../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marriott-bonvoy-dbbf8c3a.md"><strong>Marriott Bonvoy</strong></a><br><a href="../browse/shots-14.md#entry-0737">Marriott Bonvoy Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/World%20App/shots/0722-world-app-orb-scan-onboarding/video.mp4"><img src="../library/by-app/World%20App/shots/0722-world-app-orb-scan-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-app-3a922e48.md"><strong>World App</strong></a><br><a href="../browse/shots-14.md#entry-0722">World App Orb Scan Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0716-cred-verification-animation/video.mp4"><img src="../library/by-app/CRED/shots/0716-cred-verification-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-14.md#entry-0716">CRED Verification Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lemo%20FM/shots/0598-lemo-fm-swipe-tooltip-interaction/video.mp4"><img src="../library/by-app/Lemo%20FM/shots/0598-lemo-fm-swipe-tooltip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lemo-fm-e17be756.md"><strong>Lemo FM</strong></a><br><a href="../browse/shots-14.md#entry-0598">Lemo FM Swipe Tooltip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-14.md#entry-2158">Duolingo Year in Review League Trophy Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2134-runmo-distance-wheel-fill-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2134-runmo-distance-wheel-fill-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-14.md#entry-2134">Runmo Distance Wheel Fill Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/video.mp4"><img src="../library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-14.md#entry-0587">Opal Gem Unlocked Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/video.mp4"><img src="../library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-14.md#entry-0585">Opal Gem Wiggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0562-lake-loading-animation/video.mp4"><img src="../library/by-app/Lake/shots/0562-lake-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-14.md#entry-0562">Lake Loading Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/video.mp4"><img src="../library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-14.md#entry-0372">Push Tab Switch Swipe Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/video.mp4"><img src="../library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-14.md#entry-0367">Apple Music Animated Favourite Icon</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/video.mp4"><img src="../library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-14.md#entry-0322">Amie Drag to Calendar Morph</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0246-tilt-notification-gallery/video.mp4"><img src="../library/by-app/Tilt/shots/0246-tilt-notification-gallery/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-14.md#entry-0246">Tilt Notification Gallery</a></td><td width="33%" valign="top"><a href="../library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/video.mp4"><img src="../library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superlist-f244c4df.md"><strong>Superlist</strong></a><br><a href="../browse/shots-14.md#entry-0053">Superlist Task to List Switch</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-14.md#entry-2116">Revolut Create Delete Pocket Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/video.mp4"><img src="../library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-14.md#entry-2078">X Money Virtual Card Morph Slide Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-14.md#entry-2048">Duolingo XP Gained Fab Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4"><img src="../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oura-08991236.md"><strong>Oura</strong></a><br><a href="../browse/shots-14.md#entry-2018">Oura Ring Connect Charger Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4"><img src="../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-14.md#entry-2017">Grok App Connected Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/video.mp4"><img src="../library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-burnbar-38163aac.md"><strong>BurnBar</strong></a><br><a href="../browse/shots-14.md#entry-1988">BurnBar Glass Fill Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/video.mp4"><img src="../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swypn-955f8637.md"><strong>Swypn</strong></a><br><a href="../browse/shots-14.md#entry-1959">Swypn Left Right Card Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-14.md#entry-1922">Swiggy Chat Response Loading Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4"><img src="../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zara-3e08adeb.md"><strong>Zara</strong></a><br><a href="../browse/shots-14.md#entry-1899">Zara Logo Splash to Permissions Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4"><img src="../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lovi-b3f343f5.md"><strong>Lovi</strong></a><br><a href="../browse/shots-14.md#entry-1882">Lovi Splash Logo Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4"><img src="../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marriott-bonvoy-dbbf8c3a.md"><strong>Marriott Bonvoy</strong></a><br><a href="../browse/shots-14.md#entry-1436237587">Marriott Bonvoy Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/World%20App/shots/0722-world-app-orb-scan-onboarding/video.mp4"><img src="../library/by-app/World%20App/shots/0722-world-app-orb-scan-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-app-3a922e48.md"><strong>World App</strong></a><br><a href="../browse/shots-14.md#entry-1365753146">World App Orb Scan Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0716-cred-verification-animation/video.mp4"><img src="../library/by-app/CRED/shots/0716-cred-verification-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-14.md#entry-1837914557">CRED Verification Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lemo%20FM/shots/0598-lemo-fm-swipe-tooltip-interaction/video.mp4"><img src="../library/by-app/Lemo%20FM/shots/0598-lemo-fm-swipe-tooltip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lemo-fm-e17be756.md"><strong>Lemo FM</strong></a><br><a href="../browse/shots-14.md#entry-1889186855">Lemo FM Swipe Tooltip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-14.md#entry-1781632465">Duolingo Year in Review League Trophy Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2134-runmo-distance-wheel-fill-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2134-runmo-distance-wheel-fill-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-14.md#entry-1536990172">Runmo Distance Wheel Fill Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/video.mp4"><img src="../library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-14.md#entry-1906972578">Opal Gem Unlocked Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/video.mp4"><img src="../library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-14.md#entry-1080398388">Opal Gem Wiggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0562-lake-loading-animation/video.mp4"><img src="../library/by-app/Lake/shots/0562-lake-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-14.md#entry-1082625596">Lake Loading Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/video.mp4"><img src="../library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-14.md#entry-1086037407">Push Tab Switch Swipe Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/video.mp4"><img src="../library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-14.md#entry-1352194170">Apple Music Animated Favourite Icon</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/video.mp4"><img src="../library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-14.md#entry-1847992053">Amie Drag to Calendar Morph</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0246-tilt-notification-gallery/video.mp4"><img src="../library/by-app/Tilt/shots/0246-tilt-notification-gallery/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-14.md#entry-1072570001">Tilt Notification Gallery</a></td><td width="33%" valign="top"><a href="../library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/video.mp4"><img src="../library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superlist-f244c4df.md"><strong>Superlist</strong></a><br><a href="../browse/shots-14.md#entry-1374177408">Superlist Task to List Switch</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-14.md#entry-1569377563">Revolut Create Delete Pocket Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/video.mp4"><img src="../library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-14.md#entry-1851460984">X Money Virtual Card Morph Slide Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-14.md#entry-1576687178">Duolingo XP Gained Fab Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4"><img src="../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oura-08991236.md"><strong>Oura</strong></a><br><a href="../browse/shots-14.md#entry-1611715674">Oura Ring Connect Charger Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4"><img src="../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-14.md#entry-1390420469">Grok App Connected Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/video.mp4"><img src="../library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-burnbar-38163aac.md"><strong>BurnBar</strong></a><br><a href="../browse/shots-14.md#entry-1937919535">BurnBar Glass Fill Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/video.mp4"><img src="../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swypn-955f8637.md"><strong>Swypn</strong></a><br><a href="../browse/shots-14.md#entry-1783809856">Swypn Left Right Card Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-14.md#entry-1095396287">Swiggy Chat Response Loading Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4"><img src="../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zara-3e08adeb.md"><strong>Zara</strong></a><br><a href="../browse/shots-14.md#entry-1470933757">Zara Logo Splash to Permissions Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4"><img src="../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lovi-b3f343f5.md"><strong>Lovi</strong></a><br><a href="../browse/shots-14.md#entry-1925903246">Lovi Splash Logo Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [11](shots-11.md)　 [12](shots-12.md)　 [13](shots-13.md)　 **14**　 [15](shots-15.md)　 [16](shots-16.md)　 [17](shots-17.md)　 [91](shots-91.md)
 
-## Entry 0737
+<a id="entry-0737"></a>
+## Entry 1436237587
 
 **Marriott Bonvoy Splash**　 ·　 [Play video](../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0737/DESIGN.md) · [App design](../guides/apps/marriott-bonvoy-dbbf8c3a/DESIGN.md)
+[Design guide](../guides/references/1436237587/DESIGN.md) · [App design](../guides/apps/marriott-bonvoy-dbbf8c3a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marriott Bonvoy Splash” for my current project. Read Shots ID 0737 in library/index/shots.json and inspect library/by-app/Marriott Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4. Review guides/shots/0737/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marriott Bonvoy Splash” for my current project. Look up OpenUI reference 1436237587 in library/index/shots.json and inspect library/by-app/Marriott Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4. Review guides/references/1436237587/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The Marriott Bonvoy app opens with a clean white splash screen displaying the br
 
 </details>
 
-## Entry 0722
+<a id="entry-0722"></a>
+## Entry 1365753146
 
 **World App Orb Scan Onboarding**　 ·　 [Play video](../library/by-app/World%20App/shots/0722-world-app-orb-scan-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 13.2 s
 
-[Design guide](../guides/shots/0722/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
+[Design guide](../guides/references/1365753146/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “World App Orb Scan Onboarding” for my current project. Read Shots ID 0722 in library/index/shots.json and inspect library/by-app/World App/shots/0722-world-app-orb-scan-onboarding/video.mp4. Review guides/shots/0722/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “World App Orb Scan Onboarding” for my current project. Look up OpenUI reference 1365753146 in library/index/shots.json and inspect library/by-app/World App/shots/0722-world-app-orb-scan-onboarding/video.mp4. Review guides/references/1365753146/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This onboarding flow guides the user through pairing their device with the World
 
 </details>
 
-## Entry 0716
+<a id="entry-0716"></a>
+## Entry 1837914557
 
 **CRED Verification Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0716-cred-verification-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0716/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1837914557/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Verification Animation” for my current project. Read Shots ID 0716 in library/index/shots.json and inspect library/by-app/CRED/shots/0716-cred-verification-animation/video.mp4. Review guides/shots/0716/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Verification Animation” for my current project. Look up OpenUI reference 1837914557 in library/index/shots.json and inspect library/by-app/CRED/shots/0716-cred-verification-animation/video.mp4. Review guides/references/1837914557/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This verification sequence guides the user through KYC processing using a series
 
 </details>
 
-## Entry 0598
+<a id="entry-0598"></a>
+## Entry 1889186855
 
 **Lemo FM Swipe Tooltip Interaction**　 ·　 [Play video](../library/by-app/Lemo%20FM/shots/0598-lemo-fm-swipe-tooltip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0598/DESIGN.md) · [App design](../guides/apps/lemo-fm-e17be756/DESIGN.md)
+[Design guide](../guides/references/1889186855/DESIGN.md) · [App design](../guides/apps/lemo-fm-e17be756/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lemo FM Swipe Tooltip Interaction” for my current project. Read Shots ID 0598 in library/index/shots.json and inspect library/by-app/Lemo FM/shots/0598-lemo-fm-swipe-tooltip-interaction/video.mp4. Review guides/shots/0598/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lemo FM Swipe Tooltip Interaction” for my current project. Look up OpenUI reference 1889186855 in library/index/shots.json and inspect library/by-app/Lemo FM/shots/0598-lemo-fm-swipe-tooltip-interaction/video.mp4. Review guides/references/1889186855/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ The interaction begins with an onboarding tooltip featuring a green dot that sli
 
 </details>
 
-## Entry 2158
+<a id="entry-2158"></a>
+## Entry 1781632465
 
 **Duolingo Year in Review League Trophy Carousel Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/video.mp4)　 ·　 720 × 720　 ·　 5.4 s
 
-[Design guide](../guides/shots/2158/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1781632465/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Year in Review League Trophy Carousel Animation” for my current project. Read Shots ID 2158 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/video.mp4. Review guides/shots/2158/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Year in Review League Trophy Carousel Animation” for my current project. Look up OpenUI reference 1781632465 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/video.mp4. Review guides/references/1781632465/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ This interaction showcases a horizontal carousel of 3D league trophies. As the u
 
 </details>
 
-## Entry 2134
+<a id="entry-2134"></a>
+## Entry 1536990172
 
 **Runmo Distance Wheel Fill Interaction**　 ·　 [Play video](../library/by-app/Runmo/shots/2134-runmo-distance-wheel-fill-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.8 s
 
-[Design guide](../guides/shots/2134/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
+[Design guide](../guides/references/1536990172/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Distance Wheel Fill Interaction” for my current project. Read Shots ID 2134 in library/index/shots.json and inspect library/by-app/Runmo/shots/2134-runmo-distance-wheel-fill-interaction/video.mp4. Review guides/shots/2134/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Distance Wheel Fill Interaction” for my current project. Look up OpenUI reference 1536990172 in library/index/shots.json and inspect library/by-app/Runmo/shots/2134-runmo-distance-wheel-fill-interaction/video.mp4. Review guides/references/1536990172/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Selecting different yearly tabs triggers a fluid transition where the central ci
 
 </details>
 
-## Entry 0587
+<a id="entry-0587"></a>
+## Entry 1906972578
 
 **Opal Gem Unlocked Animation**　 ·　 [Play video](../library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0587/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1906972578/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Gem Unlocked Animation” for my current project. Read Shots ID 0587 in library/index/shots.json and inspect library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/video.mp4. Review guides/shots/0587/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Gem Unlocked Animation” for my current project. Look up OpenUI reference 1906972578 in library/index/shots.json and inspect library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/video.mp4. Review guides/references/1906972578/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction begins with a floating, unrefined 3D rock labeled &#x27;Gem Unlo
 
 </details>
 
-## Entry 0585
+<a id="entry-0585"></a>
+## Entry 1080398388
 
 **Opal Gem Wiggle Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0585/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1080398388/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Gem Wiggle Interaction” for my current project. Read Shots ID 0585 in library/index/shots.json and inspect library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/video.mp4. Review guides/shots/0585/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Gem Wiggle Interaction” for my current project. Look up OpenUI reference 1080398388 in library/index/shots.json and inspect library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/video.mp4. Review guides/references/1080398388/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ When the user taps the &#x27;Locked&#x27; button at the bottom of the screen, bo
 
 </details>
 
-## Entry 0562
+<a id="entry-0562"></a>
+## Entry 1082625596
 
 **Lake Loading Animation**　 ·　 [Play video](../library/by-app/Lake/shots/0562-lake-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0562/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1082625596/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Loading Animation” for my current project. Read Shots ID 0562 in library/index/shots.json and inspect library/by-app/Lake/shots/0562-lake-loading-animation/video.mp4. Review guides/shots/0562/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Loading Animation” for my current project. Look up OpenUI reference 1082625596 in library/index/shots.json and inspect library/by-app/Lake/shots/0562-lake-loading-animation/video.mp4. Review guides/references/1082625596/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ This loading animation features a minimalist onboarding screen with elegant seri
 
 </details>
 
-## Entry 0372
+<a id="entry-0372"></a>
+## Entry 1086037407
 
 **Push Tab Switch Swipe Up Interaction**　 ·　 [Play video](../library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0372/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
+[Design guide](../guides/references/1086037407/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Tab Switch Swipe Up Interaction” for my current project. Read Shots ID 0372 in library/index/shots.json and inspect library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/video.mp4. Review guides/shots/0372/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Tab Switch Swipe Up Interaction” for my current project. Look up OpenUI reference 1086037407 in library/index/shots.json and inspect library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/video.mp4. Review guides/references/1086037407/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This interaction demonstrates a seamless vertical navigation pattern between the
 
 </details>
 
-## Entry 0367
+<a id="entry-0367"></a>
+## Entry 1352194170
 
 **Apple Music Animated Favourite Icon**　 ·　 [Play video](../library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0367/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1352194170/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Animated Favourite Icon” for my current project. Read Shots ID 0367 in library/index/shots.json and inspect library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/video.mp4. Review guides/shots/0367/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Animated Favourite Icon” for my current project. Look up OpenUI reference 1352194170 in library/index/shots.json and inspect library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/video.mp4. Review guides/references/1352194170/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ When the user taps the star icon to favorite a song, the icon scales down slight
 
 </details>
 
-## Entry 0322
+<a id="entry-0322"></a>
+## Entry 1847992053
 
 **Amie Drag to Calendar Morph**　 ·　 [Play video](../library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0322/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1847992053/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Drag to Calendar Morph” for my current project. Read Shots ID 0322 in library/index/shots.json and inspect library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/video.mp4. Review guides/shots/0322/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Drag to Calendar Morph” for my current project. Look up OpenUI reference 1847992053 in library/index/shots.json and inspect library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/video.mp4. Review guides/references/1847992053/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ In the Amie app, dragging the task bottom sheet down past a certain threshold sm
 
 </details>
 
-## Entry 0246
+<a id="entry-0246"></a>
+## Entry 1072570001
 
 **Tilt Notification Gallery**　 ·　 [Play video](../library/by-app/Tilt/shots/0246-tilt-notification-gallery/video.mp4)　 ·　 2000 × 2000　 ·　 12.5 s
 
-[Design guide](../guides/shots/0246/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
+[Design guide](../guides/references/1072570001/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Notification Gallery” for my current project. Read Shots ID 0246 in library/index/shots.json and inspect library/by-app/Tilt/shots/0246-tilt-notification-gallery/video.mp4. Review guides/shots/0246/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Notification Gallery” for my current project. Look up OpenUI reference 1072570001 in library/index/shots.json and inspect library/by-app/Tilt/shots/0246-tilt-notification-gallery/video.mp4. Review guides/references/1072570001/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This interaction showcases a custom notification lock screen that transitions in
 
 </details>
 
-## Entry 0053
+<a id="entry-0053"></a>
+## Entry 1374177408
 
 **Superlist Task to List Switch**　 ·　 [Play video](../library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0053/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/references/1374177408/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superlist Task to List Switch” for my current project. Read Shots ID 0053 in library/index/shots.json and inspect library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/video.mp4. Review guides/shots/0053/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superlist Task to List Switch” for my current project. Look up OpenUI reference 1374177408 in library/index/shots.json and inspect library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/video.mp4. Review guides/references/1374177408/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This interaction demonstrates a seamless transition between creating a task and 
 
 </details>
 
-## Entry 2116
+<a id="entry-2116"></a>
+## Entry 1569377563
 
 **Revolut Create Delete Pocket Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.2 s
 
-[Design guide](../guides/shots/2116/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1569377563/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Create Delete Pocket Interaction” for my current project. Read Shots ID 2116 in library/index/shots.json and inspect library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/video.mp4. Review guides/shots/2116/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Create Delete Pocket Interaction” for my current project. Look up OpenUI reference 1569377563 in library/index/shots.json and inspect library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/video.mp4. Review guides/references/1569377563/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ Upon confirming the pocket creation, the pocket details view scales up smoothly 
 
 </details>
 
-## Entry 2078
+<a id="entry-2078"></a>
+## Entry 1851460984
 
 **X Money Virtual Card Morph Slide Up Interaction**　 ·　 [Play video](../library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/2078/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/references/1851460984/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Money Virtual Card Morph Slide Up Interaction” for my current project. Read Shots ID 2078 in library/index/shots.json and inspect library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/video.mp4. Review guides/shots/2078/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Money Virtual Card Morph Slide Up Interaction” for my current project. Look up OpenUI reference 1851460984 in library/index/shots.json and inspect library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/video.mp4. Review guides/references/1851460984/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ Tapping the virtual card on the main balance dashboard triggers a shared element
 
 </details>
 
-## Entry 2048
+<a id="entry-2048"></a>
+## Entry 1576687178
 
 **Duolingo XP Gained Fab Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.3 s
 
-[Design guide](../guides/shots/2048/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1576687178/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo XP Gained Fab Pop Animation” for my current project. Read Shots ID 2048 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/video.mp4. Review guides/shots/2048/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo XP Gained Fab Pop Animation” for my current project. Look up OpenUI reference 1576687178 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/video.mp4. Review guides/references/1576687178/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ On the Duolingo leaderboard screen, a floating purple reward icon displaying a t
 
 </details>
 
-## Entry 2018
+<a id="entry-2018"></a>
+## Entry 1611715674
 
 **Oura Ring Connect Charger Animation**　 ·　 [Play video](../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4)　 ·　 2160 × 2160　 ·　 16.0 s
 
-[Design guide](../guides/shots/2018/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
+[Design guide](../guides/references/1611715674/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Oura Ring Connect Charger Animation” for my current project. Read Shots ID 2018 in library/index/shots.json and inspect library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4. Review guides/shots/2018/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Oura Ring Connect Charger Animation” for my current project. Look up OpenUI reference 1611715674 in library/index/shots.json and inspect library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4. Review guides/references/1611715674/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ During hardware pairing, a 3D animated tutorial demonstrates placing the Oura Ri
 
 </details>
 
-## Entry 2017
+<a id="entry-2017"></a>
+## Entry 1390420469
 
 **Grok App Connected Pulse Animation**　 ·　 [Play video](../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.4 s
 
-[Design guide](../guides/shots/2017/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1390420469/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok App Connected Pulse Animation” for my current project. Read Shots ID 2017 in library/index/shots.json and inspect library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4. Review guides/shots/2017/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok App Connected Pulse Animation” for my current project. Look up OpenUI reference 1390420469 in library/index/shots.json and inspect library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4. Review guides/references/1390420469/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Upon successfully linking a Gmail account within Grok, an ambient circular glow 
 
 </details>
 
-## Entry 1988
+<a id="entry-1988"></a>
+## Entry 1937919535
 
 **BurnBar Glass Fill Up Animation**　 ·　 [Play video](../library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.3 s
 
-[Design guide](../guides/shots/1988/DESIGN.md) · [App design](../guides/apps/burnbar-38163aac/DESIGN.md)
+[Design guide](../guides/references/1937919535/DESIGN.md) · [App design](../guides/apps/burnbar-38163aac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BurnBar Glass Fill Up Animation” for my current project. Read Shots ID 1988 in library/index/shots.json and inspect library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/video.mp4. Review guides/shots/1988/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BurnBar Glass Fill Up Animation” for my current project. Look up OpenUI reference 1937919535 in library/index/shots.json and inspect library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/video.mp4. Review guides/references/1937919535/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ In this drink selection interface, tapping an icon in the bottom picker triggers
 
 </details>
 
-## Entry 1959
+<a id="entry-1959"></a>
+## Entry 1783809856
 
 **Swypn Left Right Card Swipe Interaction**　 ·　 [Play video](../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 14.5 s
 
-[Design guide](../guides/shots/1959/DESIGN.md) · [App design](../guides/apps/swypn-955f8637/DESIGN.md)
+[Design guide](../guides/references/1783809856/DESIGN.md) · [App design](../guides/apps/swypn-955f8637/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swypn Left Right Card Swipe Interaction” for my current project. Read Shots ID 1959 in library/index/shots.json and inspect library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/video.mp4. Review guides/shots/1959/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swypn Left Right Card Swipe Interaction” for my current project. Look up OpenUI reference 1783809856 in library/index/shots.json and inspect library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/video.mp4. Review guides/references/1783809856/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ Users categorize images as &#x27;Real&#x27; or &#x27;AI&#x27; by either swiping 
 
 </details>
 
-## Entry 1922
+<a id="entry-1922"></a>
+## Entry 1095396287
 
 **Swiggy Chat Response Loading Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.1 s
 
-[Design guide](../guides/shots/1922/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1095396287/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Chat Response Loading Animation” for my current project. Read Shots ID 1922 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/video.mp4. Review guides/shots/1922/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Chat Response Loading Animation” for my current project. Look up OpenUI reference 1095396287 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/video.mp4. Review guides/references/1095396287/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ Upon submitting a query, the keyboard slides down and the user&#x27;s message tr
 
 </details>
 
-## Entry 1899
+<a id="entry-1899"></a>
+## Entry 1470933757
 
 **Zara Logo Splash to Permissions Story Interaction**　 ·　 [Play video](../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 18.2 s
 
-[Design guide](../guides/shots/1899/DESIGN.md) · [App design](../guides/apps/zara-3e08adeb/DESIGN.md)
+[Design guide](../guides/references/1470933757/DESIGN.md) · [App design](../guides/apps/zara-3e08adeb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zara Logo Splash to Permissions Story Interaction” for my current project. Read Shots ID 1899 in library/index/shots.json and inspect library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4. Review guides/shots/1899/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zara Logo Splash to Permissions Story Interaction” for my current project. Look up OpenUI reference 1470933757 in library/index/shots.json and inspect library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4. Review guides/references/1470933757/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ Tapping &#x27;Enter&#x27; on a black splash screen triggers a dramatic scale-up 
 
 </details>
 
-## Entry 1882
+<a id="entry-1882"></a>
+## Entry 1925903246
 
 **Lovi Splash Logo Animation**　 ·　 [Play video](../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1882/DESIGN.md) · [App design](../guides/apps/lovi-b3f343f5/DESIGN.md)
+[Design guide](../guides/references/1925903246/DESIGN.md) · [App design](../guides/apps/lovi-b3f343f5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lovi Splash Logo Animation” for my current project. Read Shots ID 1882 in library/index/shots.json and inspect library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4. Review guides/shots/1882/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lovi Splash Logo Animation” for my current project. Look up OpenUI reference 1925903246 in library/index/shots.json and inspect library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4. Review guides/references/1925903246/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

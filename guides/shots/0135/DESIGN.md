@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Patreon](../../apps/patreon-67fef93d/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0135)
+[Open UI](../../../README.md) · [Patreon](../../apps/patreon-67fef93d/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1674567769)
 
-# Shots 0135 · Patreon Splash
+# Shots 1674567769 · Patreon Splash
 
 [<img src="../../../library/by-app/Patreon/shots/0135-patreon-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Patreon/shots/0135-patreon-splash/video.mp4)
 

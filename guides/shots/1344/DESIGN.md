@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1344)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1376992322)
 
-# Shots 1344 · Duolingo Buy Timer Boost Sheet Interaction
+# Shots 1376992322 · Duolingo Buy Timer Boost Sheet Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1344-duolingo-buy-timer-boost-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1344-duolingo-buy-timer-boost-sheet-interaction/video.mp4)
 

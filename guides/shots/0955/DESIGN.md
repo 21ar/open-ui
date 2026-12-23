@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0955)
+[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1275182783)
 
-# Shots 0955 · Remy AI Bedroom Items Sheet Swipe Interaction
+# Shots 1275182783 · Remy AI Bedroom Items Sheet Swipe Interaction
 
 [<img src="../../../library/by-app/Remy%20AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Remy%20AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/video.mp4)
 

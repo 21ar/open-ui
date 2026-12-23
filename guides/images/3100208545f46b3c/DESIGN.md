@@ -1,4 +1,4 @@
-# Shots 1261 · Airbnb Search Tab Interaction · Poster
+# Shots 1855533807 · Airbnb Search Tab Interaction · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1261 · Airbnb Search Tab Interaction](../../shots/1261/DESIGN.md)
+- Poster · [Shots 1855533807 · Airbnb Search Tab Interaction](../../references/1855533807/DESIGN.md)
 
 When tapping the search bar, it expands into a full-screen overlay with a blurred background. Switching between the &#x27;Homes&#x27;, &#x27;Experiences&#x27;, and &#x27;Services&#x27; tabs triggers a smooth sliding indicator and playful icon scaling. Crucially, the bottom form fields morph dynamically based on the active tab: switching to &#x27;Services&#x27; seamlessly transitions the &#x27;Who&#x27; (Add guests) card into a &#x27;What&#x27; (Add service) card with a subtle height adjustment and crossfade.
 

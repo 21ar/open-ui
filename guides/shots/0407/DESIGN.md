@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0407)
+[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1738005928)
 
-# Shots 0407 · Dropset Workout Scroll Picker
+# Shots 1738005928 · Dropset Workout Scroll Picker
 
 [<img src="../../../library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/video.mp4)
 

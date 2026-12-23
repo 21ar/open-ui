@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0541)
+[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1996454530)
 
-# Shots 0541 · Dropset Trends Graph Interaction
+# Shots 1996454530 · Dropset Trends Graph Interaction
 
 [<img src="../../../library/by-app/Dropset/shots/0541-dropset-trends-graph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dropset/shots/0541-dropset-trends-graph-interaction/video.mp4)
 

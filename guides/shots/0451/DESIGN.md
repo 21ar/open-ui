@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0451)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1983475997)
 
-# Shots 0451 · Apple Watch Apps Switch Scroll
+# Shots 1983475997 · Apple Watch Apps Switch Scroll
 
 [<img src="../../../library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/video.mp4)
 

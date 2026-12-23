@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Peloton](../../apps/peloton-c437dcb5/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1633)
+[Open UI](../../../README.md) · [Peloton](../../apps/peloton-c437dcb5/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1028436678)
 
-# Shots 1633 · Peloton Intro Carousel Animation
+# Shots 1028436678 · Peloton Intro Carousel Animation
 
 [<img src="../../../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4)
 

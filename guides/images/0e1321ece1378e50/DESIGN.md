@@ -1,4 +1,4 @@
-# Shots 0473 · Happier Splash to Get Started · Poster
+# Shots 1602914566 · Happier Splash to Get Started · Poster
 
 <img src="../../../library/by-app/Happier/shots/0473-happier-splash-to-get-started/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0473 · Happier Splash to Get Started](../../shots/0473/DESIGN.md)
+- Poster · [Shots 1602914566 · Happier Splash to Get Started](../../references/1602914566/DESIGN.md)
 
 The interaction begins with a vibrant yellow and pink gradient splash screen displaying the &#x27;HAPPIER&#x27; logo. A playful red dot from the logo begins to draw a continuous black looping line that sweeps across the screen while the background gradient smoothly morphs. As the line completes its path and settles on the left side of the screen, the main headline fades in, followed by a staggered slide-in of the &#x27;Get Started&#x27; button and sign-in option at the bottom.
 

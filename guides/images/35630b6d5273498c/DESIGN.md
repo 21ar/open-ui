@@ -1,4 +1,4 @@
-# Shots 0077 · Gentler Streak Daily Mood Slider · Poster
+# Shots 1192156676 · Gentler Streak Daily Mood Slider · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0077 · Gentler Streak Daily Mood Slider](../../shots/0077/DESIGN.md)
+- Poster · [Shots 1192156676 · Gentler Streak Daily Mood Slider](../../references/1192156676/DESIGN.md)
 
 This interaction features a custom mood slider within the Gentler Streak app. As the user drags or scrubs the slider handle to adjust their daily status, the icon inside the circular handle dynamically crossfades to reflect the selected state, transitioning from a heart icon in the center to a sleeping face emoji at the far left. The progress track seamlessly shrinks and grows in tandem with the drag gesture, offering delightful, real-time visual feedback that makes self-tracking feel intuitive and friendly.
 

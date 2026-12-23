@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [AgentMail](../../apps/agentmail-cabf7a9f/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-126)
+[Open UI](../../../README.md) · [AgentMail](../../apps/agentmail-cabf7a9f/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4343041138)
 
-# Motion 126 · AgentMail by HEX
+# Motion 4343041138 · AgentMail by HEX
 
 [<img src="../../../library/by-app/AgentMail/motion/126-agentmail-by-hex/image-2.png" width="260" alt="Reference">](../../../library/by-app/AgentMail/motion/126-agentmail-by-hex/video.mp4)
 

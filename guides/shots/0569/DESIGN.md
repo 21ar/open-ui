@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superchat](../../apps/superchat-9097dcd1/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0569)
+[Open UI](../../../README.md) · [Superchat](../../apps/superchat-9097dcd1/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1090677313)
 
-# Shots 0569 · Superchat Splash
+# Shots 1090677313 · Superchat Splash
 
 [<img src="../../../library/by-app/Superchat/shots/0569-superchat-welcome-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4)
 

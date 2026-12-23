@@ -4,7 +4,7 @@
 
 # Bluesky
 
-[Read DESIGN.md](../guides/apps/bluesky-daf16c03/DESIGN.md)
+**Reference 2982531437** · [Read DESIGN.md](../guides/references/2982531437/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4"><img src="../library/by-app/Bluesky/shots/1007-bluesky-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluesky-daf16c03.md"><strong>Bluesky</strong></a><br><a href="../browse/shots-65.md#entry-1007">Bluesky Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4"><img src="../library/by-app/Bluesky/shots/1007-bluesky-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluesky-daf16c03.md"><strong>Bluesky</strong></a><br><a href="../browse/shots-65.md#entry-1749119085">Bluesky Splash</a></td></tr>
 </table>
 

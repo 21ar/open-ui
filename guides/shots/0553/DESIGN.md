@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0553)
+[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1390802964)
 
-# Shots 0553 · Slack Pull Down Funny Quotes Interaction
+# Shots 1390802964 · Slack Pull Down Funny Quotes Interaction
 
 [<img src="../../../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4)
 

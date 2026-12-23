@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2105)
+[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1181405331)
 
-# Shots 2105 · Aave Intro Value Prop 3D Lock Animation
+# Shots 1181405331 · Aave Intro Value Prop 3D Lock Animation
 
 [<img src="../../../library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/video.mp4)
 

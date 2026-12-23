@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-0086)
+[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1039478406)
 
-# Shots 0086 · Nike Run Club Splash
+# Shots 1039478406 · Nike Run Club Splash
 
 [<img src="../../../library/by-app/Nike%20Run%20Club/shots/0086-nike-run-club-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nike%20Run%20Club/shots/0086-nike-run-club-splash/video.mp4)
 

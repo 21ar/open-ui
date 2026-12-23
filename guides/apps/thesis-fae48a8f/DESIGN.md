@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Thesis by Studio Freight](../../motion/158/DESIGN.md)
+### [Thesis by Studio Freight](../../references/4398177593/DESIGN.md)
 
 [<img src="../../../library/by-app/Thesis/motion/158-thesis-by-studio-freight/image-2.png" width="184" alt="Reference">](../../../library/by-app/Thesis/motion/158-thesis-by-studio-freight/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#BABDB7` `#000003` `#E3FE09`
 
 ## All examples
 
-- [Motion 158 · Thesis by Studio Freight](../../motion/158/DESIGN.md) · [Video](../../../library/by-app/Thesis/motion/158-thesis-by-studio-freight/video.mp4)
+- [Motion 4398177593 · Thesis by Studio Freight](../../references/4398177593/DESIGN.md) · [Video](../../../library/by-app/Thesis/motion/158-thesis-by-studio-freight/video.mp4)

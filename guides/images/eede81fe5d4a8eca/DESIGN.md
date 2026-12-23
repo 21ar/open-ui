@@ -1,4 +1,4 @@
-# Shots 1512 · Duolingo 50 Day Streak Animation · Poster
+# Shots 1398628701 · Duolingo 50 Day Streak Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1512 · Duolingo 50 Day Streak Animation](../../shots/1512/DESIGN.md)
+- Poster · [Shots 1398628701 · Duolingo 50 Day Streak Animation](../../references/1398628701/DESIGN.md)
 
 An egg motif cracks open and bursts into Duo the mascot wrapped in flames, transforming the screen to a vibrant orange background. The mascot zooms forward wearing sunglasses while a prominent numeric counter rolls up to 50 above the label day streak. Below, a weekly calendar grid sequentially staggers in with completed checkmark badges, followed by a primary Share Milestone CTA button sliding in.
 

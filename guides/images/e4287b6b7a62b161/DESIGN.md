@@ -1,4 +1,4 @@
-# Shots 0669 · Reddit Gestures Tooltip · Poster
+# Shots 1874920533 · Reddit Gestures Tooltip · Poster
 
 <img src="../../../library/by-app/Reddit/shots/0669-reddit-gestures-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0669 · Reddit Gestures Tooltip](../../shots/0669/DESIGN.md)
+- Poster · [Shots 1874920533 · Reddit Gestures Tooltip](../../references/1874920533/DESIGN.md)
 
 This onboarding flow introduces new swipe gestures using an overlay with animated device illustrations. In the first step, a simulated finger swipes left on a stylized phone screen to demonstrate navigating to the next post. Tapping the &#x27;Next&#x27; button triggers a horizontal slide transition to the second step, where a simulated swipe-up gesture demonstrates how to open comments. Tapping &#x27;Got it&#x27; smoothly dismisses the overlay, transitioning directly into the active media player.
 

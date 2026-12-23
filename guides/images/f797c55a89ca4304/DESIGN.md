@@ -1,4 +1,4 @@
-# Shots 0448 · SoundCloud Drag Waveform Seekbar · Poster
+# Shots 1365151233 · SoundCloud Drag Waveform Seekbar · Poster
 
 <img src="../../../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0448 · SoundCloud Drag Waveform Seekbar](../../shots/0448/DESIGN.md)
+- Poster · [Shots 1365151233 · SoundCloud Drag Waveform Seekbar](../../references/1365151233/DESIGN.md)
 
 When dragging the waveform seekbar, the player interface dynamically transitions to focus entirely on the timeline. The background album art dims to a dark gray, and the waveform scales up and centers vertically. The current timestamp enlarges and floats directly above the scrub point. As the user drags horizontally, the waveform scrubs smoothly with high responsiveness. Upon release, the interface seamlessly springs back to its original state, restoring the album art and standard player controls.
 

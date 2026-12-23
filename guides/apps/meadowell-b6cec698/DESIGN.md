@@ -14,11 +14,11 @@ Black (1) · Digital (1) · Editorial (1) · Green (1) · Identity (1) · Logo (
 
 ## Input and response
 
-- [Motion 157](../../motion/157/DESIGN.md) · This rhythmic element is balanced by slow-motion organic video of nature and hands displayed within laptop mockups, alongside a subtle scrolling ticker for navigation elements.
+- [Motion 4492358516](../../references/4492358516/DESIGN.md) · This rhythmic element is balanced by slow-motion organic video of nature and hands displayed within laptop mockups, alongside a subtle scrolling ticker for navigation elements.
 
 ## Patterns to study
 
-### [Meadowell by TinyWins](../../motion/157/DESIGN.md)
+### [Meadowell by TinyWins](../../references/4492358516/DESIGN.md)
 
 [<img src="../../../library/by-app/Meadowell/motion/157-tinywins/image-1.png" width="184" alt="Reference">](../../../library/by-app/Meadowell/motion/157-tinywins/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#ECE8E3` `#ECE9E4` `#504E43`
 
 ## All examples
 
-- [Motion 157 · Meadowell by TinyWins](../../motion/157/DESIGN.md) · [Video](../../../library/by-app/Meadowell/motion/157-tinywins/video.mp4)
+- [Motion 4492358516 · Meadowell by TinyWins](../../references/4492358516/DESIGN.md) · [Video](../../../library/by-app/Meadowell/motion/157-tinywins/video.mp4)

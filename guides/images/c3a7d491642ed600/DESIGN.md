@@ -1,4 +1,4 @@
-# Shots 1883 · Smallcase Wealth Office AI Chat Icon Animation · Poster
+# Shots 1946995841 · Smallcase Wealth Office AI Chat Icon Animation · Poster
 
 <img src="../../../library/by-app/Smallcase/shots/1883-smallcase-wealth-office-ai-chat-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1883 · Smallcase Wealth Office AI Chat Icon Animation](../../shots/1883/DESIGN.md)
+- Poster · [Shots 1946995841 · Smallcase Wealth Office AI Chat Icon Animation](../../references/1946995841/DESIGN.md)
 
 The AI assistant logo, a blue diamond with a central four-pointed star and a &#x27;BETA&#x27; tag, features a continuous ambient pulse. The central star gently scales up and down while the surrounding soft blue glow expands and contracts, creating a breathing effect that signals the assistant is active and ready to interact.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0842)
+[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1707981710)
 
-# Shots 0842 · MD Vinyl Intro
+# Shots 1707981710 · MD Vinyl Intro
 
 [<img src="../../../library/by-app/MD%20Vinyl/shots/0842-md-vinyl-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Vinyl/shots/0842-md-vinyl-intro/video.mp4)
 

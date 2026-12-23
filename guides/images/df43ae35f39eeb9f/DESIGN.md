@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Clusia](../../apps/clusia-b744bdd1/DESIGN.md)
-- Supporting image · [Motion 141 · Clusia by Together](../../motion/141/DESIGN.md)
+- Supporting image · [Motion 4354121260 · Clusia by Together](../../references/4354121260/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

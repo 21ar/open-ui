@@ -1,4 +1,4 @@
-# Shots 0702 · LottieFiles Splash · Poster
+# Shots 1252077177 · LottieFiles Splash · Poster
 
 <img src="../../../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0702 · LottieFiles Splash](../../shots/0702/DESIGN.md)
+- Poster · [Shots 1252077177 · LottieFiles Splash](../../references/1252077177/DESIGN.md)
 
 Upon launching the app, the LottieFiles brand mark is displayed on a clean white background. Individual letters of the wordmark &#x27;LottieFiles&#x27; dynamically slide in from alternating horizontal directions, fading in and snapping into their final positions with a subtle springy overshoot. This staggered assembly creates a delightful, high-energy introduction to the brand before settling into a static state.
 

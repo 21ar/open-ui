@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1553)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1706262041)
 
-# Shots 1553 · Opal Streak 1 Day to 0 Day Text Animation
+# Shots 1706262041 · Opal Streak 1 Day to 0 Day Text Animation
 
 [<img src="../../../library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/video.mp4)
 

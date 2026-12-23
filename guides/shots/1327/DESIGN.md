@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Snapseed](../../apps/snapseed-3cad0e0d/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1327)
+[Open UI](../../../README.md) · [Snapseed](../../apps/snapseed-3cad0e0d/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1275111529)
 
-# Shots 1327 · Snapseed Splash
+# Shots 1275111529 · Snapseed Splash
 
 [<img src="../../../library/by-app/Snapseed/shots/1327-snapseed-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Snapseed/shots/1327-snapseed-splash/video.mp4)
 

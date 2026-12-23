@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Luminar](../../apps/luminar-ff949288/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0699)
+[Open UI](../../../README.md) · [Luminar](../../apps/luminar-ff949288/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1150948938)
 
-# Shots 0699 · Luminar Small Medium Large Details Nobs
+# Shots 1150948938 · Luminar Small Medium Large Details Nobs
 
 [<img src="../../../library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/image-0.png" width="260" alt="Reference">](../../../library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/video.mp4)
 

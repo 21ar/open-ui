@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1632)
+[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1598977408)
 
-# Shots 1632 · Alma Hold to Accept Goals Interaction
+# Shots 1598977408 · Alma Hold to Accept Goals Interaction
 
 [<img src="../../../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/video.mp4)
 

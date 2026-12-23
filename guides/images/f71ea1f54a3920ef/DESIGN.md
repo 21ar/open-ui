@@ -1,4 +1,4 @@
-# Motion 162 · Ample by Fiasco · Poster
+# Motion 4865287028 · Ample by Fiasco · Poster
 
 <img src="../../../library/by-app/Ample/motion/162-ample-by-fiasco/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 162 · Ample by Fiasco](../../motion/162/DESIGN.md)
+- Poster · [Motion 4865287028 · Ample by Fiasco](../../references/4865287028/DESIGN.md)
 
 Fiasco&#x27;s identity system for Ample celebrates domestic warmth through a blend of physical lifestyle photography and flat vector interior artwork. Subtle ambient motion animates sunlight and shadows tracking across vector living rooms, sweeping across furniture, radiators, and greenery to evoke a peaceful, lived-in atmosphere.
 

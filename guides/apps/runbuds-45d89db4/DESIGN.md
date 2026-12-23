@@ -8,6 +8,8 @@
 
 Runbuds is a social running app where users track workouts and follow friends on a shared virtual track. The interface features looping micro interactions, animated splash screens, and orbiting avatars.
 
+**OpenUI reference:** 2088214610
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 13.17 s
@@ -16,17 +18,17 @@ Onboarding (2) · Avatar (1) · Bounce (1) · Button (1) · Counter (1) · Fade 
 
 ## Input and response
 
-- [Shots 1663](../../shots/1663/DESIGN.md) · Feature descriptions cycle in the center while user avatars orbit the lanes.
+- [Shots 1789200185](../../references/1789200185/DESIGN.md) · Feature descriptions cycle in the center while user avatars orbit the lanes.
 
 ## Patterns to study
 
-### [Runbuds Splash with Onboarding Animation](../../shots/1663/DESIGN.md)
+### [Runbuds Splash with Onboarding Animation](../../references/1789200185/DESIGN.md)
 
 [<img src="../../../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/video.mp4)
 
 Upon launch, a minimalist track icon expands into a full running track. Feature descriptions cycle in the center while user avatars orbit the lanes. Playful emoji reactions pop up, and a &#x27;Start&#x27; button slides up from the bottom.
 
-### [Runbuds App Icon Lock Animation](../../shots/1713/DESIGN.md)
+### [Runbuds App Icon Lock Animation](../../references/1031019737/DESIGN.md)
 
 [<img src="../../../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#581510` `#A21D15` `#751812`
 
 ## All examples
 
-- [Shots 1713 · Runbuds App Icon Lock Animation](../../shots/1713/DESIGN.md) · [Video](../../../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4)
-- [Shots 1663 · Runbuds Splash with Onboarding Animation](../../shots/1663/DESIGN.md) · [Video](../../../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/video.mp4)
+- [Shots 1031019737 · Runbuds App Icon Lock Animation](../../references/1031019737/DESIGN.md) · [Video](../../../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4)
+- [Shots 1789200185 · Runbuds Splash with Onboarding Animation](../../references/1789200185/DESIGN.md) · [Video](../../../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/video.mp4)

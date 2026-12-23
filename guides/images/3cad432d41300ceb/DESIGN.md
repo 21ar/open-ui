@@ -1,4 +1,4 @@
-# App Sites 078 · Mintlify Hero Background Pattern Animation · Poster
+# App Sites 3753565459 · Mintlify Hero Background Pattern Animation · Poster
 
 <img src="../../../library/by-app/Mintlify/appsites/078-mintlify-hero-background-pattern-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 078 · Mintlify Hero Background Pattern Animation](../../appsites/078/DESIGN.md)
+- Poster · [App Sites 3753565459 · Mintlify Hero Background Pattern Animation](../../references/3753565459/DESIGN.md)
 
 In the Mintlify mobile hero section, a vertical stream of illuminated server-rack dashes and telemetry glyphs drifts upward along the left margin in an infinite, subtle ambient loop. It reinforces the AI infrastructure and developer-focused platform theme without distracting from the primary headline and CTAs.
 

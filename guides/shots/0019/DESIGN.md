@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-0019)
+[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1131982282)
 
-# Shots 0019 · Google Photos Feature Intro Bottom Sheet
+# Shots 1131982282 · Google Photos Feature Intro Bottom Sheet
 
 [<img src="../../../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4)
 

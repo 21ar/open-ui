@@ -1,4 +1,4 @@
-# Shots 0802 · Unsplash Long Press Download Interaction · Poster
+# Shots 1928029188 · Unsplash Long Press Download Interaction · Poster
 
 <img src="../../../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0802 · Unsplash Long Press Download Interaction](../../shots/0802/DESIGN.md)
+- Poster · [Shots 1928029188 · Unsplash Long Press Download Interaction](../../references/1928029188/DESIGN.md)
 
 When a user long-presses an image to reveal quick actions and then drags their finger towards the bottom-left corner to cancel, a dark circular quadrant expands dynamically from the corner. As the drag approaches the target, a white progress arc draws along the edge of the circular zone, providing clear visual feedback that the cancel action is being primed. Releasing the drag collapses the cancel zone smoothly back into the corner, dismissing the quick actions.
 

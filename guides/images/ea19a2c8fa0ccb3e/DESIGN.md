@@ -1,4 +1,4 @@
-# Shots 0425 · Ladder Send Cheers Interaction · Poster
+# Shots 1640483822 · Ladder Send Cheers Interaction · Poster
 
 <img src="../../../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0425 · Ladder Send Cheers Interaction](../../shots/0425/DESIGN.md)
+- Poster · [Shots 1640483822 · Ladder Send Cheers Interaction](../../references/1640483822/DESIGN.md)
 
 When a user taps on a teammate&#x27;s avatar in the &#x27;Teammates Working Out&#x27; section, a playful burst of yellow fist-bump emojis erupts from the tapped profile. The emojis scale up quickly from the source, float upwards and outwards in a loose arc, rotate slightly, and gradually fade out. The avatar itself undergoes a subtle scale-down and spring-back animation to acknowledge the tap, creating a highly responsive and celebratory social interaction.
 

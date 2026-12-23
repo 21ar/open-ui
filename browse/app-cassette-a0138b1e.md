@@ -4,7 +4,7 @@
 
 # Cassette
 
-[Read DESIGN.md](../guides/apps/cassette-a0138b1e/DESIGN.md)
+**Reference 2843207220** · [Read DESIGN.md](../guides/references/2843207220/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4"><img src="../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cassette-a0138b1e.md"><strong>Cassette</strong></a><br><a href="../browse/shots-31.md#entry-1529">Cassette Pick VHS Slide Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4"><img src="../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cassette-a0138b1e.md"><strong>Cassette</strong></a><br><a href="../browse/shots-31.md#entry-1936996608">Cassette Pick VHS Slide Interaction</a></td></tr>
 </table>
 

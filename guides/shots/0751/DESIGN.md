@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0751)
+[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1773018115)
 
-# Shots 0751 · Mist Angry Switch Interaction
+# Shots 1773018115 · Mist Angry Switch Interaction
 
 [<img src="../../../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/video.mp4)
 

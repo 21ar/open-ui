@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1507)
+[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1634000356)
 
-# Shots 1507 · Timepage Pinch to Resize Calendar Interaction
+# Shots 1634000356 · Timepage Pinch to Resize Calendar Interaction
 
 [<img src="../../../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/video.mp4)
 

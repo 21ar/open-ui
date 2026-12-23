@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Meta AI](../../apps/meta-ai-a5a4e8e5/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1284)
+[Open UI](../../../README.md) · [Meta AI](../../apps/meta-ai-a5a4e8e5/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1068589181)
 
-# Shots 1284 · Meta AI Get Started Logo Animation
+# Shots 1068589181 · Meta AI Get Started Logo Animation
 
 [<img src="../../../library/by-app/Meta%20AI/shots/1284-meta-ai-get-started-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Meta%20AI/shots/1284-meta-ai-get-started-logo-animation/video.mp4)
 

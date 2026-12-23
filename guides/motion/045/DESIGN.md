@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cofounder](../../apps/cofounder-99d3de58/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-045)
+[Open UI](../../../README.md) · [Cofounder](../../apps/cofounder-99d3de58/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4613500951)
 
-# Motion 045 · Cofounder by Altalogy
+# Motion 4613500951 · Cofounder by Altalogy
 
 [<img src="../../../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/image-2.png" width="260" alt="Reference">](../../../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4)
 

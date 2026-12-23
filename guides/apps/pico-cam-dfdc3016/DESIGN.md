@@ -8,6 +8,8 @@
 
 Pico Cam is a tiny camera app for instant photos and photo rituals on iPhone. It uses a pull-down header to reveal a camera interface and swipe gestures that dismiss developed photos into a grid.
 
+**OpenUI reference:** 2748047571
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 13.09 s
@@ -16,18 +18,18 @@ Card (2) · Reveal (2) · Skeuomorphic (2) · Slide (2) · Bounce (1) · Button 
 
 ## Input and response
 
-- [Shots 2007](../../shots/2007/DESIGN.md) · A newly captured polaroid develops in center screen while an illustrated hand wiggles side-to-side, prompting the user to shake the device.
-- [Shots 2010](../../shots/2010/DESIGN.md) · In Pico Cam, dragging down or tapping the top header expands a skeuomorphic retro camera interface from the notch area.
+- [Shots 1349404486](../../references/1349404486/DESIGN.md) · A newly captured polaroid develops in center screen while an illustrated hand wiggles side-to-side, prompting the user to shake the device.
+- [Shots 1356910711](../../references/1356910711/DESIGN.md) · In Pico Cam, dragging down or tapping the top header expands a skeuomorphic retro camera interface from the notch area.
 
 ## Patterns to study
 
-### [Pico Cam Shake and Swipe Coach Mark Animation](../../shots/2007/DESIGN.md)
+### [Pico Cam Shake and Swipe Coach Mark Animation](../../references/1349404486/DESIGN.md)
 
 [<img src="../../../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4)
 
 A newly captured polaroid develops in center screen while an illustrated hand wiggles side-to-side, prompting the user to shake the device. As the photo develops and a photo library permission alert is dismissed, an animated hand and arrow indicator prompts a swipe-down gesture. Swiping down fluidly drags, scales down, and slots the polaroid card directly into an album gallery view as a shared element transition.
 
-### [Pico Cam Pull Down Notch Camera Interaction](../../shots/2010/DESIGN.md)
+### [Pico Cam Pull Down Notch Camera Interaction](../../references/1356910711/DESIGN.md)
 
 [<img src="../../../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#1A1318` `#2C1C26` `#D1D0D3`
 
 ## All examples
 
-- [Shots 2010 · Pico Cam Pull Down Notch Camera Interaction](../../shots/2010/DESIGN.md) · [Video](../../../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4)
-- [Shots 2007 · Pico Cam Shake and Swipe Coach Mark Animation](../../shots/2007/DESIGN.md) · [Video](../../../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4)
+- [Shots 1356910711 · Pico Cam Pull Down Notch Camera Interaction](../../references/1356910711/DESIGN.md) · [Video](../../../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4)
+- [Shots 1349404486 · Pico Cam Shake and Swipe Coach Mark Animation](../../references/1349404486/DESIGN.md) · [Video](../../../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 0453 · Bevel Watch Resistant Scroll Interaction · Poster
+# Shots 1931303281 · Bevel Watch Resistant Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0453 · Bevel Watch Resistant Scroll Interaction](../../shots/0453/DESIGN.md)
+- Poster · [Shots 1931303281 · Bevel Watch Resistant Scroll Interaction](../../references/1931303281/DESIGN.md)
 
 This watchOS interaction demonstrates fluid navigation within a fitness tracking app. Tapping a circular metric ring on the dashboard smoothly transitions to a detailed view. Inside the detail view, vertical scrolling displays nested stats and activity cards with a responsive, elastic rubber-band effect at the scroll boundaries. Users can also swipe horizontally to transition seamlessly between different metric categories (such as Sleep to Recovery) with a coordinated slide and fade animation.
 

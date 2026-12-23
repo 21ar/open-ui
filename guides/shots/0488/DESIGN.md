@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tripsy](../../apps/tripsy-b88dbac3/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0488)
+[Open UI](../../../README.md) · [Tripsy](../../apps/tripsy-b88dbac3/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1427095758)
 
-# Shots 0488 · Tripsy New Trip Background Change
+# Shots 1427095758 · Tripsy New Trip Background Change
 
 [<img src="../../../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4)
 

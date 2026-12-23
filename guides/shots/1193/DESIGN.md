@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1193)
+[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1831863737)
 
-# Shots 1193 · Superlist Onboarding Invite Member Animation
+# Shots 1831863737 · Superlist Onboarding Invite Member Animation
 
 [<img src="../../../library/by-app/Superlist/shots/1193-superlist-onboarding-invite-member-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superlist/shots/1193-superlist-onboarding-invite-member-animation/video.mp4)
 

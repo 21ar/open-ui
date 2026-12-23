@@ -1,4 +1,4 @@
-# Shots 2038 · X Money Intro Sequence Animation · Poster
+# Shots 1837166765 · X Money Intro Sequence Animation · Poster
 
 <img src="../../../library/by-app/X/shots/2038-x-money-intro-sequence-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2038 · X Money Intro Sequence Animation](../../shots/2038/DESIGN.md)
+- Poster · [Shots 1837166765 · X Money Intro Sequence Animation](../../references/1837166765/DESIGN.md)
 
 An automated product showcase walkthrough for X Money that cycles through key financial capabilities. The sequence begins with account tiles populating with rolling number tickers, transitions to a metallic 3D debit card with dynamic lighting, slides through stacked peer-to-peer transaction notifications, plots an animated compound interest graph, morphs biometric authentication icons into passkey success states, and concludes with a rapid blurred number counter reaching $10M.
 

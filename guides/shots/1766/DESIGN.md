@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LinkedIn](../../apps/linkedin-6b6390a4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1766)
+[Open UI](../../../README.md) · [LinkedIn](../../apps/linkedin-6b6390a4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1387476639)
 
-# Shots 1766 · LinkedIn Year in Review Joined Day Members Daytime Animation
+# Shots 1387476639 · LinkedIn Year in Review Joined Day Members Daytime Animation
 
 [<img src="../../../library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/LinkedIn/shots/1766-linkedin-year-in-review-joined-day-members-daytime-animation/video.mp4)
 

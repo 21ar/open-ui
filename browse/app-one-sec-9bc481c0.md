@@ -4,7 +4,7 @@
 
 # One Sec
 
-[Read DESIGN.md](../guides/apps/one-sec-9bc481c0/DESIGN.md)
+**Reference 2830737755** · [Read DESIGN.md](../guides/references/2830737755/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/video.mp4"><img src="../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-one-sec-9bc481c0.md"><strong>One Sec</strong></a><br><a href="../browse/shots-19.md#entry-0429">One Sec Screen Block Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/video.mp4"><img src="../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-one-sec-9bc481c0.md"><strong>One Sec</strong></a><br><a href="../browse/shots-19.md#entry-1753432759">One Sec Screen Block Interaction</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wispr Flow](../../apps/wispr-flow-25b183db/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-2171)
+[Open UI](../../../README.md) · [Wispr Flow](../../apps/wispr-flow-25b183db/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1021040335)
 
-# Shots 2171 · Wispr Flow Voice Keyboard Intro Animation
+# Shots 1021040335 · Wispr Flow Voice Keyboard Intro Animation
 
 [<img src="../../../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/video.mp4)
 

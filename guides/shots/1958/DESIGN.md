@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1958)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1697372535)
 
-# Shots 1958 · X Explore Interests Empty State Icon Animation
+# Shots 1697372535 · X Explore Interests Empty State Icon Animation
 
 [<img src="../../../library/by-app/X/shots/1958-x-explore-interests-empty-state-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/1958-x-explore-interests-empty-state-icon-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Speechify](../../apps/speechify-e748ffd0/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0508)
+[Open UI](../../../README.md) · [Speechify](../../apps/speechify-e748ffd0/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1284835893)
 
-# Shots 0508 · Speechify Speed Slider
+# Shots 1284835893 · Speechify Speed Slider
 
 [<img src="../../../library/by-app/Speechify/shots/0508-speechify-speed-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4)
 

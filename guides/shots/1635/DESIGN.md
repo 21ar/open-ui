@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sora](../../apps/sora-6a553ae7/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1635)
+[Open UI](../../../README.md) · [Sora](../../apps/sora-6a553ae7/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1073280165)
 
-# Shots 1635 · Sora Feature Intro Video
+# Shots 1073280165 · Sora Feature Intro Video
 
 [<img src="../../../library/by-app/Sora/shots/1635-sora-feature-intro-video/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4)
 

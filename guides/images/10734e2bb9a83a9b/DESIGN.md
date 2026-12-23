@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Sage Space](../../apps/sage-space-cd174a41/DESIGN.md)
-- Supporting image · [Motion 188 · Sage Space by Bandit® Branding &amp; Design Project](../../motion/188/DESIGN.md)
+- Supporting image · [Motion 4880563207 · Sage Space by Bandit® Branding &amp; Design Project](../../references/4880563207/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

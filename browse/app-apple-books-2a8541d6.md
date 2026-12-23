@@ -4,7 +4,7 @@
 
 # Apple Books
 
-[Read DESIGN.md](../guides/apps/apple-books-2a8541d6/DESIGN.md)
+**Reference 2434745365** · [Read DESIGN.md](../guides/references/2434745365/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4"><img src="../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-books-2a8541d6.md"><strong>Apple Books</strong></a><br><a href="../browse/shots-60.md#entry-0807">Apple Books Menu Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4"><img src="../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-books-2a8541d6.md"><strong>Apple Books</strong></a><br><a href="../browse/shots-60.md#entry-0804">Apple Books Page Flip Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4"><img src="../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-books-2a8541d6.md"><strong>Apple Books</strong></a><br><a href="../browse/shots-60.md#entry-1313653372">Apple Books Menu Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4"><img src="../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-books-2a8541d6.md"><strong>Apple Books</strong></a><br><a href="../browse/shots-60.md#entry-1734602785">Apple Books Page Flip Interaction</a></td></tr>
 </table>
 

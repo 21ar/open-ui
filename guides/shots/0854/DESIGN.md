@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0854)
+[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1242784149)
 
-# Shots 0854 · Bump Scratch Map Into Animation Sequence
+# Shots 1242784149 · Bump Scratch Map Into Animation Sequence
 
 [<img src="../../../library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/video.mp4)
 

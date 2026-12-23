@@ -8,6 +8,8 @@
 
 LEGO is a building instructions app for LEGO sets, designed for kids, adults, and families. It uses timeline sliders for scrubbing through assembly steps and instant search inputs that update 3D package highlights.
 
+**OpenUI reference:** 2618931048
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 12.38 s
@@ -16,17 +18,17 @@ LEGO is a building instructions app for LEGO sets, designed for kids, adults, an
 
 ## Input and response
 
-- [Shots 2070](../../shots/2070/DESIGN.md) · Tapping on a specific step zooms the view into a detailed step-by-step instruction pop-up.
+- [Shots 1643463131](../../references/1643463131/DESIGN.md) · Tapping on a specific step zooms the view into a detailed step-by-step instruction pop-up.
 
 ## Patterns to study
 
-### [LEGO Timelapse Slider Interaction](../../shots/2070/DESIGN.md)
+### [LEGO Timelapse Slider Interaction](../../references/1643463131/DESIGN.md)
 
 [<img src="../../../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/video.mp4)
 
 A horizontal timeline slider allows users to scrub back and forth through a complex 3D model build. As the thumb moves, step indicators float above the track and the 3D object dynamically updates its structure in real time. Reaching the final step transforms the action button into a green checkmark. Tapping on a specific step zooms the view into a detailed step-by-step instruction pop-up.
 
-### [LEGO Package Address Highlight Interaction](../../shots/2071/DESIGN.md)
+### [LEGO Package Address Highlight Interaction](../../references/1385603045/DESIGN.md)
 
 [<img src="../../../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFDFD` `#E3E6E9` `#51779D`
 
 ## All examples
 
-- [Shots 2071 · LEGO Package Address Highlight Interaction](../../shots/2071/DESIGN.md) · [Video](../../../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/video.mp4)
-- [Shots 2070 · LEGO Timelapse Slider Interaction](../../shots/2070/DESIGN.md) · [Video](../../../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/video.mp4)
+- [Shots 1385603045 · LEGO Package Address Highlight Interaction](../../references/1385603045/DESIGN.md) · [Video](../../../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/video.mp4)
+- [Shots 1643463131 · LEGO Timelapse Slider Interaction](../../references/1643463131/DESIGN.md) · [Video](../../../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/video.mp4)

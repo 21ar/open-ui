@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-2134)
+[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1536990172)
 
-# Shots 2134 · Runmo Distance Wheel Fill Interaction
+# Shots 1536990172 · Runmo Distance Wheel Fill Interaction
 
 [<img src="../../../library/by-app/Runmo/shots/2134-runmo-distance-wheel-fill-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runmo/shots/2134-runmo-distance-wheel-fill-interaction/video.mp4)
 

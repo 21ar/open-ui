@@ -14,7 +14,7 @@ Bold (1) · Box (1) · Colourful (1) · Food (1) · Green (1) · Identity (1) ·
 
 ## Patterns to study
 
-### [Youtube Drive-Thru by Saint-Urbain](../../motion/128/DESIGN.md)
+### [Youtube Drive-Thru by Saint-Urbain](../../references/4436059604/DESIGN.md)
 
 [<img src="../../../library/by-app/Youtube%20Drive-Thru/motion/128-youtube-drive-thru-by-saint-urbain/image-2.png" width="184" alt="Reference">](../../../library/by-app/Youtube%20Drive-Thru/motion/128-youtube-drive-thru-by-saint-urbain/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#705250` `#FEE06B` `#E5AE9A`
 
 ## All examples
 
-- [Motion 128 · Youtube Drive-Thru by Saint-Urbain](../../motion/128/DESIGN.md) · [Video](../../../library/by-app/Youtube%20Drive-Thru/motion/128-youtube-drive-thru-by-saint-urbain/video.mp4)
+- [Motion 4436059604 · Youtube Drive-Thru by Saint-Urbain](../../references/4436059604/DESIGN.md) · [Video](../../../library/by-app/Youtube%20Drive-Thru/motion/128-youtube-drive-thru-by-saint-urbain/video.mp4)

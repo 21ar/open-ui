@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-0770)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1439594492)
 
-# Shots 0770 · District Logo Animation Splash
+# Shots 1439594492 · District Logo Animation Splash
 
 [<img src="../../../library/by-app/District/shots/0770-district-logo-animation-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/0770-district-logo-animation-splash/video.mp4)
 

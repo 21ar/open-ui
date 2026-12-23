@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Rooms](../../apps/rooms-3a28d6f0/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0124)
+[Open UI](../../../README.md) · [Rooms](../../apps/rooms-3a28d6f0/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1055695433)
 
-# Shots 0124 · Rooms Canvas Explore
+# Shots 1055695433 · Rooms Canvas Explore
 
 [<img src="../../../library/by-app/Rooms/shots/0124-rooms-canvas-explore/image-0.png" width="260" alt="Reference">](../../../library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Ketchup is a creature encyclopedia and reference app for fans of a specific gaming series. Its interactions feature a tactile wheel picker that scales and snaps along an arc.
 
+**OpenUI reference:** 2903416643
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.87 s
@@ -16,11 +18,11 @@ Color (1) · Drag (1) · Fade (1) · Grow (1) · Icon (1) · Orbit (1) · Picker
 
 ## Input and response
 
-- [Shots 0427](../../shots/0427/DESIGN.md) · As the user drags vertically, the list of type icons rotates along a subtle circular arc.
+- [Shots 1472711901](../../references/1472711901/DESIGN.md) · As the user drags vertically, the list of type icons rotates along a subtle circular arc.
 
 ## Patterns to study
 
-### [Ketchup Wheel Picker](../../shots/0427/DESIGN.md)
+### [Ketchup Wheel Picker](../../references/1472711901/DESIGN.md)
 
 [<img src="../../../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#F0F0F6` `#E0E0E6` `#FCFAFD`
 
 ## All examples
 
-- [Shots 0427 · Ketchup Wheel Picker](../../shots/0427/DESIGN.md) · [Video](../../../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/video.mp4)
+- [Shots 1472711901 · Ketchup Wheel Picker](../../references/1472711901/DESIGN.md) · [Video](../../../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/video.mp4)

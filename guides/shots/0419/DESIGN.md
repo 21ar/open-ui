@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0419)
+[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1669763065)
 
-# Shots 0419 · Mymind Onboarding Story
+# Shots 1669763065 · Mymind Onboarding Story
 
 [<img src="../../../library/by-app/Mymind/shots/0419-mymind-onboarding-story/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mymind/shots/0419-mymind-onboarding-story/video.mp4)
 

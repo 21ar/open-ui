@@ -8,6 +8,8 @@
 
 How We Feel is a wellbeing app created to help people track and understand their daily emotions. The interface relies on organic morphing shapes, physics-based floating emotion circles, and 3D card flips.
 
+**OpenUI reference:** 2376826610
+
 ## Interaction vocabulary
 
 8 distinct recordings · median clip length 8.93 s
@@ -16,26 +18,26 @@ Grow (5) · Illustration (5) · Button (4) · Card (4) · Color (4) · Onboardin
 
 ## Input and response
 
-- [Shots 0146](../../shots/0146/DESIGN.md) · The interaction demonstrates a vertical scroll gesture navigating a grid of vibrant, rounded-corner cards.
-- [Shots 0152](../../shots/0152/DESIGN.md) · Tapping a quadrant triggers a dramatic zoom and scale transition, scattering the circles into an organic, drifting layout.
-- [Shots 0153](../../shots/0153/DESIGN.md) · A key highlight is the interactive emotion grid, where colorful circles representing different energy levels and pleasantness expand, contract, and drift with elastic physics as the user pans.
-- [Shots 0166](../../shots/0166/DESIGN.md) · This radial expansion mimics the physical sensation of breathing or expanding lungs, establishing a serene and meditative atmosphere before the user taps &#x27;Begin&#x27;.
+- [Shots 1856068634](../../references/1856068634/DESIGN.md) · The interaction demonstrates a vertical scroll gesture navigating a grid of vibrant, rounded-corner cards.
+- [Shots 1423619683](../../references/1423619683/DESIGN.md) · Tapping a quadrant triggers a dramatic zoom and scale transition, scattering the circles into an organic, drifting layout.
+- [Shots 1810958425](../../references/1810958425/DESIGN.md) · A key highlight is the interactive emotion grid, where colorful circles representing different energy levels and pleasantness expand, contract, and drift with elastic physics as the user pans.
+- [Shots 1489231911](../../references/1489231911/DESIGN.md) · This radial expansion mimics the physical sensation of breathing or expanding lungs, establishing a serene and meditative atmosphere before the user taps &#x27;Begin&#x27;.
 
 ## Patterns to study
 
-### [How We Feel Onboarding](../../shots/0153/DESIGN.md)
+### [How We Feel Onboarding](../../references/1810958425/DESIGN.md)
 
 [<img src="../../../library/by-app/How%20We%20Feel/shots/0153-how-we-feel-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/How%20We%20Feel/shots/0153-how-we-feel-onboarding/video.mp4)
 
 The onboarding flow for How We Feel uses organic, fluid motion to create a calm and supportive atmosphere. Transitions between screens feature soft morphing shapes, crossfades, and staggered text reveals. A key highlight is the interactive emotion grid, where colorful circles representing different energy levels and pleasantness expand, contract, and drift with elastic physics as the user pans. When a specific emotion bubble is tapped, it smoothly scales and morphs into a large, stylized vessel shape that anchors the top of the screen, while contextual check-in options slide up from the bottom. Circular progress bars, hand-drawn illustration reveals, and playful character animations further enrich the experience.
 
-### [How We Feel Emotion Picker](../../shots/0152/DESIGN.md)
+### [How We Feel Emotion Picker](../../references/1423619683/DESIGN.md)
 
 [<img src="../../../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/video.mp4)
 
 The How We Feel emotion picker uses fluid, physics-based motion to guide users through selecting their current mood. Users transition from a high-level four-quadrant view to dense, floating clusters of specific emotions. Tapping a quadrant triggers a dramatic zoom and scale transition, scattering the circles into an organic, drifting layout. Dragging or panning across these clusters causes the circles to wiggle, collide elastically, and drift with natural inertia, making the exploration of complex emotions feel tactile, playful, and deeply engaging.
 
-### [How We Feel Story Burn Fire Animation](../../shots/1665/DESIGN.md)
+### [How We Feel Story Burn Fire Animation](../../references/1010768750/DESIGN.md)
 
 [<img src="../../../library/by-app/How%20We%20Feel/shots/1665-how-we-feel-story-burn-fire-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/How%20We%20Feel/shots/1665-how-we-feel-story-burn-fire-animation/video.mp4)
 
@@ -53,11 +55,11 @@ Frequently sampled colors across the clips include `#000000` `#000001` `#020002`
 
 ## All examples
 
-- [Shots 1684 · How We Feel Seasonal Snapshot Blobs Scale Color Animation](../../shots/1684/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/video.mp4)
-- [Shots 1665 · How We Feel Story Burn Fire Animation](../../shots/1665/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/1665-how-we-feel-story-burn-fire-animation/video.mp4)
-- [Shots 0167 · How We Feel Check-in Card Flip](../../shots/0167/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0167-how-we-feel-check-in-card-flip/video.mp4)
-- [Shots 0166 · How We Feel Exercise Start Screen](../../shots/0166/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0166-how-we-feel-exercise-start-screen/video.mp4)
-- [Shots 0153 · How We Feel Onboarding](../../shots/0153/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0153-how-we-feel-onboarding/video.mp4)
-- [Shots 0152 · How We Feel Emotion Picker](../../shots/0152/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/video.mp4)
-- [Shots 0151 · How We Feel Splash](../../shots/0151/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/video.mp4)
-- [Shots 0146 · How We Feel Tools Card](../../shots/0146/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/video.mp4)
+- [Shots 1782483302 · How We Feel Seasonal Snapshot Blobs Scale Color Animation](../../references/1782483302/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/video.mp4)
+- [Shots 1010768750 · How We Feel Story Burn Fire Animation](../../references/1010768750/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/1665-how-we-feel-story-burn-fire-animation/video.mp4)
+- [Shots 1652563780 · How We Feel Check-in Card Flip](../../references/1652563780/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0167-how-we-feel-check-in-card-flip/video.mp4)
+- [Shots 1489231911 · How We Feel Exercise Start Screen](../../references/1489231911/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0166-how-we-feel-exercise-start-screen/video.mp4)
+- [Shots 1810958425 · How We Feel Onboarding](../../references/1810958425/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0153-how-we-feel-onboarding/video.mp4)
+- [Shots 1423619683 · How We Feel Emotion Picker](../../references/1423619683/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/video.mp4)
+- [Shots 1814399500 · How We Feel Splash](../../references/1814399500/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/video.mp4)
+- [Shots 1856068634 · How We Feel Tools Card](../../references/1856068634/DESIGN.md) · [Video](../../../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 1379 · Family Contextual Sheet Buttom Morph Interaction · Poster
+# Shots 1253444312 · Family Contextual Sheet Buttom Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1379-family-contextual-sheet-buttom-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1379 · Family Contextual Sheet Buttom Morph Interaction](../../shots/1379/DESIGN.md)
+- Poster · [Shots 1253444312 · Family Contextual Sheet Buttom Morph Interaction](../../references/1253444312/DESIGN.md)
 
 Upon tapping the bottom action button on a transfer screen, a dark contextual bottom sheet smoothly expands upward over the numeric keypad. The sheet contains transaction fee information, an amber &#x27;Max&#x27; badge, and a confirmation button. Tapping the close icon smoothly collapses the sheet downward with subtle spring physics, restoring the keypad and primary &#x27;Continue&#x27; button state.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Flashback](../../apps/flashback-34434a4a/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1875)
+[Open UI](../../../README.md) · [Flashback](../../apps/flashback-34434a4a/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1983327733)
 
-# Shots 1875 · Flashback Swipe to Tear Image Delete Interaction
+# Shots 1983327733 · Flashback Swipe to Tear Image Delete Interaction
 
 [<img src="../../../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arrive](../../apps/arrive-342a8575/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-016)
+[Open UI](../../../README.md) · [Arrive](../../apps/arrive-342a8575/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4042351408)
 
-# Motion 016 · Arrive by Bold Scandinavia
+# Motion 4042351408 · Arrive by Bold Scandinavia
 
 [<img src="../../../library/by-app/Arrive/motion/016-arrive-by-bold-scandinavia/image-2.png" width="260" alt="Reference">](../../../library/by-app/Arrive/motion/016-arrive-by-bold-scandinavia/video.mp4)
 

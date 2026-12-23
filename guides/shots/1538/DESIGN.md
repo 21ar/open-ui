@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1538)
+[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1298692452)
 
-# Shots 1538 · MD Vinyl 3D Album Picker Interaction
+# Shots 1298692452 · MD Vinyl 3D Album Picker Interaction
 
 [<img src="../../../library/by-app/MD%20Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/video.mp4)
 

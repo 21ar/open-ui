@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2037)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1302854616)
 
-# Shots 2037 · Brilliant Choose Voice Interaction
+# Shots 1302854616 · Brilliant Choose Voice Interaction
 
 [<img src="../../../library/by-app/Brilliant/shots/2037-brilliant-choose-voice-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/2037-brilliant-choose-voice-interaction/video.mp4)
 

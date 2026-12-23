@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1140)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1915569769)
 
-# Shots 1140 · CRED Loan Amount Slider Interaction
+# Shots 1915569769 · CRED Loan Amount Slider Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/video.mp4)
 

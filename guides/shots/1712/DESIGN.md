@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1712)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1851637143)
 
-# Shots 1712 · Wabi Animated App Icons in Featured Cards
+# Shots 1851637143 · Wabi Animated App Icons in Featured Cards
 
 [<img src="../../../library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/video.mp4)
 

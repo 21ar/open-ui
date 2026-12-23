@@ -4,7 +4,7 @@
 
 # XChat
 
-[Read DESIGN.md](../guides/apps/xchat-7bc83212/DESIGN.md)
+**Reference 2312095119** · [Read DESIGN.md](../guides/references/2312095119/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4"><img src="../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xchat-7bc83212.md"><strong>XChat</strong></a><br><a href="../browse/shots-76.md#entry-1961">XChat Logo Color Change on Tap Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4"><img src="../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xchat-7bc83212.md"><strong>XChat</strong></a><br><a href="../browse/shots-76.md#entry-1373111596">XChat Logo Color Change on Tap Interaction</a></td></tr>
 </table>
 

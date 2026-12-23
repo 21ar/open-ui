@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0584)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1810375262)
 
-# Shots 0584 · Family Shield to Card Flip Animation
+# Shots 1810375262 · Family Shield to Card Flip Animation
 
 [<img src="../../../library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/video.mp4)
 

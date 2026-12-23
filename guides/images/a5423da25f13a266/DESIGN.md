@@ -1,4 +1,4 @@
-# Shots 0376 · Push Permission Sheet · Poster
+# Shots 1847336164 · Push Permission Sheet · Poster
 
 <img src="../../../library/by-app/Push/shots/0376-push-permission-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0376 · Push Permission Sheet](../../shots/0376/DESIGN.md)
+- Poster · [Shots 1847336164 · Push Permission Sheet](../../references/1847336164/DESIGN.md)
 
 This onboarding flow guides users through permissions using a persistent bottom sheet. When the user taps the primary action button, the card container dynamically morphs its height to accommodate the next step&#x27;s content. The illustrations, text, and buttons crossfade and slide vertically with a subtle spring bounce, creating a fluid, unified wizard experience rather than abrupt page transitions.
 

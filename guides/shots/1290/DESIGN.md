@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1290)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1899138391)
 
-# Shots 1290 · Honk Profile Moments Stack Scale Swipe Play Interaction
+# Shots 1899138391 · Honk Profile Moments Stack Scale Swipe Play Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1290-honk-profile-moments-stack-scale-swipe-play-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1290-honk-profile-moments-stack-scale-swipe-play-interaction/video.mp4)
 

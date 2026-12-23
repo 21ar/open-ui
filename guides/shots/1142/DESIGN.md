@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Rive](../../apps/rive-94b0d1b1/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1142)
+[Open UI](../../../README.md) · [Rive](../../apps/rive-94b0d1b1/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1860447345)
 
-# Shots 1142 · Rive Create Program Animation
+# Shots 1860447345 · Rive Create Program Animation
 
 [<img src="../../../library/by-app/Rive/shots/1142-rive-create-program-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Rive/shots/1142-rive-create-program-animation/video.mp4)
 

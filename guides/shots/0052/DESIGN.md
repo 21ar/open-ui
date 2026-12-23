@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0052)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1369893032)
 
-# Shots 0052 · ChatGPT Listening
+# Shots 1369893032 · ChatGPT Listening
 
 [<img src="../../../library/by-app/ChatGPT/shots/0052-chatgpt-listening/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0242 · Tilt 3D App Icon Gyroscope · Poster
+# Shots 1158509758 · Tilt 3D App Icon Gyroscope · Poster
 
 <img src="../../../library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0242 · Tilt 3D App Icon Gyroscope](../../shots/0242/DESIGN.md)
+- Poster · [Shots 1158509758 · Tilt 3D App Icon Gyroscope](../../references/1158509758/DESIGN.md)
 
 When a user taps an app icon option from the customization menu, a bottom sheet modal slides up presenting a large, claymorphic 3D preview of the icon. As the user tilts their mobile device, the 3D icon rotates dynamically in space, leveraging the gyroscope to showcase depth, realistic lighting, and soft shadows. The motion is fluid and highly responsive, creating an engaging tactile experience that encourages the user to complete the referral task to unlock it.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2153)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1168754672)
 
-# Shots 2153 · Uber Year in Review 2026 Coin Reveal Animation
+# Shots 1168754672 · Uber Year in Review 2026 Coin Reveal Animation
 
 [<img src="../../../library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/video.mp4)
 

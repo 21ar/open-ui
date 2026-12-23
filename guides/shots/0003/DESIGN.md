@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Photos](../../apps/photos-c8b2e864/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-0003)
+[Open UI](../../../README.md) · [Photos](../../apps/photos-c8b2e864/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1391814329)
 
-# Shots 0003 · Apple AI Photos
+# Shots 1391814329 · Apple AI Photos
 
 [<img src="../../../library/by-app/Photos/shots/0003-apple-ai-photos/image-0.png" width="260" alt="Reference">](../../../library/by-app/Photos/shots/0003-apple-ai-photos/video.mp4)
 

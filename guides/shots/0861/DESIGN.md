@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Miles](../../apps/miles-5fa6c403/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0861)
+[Open UI](../../../README.md) · [Miles](../../apps/miles-5fa6c403/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1763986030)
 
-# Shots 0861 · Miles Permission Sheet Morph Interaction
+# Shots 1763986030 · Miles Permission Sheet Morph Interaction
 
 [<img src="../../../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4)
 

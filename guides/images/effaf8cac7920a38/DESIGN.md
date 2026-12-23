@@ -1,4 +1,4 @@
-# Shots 1963 · BurnBar Drinks Counter Animation · Poster
+# Shots 1639797736 · BurnBar Drinks Counter Animation · Poster
 
 <img src="../../../library/by-app/BurnBar/shots/1963-burnbar-drinks-counter-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1963 · BurnBar Drinks Counter Animation](../../shots/1963/DESIGN.md)
+- Poster · [Shots 1639797736 · BurnBar Drinks Counter Animation](../../references/1639797736/DESIGN.md)
 
 The interaction begins with a playful loading screen where a flame icon slides across a progress bar. It then transitions to a weekly recap screen where the earned wine glasses count up rapidly, accompanied by staggered icon reveals that slide up and fade in, while the calorie metric ticks up dynamically. On the subsequent interactive counter screen, tapping the plus and minus buttons updates the drink count with a springy scale pop, while the corresponding wine glass icons instantly toggle between filled and empty states with a snappy bounce.
 

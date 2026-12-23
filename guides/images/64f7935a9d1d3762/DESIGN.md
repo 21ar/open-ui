@@ -1,4 +1,4 @@
-# Shots 0883 · Jupiter Track All Cards Animation · Poster
+# Shots 1162870942 · Jupiter Track All Cards Animation · Poster
 
 <img src="../../../library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0883 · Jupiter Track All Cards Animation](../../shots/0883/DESIGN.md)
+- Poster · [Shots 1162870942 · Jupiter Track All Cards Animation](../../references/1162870942/DESIGN.md)
 
 An auto-playing onboarding loop showcasing card tracking. It starts with a credit card stack fanning out and collapsing into a phone mockup. The phone displays spending categories, transitions to a bill payment screen, simulates a tap that turns a button into a &#x27;Paid&#x27; badge, and displays a success toast.
 

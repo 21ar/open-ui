@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Weather](../../apps/weather-284af3e8/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-0004)
+[Open UI](../../../README.md) · [Weather](../../apps/weather-284af3e8/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1643552887)
 
-# Shots 0004 · Apple Weather Moon Slider
+# Shots 1643552887 · Apple Weather Moon Slider
 
 [<img src="../../../library/by-app/Weather/shots/0004-apple-weather-moon-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Weather/shots/0004-apple-weather-moon-slider/video.mp4)
 

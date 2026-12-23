@@ -8,6 +8,8 @@
 
 Apple Fitness is a health app for tracking workouts, activity rings, and daily trends. The interface uses springy page swipes, dynamic color-shifting sliders, and scaling three-dimensional badge views.
 
+**OpenUI reference:** 2133417813
+
 ## Interaction vocabulary
 
 7 distinct recordings · median clip length 7.25 s
@@ -16,26 +18,26 @@ Apple (7) · Workout (7) · Button (4) · Text (4) · Badge (3) · Color (3) · 
 
 ## Input and response
 
-- [Shots 0120](../../shots/0120/DESIGN.md) · When a user taps a 3D award badge in the grid, the badge seamlessly scales up and moves to the center of the screen.
-- [Shots 0509](../../shots/0509/DESIGN.md) · In the Apple Fitness app, the &#x27;Unlock Controls&#x27; button requires a deliberate slide gesture to prevent accidental taps during workouts.
-- [Shots 0649](../../shots/0649/DESIGN.md) · Tapping the effort row on the workout summary screen slides up a full-screen bottom sheet.
-- [Shots 0677](../../shots/0677/DESIGN.md) · The interaction begins by tapping the Add Effort button on a workout summary screen, which transitions to a dedicated rating screen.
+- [Shots 1782614435](../../references/1782614435/DESIGN.md) · When a user taps a 3D award badge in the grid, the badge seamlessly scales up and moves to the center of the screen.
+- [Shots 1988487703](../../references/1988487703/DESIGN.md) · In the Apple Fitness app, the &#x27;Unlock Controls&#x27; button requires a deliberate slide gesture to prevent accidental taps during workouts.
+- [Shots 1760224540](../../references/1760224540/DESIGN.md) · Tapping the effort row on the workout summary screen slides up a full-screen bottom sheet.
+- [Shots 1833923684](../../references/1833923684/DESIGN.md) · The interaction begins by tapping the Add Effort button on a workout summary screen, which transitions to a dedicated rating screen.
 
 ## Patterns to study
 
-### [Apple Fitness Sharing Feature Intro Animation Sequence](../../shots/1657/DESIGN.md)
+### [Apple Fitness Sharing Feature Intro Animation Sequence](../../references/1710101251/DESIGN.md)
 
 [<img src="../../../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/video.mp4)
 
 On the Apple Fitness &#x27;Share Activity&#x27; onboarding screen, an automatic looping animation showcases the social aspect of the app. The sequence begins with three overlapping Memoji avatars. It then cycles through each avatar individually, scaling them up to the center of a circular spotlight. As each avatar takes the stage, contextual fitness icons (activity rings, running figures, healthy food) orbit and float around them with subtle spring physics. The transition between each avatar is seamless, utilizing scaling, fading, and orbital motion to create a playful and engaging introduction before returning to the initial group state.
 
-### [Apple Fitness Metal Badge Showcase](../../shots/0120/DESIGN.md)
+### [Apple Fitness Metal Badge Showcase](../../references/1782614435/DESIGN.md)
 
 [<img src="../../../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4)
 
 When a user taps a 3D award badge in the grid, the badge seamlessly scales up and moves to the center of the screen. The grid background fades to solid black, and the surrounding awards fade out. As the badge settles into its prominent central position with a subtle springy rotation, detailed text about the achievement fades in from below, creating an immersive showcase experience.
 
-### [Apple Fitness Watch Effort Slider](../../shots/0677/DESIGN.md)
+### [Apple Fitness Watch Effort Slider](../../references/1833923684/DESIGN.md)
 
 [<img src="../../../library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/video.mp4)
 
@@ -53,10 +55,10 @@ Frequently sampled colors across the clips include `#000000` `#000001` `#010003`
 
 ## All examples
 
-- [Shots 1657 · Apple Fitness Sharing Feature Intro Animation Sequence](../../shots/1657/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/video.mp4)
-- [Shots 0738 · Apple Fitness Activity on Phone](../../shots/0738/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/video.mp4)
-- [Shots 0713 · Apple Fitness Empty State Animation](../../shots/0713/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/video.mp4)
-- [Shots 0677 · Apple Fitness Watch Effort Slider](../../shots/0677/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/video.mp4)
-- [Shots 0649 · Apple Fitness Effort Slider](../../shots/0649/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/video.mp4)
-- [Shots 0509 · Apple Fitness Slide to Unlock Controls](../../shots/0509/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/video.mp4)
-- [Shots 0120 · Apple Fitness Metal Badge Showcase](../../shots/0120/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4)
+- [Shots 1710101251 · Apple Fitness Sharing Feature Intro Animation Sequence](../../references/1710101251/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/video.mp4)
+- [Shots 1204714484 · Apple Fitness Activity on Phone](../../references/1204714484/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/video.mp4)
+- [Shots 1300061703 · Apple Fitness Empty State Animation](../../references/1300061703/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/video.mp4)
+- [Shots 1833923684 · Apple Fitness Watch Effort Slider](../../references/1833923684/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/video.mp4)
+- [Shots 1760224540 · Apple Fitness Effort Slider](../../references/1760224540/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/video.mp4)
+- [Shots 1988487703 · Apple Fitness Slide to Unlock Controls](../../references/1988487703/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/video.mp4)
+- [Shots 1782614435 · Apple Fitness Metal Badge Showcase](../../references/1782614435/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4)

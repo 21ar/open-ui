@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2086)
+[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1885326727)
 
-# Shots 2086 · Sudoku Complete Confetti Animation
+# Shots 1885326727 · Sudoku Complete Confetti Animation
 
 [<img src="../../../library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/video.mp4)
 

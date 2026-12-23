@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0870)
+[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1337030421)
 
-# Shots 0870 · Tiimo Welcome Features Animation Across Devices
+# Shots 1337030421 · Tiimo Welcome Features Animation Across Devices
 
 [<img src="../../../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4)
 

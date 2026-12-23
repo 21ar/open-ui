@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Signor Fox](../../apps/signor-fox-c8edcf12/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-110)
+[Open UI](../../../README.md) · [Signor Fox](../../apps/signor-fox-c8edcf12/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4865582458)
 
-# Motion 110 · Signor Fox by Boldly
+# Motion 4865582458 · Signor Fox by Boldly
 
 [<img src="../../../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/image-2.png" width="260" alt="Reference">](../../../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/video.mp4)
 

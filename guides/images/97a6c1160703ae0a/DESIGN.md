@@ -1,4 +1,4 @@
-# Motion 142 · MLB by Mother Design · Poster
+# Motion 4251409533 · MLB by Mother Design · Poster
 
 <img src="../../../library/by-app/MLB/motion/142-mlb-by-mother-design/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 142 · MLB by Mother Design](../../motion/142/DESIGN.md)
+- Poster · [Motion 4251409533 · MLB by Mother Design](../../references/4251409533/DESIGN.md)
 
 The identity centers on the classic MLB logo and a versatile typographic system that spans historical and modern aesthetics, applied to player cards, stadium scoreboards, and environmental signage. Motion is characterized by snappy, beat-driven cuts and a shutter-like reveal on the logo, while typography cycles through weights and styles to reflect the sport&#x27;s heritage and future.
 

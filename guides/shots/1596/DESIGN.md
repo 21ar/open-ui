@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple Games](../../apps/apple-games-589966a8/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1596)
+[Open UI](../../../README.md) · [Apple Games](../../apps/apple-games-589966a8/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1529425763)
 
-# Shots 1596 · Apple Games Header Carousel Swipe Interaction
+# Shots 1529425763 · Apple Games Header Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4)
 

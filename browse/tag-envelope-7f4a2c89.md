@@ -2,6 +2,6 @@
 
 # Envelope
 
-- Motion · [Dessn by HEX](motion-7.md#entry-129)
-- Motion · [AgentMail by HEX](motion-7.md#entry-126)
-- Motion · [Skyline by Mude](motion-4.md#entry-024)
+- Motion · [Dessn by HEX](motion-7.md#entry-4227035022)
+- Motion · [AgentMail by HEX](motion-7.md#entry-4343041138)
+- Motion · [Skyline by Mude](motion-4.md#entry-4384827615)

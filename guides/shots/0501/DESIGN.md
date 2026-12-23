@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0501)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1099730465)
 
-# Shots 0501 · Fold Recurring Tab Coming Soon Animation
+# Shots 1099730465 · Fold Recurring Tab Coming Soon Animation
 
 [<img src="../../../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/video.mp4)
 

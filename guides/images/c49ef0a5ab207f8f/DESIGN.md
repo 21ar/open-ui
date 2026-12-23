@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Visit Highlands](../../apps/visit-highlands-e79bb243/DESIGN.md)
-- Supporting image · [Motion 166 · Visit Highlands by Matey](../../motion/166/DESIGN.md)
+- Supporting image · [Motion 4939890815 · Visit Highlands by Matey](../../references/4939890815/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/West/motion/113-west-by-saint-urbain/video.mp4"><img src="../library/by-app/West/motion/113-west-by-saint-urbain/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-west-dd322f2d.md"><strong>West</strong></a><br><a href="../browse/motion-8.md#entry-113">West by Saint-Urbain</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/West/motion/113-west-by-saint-urbain/video.mp4"><img src="../library/by-app/West/motion/113-west-by-saint-urbain/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-west-dd322f2d.md"><strong>West</strong></a><br><a href="../browse/motion-8.md#entry-4719331578">West by Saint-Urbain</a></td></tr>
 </table>
 

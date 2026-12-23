@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Suno](../../apps/suno-7b41c451/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1405)
+[Open UI](../../../README.md) · [Suno](../../apps/suno-7b41c451/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1731231183)
 
-# Shots 1405 · Suno Create Song Popup Background Animation
+# Shots 1731231183 · Suno Create Song Popup Background Animation
 
 [<img src="../../../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0517)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1085260209)
 
-# Shots 0517 · [untitled] Phone Number Sign in Interaction
+# Shots 1085260209 · [untitled] Phone Number Sign in Interaction
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0517-untitled-phone-number-sign-in-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0517-untitled-phone-number-sign-in-interaction/video.mp4)
 

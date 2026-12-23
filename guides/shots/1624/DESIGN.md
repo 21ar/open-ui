@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1624)
+[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1432238257)
 
-# Shots 1624 · I am Intro Swipe Up Interaction
+# Shots 1432238257 · I am Intro Swipe Up Interaction
 
 [<img src="../../../library/by-app/I%20am/shots/1624-i-am-intro-swipe-up-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/I%20am/shots/1624-i-am-intro-swipe-up-interaction/video.mp4)
 

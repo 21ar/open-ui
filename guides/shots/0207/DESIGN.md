@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zero](../../apps/zero-afc6c457/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0207)
+[Open UI](../../../README.md) · [Zero](../../apps/zero-afc6c457/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1748257577)
 
-# Shots 0207 · Zero Break Your Fast Timer
+# Shots 1748257577 · Zero Break Your Fast Timer
 
 [<img src="../../../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/video.mp4)
 

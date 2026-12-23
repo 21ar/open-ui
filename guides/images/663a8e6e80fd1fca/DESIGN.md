@@ -1,4 +1,4 @@
-# Motion 173 · air up by Mother Design · Poster
+# Motion 4362889138 · air up by Mother Design · Poster
 
 <img src="../../../library/by-app/air%20up/motion/173-air-up-by-mother-design/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 173 · air up by Mother Design](../../motion/173/DESIGN.md)
+- Poster · [Motion 4362889138 · air up by Mother Design](../../references/4362889138/DESIGN.md)
 
 Mother Design&#x27;s identity system for air up uses kinetic typography where the letter &#x27;i&#x27; and apostrophe stretch upward to evoke air and scent. The motion framework pairs these elastic letterforms with modular color swaps (pink, orange, cobalt blue, lime green) and fast-cut layout variations displaying witty posters and rotating 3D water bottle renders.
 

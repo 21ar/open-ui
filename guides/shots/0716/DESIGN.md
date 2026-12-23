@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0716)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1837914557)
 
-# Shots 0716 · CRED Verification Animation
+# Shots 1837914557 · CRED Verification Animation
 
 [<img src="../../../library/by-app/CRED/shots/0716-cred-verification-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0716-cred-verification-animation/video.mp4)
 

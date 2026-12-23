@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0053)
+[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1374177408)
 
-# Shots 0053 · Superlist Task to List Switch
+# Shots 1374177408 · Superlist Task to List Switch
 
 [<img src="../../../library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superlist/shots/0053-superlist-task-to-list-switch/video.mp4)
 

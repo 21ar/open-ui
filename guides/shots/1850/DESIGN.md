@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1850)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1869282603)
 
-# Shots 1850 · Instagram Celebrate Reel Views Confetti Pop Animation
+# Shots 1869282603 · Instagram Celebrate Reel Views Confetti Pop Animation
 
 [<img src="../../../library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/video.mp4)
 

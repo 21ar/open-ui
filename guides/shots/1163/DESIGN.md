@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Toss](../../apps/toss-94a4ce7d/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1163)
+[Open UI](../../../README.md) · [Toss](../../apps/toss-94a4ce7d/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1390079480)
 
-# Shots 1163 · Toss Verification Code Shimmer Animation
+# Shots 1390079480 · Toss Verification Code Shimmer Animation
 
 [<img src="../../../library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/video.mp4)
 

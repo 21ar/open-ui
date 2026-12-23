@@ -1,4 +1,4 @@
-# Shots 2145 · Plasma Flags Infinite Path Rotation Animation · Poster
+# Shots 1725869030 · Plasma Flags Infinite Path Rotation Animation · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2145 · Plasma Flags Infinite Path Rotation Animation](../../shots/2145/DESIGN.md)
+- Poster · [Shots 1725869030 · Plasma Flags Infinite Path Rotation Animation](../../references/1725869030/DESIGN.md)
 
 An automated hero graphic animation where heart-shaped flag icons continuously travel along a smooth orbital loop above onboarding text. The icons move seamlessly in 3D space, scaling and layering as they rotate across the path to emphasize global payment capabilities.
 

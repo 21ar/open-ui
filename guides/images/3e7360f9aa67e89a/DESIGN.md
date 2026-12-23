@@ -1,4 +1,4 @@
-# Shots 0905 · ChatGPT Choose Santa Voice Animation · Poster
+# Shots 1300099451 · ChatGPT Choose Santa Voice Animation · Poster
 
 <img src="../../../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0905 · ChatGPT Choose Santa Voice Animation](../../shots/0905/DESIGN.md)
+- Poster · [Shots 1300099451 · ChatGPT Choose Santa Voice Animation](../../references/1300099451/DESIGN.md)
 
 When selecting a voice in ChatGPT, a set of four circular dots morphs into dynamic, vertically stretching pill shapes that dance in sync with the audio preview. The animation uses fluid, organic spring physics to represent sound waves, seamlessly returning to static circles when the audio stops.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0017)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1416935454)
 
-# Shots 0017 · [untitled] Folder Interaction Concept
+# Shots 1416935454 · [untitled] Folder Interaction Concept
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0017-untitled-folder-interaction-concept/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0017-untitled-folder-interaction-concept/video.mp4)
 

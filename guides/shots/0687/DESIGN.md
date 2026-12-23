@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0687)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1893192386)
 
-# Shots 0687 · Duolingo Drag and Drop Cents Interaction
+# Shots 1893192386 · Duolingo Drag and Drop Cents Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/0687-duolingo-drag-and-drop-cents-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0687-duolingo-drag-and-drop-cents-interaction/video.mp4)
 

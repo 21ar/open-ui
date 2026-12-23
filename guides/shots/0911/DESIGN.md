@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0911)
+[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1362999963)
 
-# Shots 0911 · Riveo Video Style Delete Interaction
+# Shots 1362999963 · Riveo Video Style Delete Interaction
 
 [<img src="../../../library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/video.mp4)
 

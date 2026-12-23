@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Salesforce by Athletics](../../motion/037/DESIGN.md)
+### [Salesforce by Athletics](../../references/4629180048/DESIGN.md)
 
 [<img src="../../../library/by-app/Salesforce/motion/037-salesforce-by-athletics/image-2.png" width="184" alt="Reference">](../../../library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FCFDFD` `#202333` `#ADDAFC`
 
 ## All examples
 
-- [Motion 037 · Salesforce by Athletics](../../motion/037/DESIGN.md) · [Video](../../../library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4)
+- [Motion 4629180048 · Salesforce by Athletics](../../references/4629180048/DESIGN.md) · [Video](../../../library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4)

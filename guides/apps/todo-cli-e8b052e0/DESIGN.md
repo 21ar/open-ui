@@ -8,6 +8,8 @@
 
 Todo CLI is a minimalist to-do list app for users who want to track tasks without complex organization features. The interface uses a retro terminal style with glowing progress bars that fill sequentially upon task completion.
 
+**OpenUI reference:** 2573128871
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.58 s
@@ -16,11 +18,11 @@ Color (1) · Counter (1) · Glow (1) · Input (1) · Progress (1) · Sequence (1
 
 ## Input and response
 
-- [Shots 1024](../../shots/1024/DESIGN.md) · In this terminal-themed todo application, tapping a task strikes it through and triggers a satisfying progress update.
+- [Shots 1234517672](../../references/1234517672/DESIGN.md) · In this terminal-themed todo application, tapping a task strikes it through and triggers a satisfying progress update.
 
 ## Patterns to study
 
-### [Todo CLI Task Complete Interaction](../../shots/1024/DESIGN.md)
+### [Todo CLI Task Complete Interaction](../../references/1234517672/DESIGN.md)
 
 [<img src="../../../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000001` `#1E201F` `#505051`
 
 ## All examples
 
-- [Shots 1024 · Todo CLI Task Complete Interaction](../../shots/1024/DESIGN.md) · [Video](../../../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/video.mp4)
+- [Shots 1234517672 · Todo CLI Task Complete Interaction](../../references/1234517672/DESIGN.md) · [Video](../../../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/video.mp4)

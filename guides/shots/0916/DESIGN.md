@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0916)
+[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1304665609)
 
-# Shots 0916 · Apple Messages Send With Effect Bubble Slider Interaction
+# Shots 1304665609 · Apple Messages Send With Effect Bubble Slider Interaction
 
 [<img src="../../../library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/video.mp4)
 

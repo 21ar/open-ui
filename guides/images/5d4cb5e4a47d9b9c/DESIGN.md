@@ -1,4 +1,4 @@
-# Shots 1780 · Swiggy How India Swiggy&#x27;d 2025 Wrong Answer Animation · Poster
+# Shots 1377828060 · Swiggy How India Swiggy&#x27;d 2025 Wrong Answer Animation · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/1780-swiggy-how-india-swiggy-d-2025-wrong-answer-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1780 · Swiggy How India Swiggy&#x27;d 2025 Wrong Answer Animation](../../shots/1780/DESIGN.md)
+- Poster · [Shots 1377828060 · Swiggy How India Swiggy&#x27;d 2025 Wrong Answer Animation](../../references/1377828060/DESIGN.md)
 
 Upon selecting an incorrect answer in a year-end recap quiz, the option buttons transform directly into a feedback card containing an illustration, trivia text, and a Next button. Shortly after the feedback card appears, a speech bubble with a playful reaction scales up over the illustration with a springy delay.
 

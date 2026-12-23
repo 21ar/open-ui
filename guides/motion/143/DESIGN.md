@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BMG](../../apps/bmg-1b698d6d/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-143)
+[Open UI](../../../README.md) · [BMG](../../apps/bmg-1b698d6d/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4590815740)
 
-# Motion 143 · BMG by Wolff Olins
+# Motion 4590815740 · BMG by Wolff Olins
 
 [<img src="../../../library/by-app/BMG/motion/143-bmg-by-wolff-olins/image-2.png" width="260" alt="Reference">](../../../library/by-app/BMG/motion/143-bmg-by-wolff-olins/video.mp4)
 

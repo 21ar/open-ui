@@ -1,4 +1,4 @@
-# Shots 2094 · Circle Menu Dropdown Morph Interaction · Poster
+# Shots 1487118317 · Circle Menu Dropdown Morph Interaction · Poster
 
 <img src="../../../library/by-app/Circle/shots/2094-circle-menu-dropdown-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2094 · Circle Menu Dropdown Morph Interaction](../../shots/2094/DESIGN.md)
+- Poster · [Shots 1487118317 · Circle Menu Dropdown Morph Interaction](../../references/1487118317/DESIGN.md)
 
 Tapping a topic pill in the top category bar smoothly expands and morphs the pill into a centered floating modal card. As the card scales open with a spring response, its internal action items stagger in with a subtle fade and scale effect. Dismissing the modal reverses the transition, shrinking and morphing the card back into its corresponding category pill position in the navigation bar.
 

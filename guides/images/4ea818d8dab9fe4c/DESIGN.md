@@ -1,4 +1,4 @@
-# Shots 0481 · StressWatch Value Prop Animation · Poster
+# Shots 1029150579 · StressWatch Value Prop Animation · Poster
 
 <img src="../../../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0481 · StressWatch Value Prop Animation](../../shots/0481/DESIGN.md)
+- Poster · [Shots 1029150579 · StressWatch Value Prop Animation](../../references/1029150579/DESIGN.md)
 
 A multi-step onboarding flow explaining the app&#x27;s value. It features a playful star mascot scaling up with springy physics, list items sliding up in a staggered sequence, and an ECG line drawing dynamically alongside a pulsing heart.
 

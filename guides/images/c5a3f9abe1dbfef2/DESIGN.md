@@ -1,4 +1,4 @@
-# Shots 0980 · Monopoly Go Roll Dice Tooltip Animation · Poster
+# Shots 1240249280 · Monopoly Go Roll Dice Tooltip Animation · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0980 · Monopoly Go Roll Dice Tooltip Animation](../../shots/0980/DESIGN.md)
+- Poster · [Shots 1240249280 · Monopoly Go Roll Dice Tooltip Animation](../../references/1240249280/DESIGN.md)
 
 Upon tapping the &#x27;Roll Free&#x27; button, the button itself squishes slightly to provide tactile feedback. Simultaneously, the onboarding tooltip, the accompanying mascot, and the hand pointer icon shrink rapidly in scale and fade out of view, clearing the screen for the subsequent dice-rolling animation.
 

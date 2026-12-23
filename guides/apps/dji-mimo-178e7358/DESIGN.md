@@ -8,6 +8,8 @@
 
 DJI Mimo is a photo and video app that connects to DJI handheld gimbals and action cameras. A bottom sheet transitions from a pulsing search radar to a product connection state.
 
+**OpenUI reference:** 2882403311
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.12 s
@@ -16,7 +18,7 @@ Bottom Sheet (1) · Card (1) · Fade (1) · Icon (1) · Loading (1) · Pulse (1)
 
 ## Patterns to study
 
-### [DJI Mimo Device Connection Sheet](../../shots/0910/DESIGN.md)
+### [DJI Mimo Device Connection Sheet](../../references/1416473494/DESIGN.md)
 
 [<img src="../../../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#E7E5E8` `#000001` `#00C4FC`
 
 ## All examples
 
-- [Shots 0910 · DJI Mimo Device Connection Sheet](../../shots/0910/DESIGN.md) · [Video](../../../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/video.mp4)
+- [Shots 1416473494 · DJI Mimo Device Connection Sheet](../../references/1416473494/DESIGN.md) · [Video](../../../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/video.mp4)

@@ -14,7 +14,7 @@ Billboard (1) · Black (1) · Blue (1) · Bold (1) · Coated Paper (1) · Colour
 
 ## Patterns to study
 
-### [Work With Island by Bruno](../../motion/019/DESIGN.md)
+### [Work With Island by Bruno](../../references/4417839212/DESIGN.md)
 
 [<img src="../../../library/by-app/Work%20With%20Island/motion/019-work-with-island-by-bruno/image-2.png" width="184" alt="Reference">](../../../library/by-app/Work%20With%20Island/motion/019-work-with-island-by-bruno/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#056DA9` `#809059` `#F5F5EB`
 
 ## All examples
 
-- [Motion 019 · Work With Island by Bruno](../../motion/019/DESIGN.md) · [Video](../../../library/by-app/Work%20With%20Island/motion/019-work-with-island-by-bruno/video.mp4)
+- [Motion 4417839212 · Work With Island by Bruno](../../references/4417839212/DESIGN.md) · [Video](../../../library/by-app/Work%20With%20Island/motion/019-work-with-island-by-bruno/video.mp4)

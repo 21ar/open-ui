@@ -14,7 +14,7 @@ Brand Identity (1) · Cream (1) · Editorial (1) · Elegant (1) · Fashion (1) �
 
 ## Patterns to study
 
-### [Maison Hertig by FF studio](../../motion/111/DESIGN.md)
+### [Maison Hertig by FF studio](../../references/4503151329/DESIGN.md)
 
 [<img src="../../../library/by-app/Maison%20Hertig/motion/111-maison-hertig-by-ff-studio/image-1.png" width="184" alt="Reference">](../../../library/by-app/Maison%20Hertig/motion/111-maison-hertig-by-ff-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#060605` `#8F8683` `#AEAEAB`
 
 ## All examples
 
-- [Motion 111 · Maison Hertig by FF studio](../../motion/111/DESIGN.md) · [Video](../../../library/by-app/Maison%20Hertig/motion/111-maison-hertig-by-ff-studio/video.mp4)
+- [Motion 4503151329 · Maison Hertig by FF studio](../../references/4503151329/DESIGN.md) · [Video](../../../library/by-app/Maison%20Hertig/motion/111-maison-hertig-by-ff-studio/video.mp4)

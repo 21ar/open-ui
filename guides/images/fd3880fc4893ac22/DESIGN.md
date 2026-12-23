@@ -1,4 +1,4 @@
-# Shots 0720 · World App Register Number Flip Animation · Poster
+# Shots 1938802408 · World App Register Number Flip Animation · Poster
 
 <img src="../../../library/by-app/World%20App/shots/0720-world-app-register-number-flip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0720 · World App Register Number Flip Animation](../../shots/0720/DESIGN.md)
+- Poster · [Shots 1938802408 · World App Register Number Flip Animation](../../references/1938802408/DESIGN.md)
 
 The World App balance card displays a real-time updating token balance. As the value changes, the individual decimal digits transition smoothly using a vertical ticker or odometer effect. The digits slide up and down with subtle fades, creating a high-precision, dynamic feel that makes the app feel alive and constantly active.
 

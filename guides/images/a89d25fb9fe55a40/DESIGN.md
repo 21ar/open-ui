@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Owner](../../apps/owner-89ff3122/DESIGN.md)
-- Supporting image · [Motion 195 · Owner by Primary](../../motion/195/DESIGN.md)
+- Supporting image · [Motion 4146967707 · Owner by Primary](../../references/4146967707/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

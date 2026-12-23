@@ -1,4 +1,4 @@
-# Shots 0679 · Bear Pull Down to Search Interaction · Poster
+# Shots 1841361384 · Bear Pull Down to Search Interaction · Poster
 
 <img src="../../../library/by-app/Bear/shots/0679-bear-pull-down-to-search-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0679 · Bear Pull Down to Search Interaction](../../shots/0679/DESIGN.md)
+- Poster · [Shots 1841361384 · Bear Pull Down to Search Interaction](../../references/1841361384/DESIGN.md)
 
 In the Bear app, pulling down on a note triggers a search interface. As the user drags down, a red circular search icon emerges and scales up at the top of the viewport, dynamically tracking the scroll gesture. Once the threshold is crossed and released, the search input field and keyboard slide up smoothly from the bottom, transitioning the user into search mode.
 

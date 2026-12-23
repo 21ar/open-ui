@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Baristro](../../apps/baristro-220c5bcf/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-2194)
+[Open UI](../../../README.md) · [Baristro](../../apps/baristro-220c5bcf/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1090674730)
 
-# Shots 2194 · Baristro Grind Dial Rotation Interaction
+# Shots 1090674730 · Baristro Grind Dial Rotation Interaction
 
 [<img src="../../../library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/video.mp4)
 

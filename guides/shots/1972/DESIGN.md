@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Claude](../../apps/claude-f60dab43/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1972)
+[Open UI](../../../README.md) · [Claude](../../apps/claude-f60dab43/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1592732596)
 
-# Shots 1972 · Claude Code Empty State Mascot Illustration Animation
+# Shots 1592732596 · Claude Code Empty State Mascot Illustration Animation
 
 [<img src="../../../library/by-app/Claude/shots/1972-claude-code-empty-state-mascot-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Claude/shots/1972-claude-code-empty-state-mascot-illustration-animation/video.mp4)
 

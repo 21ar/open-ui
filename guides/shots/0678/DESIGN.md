@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0678)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1397718829)
 
-# Shots 0678 · Duolingo Earned Gems Animation
+# Shots 1397718829 · Duolingo Earned Gems Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0678-duolingo-earned-gems-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0678-duolingo-earned-gems-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Currency Converter](../../apps/currency-converter-755ca5a4/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1040)
+[Open UI](../../../README.md) · [Currency Converter](../../apps/currency-converter-755ca5a4/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1235516055)
 
-# Shots 1040 · Currency Converter Select Countries Interaction
+# Shots 1235516055 · Currency Converter Select Countries Interaction
 
 [<img src="../../../library/by-app/Currency%20Converter/shots/1040-currency-converter-select-countries-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Currency%20Converter/shots/1040-currency-converter-select-countries-interaction/video.mp4)
 

@@ -14,7 +14,7 @@ Black (1) · Blue (1) · Colourful (1) · Digital (1) · Fashion (1) · Green (1
 
 ## Patterns to study
 
-### [Paul Smith by Limesharp](../../motion/008/DESIGN.md)
+### [Paul Smith by Limesharp](../../references/4097551162/DESIGN.md)
 
 [<img src="../../../library/by-app/Paul%20Smith/motion/008-paul-smith-by-limesharp/image-2.png" width="184" alt="Reference">](../../../library/by-app/Paul%20Smith/motion/008-paul-smith-by-limesharp/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#181818` `#14181F` `#6B71A2`
 
 ## All examples
 
-- [Motion 008 · Paul Smith by Limesharp](../../motion/008/DESIGN.md) · [Video](../../../library/by-app/Paul%20Smith/motion/008-paul-smith-by-limesharp/video.mp4)
+- [Motion 4097551162 · Paul Smith by Limesharp](../../references/4097551162/DESIGN.md) · [Video](../../../library/by-app/Paul%20Smith/motion/008-paul-smith-by-limesharp/video.mp4)

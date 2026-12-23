@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FitWoody](../../apps/fitwoody-9d6ddba0/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1675)
+[Open UI](../../../README.md) · [FitWoody](../../apps/fitwoody-9d6ddba0/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1519686965)
 
-# Shots 1675 · FitWoody Analysis Icon Scale Pulse Circular Rotation Animation
+# Shots 1519686965 · FitWoody Analysis Icon Scale Pulse Circular Rotation Animation
 
 [<img src="../../../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/video.mp4)
 

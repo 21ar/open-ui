@@ -1,4 +1,4 @@
-# Shots 0259 · Nike Run Club Distance Input Sheet · Poster
+# Shots 1609210713 · Nike Run Club Distance Input Sheet · Poster
 
 <img src="../../../library/by-app/Nike%20Run%20Club/shots/0259-nike-run-club-distance-input-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0259 · Nike Run Club Distance Input Sheet](../../shots/0259/DESIGN.md)
+- Poster · [Shots 1609210713 · Nike Run Club Distance Input Sheet](../../references/1609210713/DESIGN.md)
 
 Tapping the distance input field triggers a full-screen bottom sheet that slides up from the bottom. The sheet features a clean, high-contrast custom numeric keypad for entering distance values. As numbers are tapped, the large display text updates instantly. Tapping the &#x27;Save&#x27; button at the bottom slides the sheet back down, returning the user to the main challenge creation screen where the selected distance is populated, and a challenge title is automatically generated.
 

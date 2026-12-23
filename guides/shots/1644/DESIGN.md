@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pika](../../apps/pika-59a3960b/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1644)
+[Open UI](../../../README.md) · [Pika](../../apps/pika-59a3960b/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1382985478)
 
-# Shots 1644 · Pika Video Onboarding
+# Shots 1382985478 · Pika Video Onboarding
 
 [<img src="../../../library/by-app/Pika/shots/1644-pika-video-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4)
 

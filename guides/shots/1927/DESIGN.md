@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Comet](../../apps/comet-524a6de9/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1927)
+[Open UI](../../../README.md) · [Comet](../../apps/comet-524a6de9/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1847179417)
 
-# Shots 1927 · Comet Splash Logo Animation
+# Shots 1847179417 · Comet Splash Logo Animation
 
 [<img src="../../../library/by-app/Comet/shots/1927-comet-splash-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4)
 

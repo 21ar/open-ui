@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Oura](../../apps/oura-08991236/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1921)
+[Open UI](../../../README.md) · [Oura](../../apps/oura-08991236/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1489534613)
 
-# Shots 1921 · Oura Splash Morph to Intro Animation
+# Shots 1489534613 · Oura Splash Morph to Intro Animation
 
 [<img src="../../../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4)
 

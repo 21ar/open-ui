@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Licious](../../apps/licious-ae9b1129/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1041)
+[Open UI](../../../README.md) · [Licious](../../apps/licious-ae9b1129/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1177607948)
 
-# Shots 1041 · Licious Campaign Tab Animation
+# Shots 1177607948 · Licious Campaign Tab Animation
 
 [<img src="../../../library/by-app/Licious/shots/1041-licious-campaign-tab-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Licious/shots/1041-licious-campaign-tab-animation/video.mp4)
 

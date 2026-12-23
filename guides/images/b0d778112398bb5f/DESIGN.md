@@ -1,4 +1,4 @@
-# Shots 2017 · Grok App Connected Pulse Animation · Poster
+# Shots 1390420469 · Grok App Connected Pulse Animation · Poster
 
 <img src="../../../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2017 · Grok App Connected Pulse Animation](../../shots/2017/DESIGN.md)
+- Poster · [Shots 1390420469 · Grok App Connected Pulse Animation](../../references/1390420469/DESIGN.md)
 
 Upon successfully linking a Gmail account within Grok, an ambient circular glow gently expands and pulses behind the Gmail icon inside a dark modal sheet. Subordinate text confirming &#x27;Gmail is connected&#x27; slides up slightly while fading in, followed by the appearance of the bottom primary CTA button &#x27;Chat with Grok&#x27;.
 

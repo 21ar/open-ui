@@ -1,4 +1,4 @@
-# Shots 1649 · Atoms Long Press to Get Started Pulse Interaction · Poster
+# Shots 1130448413 · Atoms Long Press to Get Started Pulse Interaction · Poster
 
 <img src="../../../library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1649 · Atoms Long Press to Get Started Pulse Interaction](../../shots/1649/DESIGN.md)
+- Poster · [Shots 1130448413 · Atoms Long Press to Get Started Pulse Interaction](../../references/1130448413/DESIGN.md)
 
 The interaction begins on a light-themed onboarding screen with a central &#x27;Get Started&#x27; button. Pressing and holding the button triggers an outer circular progress ring that fills up. Upon completion, the button rapidly expands and morphs into a full-screen transition, sweeping dark and yellow waves across the screen to switch the theme to dark mode. On the subsequent screen, three yellow spheres bounce and settle playfully, accompanied by a drawing progress line and staggered button fade-ins.
 

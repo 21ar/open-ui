@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Melius Hero 3D Assets Explode Animation](../../appsites/080/DESIGN.md)
+### [Melius Hero 3D Assets Explode Animation](../../references/3162257272/DESIGN.md)
 
 [<img src="../../../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#D9D9D9` `#983E7B` `#121212`
 
 ## All examples
 
-- [App Sites 080 · Melius Hero 3D Assets Explode Animation](../../appsites/080/DESIGN.md) · [Video](../../../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4)
+- [App Sites 3162257272 · Melius Hero 3D Assets Explode Animation](../../references/3162257272/DESIGN.md) · [Video](../../../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4)

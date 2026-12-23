@@ -1,4 +1,4 @@
-# Shots 1888 · CRED Offer Cashback Animation Story Interaction · Poster
+# Shots 1406143062 · CRED Offer Cashback Animation Story Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1888 · CRED Offer Cashback Animation Story Interaction](../../shots/1888/DESIGN.md)
+- Poster · [Shots 1406143062 · CRED Offer Cashback Animation Story Interaction](../../references/1406143062/DESIGN.md)
 
 An interactive explanatory story feature introducing CRED groupbuy. The sequence opens with the logo fading out as a luminous star scales in, followed by neon pink and green warp tunnel lines that radiate from the center to create depth. Subsequent screens explain cashback mechanics using kinetic typography reveals, static stacks of cash and coin illustrations, avatars enclosed in orbital rings, and dynamic progress bars that fill and connect participant nodes as deals unlock.
 

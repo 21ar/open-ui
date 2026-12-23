@@ -1,4 +1,4 @@
-# Shots 2137 · Plasma Card Setup Animation · Poster
+# Shots 1930968970 · Plasma Card Setup Animation · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2137-plasma-card-setup-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2137 · Plasma Card Setup Animation](../../shots/2137/DESIGN.md)
+- Poster · [Shots 1930968970 · Plasma Card Setup Animation](../../references/1930968970/DESIGN.md)
 
 During account creation, a dark virtual card displays loading indicators and the user&#x27;s handle. Once account generation completes via a system event, the header text fades away while the card smoothly translates upward and scales down slightly into a top hero position. Simultaneously, a completion modal fades and slides in from below, presenting the next action item, key card benefits in a two-column grid, and a bottom primary verification button.
 

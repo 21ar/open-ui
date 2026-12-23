@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1753)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1940858377)
 
-# Shots 1753 · ChatGPT Your Year Chat Stats Flip Animation
+# Shots 1940858377 · ChatGPT Your Year Chat Stats Flip Animation
 
 [<img src="../../../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4)
 

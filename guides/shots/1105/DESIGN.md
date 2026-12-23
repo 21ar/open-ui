@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1105)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1162890713)
 
-# Shots 1105 · Revolut Graph Trail Load Animation
+# Shots 1162890713 · Revolut Graph Trail Load Animation
 
 [<img src="../../../library/by-app/Revolut/shots/1105-revolut-graph-trail-load-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1105-revolut-graph-trail-load-animation/video.mp4)
 

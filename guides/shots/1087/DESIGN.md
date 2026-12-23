@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chess](../../apps/chess-f95715a8/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1087)
+[Open UI](../../../README.md) · [Chess](../../apps/chess-f95715a8/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1320324711)
 
-# Shots 1087 · Chess Premium Swipe Icon Animation
+# Shots 1320324711 · Chess Premium Swipe Icon Animation
 
 [<img src="../../../library/by-app/Chess/shots/1087-chess-premium-swipe-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chess/shots/1087-chess-premium-swipe-icon-animation/video.mp4)
 

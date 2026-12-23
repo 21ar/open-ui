@@ -1,4 +1,4 @@
-# Shots 1021 · Grok App Launch Fade Interaction · Poster
+# Shots 1547477524 · Grok App Launch Fade Interaction · Poster
 
 <img src="../../../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1021 · Grok App Launch Fade Interaction](../../shots/1021/DESIGN.md)
+- Poster · [Shots 1547477524 · Grok App Launch Fade Interaction](../../references/1547477524/DESIGN.md)
 
 Upon launching the Grok app, the main interface elements, including the logo, suggested prompts, input field, and keyboard, are immediately present. After a brief, deliberate delay, the legal disclaimer text (&#x27;By continuing you agree to our Terms and Privacy Policy&#x27;) smoothly fades into view directly below the input field. This staggered entrance keeps the initial layout clean and focuses the user&#x27;s attention on the primary interactive elements first, before presenting the required legal agreement.
 

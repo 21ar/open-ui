@@ -1,4 +1,4 @@
-# Shots 0561 · Lake Onboarding Illustration Paint Effect · Poster
+# Shots 1881234942 · Lake Onboarding Illustration Paint Effect · Poster
 
 <img src="../../../library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0561 · Lake Onboarding Illustration Paint Effect](../../shots/0561/DESIGN.md)
+- Poster · [Shots 1881234942 · Lake Onboarding Illustration Paint Effect](../../references/1881234942/DESIGN.md)
 
 During the onboarding flow of the Lake coloring app, each step presents a beautiful black-and-white line art illustration. Upon entering the screen, the illustration automatically begins to fill with color, mimicking a realistic watercolor paint wash. The colors bleed and spread organically across different sections of the drawing in a staggered, sequential manner. Tapping the next button triggers a smooth slide transition to the next step, where a new illustration undergoes a similar color-reveal animation.
 

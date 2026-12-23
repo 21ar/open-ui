@@ -1,4 +1,4 @@
-# Shots 0355 · Shop Add to Cart Interaction · Poster
+# Shots 1266376332 · Shop Add to Cart Interaction · Poster
 
 <img src="../../../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0355 · Shop Add to Cart Interaction](../../shots/0355/DESIGN.md)
+- Poster · [Shots 1266376332 · Shop Add to Cart Interaction](../../references/1266376332/DESIGN.md)
 
 Upon tapping the &#x27;Add to cart&#x27; button, the button text quickly fades out to reveal a spinning loading indicator. Once the action completes, the button transitions back to its default state, while the cart icon in the floating bottom navigation bar performs a playful, springy bounce to confirm the item has been successfully added.
 

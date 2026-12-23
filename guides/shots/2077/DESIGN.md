@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-2077)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1199711133)
 
-# Shots 2077 · Bevel Health Personality Avatar Animation
+# Shots 1199711133 · Bevel Health Personality Avatar Animation
 
 [<img src="../../../library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/video.mp4)
 

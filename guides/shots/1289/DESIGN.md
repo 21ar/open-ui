@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1289)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1326405278)
 
-# Shots 1289 · Honk Call Connect Pulse Animation
+# Shots 1326405278 · Honk Call Connect Pulse Animation
 
 [<img src="../../../library/by-app/Honk/shots/1289-honk-call-connect-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1289-honk-call-connect-pulse-animation/video.mp4)
 

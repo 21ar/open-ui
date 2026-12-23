@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cash App](../../apps/cash-app-9bc737ce/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2182)
+[Open UI](../../../README.md) · [Cash App](../../apps/cash-app-9bc737ce/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1183069635)
 
-# Shots 2182 · Cash App Lock Card Interaction
+# Shots 1183069635 · Cash App Lock Card Interaction
 
 [<img src="../../../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4)
 

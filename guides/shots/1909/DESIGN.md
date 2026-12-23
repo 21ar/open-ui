@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1909)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1406216614)
 
-# Shots 1909 · Swiggy Instamart Curve Swipe Bottom Navigation Interaction
+# Shots 1406216614 · Swiggy Instamart Curve Swipe Bottom Navigation Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/video.mp4)
 

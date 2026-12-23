@@ -8,6 +8,8 @@
 
 Gulpo is a health and fitness app that tracks daily hydration levels and beverage consumption pace. The app features a skeuomorphic idle animation with an Apple Health badge floating on a dark liquid surface.
 
+**OpenUI reference:** 2197187356
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 14.98 s
@@ -16,7 +18,7 @@ Apple (1) · Badge (1) · Idle Animation (1) · Liquid (1) · Onboarding (1) · 
 
 ## Patterns to study
 
-### [Gulpo Apple Health Badge Water Drop Animation](../../shots/2190/DESIGN.md)
+### [Gulpo Apple Health Badge Water Drop Animation](../../references/1956202376/DESIGN.md)
 
 [<img src="../../../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4)
 
@@ -32,4 +34,4 @@ Frequently sampled colors across the clips include `#020202` `#0A1011` `#0D1316`
 
 ## All examples
 
-- [Shots 2190 · Gulpo Apple Health Badge Water Drop Animation](../../shots/2190/DESIGN.md) · [Video](../../../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4)
+- [Shots 1956202376 · Gulpo Apple Health Badge Water Drop Animation](../../references/1956202376/DESIGN.md) · [Video](../../../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4)

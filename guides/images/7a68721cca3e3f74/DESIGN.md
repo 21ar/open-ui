@@ -1,4 +1,4 @@
-# App Sites 049 · Apple iMac Morph Zoom Animation · Poster
+# App Sites 3389742517 · Apple iMac Morph Zoom Animation · Poster
 
 <img src="../../../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 049 · Apple iMac Morph Zoom Animation](../../appsites/049/DESIGN.md)
+- Poster · [App Sites 3389742517 · Apple iMac Morph Zoom Animation](../../references/3389742517/DESIGN.md)
 
 On loading the landing page, a standalone 3D pink iMac display smoothly rotates along its vertical axis. As the camera angle settles, the single iMac scales down and transitions into a full multi-color product lineup arrangement, accompanied by headline text and CTA elements fading into view.
 

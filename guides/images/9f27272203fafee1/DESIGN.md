@@ -1,4 +1,4 @@
-# Shots 1958 · X Explore Interests Empty State Icon Animation · Poster
+# Shots 1697372535 · X Explore Interests Empty State Icon Animation · Poster
 
 <img src="../../../library/by-app/X/shots/1958-x-explore-interests-empty-state-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1958 · X Explore Interests Empty State Icon Animation](../../shots/1958/DESIGN.md)
+- Poster · [Shots 1697372535 · X Explore Interests Empty State Icon Animation](../../references/1697372535/DESIGN.md)
 
 Above the Explore Your Interests text, a monochrome line icon continuously transforms between different topic symbols including a camera, a globe, and sparkles. The animation uses vector path interpolation to morph stroke lines smoothly, accompanied by soft scaling and rotational momentum before settling into each icon state.
 

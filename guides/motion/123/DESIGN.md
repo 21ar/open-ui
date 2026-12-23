@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Inbox Monster](../../apps/inbox-monster-78b03429/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-123)
+[Open UI](../../../README.md) · [Inbox Monster](../../apps/inbox-monster-78b03429/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4010899628)
 
-# Motion 123 · Inbox Monster by Verve
+# Motion 4010899628 · Inbox Monster by Verve
 
 [<img src="../../../library/by-app/Inbox%20Monster/motion/123-an-iconic-identity-for-the-new-leaders-in-email-by-verve/image-2.png" width="260" alt="Reference">](../../../library/by-app/Inbox%20Monster/motion/123-an-iconic-identity-for-the-new-leaders-in-email-by-verve/video.mp4)
 

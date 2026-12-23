@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chess](../../apps/chess-f95715a8/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1325)
+[Open UI](../../../README.md) · [Chess](../../apps/chess-f95715a8/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1019343200)
 
-# Shots 1325 · Chess Daily Solver Level Jump Fireworks Animation
+# Shots 1019343200 · Chess Daily Solver Level Jump Fireworks Animation
 
 [<img src="../../../library/by-app/Chess/shots/1325-chess-daily-solver-level-jump-fireworks-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chess/shots/1325-chess-daily-solver-level-jump-fireworks-animation/video.mp4)
 

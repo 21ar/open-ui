@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OpenTable](../../apps/opentable-1b1d779e/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1534)
+[Open UI](../../../README.md) · [OpenTable](../../apps/opentable-1b1d779e/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1479657722)
 
-# Shots 1534 · OpenTable Splash
+# Shots 1479657722 · OpenTable Splash
 
 [<img src="../../../library/by-app/OpenTable/shots/1534-opentable-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4)
 

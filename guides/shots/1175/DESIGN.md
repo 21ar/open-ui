@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1175)
+[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1854872507)
 
-# Shots 1175 · Polaroid Select Film Double Navigation Interaction
+# Shots 1854872507 · Polaroid Select Film Double Navigation Interaction
 
 [<img src="../../../library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/video.mp4)
 

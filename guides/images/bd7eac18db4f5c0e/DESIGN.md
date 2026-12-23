@@ -1,4 +1,4 @@
-# Shots 0223 · Whoop Splash · Poster
+# Shots 1974816740 · Whoop Splash · Poster
 
 <img src="../../../library/by-app/Whoop/shots/0223-whoop-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0223 · Whoop Splash](../../shots/0223/DESIGN.md)
+- Poster · [Shots 1974816740 · Whoop Splash](../../references/1974816740/DESIGN.md)
 
 The splash screen begins with a dark background featuring a stylized &#x27;W&#x27; logo enclosed in a spinning circular progress indicator. Once loading completes, the circular indicator fades away as the remaining letters &#x27;H&#x27;, &#x27;O&#x27;, &#x27;O&#x27;, and &#x27;P&#x27; slide and fade out to the right of the &#x27;W&#x27;, elegantly revealing the complete &#x27;WHOOP&#x27; brand wordmark in a centered position.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1615)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1626096961)
 
-# Shots 1615 · The Outsiders Sleep Respiratory Rate Graph Slide Interaction
+# Shots 1626096961 · The Outsiders Sleep Respiratory Rate Graph Slide Interaction
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/video.mp4)
 

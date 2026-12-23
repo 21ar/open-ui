@@ -1,4 +1,4 @@
-# App Sites 027 · Framer 3D Shinny Coin Flip Animation · Poster
+# App Sites 3075326343 · Framer 3D Shinny Coin Flip Animation · Poster
 
 <img src="../../../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 027 · Framer 3D Shinny Coin Flip Animation](../../appsites/027/DESIGN.md)
+- Poster · [App Sites 3075326343 · Framer 3D Shinny Coin Flip Animation](../../references/3075326343/DESIGN.md)
 
 A sleek, metallic 3D gold coin featuring the Framer logo continuously rotates around its vertical Y-axis at the bottom of a dark mobile landing page hero section. As the coin spins, realistic specular highlights and light reflections sweep across its textured golden surface and bevelled edges, enhancing the financial theme of the hero copy (&#x27;Get paid to create&#x27;).
 

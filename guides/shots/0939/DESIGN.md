@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0939)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1277151593)
 
-# Shots 0939 · Swiggy How India Swiggy&#x27;d Intro Animation
+# Shots 1277151593 · Swiggy How India Swiggy&#x27;d Intro Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/video.mp4)
 

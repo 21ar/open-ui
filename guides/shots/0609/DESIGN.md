@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0609)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1645499024)
 
-# Shots 0609 · Threads Likes Count Up Animation
+# Shots 1645499024 · Threads Likes Count Up Animation
 
 [<img src="../../../library/by-app/Threads/shots/0609-threads-likes-count-up-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/0609-threads-likes-count-up-animation/video.mp4)
 

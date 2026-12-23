@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [Brightfield](../../apps/brightfield-ba3280ed/DESIGN.md)
-- Supporting image · [Motion 027 · Brightfield by Justified Studio](../../motion/027/DESIGN.md)
+- Supporting image · [Motion 4106820197 · Brightfield by Justified Studio](../../references/4106820197/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

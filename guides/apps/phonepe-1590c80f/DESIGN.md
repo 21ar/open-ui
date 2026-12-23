@@ -8,6 +8,8 @@
 
 PhonePe is a payments app for handling bills, money transfers, and insurance plans. The onboarding flow uses icon sequences that morph and settle into navigation bars alongside springy screen transitions.
 
+**OpenUI reference:** 2237387672
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 17.27 s
@@ -16,17 +18,17 @@ Get Started (2) · Grow (2) · Icon (2) · Intro (2) · Morph (2) · New (2) · 
 
 ## Input and response
 
-- [Shots 1168](../../shots/1168/DESIGN.md) · Tapping &#x27;Let&#x27;s Begin&#x27; initiates a series of animated steps.
+- [Shots 1396779279](../../references/1396779279/DESIGN.md) · Tapping &#x27;Let&#x27;s Begin&#x27; initiates a series of animated steps.
 
 ## Patterns to study
 
-### [PhonePe Intro Onboarding Animation](../../shots/1168/DESIGN.md)
+### [PhonePe Intro Onboarding Animation](../../references/1396779279/DESIGN.md)
 
 [<img src="../../../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/video.mp4)
 
 The onboarding flow starts with a welcoming screen where text and a mockup device scale up. Tapping &#x27;Let&#x27;s Begin&#x27; initiates a series of animated steps. Step 1 features UI components (like credit cards and phones) flying in from off-screen to assemble a composite dashboard card. Step 2 uses a staggered spring animation to reveal financial product cards. Step 3 transitions central feature icons (QR, History, Alerts, Search) through a colorful burst effect before they settle into a bottom navigation bar. Step 4 showcases a mockup phone cycling through app screens before expanding into the live home screen.
 
-### [PhonePe Onboarding New Bottom Tabs Intro Animation](../../shots/1487/DESIGN.md)
+### [PhonePe Onboarding New Bottom Tabs Intro Animation](../../references/1556495629/DESIGN.md)
 
 [<img src="../../../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#F0EEF1`
 
 ## All examples
 
-- [Shots 1487 · PhonePe Onboarding New Bottom Tabs Intro Animation](../../shots/1487/DESIGN.md) · [Video](../../../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/video.mp4)
-- [Shots 1168 · PhonePe Intro Onboarding Animation](../../shots/1168/DESIGN.md) · [Video](../../../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/video.mp4)
+- [Shots 1556495629 · PhonePe Onboarding New Bottom Tabs Intro Animation](../../references/1556495629/DESIGN.md) · [Video](../../../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/video.mp4)
+- [Shots 1396779279 · PhonePe Intro Onboarding Animation](../../references/1396779279/DESIGN.md) · [Video](../../../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/video.mp4)

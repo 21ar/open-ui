@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1872)
+[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1324801993)
 
-# Shots 1872 · Dtd Sounds Focus End Print Receipt Animation
+# Shots 1324801993 · Dtd Sounds Focus End Print Receipt Animation
 
 [<img src="../../../library/by-app/Dtd%20Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dtd%20Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/video.mp4)
 

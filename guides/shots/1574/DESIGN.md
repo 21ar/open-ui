@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1574)
+[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1028511712)
 
-# Shots 1574 · Walk the World Walk Complete Share Card Interaction
+# Shots 1028511712 · Walk the World Walk Complete Share Card Interaction
 
 [<img src="../../../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/video.mp4)
 

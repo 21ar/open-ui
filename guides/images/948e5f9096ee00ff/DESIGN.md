@@ -1,4 +1,4 @@
-# Shots 0386 · Seven Plan Creation Loader · Poster
+# Shots 1064146878 · Seven Plan Creation Loader · Poster
 
 <img src="../../../library/by-app/Seven/shots/0386-seven-plan-creation-loader/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0386 · Seven Plan Creation Loader](../../shots/0386/DESIGN.md)
+- Poster · [Shots 1064146878 · Seven Plan Creation Loader](../../references/1064146878/DESIGN.md)
 
 This onboarding loader visualizes the creation of a personalized workout plan. A grid of light blue fitness icons continuously streams upward in the background, creating a sense of active data processing. In the center, a circular badge displays rotating icons (plus, runner, arrows) that represent different stages of plan generation. Once complete, the background icons fade away, the header text updates to show the plan summary, and the central badge morphs into a sneaker icon, signaling readiness.
 

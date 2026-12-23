@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0621)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1155571812)
 
-# Shots 0621 · Instagram Share Profile Card Popup
+# Shots 1155571812 · Instagram Share Profile Card Popup
 
 [<img src="../../../library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/video.mp4)
 

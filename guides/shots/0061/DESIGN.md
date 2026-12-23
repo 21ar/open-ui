@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0061)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1999661265)
 
-# Shots 0061 · Amie Actions
+# Shots 1999661265 · Amie Actions
 
 [<img src="../../../library/by-app/Amie/shots/0061-amie-actions/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0061-amie-actions/video.mp4)
 

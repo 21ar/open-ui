@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nike Training Club](../../apps/nike-training-club-ee036a0a/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0378)
+[Open UI](../../../README.md) · [Nike Training Club](../../apps/nike-training-club-ee036a0a/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1432064677)
 
-# Shots 0378 · Nike Training Club Achievement Badge Showcase
+# Shots 1432064677 · Nike Training Club Achievement Badge Showcase
 
 [<img src="../../../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4)
 

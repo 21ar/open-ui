@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1990)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1903072079)
 
-# Shots 1990 · Grok Connect Tools Logo Carousel Spin Animation
+# Shots 1903072079 · Grok Connect Tools Logo Carousel Spin Animation
 
 [<img src="../../../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4)
 

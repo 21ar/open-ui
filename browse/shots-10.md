@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/video.mp4"><img src="../library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-10.md#entry-1709">Wabi App Detail Top Sheet Swipe Down Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/video.mp4"><img src="../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-combyne-9487f76d.md"><strong>Combyne</strong></a><br><a href="../browse/shots-10.md#entry-1701">Combyne Video Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-10.md#entry-1698">Brilliant Koji Mascot Gained New Streak Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4"><img src="../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-harvee-48124bcc.md"><strong>Harvee</strong></a><br><a href="../browse/shots-10.md#entry-1681">Harvee Tab Switch Graph Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/video.mp4"><img src="../library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiktok-fc49f156.md"><strong>TikTok</strong></a><br><a href="../browse/shots-10.md#entry-1662">TikTok Streak Pet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4"><img src="../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fuse-cdc25e51.md"><strong>Fuse</strong></a><br><a href="../browse/shots-10.md#entry-1634">Fuse Delete Wallet Sheet Checkbox Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-10.md#entry-1631">Airbnb Media Morph Preview Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/video.mp4"><img src="../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-10.md#entry-1618">Slack Channel Options Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/video.mp4"><img src="../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-i-am-e3683d05.md"><strong>I am</strong></a><br><a href="../browse/shots-10.md#entry-1617">I am Daily Habit Sheet Check and Illustration Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1599-walk-the-world-steps-on-map-hold-interaction/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1599-walk-the-world-steps-on-map-hold-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-10.md#entry-1599">Walk the World Steps on Map Hold Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/video.mp4"><img src="../library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lumy-8e5d1cbd.md"><strong>Lumy</strong></a><br><a href="../browse/shots-10.md#entry-1595">Lumy Time Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/video.mp4"><img src="../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-calendar-adab5090.md"><strong>Calendar</strong></a><br><a href="../browse/shots-10.md#entry-1589">Apple Calendar Buttons Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/video.mp4"><img src="../library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-10.md#entry-1565">Perplexity Voice Mode Chat Stroke Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-10.md#entry-1564">Perplexity Model Selection Sheet Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/video.mp4"><img src="../library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-10.md#entry-1552">Opal Streak Fire Focus Hourglass Icon Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1545-retro-share-profile-interaction/video.mp4"><img src="../library/by-app/Retro/shots/1545-retro-share-profile-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-10.md#entry-1545">Retro Share Profile Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4"><img src="../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mozi-2b7daa33.md"><strong>Mozi</strong></a><br><a href="../browse/shots-10.md#entry-1539">Mozi Onboarding Carousel Tabs Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/video.mp4"><img src="../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-easlo-experiments-5d1ebf8b.md"><strong>Easlo Experiments</strong></a><br><a href="../browse/shots-10.md#entry-1523">Easlo Experiments Completed Progress Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fi%20Money/shots/1497-fi-money-splash/video.mp4"><img src="../library/by-app/Fi%20Money/shots/1497-fi-money-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fi-money-75c849b5.md"><strong>Fi Money</strong></a><br><a href="../browse/shots-10.md#entry-1497">Fi Money Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/video.mp4"><img src="../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-10.md#entry-1495">Fold Calculator Morph In Out of Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/video.mp4"><img src="../library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opencam-cc653703.md"><strong>OpenCam</strong></a><br><a href="../browse/shots-10.md#entry-1488">OpenCam Allow Permissions Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/video.mp4"><img src="../library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-10.md#entry-1479">CRED Feature Highlight Blurb Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/video.mp4"><img src="../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gleam-cd468d68.md"><strong>Gleam</strong></a><br><a href="../browse/shots-10.md#entry-1471">Gleam Intro Text Typewriter Fade Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/video.mp4"><img src="../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-10.md#entry-1463">Fold Cash Calculator Morph from Sheet Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/video.mp4"><img src="../library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-10.md#entry-1824141685">Wabi App Detail Top Sheet Swipe Down Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/video.mp4"><img src="../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-combyne-9487f76d.md"><strong>Combyne</strong></a><br><a href="../browse/shots-10.md#entry-1883821320">Combyne Video Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-10.md#entry-1529324253">Brilliant Koji Mascot Gained New Streak Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4"><img src="../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-harvee-48124bcc.md"><strong>Harvee</strong></a><br><a href="../browse/shots-10.md#entry-1410946995">Harvee Tab Switch Graph Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/video.mp4"><img src="../library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiktok-fc49f156.md"><strong>TikTok</strong></a><br><a href="../browse/shots-10.md#entry-1946827354">TikTok Streak Pet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4"><img src="../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fuse-cdc25e51.md"><strong>Fuse</strong></a><br><a href="../browse/shots-10.md#entry-1266820628">Fuse Delete Wallet Sheet Checkbox Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-10.md#entry-1312027121">Airbnb Media Morph Preview Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/video.mp4"><img src="../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-10.md#entry-1622896589">Slack Channel Options Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/video.mp4"><img src="../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-i-am-e3683d05.md"><strong>I am</strong></a><br><a href="../browse/shots-10.md#entry-1355388995">I am Daily Habit Sheet Check and Illustration Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1599-walk-the-world-steps-on-map-hold-interaction/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1599-walk-the-world-steps-on-map-hold-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-10.md#entry-1819855401">Walk the World Steps on Map Hold Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/video.mp4"><img src="../library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lumy-8e5d1cbd.md"><strong>Lumy</strong></a><br><a href="../browse/shots-10.md#entry-1352015940">Lumy Time Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/video.mp4"><img src="../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-calendar-adab5090.md"><strong>Calendar</strong></a><br><a href="../browse/shots-10.md#entry-1637014975">Apple Calendar Buttons Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/video.mp4"><img src="../library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-10.md#entry-1579413407">Perplexity Voice Mode Chat Stroke Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-10.md#entry-1898572494">Perplexity Model Selection Sheet Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/video.mp4"><img src="../library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-10.md#entry-1858483399">Opal Streak Fire Focus Hourglass Icon Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1545-retro-share-profile-interaction/video.mp4"><img src="../library/by-app/Retro/shots/1545-retro-share-profile-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-10.md#entry-1745585929">Retro Share Profile Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4"><img src="../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mozi-2b7daa33.md"><strong>Mozi</strong></a><br><a href="../browse/shots-10.md#entry-1935423164">Mozi Onboarding Carousel Tabs Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/video.mp4"><img src="../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-easlo-experiments-5d1ebf8b.md"><strong>Easlo Experiments</strong></a><br><a href="../browse/shots-10.md#entry-1687038366">Easlo Experiments Completed Progress Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fi%20Money/shots/1497-fi-money-splash/video.mp4"><img src="../library/by-app/Fi%20Money/shots/1497-fi-money-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fi-money-75c849b5.md"><strong>Fi Money</strong></a><br><a href="../browse/shots-10.md#entry-1487012690">Fi Money Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/video.mp4"><img src="../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-10.md#entry-1648312633">Fold Calculator Morph In Out of Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/video.mp4"><img src="../library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opencam-cc653703.md"><strong>OpenCam</strong></a><br><a href="../browse/shots-10.md#entry-1053825272">OpenCam Allow Permissions Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/video.mp4"><img src="../library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-10.md#entry-1293839551">CRED Feature Highlight Blurb Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/video.mp4"><img src="../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gleam-cd468d68.md"><strong>Gleam</strong></a><br><a href="../browse/shots-10.md#entry-1101705175">Gleam Intro Text Typewriter Fade Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/video.mp4"><img src="../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-10.md#entry-1158667641">Fold Cash Calculator Morph from Sheet Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [7](shots-7.md)　 [8](shots-8.md)　 [9](shots-9.md)　 **10**　 [11](shots-11.md)　 [12](shots-12.md)　 [13](shots-13.md)　 [91](shots-91.md)
 
-## Entry 1709
+<a id="entry-1709"></a>
+## Entry 1824141685
 
 **Wabi App Detail Top Sheet Swipe Down Morph Interaction**　 ·　 [Play video](../library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.7 s
 
-[Design guide](../guides/shots/1709/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/references/1824141685/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi App Detail Top Sheet Swipe Down Morph Interaction” for my current project. Read Shots ID 1709 in library/index/shots.json and inspect library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/video.mp4. Review guides/shots/1709/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi App Detail Top Sheet Swipe Down Morph Interaction” for my current project. Look up OpenUI reference 1824141685 in library/index/shots.json and inspect library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/video.mp4. Review guides/references/1824141685/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This interaction demonstrates a collapsible header in a detail view. When scroll
 
 </details>
 
-## Entry 1701
+<a id="entry-1701"></a>
+## Entry 1883821320
 
 **Combyne Video Intro Animation**　 ·　 [Play video](../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 16.1 s
 
-[Design guide](../guides/shots/1701/DESIGN.md) · [App design](../guides/apps/combyne-9487f76d/DESIGN.md)
+[Design guide](../guides/references/1883821320/DESIGN.md) · [App design](../guides/apps/combyne-9487f76d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Combyne Video Intro Animation” for my current project. Read Shots ID 1701 in library/index/shots.json and inspect library/by-app/Combyne/shots/1701-combyne-video-intro-animation/video.mp4. Review guides/shots/1701/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Combyne Video Intro Animation” for my current project. Look up OpenUI reference 1883821320 in library/index/shots.json and inspect library/by-app/Combyne/shots/1701-combyne-video-intro-animation/video.mp4. Review guides/references/1883821320/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This animated video intro for Combyne showcases the core app experience through 
 
 </details>
 
-## Entry 1698
+<a id="entry-1698"></a>
+## Entry 1529324253
 
 **Brilliant Koji Mascot Gained New Streak Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.3 s
 
-[Design guide](../guides/shots/1698/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1529324253/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Mascot Gained New Streak Animation” for my current project. Read Shots ID 1698 in library/index/shots.json and inspect library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/video.mp4. Review guides/shots/1698/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Mascot Gained New Streak Animation” for my current project. Look up OpenUI reference 1529324253 in library/index/shots.json and inspect library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/video.mp4. Review guides/references/1529324253/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The animation begins with a green mascot holding a lightning bolt badge. Upon ac
 
 </details>
 
-## Entry 1681
+<a id="entry-1681"></a>
+## Entry 1410946995
 
 **Harvee Tab Switch Graph Morph Interaction**　 ·　 [Play video](../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1681/DESIGN.md) · [App design](../guides/apps/harvee-48124bcc/DESIGN.md)
+[Design guide](../guides/references/1410946995/DESIGN.md) · [App design](../guides/apps/harvee-48124bcc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Harvee Tab Switch Graph Morph Interaction” for my current project. Read Shots ID 1681 in library/index/shots.json and inspect library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4. Review guides/shots/1681/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Harvee Tab Switch Graph Morph Interaction” for my current project. Look up OpenUI reference 1410946995 in library/index/shots.json and inspect library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4. Review guides/references/1410946995/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ When switching between the &#x27;7 Days&#x27; and &#x27;4 Weeks&#x27; tabs, the 
 
 </details>
 
-## Entry 1662
+<a id="entry-1662"></a>
+## Entry 1946827354
 
 **TikTok Streak Pet Animation**　 ·　 [Play video](../library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.9 s
 
-[Design guide](../guides/shots/1662/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md)
+[Design guide](../guides/references/1946827354/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TikTok Streak Pet Animation” for my current project. Read Shots ID 1662 in library/index/shots.json and inspect library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/video.mp4. Review guides/shots/1662/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TikTok Streak Pet Animation” for my current project. Look up OpenUI reference 1946827354 in library/index/shots.json and inspect library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/video.mp4. Review guides/references/1946827354/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Within a bottom-sheet interface inviting users to hatch a Streak Pet, a playful 
 
 </details>
 
-## Entry 1634
+<a id="entry-1634"></a>
+## Entry 1266820628
 
 **Fuse Delete Wallet Sheet Checkbox Interaction**　 ·　 [Play video](../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1634/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md)
+[Design guide](../guides/references/1266820628/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fuse Delete Wallet Sheet Checkbox Interaction” for my current project. Read Shots ID 1634 in library/index/shots.json and inspect library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4. Review guides/shots/1634/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fuse Delete Wallet Sheet Checkbox Interaction” for my current project. Look up OpenUI reference 1266820628 in library/index/shots.json and inspect library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4. Review guides/references/1266820628/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction showcases a secure wallet deletion flow within a bottom sheet. 
 
 </details>
 
-## Entry 1631
+<a id="entry-1631"></a>
+## Entry 1312027121
 
 **Airbnb Media Morph Preview Scale Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/1631/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1312027121/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Media Morph Preview Scale Interaction” for my current project. Read Shots ID 1631 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/video.mp4. Review guides/shots/1631/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Media Morph Preview Scale Interaction” for my current project. Look up OpenUI reference 1312027121 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/video.mp4. Review guides/references/1312027121/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When a user taps an image in the photo gallery grid, the image seamlessly scales
 
 </details>
 
-## Entry 1618
+<a id="entry-1618"></a>
+## Entry 1622896589
 
 **Slack Channel Options Morph Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1618/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/references/1622896589/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Channel Options Morph Interaction” for my current project. Read Shots ID 1618 in library/index/shots.json and inspect library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/video.mp4. Review guides/shots/1618/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Channel Options Morph Interaction” for my current project. Look up OpenUI reference 1622896589 in library/index/shots.json and inspect library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/video.mp4. Review guides/references/1622896589/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This interaction showcases a fluid morph transition in Slack. Tapping the channe
 
 </details>
 
-## Entry 1617
+<a id="entry-1617"></a>
+## Entry 1355388995
 
 **I am Daily Habit Sheet Check and Illustration Animation**　 ·　 [Play video](../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/1617/DESIGN.md) · [App design](../guides/apps/i-am-e3683d05/DESIGN.md)
+[Design guide](../guides/references/1355388995/DESIGN.md) · [App design](../guides/apps/i-am-e3683d05/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “I am Daily Habit Sheet Check and Illustration Animation” for my current project. Read Shots ID 1617 in library/index/shots.json and inspect library/by-app/I am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/video.mp4. Review guides/shots/1617/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “I am Daily Habit Sheet Check and Illustration Animation” for my current project. Look up OpenUI reference 1355388995 in library/index/shots.json and inspect library/by-app/I am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/video.mp4. Review guides/references/1355388995/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ When the habit sheet loads, a minimalist line-art leaf dynamically draws its pat
 
 </details>
 
-## Entry 1599
+<a id="entry-1599"></a>
+## Entry 1819855401
 
 **Walk the World Steps on Map Hold Interaction**　 ·　 [Play video](../library/by-app/Walk%20the%20World/shots/1599-walk-the-world-steps-on-map-hold-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1599/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
+[Design guide](../guides/references/1819855401/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Steps on Map Hold Interaction” for my current project. Read Shots ID 1599 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1599-walk-the-world-steps-on-map-hold-interaction/video.mp4. Review guides/shots/1599/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Steps on Map Hold Interaction” for my current project. Look up OpenUI reference 1819855401 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1599-walk-the-world-steps-on-map-hold-interaction/video.mp4. Review guides/references/1819855401/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ In this interactive map interface, holding down the yellow walking button rapidl
 
 </details>
 
-## Entry 1595
+<a id="entry-1595"></a>
+## Entry 1352015940
 
 **Lumy Time Slider Interaction**　 ·　 [Play video](../library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.9 s
 
-[Design guide](../guides/shots/1595/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md)
+[Design guide](../guides/references/1352015940/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lumy Time Slider Interaction” for my current project. Read Shots ID 1595 in library/index/shots.json and inspect library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/video.mp4. Review guides/shots/1595/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lumy Time Slider Interaction” for my current project. Look up OpenUI reference 1352015940 in library/index/shots.json and inspect library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/video.mp4. Review guides/references/1352015940/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Long pressing and dragging along the horizontal timeline slider activates Lumy&#
 
 </details>
 
-## Entry 1589
+<a id="entry-1589"></a>
+## Entry 1637014975
 
 **Apple Calendar Buttons Morph Interaction**　 ·　 [Play video](../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.2 s
 
-[Design guide](../guides/shots/1589/DESIGN.md) · [App design](../guides/apps/calendar-adab5090/DESIGN.md)
+[Design guide](../guides/references/1637014975/DESIGN.md) · [App design](../guides/apps/calendar-adab5090/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Calendar Buttons Morph Interaction” for my current project. Read Shots ID 1589 in library/index/shots.json and inspect library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/video.mp4. Review guides/shots/1589/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Calendar Buttons Morph Interaction” for my current project. Look up OpenUI reference 1637014975 in library/index/shots.json and inspect library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/video.mp4. Review guides/references/1637014975/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ Upon tapping a calendar event, the interface transitions seamlessly to the detai
 
 </details>
 
-## Entry 1565
+<a id="entry-1565"></a>
+## Entry 1579413407
 
 **Perplexity Voice Mode Chat Stroke Animation**　 ·　 [Play video](../library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/1565/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1579413407/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Voice Mode Chat Stroke Animation” for my current project. Read Shots ID 1565 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/video.mp4. Review guides/shots/1565/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Voice Mode Chat Stroke Animation” for my current project. Look up OpenUI reference 1579413407 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/video.mp4. Review guides/references/1579413407/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ When voice mode is active, the chat input field&#x27;s border transforms into a 
 
 </details>
 
-## Entry 1564
+<a id="entry-1564"></a>
+## Entry 1898572494
 
 **Perplexity Model Selection Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.6 s
 
-[Design guide](../guides/shots/1564/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1898572494/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Model Selection Sheet Morph Interaction” for my current project. Read Shots ID 1564 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/video.mp4. Review guides/shots/1564/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Model Selection Sheet Morph Interaction” for my current project. Look up OpenUI reference 1898572494 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/video.mp4. Review guides/references/1898572494/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ The interaction starts with a tap on the mode icon in the search bar, which slid
 
 </details>
 
-## Entry 1552
+<a id="entry-1552"></a>
+## Entry 1858483399
 
 **Opal Streak Fire Focus Hourglass Icon Animation**　 ·　 [Play video](../library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/1552/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1858483399/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Streak Fire Focus Hourglass Icon Animation” for my current project. Read Shots ID 1552 in library/index/shots.json and inspect library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/video.mp4. Review guides/shots/1552/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Streak Fire Focus Hourglass Icon Animation” for my current project. Look up OpenUI reference 1858483399 in library/index/shots.json and inspect library/by-app/Opal/shots/1552-opal-streak-fire-focus-hourglass-icon-animation/video.mp4. Review guides/references/1858483399/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The dashboard showcases gamified metrics where the Day Streak fire icon and Focu
 
 </details>
 
-## Entry 1545
+<a id="entry-1545"></a>
+## Entry 1745585929
 
 **Retro Share Profile Interaction**　 ·　 [Play video](../library/by-app/Retro/shots/1545-retro-share-profile-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1545/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/references/1745585929/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Share Profile Interaction” for my current project. Read Shots ID 1545 in library/index/shots.json and inspect library/by-app/Retro/shots/1545-retro-share-profile-interaction/video.mp4. Review guides/shots/1545/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Share Profile Interaction” for my current project. Look up OpenUI reference 1745585929 in library/index/shots.json and inspect library/by-app/Retro/shots/1545-retro-share-profile-interaction/video.mp4. Review guides/references/1745585929/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ When the user taps the Share Profile button, the button area morphs into a high-
 
 </details>
 
-## Entry 1539
+<a id="entry-1539"></a>
+## Entry 1935423164
 
 **Mozi Onboarding Carousel Tabs Pulse Interaction**　 ·　 [Play video](../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/1539/DESIGN.md) · [App design](../guides/apps/mozi-2b7daa33/DESIGN.md)
+[Design guide](../guides/references/1935423164/DESIGN.md) · [App design](../guides/apps/mozi-2b7daa33/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mozi Onboarding Carousel Tabs Pulse Interaction” for my current project. Read Shots ID 1539 in library/index/shots.json and inspect library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4. Review guides/shots/1539/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mozi Onboarding Carousel Tabs Pulse Interaction” for my current project. Look up OpenUI reference 1935423164 in library/index/shots.json and inspect library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4. Review guides/references/1935423164/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ During onboarding, tapping the primary &#x27;Next&#x27; button triggers a smooth
 
 </details>
 
-## Entry 1523
+<a id="entry-1523"></a>
+## Entry 1687038366
 
 **Easlo Experiments Completed Progress Animation**　 ·　 [Play video](../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/1523/DESIGN.md) · [App design](../guides/apps/easlo-experiments-5d1ebf8b/DESIGN.md)
+[Design guide](../guides/references/1687038366/DESIGN.md) · [App design](../guides/apps/easlo-experiments-5d1ebf8b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Easlo Experiments Completed Progress Animation” for my current project. Read Shots ID 1523 in library/index/shots.json and inspect library/by-app/Easlo Experiments/shots/1523-easlo-experiments-completed-progress-animation/video.mp4. Review guides/shots/1523/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Easlo Experiments Completed Progress Animation” for my current project. Look up OpenUI reference 1687038366 in library/index/shots.json and inspect library/by-app/Easlo Experiments/shots/1523-easlo-experiments-completed-progress-animation/video.mp4. Review guides/references/1687038366/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ Upon tapping Save in the check-in modal, the sheet dismisses to reveal the habit
 
 </details>
 
-## Entry 1497
+<a id="entry-1497"></a>
+## Entry 1487012690
 
 **Fi Money Splash**　 ·　 [Play video](../library/by-app/Fi%20Money/shots/1497-fi-money-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.8 s
 
-[Design guide](../guides/shots/1497/DESIGN.md) · [App design](../guides/apps/fi-money-75c849b5/DESIGN.md)
+[Design guide](../guides/references/1487012690/DESIGN.md) · [App design](../guides/apps/fi-money-75c849b5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fi Money Splash” for my current project. Read Shots ID 1497 in library/index/shots.json and inspect library/by-app/Fi Money/shots/1497-fi-money-splash/video.mp4. Review guides/shots/1497/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fi Money Splash” for my current project. Look up OpenUI reference 1487012690 in library/index/shots.json and inspect library/by-app/Fi Money/shots/1497-fi-money-splash/video.mp4. Review guides/references/1487012690/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ The interaction features a central neon green logo that gently pulses in scale a
 
 </details>
 
-## Entry 1495
+<a id="entry-1495"></a>
+## Entry 1648312633
 
 **Fold Calculator Morph In Out of Sheet Interaction**　 ·　 [Play video](../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1495/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1648312633/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Calculator Morph In Out of Sheet Interaction” for my current project. Read Shots ID 1495 in library/index/shots.json and inspect library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/video.mp4. Review guides/shots/1495/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Calculator Morph In Out of Sheet Interaction” for my current project. Look up OpenUI reference 1648312633 in library/index/shots.json and inspect library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/video.mp4. Review guides/references/1648312633/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ Focus, Engagement
 
 </details>
 
-## Entry 1488
+<a id="entry-1488"></a>
+## Entry 1053825272
 
 **OpenCam Allow Permissions Interaction**　 ·　 [Play video](../library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1488/DESIGN.md) · [App design](../guides/apps/opencam-cc653703/DESIGN.md)
+[Design guide](../guides/references/1053825272/DESIGN.md) · [App design](../guides/apps/opencam-cc653703/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenCam Allow Permissions Interaction” for my current project. Read Shots ID 1488 in library/index/shots.json and inspect library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/video.mp4. Review guides/shots/1488/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenCam Allow Permissions Interaction” for my current project. Look up OpenUI reference 1053825272 in library/index/shots.json and inspect library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/video.mp4. Review guides/references/1053825272/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This interaction demonstrates a clean onboarding flow for system permissions. Wh
 
 </details>
 
-## Entry 1479
+<a id="entry-1479"></a>
+## Entry 1293839551
 
 **CRED Feature Highlight Blurb Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1479/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1293839551/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Feature Highlight Blurb Animation” for my current project. Read Shots ID 1479 in library/index/shots.json and inspect library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/video.mp4. Review guides/shots/1479/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Feature Highlight Blurb Animation” for my current project. Look up OpenUI reference 1293839551 in library/index/shots.json and inspect library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/video.mp4. Review guides/references/1293839551/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ On the CRED explore dashboard, a featured action under the Money Matters section
 
 </details>
 
-## Entry 1471
+<a id="entry-1471"></a>
+## Entry 1101705175
 
 **Gleam Intro Text Typewriter Fade Animation**　 ·　 [Play video](../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/video.mp4)　 ·　 2000 × 2000　 ·　 20.7 s
 
-[Design guide](../guides/shots/1471/DESIGN.md) · [App design](../guides/apps/gleam-cd468d68/DESIGN.md)
+[Design guide](../guides/references/1101705175/DESIGN.md) · [App design](../guides/apps/gleam-cd468d68/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gleam Intro Text Typewriter Fade Animation” for my current project. Read Shots ID 1471 in library/index/shots.json and inspect library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/video.mp4. Review guides/shots/1471/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gleam Intro Text Typewriter Fade Animation” for my current project. Look up OpenUI reference 1101705175 in library/index/shots.json and inspect library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/video.mp4. Review guides/references/1101705175/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ A series of inspirational narrative statements progressively blur and fade onto 
 
 </details>
 
-## Entry 1463
+<a id="entry-1463"></a>
+## Entry 1158667641
 
 **Fold Cash Calculator Morph from Sheet Interaction**　 ·　 [Play video](../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.7 s
 
-[Design guide](../guides/shots/1463/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1158667641/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Cash Calculator Morph from Sheet Interaction” for my current project. Read Shots ID 1463 in library/index/shots.json and inspect library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/video.mp4. Review guides/shots/1463/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Cash Calculator Morph from Sheet Interaction” for my current project. Look up OpenUI reference 1158667641 in library/index/shots.json and inspect library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/video.mp4. Review guides/references/1158667641/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

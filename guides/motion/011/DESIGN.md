@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mews](../../apps/mews-99a29491/DESIGN.md) · [Prompt](../../../browse/motion-9.md#entry-011)
+[Open UI](../../../README.md) · [Mews](../../apps/mews-99a29491/DESIGN.md) · [Prompt](../../../browse/motion-9.md#entry-4794935427)
 
-# Motion 011 · Mews by Koto
+# Motion 4794935427 · Mews by Koto
 
 [<img src="../../../library/by-app/Mews/motion/011-mews-by-koto/image-2.png" width="260" alt="Reference">](../../../library/by-app/Mews/motion/011-mews-by-koto/video.mp4)
 

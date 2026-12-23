@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4"><img src="../library/by-app/Shop/shots/0353-shop-cart-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-8.md#entry-0353">Shop Cart Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Must/shots/0340-must-movie-collection/video.mp4"><img src="../library/by-app/Must/shots/0340-must-movie-collection/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-8.md#entry-0340">Must Movie Collection</a></td><td width="33%" valign="top"><a href="../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4"><img src="../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-app-store-c3e07342.md"><strong>App Store</strong></a><br><a href="../browse/shots-8.md#entry-0331">Apple App Store Featured Card Morph</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-8.md#entry-0330">Duolingo ABC Draw Letters</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0320-amie-actions-morph/video.mp4"><img src="../library/by-app/Amie/shots/0320-amie-actions-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-8.md#entry-0320">Amie Actions Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0251-bump-scratch-map-intro/video.mp4"><img src="../library/by-app/Bump/shots/0251-bump-scratch-map-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-8.md#entry-0251">Bump Scratch Map Intro</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-8.md#entry-2193">ChatGPT Dot 3D Mascot Light Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-8.md#entry-2192">ChatGPT Dot 3D Mascot Dark Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2167-plasma-deposit-received-balance-count-up-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2167-plasma-deposit-received-balance-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-2167">Plasma Deposit Received Balance Count Up Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2165-plasma-transaction-detail-sheet-open-interaction/video.mp4"><img src="../library/by-app/Plasma/shots/2165-plasma-transaction-detail-sheet-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-2165">Plasma Transaction Detail Sheet Open Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2164-plasma-add-money-sheet-coin-carousel-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2164-plasma-add-money-sheet-coin-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-2164">Plasma Add Money Sheet Coin Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/video.mp4"><img src="../library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-8.md#entry-2152">Uber Year in Review Savings Story Counter Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Kuvera/shots/2151-kuvera-stock-selection-interaction/video.mp4"><img src="../library/by-app/Kuvera/shots/2151-kuvera-stock-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kuvera-798da366.md"><strong>Kuvera</strong></a><br><a href="../browse/shots-8.md#entry-2151">Kuvera Stock Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2137-plasma-card-setup-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2137-plasma-card-setup-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-2137">Plasma Card Setup Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2126-plasma-duo-style-bottom-sheet-open-interaction/video.mp4"><img src="../library/by-app/Plasma/shots/2126-plasma-duo-style-bottom-sheet-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-2126">Plasma Duo Style Bottom Sheet Open Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-8.md#entry-2120">Revolut Create Close Pocket Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-8.md#entry-2097">Revolut Number of Transactions Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/video.mp4"><img src="../library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-recollect-10215d76.md"><strong>Recollect</strong></a><br><a href="../browse/shots-8.md#entry-2091">Recollect Pro Bottom Sheet to Page Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4"><img src="../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-moods-faster-690e9e20.md"><strong>Moods Faster</strong></a><br><a href="../browse/shots-8.md#entry-2074">Moods Faster Pills Morph Expand Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/video.mp4"><img src="../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trackables-836a09ee.md"><strong>Trackables</strong></a><br><a href="../browse/shots-8.md#entry-2068">Trackables Card Morph to Screen Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/2058-pool-grid-to-screenshot-morph-interaction/video.mp4"><img src="../library/by-app/Pool/shots/2058-pool-grid-to-screenshot-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-8.md#entry-2058">Pool Grid to Screenshot Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/video.mp4"><img src="../library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-8.md#entry-2056">X Create New Folder Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0239-mindllama-streak/video.mp4"><img src="../library/by-app/Mindllama/shots/0239-mindllama-streak/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-8.md#entry-0239">Mindllama Streak</a></td><td width="33%" valign="top"><a href="../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4"><img src="../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-babbel-a2a4d008.md"><strong>Babbel</strong></a><br><a href="../browse/shots-8.md#entry-0234">Babbel Find Level Quiz</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4"><img src="../library/by-app/Shop/shots/0353-shop-cart-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-8.md#entry-1935488273">Shop Cart Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Must/shots/0340-must-movie-collection/video.mp4"><img src="../library/by-app/Must/shots/0340-must-movie-collection/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-8.md#entry-1624353654">Must Movie Collection</a></td><td width="33%" valign="top"><a href="../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4"><img src="../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-app-store-c3e07342.md"><strong>App Store</strong></a><br><a href="../browse/shots-8.md#entry-1035001654">Apple App Store Featured Card Morph</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-8.md#entry-1296802845">Duolingo ABC Draw Letters</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0320-amie-actions-morph/video.mp4"><img src="../library/by-app/Amie/shots/0320-amie-actions-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-8.md#entry-1207517234">Amie Actions Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0251-bump-scratch-map-intro/video.mp4"><img src="../library/by-app/Bump/shots/0251-bump-scratch-map-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-8.md#entry-1403790185">Bump Scratch Map Intro</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-8.md#entry-1779835124">ChatGPT Dot 3D Mascot Light Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-8.md#entry-1729999327">ChatGPT Dot 3D Mascot Dark Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2167-plasma-deposit-received-balance-count-up-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2167-plasma-deposit-received-balance-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-1788546003">Plasma Deposit Received Balance Count Up Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2165-plasma-transaction-detail-sheet-open-interaction/video.mp4"><img src="../library/by-app/Plasma/shots/2165-plasma-transaction-detail-sheet-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-1316930259">Plasma Transaction Detail Sheet Open Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2164-plasma-add-money-sheet-coin-carousel-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2164-plasma-add-money-sheet-coin-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-1553735532">Plasma Add Money Sheet Coin Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/video.mp4"><img src="../library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-8.md#entry-1312812182">Uber Year in Review Savings Story Counter Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Kuvera/shots/2151-kuvera-stock-selection-interaction/video.mp4"><img src="../library/by-app/Kuvera/shots/2151-kuvera-stock-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kuvera-798da366.md"><strong>Kuvera</strong></a><br><a href="../browse/shots-8.md#entry-1681248771">Kuvera Stock Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2137-plasma-card-setup-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2137-plasma-card-setup-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-1930968970">Plasma Card Setup Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2126-plasma-duo-style-bottom-sheet-open-interaction/video.mp4"><img src="../library/by-app/Plasma/shots/2126-plasma-duo-style-bottom-sheet-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-8.md#entry-1439893651">Plasma Duo Style Bottom Sheet Open Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-8.md#entry-1878214014">Revolut Create Close Pocket Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-8.md#entry-1327194006">Revolut Number of Transactions Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/video.mp4"><img src="../library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-recollect-10215d76.md"><strong>Recollect</strong></a><br><a href="../browse/shots-8.md#entry-1547541080">Recollect Pro Bottom Sheet to Page Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4"><img src="../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-moods-faster-690e9e20.md"><strong>Moods Faster</strong></a><br><a href="../browse/shots-8.md#entry-1372240287">Moods Faster Pills Morph Expand Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/video.mp4"><img src="../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trackables-836a09ee.md"><strong>Trackables</strong></a><br><a href="../browse/shots-8.md#entry-1925098757">Trackables Card Morph to Screen Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/2058-pool-grid-to-screenshot-morph-interaction/video.mp4"><img src="../library/by-app/Pool/shots/2058-pool-grid-to-screenshot-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-8.md#entry-1071241581">Pool Grid to Screenshot Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/video.mp4"><img src="../library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-8.md#entry-1129711171">X Create New Folder Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0239-mindllama-streak/video.mp4"><img src="../library/by-app/Mindllama/shots/0239-mindllama-streak/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-8.md#entry-1732880135">Mindllama Streak</a></td><td width="33%" valign="top"><a href="../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4"><img src="../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-babbel-a2a4d008.md"><strong>Babbel</strong></a><br><a href="../browse/shots-8.md#entry-1155399520">Babbel Find Level Quiz</a></td></tr>
 </table>
 
 [1](shots.md)　 [5](shots-5.md)　 [6](shots-6.md)　 [7](shots-7.md)　 **8**　 [9](shots-9.md)　 [10](shots-10.md)　 [11](shots-11.md)　 [91](shots-91.md)
 
-## Entry 0353
+<a id="entry-0353"></a>
+## Entry 1935488273
 
 **Shop Cart Sheet**　 ·　 [Play video](../library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0353/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/references/1935488273/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Cart Sheet” for my current project. Read Shots ID 0353 in library/index/shots.json and inspect library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4. Review guides/shots/0353/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Cart Sheet” for my current project. Look up OpenUI reference 1935488273 in library/index/shots.json and inspect library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4. Review guides/references/1935488273/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ When the user taps the floating shopping cart icon at the bottom of the screen, 
 
 </details>
 
-## Entry 0340
+<a id="entry-0340"></a>
+## Entry 1624353654
 
 **Must Movie Collection**　 ·　 [Play video](../library/by-app/Must/shots/0340-must-movie-collection/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/0340/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
+[Design guide](../guides/references/1624353654/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Movie Collection” for my current project. Read Shots ID 0340 in library/index/shots.json and inspect library/by-app/Must/shots/0340-must-movie-collection/video.mp4. Review guides/shots/0340/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Movie Collection” for my current project. Look up OpenUI reference 1624353654 in library/index/shots.json and inspect library/by-app/Must/shots/0340-must-movie-collection/video.mp4. Review guides/references/1624353654/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases two key motion design patterns: a staggered grid entr
 
 </details>
 
-## Entry 0331
+<a id="entry-0331"></a>
+## Entry 1035001654
 
 **Apple App Store Featured Card Morph**　 ·　 [Play video](../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0331/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
+[Design guide](../guides/references/1035001654/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple App Store Featured Card Morph” for my current project. Read Shots ID 0331 in library/index/shots.json and inspect library/by-app/App Store/shots/0331-apple-app-store-featured-card-morph/video.mp4. Review guides/shots/0331/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple App Store Featured Card Morph” for my current project. Look up OpenUI reference 1035001654 in library/index/shots.json and inspect library/by-app/App Store/shots/0331-apple-app-store-featured-card-morph/video.mp4. Review guides/references/1035001654/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -82,15 +85,16 @@ Focus
 
 </details>
 
-## Entry 0330
+<a id="entry-0330"></a>
+## Entry 1296802845
 
 **Duolingo ABC Draw Letters**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/video.mp4)　 ·　 2000 × 2000　 ·　 18.7 s
 
-[Design guide](../guides/shots/0330/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/references/1296802845/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Draw Letters” for my current project. Read Shots ID 0330 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0330-duolingo-abc-draw-letters/video.mp4. Review guides/shots/0330/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Draw Letters” for my current project. Look up OpenUI reference 1296802845 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0330-duolingo-abc-draw-letters/video.mp4. Review guides/references/1296802845/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ This interaction guides children through tracing letters (&#x27;J&#x27; and &#x2
 
 </details>
 
-## Entry 0320
+<a id="entry-0320"></a>
+## Entry 1207517234
 
 **Amie Actions Morph**　 ·　 [Play video](../library/by-app/Amie/shots/0320-amie-actions-morph/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0320/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1207517234/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Actions Morph” for my current project. Read Shots ID 0320 in library/index/shots.json and inspect library/by-app/Amie/shots/0320-amie-actions-morph/video.mp4. Review guides/shots/0320/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Actions Morph” for my current project. Look up OpenUI reference 1207517234 in library/index/shots.json and inspect library/by-app/Amie/shots/0320-amie-actions-morph/video.mp4. Review guides/references/1207517234/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ Upon tapping the plus icon in the bottom dock, the compact pill-shaped container
 
 </details>
 
-## Entry 0251
+<a id="entry-0251"></a>
+## Entry 1403790185
 
 **Bump Scratch Map Intro**　 ·　 [Play video](../library/by-app/Bump/shots/0251-bump-scratch-map-intro/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0251/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/references/1403790185/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Scratch Map Intro” for my current project. Read Shots ID 0251 in library/index/shots.json and inspect library/by-app/Bump/shots/0251-bump-scratch-map-intro/video.mp4. Review guides/shots/0251/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Scratch Map Intro” for my current project. Look up OpenUI reference 1403790185 in library/index/shots.json and inspect library/by-app/Bump/shots/0251-bump-scratch-map-intro/video.mp4. Review guides/references/1403790185/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ The intro sequence begins with an ultra-detailed, colorful street-level map view
 
 </details>
 
-## Entry 2193
+<a id="entry-2193"></a>
+## Entry 1779835124
 
 **ChatGPT Dot 3D Mascot Light Onboarding Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.6 s
 
-[Design guide](../guides/shots/2193/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1779835124/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Dot 3D Mascot Light Onboarding Animation” for my current project. Read Shots ID 2193 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/video.mp4. Review guides/shots/2193/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Dot 3D Mascot Light Onboarding Animation” for my current project. Look up OpenUI reference 1779835124 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/video.mp4. Review guides/references/1779835124/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ The onboarding flow initiates with a background color shift and the entrance of 
 
 </details>
 
-## Entry 2192
+<a id="entry-2192"></a>
+## Entry 1729999327
 
 **ChatGPT Dot 3D Mascot Dark Onboarding Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.9 s
 
-[Design guide](../guides/shots/2192/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1729999327/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Dot 3D Mascot Dark Onboarding Animation” for my current project. Read Shots ID 2192 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/video.mp4. Review guides/shots/2192/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Dot 3D Mascot Dark Onboarding Animation” for my current project. Look up OpenUI reference 1729999327 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/video.mp4. Review guides/references/1729999327/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ On screen load, a glowing dot scales up with a spring effect and floats upward, 
 
 </details>
 
-## Entry 2167
+<a id="entry-2167"></a>
+## Entry 1788546003
 
 **Plasma Deposit Received Balance Count Up Animation**　 ·　 [Play video](../library/by-app/Plasma/shots/2167-plasma-deposit-received-balance-count-up-animation/video.mp4)　 ·　 2160 × 2160　 ·　 17.4 s
 
-[Design guide](../guides/shots/2167/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1788546003/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Deposit Received Balance Count Up Animation” for my current project. Read Shots ID 2167 in library/index/shots.json and inspect library/by-app/Plasma/shots/2167-plasma-deposit-received-balance-count-up-animation/video.mp4. Review guides/shots/2167/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Deposit Received Balance Count Up Animation” for my current project. Look up OpenUI reference 1788546003 in library/index/shots.json and inspect library/by-app/Plasma/shots/2167-plasma-deposit-received-balance-count-up-animation/video.mp4. Review guides/references/1788546003/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ When a deposit is received, a dark card banner with a subtle glowing aura slides
 
 </details>
 
-## Entry 2165
+<a id="entry-2165"></a>
+## Entry 1316930259
 
 **Plasma Transaction Detail Sheet Open Interaction**　 ·　 [Play video](../library/by-app/Plasma/shots/2165-plasma-transaction-detail-sheet-open-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 22.6 s
 
-[Design guide](../guides/shots/2165/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1316930259/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Transaction Detail Sheet Open Interaction” for my current project. Read Shots ID 2165 in library/index/shots.json and inspect library/by-app/Plasma/shots/2165-plasma-transaction-detail-sheet-open-interaction/video.mp4. Review guides/shots/2165/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Transaction Detail Sheet Open Interaction” for my current project. Look up OpenUI reference 1316930259 in library/index/shots.json and inspect library/by-app/Plasma/shots/2165-plasma-transaction-detail-sheet-open-interaction/video.mp4. Review guides/references/1316930259/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ Tapping on a recent transaction item opens a floating detail bottom sheet that s
 
 </details>
 
-## Entry 2164
+<a id="entry-2164"></a>
+## Entry 1553735532
 
 **Plasma Add Money Sheet Coin Carousel Animation**　 ·　 [Play video](../library/by-app/Plasma/shots/2164-plasma-add-money-sheet-coin-carousel-animation/video.mp4)　 ·　 2160 × 2160　 ·　 18.9 s
 
-[Design guide](../guides/shots/2164/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1553735532/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Add Money Sheet Coin Carousel Animation” for my current project. Read Shots ID 2164 in library/index/shots.json and inspect library/by-app/Plasma/shots/2164-plasma-add-money-sheet-coin-carousel-animation/video.mp4. Review guides/shots/2164/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Add Money Sheet Coin Carousel Animation” for my current project. Look up OpenUI reference 1553735532 in library/index/shots.json and inspect library/by-app/Plasma/shots/2164-plasma-add-money-sheet-coin-carousel-animation/video.mp4. Review guides/references/1553735532/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ A financial deposit flow presented in an iOS bottom sheet where the header displ
 
 </details>
 
-## Entry 2152
+<a id="entry-2152"></a>
+## Entry 1312812182
 
 **Uber Year in Review Savings Story Counter Animation**　 ·　 [Play video](../library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.9 s
 
-[Design guide](../guides/shots/2152/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/references/1312812182/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Year in Review Savings Story Counter Animation” for my current project. Read Shots ID 2152 in library/index/shots.json and inspect library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/video.mp4. Review guides/shots/2152/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Year in Review Savings Story Counter Animation” for my current project. Look up OpenUI reference 1312812182 in library/index/shots.json and inspect library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/video.mp4. Review guides/references/1312812182/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This interaction showcases a data-driven recap within a story format. It opens w
 
 </details>
 
-## Entry 2151
+<a id="entry-2151"></a>
+## Entry 1681248771
 
 **Kuvera Stock Selection Interaction**　 ·　 [Play video](../library/by-app/Kuvera/shots/2151-kuvera-stock-selection-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.1 s
 
-[Design guide](../guides/shots/2151/DESIGN.md) · [App design](../guides/apps/kuvera-798da366/DESIGN.md)
+[Design guide](../guides/references/1681248771/DESIGN.md) · [App design](../guides/apps/kuvera-798da366/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kuvera Stock Selection Interaction” for my current project. Read Shots ID 2151 in library/index/shots.json and inspect library/by-app/Kuvera/shots/2151-kuvera-stock-selection-interaction/video.mp4. Review guides/shots/2151/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kuvera Stock Selection Interaction” for my current project. Look up OpenUI reference 1681248771 in library/index/shots.json and inspect library/by-app/Kuvera/shots/2151-kuvera-stock-selection-interaction/video.mp4. Review guides/references/1681248771/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ The interaction features a horizontal ticker of stock logos at the bottom of the
 
 </details>
 
-## Entry 2137
+<a id="entry-2137"></a>
+## Entry 1930968970
 
 **Plasma Card Setup Animation**　 ·　 [Play video](../library/by-app/Plasma/shots/2137-plasma-card-setup-animation/video.mp4)　 ·　 2160 × 2160　 ·　 19.7 s
 
-[Design guide](../guides/shots/2137/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1930968970/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Card Setup Animation” for my current project. Read Shots ID 2137 in library/index/shots.json and inspect library/by-app/Plasma/shots/2137-plasma-card-setup-animation/video.mp4. Review guides/shots/2137/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Card Setup Animation” for my current project. Look up OpenUI reference 1930968970 in library/index/shots.json and inspect library/by-app/Plasma/shots/2137-plasma-card-setup-animation/video.mp4. Review guides/references/1930968970/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ During account creation, a dark virtual card displays loading indicators and the
 
 </details>
 
-## Entry 2126
+<a id="entry-2126"></a>
+## Entry 1439893651
 
 **Plasma Duo Style Bottom Sheet Open Interaction**　 ·　 [Play video](../library/by-app/Plasma/shots/2126-plasma-duo-style-bottom-sheet-open-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.0 s
 
-[Design guide](../guides/shots/2126/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1439893651/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Duo Style Bottom Sheet Open Interaction” for my current project. Read Shots ID 2126 in library/index/shots.json and inspect library/by-app/Plasma/shots/2126-plasma-duo-style-bottom-sheet-open-interaction/video.mp4. Review guides/shots/2126/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Duo Style Bottom Sheet Open Interaction” for my current project. Look up OpenUI reference 1439893651 in library/index/shots.json and inspect library/by-app/Plasma/shots/2126-plasma-duo-style-bottom-sheet-open-interaction/video.mp4. Review guides/references/1439893651/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ Tapping an offer card on the dashboard triggers a fluid transition where the car
 
 </details>
 
-## Entry 2120
+<a id="entry-2120"></a>
+## Entry 1878214014
 
 **Revolut Create Close Pocket Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/2120/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1878214014/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Create Close Pocket Interaction” for my current project. Read Shots ID 2120 in library/index/shots.json and inspect library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/video.mp4. Review guides/shots/2120/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Create Close Pocket Interaction” for my current project. Look up OpenUI reference 1878214014 in library/index/shots.json and inspect library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/video.mp4. Review guides/references/1878214014/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ The user completes creating a pocket, triggering a seamless scale-and-fade trans
 
 </details>
 
-## Entry 2097
+<a id="entry-2097"></a>
+## Entry 1327194006
 
 **Revolut Number of Transactions Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.2 s
 
-[Design guide](../guides/shots/2097/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1327194006/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Number of Transactions Interaction” for my current project. Read Shots ID 2097 in library/index/shots.json and inspect library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/video.mp4. Review guides/shots/2097/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Number of Transactions Interaction” for my current project. Look up OpenUI reference 1327194006 in library/index/shots.json and inspect library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/video.mp4. Review guides/references/1327194006/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Tapping through a bottom numeric segmented control (1 through 5) updates the lay
 
 </details>
 
-## Entry 2091
+<a id="entry-2091"></a>
+## Entry 1547541080
 
 **Recollect Pro Bottom Sheet to Page Interaction**　 ·　 [Play video](../library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.6 s
 
-[Design guide](../guides/shots/2091/DESIGN.md) · [App design](../guides/apps/recollect-10215d76/DESIGN.md)
+[Design guide](../guides/references/1547541080/DESIGN.md) · [App design](../guides/apps/recollect-10215d76/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Recollect Pro Bottom Sheet to Page Interaction” for my current project. Read Shots ID 2091 in library/index/shots.json and inspect library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/video.mp4. Review guides/shots/2091/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Recollect Pro Bottom Sheet to Page Interaction” for my current project. Look up OpenUI reference 1547541080 in library/index/shots.json and inspect library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/video.mp4. Review guides/references/1547541080/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ A compact paywall bottom sheet titled Recollect Pro transitions into a comprehen
 
 </details>
 
-## Entry 2074
+<a id="entry-2074"></a>
+## Entry 1372240287
 
 **Moods Faster Pills Morph Expand Interaction**　 ·　 [Play video](../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.0 s
 
-[Design guide](../guides/shots/2074/DESIGN.md) · [App design](../guides/apps/moods-faster-690e9e20/DESIGN.md)
+[Design guide](../guides/references/1372240287/DESIGN.md) · [App design](../guides/apps/moods-faster-690e9e20/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Moods Faster Pills Morph Expand Interaction” for my current project. Read Shots ID 2074 in library/index/shots.json and inspect library/by-app/Moods Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4. Review guides/shots/2074/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Moods Faster Pills Morph Expand Interaction” for my current project. Look up OpenUI reference 1372240287 in library/index/shots.json and inspect library/by-app/Moods Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4. Review guides/references/1372240287/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ In a mood logging interface, five colored capsule pills sit horizontally across 
 
 </details>
 
-## Entry 2068
+<a id="entry-2068"></a>
+## Entry 1925098757
 
 **Trackables Card Morph to Screen Interaction**　 ·　 [Play video](../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.0 s
 
-[Design guide](../guides/shots/2068/DESIGN.md) · [App design](../guides/apps/trackables-836a09ee/DESIGN.md)
+[Design guide](../guides/references/1925098757/DESIGN.md) · [App design](../guides/apps/trackables-836a09ee/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trackables Card Morph to Screen Interaction” for my current project. Read Shots ID 2068 in library/index/shots.json and inspect library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/video.mp4. Review guides/shots/2068/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trackables Card Morph to Screen Interaction” for my current project. Look up OpenUI reference 1925098757 in library/index/shots.json and inspect library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/video.mp4. Review guides/references/1925098757/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ From a dark-mode health dashboard grid, tapping any metric card smoothly expands
 
 </details>
 
-## Entry 2058
+<a id="entry-2058"></a>
+## Entry 1071241581
 
 **Pool Grid to Screenshot Morph Interaction**　 ·　 [Play video](../library/by-app/Pool/shots/2058-pool-grid-to-screenshot-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/2058/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
+[Design guide](../guides/references/1071241581/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Grid to Screenshot Morph Interaction” for my current project. Read Shots ID 2058 in library/index/shots.json and inspect library/by-app/Pool/shots/2058-pool-grid-to-screenshot-morph-interaction/video.mp4. Review guides/shots/2058/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Grid to Screenshot Morph Interaction” for my current project. Look up OpenUI reference 1071241581 in library/index/shots.json and inspect library/by-app/Pool/shots/2058-pool-grid-to-screenshot-morph-interaction/video.mp4. Review guides/references/1071241581/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ Tapping a screenshot in a three-column gallery springs it smoothly into a full-s
 
 </details>
 
-## Entry 2056
+<a id="entry-2056"></a>
+## Entry 1129711171
 
 **X Create New Folder Sheet Interaction**　 ·　 [Play video](../library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.6 s
 
-[Design guide](../guides/shots/2056/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/references/1129711171/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Create New Folder Sheet Interaction” for my current project. Read Shots ID 2056 in library/index/shots.json and inspect library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/video.mp4. Review guides/shots/2056/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Create New Folder Sheet Interaction” for my current project. Look up OpenUI reference 1129711171 in library/index/shots.json and inspect library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/video.mp4. Review guides/references/1129711171/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ Tapping bookmark triggers a floating confirmation toast with an &#x27;Add to Fol
 
 </details>
 
-## Entry 0239
+<a id="entry-0239"></a>
+## Entry 1732880135
 
 **Mindllama Streak**　 ·　 [Play video](../library/by-app/Mindllama/shots/0239-mindllama-streak/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/0239/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
+[Design guide](../guides/references/1732880135/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Streak” for my current project. Read Shots ID 0239 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0239-mindllama-streak/video.mp4. Review guides/shots/0239/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Streak” for my current project. Look up OpenUI reference 1732880135 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0239-mindllama-streak/video.mp4. Review guides/references/1732880135/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ Upon navigating to the Activity screen, the streak counter is highlighted by a c
 
 </details>
 
-## Entry 0234
+<a id="entry-0234"></a>
+## Entry 1155399520
 
 **Babbel Find Level Quiz**　 ·　 [Play video](../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4)　 ·　 2000 × 2000　 ·　 26.9 s
 
-[Design guide](../guides/shots/0234/DESIGN.md) · [App design](../guides/apps/babbel-a2a4d008/DESIGN.md)
+[Design guide](../guides/references/1155399520/DESIGN.md) · [App design](../guides/apps/babbel-a2a4d008/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Babbel Find Level Quiz” for my current project. Read Shots ID 0234 in library/index/shots.json and inspect library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4. Review guides/shots/0234/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Babbel Find Level Quiz” for my current project. Look up OpenUI reference 1155399520 in library/index/shots.json and inspect library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4. Review guides/references/1155399520/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

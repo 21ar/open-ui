@@ -1,4 +1,4 @@
-# Shots 0768 · Spotify Podcast Card Preview Sound Wave Animation · Poster
+# Shots 1178424159 · Spotify Podcast Card Preview Sound Wave Animation · Poster
 
 <img src="../../../library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0768 · Spotify Podcast Card Preview Sound Wave Animation](../../shots/0768/DESIGN.md)
+- Poster · [Shots 1178424159 · Spotify Podcast Card Preview Sound Wave Animation](../../references/1178424159/DESIGN.md)
 
 When the user taps the preview episode button on a podcast card, the card expands vertically. The podcast cover art becomes the background for a dynamic, circular sound wave visualizer that pulses in real-time. Simultaneously, synchronized text captions fade and slide up at the bottom of the card, providing a visual and textual preview of the audio content.
 

@@ -1,4 +1,4 @@
-# Shots 0569 · Superchat Splash · Poster
+# Shots 1090677313 · Superchat Splash · Poster
 
 <img src="../../../library/by-app/Superchat/shots/0569-superchat-welcome-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0569 · Superchat Splash](../../shots/0569/DESIGN.md)
+- Poster · [Shots 1090677313 · Superchat Splash](../../references/1090677313/DESIGN.md)
 
 Upon launching the app, several Memoji characters slide in from the screen edges to surround a central &#x27;S&#x27; logo. Simultaneously, a clean white onboarding card slides up from the bottom of the screen. The card contains a welcome message, a &#x27;Get started&#x27; button, and legal terms. The entire transition uses a spring-based easing that gives the elements a playful, physical bounce as they settle into their final positions.
 

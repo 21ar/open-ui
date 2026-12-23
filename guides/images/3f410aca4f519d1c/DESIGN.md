@@ -1,4 +1,4 @@
-# Shots 0494 · Dtd Sounds Tooltips · Poster
+# Shots 1028933546 · Dtd Sounds Tooltips · Poster
 
 <img src="../../../library/by-app/Dtd%20Sounds/shots/0494-dtd-sounds-tooltips/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0494 · Dtd Sounds Tooltips](../../shots/0494/DESIGN.md)
+- Poster · [Shots 1028933546 · Dtd Sounds Tooltips](../../references/1028933546/DESIGN.md)
 
 The interaction showcases an onboarding sequence where dark, high-contrast tooltips appear over a light, illustrated interface. Each tooltip scales up and fades in with a subtle spring effect, pointing to specific UI elements like the sound selector and weather widget. Tapping the close button scales the tooltip down and fades it out, immediately triggering the next tooltip in the sequence.
 

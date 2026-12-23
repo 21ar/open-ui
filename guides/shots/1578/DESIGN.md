@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lumy](../../apps/lumy-8e5d1cbd/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1578)
+[Open UI](../../../README.md) · [Lumy](../../apps/lumy-8e5d1cbd/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1838202380)
 
-# Shots 1578 · Lumy Pick Mode Sheet Interaction
+# Shots 1838202380 · Lumy Pick Mode Sheet Interaction
 
 [<img src="../../../library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/video.mp4)
 

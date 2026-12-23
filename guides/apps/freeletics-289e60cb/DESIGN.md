@@ -8,6 +8,8 @@
 
 Freeletics provides personalized digital workout plans for bodyweight training, running, and weights to help users build fitness habits anywhere. Its setup and onboarding include animated line graphs, rolling-digit number tickers, and spinning circular loaders.
 
+**OpenUI reference:** 2373592637
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 6.77 s
@@ -16,24 +18,24 @@ Onboarding (3) · Progress (3) · Setup (3) · Text (3) · Workout (3) · Fade (
 
 ## Input and response
 
-- [Shots 0377](../../shots/0377/DESIGN.md) · This sequential transition guides the user through the automated setup process, providing clear visual feedback of progress.
-- [Shots 0380](../../shots/0380/DESIGN.md) · During the onboarding setup, the app displays a dynamic line graph representing the user&#x27;s fitness journey.
+- [Shots 1358038699](../../references/1358038699/DESIGN.md) · This sequential transition guides the user through the automated setup process, providing clear visual feedback of progress.
+- [Shots 1769344476](../../references/1769344476/DESIGN.md) · During the onboarding setup, the app displays a dynamic line graph representing the user&#x27;s fitness journey.
 
 ## Patterns to study
 
-### [Freeletics Setup Graph](../../shots/0380/DESIGN.md)
+### [Freeletics Setup Graph](../../references/1769344476/DESIGN.md)
 
 [<img src="../../../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/image-0.png" width="184" alt="Reference">](../../../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/video.mp4)
 
 During the onboarding setup, the app displays a dynamic line graph representing the user&#x27;s fitness journey. The graph lines draw themselves sequentially in segments, accompanied by fading text labels that highlight different milestones like &#x27;Develop your fitness routine&#x27;, &#x27;Burn fat, lose weight&#x27;, and &#x27;Hit your personal goals&#x27;. Once the drawing completes, a comparison between &#x27;with Freeletics&#x27; and &#x27;without Freeletics&#x27; is revealed, and a primary action button slides up from the bottom of the screen.
 
-### [Freeletics Coach Setup Loader](../../shots/0377/DESIGN.md)
+### [Freeletics Coach Setup Loader](../../references/1358038699/DESIGN.md)
 
 [<img src="../../../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/image-0.png" width="184" alt="Reference">](../../../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/video.mp4)
 
 The interaction begins with a splash screen featuring the Freeletics logo, which transitions into a personalized setup screen. A circular dot loader spins continuously at the top. Below, three checklist items represent the setup progress. Each item starts with a three-dot loading animation that pulses. Once an item completes, the dots crossfade into a checkmark icon that scales up with a subtle spring bounce. This sequential transition guides the user through the automated setup process, providing clear visual feedback of progress.
 
-### [Freeletics Stats Text Animation](../../shots/0379/DESIGN.md)
+### [Freeletics Stats Text Animation](../../references/1594197565/DESIGN.md)
 
 [<img src="../../../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#E9ECEF` `#E8EAEE` `#CACDD0`
 
 ## All examples
 
-- [Shots 0380 · Freeletics Setup Graph](../../shots/0380/DESIGN.md) · [Video](../../../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/video.mp4)
-- [Shots 0379 · Freeletics Stats Text Animation](../../shots/0379/DESIGN.md) · [Video](../../../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/video.mp4)
-- [Shots 0377 · Freeletics Coach Setup Loader](../../shots/0377/DESIGN.md) · [Video](../../../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/video.mp4)
+- [Shots 1769344476 · Freeletics Setup Graph](../../references/1769344476/DESIGN.md) · [Video](../../../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/video.mp4)
+- [Shots 1594197565 · Freeletics Stats Text Animation](../../references/1594197565/DESIGN.md) · [Video](../../../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/video.mp4)
+- [Shots 1358038699 · Freeletics Coach Setup Loader](../../references/1358038699/DESIGN.md) · [Video](../../../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/video.mp4)

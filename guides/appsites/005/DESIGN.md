@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stripe Press](../../apps/stripe-press-e658abed/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-005)
+[Open UI](../../../README.md) · [Stripe Press](../../apps/stripe-press-e658abed/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3640305257)
 
-# App Sites 005 · Stripe Press 3D Book Rotation Interaction
+# App Sites 3640305257 · Stripe Press 3D Book Rotation Interaction
 
 [<img src="../../../library/by-app/Stripe%20Press/appsites/005-stripe-press-3d-book-rotation-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Stripe%20Press/appsites/005-stripe-press-3d-book-rotation-interaction/video.mp4)
 

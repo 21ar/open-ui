@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-2021)
+[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1408456696)
 
-# Shots 2021 · Recollect Logo Morph to Features Animation
+# Shots 1408456696 · Recollect Logo Morph to Features Animation
 
 [<img src="../../../library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/video.mp4)
 

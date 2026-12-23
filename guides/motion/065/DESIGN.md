@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-065)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4493638805)
 
-# Motion 065 · Perplexity Comet Browser by Studio Freight
+# Motion 4493638805 · Perplexity Comet Browser by Studio Freight
 
 [<img src="../../../library/by-app/Perplexity/motion/065-perplexity-comet-browser-by-studio-freight/image-2.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/motion/065-perplexity-comet-browser-by-studio-freight/video.mp4)
 

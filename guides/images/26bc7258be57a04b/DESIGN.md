@@ -1,4 +1,4 @@
-# Shots 0350 · OK Video Delete Clip Action · Poster
+# Shots 1929050738 · OK Video Delete Clip Action · Poster
 
 <img src="../../../library/by-app/OK%20Video/shots/0350-ok-video-delete-clip-action/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0350 · OK Video Delete Clip Action](../../shots/0350/DESIGN.md)
+- Poster · [Shots 1929050738 · OK Video Delete Clip Action](../../references/1929050738/DESIGN.md)
 
 Tapping the scissor icon deletes the latest video clip. The corresponding segment on the top progress bar collapses horizontally to zero width while the duration text updates, providing instant feedback of the deletion.
 

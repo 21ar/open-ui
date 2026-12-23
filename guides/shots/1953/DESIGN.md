@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1953)
+[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1691100190)
 
-# Shots 1953 · Cosmos Share Shots Carousel Swipe Interaction
+# Shots 1691100190 · Cosmos Share Shots Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/video.mp4)
 

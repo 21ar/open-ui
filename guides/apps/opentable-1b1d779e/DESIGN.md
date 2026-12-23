@@ -8,6 +8,8 @@
 
 OpenTable is a food and drink app for discovering restaurants and booking tables around the world. The interface uses a branded splash screen that scales and fades to reveal the home screen layout.
 
+**OpenUI reference:** 2722102982
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.67 s
@@ -16,7 +18,7 @@ Color (1) · Fade (1) · Intro (1) · Logo (1) · Navigation Bar (1) · Reveal (
 
 ## Patterns to study
 
-### [OpenTable Splash](../../shots/1534/DESIGN.md)
+### [OpenTable Splash](../../references/1479657722/DESIGN.md)
 
 [<img src="../../../library/by-app/OpenTable/shots/1534-opentable-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#CF2833` `#CC2833` `#F3D4D8`
 
 ## All examples
 
-- [Shots 1534 · OpenTable Splash](../../shots/1534/DESIGN.md) · [Video](../../../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4)
+- [Shots 1479657722 · OpenTable Splash](../../references/1479657722/DESIGN.md) · [Video](../../../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4)

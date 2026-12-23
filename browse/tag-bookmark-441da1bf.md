@@ -2,4 +2,4 @@
 
 # Bookmark
 
-- Motion · [Threads by Studio NARI](motion-4.md#entry-030)
+- Motion · [Threads by Studio NARI](motion-4.md#entry-4419835632)

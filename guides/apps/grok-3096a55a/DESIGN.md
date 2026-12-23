@@ -8,6 +8,8 @@
 
 Grok is an AI assistant built to answer questions, write code, and generate images in real time. The app uses spinning carousels, pulsing ambient glows, and sliding menus that open over blurred backgrounds.
 
+**OpenUI reference:** 2828330912
+
 ## Interaction vocabulary
 
 12 distinct recordings · median clip length 6.56 s
@@ -16,26 +18,26 @@ AI (12) · Fade (10) · Button (7) · Bottom Sheet (6) · Chat (6) · Slide (6) 
 
 ## Input and response
 
-- [Shots 1015](../../shots/1015/DESIGN.md) · When the user taps the plus icon next to the chat input, the keyboard smoothly slides down out of view while the main chat interface blurs into the background.
-- [Shots 1021](../../shots/1021/DESIGN.md) · This staggered entrance keeps the initial layout clean and focuses the user&#x27;s attention on the primary interactive elements first, before presenting the required legal agreement.
-- [Shots 1025](../../shots/1025/DESIGN.md) · This subtle vertical translation combined with a soft crossfade keeps the interface dynamic and engaging without distracting the user from typing.
-- [Shots 1029](../../shots/1029/DESIGN.md) · Immediately following, the subtitle &#x27;Understand the universe_&#x27; is revealed character-by-character, mimicking a terminal typing effect with a trailing underscore cursor.
+- [Shots 1127289636](../../references/1127289636/DESIGN.md) · When the user taps the plus icon next to the chat input, the keyboard smoothly slides down out of view while the main chat interface blurs into the background.
+- [Shots 1547477524](../../references/1547477524/DESIGN.md) · This staggered entrance keeps the initial layout clean and focuses the user&#x27;s attention on the primary interactive elements first, before presenting the required legal agreement.
+- [Shots 1318370325](../../references/1318370325/DESIGN.md) · This subtle vertical translation combined with a soft crossfade keeps the interface dynamic and engaging without distracting the user from typing.
+- [Shots 1843887053](../../references/1843887053/DESIGN.md) · Immediately following, the subtitle &#x27;Understand the universe_&#x27; is revealed character-by-character, mimicking a terminal typing effect with a trailing underscore cursor.
 
 ## Patterns to study
 
-### [Grok App Connected Pulse Animation](../../shots/2017/DESIGN.md)
+### [Grok App Connected Pulse Animation](../../references/1390420469/DESIGN.md)
 
 [<img src="../../../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4)
 
 Upon successfully linking a Gmail account within Grok, an ambient circular glow gently expands and pulses behind the Gmail icon inside a dark modal sheet. Subordinate text confirming &#x27;Gmail is connected&#x27; slides up slightly while fading in, followed by the appearance of the bottom primary CTA button &#x27;Chat with Grok&#x27;.
 
-### [Grok Pull Down to Go Back Interaction](../../shots/1541/DESIGN.md)
+### [Grok Pull Down to Go Back Interaction](../../references/1211154797/DESIGN.md)
 
 [<img src="../../../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4)
 
 The interaction starts with a tap on a gallery card, which triggers a shared-element expansion where the image grows to fill the screen. To return to the grid, the user performs a pull-down gesture. During the drag, the full-screen view scales down and follows the finger&#x27;s movement, revealing the original grid underneath. When released, the view snaps back into its specific grid cell using spring physics, maintaining a clear spatial relationship between the detail view and the gallery.
 
-### [Grok Voice Speed Slider Interaction](../../shots/1522/DESIGN.md)
+### [Grok Voice Speed Slider Interaction](../../references/1969117841/DESIGN.md)
 
 [<img src="../../../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4)
 
@@ -53,15 +55,15 @@ Frequently sampled colors across the clips include `#F7F5F6` `#111111` `#0F0C10`
 
 ## All examples
 
-- [Shots 2017 · Grok App Connected Pulse Animation](../../shots/2017/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4)
-- [Shots 1991 · Grok Tool Connected Pulse Animation](../../shots/1991/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/video.mp4)
-- [Shots 1990 · Grok Connect Tools Logo Carousel Spin Animation](../../shots/1990/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4)
-- [Shots 1952 · Grok App Icons in Sheet Arc Animation](../../shots/1952/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/video.mp4)
-- [Shots 1541 · Grok Pull Down to Go Back Interaction](../../shots/1541/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4)
-- [Shots 1526 · Grok AI Voice Download Spinner Loader Animation](../../shots/1526/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/video.mp4)
-- [Shots 1522 · Grok Voice Speed Slider Interaction](../../shots/1522/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4)
-- [Shots 1157 · Grok Voice Gradient Animation](../../shots/1157/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/video.mp4)
-- [Shots 1029 · Grok Sign In Text Animation](../../shots/1029/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/video.mp4)
-- [Shots 1025 · Grok New Chat Suggestions Pop Interaction](../../shots/1025/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4)
-- [Shots 1021 · Grok App Launch Fade Interaction](../../shots/1021/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4)
-- [Shots 1015 · Grok Chat Menu Interaction](../../shots/1015/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4)
+- [Shots 1390420469 · Grok App Connected Pulse Animation](../../references/1390420469/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4)
+- [Shots 1256782441 · Grok Tool Connected Pulse Animation](../../references/1256782441/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/video.mp4)
+- [Shots 1903072079 · Grok Connect Tools Logo Carousel Spin Animation](../../references/1903072079/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4)
+- [Shots 1268780485 · Grok App Icons in Sheet Arc Animation](../../references/1268780485/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/video.mp4)
+- [Shots 1211154797 · Grok Pull Down to Go Back Interaction](../../references/1211154797/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4)
+- [Shots 1678478018 · Grok AI Voice Download Spinner Loader Animation](../../references/1678478018/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/video.mp4)
+- [Shots 1969117841 · Grok Voice Speed Slider Interaction](../../references/1969117841/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4)
+- [Shots 1559466497 · Grok Voice Gradient Animation](../../references/1559466497/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/video.mp4)
+- [Shots 1843887053 · Grok Sign In Text Animation](../../references/1843887053/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/video.mp4)
+- [Shots 1318370325 · Grok New Chat Suggestions Pop Interaction](../../references/1318370325/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4)
+- [Shots 1547477524 · Grok App Launch Fade Interaction](../../references/1547477524/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4)
+- [Shots 1127289636 · Grok Chat Menu Interaction](../../references/1127289636/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4)

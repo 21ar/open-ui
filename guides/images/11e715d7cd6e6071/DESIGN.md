@@ -1,4 +1,4 @@
-# Shots 1762 · Methods Intro Image Stats Pop Animation · Poster
+# Shots 1040773863 · Methods Intro Image Stats Pop Animation · Poster
 
 <img src="../../../library/by-app/Methods/shots/1762-methods-intro-image-stats-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1762 · Methods Intro Image Stats Pop Animation](../../shots/1762/DESIGN.md)
+- Poster · [Shots 1040773863 · Methods Intro Image Stats Pop Animation](../../references/1040773863/DESIGN.md)
 
 During the onboarding flow, a series of video cards automatically carousel from right to left. Shortly after each card settles, two stat badges representing payouts and views pop out from behind the card with a lively spring animation. The left badge appears first, followed closely by the right badge in a subtle staggered sequence. The badges scale and slide outwards, overshooting their final positions before settling, creating a playful and rewarding feel.
 

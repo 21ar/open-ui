@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1385)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1797695740)
 
-# Shots 1385 · Family Stealth Mode Shimmer Effect Interaction
+# Shots 1797695740 · Family Stealth Mode Shimmer Effect Interaction
 
 [<img src="../../../library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/video.mp4)
 

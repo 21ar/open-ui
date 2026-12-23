@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Medium](../../apps/medium-d404968e/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0443)
+[Open UI](../../../README.md) · [Medium](../../apps/medium-d404968e/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1100685695)
 
-# Shots 0443 · Medium Clap Count Pop
+# Shots 1100685695 · Medium Clap Count Pop
 
 [<img src="../../../library/by-app/Medium/shots/0443-medium-clap-count-pop/image-0.png" width="260" alt="Reference">](../../../library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4)
 

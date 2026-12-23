@@ -8,6 +8,8 @@
 
 Thrum is a health and fitness app that uses tactile vibrations and ambient sounds to help users meditate. The interface features horizontal carousels with morphing background shapes, multi-step onboarding flows with slide transitions, and custom wheel pickers.
 
+**OpenUI reference:** 2867153305
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 18.49 s
@@ -16,17 +18,17 @@ Button (2) · Fade (2) · Illustration (2) · Picker (2) · Slide (2) · Text (2
 
 ## Input and response
 
-- [Shots 0442](../../shots/0442/DESIGN.md) · Users swipe left or right to transition between different &#x27;feelings&#x27;.
+- [Shots 1430513115](../../references/1430513115/DESIGN.md) · Users swipe left or right to transition between different &#x27;feelings&#x27;.
 
 ## Patterns to study
 
-### [Thrum Browse Feelings Carousel](../../shots/0442/DESIGN.md)
+### [Thrum Browse Feelings Carousel](../../references/1430513115/DESIGN.md)
 
 [<img src="../../../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/image-0.png" width="184" alt="Reference">](../../../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/video.mp4)
 
 This interaction showcases a horizontal carousel used to browse ambient soundscapes. Users swipe left or right to transition between different &#x27;feelings&#x27;. Each card features a unique, animated vector illustration (such as a swinging pendulum clock or exploding fireworks) set against a soft, colored background blob. During the swipe, the background blob smoothly morphs its shape and crossfades its color, while the text labels slide horizontally with a subtle springy overshoot. The active item scales up slightly, creating a tactile and delightful browsing experience.
 
-### [Thrum Get Started Steps Story Slides](../../shots/0441/DESIGN.md)
+### [Thrum Get Started Steps Story Slides](../../references/1636684736/DESIGN.md)
 
 [<img src="../../../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/image-0.png" width="184" alt="Reference">](../../../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#E4E2E5` `#F6C4C6`
 
 ## All examples
 
-- [Shots 0442 · Thrum Browse Feelings Carousel](../../shots/0442/DESIGN.md) · [Video](../../../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/video.mp4)
-- [Shots 0441 · Thrum Get Started Steps Story Slides](../../shots/0441/DESIGN.md) · [Video](../../../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/video.mp4)
+- [Shots 1430513115 · Thrum Browse Feelings Carousel](../../references/1430513115/DESIGN.md) · [Video](../../../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/video.mp4)
+- [Shots 1636684736 · Thrum Get Started Steps Story Slides](../../references/1636684736/DESIGN.md) · [Video](../../../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/video.mp4)

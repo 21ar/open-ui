@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [World App](../../apps/world-app-3a922e48/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0723)
+[Open UI](../../../README.md) · [World App](../../apps/world-app-3a922e48/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1853592515)
 
-# Shots 0723 · World App Intro Logo Pluse Animation
+# Shots 1853592515 · World App Intro Logo Pluse Animation
 
 [<img src="../../../library/by-app/World%20App/shots/0723-world-app-intro-logo-pluse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/World%20App/shots/0723-world-app-intro-logo-pluse-animation/video.mp4)
 

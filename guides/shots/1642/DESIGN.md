@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1642)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1404336794)
 
-# Shots 1642 · Threads Media Drag to Arrange Interaction
+# Shots 1404336794 · Threads Media Drag to Arrange Interaction
 
 [<img src="../../../library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/video.mp4)
 

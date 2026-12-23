@@ -1,4 +1,4 @@
-# Shots 0909 · Fitness Wrapped Steps Count Up Animation · Poster
+# Shots 1411828184 · Fitness Wrapped Steps Count Up Animation · Poster
 
 <img src="../../../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0909 · Fitness Wrapped Steps Count Up Animation](../../shots/0909/DESIGN.md)
+- Poster · [Shots 1411828184 · Fitness Wrapped Steps Count Up Animation](../../references/1411828184/DESIGN.md)
 
 Upon loading, a large step counter rapidly cycles through numbers with a heavy vertical motion blur and neon green glow. The numbers decelerate and snap into the final count, followed by a staggered fade and slide up of the supporting text below.
 

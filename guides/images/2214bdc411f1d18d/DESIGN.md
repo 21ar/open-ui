@@ -1,4 +1,4 @@
-# Shots 0700 · Luminar Contrast Wiggly Slider · Poster
+# Shots 1435726604 · Luminar Contrast Wiggly Slider · Poster
 
 <img src="../../../library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0700 · Luminar Contrast Wiggly Slider](../../shots/0700/DESIGN.md)
+- Poster · [Shots 1435726604 · Luminar Contrast Wiggly Slider](../../references/1435726604/DESIGN.md)
 
 In the Luminar photo editing interface, adjusting the contrast slider dynamically alters the visual representation of the track. When the slider handle is dragged to the far left, the track is a flat, straight line. As the user scrubs the handle to the right, the line morphs into a sine wave, with its amplitude increasing proportionally to the slider&#x27;s value. This real-time visual feedback playfully and intuitively represents the concept of contrast.
 

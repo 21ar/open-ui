@@ -1,4 +1,4 @@
-# Shots 1566 · Queue Seen Haven&#x27;t Seen Swipe Interaction · Poster
+# Shots 1003793425 · Queue Seen Haven&#x27;t Seen Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1566 · Queue Seen Haven&#x27;t Seen Swipe Interaction](../../shots/1566/DESIGN.md)
+- Poster · [Shots 1003793425 · Queue Seen Haven&#x27;t Seen Swipe Interaction](../../references/1003793425/DESIGN.md)
 
 This interaction features a fast-paced movie discovery flow where users swipe through a card stack. Swiping left or right triggers directional feedback icons that fade and scale. When a movie is marked as &#x27;Seen it&#x27; (swiped right), the card thumbnail shrinks and flies toward a counter in the bottom right corner. A circular timer in the bottom left pulses as it counts down. Upon completion, the collected thumbnails transition from the bottom corner into a vertical list using a shared-element animation, accompanied by a burst of confetti and staggered list entry.
 

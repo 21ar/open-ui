@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Sunday](../../apps/sunday-bc5dd045/DESIGN.md)
-- Supporting image · [Motion 022 · Sunday by Standard Projects](../../motion/022/DESIGN.md)
+- Supporting image · [Motion 4787613350 · Sunday by Standard Projects](../../references/4787613350/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0549)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1652307974)
 
-# Shots 0549 · Family Remove Wallet Interaction
+# Shots 1652307974 · Family Remove Wallet Interaction
 
 [<img src="../../../library/by-app/Family/shots/0549-family-remove-wallet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0549-family-remove-wallet-interaction/video.mp4)
 

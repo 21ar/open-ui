@@ -1,4 +1,4 @@
-# Shots 2064 · ChatGPT Plus Get Started Value Prop Story Interaction · Poster
+# Shots 1874926392 · ChatGPT Plus Get Started Value Prop Story Interaction · Poster
 
 <img src="../../../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2064 · ChatGPT Plus Get Started Value Prop Story Interaction](../../shots/2064/DESIGN.md)
+- Poster · [Shots 1874926392 · ChatGPT Plus Get Started Value Prop Story Interaction](../../references/1874926392/DESIGN.md)
 
 A full-screen value proposition walkthrough introduces ChatGPT Plus features across multiple sequential steps. Tapping the primary bottom button (&#x27;Get started&#x27;, then &#x27;Next&#x27;, then &#x27;Finish&#x27;) transitions between value proposition slides. Each slide pairs a distinct 3D visual graphic with subtle idle float animation and concise feature copy, accompanied by a vertical progress indicator along the left edge.
 

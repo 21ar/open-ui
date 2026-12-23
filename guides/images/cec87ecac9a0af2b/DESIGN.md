@@ -1,4 +1,4 @@
-# Shots 1500 · AllTrails Achievements Badges Swipe Interaction · Poster
+# Shots 1492781262 · AllTrails Achievements Badges Swipe Interaction · Poster
 
 <img src="../../../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1500 · AllTrails Achievements Badges Swipe Interaction](../../shots/1500/DESIGN.md)
+- Poster · [Shots 1492781262 · AllTrails Achievements Badges Swipe Interaction](../../references/1492781262/DESIGN.md)
 
 This interaction features a horizontal carousel of achievement badges. As the user swipes, the central badge scales up to its full size while the adjacent badges scale down and recede. The movement is fluid, utilizing spring physics for a natural snapping feel. The text labels and statistics below the badges update dynamically to match the centered item, creating a cohesive showcase of user rewards.
 

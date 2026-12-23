@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Todd Hamilton](../../apps/todd-hamilton-e0610c8d/DESIGN.md)
-- Supporting image · [App Sites 034 · Todd Hamilton Retro Mac Page Zoom Interaction](../../appsites/034/DESIGN.md)
+- Supporting image · [App Sites 3275713340 · Todd Hamilton Retro Mac Page Zoom Interaction](../../references/3275713340/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Lovable](../../apps/lovable-8e519ea9/DESIGN.md)
-- Supporting image · [Motion 049 · Lovable by Primary](../../motion/049/DESIGN.md)
+- Supporting image · [Motion 4522886356 · Lovable by Primary](../../references/4522886356/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

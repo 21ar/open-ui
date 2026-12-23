@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Blank Street](../../apps/blank-street-413e0226/DESIGN.md)
-- Supporting image · [Motion 182 · Blank Street by Wolff Olins](../../motion/182/DESIGN.md)
+- Supporting image · [Motion 4057770435 · Blank Street by Wolff Olins](../../references/4057770435/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

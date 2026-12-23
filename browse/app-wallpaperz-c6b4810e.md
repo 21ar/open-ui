@@ -4,7 +4,7 @@
 
 # WallpaperZ
 
-[Read DESIGN.md](../guides/apps/wallpaperz-c6b4810e/DESIGN.md)
+**Reference 2411871875** · [Read DESIGN.md](../guides/references/2411871875/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4"><img src="../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallpaperz-c6b4810e.md"><strong>WallpaperZ</strong></a><br><a href="../browse/shots-54.md#entry-0618">WallpaperZ 3D Circular Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4"><img src="../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallpaperz-c6b4810e.md"><strong>WallpaperZ</strong></a><br><a href="../browse/shots-54.md#entry-1670940352">WallpaperZ 3D Circular Slider Interaction</a></td></tr>
 </table>
 

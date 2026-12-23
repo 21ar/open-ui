@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Universal Music Publishing Group](../../apps/universal-music-publishing-group-f84edf2b/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-105)
+[Open UI](../../../README.md) · [Universal Music Publishing Group](../../apps/universal-music-publishing-group-f84edf2b/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4806426045)
 
-# Motion 105 · Universal Music Publishing Group by GrandArmy
+# Motion 4806426045 · Universal Music Publishing Group by GrandArmy
 
 [<img src="../../../library/by-app/Universal%20Music%20Publishing%20Group/motion/105-universal-music-publishing-group-by-grandarmy/image-2.png" width="260" alt="Reference">](../../../library/by-app/Universal%20Music%20Publishing%20Group/motion/105-universal-music-publishing-group-by-grandarmy/video.mp4)
 

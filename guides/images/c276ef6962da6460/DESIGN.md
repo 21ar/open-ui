@@ -1,4 +1,4 @@
-# Shots 0090 · Timepage Slide to Calendar View · Poster
+# Shots 1728016180 · Timepage Slide to Calendar View · Poster
 
 <img src="../../../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0090 · Timepage Slide to Calendar View](../../shots/0090/DESIGN.md)
+- Poster · [Shots 1728016180 · Timepage Slide to Calendar View](../../references/1728016180/DESIGN.md)
 
 This interaction demonstrates a seamless transition between two primary calendar views. Swiping horizontally drags the monthly calendar grid off-screen to the left while pulling in a stacked, vertical timeline of days from the right. The transition is highly responsive to the user&#x27;s touch, acting as a scrubbed animation that snaps elegantly into place once the gesture threshold is crossed. The vertical day blocks slide in with a subtle stagger, creating a sense of depth and physical weight.
 

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [air up by Mother Design](../../motion/173/DESIGN.md)
+### [air up by Mother Design](../../references/4362889138/DESIGN.md)
 
 [<img src="../../../library/by-app/air%20up/motion/173-air-up-by-mother-design/image-2.png" width="184" alt="Reference">](../../../library/by-app/air%20up/motion/173-air-up-by-mother-design/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FD8FBF` `#FD90BE` `#FAF7F4`
 
 ## All examples
 
-- [Motion 173 · air up by Mother Design](../../motion/173/DESIGN.md) · [Video](../../../library/by-app/air%20up/motion/173-air-up-by-mother-design/video.mp4)
+- [Motion 4362889138 · air up by Mother Design](../../references/4362889138/DESIGN.md) · [Video](../../../library/by-app/air%20up/motion/173-air-up-by-mother-design/video.mp4)

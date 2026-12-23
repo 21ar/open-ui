@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [grug](../../apps/grug-a76435c0/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2016)
+[Open UI](../../../README.md) · [grug](../../apps/grug-a76435c0/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1311235812)
 
-# Shots 2016 · grug Intro Text Type Animation
+# Shots 1311235812 · grug Intro Text Type Animation
 
 [<img src="../../../library/by-app/grug/shots/2016-grug-intro-text-type-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4)
 

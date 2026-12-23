@@ -1,4 +1,4 @@
-# Shots 2129 · Runmo Intro Value Prop Carousel Interaction · Poster
+# Shots 1985403918 · Runmo Intro Value Prop Carousel Interaction · Poster
 
 <img src="../../../library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2129 · Runmo Intro Value Prop Carousel Interaction](../../shots/2129/DESIGN.md)
+- Poster · [Shots 1985403918 · Runmo Intro Value Prop Carousel Interaction](../../references/1985403918/DESIGN.md)
 
 In the Runmo onboarding flow, an intro value proposition carousel cycles through feature highlights. Each slide transition smoothly slides the central phone UI preview horizontally while dynamically shifting the ambient background glow to match the featured card accent color (purple, yellow, red). The headline and subtitle crossfade and slide synchronously, accompanied by active page indicator dot updates, while the bottom CTA remains pinned.
 

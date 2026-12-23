@@ -8,6 +8,8 @@
 
 ZEE5 is an entertainment app featuring movies, series, and original stories in multiple languages. The launch sequence uses a glitch-revealed logo that crossfades into a brand mark.
 
+**OpenUI reference:** 2273924314
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.63 s
@@ -16,7 +18,7 @@ Color (1) · Fade (1) · Glow (1) · Intro (1) · Logo (1) · Morph (1) · Seque
 
 ## Patterns to study
 
-### [ZEE5 Splash FIFA Logo Morph Animation](../../shots/2046/DESIGN.md)
+### [ZEE5 Splash FIFA Logo Morph Animation](../../references/1437135911/DESIGN.md)
 
 [<img src="../../../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#030305` `#222224` `#08080B`
 
 ## All examples
 
-- [Shots 2046 · ZEE5 Splash FIFA Logo Morph Animation](../../shots/2046/DESIGN.md) · [Video](../../../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/video.mp4)
+- [Shots 1437135911 · ZEE5 Splash FIFA Logo Morph Animation](../../references/1437135911/DESIGN.md) · [Video](../../../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/video.mp4)

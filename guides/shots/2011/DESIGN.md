@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-2011)
+[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1391841491)
 
-# Shots 2011 · Recollect Icon Morph Animation
+# Shots 1391841491 · Recollect Icon Morph Animation
 
 [<img src="../../../library/by-app/Recollect/shots/2011-recollect-icon-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Recollect/shots/2011-recollect-icon-morph-animation/video.mp4)
 

@@ -4,7 +4,7 @@
 
 # Strava
 
-[Read DESIGN.md](../guides/apps/strava-c13d939b/DESIGN.md)
+**Reference 2102990836** · [Read DESIGN.md](../guides/references/2102990836/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/video.mp4"><img src="../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strava-c13d939b.md"><strong>Strava</strong></a><br><a href="../browse/shots-34.md#entry-1938">Strava Year in Sports Review Story Interaction Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4"><img src="../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strava-c13d939b.md"><strong>Strava</strong></a><br><a href="../browse/shots-80.md#entry-1843">Strava Save Activity Morph Path Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/video.mp4"><img src="../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strava-c13d939b.md"><strong>Strava</strong></a><br><a href="../browse/shots-34.md#entry-1516094944">Strava Year in Sports Review Story Interaction Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4"><img src="../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strava-c13d939b.md"><strong>Strava</strong></a><br><a href="../browse/shots-80.md#entry-1732845544">Strava Save Activity Morph Path Animation</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 1478 · Spielwerk Game Template Gallery · Poster
+# Shots 1910752690 · Spielwerk Game Template Gallery · Poster
 
 <img src="../../../library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1478 · Spielwerk Game Template Gallery](../../shots/1478/DESIGN.md)
+- Poster · [Shots 1910752690 · Spielwerk Game Template Gallery](../../references/1910752690/DESIGN.md)
 
 Scrolling vertically down the game creation view reveals a full catalog grid of interactive game templates. The layout translates fluidly with touch input and natural momentum scrolling, presenting vibrant preview cards with soft rounded corners.
 

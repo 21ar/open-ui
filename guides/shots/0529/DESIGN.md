@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0529)
+[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1496420209)
 
-# Shots 0529 · Outlook Fab Button Expand
+# Shots 1496420209 · Outlook Fab Button Expand
 
 [<img src="../../../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/image-0.png" width="260" alt="Reference">](../../../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/video.mp4)
 

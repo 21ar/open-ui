@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sabbath](../../apps/sabbath-ec97f77c/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2069)
+[Open UI](../../../README.md) · [Sabbath](../../apps/sabbath-ec97f77c/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1029996645)
 
-# Shots 2069 · Sabbath Screen Time Permission Tap Animation
+# Shots 1029996645 · Sabbath Screen Time Permission Tap Animation
 
 [<img src="../../../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/video.mp4)
 

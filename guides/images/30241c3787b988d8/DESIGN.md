@@ -1,4 +1,4 @@
-# Shots 0886 · Jupiter 3 in 1 Credit Card Animation · Poster
+# Shots 1335719668 · Jupiter 3 in 1 Credit Card Animation · Poster
 
 <img src="../../../library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0886 · Jupiter 3 in 1 Credit Card Animation](../../shots/0886/DESIGN.md)
+- Poster · [Shots 1335719668 · Jupiter 3 in 1 Credit Card Animation](../../references/1335719668/DESIGN.md)
 
 When the user taps different category icons (Shopping, Travel, Dining) at the bottom of the card showcase, the active card shrinks and fades out while the newly selected card scales up and fades in with a springy bounce. Each card features a unique color theme and illustrative elements that subtly animate upon entry, creating a highly engaging and tactile onboarding experience.
 

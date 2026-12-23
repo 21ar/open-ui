@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Numo](../../apps/numo-21c064b0/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1122)
+[Open UI](../../../README.md) · [Numo](../../apps/numo-21c064b0/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1092487434)
 
-# Shots 1122 · Numo Tooltip Pop Animation
+# Shots 1092487434 · Numo Tooltip Pop Animation
 
 [<img src="../../../library/by-app/Numo/shots/1122-numo-tooltip-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Numo/shots/1122-numo-tooltip-pop-animation/video.mp4)
 

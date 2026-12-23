@@ -1,4 +1,4 @@
-# Motion 023 · Joby Aviation by TinyWins · Supporting image
+# Motion 4496788375 · Joby Aviation by TinyWins · Supporting image
 
 <img src="../../../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 023 · Joby Aviation by TinyWins](../../motion/023/DESIGN.md)
+- Supporting image · [Motion 4496788375 · Joby Aviation by TinyWins](../../references/4496788375/DESIGN.md)
 
 Custom sans-serif typography (Joby Sans), atmospheric color transitions, and fluid looping vector geometry establish an optimistic, modern aeronautics brand. Sequences demonstrate responsive digital layouts, typography specimens, color system pairings, and live-action flight footage moving in tight synchronization.
 

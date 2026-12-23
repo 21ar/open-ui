@@ -1,4 +1,4 @@
-# Shots 0651 · Craft Background Preset Selection Sheet · Poster
+# Shots 1384999457 · Craft Background Preset Selection Sheet · Poster
 
 <img src="../../../library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0651 · Craft Background Preset Selection Sheet](../../shots/0651/DESIGN.md)
+- Poster · [Shots 1384999457 · Craft Background Preset Selection Sheet](../../references/1384999457/DESIGN.md)
 
 When a user taps a preset card within the bottom sheet, the document background smoothly transitions to the selected theme. The transition uses a soft, eased fade and color morphing effect, allowing the user to instantly preview different gradient and solid backgrounds without closing the selection sheet.
 

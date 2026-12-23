@@ -1,4 +1,4 @@
-# Shots 1315 · Honk Double Tap Friends Chat Heart Emoji Pop Interaction · Poster
+# Shots 1113560703 · Honk Double Tap Friends Chat Heart Emoji Pop Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1315 · Honk Double Tap Friends Chat Heart Emoji Pop Interaction](../../shots/1315/DESIGN.md)
+- Poster · [Shots 1113560703 · Honk Double Tap Friends Chat Heart Emoji Pop Interaction](../../references/1113560703/DESIGN.md)
 
 Double-tapping the chat interface triggers an energetic reaction where three heart emojis burst from the tap location. The hearts dynamically scale up, float upwards in a staggered, organic arc, and fly toward the friend&#x27;s avatar in the top-right corner. Upon reaching the avatar, they shrink and are absorbed, triggering a subtle scale-pulse on the avatar itself to confirm receipt of the reaction.
 

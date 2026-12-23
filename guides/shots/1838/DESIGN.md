@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1838)
+[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1813026212)
 
-# Shots 1838 · Eimi Intro Cards Morph Sequence Animation
+# Shots 1813026212 · Eimi Intro Cards Morph Sequence Animation
 
 [<img src="../../../library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/video.mp4)
 

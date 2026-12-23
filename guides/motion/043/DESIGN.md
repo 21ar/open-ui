@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cob](../../apps/cob-d8990ee1/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-043)
+[Open UI](../../../README.md) · [Cob](../../apps/cob-d8990ee1/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4523751555)
 
-# Motion 043 · Cob by Saint-Urbain
+# Motion 4523751555 · Cob by Saint-Urbain
 
 [<img src="../../../library/by-app/Cob/motion/043-cob-by-saint-urbain/image-2.png" width="260" alt="Reference">](../../../library/by-app/Cob/motion/043-cob-by-saint-urbain/video.mp4)
 

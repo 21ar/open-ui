@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1355)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1867238133)
 
-# Shots 1355 · Family Backup Codes Card Morph Between Screens
+# Shots 1867238133 · Family Backup Codes Card Morph Between Screens
 
 [<img src="../../../library/by-app/Family/shots/1355-family-backup-codes-card-morph-between-screens/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1355-family-backup-codes-card-morph-between-screens/video.mp4)
 

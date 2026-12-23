@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-0748)
+[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1852978705)
 
-# Shots 0748 · Mist Knob Interaction
+# Shots 1852978705 · Mist Knob Interaction
 
 [<img src="../../../library/by-app/Mist/shots/0748-mist-knob-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mist/shots/0748-mist-knob-interaction/video.mp4)
 

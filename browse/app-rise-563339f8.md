@@ -4,7 +4,7 @@
 
 # Rise
 
-[Read DESIGN.md](../guides/apps/rise-563339f8/DESIGN.md)
+**Reference 2307128691** · [Read DESIGN.md](../guides/references/2307128691/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Rise/shots/0133-rise-splash/video.mp4"><img src="../library/by-app/Rise/shots/0133-rise-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rise-563339f8.md"><strong>Rise</strong></a><br><a href="../browse/shots-28.md#entry-0133">Rise Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Rise/shots/0133-rise-splash/video.mp4"><img src="../library/by-app/Rise/shots/0133-rise-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rise-563339f8.md"><strong>Rise</strong></a><br><a href="../browse/shots-28.md#entry-1105802916">Rise Splash</a></td></tr>
 </table>
 

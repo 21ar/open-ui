@@ -1,4 +1,4 @@
-# Shots 2004 · Roll Camera 3D Film Spin Animation · Poster
+# Shots 1505817858 · Roll Camera 3D Film Spin Animation · Poster
 
 <img src="../../../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2004 · Roll Camera 3D Film Spin Animation](../../shots/2004/DESIGN.md)
+- Poster · [Shots 1505817858 · Roll Camera 3D Film Spin Animation](../../references/1505817858/DESIGN.md)
 
 In a camera application, a film filter detail view enters with a centered 3D film canister scaling up while rotating on multiple axes. Below the hero element, filter metadata including expiration time, ISO, contrast, and saturation fade into place alongside a primary &#x27;Load film&#x27; action button at the bottom.
 

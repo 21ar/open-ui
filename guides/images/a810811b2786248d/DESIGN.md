@@ -1,4 +1,4 @@
-# Shots 1764 · Flip Phone Flipped State Interaction · Poster
+# Shots 1136045909 · Flip Phone Flipped State Interaction · Poster
 
 <img src="../../../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1764 · Flip Phone Flipped State Interaction](../../shots/1764/DESIGN.md)
+- Poster · [Shots 1136045909 · Flip Phone Flipped State Interaction](../../references/1136045909/DESIGN.md)
 
 During an active focus session, the screen displays full-bleed vibrant purple gradients and a looping badge graphic. The display fades out completely to simulate phone flip or screen sleep mode. Upon reactivation, the screen fades in directly to reveal a dark modal card containing session stats, personal best badges, and action buttons.
 

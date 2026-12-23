@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0348)
+[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1400678641)
 
-# Shots 0348 · OK Video Focus Action
+# Shots 1400678641 · OK Video Focus Action
 
 [<img src="../../../library/by-app/OK%20Video/shots/0348-ok-video-focus-action/image-0.png" width="260" alt="Reference">](../../../library/by-app/OK%20Video/shots/0348-ok-video-focus-action/video.mp4)
 

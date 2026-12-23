@@ -1,4 +1,4 @@
-# Shots 2122 · CRED Ticket Pop on Slider Interaction · Poster
+# Shots 1645839205 · CRED Ticket Pop on Slider Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/2122-cred-ticket-pop-on-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2122 · CRED Ticket Pop on Slider Interaction](../../shots/2122/DESIGN.md)
+- Poster · [Shots 1645839205 · CRED Ticket Pop on Slider Interaction](../../references/1645839205/DESIGN.md)
 
 A custom financial slider interaction where dragging the metallic slider handle dynamically adjusts the ticket count and price. As the thumb handle moves along the track, miniature golden ticket particles pop upward with spring physics, providing immediate tactile delight. The numeric ticket counter and button total update smoothly with dynamic numerical shifts.
 

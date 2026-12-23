@@ -1,4 +1,4 @@
-# Shots 0393 · Apple Find My Finding Key Gyroscope · Poster
+# Shots 1000477481 · Apple Find My Finding Key Gyroscope · Poster
 
 <img src="../../../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0393 · Apple Find My Finding Key Gyroscope](../../shots/0393/DESIGN.md)
+- Poster · [Shots 1000477481 · Apple Find My Finding Key Gyroscope](../../references/1000477481/DESIGN.md)
 
 This interaction demonstrates Apple&#x27;s Find My precision finding. It begins with a dark screen where a dynamic arrow and a dotted arc rotate in real-time based on gyroscope input, guiding the user towards their item. As the user aligns with the target, the background smoothly transitions to a vibrant green, and the arrow morphs into a solid white circle. As the distance decreases, the circle pulses with concentric rings, simulating proximity waves. Upon reaching the target, the circle seamlessly morphs and flips in 3D space to reveal a realistic, rotating AirTag graphic, providing delightful visual confirmation.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1747)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1067112518)
 
-# Shots 1747 · Swiggy Black Friday Deal Rush Header Animation
+# Shots 1067112518 · Swiggy Black Friday Deal Rush Header Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Headspace](../../apps/headspace-96e62a2b/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-0030)
+[Open UI](../../../README.md) · [Headspace](../../apps/headspace-96e62a2b/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1152887922)
 
-# Shots 0030 · Headspace Splash
+# Shots 1152887922 · Headspace Splash
 
 [<img src="../../../library/by-app/Headspace/shots/0030-headspace-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Headspace/shots/0030-headspace-splash/video.mp4)
 

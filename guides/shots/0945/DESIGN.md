@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0945)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1503879819)
 
-# Shots 0945 · ShutEye Sleep Quality Graph Animation
+# Shots 1503879819 · ShutEye Sleep Quality Graph Animation
 
 [<img src="../../../library/by-app/ShutEye/shots/0945-shuteye-sleep-quality-graph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0945-shuteye-sleep-quality-graph-animation/video.mp4)
 

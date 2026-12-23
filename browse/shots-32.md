@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/0008-uber-green-co2/video.mp4"><img src="../library/by-app/Uber/shots/0008-uber-green-co2/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-32.md#entry-0008">Uber Green CO2</a></td><td width="33%" valign="top"><a href="../library/by-app/World%20App/shots/0728-world-app-worldcoin-graph-interaction/video.mp4"><img src="../library/by-app/World%20App/shots/0728-world-app-worldcoin-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-app-3a922e48.md"><strong>World App</strong></a><br><a href="../browse/shots-32.md#entry-0728">World App Worldcoin Graph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/video.mp4"><img src="../library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-32.md#entry-0724">Queue Subscribe Podcast Logo Flip Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0711-revolut-card-flip-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0711-revolut-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-32.md#entry-0711">Revolut Card Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/video.mp4"><img src="../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-32.md#entry-0709">Google Chrome No Internet Dinosaur Game</a></td><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0665-marathon-find-friends-circular-avatars-animation/video.mp4"><img src="../library/by-app/Marathon/shots/0665-marathon-find-friends-circular-avatars-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-32.md#entry-0665">Marathon Find Friends Circular Avatars Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/video.mp4"><img src="../library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-32.md#entry-0663">Marathon Show Thumbnail Scroll Stretch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Strong/shots/0643-strong-menu-interaction/video.mp4"><img src="../library/by-app/Strong/shots/0643-strong-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strong-cf846870.md"><strong>Strong</strong></a><br><a href="../browse/shots-32.md#entry-0643">Strong Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/video.mp4"><img src="../library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-32.md#entry-0641">Music Replay Select Year Menu Transition</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/video.mp4"><img src="../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stocks-a037c2c3.md"><strong>Stocks</strong></a><br><a href="../browse/shots-32.md#entry-0638">Apple Stocks Watch Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/video.mp4"><img src="../library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stocks-a037c2c3.md"><strong>Stocks</strong></a><br><a href="../browse/shots-32.md#entry-0591">Apple Stocks Value Props Slide In Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/0541-dropset-trends-graph-interaction/video.mp4"><img src="../library/by-app/Dropset/shots/0541-dropset-trends-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-32.md#entry-0541">Dropset Trends Graph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0537-cred-campaign-title-animation/video.mp4"><img src="../library/by-app/CRED/shots/0537-cred-campaign-title-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-32.md#entry-0537">CRED Campaign Title Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-32.md#entry-0504">Apple Widget Resizing Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/video.mp4"><img src="../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-clock-70dae520.md"><strong>World Clock</strong></a><br><a href="../browse/shots-32.md#entry-0475">Apple World Clock Time Scroll</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Fit/shots/0468-google-fit-weekly-recap-story-sheet/video.mp4"><img src="../library/by-app/Google%20Fit/shots/0468-google-fit-weekly-recap-story-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-fit-e910aaae.md"><strong>Google Fit</strong></a><br><a href="../browse/shots-32.md#entry-0468">Google Fit Weekly Recap Story Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Fit/shots/0467-google-fit-graph-interaction/video.mp4"><img src="../library/by-app/Google%20Fit/shots/0467-google-fit-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-fit-e910aaae.md"><strong>Google Fit</strong></a><br><a href="../browse/shots-32.md#entry-0467">Google Fit Graph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0435-nike-run-club-watch-start-workout-timer/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0435-nike-run-club-watch-start-workout-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-32.md#entry-0435">Nike Run Club Watch Start Workout Timer</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/video.mp4"><img src="../library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-32.md#entry-0428">Apple Watch Solar Dial Watch Face</a></td><td width="33%" valign="top"><a href="../library/by-app/Mileways/shots/0050-mileways-pricing/video.mp4"><img src="../library/by-app/Mileways/shots/0050-mileways-pricing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mileways-6d59ff78.md"><strong>Mileways</strong></a><br><a href="../browse/shots-32.md#entry-0050">Mileways Pricing</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0419-mymind-onboarding-story/video.mp4"><img src="../library/by-app/Mymind/shots/0419-mymind-onboarding-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-32.md#entry-0419">Mymind Onboarding Story</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/video.mp4"><img src="../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-twodos-b96cca6e.md"><strong>Twodos</strong></a><br><a href="../browse/shots-32.md#entry-0387">Twodos Swipe to Check Todo Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/video.mp4"><img src="../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-app-store-c3e07342.md"><strong>App Store</strong></a><br><a href="../browse/shots-32.md#entry-2188">App Store Pool Store Page Header Asset Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/video.mp4"><img src="../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wispr-flow-25b183db.md"><strong>Wispr Flow</strong></a><br><a href="../browse/shots-32.md#entry-2171">Wispr Flow Voice Keyboard Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/0008-uber-green-co2/video.mp4"><img src="../library/by-app/Uber/shots/0008-uber-green-co2/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-32.md#entry-1041435445">Uber Green CO2</a></td><td width="33%" valign="top"><a href="../library/by-app/World%20App/shots/0728-world-app-worldcoin-graph-interaction/video.mp4"><img src="../library/by-app/World%20App/shots/0728-world-app-worldcoin-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-app-3a922e48.md"><strong>World App</strong></a><br><a href="../browse/shots-32.md#entry-1824380596">World App Worldcoin Graph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/video.mp4"><img src="../library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-32.md#entry-1995888454">Queue Subscribe Podcast Logo Flip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0711-revolut-card-flip-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0711-revolut-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-32.md#entry-1715021538">Revolut Card Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/video.mp4"><img src="../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-32.md#entry-1629626510">Google Chrome No Internet Dinosaur Game</a></td><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0665-marathon-find-friends-circular-avatars-animation/video.mp4"><img src="../library/by-app/Marathon/shots/0665-marathon-find-friends-circular-avatars-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-32.md#entry-1688284007">Marathon Find Friends Circular Avatars Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/video.mp4"><img src="../library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-32.md#entry-1820916430">Marathon Show Thumbnail Scroll Stretch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Strong/shots/0643-strong-menu-interaction/video.mp4"><img src="../library/by-app/Strong/shots/0643-strong-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strong-cf846870.md"><strong>Strong</strong></a><br><a href="../browse/shots-32.md#entry-1024957013">Strong Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/video.mp4"><img src="../library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-32.md#entry-1224711593">Music Replay Select Year Menu Transition</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/video.mp4"><img src="../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stocks-a037c2c3.md"><strong>Stocks</strong></a><br><a href="../browse/shots-32.md#entry-1120396082">Apple Stocks Watch Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/video.mp4"><img src="../library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stocks-a037c2c3.md"><strong>Stocks</strong></a><br><a href="../browse/shots-32.md#entry-1206267884">Apple Stocks Value Props Slide In Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/0541-dropset-trends-graph-interaction/video.mp4"><img src="../library/by-app/Dropset/shots/0541-dropset-trends-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-32.md#entry-1996454530">Dropset Trends Graph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0537-cred-campaign-title-animation/video.mp4"><img src="../library/by-app/CRED/shots/0537-cred-campaign-title-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-32.md#entry-1011567249">CRED Campaign Title Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-32.md#entry-1501999678">Apple Widget Resizing Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/video.mp4"><img src="../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-clock-70dae520.md"><strong>World Clock</strong></a><br><a href="../browse/shots-32.md#entry-1701804999">Apple World Clock Time Scroll</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Fit/shots/0468-google-fit-weekly-recap-story-sheet/video.mp4"><img src="../library/by-app/Google%20Fit/shots/0468-google-fit-weekly-recap-story-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-fit-e910aaae.md"><strong>Google Fit</strong></a><br><a href="../browse/shots-32.md#entry-1993055958">Google Fit Weekly Recap Story Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Fit/shots/0467-google-fit-graph-interaction/video.mp4"><img src="../library/by-app/Google%20Fit/shots/0467-google-fit-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-fit-e910aaae.md"><strong>Google Fit</strong></a><br><a href="../browse/shots-32.md#entry-1400899355">Google Fit Graph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0435-nike-run-club-watch-start-workout-timer/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0435-nike-run-club-watch-start-workout-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-32.md#entry-1990486320">Nike Run Club Watch Start Workout Timer</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/video.mp4"><img src="../library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-32.md#entry-1626494941">Apple Watch Solar Dial Watch Face</a></td><td width="33%" valign="top"><a href="../library/by-app/Mileways/shots/0050-mileways-pricing/video.mp4"><img src="../library/by-app/Mileways/shots/0050-mileways-pricing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mileways-6d59ff78.md"><strong>Mileways</strong></a><br><a href="../browse/shots-32.md#entry-1691649778">Mileways Pricing</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0419-mymind-onboarding-story/video.mp4"><img src="../library/by-app/Mymind/shots/0419-mymind-onboarding-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-32.md#entry-1669763065">Mymind Onboarding Story</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/video.mp4"><img src="../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-twodos-b96cca6e.md"><strong>Twodos</strong></a><br><a href="../browse/shots-32.md#entry-1790716866">Twodos Swipe to Check Todo Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/video.mp4"><img src="../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-app-store-c3e07342.md"><strong>App Store</strong></a><br><a href="../browse/shots-32.md#entry-1397614453">App Store Pool Store Page Header Asset Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/video.mp4"><img src="../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wispr-flow-25b183db.md"><strong>Wispr Flow</strong></a><br><a href="../browse/shots-32.md#entry-1021040335">Wispr Flow Voice Keyboard Intro Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [29](shots-29.md)　 [30](shots-30.md)　 [31](shots-31.md)　 **32**　 [33](shots-33.md)　 [34](shots-34.md)　 [35](shots-35.md)　 [91](shots-91.md)
 
-## Entry 0008
+<a id="entry-0008"></a>
+## Entry 1041435445
 
 **Uber Green CO2**　 ·　 [Play video](../library/by-app/Uber/shots/0008-uber-green-co2/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0008/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/references/1041435445/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Green CO2” for my current project. Read Shots ID 0008 in library/index/shots.json and inspect library/by-app/Uber/shots/0008-uber-green-co2/video.mp4. Review guides/shots/0008/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Green CO2” for my current project. Look up OpenUI reference 1041435445 in library/index/shots.json and inspect library/by-app/Uber/shots/0008-uber-green-co2/video.mp4. Review guides/references/1041435445/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The interaction begins with a dynamic intro animation where green leaves spiral 
 
 </details>
 
-## Entry 0728
+<a id="entry-0728"></a>
+## Entry 1824380596
 
 **World App Worldcoin Graph Interaction**　 ·　 [Play video](../library/by-app/World%20App/shots/0728-world-app-worldcoin-graph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0728/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
+[Design guide](../guides/references/1824380596/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “World App Worldcoin Graph Interaction” for my current project. Read Shots ID 0728 in library/index/shots.json and inspect library/by-app/World App/shots/0728-world-app-worldcoin-graph-interaction/video.mp4. Review guides/shots/0728/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “World App Worldcoin Graph Interaction” for my current project. Look up OpenUI reference 1824380596 in library/index/shots.json and inspect library/by-app/World App/shots/0728-world-app-worldcoin-graph-interaction/video.mp4. Review guides/references/1824380596/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction demonstrates a highly responsive line graph scrubbing gesture. 
 
 </details>
 
-## Entry 0724
+<a id="entry-0724"></a>
+## Entry 1995888454
 
 **Queue Subscribe Podcast Logo Flip Animation**　 ·　 [Play video](../library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0724/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1995888454/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Subscribe Podcast Logo Flip Animation” for my current project. Read Shots ID 0724 in library/index/shots.json and inspect library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/video.mp4. Review guides/shots/0724/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Subscribe Podcast Logo Flip Animation” for my current project. Look up OpenUI reference 1995888454 in library/index/shots.json and inspect library/by-app/Queue/shots/0724-queue-subscribe-podcast-logo-flip-animation/video.mp4. Review guides/references/1995888454/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ When the user taps the green &#x27;Subscribe&#x27; button, it transitions into a
 
 </details>
 
-## Entry 0711
+<a id="entry-0711"></a>
+## Entry 1715021538
 
 **Revolut Card Flip Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0711-revolut-card-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0711/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1715021538/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Card Flip Animation” for my current project. Read Shots ID 0711 in library/index/shots.json and inspect library/by-app/Revolut/shots/0711-revolut-card-flip-animation/video.mp4. Review guides/shots/0711/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Card Flip Animation” for my current project. Look up OpenUI reference 1715021538 in library/index/shots.json and inspect library/by-app/Revolut/shots/0711-revolut-card-flip-animation/video.mp4. Review guides/references/1715021538/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ On the welcome screen, a stack of colorful Revolut cards is displayed. In a cont
 
 </details>
 
-## Entry 0709
+<a id="entry-0709"></a>
+## Entry 1629626510
 
 **Google Chrome No Internet Dinosaur Game**　 ·　 [Play video](../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/video.mp4)　 ·　 2000 × 2000　 ·　 16.1 s
 
-[Design guide](../guides/shots/0709/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1629626510/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome No Internet Dinosaur Game” for my current project. Read Shots ID 0709 in library/index/shots.json and inspect library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/video.mp4. Review guides/shots/0709/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome No Internet Dinosaur Game” for my current project. Look up OpenUI reference 1629626510 in library/index/shots.json and inspect library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/video.mp4. Review guides/references/1629626510/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ When offline, tapping the dinosaur mascot triggers the classic side-scrolling ru
 
 </details>
 
-## Entry 0665
+<a id="entry-0665"></a>
+## Entry 1688284007
 
 **Marathon Find Friends Circular Avatars Animation**　 ·　 [Play video](../library/by-app/Marathon/shots/0665-marathon-find-friends-circular-avatars-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.1 s
 
-[Design guide](../guides/shots/0665/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
+[Design guide](../guides/references/1688284007/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Find Friends Circular Avatars Animation” for my current project. Read Shots ID 0665 in library/index/shots.json and inspect library/by-app/Marathon/shots/0665-marathon-find-friends-circular-avatars-animation/video.mp4. Review guides/shots/0665/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Find Friends Circular Avatars Animation” for my current project. Look up OpenUI reference 1688284007 in library/index/shots.json and inspect library/by-app/Marathon/shots/0665-marathon-find-friends-circular-avatars-animation/video.mp4. Review guides/references/1688284007/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Upon entering the &#x27;Find friends&#x27; onboarding screen, six circular avata
 
 </details>
 
-## Entry 0663
+<a id="entry-0663"></a>
+## Entry 1820916430
 
 **Marathon Show Thumbnail Scroll Stretch Interaction**　 ·　 [Play video](../library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/0663/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
+[Design guide](../guides/references/1820916430/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Show Thumbnail Scroll Stretch Interaction” for my current project. Read Shots ID 0663 in library/index/shots.json and inspect library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/video.mp4. Review guides/shots/0663/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Show Thumbnail Scroll Stretch Interaction” for my current project. Look up OpenUI reference 1820916430 in library/index/shots.json and inspect library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/video.mp4. Review guides/references/1820916430/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When pulling down at the top of the show detail page, the header banner image sc
 
 </details>
 
-## Entry 0643
+<a id="entry-0643"></a>
+## Entry 1024957013
 
 **Strong Menu Interaction**　 ·　 [Play video](../library/by-app/Strong/shots/0643-strong-menu-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.2 s
 
-[Design guide](../guides/shots/0643/DESIGN.md) · [App design](../guides/apps/strong-cf846870/DESIGN.md)
+[Design guide](../guides/references/1024957013/DESIGN.md) · [App design](../guides/apps/strong-cf846870/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Strong Menu Interaction” for my current project. Read Shots ID 0643 in library/index/shots.json and inspect library/by-app/Strong/shots/0643-strong-menu-interaction/video.mp4. Review guides/shots/0643/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Strong Menu Interaction” for my current project. Look up OpenUI reference 1024957013 in library/index/shots.json and inspect library/by-app/Strong/shots/0643-strong-menu-interaction/video.mp4. Review guides/references/1024957013/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This interaction demonstrates a nested menu navigation pattern within a workout 
 
 </details>
 
-## Entry 0641
+<a id="entry-0641"></a>
+## Entry 1224711593
 
 **Music Replay Select Year Menu Transition**　 ·　 [Play video](../library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/0641/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1224711593/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Music Replay Select Year Menu Transition” for my current project. Read Shots ID 0641 in library/index/shots.json and inspect library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/video.mp4. Review guides/shots/0641/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Music Replay Select Year Menu Transition” for my current project. Look up OpenUI reference 1224711593 in library/index/shots.json and inspect library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/video.mp4. Review guides/references/1224711593/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The interface presents a vertical list of years (&#x27;24, &#x27;23, &#x27;22) i
 
 </details>
 
-## Entry 0638
+<a id="entry-0638"></a>
+## Entry 1120396082
 
 **Apple Stocks Watch Graph Animation**　 ·　 [Play video](../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/video.mp4)　 ·　 960 × 960　 ·　 28.0 s
 
-[Design guide](../guides/shots/0638/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
+[Design guide](../guides/references/1120396082/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Stocks Watch Graph Animation” for my current project. Read Shots ID 0638 in library/index/shots.json and inspect library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/video.mp4. Review guides/shots/0638/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Stocks Watch Graph Animation” for my current project. Look up OpenUI reference 1120396082 in library/index/shots.json and inspect library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/video.mp4. Review guides/references/1120396082/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ Visual Storytelling
 
 </details>
 
-## Entry 0591
+<a id="entry-0591"></a>
+## Entry 1206267884
 
 **Apple Stocks Value Props Slide In Animation**　 ·　 [Play video](../library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/0591/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
+[Design guide](../guides/references/1206267884/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Stocks Value Props Slide In Animation” for my current project. Read Shots ID 0591 in library/index/shots.json and inspect library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/video.mp4. Review guides/shots/0591/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Stocks Value Props Slide In Animation” for my current project. Look up OpenUI reference 1206267884 in library/index/shots.json and inspect library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/video.mp4. Review guides/references/1206267884/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ Upon completing a brief loading state, the welcome screen transitions into the m
 
 </details>
 
-## Entry 0541
+<a id="entry-0541"></a>
+## Entry 1996454530
 
 **Dropset Trends Graph Interaction**　 ·　 [Play video](../library/by-app/Dropset/shots/0541-dropset-trends-graph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 18.5 s
 
-[Design guide](../guides/shots/0541/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
+[Design guide](../guides/references/1996454530/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Trends Graph Interaction” for my current project. Read Shots ID 0541 in library/index/shots.json and inspect library/by-app/Dropset/shots/0541-dropset-trends-graph-interaction/video.mp4. Review guides/shots/0541/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Trends Graph Interaction” for my current project. Look up OpenUI reference 1996454530 in library/index/shots.json and inspect library/by-app/Dropset/shots/0541-dropset-trends-graph-interaction/video.mp4. Review guides/references/1996454530/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This interaction showcases a highly polished fitness analytics graph. Users can 
 
 </details>
 
-## Entry 0537
+<a id="entry-0537"></a>
+## Entry 1011567249
 
 **CRED Campaign Title Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0537-cred-campaign-title-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0537/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1011567249/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Campaign Title Animation” for my current project. Read Shots ID 0537 in library/index/shots.json and inspect library/by-app/CRED/shots/0537-cred-campaign-title-animation/video.mp4. Review guides/shots/0537/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Campaign Title Animation” for my current project. Look up OpenUI reference 1011567249 in library/index/shots.json and inspect library/by-app/CRED/shots/0537-cred-campaign-title-animation/video.mp4. Review guides/references/1011567249/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ A promotional card features a looping text transition that alternates between tw
 
 </details>
 
-## Entry 0504
+<a id="entry-0504"></a>
+## Entry 1501999678
 
 **Apple Widget Resizing Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0504/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1501999678/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Widget Resizing Interaction” for my current project. Read Shots ID 0504 in library/index/shots.json and inspect library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/video.mp4. Review guides/shots/0504/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Widget Resizing Interaction” for my current project. Look up OpenUI reference 1501999678 in library/index/shots.json and inspect library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/video.mp4. Review guides/references/1501999678/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ This interaction demonstrates the iOS widget resizing behavior in edit mode. By 
 
 </details>
 
-## Entry 0475
+<a id="entry-0475"></a>
+## Entry 1701804999
 
 **Apple World Clock Time Scroll**　 ·　 [Play video](../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/video.mp4)　 ·　 948 × 960　 ·　 20.8 s
 
-[Design guide](../guides/shots/0475/DESIGN.md) · [App design](../guides/apps/world-clock-70dae520/DESIGN.md)
+[Design guide](../guides/references/1701804999/DESIGN.md) · [App design](../guides/apps/world-clock-70dae520/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple World Clock Time Scroll” for my current project. Read Shots ID 0475 in library/index/shots.json and inspect library/by-app/World Clock/shots/0475-apple-world-clock-time-scroll/video.mp4. Review guides/shots/0475/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple World Clock Time Scroll” for my current project. Look up OpenUI reference 1701804999 in library/index/shots.json and inspect library/by-app/World Clock/shots/0475-apple-world-clock-time-scroll/video.mp4. Review guides/references/1701804999/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ Rotating the Digital Crown scrubs through time, triggering a synchronized visual
 
 </details>
 
-## Entry 0468
+<a id="entry-0468"></a>
+## Entry 1993055958
 
 **Google Fit Weekly Recap Story Sheet**　 ·　 [Play video](../library/by-app/Google%20Fit/shots/0468-google-fit-weekly-recap-story-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 16.1 s
 
-[Design guide](../guides/shots/0468/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
+[Design guide](../guides/references/1993055958/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Fit Weekly Recap Story Sheet” for my current project. Read Shots ID 0468 in library/index/shots.json and inspect library/by-app/Google Fit/shots/0468-google-fit-weekly-recap-story-sheet/video.mp4. Review guides/shots/0468/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Fit Weekly Recap Story Sheet” for my current project. Look up OpenUI reference 1993055958 in library/index/shots.json and inspect library/by-app/Google Fit/shots/0468-google-fit-weekly-recap-story-sheet/video.mp4. Review guides/references/1993055958/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ This interaction showcases a weekly recap delivered via a story-style format ins
 
 </details>
 
-## Entry 0467
+<a id="entry-0467"></a>
+## Entry 1400899355
 
 **Google Fit Graph Interaction**　 ·　 [Play video](../library/by-app/Google%20Fit/shots/0467-google-fit-graph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0467/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
+[Design guide](../guides/references/1400899355/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Fit Graph Interaction” for my current project. Read Shots ID 0467 in library/index/shots.json and inspect library/by-app/Google Fit/shots/0467-google-fit-graph-interaction/video.mp4. Review guides/shots/0467/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Fit Graph Interaction” for my current project. Look up OpenUI reference 1400899355 in library/index/shots.json and inspect library/by-app/Google Fit/shots/0467-google-fit-graph-interaction/video.mp4. Review guides/references/1400899355/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ This interaction demonstrates a highly responsive line graph scrubbing experienc
 
 </details>
 
-## Entry 0435
+<a id="entry-0435"></a>
+## Entry 1990486320
 
 **Nike Run Club Watch Start Workout Timer**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0435-nike-run-club-watch-start-workout-timer/video.mp4)　 ·　 960 × 960　 ·　 6.6 s
 
-[Design guide](../guides/shots/0435/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/references/1990486320/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Watch Start Workout Timer” for my current project. Read Shots ID 0435 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0435-nike-run-club-watch-start-workout-timer/video.mp4. Review guides/shots/0435/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Watch Start Workout Timer” for my current project. Look up OpenUI reference 1990486320 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0435-nike-run-club-watch-start-workout-timer/video.mp4. Review guides/references/1990486320/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ Upon tapping the prominent green &quot;START&quot; button, the circular button r
 
 </details>
 
-## Entry 0428
+<a id="entry-0428"></a>
+## Entry 1626494941
 
 **Apple Watch Solar Dial Watch Face**　 ·　 [Play video](../library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/video.mp4)　 ·　 960 × 960　 ·　 16.1 s
 
-[Design guide](../guides/shots/0428/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1626494941/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Watch Solar Dial Watch Face” for my current project. Read Shots ID 0428 in library/index/shots.json and inspect library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/video.mp4. Review guides/shots/0428/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Watch Solar Dial Watch Face” for my current project. Look up OpenUI reference 1626494941 in library/index/shots.json and inspect library/by-app/Apple/shots/0428-apple-watch-solar-dial-watch-face/video.mp4. Review guides/references/1626494941/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ Rotating the Digital Crown on the Apple Watch Solar Dial watch face initiates a 
 
 </details>
 
-## Entry 0050
+<a id="entry-0050"></a>
+## Entry 1691649778
 
 **Mileways Pricing**　 ·　 [Play video](../library/by-app/Mileways/shots/0050-mileways-pricing/video.mp4)　 ·　 2000 × 2000　 ·　 10.3 s
 
-[Design guide](../guides/shots/0050/DESIGN.md) · [App design](../guides/apps/mileways-6d59ff78/DESIGN.md)
+[Design guide](../guides/references/1691649778/DESIGN.md) · [App design](../guides/apps/mileways-6d59ff78/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mileways Pricing” for my current project. Read Shots ID 0050 in library/index/shots.json and inspect library/by-app/Mileways/shots/0050-mileways-pricing/video.mp4. Review guides/shots/0050/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mileways Pricing” for my current project. Look up OpenUI reference 1691649778 in library/index/shots.json and inspect library/by-app/Mileways/shots/0050-mileways-pricing/video.mp4. Review guides/references/1691649778/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This pricing screen features a dual-carousel layout where the top feature showca
 
 </details>
 
-## Entry 0419
+<a id="entry-0419"></a>
+## Entry 1669763065
 
 **Mymind Onboarding Story**　 ·　 [Play video](../library/by-app/Mymind/shots/0419-mymind-onboarding-story/video.mp4)　 ·　 2000 × 2000　 ·　 53.0 s
 
-[Design guide](../guides/shots/0419/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/references/1669763065/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Onboarding Story” for my current project. Read Shots ID 0419 in library/index/shots.json and inspect library/by-app/Mymind/shots/0419-mymind-onboarding-story/video.mp4. Review guides/shots/0419/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Onboarding Story” for my current project. Look up OpenUI reference 1669763065 in library/index/shots.json and inspect library/by-app/Mymind/shots/0419-mymind-onboarding-story/video.mp4. Review guides/references/1669763065/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This onboarding flow uses a familiar story-like format to introduce key features
 
 </details>
 
-## Entry 0387
+<a id="entry-0387"></a>
+## Entry 1790716866
 
 **Twodos Swipe to Check Todo Interaction**　 ·　 [Play video](../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0387/DESIGN.md) · [App design](../guides/apps/twodos-b96cca6e/DESIGN.md)
+[Design guide](../guides/references/1790716866/DESIGN.md) · [App design](../guides/apps/twodos-b96cca6e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Twodos Swipe to Check Todo Interaction” for my current project. Read Shots ID 0387 in library/index/shots.json and inspect library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/video.mp4. Review guides/shots/0387/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Twodos Swipe to Check Todo Interaction” for my current project. Look up OpenUI reference 1790716866 in library/index/shots.json and inspect library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/video.mp4. Review guides/references/1790716866/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ Swiping right on a to-do item triggers a checkmark animation within its circular
 
 </details>
 
-## Entry 2188
+<a id="entry-2188"></a>
+## Entry 1397614453
 
 **App Store Pool Store Page Header Asset Animation**　 ·　 [Play video](../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.6 s
 
-[Design guide](../guides/shots/2188/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
+[Design guide](../guides/references/1397614453/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “App Store Pool Store Page Header Asset Animation” for my current project. Read Shots ID 2188 in library/index/shots.json and inspect library/by-app/App Store/shots/2188-app-store-pool-store-page-header-asset-animation/video.mp4. Review guides/shots/2188/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “App Store Pool Store Page Header Asset Animation” for my current project. Look up OpenUI reference 1397614453 in library/index/shots.json and inspect library/by-app/App Store/shots/2188-app-store-pool-store-page-header-asset-animation/video.mp4. Review guides/references/1397614453/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ In the top artwork hero area of the App Store product page for &#x27;Pool, the s
 
 </details>
 
-## Entry 2171
+<a id="entry-2171"></a>
+## Entry 1021040335
 
 **Wispr Flow Voice Keyboard Intro Animation**　 ·　 [Play video](../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.4 s
 
-[Design guide](../guides/shots/2171/DESIGN.md) · [App design](../guides/apps/wispr-flow-25b183db/DESIGN.md)
+[Design guide](../guides/references/1021040335/DESIGN.md) · [App design](../guides/apps/wispr-flow-25b183db/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wispr Flow Voice Keyboard Intro Animation” for my current project. Read Shots ID 2171 in library/index/shots.json and inspect library/by-app/Wispr Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/video.mp4. Review guides/shots/2171/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wispr Flow Voice Keyboard Intro Animation” for my current project. Look up OpenUI reference 1021040335 in library/index/shots.json and inspect library/by-app/Wispr Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/video.mp4. Review guides/references/1021040335/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

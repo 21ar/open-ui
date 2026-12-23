@@ -1,4 +1,4 @@
-# Shots 0462 · Agora Theme Color Picker · Poster
+# Shots 1207094684 · Agora Theme Color Picker · Poster
 
 <img src="../../../library/by-app/Agora/shots/0462-agora-theme-color-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0462 · Agora Theme Color Picker](../../shots/0462/DESIGN.md)
+- Poster · [Shots 1207094684 · Agora Theme Color Picker](../../references/1207094684/DESIGN.md)
 
 Upon tapping the settings button at the bottom of the screen, a bottom sheet slides up to reveal personalization options. Selecting a color circle from the theme picker triggers a smooth, full-screen background color transition to the newly chosen theme (blue, red, or black), while the selected color option is highlighted with a dynamic white ring indicator.
 

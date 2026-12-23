@@ -1,4 +1,4 @@
-# Shots 1861 · District Ask AI Intro Sheet Animation · Poster
+# Shots 1517645632 · District Ask AI Intro Sheet Animation · Poster
 
 <img src="../../../library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1861 · District Ask AI Intro Sheet Animation](../../shots/1861/DESIGN.md)
+- Poster · [Shots 1517645632 · District Ask AI Intro Sheet Animation](../../references/1517645632/DESIGN.md)
 
 This AI intro sheet showcases an automated search demonstration. The interaction begins with a prompt input field that auto-types the text &#x27;Pizza &amp; Wine kinda night!&#x27; and appends wine glass and pizza emojis (🍷🍕). The search bar then seamlessly morphs into a central glowing star icon surrounded by pulsing ambient particles while the bottom text and call-to-action button remain statically visible throughout. Finally, the loading state resolves as curated restaurant card recommendations expand into view.
 

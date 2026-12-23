@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0391)
+[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1046086833)
 
-# Shots 0391 · Riveo Pricing Sheet
+# Shots 1046086833 · Riveo Pricing Sheet
 
 [<img src="../../../library/by-app/Riveo/shots/0391-riveo-pricing-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Riveo/shots/0391-riveo-pricing-sheet/video.mp4)
 

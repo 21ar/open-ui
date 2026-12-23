@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Inkwell](../../apps/inkwell-4cb86936/DESIGN.md)
-- Supporting image · [App Sites 012 · Inkwell Spiral Split Animation](../../appsites/012/DESIGN.md)
+- Supporting image · [App Sites 3116337264 · Inkwell Spiral Split Animation](../../references/3116337264/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

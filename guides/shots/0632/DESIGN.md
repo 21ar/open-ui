@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-0632)
+[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1528263871)
 
-# Shots 0632 · Emphasis Timer Tooltip
+# Shots 1528263871 · Emphasis Timer Tooltip
 
 [<img src="../../../library/by-app/Emphasis/shots/0632-emphasis-timer-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Emphasis/shots/0632-emphasis-timer-tooltip/video.mp4)
 

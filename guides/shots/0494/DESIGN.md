@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0494)
+[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1028933546)
 
-# Shots 0494 · Dtd Sounds Tooltips
+# Shots 1028933546 · Dtd Sounds Tooltips
 
 [<img src="../../../library/by-app/Dtd%20Sounds/shots/0494-dtd-sounds-tooltips/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dtd%20Sounds/shots/0494-dtd-sounds-tooltips/video.mp4)
 

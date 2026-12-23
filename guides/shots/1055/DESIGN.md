@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Find My](../../apps/find-my-d0b5d1c1/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1055)
+[Open UI](../../../README.md) · [Find My](../../apps/find-my-d0b5d1c1/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1471357122)
 
-# Shots 1055 · Apple Find My Searching Items Sheet Animation
+# Shots 1471357122 · Apple Find My Searching Items Sheet Animation
 
 [<img src="../../../library/by-app/Find%20My/shots/1055-apple-find-my-searching-items-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Find%20My/shots/1055-apple-find-my-searching-items-sheet-animation/video.mp4)
 

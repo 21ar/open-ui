@@ -1,4 +1,4 @@
-# App Sites 016 · Air Logo Flip to Footer Path Animation · Poster
+# App Sites 3609711044 · Air Logo Flip to Footer Path Animation · Poster
 
 <img src="../../../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 016 · Air Logo Flip to Footer Path Animation](../../appsites/016/DESIGN.md)
+- Poster · [App Sites 3609711044 · Air Logo Flip to Footer Path Animation](../../references/3609711044/DESIGN.md)
 
 As the user scrolls down from the hero section of the Air mobile website, the introductory copy slides and fades away while the sky background transitions into a serene grassy meadow landscape complete with animated butterflies and mushrooms. Concurrently, a stylized glowing cursive &#x27;Air&#x27; brand logo animates in overhead, flipping and drawing on its neon-like path as the footer navigation links and social icons settle into place at the bottom of the viewport.
 

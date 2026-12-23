@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0581)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1124087763)
 
-# Shots 0581 · Family Key Pulse Animation
+# Shots 1124087763 · Family Key Pulse Animation
 
 [<img src="../../../library/by-app/Family/shots/0581-family-key-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0581-family-key-pulse-animation/video.mp4)
 

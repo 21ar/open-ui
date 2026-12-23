@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1791)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1326351220)
 
-# Shots 1791 · Blinkit Secret Santa How to Play Animation
+# Shots 1326351220 · Blinkit Secret Santa How to Play Animation
 
 [<img src="../../../library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/video.mp4)
 

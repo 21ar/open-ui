@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1266)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1398554164)
 
-# Shots 1266 · Airbnb Guest Favorite Icon Animation
+# Shots 1398554164 · Airbnb Guest Favorite Icon Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/video.mp4)
 

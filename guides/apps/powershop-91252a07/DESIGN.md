@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [Motion 175](../../motion/175/DESIGN.md) · Across the composition, the main mark blinks and radiates concentric shockwaves, social media carousel posts scroll continuously, and 3D inflatable forms bounce beneath bold poster typography.
+- [Motion 4769784678](../../references/4769784678/DESIGN.md) · Across the composition, the main mark blinks and radiates concentric shockwaves, social media carousel posts scroll continuously, and 3D inflatable forms bounce beneath bold poster typography.
 
 ## Patterns to study
 
-### [Powershop by Lovework Studio](../../motion/175/DESIGN.md)
+### [Powershop by Lovework Studio](../../references/4769784678/DESIGN.md)
 
 [<img src="../../../library/by-app/Powershop/motion/175-powershop-by-lovework-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Powershop/motion/175-powershop-by-lovework-studio/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FC0B95` `#E79DD8` `#FAF1F3`
 
 ## All examples
 
-- [Motion 175 · Powershop by Lovework Studio](../../motion/175/DESIGN.md) · [Video](../../../library/by-app/Powershop/motion/175-powershop-by-lovework-studio/video.mp4)
+- [Motion 4769784678 · Powershop by Lovework Studio](../../references/4769784678/DESIGN.md) · [Video](../../../library/by-app/Powershop/motion/175-powershop-by-lovework-studio/video.mp4)

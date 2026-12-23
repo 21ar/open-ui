@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0414)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1575585293)
 
-# Shots 0414 · Arc Search Scroll Morph
+# Shots 1575585293 · Arc Search Scroll Morph
 
 [<img src="../../../library/by-app/Arc%20Search/shots/0414-arc-search-scroll-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/0414-arc-search-scroll-morph/video.mp4)
 

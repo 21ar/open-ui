@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Coinbase Wallet](../../apps/coinbase-wallet-d7b9b0e3/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1064)
+[Open UI](../../../README.md) · [Coinbase Wallet](../../apps/coinbase-wallet-d7b9b0e3/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1418886890)
 
-# Shots 1064 · Coinbase Wallet Intro Spash
+# Shots 1418886890 · Coinbase Wallet Intro Spash
 
 [<img src="../../../library/by-app/Coinbase%20Wallet/shots/1064-coinbase-wallet-intro-spash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Coinbase%20Wallet/shots/1064-coinbase-wallet-intro-spash/video.mp4)
 

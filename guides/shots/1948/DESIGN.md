@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1948)
+[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1752741261)
 
-# Shots 1948 · WhatsApp Meta AI Logo Animation
+# Shots 1752741261 · WhatsApp Meta AI Logo Animation
 
 [<img src="../../../library/by-app/WhatsApp/shots/1948-whatsapp-meta-ai-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/WhatsApp/shots/1948-whatsapp-meta-ai-logo-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Microsoft Excel](../../apps/microsoft-excel-87276ecf/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0776)
+[Open UI](../../../README.md) · [Microsoft Excel](../../apps/microsoft-excel-87276ecf/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1136436165)
 
-# Shots 0776 · Microsoft Excel Notification Empty State Bell Animation
+# Shots 1136436165 · Microsoft Excel Notification Empty State Bell Animation
 
 [<img src="../../../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/video.mp4)
 

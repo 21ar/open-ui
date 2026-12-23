@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0890)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1358291567)
 
-# Shots 0890 · CRED Wallet Card to Notes Spin Animation
+# Shots 1358291567 · CRED Wallet Card to Notes Spin Animation
 
 [<img src="../../../library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/video.mp4)
 

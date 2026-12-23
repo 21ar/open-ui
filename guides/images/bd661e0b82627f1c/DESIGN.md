@@ -1,4 +1,4 @@
-# Shots 0421 · Mymind Spaces Color Picker · Poster
+# Shots 1018001810 · Mymind Spaces Color Picker · Poster
 
 <img src="../../../library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0421 · Mymind Spaces Color Picker](../../shots/0421/DESIGN.md)
+- Poster · [Shots 1018001810 · Mymind Spaces Color Picker](../../references/1018001810/DESIGN.md)
 
 This color picker interaction features a ring of small color swatches surrounding a larger central preview circle. When a user taps any swatch, a black selection ring glides smoothly along a circular path to snap onto the selected color. Simultaneously, the central preview circle dynamically updates its color, executing a subtle spring-loaded scale down and pop up to emphasize the change. The transition is fluid, tactile, and highly responsive.
 

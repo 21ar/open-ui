@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/video.mp4"><img src="../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-wiwa-f0b28bdb.md"><strong>Wiwa</strong></a><br><a href="../browse/motion-4.md#entry-192">Wiwa by Luna Lunares</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/video.mp4"><img src="../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-wiwa-f0b28bdb.md"><strong>Wiwa</strong></a><br><a href="../browse/motion-4.md#entry-4476935562">Wiwa by Luna Lunares</a></td></tr>
 </table>
 

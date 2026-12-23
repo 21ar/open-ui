@@ -1,4 +1,4 @@
-# Shots 0359 · Elevate Math Workout Input · Poster
+# Shots 1384434801 · Elevate Math Workout Input · Poster
 
 <img src="../../../library/by-app/Elevate/shots/0359-elevate-math-workout-input/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0359 · Elevate Math Workout Input](../../shots/0359/DESIGN.md)
+- Poster · [Shots 1384434801 · Elevate Math Workout Input](../../references/1384434801/DESIGN.md)
 
 Upon entering a correct answer, the input number is instantly enclosed in a green circle that scales up with a subtle spring bounce. A concentric ring pulses outward from the circle to emphasize correctness. The badge then rapidly scales down while translating diagonally up and left toward the score counter. As it merges, the score counter wiggles and increments using a rapid ticker animation, while a floating score multiplier text slides upward and fades out.
 

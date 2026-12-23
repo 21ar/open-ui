@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0226-instagram-add-note/video.mp4"><img src="../library/by-app/Instagram/shots/0226-instagram-add-note/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-43.md#entry-0226">Instagram Add Note</a></td><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0227-spoil-me-splash/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0227-spoil-me-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-0227">Spoil Me Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0228-spoil-me-streak/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0228-spoil-me-streak/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-0228">Spoil Me Streak</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0229-spoil-me-invite-accept-and-birthday/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0229-spoil-me-invite-accept-and-birthday/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-0229">Spoil Me Invite Accept and Birthday</a></td><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0230-spoil-me-really-really-want/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0230-spoil-me-really-really-want/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-0230">Spoil Me Really Really Want</a></td><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0231-spoil-me-loading/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0231-spoil-me-loading/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-0231">Spoil Me Loading</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/video.mp4"><img src="../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shortcuts-90c93523.md"><strong>Shortcuts</strong></a><br><a href="../browse/shots-43.md#entry-0233">Apple Shortcuts Select Wiggle</a></td><td width="33%" valign="top"><a href="../library/by-app/Bloom/shots/0235-bloom-splash/video.mp4"><img src="../library/by-app/Bloom/shots/0235-bloom-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bloom-3ef84d55.md"><strong>Bloom</strong></a><br><a href="../browse/shots-43.md#entry-0235">Bloom Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4"><img src="../library/by-app/Tiimo/shots/0237-tiimo-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots-43.md#entry-0237">Tiimo Onboarding</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0240-tilt-number-input/video.mp4"><img src="../library/by-app/Tilt/shots/0240-tilt-number-input/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-0240">Tilt Number Input</a></td><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/video.mp4"><img src="../library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-0242">Tilt 3D App Icon Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0243-tilt-time-style/video.mp4"><img src="../library/by-app/Tilt/shots/0243-tilt-time-style/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-0243">Tilt Time Style</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0244-tilt-otp-verified/video.mp4"><img src="../library/by-app/Tilt/shots/0244-tilt-otp-verified/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-0244">Tilt OTP Verified</a></td><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0245-tilt-edge-scroll-zoom/video.mp4"><img src="../library/by-app/Tilt/shots/0245-tilt-edge-scroll-zoom/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-0245">Tilt Edge Scroll Zoom</a></td><td width="33%" valign="top"><a href="../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/video.mp4"><img src="../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-halide-mark-ii-2b16ac56.md"><strong>Halide Mark II</strong></a><br><a href="../browse/shots-43.md#entry-0247">Halide Page Flip Onboarding</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Surreal/shots/0248-surreal-splash-animation/video.mp4"><img src="../library/by-app/Surreal/shots/0248-surreal-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-surreal-2a4885cf.md"><strong>Surreal</strong></a><br><a href="../browse/shots-43.md#entry-0248">Surreal Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4"><img src="../library/by-app/ID/shots/0249-id-splash-permission-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-id-89f89c02.md"><strong>ID</strong></a><br><a href="../browse/shots-43.md#entry-0249">ID Splash Permission Popup</a></td><td width="33%" valign="top"><a href="../library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4"><img src="../library/by-app/Gowalla/shots/0250-gowalla-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gowalla-95ce55e1.md"><strong>Gowalla</strong></a><br><a href="../browse/shots-43.md#entry-0250">Gowalla Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4"><img src="../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gowalla-95ce55e1.md"><strong>Gowalla</strong></a><br><a href="../browse/shots-43.md#entry-0252">Gowalla Pointers Map Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0253-bump-splash/video.mp4"><img src="../library/by-app/Bump/shots/0253-bump-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-43.md#entry-0253">Bump Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0254-any-distance-splash/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0254-any-distance-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-43.md#entry-0254">Any Distance Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/video.mp4"><img src="../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-product-hunt-5e991566.md"><strong>Product Hunt</strong></a><br><a href="../browse/shots-43.md#entry-0255">Product Hunt Pulse Story</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/video.mp4"><img src="../library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-43.md#entry-0257">CRED Invite Card Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/video.mp4"><img src="../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-acute-calc-572ae33c.md"><strong>Acute Calc</strong></a><br><a href="../browse/shots-43.md#entry-0258">Acute Calc Menu</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0226-instagram-add-note/video.mp4"><img src="../library/by-app/Instagram/shots/0226-instagram-add-note/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-43.md#entry-1413266192">Instagram Add Note</a></td><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0227-spoil-me-splash/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0227-spoil-me-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-1915801685">Spoil Me Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0228-spoil-me-streak/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0228-spoil-me-streak/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-1317169301">Spoil Me Streak</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0229-spoil-me-invite-accept-and-birthday/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0229-spoil-me-invite-accept-and-birthday/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-1423528579">Spoil Me Invite Accept and Birthday</a></td><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0230-spoil-me-really-really-want/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0230-spoil-me-really-really-want/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-1105349669">Spoil Me Really Really Want</a></td><td width="33%" valign="top"><a href="../library/by-app/Spoil%20Me/shots/0231-spoil-me-loading/video.mp4"><img src="../library/by-app/Spoil%20Me/shots/0231-spoil-me-loading/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spoil-me-67efde9d.md"><strong>Spoil Me</strong></a><br><a href="../browse/shots-43.md#entry-1631094328">Spoil Me Loading</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/video.mp4"><img src="../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shortcuts-90c93523.md"><strong>Shortcuts</strong></a><br><a href="../browse/shots-43.md#entry-1074063651">Apple Shortcuts Select Wiggle</a></td><td width="33%" valign="top"><a href="../library/by-app/Bloom/shots/0235-bloom-splash/video.mp4"><img src="../library/by-app/Bloom/shots/0235-bloom-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bloom-3ef84d55.md"><strong>Bloom</strong></a><br><a href="../browse/shots-43.md#entry-1570727868">Bloom Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4"><img src="../library/by-app/Tiimo/shots/0237-tiimo-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots-43.md#entry-1966930030">Tiimo Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0240-tilt-number-input/video.mp4"><img src="../library/by-app/Tilt/shots/0240-tilt-number-input/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-1263984128">Tilt Number Input</a></td><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/video.mp4"><img src="../library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-1158509758">Tilt 3D App Icon Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0243-tilt-time-style/video.mp4"><img src="../library/by-app/Tilt/shots/0243-tilt-time-style/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-1545445441">Tilt Time Style</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0244-tilt-otp-verified/video.mp4"><img src="../library/by-app/Tilt/shots/0244-tilt-otp-verified/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-1118790957">Tilt OTP Verified</a></td><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0245-tilt-edge-scroll-zoom/video.mp4"><img src="../library/by-app/Tilt/shots/0245-tilt-edge-scroll-zoom/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-43.md#entry-1937624120">Tilt Edge Scroll Zoom</a></td><td width="33%" valign="top"><a href="../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/video.mp4"><img src="../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-halide-mark-ii-2b16ac56.md"><strong>Halide Mark II</strong></a><br><a href="../browse/shots-43.md#entry-1233510147">Halide Page Flip Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Surreal/shots/0248-surreal-splash-animation/video.mp4"><img src="../library/by-app/Surreal/shots/0248-surreal-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-surreal-2a4885cf.md"><strong>Surreal</strong></a><br><a href="../browse/shots-43.md#entry-1760251649">Surreal Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4"><img src="../library/by-app/ID/shots/0249-id-splash-permission-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-id-89f89c02.md"><strong>ID</strong></a><br><a href="../browse/shots-43.md#entry-1003574554">ID Splash Permission Popup</a></td><td width="33%" valign="top"><a href="../library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4"><img src="../library/by-app/Gowalla/shots/0250-gowalla-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gowalla-95ce55e1.md"><strong>Gowalla</strong></a><br><a href="../browse/shots-43.md#entry-1432854068">Gowalla Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4"><img src="../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gowalla-95ce55e1.md"><strong>Gowalla</strong></a><br><a href="../browse/shots-43.md#entry-1251073157">Gowalla Pointers Map Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0253-bump-splash/video.mp4"><img src="../library/by-app/Bump/shots/0253-bump-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-43.md#entry-1403593023">Bump Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0254-any-distance-splash/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0254-any-distance-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-43.md#entry-1112298174">Any Distance Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/video.mp4"><img src="../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-product-hunt-5e991566.md"><strong>Product Hunt</strong></a><br><a href="../browse/shots-43.md#entry-1308847363">Product Hunt Pulse Story</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/video.mp4"><img src="../library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-43.md#entry-1936014169">CRED Invite Card Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/video.mp4"><img src="../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-acute-calc-572ae33c.md"><strong>Acute Calc</strong></a><br><a href="../browse/shots-43.md#entry-1977389275">Acute Calc Menu</a></td></tr>
 </table>
 
 [1](shots.md)　 [40](shots-40.md)　 [41](shots-41.md)　 [42](shots-42.md)　 **43**　 [44](shots-44.md)　 [45](shots-45.md)　 [46](shots-46.md)　 [91](shots-91.md)
 
-## Entry 0226
+<a id="entry-0226"></a>
+## Entry 1413266192
 
 **Instagram Add Note**　 ·　 [Play video](../library/by-app/Instagram/shots/0226-instagram-add-note/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0226/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1413266192/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Add Note” for my current project. Read Shots ID 0226 in library/index/shots.json and inspect library/by-app/Instagram/shots/0226-instagram-add-note/video.mp4. Review guides/shots/0226/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Add Note” for my current project. Look up OpenUI reference 1413266192 in library/index/shots.json and inspect library/by-app/Instagram/shots/0226-instagram-add-note/video.mp4. Review guides/references/1413266192/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ When tapping the &#x27;Share a thought&#x27; note bubble on an Instagram post, t
 
 </details>
 
-## Entry 0227
+<a id="entry-0227"></a>
+## Entry 1915801685
 
 **Spoil Me Splash**　 ·　 [Play video](../library/by-app/Spoil%20Me/shots/0227-spoil-me-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0227/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
+[Design guide](../guides/references/1915801685/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Splash” for my current project. Read Shots ID 0227 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0227-spoil-me-splash/video.mp4. Review guides/shots/0227/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Splash” for my current project. Look up OpenUI reference 1915801685 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0227-spoil-me-splash/video.mp4. Review guides/references/1915801685/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The splash screen for Spoil Me features an auto-animating horizontal carousel of
 
 </details>
 
-## Entry 0228
+<a id="entry-0228"></a>
+## Entry 1317169301
 
 **Spoil Me Streak**　 ·　 [Play video](../library/by-app/Spoil%20Me/shots/0228-spoil-me-streak/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0228/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
+[Design guide](../guides/references/1317169301/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Streak” for my current project. Read Shots ID 0228 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0228-spoil-me-streak/video.mp4. Review guides/shots/0228/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Streak” for my current project. Look up OpenUI reference 1317169301 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0228-spoil-me-streak/video.mp4. Review guides/references/1317169301/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Upon loading the daily streak screen, a tiny yellow triangle indicator positione
 
 </details>
 
-## Entry 0229
+<a id="entry-0229"></a>
+## Entry 1423528579
 
 **Spoil Me Invite Accept and Birthday**　 ·　 [Play video](../library/by-app/Spoil%20Me/shots/0229-spoil-me-invite-accept-and-birthday/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0229/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
+[Design guide](../guides/references/1423528579/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Invite Accept and Birthday” for my current project. Read Shots ID 0229 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0229-spoil-me-invite-accept-and-birthday/video.mp4. Review guides/shots/0229/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Invite Accept and Birthday” for my current project. Look up OpenUI reference 1423528579 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0229-spoil-me-invite-accept-and-birthday/video.mp4. Review guides/references/1423528579/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ The interaction begins with an invitation screen where accepting the invite trig
 
 </details>
 
-## Entry 0230
+<a id="entry-0230"></a>
+## Entry 1105349669
 
 **Spoil Me Really Really Want**　 ·　 [Play video](../library/by-app/Spoil%20Me/shots/0230-spoil-me-really-really-want/video.mp4)　 ·　 2000 × 2000　 ·　 30.6 s
 
-[Design guide](../guides/shots/0230/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
+[Design guide](../guides/references/1105349669/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Really Really Want” for my current project. Read Shots ID 0230 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0230-spoil-me-really-really-want/video.mp4. Review guides/shots/0230/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Really Really Want” for my current project. Look up OpenUI reference 1105349669 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0230-spoil-me-really-really-want/video.mp4. Review guides/references/1105349669/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ This onboarding and wish-creation flow demonstrates highly polished transitions 
 
 </details>
 
-## Entry 0231
+<a id="entry-0231"></a>
+## Entry 1631094328
 
 **Spoil Me Loading**　 ·　 [Play video](../library/by-app/Spoil%20Me/shots/0231-spoil-me-loading/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0231/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
+[Design guide](../guides/references/1631094328/DESIGN.md) · [App design](../guides/apps/spoil-me-67efde9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Loading” for my current project. Read Shots ID 0231 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0231-spoil-me-loading/video.mp4. Review guides/shots/0231/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spoil Me Loading” for my current project. Look up OpenUI reference 1631094328 in library/index/shots.json and inspect library/by-app/Spoil Me/shots/0231-spoil-me-loading/video.mp4. Review guides/references/1631094328/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ A minimalist loading screen featuring a central geometric logo composed of a tri
 
 </details>
 
-## Entry 0233
+<a id="entry-0233"></a>
+## Entry 1074063651
 
 **Apple Shortcuts Select Wiggle**　 ·　 [Play video](../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0233/DESIGN.md) · [App design](../guides/apps/shortcuts-90c93523/DESIGN.md)
+[Design guide](../guides/references/1074063651/DESIGN.md) · [App design](../guides/apps/shortcuts-90c93523/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Shortcuts Select Wiggle” for my current project. Read Shots ID 0233 in library/index/shots.json and inspect library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/video.mp4. Review guides/shots/0233/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Shortcuts Select Wiggle” for my current project. Look up OpenUI reference 1074063651 in library/index/shots.json and inspect library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/video.mp4. Review guides/references/1074063651/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When entering the selection or edit mode in Apple Shortcuts, the grid of shortcu
 
 </details>
 
-## Entry 0235
+<a id="entry-0235"></a>
+## Entry 1570727868
 
 **Bloom Splash**　 ·　 [Play video](../library/by-app/Bloom/shots/0235-bloom-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0235/DESIGN.md) · [App design](../guides/apps/bloom-3ef84d55/DESIGN.md)
+[Design guide](../guides/references/1570727868/DESIGN.md) · [App design](../guides/apps/bloom-3ef84d55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bloom Splash” for my current project. Read Shots ID 0235 in library/index/shots.json and inspect library/by-app/Bloom/shots/0235-bloom-splash/video.mp4. Review guides/shots/0235/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bloom Splash” for my current project. Look up OpenUI reference 1570727868 in library/index/shots.json and inspect library/by-app/Bloom/shots/0235-bloom-splash/video.mp4. Review guides/references/1570727868/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The splash screen starts with a minimalist logo. The central flower icon within 
 
 </details>
 
-## Entry 0237
+<a id="entry-0237"></a>
+## Entry 1966930030
 
 **Tiimo Onboarding**　 ·　 [Play video](../library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 15.3 s
 
-[Design guide](../guides/shots/0237/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/references/1966930030/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Onboarding” for my current project. Read Shots ID 0237 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4. Review guides/shots/0237/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Onboarding” for my current project. Look up OpenUI reference 1966930030 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4. Review guides/references/1966930030/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ This onboarding flow guides users through a three-step questionnaire. Selecting 
 
 </details>
 
-## Entry 0240
+<a id="entry-0240"></a>
+## Entry 1263984128
 
 **Tilt Number Input**　 ·　 [Play video](../library/by-app/Tilt/shots/0240-tilt-number-input/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0240/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
+[Design guide](../guides/references/1263984128/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Number Input” for my current project. Read Shots ID 0240 in library/index/shots.json and inspect library/by-app/Tilt/shots/0240-tilt-number-input/video.mp4. Review guides/shots/0240/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Number Input” for my current project. Look up OpenUI reference 1263984128 in library/index/shots.json and inspect library/by-app/Tilt/shots/0240-tilt-number-input/video.mp4. Review guides/references/1263984128/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This onboarding step begins with a clean phone number input. As the user types, 
 
 </details>
 
-## Entry 0242
+<a id="entry-0242"></a>
+## Entry 1158509758
 
 **Tilt 3D App Icon Gyroscope**　 ·　 [Play video](../library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 11.8 s
 
-[Design guide](../guides/shots/0242/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
+[Design guide](../guides/references/1158509758/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt 3D App Icon Gyroscope” for my current project. Read Shots ID 0242 in library/index/shots.json and inspect library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/video.mp4. Review guides/shots/0242/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt 3D App Icon Gyroscope” for my current project. Look up OpenUI reference 1158509758 in library/index/shots.json and inspect library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/video.mp4. Review guides/references/1158509758/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ When a user taps an app icon option from the customization menu, a bottom sheet 
 
 </details>
 
-## Entry 0243
+<a id="entry-0243"></a>
+## Entry 1545445441
 
 **Tilt Time Style**　 ·　 [Play video](../library/by-app/Tilt/shots/0243-tilt-time-style/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0243/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
+[Design guide](../guides/references/1545445441/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Time Style” for my current project. Read Shots ID 0243 in library/index/shots.json and inspect library/by-app/Tilt/shots/0243-tilt-time-style/video.mp4. Review guides/shots/0243/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Time Style” for my current project. Look up OpenUI reference 1545445441 in library/index/shots.json and inspect library/by-app/Tilt/shots/0243-tilt-time-style/video.mp4. Review guides/references/1545445441/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interface features an idle animation designed to draw attention to the prima
 
 </details>
 
-## Entry 0244
+<a id="entry-0244"></a>
+## Entry 1118790957
 
 **Tilt OTP Verified**　 ·　 [Play video](../library/by-app/Tilt/shots/0244-tilt-otp-verified/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0244/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
+[Design guide](../guides/references/1118790957/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt OTP Verified” for my current project. Read Shots ID 0244 in library/index/shots.json and inspect library/by-app/Tilt/shots/0244-tilt-otp-verified/video.mp4. Review guides/shots/0244/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt OTP Verified” for my current project. Look up OpenUI reference 1118790957 in library/index/shots.json and inspect library/by-app/Tilt/shots/0244-tilt-otp-verified/video.mp4. Review guides/references/1118790957/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ Perceived Value, Memorable, Satisfaction
 
 </details>
 
-## Entry 0245
+<a id="entry-0245"></a>
+## Entry 1937624120
 
 **Tilt Edge Scroll Zoom**　 ·　 [Play video](../library/by-app/Tilt/shots/0245-tilt-edge-scroll-zoom/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0245/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
+[Design guide](../guides/references/1937624120/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Edge Scroll Zoom” for my current project. Read Shots ID 0245 in library/index/shots.json and inspect library/by-app/Tilt/shots/0245-tilt-edge-scroll-zoom/video.mp4. Review guides/shots/0245/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Edge Scroll Zoom” for my current project. Look up OpenUI reference 1937624120 in library/index/shots.json and inspect library/by-app/Tilt/shots/0245-tilt-edge-scroll-zoom/video.mp4. Review guides/references/1937624120/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ In the Tilt camera interface, users can adjust zoom levels by dragging verticall
 
 </details>
 
-## Entry 0247
+<a id="entry-0247"></a>
+## Entry 1233510147
 
 **Halide Page Flip Onboarding**　 ·　 [Play video](../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 11.9 s
 
-[Design guide](../guides/shots/0247/DESIGN.md) · [App design](../guides/apps/halide-mark-ii-2b16ac56/DESIGN.md)
+[Design guide](../guides/references/1233510147/DESIGN.md) · [App design](../guides/apps/halide-mark-ii-2b16ac56/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Halide Page Flip Onboarding” for my current project. Read Shots ID 0247 in library/index/shots.json and inspect library/by-app/Halide Mark II/shots/0247-halide-page-flip-onboarding/video.mp4. Review guides/shots/0247/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Halide Page Flip Onboarding” for my current project. Look up OpenUI reference 1233510147 in library/index/shots.json and inspect library/by-app/Halide Mark II/shots/0247-halide-page-flip-onboarding/video.mp4. Review guides/references/1233510147/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The onboarding flow uses a realistic 3D page-flip transition to move between ste
 
 </details>
 
-## Entry 0248
+<a id="entry-0248"></a>
+## Entry 1760251649
 
 **Surreal Splash Animation**　 ·　 [Play video](../library/by-app/Surreal/shots/0248-surreal-splash-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/0248/DESIGN.md) · [App design](../guides/apps/surreal-2a4885cf/DESIGN.md)
+[Design guide](../guides/references/1760251649/DESIGN.md) · [App design](../guides/apps/surreal-2a4885cf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Surreal Splash Animation” for my current project. Read Shots ID 0248 in library/index/shots.json and inspect library/by-app/Surreal/shots/0248-surreal-splash-animation/video.mp4. Review guides/shots/0248/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Surreal Splash Animation” for my current project. Look up OpenUI reference 1760251649 in library/index/shots.json and inspect library/by-app/Surreal/shots/0248-surreal-splash-animation/video.mp4. Review guides/references/1760251649/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ An automatic, looping vector animation cycles through a series of surreal, hand-
 
 </details>
 
-## Entry 0249
+<a id="entry-0249"></a>
+## Entry 1003574554
 
 **ID Splash Permission Popup**　 ·　 [Play video](../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0249/DESIGN.md) · [App design](../guides/apps/id-89f89c02/DESIGN.md)
+[Design guide](../guides/references/1003574554/DESIGN.md) · [App design](../guides/apps/id-89f89c02/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ID Splash Permission Popup” for my current project. Read Shots ID 0249 in library/index/shots.json and inspect library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4. Review guides/shots/0249/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ID Splash Permission Popup” for my current project. Look up OpenUI reference 1003574554 in library/index/shots.json and inspect library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4. Review guides/references/1003574554/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ The interaction begins on a minimalist white splash screen with welcoming text a
 
 </details>
 
-## Entry 0250
+<a id="entry-0250"></a>
+## Entry 1432854068
 
 **Gowalla Splash**　 ·　 [Play video](../library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0250/DESIGN.md) · [App design](../guides/apps/gowalla-95ce55e1/DESIGN.md)
+[Design guide](../guides/references/1432854068/DESIGN.md) · [App design](../guides/apps/gowalla-95ce55e1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gowalla Splash” for my current project. Read Shots ID 0250 in library/index/shots.json and inspect library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4. Review guides/shots/0250/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gowalla Splash” for my current project. Look up OpenUI reference 1432854068 in library/index/shots.json and inspect library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4. Review guides/references/1432854068/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ The splash screen starts with a solid red background and a white &#x27;Go&#x27; 
 
 </details>
 
-## Entry 0252
+<a id="entry-0252"></a>
+## Entry 1251073157
 
 **Gowalla Pointers Map Sheet**　 ·　 [Play video](../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 15.2 s
 
-[Design guide](../guides/shots/0252/DESIGN.md) · [App design](../guides/apps/gowalla-95ce55e1/DESIGN.md)
+[Design guide](../guides/references/1251073157/DESIGN.md) · [App design](../guides/apps/gowalla-95ce55e1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gowalla Pointers Map Sheet” for my current project. Read Shots ID 0252 in library/index/shots.json and inspect library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4. Review guides/shots/0252/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gowalla Pointers Map Sheet” for my current project. Look up OpenUI reference 1251073157 in library/index/shots.json and inspect library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4. Review guides/references/1251073157/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ When a user taps a map pin, a detailed bottom sheet slides up from the bottom of
 
 </details>
 
-## Entry 0253
+<a id="entry-0253"></a>
+## Entry 1403593023
 
 **Bump Splash**　 ·　 [Play video](../library/by-app/Bump/shots/0253-bump-splash/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0253/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/references/1403593023/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Splash” for my current project. Read Shots ID 0253 in library/index/shots.json and inspect library/by-app/Bump/shots/0253-bump-splash/video.mp4. Review guides/shots/0253/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Splash” for my current project. Look up OpenUI reference 1403593023 in library/index/shots.json and inspect library/by-app/Bump/shots/0253-bump-splash/video.mp4. Review guides/references/1403593023/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ Upon launching the app, a dynamic onboarding intro sequence begins automatically
 
 </details>
 
-## Entry 0254
+<a id="entry-0254"></a>
+## Entry 1112298174
 
 **Any Distance Splash**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0254-any-distance-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0254/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/references/1112298174/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance Splash” for my current project. Read Shots ID 0254 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0254-any-distance-splash/video.mp4. Review guides/shots/0254/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance Splash” for my current project. Look up OpenUI reference 1112298174 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0254-any-distance-splash/video.mp4. Review guides/references/1112298174/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ The interaction begins with a dark splash screen featuring a glowing, stylized 3
 
 </details>
 
-## Entry 0255
+<a id="entry-0255"></a>
+## Entry 1308847363
 
 **Product Hunt Pulse Story**　 ·　 [Play video](../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/video.mp4)　 ·　 2000 × 2000　 ·　 36.8 s
 
-[Design guide](../guides/shots/0255/DESIGN.md) · [App design](../guides/apps/product-hunt-5e991566/DESIGN.md)
+[Design guide](../guides/references/1308847363/DESIGN.md) · [App design](../guides/apps/product-hunt-5e991566/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Product Hunt Pulse Story” for my current project. Read Shots ID 0255 in library/index/shots.json and inspect library/by-app/Product Hunt/shots/0255-product-hunt-pulse-story/video.mp4. Review guides/shots/0255/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Product Hunt Pulse Story” for my current project. Look up OpenUI reference 1308847363 in library/index/shots.json and inspect library/by-app/Product Hunt/shots/0255-product-hunt-pulse-story/video.mp4. Review guides/references/1308847363/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ The interaction begins with a tap on a featured story card, triggering a loading
 
 </details>
 
-## Entry 0257
+<a id="entry-0257"></a>
+## Entry 1936014169
 
 **CRED Invite Card Gyroscope**　 ·　 [Play video](../library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0257/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1936014169/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Invite Card Gyroscope” for my current project. Read Shots ID 0257 in library/index/shots.json and inspect library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/video.mp4. Review guides/shots/0257/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Invite Card Gyroscope” for my current project. Look up OpenUI reference 1936014169 in library/index/shots.json and inspect library/by-app/CRED/shots/0257-cred-invite-card-gyroscope/video.mp4. Review guides/references/1936014169/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ An invite card for CRED Money features a dynamic 3D parallax effect driven by th
 
 </details>
 
-## Entry 0258
+<a id="entry-0258"></a>
+## Entry 1977389275
 
 **Acute Calc Menu**　 ·　 [Play video](../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0258/DESIGN.md) · [App design](../guides/apps/acute-calc-572ae33c/DESIGN.md)
+[Design guide](../guides/references/1977389275/DESIGN.md) · [App design](../guides/apps/acute-calc-572ae33c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Acute Calc Menu” for my current project. Read Shots ID 0258 in library/index/shots.json and inspect library/by-app/Acute Calc/shots/0258-acute-calc-menu/video.mp4. Review guides/shots/0258/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Acute Calc Menu” for my current project. Look up OpenUI reference 1977389275 in library/index/shots.json and inspect library/by-app/Acute Calc/shots/0258-acute-calc-menu/video.mp4. Review guides/references/1977389275/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

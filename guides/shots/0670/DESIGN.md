@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0670)
+[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1230630793)
 
-# Shots 0670 · Reddit Swipe to Tab Switch
+# Shots 1230630793 · Reddit Swipe to Tab Switch
 
 [<img src="../../../library/by-app/Reddit/shots/0670-reddit-swipe-to-tab-switch/image-0.png" width="260" alt="Reference">](../../../library/by-app/Reddit/shots/0670-reddit-swipe-to-tab-switch/video.mp4)
 

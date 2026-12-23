@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0782)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1170463991)
 
-# Shots 0782 · Family QR Logo 3D Rotate Color Pulse Interaction
+# Shots 1170463991 · Family QR Logo 3D Rotate Color Pulse Interaction
 
 [<img src="../../../library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/video.mp4)
 

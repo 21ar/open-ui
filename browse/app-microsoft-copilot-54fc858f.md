@@ -4,7 +4,7 @@
 
 # Microsoft Copilot
 
-[Read DESIGN.md](../guides/apps/microsoft-copilot-54fc858f/DESIGN.md)
+**Reference 2200702308** · [Read DESIGN.md](../guides/references/2200702308/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4"><img src="../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-microsoft-copilot-54fc858f.md"><strong>Microsoft Copilot</strong></a><br><a href="../browse/shots-88.md#entry-0101">Microsoft Copilot Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4"><img src="../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-microsoft-copilot-54fc858f.md"><strong>Microsoft Copilot</strong></a><br><a href="../browse/shots-88.md#entry-1951539890">Microsoft Copilot Splash</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Agora](../../apps/agora-809cae57/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0472)
+[Open UI](../../../README.md) · [Agora](../../apps/agora-809cae57/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1916179756)
 
-# Shots 0472 · Agora Podcast Player Interaction
+# Shots 1916179756 · Agora Podcast Player Interaction
 
 [<img src="../../../library/by-app/Agora/shots/0472-agora-podcast-player-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Agora/shots/0472-agora-podcast-player-interaction/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Insight Timer provides guided meditations and talks to help users manage stress. Its motion design uses looping instructional arrows and color-changing sliders for mood tracking.
 
+**OpenUI reference:** 2548206560
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 6.98 s
@@ -16,18 +18,18 @@ Button (2) · Fade (2) · Timer (2) · Blur (1) · Color (1) · Counter (1) · D
 
 ## Input and response
 
-- [Shots 1714](../../shots/1714/DESIGN.md) · In this meditation player interface, the user logs their post-session feeling using a horizontal slider.
-- [Shots 1715](../../shots/1715/DESIGN.md) · On the notification permission onboarding step, a mock permission dialog is presented to prime the user.
+- [Shots 1427893408](../../references/1427893408/DESIGN.md) · In this meditation player interface, the user logs their post-session feeling using a horizontal slider.
+- [Shots 1614613445](../../references/1614613445/DESIGN.md) · On the notification permission onboarding step, a mock permission dialog is presented to prime the user.
 
 ## Patterns to study
 
-### [Insight Timer Feeling Slider Interaction](../../shots/1714/DESIGN.md)
+### [Insight Timer Feeling Slider Interaction](../../references/1427893408/DESIGN.md)
 
 [<img src="../../../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4)
 
 In this meditation player interface, the user logs their post-session feeling using a horizontal slider. Dragging the slider dynamically transitions both the track color and the text label (e.g., from an orange &#x27;Okay&#x27; to a green &#x27;Good&#x27;). Once the user releases the slider, a subtle countdown timer (&#x27;Confirming in...&#x27;) initiates below. Upon completion, the player interface smoothly fades and blurs out, transitioning to a clean session completion recap screen.
 
-### [Insight Timer Notification Permission Arrow Pulse Animation](../../shots/1715/DESIGN.md)
+### [Insight Timer Notification Permission Arrow Pulse Animation](../../references/1614613445/DESIGN.md)
 
 [<img src="../../../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#314561` `#161616` `#363636`
 
 ## All examples
 
-- [Shots 1715 · Insight Timer Notification Permission Arrow Pulse Animation](../../shots/1715/DESIGN.md) · [Video](../../../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4)
-- [Shots 1714 · Insight Timer Feeling Slider Interaction](../../shots/1714/DESIGN.md) · [Video](../../../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4)
+- [Shots 1614613445 · Insight Timer Notification Permission Arrow Pulse Animation](../../references/1614613445/DESIGN.md) · [Video](../../../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4)
+- [Shots 1427893408 · Insight Timer Feeling Slider Interaction](../../references/1427893408/DESIGN.md) · [Video](../../../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4)

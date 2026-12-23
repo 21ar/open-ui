@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1372)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1298293380)
 
-# Shots 1372 · CRED Spin the Wheel Interaction
+# Shots 1298293380 · CRED Spin the Wheel Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1372-cred-spin-the-wheel-interaction/video.mp4)
 

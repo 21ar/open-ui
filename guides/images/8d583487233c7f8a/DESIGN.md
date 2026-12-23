@@ -1,4 +1,4 @@
-# Shots 0191 · Not Boring Vibes Stops at Timer Slider · Poster
+# Shots 1903781410 · Not Boring Vibes Stops at Timer Slider · Poster
 
 <img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0191 · Not Boring Vibes Stops at Timer Slider](../../shots/0191/DESIGN.md)
+- Poster · [Shots 1903781410 · Not Boring Vibes Stops at Timer Slider](../../references/1903781410/DESIGN.md)
 
 This interaction showcases a highly styled vertical wheel picker for setting a sleep timer. Users scroll through bold, high-contrast time increments that scale and fade based on their proximity to the center selection target. Tapping the &#x27;Set Timer&#x27; button triggers a rapid downward slide of the bottom sheet, seamlessly transitioning back to the main ambient screen where a countdown timer fades into view.
 

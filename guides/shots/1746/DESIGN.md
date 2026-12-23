@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atlys](../../apps/atlys-d469310d/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1746)
+[Open UI](../../../README.md) · [Atlys](../../apps/atlys-d469310d/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1487478210)
 
-# Shots 1746 · Atlys Roadmap Path Animation
+# Shots 1487478210 · Atlys Roadmap Path Animation
 
 [<img src="../../../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/video.mp4)
 

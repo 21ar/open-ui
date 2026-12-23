@@ -1,4 +1,4 @@
-# Shots 1350 · Duolingo 14 Day Streak Animation · Poster
+# Shots 1533506745 · Duolingo 14 Day Streak Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1350-duolingo-14-day-streak-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1350 · Duolingo 14 Day Streak Animation](../../shots/1350/DESIGN.md)
+- Poster · [Shots 1533506745 · Duolingo 14 Day Streak Animation](../../references/1533506745/DESIGN.md)
 
 Upon completing a daily lesson, an animated celebration sequence begins on a plain background with a dormant streak indicator. The mascot springs to life, launches upwards like a fiery rocket, and transitions the entire screen into vibrant orange with particle sparks. The mascot settles down sporting sunglasses inside a stylized flame while the streak counter increments from 13 to 14 with an elastic bounce. The weekly calendar tracker and primary action buttons stagger in from below to complete the milestone celebration.
 

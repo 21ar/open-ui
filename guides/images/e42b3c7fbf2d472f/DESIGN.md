@@ -1,4 +1,4 @@
-# Shots 0051 · Artifact Splash · Poster
+# Shots 1732843645 · Artifact Splash · Poster
 
 <img src="../../../library/by-app/Artifact/shots/0051-artifact-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0051 · Artifact Splash](../../shots/0051/DESIGN.md)
+- Poster · [Shots 1732843645 · Artifact Splash](../../references/1732843645/DESIGN.md)
 
 The pixelated asterisk logo on the Artifact onboarding screen continuously disintegrates into scattered digital particles before seamlessly reforming. This looping animation adds a dynamic, futuristic feel to the entry screen.
 

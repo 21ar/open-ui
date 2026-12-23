@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [QSAM](../../apps/qsam-4d4eb03a/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-186)
+[Open UI](../../../README.md) · [QSAM](../../apps/qsam-4d4eb03a/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4981306672)
 
-# Motion 186 · QSAM by M-N Associates
+# Motion 4981306672 · QSAM by M-N Associates
 
 [<img src="../../../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/image-2.png" width="260" alt="Reference">](../../../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/video.mp4)
 

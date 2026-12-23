@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0673)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1981064437)
 
-# Shots 0673 · Duolingo Daily Quest Complete Trail Animation
+# Shots 1981064437 · Duolingo Daily Quest Complete Trail Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0673-duolingo-daily-quest-complete-trail-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0673-duolingo-daily-quest-complete-trail-animation/video.mp4)
 

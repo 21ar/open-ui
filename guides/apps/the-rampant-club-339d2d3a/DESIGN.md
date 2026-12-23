@@ -14,7 +14,7 @@ Brand Identity (1) · Cream (1) · Green (1) · Identity (1) · Illustration (1)
 
 ## Patterns to study
 
-### [The Rampant Club by M-N Associates](../../motion/183/DESIGN.md)
+### [The Rampant Club by M-N Associates](../../references/4297158418/DESIGN.md)
 
 [<img src="../../../library/by-app/The%20Rampant%20Club/motion/183-the-rampant-club-by-m-n-associates/image-2.png" width="184" alt="Reference">](../../../library/by-app/The%20Rampant%20Club/motion/183-the-rampant-club-by-m-n-associates/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#022F20` `#052F21` `#032F20`
 
 ## All examples
 
-- [Motion 183 · The Rampant Club by M-N Associates](../../motion/183/DESIGN.md) · [Video](../../../library/by-app/The%20Rampant%20Club/motion/183-the-rampant-club-by-m-n-associates/video.mp4)
+- [Motion 4297158418 · The Rampant Club by M-N Associates](../../references/4297158418/DESIGN.md) · [Video](../../../library/by-app/The%20Rampant%20Club/motion/183-the-rampant-club-by-m-n-associates/video.mp4)

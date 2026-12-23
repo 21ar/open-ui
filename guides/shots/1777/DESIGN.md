@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1777)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1105062654)
 
-# Shots 1777 · Swiggy How India Swiggy&#x27;d 2025 Level Cleared Animation
+# Shots 1105062654 · Swiggy How India Swiggy&#x27;d 2025 Level Cleared Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1777-swiggy-how-india-swiggy-d-2025-level-cleared-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1777-swiggy-how-india-swiggy-d-2025-level-cleared-animation/video.mp4)
 

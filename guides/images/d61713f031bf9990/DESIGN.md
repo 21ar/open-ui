@@ -1,4 +1,4 @@
-# Shots 0593 · Play Spatial Card Gyroscope · Poster
+# Shots 1805503993 · Play Spatial Card Gyroscope · Poster
 
 <img src="../../../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0593 · Play Spatial Card Gyroscope](../../shots/0593/DESIGN.md)
+- Poster · [Shots 1805503993 · Play Spatial Card Gyroscope](../../references/1805503993/DESIGN.md)
 
 This interaction showcases a spatial movie card carousel. Tilting the device triggers a gyroscope-based 3D rotation of the active card, creating a parallax depth effect between the card&#x27;s background artwork, foreground text, and rating badge. Swiping horizontally transitions between cards with a springy slide and scale animation. As the active card changes, the screen&#x27;s background gradient smoothly crossfades to match the dominant color palette of the selected movie poster, enhancing the immersive spatial experience.
 

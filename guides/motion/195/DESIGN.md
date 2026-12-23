@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Owner](../../apps/owner-89ff3122/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-195)
+[Open UI](../../../README.md) · [Owner](../../apps/owner-89ff3122/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4146967707)
 
-# Motion 195 · Owner by Primary
+# Motion 4146967707 · Owner by Primary
 
 [<img src="../../../library/by-app/Owner/motion/195-owner-by-primary/image-2.png" width="260" alt="Reference">](../../../library/by-app/Owner/motion/195-owner-by-primary/video.mp4)
 

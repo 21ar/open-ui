@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1512)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1398628701)
 
-# Shots 1512 · Duolingo 50 Day Streak Animation
+# Shots 1398628701 · Duolingo 50 Day Streak Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1512-duolingo-50-day-streak-animation/video.mp4)
 

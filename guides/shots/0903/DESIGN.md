@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0903)
+[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1312293992)
 
-# Shots 0903 · Reddit Recap Banana Loader Animation
+# Shots 1312293992 · Reddit Recap Banana Loader Animation
 
 [<img src="../../../library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/video.mp4)
 

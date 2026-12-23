@@ -1,4 +1,4 @@
-# Motion 179 · GOB by Walk A Thought · Poster
+# Motion 4138649288 · GOB by Walk A Thought · Poster
 
 <img src="../../../library/by-app/GOB/motion/179-gob-by-walk-a-thought/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 179 · GOB by Walk A Thought](../../motion/179/DESIGN.md)
+- Poster · [Motion 4138649288 · GOB by Walk A Thought](../../references/4138649288/DESIGN.md)
 
 GOB&#x27;s brand identity relies on a tactile, organically sculpted wordmark set against a deep cobalt blue backdrop, complemented by stippled monochrome vector graphics and bold editorial typography. Across synchronized panels, graphic posters displaying provocative text (&quot;MICRO-PLASTICS IN THE BLOOD-STREAM&quot;, &quot;ADHESIVES AND SKIN CONTACT&quot;, &quot;PLASTIC PERSISTANCE&quot;) and halftone geometric patterns rapidly flash in rhythm, illustrating the brand&#x27;s sustainable earplug packaging and industrial art direction.
 

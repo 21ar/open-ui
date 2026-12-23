@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gleam](../../apps/gleam-cd468d68/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1471)
+[Open UI](../../../README.md) · [Gleam](../../apps/gleam-cd468d68/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1101705175)
 
-# Shots 1471 · Gleam Intro Text Typewriter Fade Animation
+# Shots 1101705175 · Gleam Intro Text Typewriter Fade Animation
 
 [<img src="../../../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/video.mp4)
 

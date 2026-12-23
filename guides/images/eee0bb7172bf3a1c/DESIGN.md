@@ -1,4 +1,4 @@
-# Motion 178 · Riya by Bandit® Branding &amp; Design Project · Poster
+# Motion 4333199570 · Riya by Bandit® Branding &amp; Design Project · Poster
 
 <img src="../../../library/by-app/Riya/motion/178-riya-by-bandit-branding-design-project/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 178 · Riya by Bandit® Branding &amp; Design Project](../../motion/178/DESIGN.md)
+- Poster · [Motion 4333199570 · Riya by Bandit® Branding &amp; Design Project](../../references/4333199570/DESIGN.md)
 
 Riya&#x27;s identity centers on a custom serif wordmark and a delicate, mirrored monogram that draws onto the screen line by line. The brand applications span earthy skincare packaging, debossed stationery, embroidered robe tags, and clean digital UI cards. Rapid background cuts in the secondary panels cycle through embossed stone, paper press, and soft editorial portraiture, establishing a serene, tactile luxury aesthetic.
 

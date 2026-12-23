@@ -1,4 +1,4 @@
-# Shots 0451 · Apple Watch Apps Switch Scroll · Poster
+# Shots 1983475997 · Apple Watch Apps Switch Scroll · Poster
 
 <img src="../../../library/by-app/Apple/shots/0451-apple-watch-apps-switch-scroll/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0451 · Apple Watch Apps Switch Scroll](../../shots/0451/DESIGN.md)
+- Poster · [Shots 1983475997 · Apple Watch Apps Switch Scroll](../../references/1983475997/DESIGN.md)
 
 This interaction showcases the watchOS app switcher, where users scroll vertically through a stack of open application cards. The cards overlap with a 3D perspective depth effect, scaling down and fading as they recede at the top of the screen. A key detail is the floating app icons on the left: they detach from the cards during the scroll, translating and scaling independently to create a layered parallax effect before snapping into their final positions.
 

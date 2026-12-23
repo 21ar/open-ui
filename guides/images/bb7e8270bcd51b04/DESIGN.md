@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Benifex](../../apps/benifex-25dc8a96/DESIGN.md)
-- Supporting image · [Motion 115 · Benifex by For Different](../../motion/115/DESIGN.md)
+- Supporting image · [Motion 4425068859 · Benifex by For Different](../../references/4425068859/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

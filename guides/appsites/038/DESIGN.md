@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Linear](../../apps/linear-af502f2b/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-038)
+[Open UI](../../../README.md) · [Linear](../../apps/linear-af502f2b/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3557941466)
 
-# App Sites 038 · Linear Plan Compass Horizontal Scroll Interaction
+# App Sites 3557941466 · Linear Plan Compass Horizontal Scroll Interaction
 
 [<img src="../../../library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/video.mp4)
 

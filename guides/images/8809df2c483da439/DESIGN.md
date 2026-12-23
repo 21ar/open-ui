@@ -1,4 +1,4 @@
-# Shots 0577 · Shuffles Feed Swipe Onboarding Animation · Poster
+# Shots 1579667649 · Shuffles Feed Swipe Onboarding Animation · Poster
 
 <img src="../../../library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0577 · Shuffles Feed Swipe Onboarding Animation](../../shots/0577/DESIGN.md)
+- Poster · [Shots 1579667649 · Shuffles Feed Swipe Onboarding Animation](../../references/1579667649/DESIGN.md)
 
 A tutorial modal demonstrates feed curation mechanics. A simulated hand cursor swipes cards left, right, and up, triggering realistic card rotation, sliding, and vibrant floating heart reactions to guide the user.
 

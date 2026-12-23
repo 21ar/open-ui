@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1335)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1864876601)
 
-# Shots 1335 · Duolingo Quest Point Sparkle Drop Animation
+# Shots 1864876601 · Duolingo Quest Point Sparkle Drop Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1335-duolingo-quest-point-sparkle-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1335-duolingo-quest-point-sparkle-drop-animation/video.mp4)
 

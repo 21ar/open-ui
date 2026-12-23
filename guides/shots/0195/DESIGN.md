@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0195)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1181659079)
 
-# Shots 0195 · Threads New Thread Sheet
+# Shots 1181659079 · Threads New Thread Sheet
 
 [<img src="../../../library/by-app/Threads/shots/0195-threads-new-thread-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/0195-threads-new-thread-sheet/video.mp4)
 

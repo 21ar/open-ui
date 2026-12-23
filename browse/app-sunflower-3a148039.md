@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/video.mp4"><img src="../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunflower-3a148039.md"><strong>Sunflower</strong></a><br><a href="../browse/appsites-2.md#entry-024">Sunflower 3D Footer Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/video.mp4"><img src="../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunflower-3a148039.md"><strong>Sunflower</strong></a><br><a href="../browse/appsites-2.md#entry-3049619419">Sunflower 3D Footer Animation</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 0740 · Reddit Gestures Popup · Poster
+# Shots 1478052378 · Reddit Gestures Popup · Poster
 
 <img src="../../../library/by-app/Reddit/shots/0740-reddit-gestures-popup/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0740 · Reddit Gestures Popup](../../shots/0740/DESIGN.md)
+- Poster · [Shots 1478052378 · Reddit Gestures Popup](../../references/1478052378/DESIGN.md)
 
 This onboarding flow introduces Reddit&#x27;s gesture controls using a modal popup with a looping vector animation of a phone. The animation demonstrates swiping left to navigate posts and swiping up to view comments, complete with a simulated touch indicator. Tapping &#x27;Next&#x27; transitions to the next gesture explanation, and tapping &#x27;Got It&#x27; dismisses the modal. The user then performs the swipe-up gesture on the video player, which smoothly slides up the comments bottom-sheet from the bottom of the screen with a responsive, springy transition.
 

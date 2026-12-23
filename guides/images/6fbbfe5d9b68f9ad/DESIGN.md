@@ -1,4 +1,4 @@
-# Shots 0482 · SoundCloud Splash to Login Screen · Poster
+# Shots 1949637325 · SoundCloud Splash to Login Screen · Poster
 
 <img src="../../../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0482 · SoundCloud Splash to Login Screen](../../shots/0482/DESIGN.md)
+- Poster · [Shots 1949637325 · SoundCloud Splash to Login Screen](../../references/1949637325/DESIGN.md)
 
 Upon launching, the app displays a minimal black splash screen with a white SoundCloud logo. The logo then scales down and transitions into a vibrant, multi-colored background with a central orange logo, while a bottom sheet containing onboarding actions slides up. This screen then seamlessly morphs into a dark theme featuring neon vector line-art illustrations and a wavy blue bottom card, creating a highly dynamic and engaging entry sequence.
 

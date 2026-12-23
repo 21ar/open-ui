@@ -1,4 +1,4 @@
-# Shots 2144 · DOOD Photo to Illustration Flip Interaction · Poster
+# Shots 1135064091 · DOOD Photo to Illustration Flip Interaction · Poster
 
 <img src="../../../library/by-app/DOOD/shots/2144-dood-photo-to-illustration-flip-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2144 · DOOD Photo to Illustration Flip Interaction](../../shots/2144/DESIGN.md)
+- Poster · [Shots 1135064091 · DOOD Photo to Illustration Flip Interaction](../../references/1135064091/DESIGN.md)
 
 On an onboarding showcase screen, a central floating photo card executes a continuous 3D Y-axis rotation to flip over. As it turns around, it reveals the reverse side containing a minimalist line-art doodle version of the same scene. The card rests momentarily on the illustrated back before flipping back around to the original photo, demonstrating the core value proposition of transforming photos into drawings in an effortless loop.
 

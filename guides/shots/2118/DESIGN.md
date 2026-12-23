@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2118)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1928142439)
 
-# Shots 2118 · Revolut RevPoints Feature Coachmark Border Pulse Interaction
+# Shots 1928142439 · Revolut RevPoints Feature Coachmark Border Pulse Interaction
 
 [<img src="../../../library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/video.mp4)
 

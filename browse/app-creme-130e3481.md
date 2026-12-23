@@ -4,7 +4,7 @@
 
 # Creme
 
-[Read DESIGN.md](../guides/apps/creme-130e3481/DESIGN.md)
+**Reference 2328776654** · [Read DESIGN.md](../guides/references/2328776654/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4"><img src="../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-47.md#entry-0395">Creme Recipe Preview Minimise</a></td><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4"><img src="../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-47.md#entry-0394">Creme Scroll Recipe Steps Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0118-creme-splash/video.mp4"><img src="../library/by-app/Creme/shots/0118-creme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-39.md#entry-0118">Creme Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4"><img src="../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-47.md#entry-1242079948">Creme Recipe Preview Minimise</a></td><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4"><img src="../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-47.md#entry-1449846157">Creme Scroll Recipe Steps Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0118-creme-splash/video.mp4"><img src="../library/by-app/Creme/shots/0118-creme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-39.md#entry-1215011262">Creme Splash</a></td></tr>
 </table>
 

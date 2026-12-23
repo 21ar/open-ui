@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1867)
+[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1380146659)
 
-# Shots 1867 · Alma Hold to Commit Button Fill Interaction
+# Shots 1380146659 · Alma Hold to Commit Button Fill Interaction
 
 [<img src="../../../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/video.mp4)
 

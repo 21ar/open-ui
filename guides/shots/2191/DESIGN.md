@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2191)
+[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1118758036)
 
-# Shots 2191 · Shop 3D Snow Globe Spin Look Around Animation
+# Shots 1118758036 · Shop 3D Snow Globe Spin Look Around Animation
 
 [<img src="../../../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/video.mp4)
 

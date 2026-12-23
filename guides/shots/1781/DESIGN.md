@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1781)
+[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1666821788)
 
-# Shots 1781 · Captions Intro Text Fade Typing Emoji Pop Animation
+# Shots 1666821788 · Captions Intro Text Fade Typing Emoji Pop Animation
 
 [<img src="../../../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/video.mp4)
 

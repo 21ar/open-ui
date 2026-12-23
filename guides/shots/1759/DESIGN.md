@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Qalta](../../apps/qalta-d739219a/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1759)
+[Open UI](../../../README.md) · [Qalta](../../apps/qalta-d739219a/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1852589406)
 
-# Shots 1759 · Qalta Splash Icons Vacuum Pull Animation
+# Shots 1852589406 · Qalta Splash Icons Vacuum Pull Animation
 
 [<img src="../../../library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/video.mp4)
 

@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-25.md#entry-0150">Monopoly Go Multiplier to Auto Dice to Shield</a></td><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-25.md#entry-1492">Yume Intro 3D Book Open Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-25.md#entry-1491">Yume 3D Book Scale Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-25.md#entry-1490">Namma Yatri Live Feature Empty State Vehicle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/video.mp4"><img src="../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-foodllama-3252411c.md"><strong>Foodllama</strong></a><br><a href="../browse/shots-25.md#entry-1489">Foodllama Intro Icons Hover Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/video.mp4"><img src="../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phonepe-1590c80f.md"><strong>PhonePe</strong></a><br><a href="../browse/shots-25.md#entry-1487">PhonePe Onboarding New Bottom Tabs Intro Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/video.mp4"><img src="../library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-25.md#entry-1486">Reddit Pull to Refresh Mascot Run Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/video.mp4"><img src="../library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-25.md#entry-1483">Spielwerk Remix Game Sheet 3D Card Shimmer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/video.mp4"><img src="../library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-25.md#entry-1482">CRED Rewards Feature Icon Spin Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/video.mp4"><img src="../library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-25.md#entry-1478">Spielwerk Game Template Gallery</a></td><td width="33%" valign="top"><a href="../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/video.mp4"><img src="../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-25.md#entry-1476">Google AI Mode Search Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-25.md#entry-1475">Duolingo Pearl League Reveal Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/video.mp4"><img src="../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-25.md#entry-1473">Slack Pinch to Summarize Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/video.mp4"><img src="../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevenlabs-fc64b48c.md"><strong>ElevenLabs</strong></a><br><a href="../browse/shots-25.md#entry-1470">ElevenLabs Model Values Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4"><img src="../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-25.md#entry-1469">Slack Summarize Pill Pop Avatar Unread Count Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/video.mp4"><img src="../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wolt-5e094862.md"><strong>Wolt</strong></a><br><a href="../browse/shots-25.md#entry-1468">Wolt Circular Timer Tap 3D Coin Flip Game Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/video.mp4"><img src="../library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-25.md#entry-1467">Fold Question Mark Icon Morph to Logo in Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1466-fold-calendar-filter-year-month-tab-swipe-interaction/video.mp4"><img src="../library/by-app/Fold/shots/1466-fold-calendar-filter-year-month-tab-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-25.md#entry-1466">Fold Calendar Filter Year Month Tab Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/video.mp4"><img src="../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wolt-5e094862.md"><strong>Wolt</strong></a><br><a href="../browse/shots-25.md#entry-1465">Wolt Timer Sheet to Map Zoom Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4"><img src="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-a392cf15.md"><strong>Nike</strong></a><br><a href="../browse/shots-25.md#entry-1464">Nike Jordan Logo Scale Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-25.md#entry-1462">Swiggy Juspay Auto Submit Button Progress Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/video.mp4"><img src="../library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-25.md#entry-1459">X New Messaging Experience Text Fade Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/video.mp4"><img src="../library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-25.md#entry-1458">Jupiter Drag to Redeem Gold Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-25.md#entry-1457">Duolingo League Promotion Zone Move Up Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-25.md#entry-1163638599">Monopoly Go Multiplier to Auto Dice to Shield</a></td><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-25.md#entry-1613790313">Yume Intro 3D Book Open Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-25.md#entry-1809100156">Yume 3D Book Scale Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-25.md#entry-1765831678">Namma Yatri Live Feature Empty State Vehicle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/video.mp4"><img src="../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-foodllama-3252411c.md"><strong>Foodllama</strong></a><br><a href="../browse/shots-25.md#entry-1278777178">Foodllama Intro Icons Hover Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/video.mp4"><img src="../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phonepe-1590c80f.md"><strong>PhonePe</strong></a><br><a href="../browse/shots-25.md#entry-1556495629">PhonePe Onboarding New Bottom Tabs Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/video.mp4"><img src="../library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-25.md#entry-1870886437">Reddit Pull to Refresh Mascot Run Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/video.mp4"><img src="../library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-25.md#entry-1198365467">Spielwerk Remix Game Sheet 3D Card Shimmer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/video.mp4"><img src="../library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-25.md#entry-1141652203">CRED Rewards Feature Icon Spin Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/video.mp4"><img src="../library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-25.md#entry-1910752690">Spielwerk Game Template Gallery</a></td><td width="33%" valign="top"><a href="../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/video.mp4"><img src="../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-25.md#entry-1851038948">Google AI Mode Search Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-25.md#entry-1337928887">Duolingo Pearl League Reveal Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/video.mp4"><img src="../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-25.md#entry-1200646487">Slack Pinch to Summarize Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/video.mp4"><img src="../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevenlabs-fc64b48c.md"><strong>ElevenLabs</strong></a><br><a href="../browse/shots-25.md#entry-1539108185">ElevenLabs Model Values Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4"><img src="../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-25.md#entry-1439201877">Slack Summarize Pill Pop Avatar Unread Count Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/video.mp4"><img src="../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wolt-5e094862.md"><strong>Wolt</strong></a><br><a href="../browse/shots-25.md#entry-1333551306">Wolt Circular Timer Tap 3D Coin Flip Game Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/video.mp4"><img src="../library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-25.md#entry-1358172635">Fold Question Mark Icon Morph to Logo in Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1466-fold-calendar-filter-year-month-tab-swipe-interaction/video.mp4"><img src="../library/by-app/Fold/shots/1466-fold-calendar-filter-year-month-tab-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-25.md#entry-1597364899">Fold Calendar Filter Year Month Tab Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/video.mp4"><img src="../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wolt-5e094862.md"><strong>Wolt</strong></a><br><a href="../browse/shots-25.md#entry-1661323237">Wolt Timer Sheet to Map Zoom Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4"><img src="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-a392cf15.md"><strong>Nike</strong></a><br><a href="../browse/shots-25.md#entry-1701994487">Nike Jordan Logo Scale Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-25.md#entry-1262971527">Swiggy Juspay Auto Submit Button Progress Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/video.mp4"><img src="../library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-25.md#entry-1476622516">X New Messaging Experience Text Fade Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/video.mp4"><img src="../library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-25.md#entry-1134210492">Jupiter Drag to Redeem Gold Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-25.md#entry-1507074058">Duolingo League Promotion Zone Move Up Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [22](shots-22.md)　 [23](shots-23.md)　 [24](shots-24.md)　 **25**　 [26](shots-26.md)　 [27](shots-27.md)　 [28](shots-28.md)　 [91](shots-91.md)
 
-## Entry 0150
+<a id="entry-0150"></a>
+## Entry 1163638599
 
 **Monopoly Go Multiplier to Auto Dice to Shield**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/video.mp4)　 ·　 2000 × 2000　 ·　 14.5 s
 
-[Design guide](../guides/shots/0150/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1163638599/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Multiplier to Auto Dice to Shield” for my current project. Read Shots ID 0150 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/video.mp4. Review guides/shots/0150/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Multiplier to Auto Dice to Shield” for my current project. Look up OpenUI reference 1163638599 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/video.mp4. Review guides/references/1163638599/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The interaction begins with the user tapping the multiplier badge next to the ma
 
 </details>
 
-## Entry 1492
+<a id="entry-1492"></a>
+## Entry 1613790313
 
 **Yume Intro 3D Book Open Interaction**　 ·　 [Play video](../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/1492/DESIGN.md) · [App design](../guides/apps/yume-eb6f93c9/DESIGN.md)
+[Design guide](../guides/references/1613790313/DESIGN.md) · [App design](../guides/apps/yume-eb6f93c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yume Intro 3D Book Open Interaction” for my current project. Read Shots ID 1492 in library/index/shots.json and inspect library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4. Review guides/shots/1492/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yume Intro 3D Book Open Interaction” for my current project. Look up OpenUI reference 1613790313 in library/index/shots.json and inspect library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4. Review guides/references/1613790313/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ In this onboarding sequence, a closed 3D book sits against a starry backdrop. Up
 
 </details>
 
-## Entry 1491
+<a id="entry-1491"></a>
+## Entry 1809100156
 
 **Yume 3D Book Scale Interaction**　 ·　 [Play video](../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1491/DESIGN.md) · [App design](../guides/apps/yume-eb6f93c9/DESIGN.md)
+[Design guide](../guides/references/1809100156/DESIGN.md) · [App design](../guides/apps/yume-eb6f93c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yume 3D Book Scale Interaction” for my current project. Read Shots ID 1491 in library/index/shots.json and inspect library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4. Review guides/shots/1491/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yume 3D Book Scale Interaction” for my current project. Look up OpenUI reference 1809100156 in library/index/shots.json and inspect library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4. Review guides/references/1809100156/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction features a skeuomorphic journal card that undergoes a 3D transf
 
 </details>
 
-## Entry 1490
+<a id="entry-1490"></a>
+## Entry 1765831678
 
 **Namma Yatri Live Feature Empty State Vehicle Animation**　 ·　 [Play video](../library/by-app/Namma%20Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1490/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
+[Design guide](../guides/references/1765831678/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Live Feature Empty State Vehicle Animation” for my current project. Read Shots ID 1490 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/video.mp4. Review guides/shots/1490/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Live Feature Empty State Vehicle Animation” for my current project. Look up OpenUI reference 1765831678 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1490-namma-yatri-live-feature-empty-state-vehicle-animation/video.mp4. Review guides/references/1765831678/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ The interaction features a continuous, looping 3D animation of transport vehicle
 
 </details>
 
-## Entry 1489
+<a id="entry-1489"></a>
+## Entry 1278777178
 
 **Foodllama Intro Icons Hover Animation**　 ·　 [Play video](../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.5 s
 
-[Design guide](../guides/shots/1489/DESIGN.md) · [App design](../guides/apps/foodllama-3252411c/DESIGN.md)
+[Design guide](../guides/references/1278777178/DESIGN.md) · [App design](../guides/apps/foodllama-3252411c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Foodllama Intro Icons Hover Animation” for my current project. Read Shots ID 1489 in library/index/shots.json and inspect library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/video.mp4. Review guides/shots/1489/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Foodllama Intro Icons Hover Animation” for my current project. Look up OpenUI reference 1278777178 in library/index/shots.json and inspect library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/video.mp4. Review guides/references/1278777178/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ The onboarding screen for Foodllama uses a gentle idle animation where various f
 
 </details>
 
-## Entry 1487
+<a id="entry-1487"></a>
+## Entry 1556495629
 
 **PhonePe Onboarding New Bottom Tabs Intro Animation**　 ·　 [Play video](../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1487/DESIGN.md) · [App design](../guides/apps/phonepe-1590c80f/DESIGN.md)
+[Design guide](../guides/references/1556495629/DESIGN.md) · [App design](../guides/apps/phonepe-1590c80f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “PhonePe Onboarding New Bottom Tabs Intro Animation” for my current project. Read Shots ID 1487 in library/index/shots.json and inspect library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/video.mp4. Review guides/shots/1487/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “PhonePe Onboarding New Bottom Tabs Intro Animation” for my current project. Look up OpenUI reference 1556495629 in library/index/shots.json and inspect library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/video.mp4. Review guides/references/1556495629/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The interaction features a sequence of large feature icons (History, Alerts, Sea
 
 </details>
 
-## Entry 1486
+<a id="entry-1486"></a>
+## Entry 1870886437
 
 **Reddit Pull to Refresh Mascot Run Animation**　 ·　 [Play video](../library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1486/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/references/1870886437/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Pull to Refresh Mascot Run Animation” for my current project. Read Shots ID 1486 in library/index/shots.json and inspect library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/video.mp4. Review guides/shots/1486/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Pull to Refresh Mascot Run Animation” for my current project. Look up OpenUI reference 1870886437 in library/index/shots.json and inspect library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/video.mp4. Review guides/references/1870886437/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When the user pulls down on the main feed, the Reddit mascot is revealed behind 
 
 </details>
 
-## Entry 1483
+<a id="entry-1483"></a>
+## Entry 1198365467
 
 **Spielwerk Remix Game Sheet 3D Card Shimmer Animation**　 ·　 [Play video](../library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/1483/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
+[Design guide](../guides/references/1198365467/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Remix Game Sheet 3D Card Shimmer Animation” for my current project. Read Shots ID 1483 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/video.mp4. Review guides/shots/1483/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Remix Game Sheet 3D Card Shimmer Animation” for my current project. Look up OpenUI reference 1198365467 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/video.mp4. Review guides/references/1198365467/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ Attention, Memorable
 
 </details>
 
-## Entry 1482
+<a id="entry-1482"></a>
+## Entry 1141652203
 
 **CRED Rewards Feature Icon Spin Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1482/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1141652203/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Rewards Feature Icon Spin Animation” for my current project. Read Shots ID 1482 in library/index/shots.json and inspect library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/video.mp4. Review guides/shots/1482/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Rewards Feature Icon Spin Animation” for my current project. Look up OpenUI reference 1141652203 in library/index/shots.json and inspect library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/video.mp4. Review guides/references/1141652203/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ The rewards icon in the grid menu performs a periodic 3D vertical flip, mimickin
 
 </details>
 
-## Entry 1478
+<a id="entry-1478"></a>
+## Entry 1910752690
 
 **Spielwerk Game Template Gallery**　 ·　 [Play video](../library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/1478/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
+[Design guide](../guides/references/1910752690/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Game Template Gallery” for my current project. Read Shots ID 1478 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/video.mp4. Review guides/shots/1478/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Game Template Gallery” for my current project. Look up OpenUI reference 1910752690 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/video.mp4. Review guides/references/1910752690/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ Scrolling vertically down the game creation view reveals a full catalog grid of 
 
 </details>
 
-## Entry 1476
+<a id="entry-1476"></a>
+## Entry 1851038948
 
 **Google AI Mode Search Morph Interaction**　 ·　 [Play video](../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1476/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/references/1851038948/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google AI Mode Search Morph Interaction” for my current project. Read Shots ID 1476 in library/index/shots.json and inspect library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/video.mp4. Review guides/shots/1476/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google AI Mode Search Morph Interaction” for my current project. Look up OpenUI reference 1851038948 in library/index/shots.json and inspect library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/video.mp4. Review guides/references/1851038948/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ Tapping the AI search button on the home screen smoothly expands the search bar,
 
 </details>
 
-## Entry 1475
+<a id="entry-1475"></a>
+## Entry 1337928887
 
 **Duolingo Pearl League Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/1475/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1337928887/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Pearl League Reveal Animation” for my current project. Read Shots ID 1475 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/video.mp4. Review guides/shots/1475/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Pearl League Reveal Animation” for my current project. Look up OpenUI reference 1337928887 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/video.mp4. Review guides/references/1337928887/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ Upon achieving a league promotion, the screen transitions focus by shifting the 
 
 </details>
 
-## Entry 1473
+<a id="entry-1473"></a>
+## Entry 1200646487
 
 **Slack Pinch to Summarize Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 25.1 s
 
-[Design guide](../guides/shots/1473/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/references/1200646487/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Pinch to Summarize Interaction” for my current project. Read Shots ID 1473 in library/index/shots.json and inspect library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/video.mp4. Review guides/shots/1473/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Pinch to Summarize Interaction” for my current project. Look up OpenUI reference 1200646487 in library/index/shots.json and inspect library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/video.mp4. Review guides/references/1200646487/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ In Slack&#x27;s mobile Catch Up view, performing a two-finger pinch gesture on a
 
 </details>
 
-## Entry 1470
+<a id="entry-1470"></a>
+## Entry 1539108185
 
 **ElevenLabs Model Values Slider Interaction**　 ·　 [Play video](../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1470/DESIGN.md) · [App design](../guides/apps/elevenlabs-fc64b48c/DESIGN.md)
+[Design guide](../guides/references/1539108185/DESIGN.md) · [App design](../guides/apps/elevenlabs-fc64b48c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ElevenLabs Model Values Slider Interaction” for my current project. Read Shots ID 1470 in library/index/shots.json and inspect library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/video.mp4. Review guides/shots/1470/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ElevenLabs Model Values Slider Interaction” for my current project. Look up OpenUI reference 1539108185 in library/index/shots.json and inspect library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/video.mp4. Review guides/references/1539108185/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ In the ElevenLabs model settings view, the user drags the Similarity parameter s
 
 </details>
 
-## Entry 1469
+<a id="entry-1469"></a>
+## Entry 1439201877
 
 **Slack Summarize Pill Pop Avatar Unread Count Morph Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/shots/1469/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/references/1439201877/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Summarize Pill Pop Avatar Unread Count Morph Interaction” for my current project. Read Shots ID 1469 in library/index/shots.json and inspect library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4. Review guides/shots/1469/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Summarize Pill Pop Avatar Unread Count Morph Interaction” for my current project. Look up OpenUI reference 1439201877 in library/index/shots.json and inspect library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4. Review guides/references/1439201877/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ When viewing unread messages in Slack, an expanded AI summary pill displaying &#
 
 </details>
 
-## Entry 1468
+<a id="entry-1468"></a>
+## Entry 1333551306
 
 **Wolt Circular Timer Tap 3D Coin Flip Game Interaction**　 ·　 [Play video](../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 24.4 s
 
-[Design guide](../guides/shots/1468/DESIGN.md) · [App design](../guides/apps/wolt-5e094862/DESIGN.md)
+[Design guide](../guides/references/1333551306/DESIGN.md) · [App design](../guides/apps/wolt-5e094862/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wolt Circular Timer Tap 3D Coin Flip Game Interaction” for my current project. Read Shots ID 1468 in library/index/shots.json and inspect library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/video.mp4. Review guides/shots/1468/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wolt Circular Timer Tap 3D Coin Flip Game Interaction” for my current project. Look up OpenUI reference 1333551306 in library/index/shots.json and inspect library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/video.mp4. Review guides/references/1333551306/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ Tapping the circular order progress timer triggers playful bursts of food partic
 
 </details>
 
-## Entry 1467
+<a id="entry-1467"></a>
+## Entry 1358172635
 
 **Fold Question Mark Icon Morph to Logo in Sheet Animation**　 ·　 [Play video](../library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1467/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1358172635/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Question Mark Icon Morph to Logo in Sheet Animation” for my current project. Read Shots ID 1467 in library/index/shots.json and inspect library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/video.mp4. Review guides/shots/1467/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Question Mark Icon Morph to Logo in Sheet Animation” for my current project. Look up OpenUI reference 1358172635 in library/index/shots.json and inspect library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/video.mp4. Review guides/references/1358172635/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Upon presenting an informational bottom sheet about mutual fund reconnection coo
 
 </details>
 
-## Entry 1466
+<a id="entry-1466"></a>
+## Entry 1597364899
 
 **Fold Calendar Filter Year Month Tab Swipe Interaction**　 ·　 [Play video](../library/by-app/Fold/shots/1466-fold-calendar-filter-year-month-tab-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/1466/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1597364899/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Calendar Filter Year Month Tab Swipe Interaction” for my current project. Read Shots ID 1466 in library/index/shots.json and inspect library/by-app/Fold/shots/1466-fold-calendar-filter-year-month-tab-swipe-interaction/video.mp4. Review guides/shots/1466/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Calendar Filter Year Month Tab Swipe Interaction” for my current project. Look up OpenUI reference 1597364899 in library/index/shots.json and inspect library/by-app/Fold/shots/1466-fold-calendar-filter-year-month-tab-swipe-interaction/video.mp4. Review guides/references/1597364899/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ The interaction opens a modal bottom sheet for filtering calendar dates. Users c
 
 </details>
 
-## Entry 1465
+<a id="entry-1465"></a>
+## Entry 1661323237
 
 **Wolt Timer Sheet to Map Zoom Interaction**　 ·　 [Play video](../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.6 s
 
-[Design guide](../guides/shots/1465/DESIGN.md) · [App design](../guides/apps/wolt-5e094862/DESIGN.md)
+[Design guide](../guides/references/1661323237/DESIGN.md) · [App design](../guides/apps/wolt-5e094862/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wolt Timer Sheet to Map Zoom Interaction” for my current project. Read Shots ID 1465 in library/index/shots.json and inspect library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/video.mp4. Review guides/shots/1465/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wolt Timer Sheet to Map Zoom Interaction” for my current project. Look up OpenUI reference 1661323237 in library/index/shots.json and inspect library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/video.mp4. Review guides/references/1661323237/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ When closing the order status bottom sheet, the sheet slides downward and fades 
 
 </details>
 
-## Entry 1464
+<a id="entry-1464"></a>
+## Entry 1701994487
 
 **Nike Jordan Logo Scale Splash**　 ·　 [Play video](../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/1464/DESIGN.md) · [App design](../guides/apps/nike-a392cf15/DESIGN.md)
+[Design guide](../guides/references/1701994487/DESIGN.md) · [App design](../guides/apps/nike-a392cf15/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Jordan Logo Scale Splash” for my current project. Read Shots ID 1464 in library/index/shots.json and inspect library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4. Review guides/shots/1464/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Jordan Logo Scale Splash” for my current project. Look up OpenUI reference 1701994487 in library/index/shots.json and inspect library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4. Review guides/references/1701994487/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -409,15 +429,16 @@ Brand Recognition, Attention, Memorable
 
 </details>
 
-## Entry 1462
+<a id="entry-1462"></a>
+## Entry 1262971527
 
 **Swiggy Juspay Auto Submit Button Progress Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/1462/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1262971527/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Juspay Auto Submit Button Progress Interaction” for my current project. Read Shots ID 1462 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/video.mp4. Review guides/shots/1462/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Juspay Auto Submit Button Progress Interaction” for my current project. Look up OpenUI reference 1262971527 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/video.mp4. Review guides/references/1262971527/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -428,15 +449,16 @@ During OTP verification in a payment checkout flow, entering the full passcode a
 
 </details>
 
-## Entry 1459
+<a id="entry-1459"></a>
+## Entry 1476622516
 
 **X New Messaging Experience Text Fade Transition**　 ·　 [Play video](../library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/1459/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/references/1476622516/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X New Messaging Experience Text Fade Transition” for my current project. Read Shots ID 1459 in library/index/shots.json and inspect library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/video.mp4. Review guides/shots/1459/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X New Messaging Experience Text Fade Transition” for my current project. Look up OpenUI reference 1476622516 in library/index/shots.json and inspect library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/video.mp4. Review guides/references/1476622516/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ Upon presenting the new messaging experience intro screen, typography and UI ele
 
 </details>
 
-## Entry 1458
+<a id="entry-1458"></a>
+## Entry 1134210492
 
 **Jupiter Drag to Redeem Gold Drop Animation**　 ·　 [Play video](../library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 11.4 s
 
-[Design guide](../guides/shots/1458/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
+[Design guide](../guides/references/1134210492/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Drag to Redeem Gold Drop Animation” for my current project. Read Shots ID 1458 in library/index/shots.json and inspect library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/video.mp4. Review guides/shots/1458/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Drag to Redeem Gold Drop Animation” for my current project. Look up OpenUI reference 1134210492 in library/index/shots.json and inspect library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/video.mp4. Review guides/references/1134210492/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ The user drags a hexagonal jewel token down into a target receptacle zone. Upon 
 
 </details>
 
-## Entry 1457
+<a id="entry-1457"></a>
+## Entry 1507074058
 
 **Duolingo League Promotion Zone Move Up Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1457/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1507074058/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo League Promotion Zone Move Up Animation” for my current project. Read Shots ID 1457 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/video.mp4. Review guides/shots/1457/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo League Promotion Zone Move Up Animation” for my current project. Look up OpenUI reference 1507074058 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/video.mp4. Review guides/references/1507074058/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

@@ -1,4 +1,4 @@
-# Shots 1533 · Apple Photographic Styles Carousel Swipe Interaction · Poster
+# Shots 1540973130 · Apple Photographic Styles Carousel Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1533 · Apple Photographic Styles Carousel Swipe Interaction](../../shots/1533/DESIGN.md)
+- Poster · [Shots 1540973130 · Apple Photographic Styles Carousel Swipe Interaction](../../references/1540973130/DESIGN.md)
 
 This interaction demonstrates a setup flow within iOS camera settings. Tapping a menu item reveals a modal containing a horizontal carousel. As the user swipes through photographic styles, the main image slides with spring physics, while the style label, descriptive text, and primary action button update simultaneously using crossfades and subtle sliding motions. The background image filter transitions in real-time as the user scrubs between cards, providing immediate visual feedback of the selected style.
 

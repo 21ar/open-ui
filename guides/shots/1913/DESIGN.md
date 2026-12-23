@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1913)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1974075613)
 
-# Shots 1913 · CRED Voucher Claim Now Button Tap Interaction
+# Shots 1974075613 · CRED Voucher Claim Now Button Tap Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1913-cred-voucher-claim-now-button-tap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1913-cred-voucher-claim-now-button-tap-interaction/video.mp4)
 

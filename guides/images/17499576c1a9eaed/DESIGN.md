@@ -1,4 +1,4 @@
-# Shots 0793 · Apple Action Button Assign Interaction · Poster
+# Shots 1966347403 · Apple Action Button Assign Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0793 · Apple Action Button Assign Interaction](../../shots/0793/DESIGN.md)
+- Poster · [Shots 1966347403 · Apple Action Button Assign Interaction](../../references/1966347403/DESIGN.md)
 
 This interaction showcases the customization screen for the iOS Action Button. Users swipe horizontally to cycle through different functions. As they swipe, the 3D representation of the iPhone rotates slightly to highlight the physical button, while the background glow dynamically transitions between vibrant colors matching each function. The central action icon scales down and slides away, while the next icon slides in from the side, scaling up to take its place. The text description below crossfades smoothly, and the pagination dots track the progress.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Google I/O](../../apps/google-i-o-b034ea31/DESIGN.md)
-- Supporting image · [Motion 074 · Google I/O by Little Troop](../../motion/074/DESIGN.md)
+- Supporting image · [Motion 4446505399 · Google I/O by Little Troop](../../references/4446505399/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

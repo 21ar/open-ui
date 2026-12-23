@@ -4,7 +4,7 @@
 
 # Halide Mark II
 
-[Read DESIGN.md](../guides/apps/halide-mark-ii-2b16ac56/DESIGN.md)
+**Reference 2819076396** · [Read DESIGN.md](../guides/references/2819076396/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/video.mp4"><img src="../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-halide-mark-ii-2b16ac56.md"><strong>Halide Mark II</strong></a><br><a href="../browse/shots-43.md#entry-0247">Halide Page Flip Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/video.mp4"><img src="../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-halide-mark-ii-2b16ac56.md"><strong>Halide Mark II</strong></a><br><a href="../browse/shots-43.md#entry-1233510147">Halide Page Flip Onboarding</a></td></tr>
 </table>
 

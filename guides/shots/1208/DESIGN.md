@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1208)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1014960105)
 
-# Shots 1208 · CRED Verifying Documents Loader Animation
+# Shots 1014960105 · CRED Verifying Documents Loader Animation
 
 [<img src="../../../library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OpenCam](../../apps/opencam-cc653703/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1397)
+[Open UI](../../../README.md) · [OpenCam](../../apps/opencam-cc653703/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1226436854)
 
-# Shots 1397 · OpenCam Splash
+# Shots 1226436854 · OpenCam Splash
 
 [<img src="../../../library/by-app/OpenCam/shots/1397-opencam-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/OpenCam/shots/1397-opencam-splash/video.mp4)
 

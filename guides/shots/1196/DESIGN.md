@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1196)
+[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1576647838)
 
-# Shots 1196 · Superlist Onboarding Typing Notes Animation
+# Shots 1576647838 · Superlist Onboarding Typing Notes Animation
 
 [<img src="../../../library/by-app/Superlist/shots/1196-superlist-onboarding-typing-notes-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superlist/shots/1196-superlist-onboarding-typing-notes-animation/video.mp4)
 

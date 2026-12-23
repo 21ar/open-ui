@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Granola](../../apps/granola-a1e51dc8/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-066)
+[Open UI](../../../README.md) · [Granola](../../apps/granola-a1e51dc8/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4116261675)
 
-# Motion 066 · Granola by Ragged Edge
+# Motion 4116261675 · Granola by Ragged Edge
 
 [<img src="../../../library/by-app/Granola/motion/066-granola-by-ragged-edge/image-2.png" width="260" alt="Reference">](../../../library/by-app/Granola/motion/066-granola-by-ragged-edge/video.mp4)
 

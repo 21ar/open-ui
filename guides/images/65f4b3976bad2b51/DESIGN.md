@@ -1,4 +1,4 @@
-# Shots 0037 · Perplexity Getting Started Options · Poster
+# Shots 1448344645 · Perplexity Getting Started Options · Poster
 
 <img src="../../../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0037 · Perplexity Getting Started Options](../../shots/0037/DESIGN.md)
+- Poster · [Shots 1448344645 · Perplexity Getting Started Options](../../references/1448344645/DESIGN.md)
 
 On the home screen of the Perplexity app, beneath the central logo and tagline, three rows of suggested query chips continuously scroll horizontally in alternating directions (the top and bottom rows move left, while the middle row moves right). This marquee-style ticker motion subtly showcases a wide variety of starter questions, encouraging user exploration without requiring manual swiping. The movement is smooth, constant, and linear, creating a dynamic yet non-intrusive background element that populates the empty state.
 

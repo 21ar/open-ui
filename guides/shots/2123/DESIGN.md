@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Circle](../../apps/circle-1cc7820a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-2123)
+[Open UI](../../../README.md) · [Circle](../../apps/circle-1cc7820a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1681446578)
 
-# Shots 2123 · Circle New Wallet Claim Balance Interaction
+# Shots 1681446578 · Circle New Wallet Claim Balance Interaction
 
 [<img src="../../../library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/video.mp4)
 

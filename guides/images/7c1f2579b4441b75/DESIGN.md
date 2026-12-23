@@ -1,4 +1,4 @@
-# Shots 1319 · Honk Chat Type Text Scale Effect · Poster
+# Shots 1981802219 · Honk Chat Type Text Scale Effect · Poster
 
 <img src="../../../library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1319 · Honk Chat Type Text Scale Effect](../../shots/1319/DESIGN.md)
+- Poster · [Shots 1981802219 · Honk Chat Type Text Scale Effect](../../references/1981802219/DESIGN.md)
 
 In the Honk messaging app, text inside the chat bubble dynamically shrinks in font size as character count increases. This real-time scaling ensures the entire live message remains visible within the bubble container without overflowing.
 

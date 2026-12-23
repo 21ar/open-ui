@@ -4,7 +4,7 @@
 
 # IntoWallet
 
-[Read DESIGN.md](../guides/apps/intowallet-10380f9e/DESIGN.md)
+**Reference 2708925120** · [Read DESIGN.md](../guides/references/2708925120/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4"><img src="../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-intowallet-10380f9e.md"><strong>IntoWallet</strong></a><br><a href="../browse/shots-4.md#entry-1243">IntoWallet Onboarding Torch Focus Effect</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4"><img src="../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-intowallet-10380f9e.md"><strong>IntoWallet</strong></a><br><a href="../browse/shots-4.md#entry-1949204855">IntoWallet Onboarding Torch Focus Effect</a></td></tr>
 </table>
 

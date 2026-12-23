@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Veda by Holographik](../../motion/031/DESIGN.md)
+### [Veda by Holographik](../../references/4205237371/DESIGN.md)
 
 [<img src="../../../library/by-app/Veda/motion/031-holographik-by-veda/image-2.png" width="184" alt="Reference">](../../../library/by-app/Veda/motion/031-holographik-by-veda/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#F7F7F6` `#8F6E53`
 
 ## All examples
 
-- [Motion 031 · Veda by Holographik](../../motion/031/DESIGN.md) · [Video](../../../library/by-app/Veda/motion/031-holographik-by-veda/video.mp4)
+- [Motion 4205237371 · Veda by Holographik](../../references/4205237371/DESIGN.md) · [Video](../../../library/by-app/Veda/motion/031-holographik-by-veda/video.mp4)

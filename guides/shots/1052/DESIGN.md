@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring](../../apps/not-boring-d30c2363/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1052)
+[Open UI](../../../README.md) · [Not Boring](../../apps/not-boring-d30c2363/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1449411304)
 
-# Shots 1052 · Not Boring Habits Reward Rage Click Interaction
+# Shots 1449411304 · Not Boring Habits Reward Rage Click Interaction
 
 [<img src="../../../library/by-app/Not%20Boring/shots/1052-not-boring-habits-reward-rage-click-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring/shots/1052-not-boring-habits-reward-rage-click-interaction/video.mp4)
 

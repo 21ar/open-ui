@@ -1,4 +1,4 @@
-# Shots 1412 · Peaks Splash · Poster
+# Shots 1086759814 · Peaks Splash · Poster
 
 <img src="../../../library/by-app/Peaks/shots/1412-peaks-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1412 · Peaks Splash](../../shots/1412/DESIGN.md)
+- Poster · [Shots 1086759814 · Peaks Splash](../../references/1086759814/DESIGN.md)
 
 Upon opening the app, a vibrant 3D app icon scales up from the center using subtle spring physics. Once the icon settles, the main headline, descriptive body copy, and primary action button slide upward into position with a staggered fade. Legal disclaimer text fades in at the very bottom, completing the welcoming onboarding start screen.
 

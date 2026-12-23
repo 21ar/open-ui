@@ -1,4 +1,4 @@
-# Shots 0465 · Google Fit Rings Animation · Poster
+# Shots 1830731252 · Google Fit Rings Animation · Poster
 
 <img src="../../../library/by-app/Google%20Fit/shots/0465-google-fit-rings-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0465 · Google Fit Rings Animation](../../shots/0465/DESIGN.md)
+- Poster · [Shots 1830731252 · Google Fit Rings Animation](../../references/1830731252/DESIGN.md)
 
 The interaction showcases Google Fit&#x27;s activity rings. Upon activation, the dual progress rings (representing Heart Points and Steps) draw in clockwise while the central numbers count up dynamically. Tapping the rings triggers a smooth transition where the outer rings collapse into a single green arc that morphs into a central heart-arrow icon, while the background content fades out. Tapping again reverses the animation, morphing the icon back into the dual progress rings and counting numbers with a fluid, organic feel.
 

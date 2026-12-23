@@ -8,6 +8,8 @@
 
 JioHotstar streams live sports, movies, and TV shows for entertainment fans. Its screens use morphing filter pills and horizontal card scaling.
 
+**OpenUI reference:** 2860184093
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 6.13 s
@@ -16,24 +18,24 @@ Fade (3) · Button (2) · Card (2) · Carousel (2) · Reveal (2) · Badge (1) ·
 
 ## Input and response
 
-- [Shots 1910](../../shots/1910/DESIGN.md) · During the swipe, cards smoothly slide, scale, and crossfade, snapping perfectly into place with a polished, fluid motion that emphasizes the selected content.
-- [Shots 1911](../../shots/1911/DESIGN.md) · This interaction showcases a floating bottom filter tab that adapts dynamically to user selections.
+- [Shots 1664650584](../../references/1664650584/DESIGN.md) · During the swipe, cards smoothly slide, scale, and crossfade, snapping perfectly into place with a polished, fluid motion that emphasizes the selected content.
+- [Shots 1060482617](../../references/1060482617/DESIGN.md) · This interaction showcases a floating bottom filter tab that adapts dynamically to user selections.
 
 ## Patterns to study
 
-### [JioHotstar Top Carousel Cards Scroll Interaction](../../shots/1910/DESIGN.md)
+### [JioHotstar Top Carousel Cards Scroll Interaction](../../references/1664650584/DESIGN.md)
 
 [<img src="../../../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/video.mp4)
 
 This interaction showcases a top featured carousel on a media streaming app. Swiping horizontally transitions between movie and show cards. The active card is centered, fully opaque, and scaled up, while the adjacent cards are scaled down, partially visible, and dimmed. During the swipe, cards smoothly slide, scale, and crossfade, snapping perfectly into place with a polished, fluid motion that emphasizes the selected content.
 
-### [Hotstar Splash](../../shots/0072/DESIGN.md)
+### [Hotstar Splash](../../references/1795211849/DESIGN.md)
 
 [<img src="../../../library/by-app/JioHotstar/shots/0072-hotstar-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/JioHotstar/shots/0072-hotstar-splash/video.mp4)
 
 Upon launching the app, a dark screen is illuminated by a vibrant teal light orb that sweeps horizontally from left to right. This glowing sweep acts as a mask, revealing the Disney+ logo outline. As the light finishes its sweep, the full &#x27;Disney+ hotstar&#x27; logo fades into a solid white, while the background transitions from near-black to a rich, deep teal gradient, creating a premium and cinematic entrance.
 
-### [JioHotstar Bottom Filter Tab Interaction](../../shots/1911/DESIGN.md)
+### [JioHotstar Bottom Filter Tab Interaction](../../references/1060482617/DESIGN.md)
 
 [<img src="../../../library/by-app/JioHotstar/shots/1911-jiohotstar-bottom-filter-tab-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/JioHotstar/shots/1911-jiohotstar-bottom-filter-tab-interaction/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#0D1012` `#0F1013` `#34354C`
 
 ## All examples
 
-- [Shots 1911 · JioHotstar Bottom Filter Tab Interaction](../../shots/1911/DESIGN.md) · [Video](../../../library/by-app/JioHotstar/shots/1911-jiohotstar-bottom-filter-tab-interaction/video.mp4)
-- [Shots 1910 · JioHotstar Top Carousel Cards Scroll Interaction](../../shots/1910/DESIGN.md) · [Video](../../../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/video.mp4)
-- [Shots 0072 · Hotstar Splash](../../shots/0072/DESIGN.md) · [Video](../../../library/by-app/JioHotstar/shots/0072-hotstar-splash/video.mp4)
+- [Shots 1060482617 · JioHotstar Bottom Filter Tab Interaction](../../references/1060482617/DESIGN.md) · [Video](../../../library/by-app/JioHotstar/shots/1911-jiohotstar-bottom-filter-tab-interaction/video.mp4)
+- [Shots 1664650584 · JioHotstar Top Carousel Cards Scroll Interaction](../../references/1664650584/DESIGN.md) · [Video](../../../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/video.mp4)
+- [Shots 1795211849 · Hotstar Splash](../../references/1795211849/DESIGN.md) · [Video](../../../library/by-app/JioHotstar/shots/0072-hotstar-splash/video.mp4)

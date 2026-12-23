@@ -1,4 +1,4 @@
-# Shots 2108 · Uber Search Border Highlight Animation · Poster
+# Shots 1920758992 · Uber Search Border Highlight Animation · Poster
 
 <img src="../../../library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2108 · Uber Search Border Highlight Animation](../../shots/2108/DESIGN.md)
+- Poster · [Shots 1920758992 · Uber Search Border Highlight Animation](../../references/1920758992/DESIGN.md)
 
 On the Uber home screen in dark mode, an ambient luminous border trace animates clockwise around the rounded rectangular perimeter of the &#x27;Where to?&#x27; search input. The continuous gradient highlight travels along the edges, subtly drawing visual attention to the app&#x27;s primary action without shifting layout or interrupting browsing.
 

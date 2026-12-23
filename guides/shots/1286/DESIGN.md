@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1286)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1278156442)
 
-# Shots 1286 · Airbnb Host Pop Animation
+# Shots 1278156442 · Airbnb Host Pop Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/video.mp4)
 

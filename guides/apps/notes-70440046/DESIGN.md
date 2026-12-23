@@ -8,6 +8,8 @@
 
 Notes lets you jot down quick thoughts, record audio, scan documents, and create checklists. Its onboarding sheet features a continuous morph animation between a sketch and a glowing ring.
 
+**OpenUI reference:** 2372801893
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.10 s
@@ -16,7 +18,7 @@ AI (1) · Apple (1) · Blur (1) · Bottom Sheet (1) · Color (1) · Fade (1) · 
 
 ## Patterns to study
 
-### [Apple Notes Image Wand Intro Sheet Animation](../../shots/1062/DESIGN.md)
+### [Apple Notes Image Wand Intro Sheet Animation](../../references/1847589049/DESIGN.md)
 
 [<img src="../../../library/by-app/Notes/shots/1062-apple-notes-image-wand-intro-sheet-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Notes/shots/1062-apple-notes-image-wand-intro-sheet-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#7E693E`
 
 ## All examples
 
-- [Shots 1062 · Apple Notes Image Wand Intro Sheet Animation](../../shots/1062/DESIGN.md) · [Video](../../../library/by-app/Notes/shots/1062-apple-notes-image-wand-intro-sheet-animation/video.mp4)
+- [Shots 1847589049 · Apple Notes Image Wand Intro Sheet Animation](../../references/1847589049/DESIGN.md) · [Video](../../../library/by-app/Notes/shots/1062-apple-notes-image-wand-intro-sheet-animation/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0577)
+[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1579667649)
 
-# Shots 0577 · Shuffles Feed Swipe Onboarding Animation
+# Shots 1579667649 · Shuffles Feed Swipe Onboarding Animation
 
 [<img src="../../../library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/video.mp4)
 

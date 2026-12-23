@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0713)
+[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1300061703)
 
-# Shots 0713 · Apple Fitness Empty State Animation
+# Shots 1300061703 · Apple Fitness Empty State Animation
 
 [<img src="../../../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/video.mp4)
 

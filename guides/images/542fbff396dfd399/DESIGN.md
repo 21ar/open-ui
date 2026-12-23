@@ -1,4 +1,4 @@
-# Shots 0535 · Telegram Folders Animation · Poster
+# Shots 1731981197 · Telegram Folders Animation · Poster
 
 <img src="../../../library/by-app/Telegram/shots/0535-telegram-folders-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0535 · Telegram Folders Animation](../../shots/0535/DESIGN.md)
+- Poster · [Shots 1731981197 · Telegram Folders Animation](../../references/1731981197/DESIGN.md)
 
 In the Telegram folder settings screen, a prominent vector illustration of a manila folder animates to introduce the feature. The folder flap opens, and three colorful index tabs (red, blue, and yellow) slide upward from within. The tabs rise with a staggered, bouncy spring motion, overshooting their final positions before settling. This delightful loop visually communicates the concept of organizing chats into distinct, color-coded folders.
 

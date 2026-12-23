@@ -1,4 +1,4 @@
-# Shots 1779 · Duolingo Weekend Quest Sculpture Pop Animation · Poster
+# Shots 1504485564 · Duolingo Weekend Quest Sculpture Pop Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1779 · Duolingo Weekend Quest Sculpture Pop Animation](../../shots/1779/DESIGN.md)
+- Poster · [Shots 1504485564 · Duolingo Weekend Quest Sculpture Pop Animation](../../references/1504485564/DESIGN.md)
 
 This interaction showcases a celebratory reveal of a quest sculpture. The animation starts with a monochrome character sculpture that suddenly scales up and overshoots its final size using spring physics. Simultaneously, a burst of circular white and yellow particles expands outward from the center in a staggered sequence. As the sculpture settles into its final scale, it transitions from grayscale to full color, accompanied by small star-shaped sparkles that twinkle and fade. The motion is energetic and punchy, reinforcing a sense of achievement through tactile-feeling physics.
 

@@ -8,6 +8,8 @@
 
 Oura is a health companion app that pairs with a smart ring to track biometrics like heart rate, body temperature, and sleep. The interactions feature 3D hardware setup illustrations and timed splash sequences with fading text and sliding action buttons.
 
+**OpenUI reference:** 2238394326
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 5.92 s
@@ -16,19 +18,19 @@ Fade (3) · Onboarding (3) · Get Started (2) · Intro (2) · Logo (2) · Reveal
 
 ## Patterns to study
 
-### [Oura Splash Morph to Intro Animation](../../shots/1921/DESIGN.md)
+### [Oura Splash Morph to Intro Animation](../../references/1489534613/DESIGN.md)
 
 [<img src="../../../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4)
 
 Upon app launch, the splash screen displays a centered circular mask containing a video of a hand wearing an Oura ring, topped by a logo placeholder. The circular mask seamlessly expands to fill the entire screen, transitioning into a full-bleed video background. Simultaneously, the logo placeholder fades out, and the introductory onboarding text smoothly fades in, establishing a premium and immersive entrance into the app.
 
-### [Oura Ring Connect Charger Animation](../../shots/2018/DESIGN.md)
+### [Oura Ring Connect Charger Animation](../../references/1611715674/DESIGN.md)
 
 [<img src="../../../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4)
 
 During hardware pairing, a 3D animated tutorial demonstrates placing the Oura Ring onto its charging dock. The ring smoothly lowers vertically until seated on the dock. Once docked, a subtle blue LED status light on the front edge pulses rhythmically to indicate connection. The loop also seamlessly transitions between black and silver hardware charger models.
 
-### [Oura Splash Text Sweep Reveal Animation](../../shots/1926/DESIGN.md)
+### [Oura Splash Text Sweep Reveal Animation](../../references/1200034500/DESIGN.md)
 
 [<img src="../../../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4)
 
@@ -46,6 +48,6 @@ Frequently sampled colors across the clips include `#000000` `#161618` `#090A0C`
 
 ## All examples
 
-- [Shots 2018 · Oura Ring Connect Charger Animation](../../shots/2018/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4)
-- [Shots 1926 · Oura Splash Text Sweep Reveal Animation](../../shots/1926/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4)
-- [Shots 1921 · Oura Splash Morph to Intro Animation](../../shots/1921/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4)
+- [Shots 1611715674 · Oura Ring Connect Charger Animation](../../references/1611715674/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4)
+- [Shots 1200034500 · Oura Splash Text Sweep Reveal Animation](../../references/1200034500/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4)
+- [Shots 1489534613 · Oura Splash Morph to Intro Animation](../../references/1489534613/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4)

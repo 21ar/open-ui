@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1521)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1438000961)
 
-# Shots 1521 · Duolingo Obsidian League Reveal Animation
+# Shots 1438000961 · Duolingo Obsidian League Reveal Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/video.mp4)
 

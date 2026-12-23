@@ -14,7 +14,7 @@ Art & Design (1) · Black (1) · Extended (1) · Geometric (1) · Green (1) · I
 
 ## Patterns to study
 
-### [TheCookies by Reliquia Studio](../../motion/095/DESIGN.md)
+### [TheCookies by Reliquia Studio](../../references/4416080441/DESIGN.md)
 
 [<img src="../../../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#ADEE98` `#AEEF99` `#1C320A`
 
 ## All examples
 
-- [Motion 095 · TheCookies by Reliquia Studio](../../motion/095/DESIGN.md) · [Video](../../../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/video.mp4)
+- [Motion 4416080441 · TheCookies by Reliquia Studio](../../references/4416080441/DESIGN.md) · [Video](../../../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/video.mp4)

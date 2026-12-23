@@ -4,7 +4,7 @@
 
 # Atlas
 
-[Read DESIGN.md](../guides/apps/atlas-8bd28d90/DESIGN.md)
+**Reference 2807879062** · [Read DESIGN.md](../guides/references/2807879062/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/video.mp4"><img src="../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlas-8bd28d90.md"><strong>Atlas</strong></a><br><a href="../browse/shots-82.md#entry-2184">Atlas Intro 3D Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/video.mp4"><img src="../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlas-8bd28d90.md"><strong>Atlas</strong></a><br><a href="../browse/shots-82.md#entry-1405436630">Atlas Intro 3D Animation</a></td></tr>
 </table>
 

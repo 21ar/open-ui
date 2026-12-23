@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1386)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1973607389)
 
-# Shots 1386 · Family Tokens Drag and Drop Stacking Interaction
+# Shots 1973607389 · Family Tokens Drag and Drop Stacking Interaction
 
 [<img src="../../../library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/video.mp4)
 

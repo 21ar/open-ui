@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1962)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1856153517)
 
-# Shots 1962 · Instagram Instant Feature Coachmark Interaction
+# Shots 1856153517 · Instagram Instant Feature Coachmark Interaction
 
 [<img src="../../../library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0496 · Up Ahead Onboarding · Poster
+# Shots 1062286417 · Up Ahead Onboarding · Poster
 
 <img src="../../../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0496 · Up Ahead Onboarding](../../shots/0496/DESIGN.md)
+- Poster · [Shots 1062286417 · Up Ahead Onboarding](../../references/1062286417/DESIGN.md)
 
 This onboarding flow introduces the app through a timed, sequential text animation. The greeting &#x27;Hello!&#x27; appears first, followed by vertical dotted dividers and subsequent paragraphs that slide up and fade in. The motion is highly structured, using a staggered cadence to guide the reader&#x27;s eye downward. To prompt action, a floating action button in the bottom right corner features a soft, continuous blue pulsing glow, while a small arrow at the end of the text bounces gently to indicate more content or next steps.
 

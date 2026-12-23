@@ -1,4 +1,4 @@
-# Shots 0712 · Revolut Coin Lightspeed Animation · Poster
+# Shots 1505408890 · Revolut Coin Lightspeed Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0712 · Revolut Coin Lightspeed Animation](../../shots/0712/DESIGN.md)
+- Poster · [Shots 1505408890 · Revolut Coin Lightspeed Animation](../../references/1505408890/DESIGN.md)
 
 An auto-playing onboarding screen featuring a metallic 3D Revolut coin that scales and rotates. The background displays a fast-moving, colorful lightspeed starfield effect, establishing a premium, futuristic tone.
 

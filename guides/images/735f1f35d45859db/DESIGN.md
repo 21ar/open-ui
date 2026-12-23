@@ -1,4 +1,4 @@
-# Shots 0715 · Zomato Tab Icon Animation · Poster
+# Shots 1935176376 · Zomato Tab Icon Animation · Poster
 
 <img src="../../../library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0715 · Zomato Tab Icon Animation](../../shots/0715/DESIGN.md)
+- Poster · [Shots 1935176376 · Zomato Tab Icon Animation](../../references/1935176376/DESIGN.md)
 
 When switching between tabs in the bottom navigation bar, each icon performs a unique, delightful micro-animation tailored to its concept. The &#x27;Reorder&#x27; icon rolls out a receipt and spins a clock hand, &#x27;Dining&#x27; lifts a cloche with a subtle wiggle to reveal sparkles, &#x27;Live&#x27; rotates a ticket, and &#x27;Delivery&#x27; animates a scooter with a tiny puff of exhaust. These custom animations trigger instantly upon tapping, providing clear visual feedback and a sense of brand personality.
 

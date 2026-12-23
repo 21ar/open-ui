@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Suno](../../apps/suno-7b41c451/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1407)
+[Open UI](../../../README.md) · [Suno](../../apps/suno-7b41c451/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1303159745)
 
-# Shots 1407 · Suno Mini Player Drop on Scroll Interaction
+# Shots 1303159745 · Suno Mini Player Drop on Scroll Interaction
 
 [<img src="../../../library/by-app/Suno/shots/1407-suno-mini-player-drop-on-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Suno/shots/1407-suno-mini-player-drop-on-scroll-interaction/video.mp4)
 

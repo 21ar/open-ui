@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1524)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1006217695)
 
-# Shots 1524 · Duolingo Moved Down a League Animation
+# Shots 1006217695 · Duolingo Moved Down a League Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0381)
+[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1939126436)
 
-# Shots 0381 · Clear Swipe Right to Check Interaction
+# Shots 1939126436 · Clear Swipe Right to Check Interaction
 
 [<img src="../../../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4)
 

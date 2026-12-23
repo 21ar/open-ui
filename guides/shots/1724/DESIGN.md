@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1724)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1341145888)
 
-# Shots 1724 · Apple Music Replay 2025 Top Artist Table Animation
+# Shots 1341145888 · Apple Music Replay 2025 Top Artist Table Animation
 
 [<img src="../../../library/by-app/Music/shots/1724-apple-music-replay-2025-top-artist-table-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/1724-apple-music-replay-2025-top-artist-table-animation/video.mp4)
 

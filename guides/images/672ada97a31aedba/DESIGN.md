@@ -1,4 +1,4 @@
-# Shots 2090 · Opal Border Glow Feature Highlight Interaction · Poster
+# Shots 1312717503 · Opal Border Glow Feature Highlight Interaction · Poster
 
 <img src="../../../library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2090 · Opal Border Glow Feature Highlight Interaction](../../shots/2090/DESIGN.md)
+- Poster · [Shots 1312717503 · Opal Border Glow Feature Highlight Interaction](../../references/1312717503/DESIGN.md)
 
 This interaction features a featured card with a dynamic, rotating gradient border. A soft, multi-colored glow travels along the perimeter of the card in a continuous loop. The motion is smooth and constant, serving as a subtle visual cue to draw the user&#x27;s attention to the feature highlight and the &#x27;Configure&#x27; action without being overly distracting.
 

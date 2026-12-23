@@ -1,4 +1,4 @@
-# Shots 0950 · ShutEye Sleep Recorder Waveform Animation · Poster
+# Shots 1442337896 · ShutEye Sleep Recorder Waveform Animation · Poster
 
 <img src="../../../library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0950 · ShutEye Sleep Recorder Waveform Animation](../../shots/0950/DESIGN.md)
+- Poster · [Shots 1442337896 · ShutEye Sleep Recorder Waveform Animation](../../references/1442337896/DESIGN.md)
 
 A list of sleep recordings plays sequentially. As each item becomes active, the card smoothly expands in height, a glowing blue border fades in, and a dynamic audio waveform animates to represent the sound. The inactive cards gracefully collapse back to their default compact state, fading out their waveforms and borders.
 

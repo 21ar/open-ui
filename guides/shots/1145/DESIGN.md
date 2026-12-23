@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1145)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1697257844)
 
-# Shots 1145 · CRED Compass Target Score Slider Interaction
+# Shots 1697257844 · CRED Compass Target Score Slider Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/video.mp4)
 

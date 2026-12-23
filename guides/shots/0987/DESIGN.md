@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Kann](../../apps/kann-c7f24db7/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0987)
+[Open UI](../../../README.md) · [Kann](../../apps/kann-c7f24db7/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1572990635)
 
-# Shots 0987 · Kann Track Progress Sparkle Animation
+# Shots 1572990635 · Kann Track Progress Sparkle Animation
 
 [<img src="../../../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4)
 

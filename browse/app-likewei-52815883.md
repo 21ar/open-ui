@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/video.mp4"><img src="../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-likewei-52815883.md"><strong>Likeweiß</strong></a><br><a href="../browse/motion-6.md#entry-160">Likeweiß by Olssøn Barbieri</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/video.mp4"><img src="../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-likewei-52815883.md"><strong>Likeweiß</strong></a><br><a href="../browse/motion-6.md#entry-4606717684">Likeweiß by Olssøn Barbieri</a></td></tr>
 </table>
 

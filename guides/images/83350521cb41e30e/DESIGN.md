@@ -1,4 +1,4 @@
-# Shots 1562 · Whistle Text Fade Pulse Animation · Poster
+# Shots 1618983255 · Whistle Text Fade Pulse Animation · Poster
 
 <img src="../../../library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1562 · Whistle Text Fade Pulse Animation](../../shots/1562/DESIGN.md)
+- Poster · [Shots 1618983255 · Whistle Text Fade Pulse Animation](../../references/1618983255/DESIGN.md)
 
 The interaction starts on an Apple Health connection screen where a central card illustration features a pulsing heart icon and a soft background blur. Tapping the primary &#x27;Give Permission&#x27; button triggers the native iOS Health Access bottom sheet. Once the user enables permissions and dismisses the modal, the primary button&#x27;s text fades out and is replaced by a centered loading spinner, providing immediate feedback that the app is processing the connection.
 

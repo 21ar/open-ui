@@ -4,7 +4,7 @@
 
 # Fi Money
 
-[Read DESIGN.md](../guides/apps/fi-money-75c849b5/DESIGN.md)
+**Reference 2912529117** · [Read DESIGN.md](../guides/references/2912529117/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fi%20Money/shots/1497-fi-money-splash/video.mp4"><img src="../library/by-app/Fi%20Money/shots/1497-fi-money-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fi-money-75c849b5.md"><strong>Fi Money</strong></a><br><a href="../browse/shots-10.md#entry-1497">Fi Money Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fi%20Money/shots/1497-fi-money-splash/video.mp4"><img src="../library/by-app/Fi%20Money/shots/1497-fi-money-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fi-money-75c849b5.md"><strong>Fi Money</strong></a><br><a href="../browse/shots-10.md#entry-1487012690">Fi Money Splash</a></td></tr>
 </table>
 

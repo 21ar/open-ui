@@ -1,4 +1,4 @@
-# Shots 0049 · Mileways Passbook · Poster
+# Shots 1991526257 · Mileways Passbook · Poster
 
 <img src="../../../library/by-app/Mileways/shots/0049-mileways-passbook/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0049 · Mileways Passbook](../../shots/0049/DESIGN.md)
+- Poster · [Shots 1991526257 · Mileways Passbook](../../references/1991526257/DESIGN.md)
 
 This interaction showcases a digital flight pass card that flips horizontally with a realistic 3D perspective when tapped. The front of the card features a clean, modern blue design with a world map, while the back reveals a skeuomorphic, paper-textured boarding pass complete with a member stamp and flight details. The flip animation uses smooth easing and a subtle spring-like settle to give the card physical weight.
 

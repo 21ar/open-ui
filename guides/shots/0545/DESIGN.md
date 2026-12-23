@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Camera](../../apps/camera-4da9c9af/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-0545)
+[Open UI](../../../README.md) · [Camera](../../apps/camera-4da9c9af/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1141332178)
 
-# Shots 0545 · Apple Camera Video Slide to Lock Interaction
+# Shots 1141332178 · Apple Camera Video Slide to Lock Interaction
 
 [<img src="../../../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/video.mp4)
 

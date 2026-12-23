@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Any Distance](../../apps/any-distance-b697d95f/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0744)
+[Open UI](../../../README.md) · [Any Distance](../../apps/any-distance-b697d95f/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1824293906)
 
-# Shots 0744 · Any Distance 3D Map
+# Shots 1824293906 · Any Distance 3D Map
 
 [<img src="../../../library/by-app/Any%20Distance/shots/0744-any-distance-3d-map/image-0.png" width="260" alt="Reference">](../../../library/by-app/Any%20Distance/shots/0744-any-distance-3d-map/video.mp4)
 

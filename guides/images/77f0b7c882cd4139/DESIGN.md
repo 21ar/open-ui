@@ -1,4 +1,4 @@
-# Shots 0522 · [untitled] Cancel Recording Interaction · Poster
+# Shots 1022591751 · [untitled] Cancel Recording Interaction · Poster
 
 <img src="../../../library/by-app/%5Buntitled%5D/shots/0522-untitled-cancel-recording-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0522 · [untitled] Cancel Recording Interaction](../../shots/0522/DESIGN.md)
+- Poster · [Shots 1022591751 · [untitled] Cancel Recording Interaction](../../references/1022591751/DESIGN.md)
 
 Upon tapping the Cancel button during an active voice recording, the interface transitions smoothly to a confirmation state. The small red Cancel text button slides horizontally toward the center and expands into a wide, prominent red button labeled Cancel Recording. Simultaneously, the central white Save pill button and the Retry button fade and slide downwards out of frame. The header text crossfades to prompt the user to resume, and the red audio waveform dims to a neutral gray, visually indicating the paused state.
 

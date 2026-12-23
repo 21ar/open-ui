@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stoic](../../apps/stoic-bf8a5cb5/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-0002)
+[Open UI](../../../README.md) · [Stoic](../../apps/stoic-bf8a5cb5/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1743457924)
 
-# Shots 0002 · Stoic Slider
+# Shots 1743457924 · Stoic Slider
 
 [<img src="../../../library/by-app/Stoic/shots/0002-stoic-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stoic/shots/0002-stoic-slider/video.mp4)
 

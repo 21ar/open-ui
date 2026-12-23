@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Binge](../../apps/binge-a2c34933/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1966)
+[Open UI](../../../README.md) · [Binge](../../apps/binge-a2c34933/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1961148014)
 
-# Shots 1966 · Binge Movie Cover Gyro Glare Interaction
+# Shots 1961148014 · Binge Movie Cover Gyro Glare Interaction
 
 [<img src="../../../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4)
 

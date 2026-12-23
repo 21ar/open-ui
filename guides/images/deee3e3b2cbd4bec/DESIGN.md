@@ -1,4 +1,4 @@
-# Shots 1597 · F1 TV Multiview Video Interaction · Poster
+# Shots 1959292184 · F1 TV Multiview Video Interaction · Poster
 
 <img src="../../../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1597 · F1 TV Multiview Video Interaction](../../shots/1597/DESIGN.md)
+- Poster · [Shots 1959292184 · F1 TV Multiview Video Interaction](../../references/1959292184/DESIGN.md)
 
 In landscape mode, tapping the multiview icon slides in a right-hand sidebar containing live feed options (onboard cameras, tracking data, international feeds) and reveals a top bar with layout presets. Selecting different layout presets dynamically resizes and repositions the main video container and secondary streams with fluid spring physics. Users can drag or tap feeds from the sidebar to populate the active layout slots, creating a highly customizable dashboard that smoothly transitions between single-view and multi-view modes.
 

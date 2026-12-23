@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Home](../../apps/google-home-ca5ed30d/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0656)
+[Open UI](../../../README.md) · [Google Home](../../apps/google-home-ca5ed30d/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1432078921)
 
-# Shots 0656 · Google Home Welcome Screen Animation
+# Shots 1432078921 · Google Home Welcome Screen Animation
 
 [<img src="../../../library/by-app/Google%20Home/shots/0656-google-home-welcome-screen-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Home/shots/0656-google-home-welcome-screen-animation/video.mp4)
 

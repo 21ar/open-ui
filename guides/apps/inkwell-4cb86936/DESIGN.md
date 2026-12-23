@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Inkwell Spiral Split Animation](../../appsites/012/DESIGN.md)
+### [Inkwell Spiral Split Animation](../../references/3116337264/DESIGN.md)
 
 [<img src="../../../library/by-app/Inkwell/appsites/012-inkwell-spiral-split-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Inkwell/appsites/012-inkwell-spiral-split-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F2F4F6` `#F4F4F4` `#F4F4F7`
 
 ## All examples
 
-- [App Sites 012 · Inkwell Spiral Split Animation](../../appsites/012/DESIGN.md) · [Video](../../../library/by-app/Inkwell/appsites/012-inkwell-spiral-split-animation/video.mp4)
+- [App Sites 3116337264 · Inkwell Spiral Split Animation](../../references/3116337264/DESIGN.md) · [Video](../../../library/by-app/Inkwell/appsites/012-inkwell-spiral-split-animation/video.mp4)

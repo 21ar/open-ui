@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0567)
+[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1608176866)
 
-# Shots 0567 · Shuffles Splash
+# Shots 1608176866 · Shuffles Splash
 
 [<img src="../../../library/by-app/Shuffles/shots/0567-shuffles-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shuffles/shots/0567-shuffles-splash/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Endless Summer is a toy camera and pocket photobooth app for taking stylized photos and exploring creative identities. The intro screen features a looping video preview of the core photo features.
 
+**OpenUI reference:** 2148867963
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 27.02 s
@@ -16,11 +18,11 @@ AI (1) · Apple (1) · Button (1) · Featured (1) · Get Started (1) · Intro (1
 
 ## Input and response
 
-- [Shots 1616](../../shots/1616/DESIGN.md) · The central focus is a looping video container that showcases the app&#x27;s interface and photobooth generation process in action, providing immediate context to the user without requiring manual interaction.
+- [Shots 1457214583](../../references/1457214583/DESIGN.md) · The central focus is a looping video container that showcases the app&#x27;s interface and photobooth generation process in action, providing immediate context to the user without requiring manual interaction.
 
 ## Patterns to study
 
-### [Endless Summer Intro Video](../../shots/1616/DESIGN.md)
+### [Endless Summer Intro Video](../../references/1457214583/DESIGN.md)
 
 [<img src="../../../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/image-0.png" width="184" alt="Reference">](../../../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#0A0A0B` `#07090B` `#0C0B0C`
 
 ## All examples
 
-- [Shots 1616 · Endless Summer Intro Video](../../shots/1616/DESIGN.md) · [Video](../../../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/video.mp4)
+- [Shots 1457214583 · Endless Summer Intro Video](../../references/1457214583/DESIGN.md) · [Video](../../../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/video.mp4)

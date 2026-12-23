@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0176)
+[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1440540466)
 
-# Shots 0176 · Waterllama Goal Streak
+# Shots 1440540466 · Waterllama Goal Streak
 
 [<img src="../../../library/by-app/Waterllama/shots/0176-waterllama-goal-streak/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waterllama/shots/0176-waterllama-goal-streak/video.mp4)
 

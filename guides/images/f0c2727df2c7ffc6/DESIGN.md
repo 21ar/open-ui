@@ -1,4 +1,4 @@
-# Motion 051 · TwelveLabs by Pentagram · Poster
+# Motion 4856368463 · TwelveLabs by Pentagram · Poster
 
 <img src="../../../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 051 · TwelveLabs by Pentagram](../../motion/051/DESIGN.md)
+- Poster · [Motion 4856368463 · TwelveLabs by Pentagram](../../references/4856368463/DESIGN.md)
 
 Pentagram&#x27;s visual identity for TwelveLabs centers on a digital horse mark inspired by Muybridge&#x27;s motion studies, rendered as a running grid of square pixels. Across touchpoints, the identity pairs clean modernist typography with warm gradient fields, technical pill badges, and kinetic text highlighting. Motion behaviors span looping pixel sprite cycles, fluid 3D organic morphs on UI screens, and snappy typographic reveals.
 

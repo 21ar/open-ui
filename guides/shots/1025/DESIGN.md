@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1025)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1318370325)
 
-# Shots 1025 · Grok New Chat Suggestions Pop Interaction
+# Shots 1318370325 · Grok New Chat Suggestions Pop Interaction
 
 [<img src="../../../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-090)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3523010820)
 
-# App Sites 090 · Apple Mac Mini Hero Intro Logo Text Animation
+# App Sites 3523010820 · Apple Mac Mini Hero Intro Logo Text Animation
 
 [<img src="../../../library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/video.mp4)
 

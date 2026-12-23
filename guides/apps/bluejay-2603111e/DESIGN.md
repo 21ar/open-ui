@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Bluejay by Anagram London](../../motion/150/DESIGN.md)
+### [Bluejay by Anagram London](../../references/4604349911/DESIGN.md)
 
 [<img src="../../../library/by-app/Bluejay/motion/150-bluejay-by-anagram-london/image-2.png" width="184" alt="Reference">](../../../library/by-app/Bluejay/motion/150-bluejay-by-anagram-london/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FCEDF4` `#19131A` `#738CA6`
 
 ## All examples
 
-- [Motion 150 · Bluejay by Anagram London](../../motion/150/DESIGN.md) · [Video](../../../library/by-app/Bluejay/motion/150-bluejay-by-anagram-london/video.mp4)
+- [Motion 4604349911 · Bluejay by Anagram London](../../references/4604349911/DESIGN.md) · [Video](../../../library/by-app/Bluejay/motion/150-bluejay-by-anagram-london/video.mp4)

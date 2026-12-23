@@ -1,4 +1,4 @@
-# Shots 0353 · Shop Cart Sheet · Poster
+# Shots 1935488273 · Shop Cart Sheet · Poster
 
 <img src="../../../library/by-app/Shop/shots/0353-shop-cart-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0353 · Shop Cart Sheet](../../shots/0353/DESIGN.md)
+- Poster · [Shots 1935488273 · Shop Cart Sheet](../../references/1935488273/DESIGN.md)
 
 When the user taps the floating shopping cart icon at the bottom of the screen, a bottom sheet smoothly slides up from the bottom edge. Simultaneously, a dark scrim fades in over the background content to focus the user&#x27;s attention on the cart. The bottom sheet contains the cart items, quantity selectors, and a prominent checkout button, accompanied by a floating close button positioned just below the sheet. The transition is fluid and organic, utilizing a gentle spring easing that settles cleanly into place.
 

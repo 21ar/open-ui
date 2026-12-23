@@ -1,4 +1,4 @@
-# Motion 080 · Tinder by Porto Rocha · Poster
+# Motion 4238167080 · Tinder by Porto Rocha · Poster
 
 <img src="../../../library/by-app/Tinder/motion/080-tinder-by-porto-rocha/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 080 · Tinder by Porto Rocha](../../motion/080/DESIGN.md)
+- Poster · [Motion 4238167080 · Tinder by Porto Rocha](../../references/4238167080/DESIGN.md)
 
 Porto Rocha&#x27;s identity for Tinder blends editorial serif headlines and raw photography with the iconic flame glyph and punchy red-and-white palette. The motion system pairs rapid photographic cutdowns with tactile 3D elements, such as a revolving chrome flame charm, fluid typography transitions, and in-app interaction previews.
 

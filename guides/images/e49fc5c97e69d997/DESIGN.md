@@ -1,4 +1,4 @@
-# Shots 0701 · CRED Slide to Unlock Interaction · Poster
+# Shots 1979564102 · CRED Slide to Unlock Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0701 · CRED Slide to Unlock Interaction](../../shots/0701/DESIGN.md)
+- Poster · [Shots 1979564102 · CRED Slide to Unlock Interaction](../../references/1979564102/DESIGN.md)
 
 The interaction begins with a slide-to-unlock gesture on a bottom pill button. Dragging the lock icon to the right fades out the helper text. Upon release, the button morphs into a centered circular loading spinner. The background then dims as a large, vibrant green circular progress ring draws itself in the center of the screen. Simultaneously, the bottom button shrinks into a small circular checkmark. Once the progress ring completes, a rolling number ticker rapidly counts up to reveal the unlocked cashback amount, accompanied by a sliding red expiration banner. Finally, the overlay fades out to reveal the updated checkout screen with the discounted price.
 

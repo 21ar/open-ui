@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-0139)
+[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1317234982)
 
-# Shots 0139 · Ahead Stats to Commit to Pricing
+# Shots 1317234982 · Ahead Stats to Commit to Pricing
 
 [<img src="../../../library/by-app/Ahead/shots/0139-ahead-stats-to-commit-to-pricing/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ahead/shots/0139-ahead-stats-to-commit-to-pricing/video.mp4)
 

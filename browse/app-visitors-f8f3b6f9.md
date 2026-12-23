@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4"><img src="../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-visitors-f8f3b6f9.md"><strong>Visitors</strong></a><br><a href="../browse/appsites-3.md#entry-046">Visitors 3D Globe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4"><img src="../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-visitors-f8f3b6f9.md"><strong>Visitors</strong></a><br><a href="../browse/appsites-3.md#entry-3769060802">Visitors 3D Globe Interaction</a></td></tr>
 </table>
 

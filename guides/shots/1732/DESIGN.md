@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1732)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1281934237)
 
-# Shots 1732 · Apple Music Replay 2025 Album Art Transitions
+# Shots 1281934237 · Apple Music Replay 2025 Album Art Transitions
 
 [<img src="../../../library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/video.mp4)
 

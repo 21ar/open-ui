@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0853)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1779341267)
 
-# Shots 0853 · Revolut Welcome Card Zoom In Animation
+# Shots 1779341267 · Revolut Welcome Card Zoom In Animation
 
 [<img src="../../../library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/video.mp4)
 

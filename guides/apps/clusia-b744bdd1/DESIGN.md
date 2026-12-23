@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Clusia by Together](../../motion/141/DESIGN.md)
+### [Clusia by Together](../../references/4354121260/DESIGN.md)
 
 [<img src="../../../library/by-app/Clusia/motion/141-clusia-by-together/image-2.png" width="184" alt="Reference">](../../../library/by-app/Clusia/motion/141-clusia-by-together/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F3FCE3` `#F0FCE6` `#F2FFE7`
 
 ## All examples
 
-- [Motion 141 · Clusia by Together](../../motion/141/DESIGN.md) · [Video](../../../library/by-app/Clusia/motion/141-clusia-by-together/video.mp4)
+- [Motion 4354121260 · Clusia by Together](../../references/4354121260/DESIGN.md) · [Video](../../../library/by-app/Clusia/motion/141-clusia-by-together/video.mp4)

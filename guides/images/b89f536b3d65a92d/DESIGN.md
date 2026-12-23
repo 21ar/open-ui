@@ -1,4 +1,4 @@
-# Shots 0999 · StepsApp Splash · Poster
+# Shots 1321893641 · StepsApp Splash · Poster
 
 <img src="../../../library/by-app/StepsApp/shots/0999-stepsapp-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0999 · StepsApp Splash](../../shots/0999/DESIGN.md)
+- Poster · [Shots 1321893641 · StepsApp Splash](../../references/1321893641/DESIGN.md)
 
 Upon launching the app, a dark screen is illuminated by a neon blue glowing line that draws a heartbeat pulse. This pulse line then smoothly morphs and flattens into the horizontal connector of the StepsApp logo. Simultaneously, the words STEPS and APP fade and scale in, framing the central line to complete the logo reveal. The transition is sleek, leveraging glowing vector paths and smooth easing to create a premium, high-tech fitness vibe.
 

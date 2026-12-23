@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Okuri](../../apps/okuri-a7441cb2/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-2179)
+[Open UI](../../../README.md) · [Okuri](../../apps/okuri-a7441cb2/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1088146377)
 
-# Shots 2179 · Okuri How To Use Stickers Drop Animation
+# Shots 1088146377 · Okuri How To Use Stickers Drop Animation
 
 [<img src="../../../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4)
 

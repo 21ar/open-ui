@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nubank](../../apps/nubank-8ebda452/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-165)
+[Open UI](../../../README.md) · [Nubank](../../apps/nubank-8ebda452/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4072764008)
 
-# Motion 165 · Nubank by Koto
+# Motion 4072764008 · Nubank by Koto
 
 [<img src="../../../library/by-app/Nubank/motion/165-nubank-by-koto/image-2.png" width="260" alt="Reference">](../../../library/by-app/Nubank/motion/165-nubank-by-koto/video.mp4)
 

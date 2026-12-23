@@ -8,6 +8,8 @@
 
 Okuri is a Japanese daily tear-off lunar calendar for iPhone. The interface uses vertical page flips, sticker drops, and card skin carousels.
 
+**OpenUI reference:** 2179963451
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 8.65 s
@@ -16,23 +18,23 @@ Calendar (2) · Card (2) · Fade (2) · Flip (2) · Skeuomorphic (2) · Swipe (2
 
 ## Input and response
 
-- [Shots 2067](../../shots/2067/DESIGN.md) · Tapping the share button triggers a full-screen modal transition accompanied by a dark background dimming effect.
+- [Shots 1130605887](../../references/1130605887/DESIGN.md) · Tapping the share button triggers a full-screen modal transition accompanied by a dark background dimming effect.
 
 ## Patterns to study
 
-### [Okuri Share Selection Swipe Run Dots Animation](../../shots/2067/DESIGN.md)
+### [Okuri Share Selection Swipe Run Dots Animation](../../references/1130605887/DESIGN.md)
 
 [<img src="../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4)
 
 Tapping the share button triggers a full-screen modal transition accompanied by a dark background dimming effect. Within the modal, a horizontal carousel lets users swipe between different card aesthetic skins (ASCII, Dots, Clear) that snap into place with a subtle spring. The focused item receives a crisp red selection border. Tapping the Copy button instantly updates its state and text feedback before fading and sliding the modal out to reveal the main screen.
 
-### [Okuri Page Flip Interaction](../../shots/2054/DESIGN.md)
+### [Okuri Page Flip Interaction](../../references/1525449073/DESIGN.md)
 
 [<img src="../../../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4)
 
 The interaction features an automated sequence where the date numbers transition using a vertical flip or sliding motion. As the large central digit changes, secondary elements like the month name, moon phase illustrations, and fortune-telling text update simultaneously through subtle fades and slides. The motion mimics the tactile feel of a mechanical split-flap display or a physical calendar, providing a clear sense of progression through time.
 
-### [Okuri How To Use Stickers Drop Animation](../../shots/2179/DESIGN.md)
+### [Okuri How To Use Stickers Drop Animation](../../references/1088146377/DESIGN.md)
 
 [<img src="../../../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4)
 
@@ -50,6 +52,6 @@ Frequently sampled colors across the clips include `#590F10` `#FCFCFC` `#171719`
 
 ## All examples
 
-- [Shots 2179 · Okuri How To Use Stickers Drop Animation](../../shots/2179/DESIGN.md) · [Video](../../../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4)
-- [Shots 2067 · Okuri Share Selection Swipe Run Dots Animation](../../shots/2067/DESIGN.md) · [Video](../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4)
-- [Shots 2054 · Okuri Page Flip Interaction](../../shots/2054/DESIGN.md) · [Video](../../../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4)
+- [Shots 1088146377 · Okuri How To Use Stickers Drop Animation](../../references/1088146377/DESIGN.md) · [Video](../../../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4)
+- [Shots 1130605887 · Okuri Share Selection Swipe Run Dots Animation](../../references/1130605887/DESIGN.md) · [Video](../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4)
+- [Shots 1525449073 · Okuri Page Flip Interaction](../../references/1525449073/DESIGN.md) · [Video](../../../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4)

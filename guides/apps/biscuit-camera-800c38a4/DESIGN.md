@@ -8,6 +8,8 @@
 
 Biscuit Camera is a photo app that lets users frame and compose shots before capture. The interactions include a customizer that resizes shapes with pinch gestures and a scroll layout that translates an image gallery.
 
+**OpenUI reference:** 2762468176
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 28.76 s
@@ -16,18 +18,18 @@ Bottom Sheet (1) · Button (1) · Carousel (1) · Color (1) · Drag (1) · Fade 
 
 ## Input and response
 
-- [Shots 1877](../../shots/1877/DESIGN.md) · On the intro screen of Biscuit Camera, a vertical scroll gesture is linked to a horizontal gallery at the top of the page.
-- [Shots 1891](../../shots/1891/DESIGN.md) · Tapping the screen morphs the mask shape through various organic forms (flower, heart, oval, clover, rounded square).
+- [Shots 1816529011](../../references/1816529011/DESIGN.md) · On the intro screen of Biscuit Camera, a vertical scroll gesture is linked to a horizontal gallery at the top of the page.
+- [Shots 1376051007](../../references/1376051007/DESIGN.md) · Tapping the screen morphs the mask shape through various organic forms (flower, heart, oval, clover, rounded square).
 
 ## Patterns to study
 
-### [Biscuit Camera Intro Note from Creator Interaction](../../shots/1877/DESIGN.md)
+### [Biscuit Camera Intro Note from Creator Interaction](../../references/1816529011/DESIGN.md)
 
 [<img src="../../../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/video.mp4)
 
 On the intro screen of Biscuit Camera, a vertical scroll gesture is linked to a horizontal gallery at the top of the page. As the user scrolls down to read the creator&#x27;s note, the horizontal row of image cards translates smoothly to the left, revealing new photos in a parallax-like, scroll-driven sequence. Additionally, the &#x27;Get started&#x27; button at the bottom fades and slides up shortly after the screen loads, remaining pinned to the bottom of the viewport.
 
-### [Biscuit Camera Tap Pinch Drag Interaction](../../shots/1891/DESIGN.md)
+### [Biscuit Camera Tap Pinch Drag Interaction](../../references/1376051007/DESIGN.md)
 
 [<img src="../../../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#000000` `#030303` `#242521`
 
 ## All examples
 
-- [Shots 1891 · Biscuit Camera Tap Pinch Drag Interaction](../../shots/1891/DESIGN.md) · [Video](../../../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/video.mp4)
-- [Shots 1877 · Biscuit Camera Intro Note from Creator Interaction](../../shots/1877/DESIGN.md) · [Video](../../../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/video.mp4)
+- [Shots 1376051007 · Biscuit Camera Tap Pinch Drag Interaction](../../references/1376051007/DESIGN.md) · [Video](../../../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/video.mp4)
+- [Shots 1816529011 · Biscuit Camera Intro Note from Creator Interaction](../../references/1816529011/DESIGN.md) · [Video](../../../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/video.mp4)

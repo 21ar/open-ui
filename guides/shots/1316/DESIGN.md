@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1316)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1179789914)
 
-# Shots 1316 · Honk Trivia Game Category Picker Morph Interaction
+# Shots 1179789914 · Honk Trivia Game Category Picker Morph Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/video.mp4)
 

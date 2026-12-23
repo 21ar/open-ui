@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0036)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1639757637)
 
-# Shots 0036 · CRED Interest Selection
+# Shots 1639757637 · CRED Interest Selection
 
 [<img src="../../../library/by-app/CRED/shots/0036-cred-interest-selection/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0036-cred-interest-selection/video.mp4)
 

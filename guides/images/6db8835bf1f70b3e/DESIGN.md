@@ -1,4 +1,4 @@
-# Shots 0081 · Gentler Streak Health Metrics Graph · Poster
+# Shots 1057392718 · Gentler Streak Health Metrics Graph · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/0081-gentler-streak-health-metrics-graph/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0081 · Gentler Streak Health Metrics Graph](../../shots/0081/DESIGN.md)
+- Poster · [Shots 1057392718 · Gentler Streak Health Metrics Graph](../../references/1057392718/DESIGN.md)
 
 When interacting with the Sleeping Heart Rate line graph, tapping or scrubbing across data points reveals a vertical dashed guide line and a floating pill-shaped tooltip displaying the specific value. The tooltip scales up and fades in with a subtle springy overshoot, snapping precisely to the selected data point. The selected point itself highlights in green, providing clear, tactile visual feedback for data exploration.
 

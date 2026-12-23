@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Hostelworld](../../apps/hostelworld-a2c5e535/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1810)
+[Open UI](../../../README.md) · [Hostelworld](../../apps/hostelworld-a2c5e535/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1255109628)
 
-# Shots 1810 · Hostelworld Value Prop Onboarding Animation
+# Shots 1255109628 · Hostelworld Value Prop Onboarding Animation
 
 [<img src="../../../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/video.mp4)
 

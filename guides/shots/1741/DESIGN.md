@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1741)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1614094277)
 
-# Shots 1741 · Spotify 2025 Wrapped Top Artists Transitions
+# Shots 1614094277 · Spotify 2025 Wrapped Top Artists Transitions
 
 [<img src="../../../library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1741-spotify-2025-wrapped-top-artists-transitions/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runbuds](../../apps/runbuds-45d89db4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1713)
+[Open UI](../../../README.md) · [Runbuds](../../apps/runbuds-45d89db4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1031019737)
 
-# Shots 1713 · Runbuds App Icon Lock Animation
+# Shots 1031019737 · Runbuds App Icon Lock Animation
 
 [<img src="../../../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4)
 

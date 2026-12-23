@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0760)
+[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1457329176)
 
-# Shots 0760 · Google Gemini Voice Picker Interaction
+# Shots 1457329176 · Google Gemini Voice Picker Interaction
 
 [<img src="../../../library/by-app/Google%20Gemini/shots/0760-google-gemini-voice-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Gemini/shots/0760-google-gemini-voice-picker-interaction/video.mp4)
 

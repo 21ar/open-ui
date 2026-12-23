@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0907)
+[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1659162359)
 
-# Shots 0907 · Riveo Move Handles to Edit Tooltip
+# Shots 1659162359 · Riveo Move Handles to Edit Tooltip
 
 [<img src="../../../library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/video.mp4)
 

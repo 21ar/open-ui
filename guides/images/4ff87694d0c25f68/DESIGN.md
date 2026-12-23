@@ -1,4 +1,4 @@
-# Shots 1468 · Wolt Circular Timer Tap 3D Coin Flip Game Interaction · Poster
+# Shots 1333551306 · Wolt Circular Timer Tap 3D Coin Flip Game Interaction · Poster
 
 <img src="../../../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1468 · Wolt Circular Timer Tap 3D Coin Flip Game Interaction](../../shots/1468/DESIGN.md)
+- Poster · [Shots 1333551306 · Wolt Circular Timer Tap 3D Coin Flip Game Interaction](../../references/1333551306/DESIGN.md)
 
 Tapping the circular order progress timer triggers playful bursts of food particles. Rapid tapping triggers a smooth transition where a 3D coin flips open into a full-screen tapping mini-game. During gameplay, rapid taps on the coin spawn energetic food, star, and heart particles while updating a live counter against a countdown timer.
 

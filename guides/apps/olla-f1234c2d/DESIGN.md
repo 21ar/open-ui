@@ -14,7 +14,7 @@ Advertising (1) · Black (1) · Blue (1) · Brand Guidelines (1) · Colourful (1
 
 ## Patterns to study
 
-### [Olla by Recent](../../motion/021/DESIGN.md)
+### [Olla by Recent](../../references/4763188253/DESIGN.md)
 
 [<img src="../../../library/by-app/Olla/motion/021-olla-by-recent/image-2.png" width="184" alt="Reference">](../../../library/by-app/Olla/motion/021-olla-by-recent/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F6F5EE` `#F3F5EE` `#382D4A`
 
 ## All examples
 
-- [Motion 021 · Olla by Recent](../../motion/021/DESIGN.md) · [Video](../../../library/by-app/Olla/motion/021-olla-by-recent/video.mp4)
+- [Motion 4763188253 · Olla by Recent](../../references/4763188253/DESIGN.md) · [Video](../../../library/by-app/Olla/motion/021-olla-by-recent/video.mp4)

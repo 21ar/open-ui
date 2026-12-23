@@ -1,4 +1,4 @@
-# Motion 121 · Instagram by Koto · Poster
+# Motion 4642041935 · Instagram by Koto · Poster
 
 <img src="../../../library/by-app/Instagram/motion/121-instagram-by-koto/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 121 · Instagram by Koto](../../motion/121/DESIGN.md)
+- Poster · [Motion 4642041935 · Instagram by Koto](../../references/4642041935/DESIGN.md)
 
 The motion identity highlights the evolution of the Instagram glyph and the introduction of Instagram Sans, a typeface designed with organic curves that mirror the brand&#x27;s &#x27;squircle&#x27; shape. The reel demonstrates the brand&#x27;s versatility by applying the gradient and typography across digital UI, environmental signage, and physical products, using masking techniques to embed photography directly into the brand mark. Motion is driven by a fast-paced, rhythmic edit that alternates between technical typographic construction and high-energy lifestyle imagery.
 

@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 011](../../appsites/011/DESIGN.md) · Tapping &#x27;Spines&#x27; morphs the two-column image card grid into stacked full-width horizontal banners featuring brand logos.
+- [App Sites 3725261252](../../references/3725261252/DESIGN.md) · Tapping &#x27;Spines&#x27; morphs the two-column image card grid into stacked full-width horizontal banners featuring brand logos.
 
 ## Patterns to study
 
-### [Collins Tab Icon Animation](../../appsites/011/DESIGN.md)
+### [Collins Tab Icon Animation](../../references/3725261252/DESIGN.md)
 
 [<img src="../../../library/by-app/Collins/appsites/011-collins-tab-icon-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Collins/appsites/011-collins-tab-icon-animation/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#120900` `#4E2D2C` `#84865C`
 
 ## All examples
 
-- [App Sites 011 · Collins Tab Icon Animation](../../appsites/011/DESIGN.md) · [Video](../../../library/by-app/Collins/appsites/011-collins-tab-icon-animation/video.mp4)
+- [App Sites 3725261252 · Collins Tab Icon Animation](../../references/3725261252/DESIGN.md) · [Video](../../../library/by-app/Collins/appsites/011-collins-tab-icon-animation/video.mp4)

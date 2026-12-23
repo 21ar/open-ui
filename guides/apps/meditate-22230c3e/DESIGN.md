@@ -8,6 +8,8 @@
 
 Meditate is a timer and reflection app for people who practice meditation. It lets users set custom session lengths, interval alerts, and ambient soundscapes. The motion focuses on geometric vector art that grows outward, scaling from a single point to fill the entire screen.
 
+**OpenUI reference:** 2512340548
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.58 s
@@ -16,7 +18,7 @@ Color (1) · Draw (1) · Fade (1) · Get Started (1) · Glow (1) · Goal (1) · 
 
 ## Patterns to study
 
-### [Meditate Earn Mandala Onboarding](../../shots/0125/DESIGN.md)
+### [Meditate Earn Mandala Onboarding](../../references/1691415205/DESIGN.md)
 
 [<img src="../../../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#343E3E` `#020002`
 
 ## All examples
 
-- [Shots 0125 · Meditate Earn Mandala Onboarding](../../shots/0125/DESIGN.md) · [Video](../../../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/video.mp4)
+- [Shots 1691415205 · Meditate Earn Mandala Onboarding](../../references/1691415205/DESIGN.md) · [Video](../../../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 0341 · Must Review Sheet Slider · Poster
+# Shots 1087589328 · Must Review Sheet Slider · Poster
 
 <img src="../../../library/by-app/Must/shots/0341-must-review-sheet-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0341 · Must Review Sheet Slider](../../shots/0341/DESIGN.md)
+- Poster · [Shots 1087589328 · Must Review Sheet Slider](../../references/1087589328/DESIGN.md)
 
 Upon tapping the watched button, a bottom sheet slides up to prompt a movie review. The core interaction is a horizontal rating slider ranging from 1 to 10. As the user drags and scrubs through the numbers, the active selection snaps into a highlighted blue circle. Simultaneously, an expressive emoji on the left dynamically changes and pops with a subtle scale effect to visually represent the sentiment of the selected rating.
 

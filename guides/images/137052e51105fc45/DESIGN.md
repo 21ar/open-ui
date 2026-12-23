@@ -1,4 +1,4 @@
-# Shots 0387 · Twodos Swipe to Check Todo Interaction · Poster
+# Shots 1790716866 · Twodos Swipe to Check Todo Interaction · Poster
 
 <img src="../../../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0387 · Twodos Swipe to Check Todo Interaction](../../shots/0387/DESIGN.md)
+- Poster · [Shots 1790716866 · Twodos Swipe to Check Todo Interaction](../../references/1790716866/DESIGN.md)
 
 Swiping right on a to-do item triggers a checkmark animation within its circular icon. Once the swipe threshold is reached, releasing the item initiates a smooth vertical collapse of the row. Simultaneously, the remaining items in the list slide up to fill the gap, and the section&#x27;s task counter badge updates with a playful, springy scale-down and scale-up transition.
 

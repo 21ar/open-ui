@@ -1,4 +1,4 @@
-# Shots 0372 · Push Tab Switch Swipe Up Interaction · Poster
+# Shots 1086037407 · Push Tab Switch Swipe Up Interaction · Poster
 
 <img src="../../../library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0372 · Push Tab Switch Swipe Up Interaction](../../shots/0372/DESIGN.md)
+- Poster · [Shots 1086037407 · Push Tab Switch Swipe Up Interaction](../../references/1086037407/DESIGN.md)
 
 This interaction demonstrates a seamless vertical navigation pattern between the main dashboard and a history view. Swiping up from the bottom of the dashboard triggers a transition where the dashboard blurs and slides upward, while the history screen slides in from the bottom with a springy, elastic settle. Swiping down on the history screen reverses this animation, smoothly unblurring the dashboard as it slides back into focus. The transition feels highly responsive and tactile, leveraging depth through blur and physical momentum through spring easing.
 

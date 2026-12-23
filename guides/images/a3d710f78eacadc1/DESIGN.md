@@ -1,4 +1,4 @@
-# Shots 0800 · Stuff Intro Animated Checkbox · Poster
+# Shots 1571425841 · Stuff Intro Animated Checkbox · Poster
 
 <img src="../../../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0800 · Stuff Intro Animated Checkbox](../../shots/0800/DESIGN.md)
+- Poster · [Shots 1571425841 · Stuff Intro Animated Checkbox](../../references/1571425841/DESIGN.md)
 
 Upon launching, the app displays a full-screen grid of blue checkboxes, checkmarks, crosses, and dashes that continuously animate, checking and unchecking themselves. A springy, bold text element reading &#x27;Welcome to Stuff&#x27; scales up and fades in at the center, followed by a staggered fade-in of the subtitle &#x27;Tap anywhere to begin!&#x27; at the bottom.
 

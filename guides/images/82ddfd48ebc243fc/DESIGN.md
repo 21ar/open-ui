@@ -1,4 +1,4 @@
-# Motion 165 · Nubank by Koto · Poster
+# Motion 4072764008 · Nubank by Koto · Poster
 
 <img src="../../../library/by-app/Nubank/motion/165-nubank-by-koto/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 165 · Nubank by Koto](../../motion/165/DESIGN.md)
+- Poster · [Motion 4072764008 · Nubank by Koto](../../references/4072764008/DESIGN.md)
 
 Koto&#x27;s brand identity system for Nubank centers around a signature electric purple palette, expressive typographic cuts, and fluid modular layouts. Kinetic text phrases such as &#x27;A Nu way&#x27; and &#x27;Say hello to a Nu way of banking&#x27; animate seamlessly alongside sliding photo strips, physical credit card renders, and real-time fintech UI components like currency exchange badges and virtual cards.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OpenAI](../../apps/openai-a19ee5a9/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-092)
+[Open UI](../../../README.md) · [OpenAI](../../apps/openai-a19ee5a9/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3432678482)
 
-# App Sites 092 · OpenAI Dots Intro Mascot Animation
+# App Sites 3432678482 · OpenAI Dots Intro Mascot Animation
 
 [<img src="../../../library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/OpenAI/appsites/092-openai-dots-intro-mascot-animation/video.mp4)
 

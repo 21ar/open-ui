@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Taste Labs Intro 3D List Animation](../../appsites/077/DESIGN.md)
+### [Taste Labs Intro 3D List Animation](../../references/3451160567/DESIGN.md)
 
 [<img src="../../../library/by-app/Taste%20Labs/appsites/077-taste-labs-intro-3d-list-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Taste%20Labs/appsites/077-taste-labs-intro-3d-list-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#1A1A1A` `#1E1E1E` `#020202`
 
 ## All examples
 
-- [App Sites 077 · Taste Labs Intro 3D List Animation](../../appsites/077/DESIGN.md) · [Video](../../../library/by-app/Taste%20Labs/appsites/077-taste-labs-intro-3d-list-animation/video.mp4)
+- [App Sites 3451160567 · Taste Labs Intro 3D List Animation](../../references/3451160567/DESIGN.md) · [Video](../../../library/by-app/Taste%20Labs/appsites/077-taste-labs-intro-3d-list-animation/video.mp4)

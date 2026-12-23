@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-2181)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1050587523)
 
-# Shots 2181 · Airbnb Travel Map Introduction Animation
+# Shots 1050587523 · Airbnb Travel Map Introduction Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/2181-airbnb-travel-map-introduction-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/2181-airbnb-travel-map-introduction-animation/video.mp4)
 

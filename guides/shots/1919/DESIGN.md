@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Kuvera](../../apps/kuvera-798da366/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1919)
+[Open UI](../../../README.md) · [Kuvera](../../apps/kuvera-798da366/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1989723618)
 
-# Shots 1919 · Kuvera Intro Animation
+# Shots 1989723618 · Kuvera Intro Animation
 
 [<img src="../../../library/by-app/Kuvera/shots/1919-kuvera-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Kuvera/shots/1919-kuvera-intro-animation/video.mp4)
 

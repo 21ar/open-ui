@@ -1,4 +1,4 @@
-# Shots 0178 · Waterllama Add Water Picker to Slider · Poster
+# Shots 1236935665 · Waterllama Add Water Picker to Slider · Poster
 
 <img src="../../../library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0178 · Waterllama Add Water Picker to Slider](../../shots/0178/DESIGN.md)
+- Poster · [Shots 1236935665 · Waterllama Add Water Picker to Slider](../../references/1236935665/DESIGN.md)
 
 In the Waterllama app, scrolling horizontally through the water volume picker at the bottom dynamically updates the container illustration above. The container morphs smoothly between different shapes (like a bottle and a glass) while the liquid level rises and falls in real-time to match the selected milliliter value. The picker itself features snappy horizontal scrolling with clear text scaling and fading for inactive values.
 

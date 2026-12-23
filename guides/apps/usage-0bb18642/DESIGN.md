@@ -8,6 +8,8 @@
 
 Usage is a system monitor for tracking device performance, including memory, battery level, disk space, and network activity. Its interactions rely on horizontal slide carousels and tap-driven pagination to guide users through onboarding cards into full-screen paywalls.
 
+**OpenUI reference:** 2903349810
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 10.80 s
@@ -16,11 +18,11 @@ Bottom Sheet (1) · Button (1) · Card (1) · Carousel (1) · Fade (1) · Get St
 
 ## Input and response
 
-- [Shots 1806](../../shots/1806/DESIGN.md) · The interaction begins on a splash screen where tapping the primary button shifts the app icon and title upward to reveal a feature carousel.
+- [Shots 1657627534](../../references/1657627534/DESIGN.md) · The interaction begins on a splash screen where tapping the primary button shifts the app icon and title upward to reveal a feature carousel.
 
 ## Patterns to study
 
-### [Usage Value Prop Pop Carousel Scroll Interaction](../../shots/1806/DESIGN.md)
+### [Usage Value Prop Pop Carousel Scroll Interaction](../../references/1657627534/DESIGN.md)
 
 [<img src="../../../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FCFCFC` `#D5D5D9`
 
 ## All examples
 
-- [Shots 1806 · Usage Value Prop Pop Carousel Scroll Interaction](../../shots/1806/DESIGN.md) · [Video](../../../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/video.mp4)
+- [Shots 1657627534 · Usage Value Prop Pop Carousel Scroll Interaction](../../references/1657627534/DESIGN.md) · [Video](../../../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/video.mp4)

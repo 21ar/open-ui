@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atlas Card](../../apps/atlas-card-ad228213/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-022)
+[Open UI](../../../README.md) · [Atlas Card](../../apps/atlas-card-ad228213/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3186999531)
 
-# App Sites 022 · Atlas Card 3D Reveal Globe Animation
+# App Sites 3186999531 · Atlas Card 3D Reveal Globe Animation
 
 [<img src="../../../library/by-app/Atlas%20Card/appsites/022-atlas-card-3d-reveal-globe-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Atlas%20Card/appsites/022-atlas-card-3d-reveal-globe-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1427 · Duolingo Super Pitch Story Stepper Interaction · Poster
+# Shots 1488237605 · Duolingo Super Pitch Story Stepper Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1427-duolingo-super-pitch-story-stepper-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1427 · Duolingo Super Pitch Story Stepper Interaction](../../shots/1427/DESIGN.md)
+- Poster · [Shots 1488237605 · Duolingo Super Pitch Story Stepper Interaction](../../references/1488237605/DESIGN.md)
 
 Users advance through a multi-step promotional story sequence highlighting Super Duolingo features. Top segment progress bars fill as the user advances through steps. Each step features animated illustrations, dynamic copy, interactive cards (such as enabling a custom app icon which triggers a native system alert modal), and bottom call-to-action buttons.
 

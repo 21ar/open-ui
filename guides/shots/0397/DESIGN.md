@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Talky](../../apps/talky-757baf66/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0397)
+[Open UI](../../../README.md) · [Talky](../../apps/talky-757baf66/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1935755279)
 
-# Shots 0397 · Talky Swipes Tutorial
+# Shots 1935755279 · Talky Swipes Tutorial
 
 [<img src="../../../library/by-app/Talky/shots/0397-talky-swipes-tutorial/image-0.png" width="260" alt="Reference">](../../../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4)
 

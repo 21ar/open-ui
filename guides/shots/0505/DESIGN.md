@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Speechify](../../apps/speechify-e748ffd0/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-0505)
+[Open UI](../../../README.md) · [Speechify](../../apps/speechify-e748ffd0/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1079206688)
 
-# Shots 0505 · Speechify Onboarding
+# Shots 1079206688 · Speechify Onboarding
 
 [<img src="../../../library/by-app/Speechify/shots/0505-speechify-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4)
 

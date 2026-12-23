@@ -1,4 +1,4 @@
-# Shots 2140 · Apple Health Longevity Intro Animation · Poster
+# Shots 1103854680 · Apple Health Longevity Intro Animation · Poster
 
 <img src="../../../library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2140 · Apple Health Longevity Intro Animation](../../shots/2140/DESIGN.md)
+- Poster · [Shots 1103854680 · Apple Health Longevity Intro Animation](../../references/1103854680/DESIGN.md)
 
 On the Longevity tab intro screen, a central vector illustration plays an automatic onboarding sequence. Various colored pillar shapes (representing nutrition, cardio, sleep, mind, and mobility) take turns expanding to center stage, revealing category icons with soft pulse-scaling motions while smaller nodes orbit around them. After each pillar is introduced, the elements smoothly fly, scale, and snap together into a complete circular pinwheel chart accompanied by an outer white bounding frame.
 

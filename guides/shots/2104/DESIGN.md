@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2104)
+[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1524720877)
 
-# Shots 2104 · Aave Intro Value Prop 3D Coin Spin Animation
+# Shots 1524720877 · Aave Intro Value Prop 3D Coin Spin Animation
 
 [<img src="../../../library/by-app/Aave/shots/2104-aave-intro-value-prop-3d-coin-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Aave/shots/2104-aave-intro-value-prop-3d-coin-spin-animation/video.mp4)
 

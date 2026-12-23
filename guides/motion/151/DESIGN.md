@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alpha Bank](../../apps/alpha-bank-3b886386/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-151)
+[Open UI](../../../README.md) · [Alpha Bank](../../apps/alpha-bank-3b886386/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4668223636)
 
-# Motion 151 · Alpha Bank by Pentagram
+# Motion 4668223636 · Alpha Bank by Pentagram
 
 [<img src="../../../library/by-app/Alpha%20Bank/motion/151-alpha-bank-by-pentagram/image-2.png" width="260" alt="Reference">](../../../library/by-app/Alpha%20Bank/motion/151-alpha-bank-by-pentagram/video.mp4)
 

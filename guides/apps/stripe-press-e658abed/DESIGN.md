@@ -14,25 +14,25 @@
 
 ## Input and response
 
-- [App Sites 005](../../appsites/005/DESIGN.md) · On the Stripe Press mobile web view, a rendered 3D book object rotates smoothly around its vertical axis.
-- [App Sites 006](../../appsites/006/DESIGN.md) · On Stripe Press mobile website, a hero 3D rendered book seamlessly rotates, flattens, and shifts into a stacked deck list of books as the user scrolls.
-- [App Sites 007](../../appsites/007/DESIGN.md) · On Stripe Press&#x27;s mobile WebGL experience, scrubbing or scrolling vertically transitions between featured books.
+- [App Sites 3640305257](../../references/3640305257/DESIGN.md) · On the Stripe Press mobile web view, a rendered 3D book object rotates smoothly around its vertical axis.
+- [App Sites 3021288414](../../references/3021288414/DESIGN.md) · On Stripe Press mobile website, a hero 3D rendered book seamlessly rotates, flattens, and shifts into a stacked deck list of books as the user scrolls.
+- [App Sites 3256296579](../../references/3256296579/DESIGN.md) · On Stripe Press&#x27;s mobile WebGL experience, scrubbing or scrolling vertically transitions between featured books.
 
 ## Patterns to study
 
-### [Stripe Press 3D Book Rotation Interaction](../../appsites/005/DESIGN.md)
+### [Stripe Press 3D Book Rotation Interaction](../../references/3640305257/DESIGN.md)
 
 [<img src="../../../library/by-app/Stripe%20Press/appsites/005-stripe-press-3d-book-rotation-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Stripe%20Press/appsites/005-stripe-press-3d-book-rotation-interaction/video.mp4)
 
 On the Stripe Press mobile web view, a rendered 3D book object rotates smoothly around its vertical axis. The WebGL model reproduces real-time lighting, material finish, spine thickness, and page edges as it spins, giving digital readers a realistic sense of the physical book&#x27;s quality and craftsmanship.
 
-### [Stripe Press 3D Book Stack Morph Interaction](../../appsites/006/DESIGN.md)
+### [Stripe Press 3D Book Stack Morph Interaction](../../references/3021288414/DESIGN.md)
 
 [<img src="../../../library/by-app/Stripe%20Press/appsites/006-stripe-press-3d-book-stack-morph-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Stripe%20Press/appsites/006-stripe-press-3d-book-stack-morph-interaction/video.mp4)
 
 On Stripe Press mobile website, a hero 3D rendered book seamlessly rotates, flattens, and shifts into a stacked deck list of books as the user scrolls. The transformation smoothly bridges WebGL canvas 3D object rendering with structured UI card navigation.
 
-### [Stripe Press 3D Book Navigation Scale Interaction](../../appsites/007/DESIGN.md)
+### [Stripe Press 3D Book Navigation Scale Interaction](../../references/3256296579/DESIGN.md)
 
 [<img src="../../../library/by-app/Stripe%20Press/appsites/007-stripe-press-3d-book-navigation-scale-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Stripe%20Press/appsites/007-stripe-press-3d-book-navigation-scale-interaction/video.mp4)
 
@@ -48,6 +48,6 @@ Frequently sampled colors across the clips include `#574F45` `#5A5548` `#807C63`
 
 ## All examples
 
-- [App Sites 007 · Stripe Press 3D Book Navigation Scale Interaction](../../appsites/007/DESIGN.md) · [Video](../../../library/by-app/Stripe%20Press/appsites/007-stripe-press-3d-book-navigation-scale-interaction/video.mp4)
-- [App Sites 006 · Stripe Press 3D Book Stack Morph Interaction](../../appsites/006/DESIGN.md) · [Video](../../../library/by-app/Stripe%20Press/appsites/006-stripe-press-3d-book-stack-morph-interaction/video.mp4)
-- [App Sites 005 · Stripe Press 3D Book Rotation Interaction](../../appsites/005/DESIGN.md) · [Video](../../../library/by-app/Stripe%20Press/appsites/005-stripe-press-3d-book-rotation-interaction/video.mp4)
+- [App Sites 3256296579 · Stripe Press 3D Book Navigation Scale Interaction](../../references/3256296579/DESIGN.md) · [Video](../../../library/by-app/Stripe%20Press/appsites/007-stripe-press-3d-book-navigation-scale-interaction/video.mp4)
+- [App Sites 3021288414 · Stripe Press 3D Book Stack Morph Interaction](../../references/3021288414/DESIGN.md) · [Video](../../../library/by-app/Stripe%20Press/appsites/006-stripe-press-3d-book-stack-morph-interaction/video.mp4)
+- [App Sites 3640305257 · Stripe Press 3D Book Rotation Interaction](../../references/3640305257/DESIGN.md) · [Video](../../../library/by-app/Stripe%20Press/appsites/005-stripe-press-3d-book-rotation-interaction/video.mp4)

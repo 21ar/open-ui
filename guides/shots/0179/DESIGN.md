@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zero](../../apps/zero-afc6c457/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0179)
+[Open UI](../../../README.md) · [Zero](../../apps/zero-afc6c457/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1620188987)
 
-# Shots 0179 · Zero Weight Slider
+# Shots 1620188987 · Zero Weight Slider
 
 [<img src="../../../library/by-app/Zero/shots/0179-zero-weight-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zero/shots/0179-zero-weight-slider/video.mp4)
 

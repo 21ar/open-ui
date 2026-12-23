@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Veda](../../apps/veda-06ba336b/DESIGN.md)
-- Supporting image · [Motion 031 · Veda by Holographik](../../motion/031/DESIGN.md)
+- Supporting image · [Motion 4205237371 · Veda by Holographik](../../references/4205237371/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0424)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1639356618)
 
-# Shots 0424 · Instagram Story Music Mode Shuffle
+# Shots 1639356618 · Instagram Story Music Mode Shuffle
 
 [<img src="../../../library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/video.mp4)
 

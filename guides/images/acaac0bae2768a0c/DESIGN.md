@@ -1,4 +1,4 @@
-# Shots 0713 · Apple Fitness Empty State Animation · Poster
+# Shots 1300061703 · Apple Fitness Empty State Animation · Poster
 
 <img src="../../../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0713 · Apple Fitness Empty State Animation](../../shots/0713/DESIGN.md)
+- Poster · [Shots 1300061703 · Apple Fitness Empty State Animation](../../references/1300061703/DESIGN.md)
 
 An empty state screen in the Apple Fitness app displays a personalized setup message. To indicate background loading, a bright green running icon continuously dashes across the screen from left to right. The icon itself features a frame-by-frame running sequence, and its horizontal movement across the viewport repeats seamlessly, turning a static loading state into a playful, active experience.
 

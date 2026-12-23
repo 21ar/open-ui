@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Eden](../../apps/eden-770cb7be/DESIGN.md) · [Prompt](../../../browse/motion-9.md#entry-101)
+[Open UI](../../../README.md) · [Eden](../../apps/eden-770cb7be/DESIGN.md) · [Prompt](../../../browse/motion-9.md#entry-4087423494)
 
-# Motion 101 · Eden by Clay
+# Motion 4087423494 · Eden by Clay
 
 [<img src="../../../library/by-app/Eden/motion/101-eden-by-clay/image-1.png" width="260" alt="Reference">](../../../library/by-app/Eden/motion/101-eden-by-clay/video.mp4)
 

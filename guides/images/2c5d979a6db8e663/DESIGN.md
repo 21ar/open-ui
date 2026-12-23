@@ -1,4 +1,4 @@
-# Shots 1476 · Google AI Mode Search Morph Interaction · Poster
+# Shots 1851038948 · Google AI Mode Search Morph Interaction · Poster
 
 <img src="../../../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1476 · Google AI Mode Search Morph Interaction](../../shots/1476/DESIGN.md)
+- Poster · [Shots 1851038948 · Google AI Mode Search Morph Interaction](../../references/1851038948/DESIGN.md)
 
 Tapping the AI search button on the home screen smoothly expands the search bar, morphing the layout into a full-screen conversational AI Mode. Background home elements fade out quickly as the prompt interface, sample action pills, and soft keyboard animate into place.
 

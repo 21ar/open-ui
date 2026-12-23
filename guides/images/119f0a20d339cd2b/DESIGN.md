@@ -1,4 +1,4 @@
-# Shots 1300 · Honk Delete Account Sheet Stack Interaction · Poster
+# Shots 1373947588 · Honk Delete Account Sheet Stack Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1300 · Honk Delete Account Sheet Stack Interaction](../../shots/1300/DESIGN.md)
+- Poster · [Shots 1373947588 · Honk Delete Account Sheet Stack Interaction](../../references/1373947588/DESIGN.md)
 
 When the user taps &#x27;Delete Account&#x27;, the active settings screen scales down, rounds its top corners, and recedes into the background to become a stacked card. Simultaneously, a modal sheet with a bold red header slides up from the bottom of the screen, immediately followed by the system keyboard. Dismissing the sheet reverses this animation smoothly, restoring the parent view to full screen with crisp spring physics.
 

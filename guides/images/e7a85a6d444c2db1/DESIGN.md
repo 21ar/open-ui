@@ -1,4 +1,4 @@
-# Shots 1866 · Spark Elements Shuffle Animation · Poster
+# Shots 1608218156 · Spark Elements Shuffle Animation · Poster
 
 <img src="../../../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1866 · Spark Elements Shuffle Animation](../../shots/1866/DESIGN.md)
+- Poster · [Shots 1608218156 · Spark Elements Shuffle Animation](../../references/1608218156/DESIGN.md)
 
 During an onboarding or intro sequence, the central illustration, consisting of a stacked deck of cards and floating circular icons, periodically transitions to showcase different themes. The transition begins with the active cards and icons shrinking and fading inward toward the center. Immediately after, a new set of themed cards and icons scales up and rotates outward with a lively spring bounce. The accompanying text below crossfades to update the title and author, creating a cohesive and playful storytelling experience.
 

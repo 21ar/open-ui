@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4"><img src="../library/by-app/Salesforce/motion/037-salesforce-by-athletics/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-salesforce-5f4b3e9b.md"><strong>Salesforce</strong></a><br><a href="../browse/motion-3.md#entry-037">Salesforce by Athletics</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4"><img src="../library/by-app/Salesforce/motion/037-salesforce-by-athletics/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-salesforce-5f4b3e9b.md"><strong>Salesforce</strong></a><br><a href="../browse/motion-3.md#entry-4629180048">Salesforce by Athletics</a></td></tr>
 </table>
 

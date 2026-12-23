@@ -14,23 +14,23 @@
 
 ## Input and response
 
-- [App Sites 028](../../appsites/028/DESIGN.md) · On Shopify&#x27;s Winter &#x27;26 Edition landing page, scrolling down drives a scroll-linked animation progression.
+- [App Sites 3222658872](../../references/3222658872/DESIGN.md) · On Shopify&#x27;s Winter &#x27;26 Edition landing page, scrolling down drives a scroll-linked animation progression.
 
 ## Patterns to study
 
-### [Shopify Winter 26 Scroll Sparkle Morph Interaction](../../appsites/028/DESIGN.md)
+### [Shopify Winter 26 Scroll Sparkle Morph Interaction](../../references/3222658872/DESIGN.md)
 
 [<img src="../../../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/video.mp4)
 
 On Shopify&#x27;s Winter &#x27;26 Edition landing page, scrolling down drives a scroll-linked animation progression. The hero section displaying a classic Renaissance-style oil painting glides upward, transitioning into an illuminated sparkle and particle outline effect. This glowing graphic morphs seamlessly into a stylized character portrait as the user arrives at the &#x27;Sidekick&#x27; feature section.
 
-### [Shopify Winter 26 Text Animation](../../appsites/041/DESIGN.md)
+### [Shopify Winter 26 Text Animation](../../references/3799672752/DESIGN.md)
 
 [<img src="../../../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/video.mp4)
 
 In this promotional hero screen for Shopify Editions Winter &#x27;26, the headline text dynamically expands from &#x27;The Edition&#x27; to &#x27;The Ren//ssance Edition&#x27;. As &#x27;Ren//ssance&#x27; pushes into place, a vertical list of sub-navigation items (Sideskick, Agentic, B2B, POS, Marketing, Checkout, Operations, Shop app) staggers into view below with fluid opacity and positioning transitions against a classical visual backdrop.
 
-### [Shopify Winter 26 3D Records Pop In Out Interaction](../../appsites/042/DESIGN.md)
+### [Shopify Winter 26 3D Records Pop In Out Interaction](../../references/3880990910/DESIGN.md)
 
 [<img src="../../../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/video.mp4)
 
@@ -46,6 +46,6 @@ Frequently sampled colors across the clips include `#BBBBBB` `#26241E` `#605C5A`
 
 ## All examples
 
-- [App Sites 042 · Shopify Winter 26 3D Records Pop In Out Interaction](../../appsites/042/DESIGN.md) · [Video](../../../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/video.mp4)
-- [App Sites 041 · Shopify Winter 26 Text Animation](../../appsites/041/DESIGN.md) · [Video](../../../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/video.mp4)
-- [App Sites 028 · Shopify Winter 26 Scroll Sparkle Morph Interaction](../../appsites/028/DESIGN.md) · [Video](../../../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/video.mp4)
+- [App Sites 3880990910 · Shopify Winter 26 3D Records Pop In Out Interaction](../../references/3880990910/DESIGN.md) · [Video](../../../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/video.mp4)
+- [App Sites 3799672752 · Shopify Winter 26 Text Animation](../../references/3799672752/DESIGN.md) · [Video](../../../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/video.mp4)
+- [App Sites 3222658872 · Shopify Winter 26 Scroll Sparkle Morph Interaction](../../references/3222658872/DESIGN.md) · [Video](../../../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/video.mp4)

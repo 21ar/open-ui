@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0990)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1633999048)
 
-# Shots 0990 · Brilliant Koji Review Animation
+# Shots 1633999048 · Brilliant Koji Review Animation
 
 [<img src="../../../library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/video.mp4)
 

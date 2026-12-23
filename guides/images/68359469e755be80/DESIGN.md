@@ -1,4 +1,4 @@
-# Shots 1878 · AgBr Film Emulation Slider Interaction · Poster
+# Shots 1850132901 · AgBr Film Emulation Slider Interaction · Poster
 
 <img src="../../../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1878 · AgBr Film Emulation Slider Interaction](../../shots/1878/DESIGN.md)
+- Poster · [Shots 1850132901 · AgBr Film Emulation Slider Interaction](../../references/1850132901/DESIGN.md)
 
 This interaction demonstrates a highly responsive film-preset selector in a black-and-white photography app. Dragging or scrubbing horizontally through the bottom carousel slides the preset cards. As a card becomes active, it scales up (grows) and reveals detailed metadata text below it, while the main photo preview instantly updates its film emulation filter. The video also showcases a bold red pricing paywall that slides up from the bottom as a bottom sheet and slides down to dismiss.
 

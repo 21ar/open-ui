@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0068)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1043914462)
 
-# Shots 0068 · Apple Watch Face Style Picker
+# Shots 1043914462 · Apple Watch Face Style Picker
 
 [<img src="../../../library/by-app/Apple/shots/0068-apple-watch-face-style-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0068-apple-watch-face-style-picker/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [World App](../../apps/world-app-3a922e48/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0720)
+[Open UI](../../../README.md) · [World App](../../apps/world-app-3a922e48/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1938802408)
 
-# Shots 0720 · World App Register Number Flip Animation
+# Shots 1938802408 · World App Register Number Flip Animation
 
 [<img src="../../../library/by-app/World%20App/shots/0720-world-app-register-number-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/World%20App/shots/0720-world-app-register-number-flip-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0697)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1624482375)
 
-# Shots 0697 · Instagram Browser Swipe Up Interaction
+# Shots 1624482375 · Instagram Browser Swipe Up Interaction
 
 [<img src="../../../library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/video.mp4)
 

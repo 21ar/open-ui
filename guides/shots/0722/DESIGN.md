@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [World App](../../apps/world-app-3a922e48/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0722)
+[Open UI](../../../README.md) · [World App](../../apps/world-app-3a922e48/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1365753146)
 
-# Shots 0722 · World App Orb Scan Onboarding
+# Shots 1365753146 · World App Orb Scan Onboarding
 
 [<img src="../../../library/by-app/World%20App/shots/0722-world-app-orb-scan-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/World%20App/shots/0722-world-app-orb-scan-onboarding/video.mp4)
 

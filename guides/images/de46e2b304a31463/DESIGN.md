@@ -1,4 +1,4 @@
-# Shots 1715 · Insight Timer Notification Permission Arrow Pulse Animation · Poster
+# Shots 1614613445 · Insight Timer Notification Permission Arrow Pulse Animation · Poster
 
 <img src="../../../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1715 · Insight Timer Notification Permission Arrow Pulse Animation](../../shots/1715/DESIGN.md)
+- Poster · [Shots 1614613445 · Insight Timer Notification Permission Arrow Pulse Animation](../../references/1614613445/DESIGN.md)
 
 On the notification permission onboarding step, a mock permission dialog is presented to prime the user. To guide their attention, a hand-drawn white arrow positioned beneath the &#x27;Allow&#x27; button continuously pulses, scaling up and down while subtly changing opacity. Once the user interacts by tapping the &#x27;Continue&#x27; button, the native iOS system permission dialog slides up smoothly from the bottom of the screen.
 

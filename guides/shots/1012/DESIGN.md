@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Habits](../../apps/not-boring-habits-e22db8d3/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1012)
+[Open UI](../../../README.md) · [Not Boring Habits](../../apps/not-boring-habits-e22db8d3/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1114170351)
 
-# Shots 1012 · Not Boring Habits Reward Unlock Animation
+# Shots 1114170351 · Not Boring Habits Reward Unlock Animation
 
 [<img src="../../../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/video.mp4)
 

@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-78.md#entry-1598">The Outsiders Readiness Bar Beam Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/video.mp4"><img src="../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-platen-2753abd2.md"><strong>Platen</strong></a><br><a href="../browse/shots-78.md#entry-2109">Platen Typewriter Intro How to Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/video.mp4"><img src="../library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-78.md#entry-2101">Apple Customize Control Center How to Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4"><img src="../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pico-cam-dfdc3016.md"><strong>Pico Cam</strong></a><br><a href="../browse/shots-78.md#entry-2010">Pico Cam Pull Down Notch Camera Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-78.md#entry-1909">Swiggy Instamart Curve Swipe Bottom Navigation Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/video.mp4"><img src="../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-detail-7c9a7c06.md"><strong>Detail</strong></a><br><a href="../browse/shots-78.md#entry-1703">Detail Tab Switch Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4"><img src="../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-78.md#entry-1700">Exoplan Rate Experience Gradient Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-78.md#entry-1606">Revolut Feature Intro Value Prop Swipe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/video.mp4"><img src="../library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-78.md#entry-1601">Dropset Subscription Tabs Switch Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4"><img src="../library/by-app/Measure/shots/0070-apple-measure-level-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-measure-d4fd0a23.md"><strong>Measure</strong></a><br><a href="../browse/shots-78.md#entry-0070">Apple Measure Level Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pi/shots/0039-pi-splash/video.mp4"><img src="../library/by-app/Pi/shots/0039-pi-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pi-a1343885.md"><strong>Pi</strong></a><br><a href="../browse/shots-78.md#entry-0039">Pi Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/video.mp4"><img src="../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-78.md#entry-2191">Shop 3D Snow Globe Spin Look Around Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/2174-arc-search-farewell-logo-animation/video.mp4"><img src="../library/by-app/Arc%20Search/shots/2174-arc-search-farewell-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-78.md#entry-2174">Arc Search Farewell Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/video.mp4"><img src="../library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-78.md#entry-2172">Bevel Intelligence Feature Cards Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/video.mp4"><img src="../library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-78.md#entry-2160">Opal Setup Complete Welcome Gem Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/video.mp4"><img src="../library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-78.md#entry-2153">Uber Year in Review 2026 Coin Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-78.md#entry-2119">Revolut Select Plan Tab Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/video.mp4"><img src="../library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-78.md#entry-2108">Uber Search Border Highlight Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/video.mp4"><img src="../library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-78.md#entry-2098">CRED Swipe to Pay Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-78.md#entry-2076">Airbnb Tactile Tab Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4"><img src="../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-78.md#entry-2067">Okuri Share Selection Swipe Run Dots Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/video.mp4"><img src="../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlys-d469310d.md"><strong>Atlys</strong></a><br><a href="../browse/shots-78.md#entry-2065">Atlys AI Feature Intro Animation Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/video.mp4"><img src="../library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-granola-a1e51dc8.md"><strong>Granola</strong></a><br><a href="../browse/shots-78.md#entry-2063">Granola Intro Value Prop Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/video.mp4"><img src="../library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-78.md#entry-2061">Wabi New Button Glass Gradient 3D Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-78.md#entry-1732997221">The Outsiders Readiness Bar Beam Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/video.mp4"><img src="../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-platen-2753abd2.md"><strong>Platen</strong></a><br><a href="../browse/shots-78.md#entry-1576477528">Platen Typewriter Intro How to Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/video.mp4"><img src="../library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-78.md#entry-1883073791">Apple Customize Control Center How to Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4"><img src="../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pico-cam-dfdc3016.md"><strong>Pico Cam</strong></a><br><a href="../browse/shots-78.md#entry-1356910711">Pico Cam Pull Down Notch Camera Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-78.md#entry-1406216614">Swiggy Instamart Curve Swipe Bottom Navigation Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/video.mp4"><img src="../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-detail-7c9a7c06.md"><strong>Detail</strong></a><br><a href="../browse/shots-78.md#entry-1471171147">Detail Tab Switch Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4"><img src="../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-78.md#entry-1978419650">Exoplan Rate Experience Gradient Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-78.md#entry-1902845993">Revolut Feature Intro Value Prop Swipe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/video.mp4"><img src="../library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-78.md#entry-1912069618">Dropset Subscription Tabs Switch Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4"><img src="../library/by-app/Measure/shots/0070-apple-measure-level-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-measure-d4fd0a23.md"><strong>Measure</strong></a><br><a href="../browse/shots-78.md#entry-1412845561">Apple Measure Level Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pi/shots/0039-pi-splash/video.mp4"><img src="../library/by-app/Pi/shots/0039-pi-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pi-a1343885.md"><strong>Pi</strong></a><br><a href="../browse/shots-78.md#entry-1130035496">Pi Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/video.mp4"><img src="../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-78.md#entry-1118758036">Shop 3D Snow Globe Spin Look Around Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/2174-arc-search-farewell-logo-animation/video.mp4"><img src="../library/by-app/Arc%20Search/shots/2174-arc-search-farewell-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-78.md#entry-1628808463">Arc Search Farewell Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/video.mp4"><img src="../library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-78.md#entry-1207759160">Bevel Intelligence Feature Cards Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/video.mp4"><img src="../library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-78.md#entry-1174798272">Opal Setup Complete Welcome Gem Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/video.mp4"><img src="../library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-78.md#entry-1168754672">Uber Year in Review 2026 Coin Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-78.md#entry-1365871322">Revolut Select Plan Tab Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/video.mp4"><img src="../library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-78.md#entry-1920758992">Uber Search Border Highlight Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/video.mp4"><img src="../library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-78.md#entry-1955483596">CRED Swipe to Pay Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-78.md#entry-1382587954">Airbnb Tactile Tab Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4"><img src="../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-78.md#entry-1130605887">Okuri Share Selection Swipe Run Dots Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/video.mp4"><img src="../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlys-d469310d.md"><strong>Atlys</strong></a><br><a href="../browse/shots-78.md#entry-1099046042">Atlys AI Feature Intro Animation Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/video.mp4"><img src="../library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-granola-a1e51dc8.md"><strong>Granola</strong></a><br><a href="../browse/shots-78.md#entry-1414948642">Granola Intro Value Prop Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/video.mp4"><img src="../library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-78.md#entry-1883681828">Wabi New Button Glass Gradient 3D Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [75](shots-75.md)　 [76](shots-76.md)　 [77](shots-77.md)　 **78**　 [79](shots-79.md)　 [80](shots-80.md)　 [81](shots-81.md)　 [91](shots-91.md)
 
-## Entry 1598
+<a id="entry-1598"></a>
+## Entry 1732997221
 
 **The Outsiders Readiness Bar Beam Pulse Animation**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.9 s
 
-[Design guide](../guides/shots/1598/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1732997221/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Readiness Bar Beam Pulse Animation” for my current project. Read Shots ID 1598 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/video.mp4. Review guides/shots/1598/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Readiness Bar Beam Pulse Animation” for my current project. Look up OpenUI reference 1732997221 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/video.mp4. Review guides/references/1732997221/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon loading, the readiness progress bar animates from a dark, warm orange glow 
 
 </details>
 
-## Entry 2109
+<a id="entry-2109"></a>
+## Entry 1576477528
 
 **Platen Typewriter Intro How to Interaction**　 ·　 [Play video](../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.3 s
 
-[Design guide](../guides/shots/2109/DESIGN.md) · [App design](../guides/apps/platen-2753abd2/DESIGN.md)
+[Design guide](../guides/references/1576477528/DESIGN.md) · [App design](../guides/apps/platen-2753abd2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Platen Typewriter Intro How to Interaction” for my current project. Read Shots ID 2109 in library/index/shots.json and inspect library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/video.mp4. Review guides/shots/2109/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Platen Typewriter Intro How to Interaction” for my current project. Look up OpenUI reference 1576477528 in library/index/shots.json and inspect library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/video.mp4. Review guides/references/1576477528/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ An onboarding setup screen featuring a skeuomorphic typewriter platen bar contro
 
 </details>
 
-## Entry 2101
+<a id="entry-2101"></a>
+## Entry 1883073791
 
 **Apple Customize Control Center How to Animation**　 ·　 [Play video](../library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.0 s
 
-[Design guide](../guides/shots/2101/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1883073791/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Customize Control Center How to Animation” for my current project. Read Shots ID 2101 in library/index/shots.json and inspect library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/video.mp4. Review guides/shots/2101/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Customize Control Center How to Animation” for my current project. Look up OpenUI reference 1883073791 in library/index/shots.json and inspect library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/video.mp4. Review guides/references/1883073791/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Within the iOS Settings screen for Control Center, a preview graphic continuousl
 
 </details>
 
-## Entry 2010
+<a id="entry-2010"></a>
+## Entry 1356910711
 
 **Pico Cam Pull Down Notch Camera Interaction**　 ·　 [Play video](../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/2010/DESIGN.md) · [App design](../guides/apps/pico-cam-dfdc3016/DESIGN.md)
+[Design guide](../guides/references/1356910711/DESIGN.md) · [App design](../guides/apps/pico-cam-dfdc3016/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pico Cam Pull Down Notch Camera Interaction” for my current project. Read Shots ID 2010 in library/index/shots.json and inspect library/by-app/Pico Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4. Review guides/shots/2010/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pico Cam Pull Down Notch Camera Interaction” for my current project. Look up OpenUI reference 1356910711 in library/index/shots.json and inspect library/by-app/Pico Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4. Review guides/references/1356910711/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ Attention, Memorable
 
 </details>
 
-## Entry 1909
+<a id="entry-1909"></a>
+## Entry 1406216614
 
 **Swiggy Instamart Curve Swipe Bottom Navigation Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.6 s
 
-[Design guide](../guides/shots/1909/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1406216614/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Instamart Curve Swipe Bottom Navigation Interaction” for my current project. Read Shots ID 1909 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/video.mp4. Review guides/shots/1909/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Instamart Curve Swipe Bottom Navigation Interaction” for my current project. Look up OpenUI reference 1406216614 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1909-swiggy-instamart-curve-swipe-bottom-navigation-interaction/video.mp4. Review guides/references/1406216614/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ This interaction features a unique curved bottom navigation bar displaying produ
 
 </details>
 
-## Entry 1703
+<a id="entry-1703"></a>
+## Entry 1471171147
 
 **Detail Tab Switch Morph Interaction**　 ·　 [Play video](../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.0 s
 
-[Design guide](../guides/shots/1703/DESIGN.md) · [App design](../guides/apps/detail-7c9a7c06/DESIGN.md)
+[Design guide](../guides/references/1471171147/DESIGN.md) · [App design](../guides/apps/detail-7c9a7c06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Detail Tab Switch Morph Interaction” for my current project. Read Shots ID 1703 in library/index/shots.json and inspect library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/video.mp4. Review guides/shots/1703/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Detail Tab Switch Morph Interaction” for my current project. Look up OpenUI reference 1471171147 in library/index/shots.json and inspect library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/video.mp4. Review guides/references/1471171147/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ When switching between &#x27;Talking Head&#x27; and &#x27;Podcast&#x27; tabs, th
 
 </details>
 
-## Entry 1700
+<a id="entry-1700"></a>
+## Entry 1978419650
 
 **Exoplan Rate Experience Gradient Slider Interaction**　 ·　 [Play video](../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.3 s
 
-[Design guide](../guides/shots/1700/DESIGN.md) · [App design](../guides/apps/exoplan-2c466e3c/DESIGN.md)
+[Design guide](../guides/references/1978419650/DESIGN.md) · [App design](../guides/apps/exoplan-2c466e3c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Exoplan Rate Experience Gradient Slider Interaction” for my current project. Read Shots ID 1700 in library/index/shots.json and inspect library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4. Review guides/shots/1700/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Exoplan Rate Experience Gradient Slider Interaction” for my current project. Look up OpenUI reference 1978419650 in library/index/shots.json and inspect library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4. Review guides/references/1978419650/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ This interaction showcases a delightful rating experience. Tapping or scrubbing 
 
 </details>
 
-## Entry 1606
+<a id="entry-1606"></a>
+## Entry 1902845993
 
 **Revolut Feature Intro Value Prop Swipe Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/video.mp4)　 ·　 2000 × 2000　 ·　 14.0 s
 
-[Design guide](../guides/shots/1606/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1902845993/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Feature Intro Value Prop Swipe Animation” for my current project. Read Shots ID 1606 in library/index/shots.json and inspect library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/video.mp4. Review guides/shots/1606/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Feature Intro Value Prop Swipe Animation” for my current project. Look up OpenUI reference 1902845993 in library/index/shots.json and inspect library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/video.mp4. Review guides/references/1902845993/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ This onboarding flow introduces the app&#x27;s investing features using a horizo
 
 </details>
 
-## Entry 1601
+<a id="entry-1601"></a>
+## Entry 1912069618
 
 **Dropset Subscription Tabs Switch Interaction**　 ·　 [Play video](../library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.7 s
 
-[Design guide](../guides/shots/1601/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
+[Design guide](../guides/references/1912069618/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Subscription Tabs Switch Interaction” for my current project. Read Shots ID 1601 in library/index/shots.json and inspect library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/video.mp4. Review guides/shots/1601/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Subscription Tabs Switch Interaction” for my current project. Look up OpenUI reference 1912069618 in library/index/shots.json and inspect library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/video.mp4. Review guides/references/1912069618/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ On the subscription screen of the Dropset app, tapping different billing cycles 
 
 </details>
 
-## Entry 0070
+<a id="entry-0070"></a>
+## Entry 1412845561
 
 **Apple Measure Level Interaction**　 ·　 [Play video](../library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0070/DESIGN.md) · [App design](../guides/apps/measure-d4fd0a23/DESIGN.md)
+[Design guide](../guides/references/1412845561/DESIGN.md) · [App design](../guides/apps/measure-d4fd0a23/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Measure Level Interaction” for my current project. Read Shots ID 0070 in library/index/shots.json and inspect library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4. Review guides/shots/0070/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Measure Level Interaction” for my current project. Look up OpenUI reference 1412845561 in library/index/shots.json and inspect library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4. Review guides/references/1412845561/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ This interaction showcases the iOS Measure app&#x27;s level tool. As the user ti
 
 </details>
 
-## Entry 0039
+<a id="entry-0039"></a>
+## Entry 1130035496
 
 **Pi Splash**　 ·　 [Play video](../library/by-app/Pi/shots/0039-pi-splash/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0039/DESIGN.md) · [App design](../guides/apps/pi-a1343885/DESIGN.md)
+[Design guide](../guides/references/1130035496/DESIGN.md) · [App design](../guides/apps/pi-a1343885/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pi Splash” for my current project. Read Shots ID 0039 in library/index/shots.json and inspect library/by-app/Pi/shots/0039-pi-splash/video.mp4. Review guides/shots/0039/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pi Splash” for my current project. Look up OpenUI reference 1130035496 in library/index/shots.json and inspect library/by-app/Pi/shots/0039-pi-splash/video.mp4. Review guides/references/1130035496/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ The onboarding flow begins with a clean splash screen that transitions into the 
 
 </details>
 
-## Entry 2191
+<a id="entry-2191"></a>
+## Entry 1118758036
 
 **Shop 3D Snow Globe Spin Look Around Animation**　 ·　 [Play video](../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/2191/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/references/1118758036/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop 3D Snow Globe Spin Look Around Animation” for my current project. Read Shots ID 2191 in library/index/shots.json and inspect library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/video.mp4. Review guides/shots/2191/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop 3D Snow Globe Spin Look Around Animation” for my current project. Look up OpenUI reference 1118758036 in library/index/shots.json and inspect library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/video.mp4. Review guides/references/1118758036/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ A 3D glass snow globe endlessly rotates on a illuminated metallic pedestal, disp
 
 </details>
 
-## Entry 2174
+<a id="entry-2174"></a>
+## Entry 1628808463
 
 **Arc Search Farewell Logo Animation**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/2174-arc-search-farewell-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/2174/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1628808463/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Farewell Logo Animation” for my current project. Read Shots ID 2174 in library/index/shots.json and inspect library/by-app/Arc Search/shots/2174-arc-search-farewell-logo-animation/video.mp4. Review guides/shots/2174/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Farewell Logo Animation” for my current project. Look up OpenUI reference 1628808463 in library/index/shots.json and inspect library/by-app/Arc Search/shots/2174-arc-search-farewell-logo-animation/video.mp4. Review guides/references/1628808463/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ On the Arc Search farewell announcement screen, the vibrant brand logo continuou
 
 </details>
 
-## Entry 2172
+<a id="entry-2172"></a>
+## Entry 1207759160
 
 **Bevel Intelligence Feature Cards Pop Animation**　 ·　 [Play video](../library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/2172/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/references/1207759160/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Intelligence Feature Cards Pop Animation” for my current project. Read Shots ID 2172 in library/index/shots.json and inspect library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/video.mp4. Review guides/shots/2172/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Intelligence Feature Cards Pop Animation” for my current project. Look up OpenUI reference 1207759160 in library/index/shots.json and inspect library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/video.mp4. Review guides/references/1207759160/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ In this onboarding feature showcase, dark floating feature chips and pill cards 
 
 </details>
 
-## Entry 2160
+<a id="entry-2160"></a>
+## Entry 1174798272
 
 **Opal Setup Complete Welcome Gem Animation**　 ·　 [Play video](../library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/2160/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1174798272/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Setup Complete Welcome Gem Animation” for my current project. Read Shots ID 2160 in library/index/shots.json and inspect library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/video.mp4. Review guides/shots/2160/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Setup Complete Welcome Gem Animation” for my current project. Look up OpenUI reference 1174798272 in library/index/shots.json and inspect library/by-app/Opal/shots/2160-opal-setup-complete-welcome-gem-animation/video.mp4. Review guides/references/1174798272/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The flow opens with a monochrome seal spinning and pulsing on a black screen bef
 
 </details>
 
-## Entry 2153
+<a id="entry-2153"></a>
+## Entry 1168754672
 
 **Uber Year in Review 2026 Coin Reveal Animation**　 ·　 [Play video](../library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/video.mp4)　 ·　 720 × 720　 ·　 8.4 s
 
-[Design guide](../guides/shots/2153/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/references/1168754672/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Year in Review 2026 Coin Reveal Animation” for my current project. Read Shots ID 2153 in library/index/shots.json and inspect library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/video.mp4. Review guides/shots/2153/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Year in Review 2026 Coin Reveal Animation” for my current project. Look up OpenUI reference 1168754672 in library/index/shots.json and inspect library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/video.mp4. Review guides/references/1168754672/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ A year-in-review story card flips into focus before revealing a floating 3D meta
 
 </details>
 
-## Entry 2119
+<a id="entry-2119"></a>
+## Entry 1365871322
 
 **Revolut Select Plan Tab Scroll Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 18.7 s
 
-[Design guide](../guides/shots/2119/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1365871322/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Select Plan Tab Scroll Interaction” for my current project. Read Shots ID 2119 in library/index/shots.json and inspect library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/video.mp4. Review guides/shots/2119/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Select Plan Tab Scroll Interaction” for my current project. Look up OpenUI reference 1365871322 in library/index/shots.json and inspect library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/video.mp4. Review guides/references/1365871322/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Users navigate between subscription tiers (Plus, Premium, Metal) via top tab tap
 
 </details>
 
-## Entry 2108
+<a id="entry-2108"></a>
+## Entry 1920758992
 
 **Uber Search Border Highlight Animation**　 ·　 [Play video](../library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.5 s
 
-[Design guide](../guides/shots/2108/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/references/1920758992/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Search Border Highlight Animation” for my current project. Read Shots ID 2108 in library/index/shots.json and inspect library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/video.mp4. Review guides/shots/2108/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Search Border Highlight Animation” for my current project. Look up OpenUI reference 1920758992 in library/index/shots.json and inspect library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/video.mp4. Review guides/references/1920758992/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ On the Uber home screen in dark mode, an ambient luminous border trace animates 
 
 </details>
 
-## Entry 2098
+<a id="entry-2098"></a>
+## Entry 1955483596
 
 **CRED Swipe to Pay Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.6 s
 
-[Design guide](../guides/shots/2098/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1955483596/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Swipe to Pay Interaction” for my current project. Read Shots ID 2098 in library/index/shots.json and inspect library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/video.mp4. Review guides/shots/2098/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Swipe to Pay Interaction” for my current project. Look up OpenUI reference 1955483596 in library/index/shots.json and inspect library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/video.mp4. Review guides/references/1955483596/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ On the payment screen, the user completes checkout by dragging a horizontal slid
 
 </details>
 
-## Entry 2076
+<a id="entry-2076"></a>
+## Entry 1382587954
 
 **Airbnb Tactile Tab Button Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/2076/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1382587954/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Tactile Tab Button Interaction” for my current project. Read Shots ID 2076 in library/index/shots.json and inspect library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/video.mp4. Review guides/shots/2076/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Tactile Tab Button Interaction” for my current project. Look up OpenUI reference 1382587954 in library/index/shots.json and inspect library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/video.mp4. Review guides/references/1382587954/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This interaction demonstrates a responsive tab switching mechanism. Upon tapping
 
 </details>
 
-## Entry 2067
+<a id="entry-2067"></a>
+## Entry 1130605887
 
 **Okuri Share Selection Swipe Run Dots Animation**　 ·　 [Play video](../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.7 s
 
-[Design guide](../guides/shots/2067/DESIGN.md) · [App design](../guides/apps/okuri-a7441cb2/DESIGN.md)
+[Design guide](../guides/references/1130605887/DESIGN.md) · [App design](../guides/apps/okuri-a7441cb2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Okuri Share Selection Swipe Run Dots Animation” for my current project. Read Shots ID 2067 in library/index/shots.json and inspect library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4. Review guides/shots/2067/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Okuri Share Selection Swipe Run Dots Animation” for my current project. Look up OpenUI reference 1130605887 in library/index/shots.json and inspect library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4. Review guides/references/1130605887/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ Tapping the share button triggers a full-screen modal transition accompanied by 
 
 </details>
 
-## Entry 2065
+<a id="entry-2065"></a>
+## Entry 1099046042
 
 **Atlys AI Feature Intro Animation Sequence**　 ·　 [Play video](../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/video.mp4)　 ·　 2160 × 2160　 ·　 33.4 s
 
-[Design guide](../guides/shots/2065/DESIGN.md) · [App design](../guides/apps/atlys-d469310d/DESIGN.md)
+[Design guide](../guides/references/1099046042/DESIGN.md) · [App design](../guides/apps/atlys-d469310d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlys AI Feature Intro Animation Sequence” for my current project. Read Shots ID 2065 in library/index/shots.json and inspect library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/video.mp4. Review guides/shots/2065/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlys AI Feature Intro Animation Sequence” for my current project. Look up OpenUI reference 1099046042 in library/index/shots.json and inspect library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/video.mp4. Review guides/references/1099046042/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ An introductory onboarding sequence presents the app&#x27;s expanded AI travel a
 
 </details>
 
-## Entry 2063
+<a id="entry-2063"></a>
+## Entry 1414948642
 
 **Granola Intro Value Prop Slide Interaction**　 ·　 [Play video](../library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.6 s
 
-[Design guide](../guides/shots/2063/DESIGN.md) · [App design](../guides/apps/granola-a1e51dc8/DESIGN.md)
+[Design guide](../guides/references/1414948642/DESIGN.md) · [App design](../guides/apps/granola-a1e51dc8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Granola Intro Value Prop Slide Interaction” for my current project. Read Shots ID 2063 in library/index/shots.json and inspect library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/video.mp4. Review guides/shots/2063/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Granola Intro Value Prop Slide Interaction” for my current project. Look up OpenUI reference 1414948642 in library/index/shots.json and inspect library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/video.mp4. Review guides/references/1414948642/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ The Granola intro screen uses an auto-advancing carousel to present its core val
 
 </details>
 
-## Entry 2061
+<a id="entry-2061"></a>
+## Entry 1883681828
 
 **Wabi New Button Glass Gradient 3D Animation**　 ·　 [Play video](../library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/video.mp4)　 ·　 2160 × 2160　 ·　 27.1 s
 
-[Design guide](../guides/shots/2061/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/references/1883681828/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi New Button Glass Gradient 3D Animation” for my current project. Read Shots ID 2061 in library/index/shots.json and inspect library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/video.mp4. Review guides/shots/2061/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi New Button Glass Gradient 3D Animation” for my current project. Look up OpenUI reference 1883681828 in library/index/shots.json and inspect library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/video.mp4. Review guides/references/1883681828/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

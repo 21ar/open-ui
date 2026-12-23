@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Inkwell](../../apps/inkwell-4cb86936/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-012)
+[Open UI](../../../README.md) · [Inkwell](../../apps/inkwell-4cb86936/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3116337264)
 
-# App Sites 012 · Inkwell Spiral Split Animation
+# App Sites 3116337264 · Inkwell Spiral Split Animation
 
 [<img src="../../../library/by-app/Inkwell/appsites/012-inkwell-spiral-split-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Inkwell/appsites/012-inkwell-spiral-split-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0097 · Nike Run Club Countdown · Poster
+# Shots 1667296184 · Nike Run Club Countdown · Poster
 
 <img src="../../../library/by-app/Nike%20Run%20Club/shots/0097-nike-run-club-countdown/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0097 · Nike Run Club Countdown](../../shots/0097/DESIGN.md)
+- Poster · [Shots 1667296184 · Nike Run Club Countdown](../../references/1667296184/DESIGN.md)
 
 Tapping the yellow &#x27;START&#x27; button triggers a full-screen black takeover. Large yellow numbers count down from 3 to 1, scaling up and fading out sequentially before revealing the vibrant yellow workout dashboard.
 

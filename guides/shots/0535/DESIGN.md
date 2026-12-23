@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0535)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1731981197)
 
-# Shots 0535 · Telegram Folders Animation
+# Shots 1731981197 · Telegram Folders Animation
 
 [<img src="../../../library/by-app/Telegram/shots/0535-telegram-folders-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0535-telegram-folders-animation/video.mp4)
 

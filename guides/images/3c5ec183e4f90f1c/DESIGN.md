@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Ribbit](../../apps/ribbit-935d8aed/DESIGN.md)
-- Supporting image · [App Sites 003 · Ribbit Book Flip on Swipe Down Interaction](../../appsites/003/DESIGN.md)
+- Supporting image · [App Sites 3810510405 · Ribbit Book Flip on Swipe Down Interaction](../../references/3810510405/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

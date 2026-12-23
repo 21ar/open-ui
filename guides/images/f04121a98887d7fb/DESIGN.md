@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Jace](../../apps/jace-34ae6629/DESIGN.md)
-- Supporting image · [App Sites 070 · Jace Thumbnail Hero Transition](../../appsites/070/DESIGN.md)
+- Supporting image · [App Sites 3404295549 · Jace Thumbnail Hero Transition](../../references/3404295549/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

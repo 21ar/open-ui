@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentle](../../apps/gentle-2700cc15/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2092)
+[Open UI](../../../README.md) · [Gentle](../../apps/gentle-2700cc15/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1234364481)
 
-# Shots 2092 · Gentle Breathwork Selection Illustration Animation
+# Shots 1234364481 · Gentle Breathwork Selection Illustration Animation
 
 [<img src="../../../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/video.mp4)
 

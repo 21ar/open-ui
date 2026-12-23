@@ -1,4 +1,4 @@
-# Shots 1090 · Ultrahuman Sleep Analysis Pulse Animation · Poster
+# Shots 1204600447 · Ultrahuman Sleep Analysis Pulse Animation · Poster
 
 <img src="../../../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1090 · Ultrahuman Sleep Analysis Pulse Animation](../../shots/1090/DESIGN.md)
+- Poster · [Shots 1204600447 · Ultrahuman Sleep Analysis Pulse Animation](../../references/1204600447/DESIGN.md)
 
 The loading state features a circular outline that pulses and morphs into a solid glowing orb. This orb expands outward with a heavy blur, acting as a transition mask that fades to reveal the dashboard settling into view.
 

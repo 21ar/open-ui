@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ubisoft Anno](../../apps/ubisoft-anno-8af3b611/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-185)
+[Open UI](../../../README.md) · [Ubisoft Anno](../../apps/ubisoft-anno-8af3b611/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-4002422875)
 
-# Motion 185 · Ubisoft Anno by Wolff Olins
+# Motion 4002422875 · Ubisoft Anno by Wolff Olins
 
 [<img src="../../../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/image-2.png" width="260" alt="Reference">](../../../library/by-app/Ubisoft%20Anno/motion/185-ubisoft-anno-by-visual-identity-and-more/video.mp4)
 

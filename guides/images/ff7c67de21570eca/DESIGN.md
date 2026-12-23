@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Enroute](../../apps/enroute-825715d2/DESIGN.md)
-- Supporting image · [Motion 149 · Enroute by Tinloof](../../motion/149/DESIGN.md)
+- Supporting image · [Motion 4285956144 · Enroute by Tinloof](../../references/4285956144/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

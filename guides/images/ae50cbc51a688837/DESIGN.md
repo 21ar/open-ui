@@ -1,4 +1,4 @@
-# Shots 1069 · Revolut Card Reader Hero Animation · Poster
+# Shots 1657702599 · Revolut Card Reader Hero Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1069 · Revolut Card Reader Hero Animation](../../shots/1069/DESIGN.md)
+- Poster · [Shots 1657702599 · Revolut Card Reader Hero Animation](../../references/1657702599/DESIGN.md)
 
 A looping 3D hero animation showing a card tapping a reader to trigger a green &#x27;Approved&#x27; success screen, demonstrating the device&#x27;s function.
 

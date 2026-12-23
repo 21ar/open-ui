@@ -1,4 +1,4 @@
-# Motion 147 · Zellerfeld by Studio Dumbar · Poster
+# Motion 4694507714 · Zellerfeld by Studio Dumbar · Poster
 
 <img src="../../../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 147 · Zellerfeld by Studio Dumbar](../../motion/147/DESIGN.md)
+- Poster · [Motion 4694507714 · Zellerfeld by Studio Dumbar](../../references/4694507714/DESIGN.md)
 
 The motion system centers on a bold red monogram that pulses and morphs, paired with high-contrast typography and technical wireframe renders of shoes. The reel showcases the identity through rapid cuts between macro 3D textures, lifestyle footage, and a staggered grid reveal of various shoe models that emphasizes the brand&#x27;s custom-printed nature.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lovable](../../apps/lovable-8e519ea9/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-049)
+[Open UI](../../../README.md) · [Lovable](../../apps/lovable-8e519ea9/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4522886356)
 
-# Motion 049 · Lovable by Primary
+# Motion 4522886356 · Lovable by Primary
 
 [<img src="../../../library/by-app/Lovable/motion/049-lovable-by-primary/image-2.png" width="260" alt="Reference">](../../../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4)
 

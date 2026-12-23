@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ryuki Place](../../apps/ryuki-place-20dfd5ea/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-068)
+[Open UI](../../../README.md) · [Ryuki Place](../../apps/ryuki-place-20dfd5ea/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3054029935)
 
-# App Sites 068 · Ryuki Place Cassette Play Tracks Interaction
+# App Sites 3054029935 · Ryuki Place Cassette Play Tracks Interaction
 
 [<img src="../../../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/video.mp4)
 

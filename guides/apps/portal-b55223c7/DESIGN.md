@@ -8,6 +8,8 @@
 
 Portal is a wellness app that brings natural sounds and ambient visuals to help users focus, relax, or sleep. The interface uses horizontal swipe gestures with springy physics to switch between ambient scenes and video backgrounds with fading text.
 
+**OpenUI reference:** 2660695275
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.03 s
@@ -16,17 +18,17 @@ Fade (2) · Slide (2) · Text (2) · Video (2) · Button (1) · Carousel (1) · 
 
 ## Input and response
 
-- [Shots 0973](../../shots/0973/DESIGN.md) · Users swipe horizontally to cycle through ambient soundscapes.
+- [Shots 1163484050](../../references/1163484050/DESIGN.md) · Users swipe horizontally to cycle through ambient soundscapes.
 
 ## Patterns to study
 
-### [Portal White Noise Swipe Interaction](../../shots/0973/DESIGN.md)
+### [Portal White Noise Swipe Interaction](../../references/1163484050/DESIGN.md)
 
 [<img src="../../../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/video.mp4)
 
 Users swipe horizontally to cycle through ambient soundscapes. The active portal, framed in a glowing circle, slides off-screen while the next slides in with subtle spring physics. Accompanying text labels fade out and in, while the bottom controls and earth background remain anchored, creating a deep, layered sense of space.
 
-### [Portal Splash](../../shots/0972/DESIGN.md)
+### [Portal Splash](../../references/1976965183/DESIGN.md)
 
 [<img src="../../../library/by-app/Portal/shots/0972-portal-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Portal/shots/0972-portal-splash/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#010002` `#0E1012` `#0C0C10`
 
 ## All examples
 
-- [Shots 0973 · Portal White Noise Swipe Interaction](../../shots/0973/DESIGN.md) · [Video](../../../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/video.mp4)
-- [Shots 0972 · Portal Splash](../../shots/0972/DESIGN.md) · [Video](../../../library/by-app/Portal/shots/0972-portal-splash/video.mp4)
+- [Shots 1163484050 · Portal White Noise Swipe Interaction](../../references/1163484050/DESIGN.md) · [Video](../../../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/video.mp4)
+- [Shots 1976965183 · Portal Splash](../../references/1976965183/DESIGN.md) · [Video](../../../library/by-app/Portal/shots/0972-portal-splash/video.mp4)

@@ -14,18 +14,18 @@
 
 ## Input and response
 
-- [Motion 034](../../motion/034/DESIGN.md) · Kimera&#x27;s identity system for Cursor centers on a geometric isometric cube embedding an arrow cursor, executed in a strict monochrome palette with sharp international orange accents.
-- [App Sites 035](../../appsites/035/DESIGN.md) · Cursor&#x27;s Year in Review web experience guides users through personalized coding metrics using a sleek, dark-mode aesthetic.
+- [Motion 4359499513](../../references/4359499513/DESIGN.md) · Kimera&#x27;s identity system for Cursor centers on a geometric isometric cube embedding an arrow cursor, executed in a strict monochrome palette with sharp international orange accents.
+- [App Sites 3487210426](../../references/3487210426/DESIGN.md) · Cursor&#x27;s Year in Review web experience guides users through personalized coding metrics using a sleek, dark-mode aesthetic.
 
 ## Patterns to study
 
-### [Cursor by Kimera](../../motion/034/DESIGN.md)
+### [Cursor by Kimera](../../references/4359499513/DESIGN.md)
 
 [<img src="../../../library/by-app/Cursor/motion/034-kimera/image-2.png" width="184" alt="Reference">](../../../library/by-app/Cursor/motion/034-kimera/video.mp4)
 
 Kimera&#x27;s identity system for Cursor centers on a geometric isometric cube embedding an arrow cursor, executed in a strict monochrome palette with sharp international orange accents. Motion demonstrates the mathematical construction of the mark via expanding wireframes, 3D rotations, and dock-like interactive icon spring physics alongside developer UI mockups.
 
-### [Cursor Year in Review Timeline Animations](../../appsites/035/DESIGN.md)
+### [Cursor Year in Review Timeline Animations](../../references/3487210426/DESIGN.md)
 
 [<img src="../../../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/image-1.png" width="184" alt="Reference">](../../../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4)
 
@@ -41,5 +41,5 @@ Frequently sampled colors across the clips include `#13110D` `#161410` `#F5F5F3`
 
 ## All examples
 
-- [App Sites 035 · Cursor Year in Review Timeline Animations](../../appsites/035/DESIGN.md) · [Video](../../../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4)
-- [Motion 034 · Cursor by Kimera](../../motion/034/DESIGN.md) · [Video](../../../library/by-app/Cursor/motion/034-kimera/video.mp4)
+- [App Sites 3487210426 · Cursor Year in Review Timeline Animations](../../references/3487210426/DESIGN.md) · [Video](../../../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4)
+- [Motion 4359499513 · Cursor by Kimera](../../references/4359499513/DESIGN.md) · [Video](../../../library/by-app/Cursor/motion/034-kimera/video.mp4)

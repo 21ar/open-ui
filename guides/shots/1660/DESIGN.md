@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Vinyls](../../apps/vinyls-31e3863d/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1660)
+[Open UI](../../../README.md) · [Vinyls](../../apps/vinyls-31e3863d/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1193966913)
 
-# Shots 1660 · Vinyls Record Slide Out Interaction
+# Shots 1193966913 · Vinyls Record Slide Out Interaction
 
 [<img src="../../../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/video.mp4)
 

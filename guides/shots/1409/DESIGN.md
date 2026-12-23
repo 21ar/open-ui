@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1409)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1782137963)
 
-# Shots 1409 · Duolingo Chess Perfect Score Massive Thunder Animation
+# Shots 1782137963 · Duolingo Chess Perfect Score Massive Thunder Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1409-duolingo-chess-perfect-score-massive-thunder-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1409-duolingo-chess-perfect-score-massive-thunder-animation/video.mp4)
 

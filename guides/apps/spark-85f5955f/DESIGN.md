@@ -8,6 +8,8 @@
 
 Spark is an education app with puzzle games for learning about history, geography, and culture. The app uses bouncing success badges, particle effects, and horizontal card slides between quiz rounds.
 
+**OpenUI reference:** 2999563429
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 4.34 s
@@ -16,24 +18,24 @@ Spring Physics (4) · Bounce (3) · Button (3) · Gamification (3) · Illustrati
 
 ## Input and response
 
-- [Shots 1997](../../shots/1997/DESIGN.md) · Upon tapping the Next Round button, the quiz screen smoothly transitions to the next round.
-- [Shots 1998](../../shots/1998/DESIGN.md) · Upon tapping &#x27;See results&#x27;, the view transitions to a recap screen where a illustrated silver medal badge drops and bounces into position with elastic spring physics.
+- [Shots 1343942209](../../references/1343942209/DESIGN.md) · Upon tapping the Next Round button, the quiz screen smoothly transitions to the next round.
+- [Shots 1933873502](../../references/1933873502/DESIGN.md) · Upon tapping &#x27;See results&#x27;, the view transitions to a recap screen where a illustrated silver medal badge drops and bounces into position with elastic spring physics.
 
 ## Patterns to study
 
-### [Spark Elements Shuffle Animation](../../shots/1866/DESIGN.md)
+### [Spark Elements Shuffle Animation](../../references/1608218156/DESIGN.md)
 
 [<img src="../../../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/video.mp4)
 
 During an onboarding or intro sequence, the central illustration, consisting of a stacked deck of cards and floating circular icons, periodically transitions to showcase different themes. The transition begins with the active cards and icons shrinking and fading inward toward the center. Immediately after, a new set of themed cards and icons scales up and rotates outward with a lively spring bounce. The accompanying text below crossfades to update the title and author, creating a cohesive and playful storytelling experience.
 
-### [Spark Streak Flame Animation](../../shots/1996/DESIGN.md)
+### [Spark Streak Flame Animation](../../references/1461291792/DESIGN.md)
 
 [<img src="../../../library/by-app/Spark/shots/1996-spark-streak-flame-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Spark/shots/1996-spark-streak-flame-animation/video.mp4)
 
 Upon completing a activity or loading the modal, a monochrome placeholder transforms into a colorful flame graphic. The flame scales up quickly with a pronounced spring overshoot before settling. As the central graphic expands, the internal counter increments from 0 to 1, and the current day icon in the weekly tracker row fills with a highlighted flame state.
 
-### [Spark Correct Card Slide Animation](../../shots/1997/DESIGN.md)
+### [Spark Correct Card Slide Animation](../../references/1343942209/DESIGN.md)
 
 [<img src="../../../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/video.mp4)
 
@@ -51,7 +53,7 @@ Frequently sampled colors across the clips include `#F0EDE6` `#F0EDE4` `#94948D`
 
 ## All examples
 
-- [Shots 1998 · Spark Silver Medal Animation](../../shots/1998/DESIGN.md) · [Video](../../../library/by-app/Spark/shots/1998-spark-silver-medal-animation/video.mp4)
-- [Shots 1997 · Spark Correct Card Slide Animation](../../shots/1997/DESIGN.md) · [Video](../../../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/video.mp4)
-- [Shots 1996 · Spark Streak Flame Animation](../../shots/1996/DESIGN.md) · [Video](../../../library/by-app/Spark/shots/1996-spark-streak-flame-animation/video.mp4)
-- [Shots 1866 · Spark Elements Shuffle Animation](../../shots/1866/DESIGN.md) · [Video](../../../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/video.mp4)
+- [Shots 1933873502 · Spark Silver Medal Animation](../../references/1933873502/DESIGN.md) · [Video](../../../library/by-app/Spark/shots/1998-spark-silver-medal-animation/video.mp4)
+- [Shots 1343942209 · Spark Correct Card Slide Animation](../../references/1343942209/DESIGN.md) · [Video](../../../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/video.mp4)
+- [Shots 1461291792 · Spark Streak Flame Animation](../../references/1461291792/DESIGN.md) · [Video](../../../library/by-app/Spark/shots/1996-spark-streak-flame-animation/video.mp4)
+- [Shots 1608218156 · Spark Elements Shuffle Animation](../../references/1608218156/DESIGN.md) · [Video](../../../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/video.mp4)

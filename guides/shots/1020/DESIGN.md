@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1020)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1037112203)
 
-# Shots 1020 · Swiggy 2025 Countdown Pizza Animation
+# Shots 1037112203 · Swiggy 2025 Countdown Pizza Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/video.mp4)
 

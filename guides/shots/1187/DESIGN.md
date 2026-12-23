@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1187)
+[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1435379871)
 
-# Shots 1187 · Lume Time Scroll Interaction
+# Shots 1435379871 · Lume Time Scroll Interaction
 
 [<img src="../../../library/by-app/Lume/shots/1187-lume-time-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lume/shots/1187-lume-time-scroll-interaction/video.mp4)
 

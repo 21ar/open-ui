@@ -14,7 +14,7 @@ Black (1) · Brand Identity (1) · Digital (1) · Geometric (1) · Identity (1) 
 
 ## Patterns to study
 
-### [Smithy by Lovework Studio](../../motion/176/DESIGN.md)
+### [Smithy by Lovework Studio](../../references/4767767754/DESIGN.md)
 
 [<img src="../../../library/by-app/Smithy/motion/176-smithy-by-lovework-studio/image-1.png" width="184" alt="Reference">](../../../library/by-app/Smithy/motion/176-smithy-by-lovework-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F2521C` `#0E110E` `#F6521F`
 
 ## All examples
 
-- [Motion 176 · Smithy by Lovework Studio](../../motion/176/DESIGN.md) · [Video](../../../library/by-app/Smithy/motion/176-smithy-by-lovework-studio/video.mp4)
+- [Motion 4767767754 · Smithy by Lovework Studio](../../references/4767767754/DESIGN.md) · [Video](../../../library/by-app/Smithy/motion/176-smithy-by-lovework-studio/video.mp4)

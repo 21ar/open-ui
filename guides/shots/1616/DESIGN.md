@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Endless Summer](../../apps/endless-summer-fec57679/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1616)
+[Open UI](../../../README.md) · [Endless Summer](../../apps/endless-summer-fec57679/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1457214583)
 
-# Shots 1616 · Endless Summer Intro Video
+# Shots 1457214583 · Endless Summer Intro Video
 
 [<img src="../../../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/image-0.png" width="260" alt="Reference">](../../../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/video.mp4)
 

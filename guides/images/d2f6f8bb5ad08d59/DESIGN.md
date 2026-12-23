@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Copilot](../../apps/copilot-09888c65/DESIGN.md)
-- Supporting image · [Motion 167 · Copilot by Microsoft Design](../../motion/167/DESIGN.md)
+- Supporting image · [Motion 4381230126 · Copilot by Microsoft Design](../../references/4381230126/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

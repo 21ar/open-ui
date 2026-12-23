@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1888)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1406143062)
 
-# Shots 1888 · CRED Offer Cashback Animation Story Interaction
+# Shots 1406143062 · CRED Offer Cashback Animation Story Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1888-cred-offer-cashback-animation-story-interaction/video.mp4)
 

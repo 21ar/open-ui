@@ -1,4 +1,4 @@
-# Shots 0240 · Tilt Number Input · Poster
+# Shots 1263984128 · Tilt Number Input · Poster
 
 <img src="../../../library/by-app/Tilt/shots/0240-tilt-number-input/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0240 · Tilt Number Input](../../shots/0240/DESIGN.md)
+- Poster · [Shots 1263984128 · Tilt Number Input](../../references/1263984128/DESIGN.md)
 
 This onboarding step begins with a clean phone number input. As the user types, a helper text fades in, followed by a blue &#x27;Continue&#x27; button that slides up. Upon tapping &#x27;Continue&#x27;, a stylized 3D hand wearing a grid pattern dynamically scales and rotates into view with a highly elastic spring animation, serving as a playful loading transition before revealing the verification code screen.
 

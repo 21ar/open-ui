@@ -1,4 +1,4 @@
-# Motion 037 · Salesforce by Athletics · Supporting image
+# Motion 4629180048 · Salesforce by Athletics · Supporting image
 
 <img src="../../../library/by-app/Salesforce/motion/037-salesforce-by-athletics/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 037 · Salesforce by Athletics](../../motion/037/DESIGN.md)
+- Supporting image · [Motion 4629180048 · Salesforce by Athletics](../../references/4629180048/DESIGN.md)
 
 Athletics animates Salesforce&#x27;s brand identity across multiple touchpoints, pairing the signature soft-blue cloud logotype with high-energy 3D mascot illustrations and clean typographic layouts. The system translates smoothly from stadium-scale event displays to web typography and dynamic social card carousels.
 

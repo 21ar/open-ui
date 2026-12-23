@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Biscuit Camera](../../apps/biscuit-camera-800c38a4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1891)
+[Open UI](../../../README.md) · [Biscuit Camera](../../apps/biscuit-camera-800c38a4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1376051007)
 
-# Shots 1891 · Biscuit Camera Tap Pinch Drag Interaction
+# Shots 1376051007 · Biscuit Camera Tap Pinch Drag Interaction
 
 [<img src="../../../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/video.mp4)
 

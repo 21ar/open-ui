@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0881)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1613328035)
 
-# Shots 0881 · Duolingo Duo Superhero Hover Animation
+# Shots 1613328035 · Duolingo Duo Superhero Hover Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/video.mp4)
 

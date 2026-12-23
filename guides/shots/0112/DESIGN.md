@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Weather](../../apps/not-boring-weather-9a3b2e9f/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-0112)
+[Open UI](../../../README.md) · [Not Boring Weather](../../apps/not-boring-weather-9a3b2e9f/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1247301028)
 
-# Shots 0112 · Not Boring Weather City Temperature Slider
+# Shots 1247301028 · Not Boring Weather City Temperature Slider
 
 [<img src="../../../library/by-app/Not%20Boring%20Weather/shots/0112-not-boring-weather-city-temperature-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Weather/shots/0112-not-boring-weather-city-temperature-slider/video.mp4)
 

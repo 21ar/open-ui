@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-0157)
+[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1803750432)
 
-# Shots 0157 · Google Search Gemini Toggle
+# Shots 1803750432 · Google Search Gemini Toggle
 
 [<img src="../../../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/video.mp4)
 

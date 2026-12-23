@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atlys](../../apps/atlys-d469310d/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2065)
+[Open UI](../../../README.md) · [Atlys](../../apps/atlys-d469310d/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1099046042)
 
-# Shots 2065 · Atlys AI Feature Intro Animation Sequence
+# Shots 1099046042 · Atlys AI Feature Intro Animation Sequence
 
 [<img src="../../../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/video.mp4)
 

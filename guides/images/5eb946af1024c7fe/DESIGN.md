@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Dessn](../../apps/dessn-d23f5e16/DESIGN.md)
-- Supporting image · [Motion 129 · Dessn by HEX](../../motion/129/DESIGN.md)
+- Supporting image · [Motion 4227035022 · Dessn by HEX](../../references/4227035022/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

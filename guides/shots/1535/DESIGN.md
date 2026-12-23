@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1535)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1611720064)
 
-# Shots 1535 · Gentler Streak Steps Fill Pulse Animation
+# Shots 1611720064 · Gentler Streak Steps Fill Pulse Animation
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Seven](../../apps/seven-63abb565/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0385)
+[Open UI](../../../README.md) · [Seven](../../apps/seven-63abb565/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1616904668)
 
-# Shots 0385 · Seven Workout Start Timer
+# Shots 1616904668 · Seven Workout Start Timer
 
 [<img src="../../../library/by-app/Seven/shots/0385-seven-workout-start-timer/image-0.png" width="260" alt="Reference">](../../../library/by-app/Seven/shots/0385-seven-workout-start-timer/video.mp4)
 

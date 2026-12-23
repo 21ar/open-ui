@@ -1,4 +1,4 @@
-# Motion 195 · Owner by Primary · Poster
+# Motion 4146967707 · Owner by Primary · Poster
 
 <img src="../../../library/by-app/Owner/motion/195-owner-by-primary/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 195 · Owner by Primary](../../motion/195/DESIGN.md)
+- Poster · [Motion 4146967707 · Owner by Primary](../../references/4146967707/DESIGN.md)
 
 The visual identity for Owner centers on a four-pointed star enclosed within a location-pin shape, presented as a glossy 3D chrome sculpture alongside flat green apparel embroidery and keynote stage graphics. The motion features a synchronized looping vertical verb selector alongside an updating grid of branded merchandise including aprons, caps, keychains, and hoodies.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1557)
+[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1505338957)
 
-# Shots 1557 · Whistle Plus Menu Interaction
+# Shots 1505338957 · Whistle Plus Menu Interaction
 
 [<img src="../../../library/by-app/Whistle/shots/1557-whistle-plus-menu-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Whistle/shots/1557-whistle-plus-menu-interaction/video.mp4)
 

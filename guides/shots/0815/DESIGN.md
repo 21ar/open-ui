@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0815)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1626903037)
 
-# Shots 0815 · CRED Money Notification Pill Text Flip Animation
+# Shots 1626903037 · CRED Money Notification Pill Text Flip Animation
 
 [<img src="../../../library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Qatar Airways is a travel app for airline passengers and loyalty club members. The interface features a vertical feed with horizontal card carousels that snap into place as you scroll.
 
+**OpenUI reference:** 2328117537
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 13.92 s
@@ -16,11 +18,11 @@ Card (1) · Carousel (1) · Fade (1) · Gallery (1) · Scroll (1) · Showcase (1
 
 ## Input and response
 
-- [Shots 0131](../../shots/0131/DESIGN.md) · The Qatar Airways home screen utilizes a vertical scroll layout containing distinct content sections.
+- [Shots 1076046791](../../references/1076046791/DESIGN.md) · The Qatar Airways home screen utilizes a vertical scroll layout containing distinct content sections.
 
 ## Patterns to study
 
-### [Qatar Airways Home Cards Section](../../shots/0131/DESIGN.md)
+### [Qatar Airways Home Cards Section](../../references/1076046791/DESIGN.md)
 
 [<img src="../../../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/image-0.png" width="184" alt="Reference">](../../../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#4A575B` `#8AA4C3`
 
 ## All examples
 
-- [Shots 0131 · Qatar Airways Home Cards Section](../../shots/0131/DESIGN.md) · [Video](../../../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/video.mp4)
+- [Shots 1076046791 · Qatar Airways Home Cards Section](../../references/1076046791/DESIGN.md) · [Video](../../../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/video.mp4)

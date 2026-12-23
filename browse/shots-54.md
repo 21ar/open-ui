@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4"><img src="../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-play-5d12bd53.md"><strong>Play</strong></a><br><a href="../browse/shots-54.md#entry-0593">Play Spatial Card Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-54.md#entry-0594">Apple App Clips Scan Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0596-monopoly-go-age-slider/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0596-monopoly-go-age-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-54.md#entry-0596">Monopoly Go Age Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0599-monopoly-go-race-event-splash-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0599-monopoly-go-race-event-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-54.md#entry-0599">Monopoly Go Race Event Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-54.md#entry-0600">ChatGPT Choose Voice Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lemo%20FM/shots/0597-lemo-fm-onboarding-swipes/video.mp4"><img src="../library/by-app/Lemo%20FM/shots/0597-lemo-fm-onboarding-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lemo-fm-e17be756.md"><strong>Lemo FM</strong></a><br><a href="../browse/shots-54.md#entry-0597">Lemo FM Onboarding Swipes</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/0601-opal-splash/video.mp4"><img src="../library/by-app/Opal/shots/0601-opal-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-54.md#entry-0601">Opal Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/video.mp4"><img src="../library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-smallcase-7fbd36ad.md"><strong>Smallcase</strong></a><br><a href="../browse/shots-54.md#entry-0602">Smallcase Investment Score Meter Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4"><img src="../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallpaperz-c6b4810e.md"><strong>WallpaperZ</strong></a><br><a href="../browse/shots-54.md#entry-0618">WallpaperZ 3D Circular Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/video.mp4"><img src="../library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-54.md#entry-0603">Spotify Swipe Up Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/video.mp4"><img src="../library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-54.md#entry-0617">Apple iOS Mic Options Visualiser</a></td><td width="33%" valign="top"><a href="../library/by-app/Lemo%20FM/shots/0604-lemo-fm-payment-slider/video.mp4"><img src="../library/by-app/Lemo%20FM/shots/0604-lemo-fm-payment-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lemo-fm-e17be756.md"><strong>Lemo FM</strong></a><br><a href="../browse/shots-54.md#entry-0604">Lemo FM Payment Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/video.mp4"><img src="../library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-54.md#entry-0606">Spotify Speed Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/video.mp4"><img src="../library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-54.md#entry-0608">CRED Referral Cashback Promo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0609-threads-likes-count-up-animation/video.mp4"><img src="../library/by-app/Threads/shots/0609-threads-likes-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-54.md#entry-0609">Threads Likes Count Up Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/video.mp4"><img src="../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-y-pod-bbbf2468.md"><strong>Y-Pod</strong></a><br><a href="../browse/shots-54.md#entry-0616">Y-Pod Rainbow Mesh Gradient Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/video.mp4"><img src="../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-y-pod-bbbf2468.md"><strong>Y-Pod</strong></a><br><a href="../browse/shots-54.md#entry-0610">Y-Pod Life Areas Flower Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/video.mp4"><img src="../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-54.md#entry-0611">Captions AI Creators Intro Shuffle</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4"><img src="../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-54.md#entry-0612">Captions Create Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4"><img src="../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-54.md#entry-0613">Captions Pricing Tabs Theme Change</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0615-cred-travel-story-swipes/video.mp4"><img src="../library/by-app/CRED/shots/0615-cred-travel-story-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-54.md#entry-0615">CRED Travel Story Swipes</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0619-airbnb-listing-onboarding-finish-home-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0619-airbnb-listing-onboarding-finish-home-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-54.md#entry-0619">Airbnb Listing Onboarding Finish Home Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/video.mp4"><img src="../library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-54.md#entry-0621">Instagram Share Profile Card Popup</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-54.md#entry-0622">Airbnb Listing Onboarding Amenities Home Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4"><img src="../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-play-5d12bd53.md"><strong>Play</strong></a><br><a href="../browse/shots-54.md#entry-1805503993">Play Spatial Card Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-54.md#entry-1505364367">Apple App Clips Scan Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0596-monopoly-go-age-slider/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0596-monopoly-go-age-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-54.md#entry-1541738303">Monopoly Go Age Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0599-monopoly-go-race-event-splash-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0599-monopoly-go-race-event-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-54.md#entry-1785298382">Monopoly Go Race Event Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-54.md#entry-1212481100">ChatGPT Choose Voice Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lemo%20FM/shots/0597-lemo-fm-onboarding-swipes/video.mp4"><img src="../library/by-app/Lemo%20FM/shots/0597-lemo-fm-onboarding-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lemo-fm-e17be756.md"><strong>Lemo FM</strong></a><br><a href="../browse/shots-54.md#entry-1309134468">Lemo FM Onboarding Swipes</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/0601-opal-splash/video.mp4"><img src="../library/by-app/Opal/shots/0601-opal-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-54.md#entry-1278155757">Opal Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/video.mp4"><img src="../library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-smallcase-7fbd36ad.md"><strong>Smallcase</strong></a><br><a href="../browse/shots-54.md#entry-1559290696">Smallcase Investment Score Meter Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4"><img src="../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallpaperz-c6b4810e.md"><strong>WallpaperZ</strong></a><br><a href="../browse/shots-54.md#entry-1670940352">WallpaperZ 3D Circular Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/video.mp4"><img src="../library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-54.md#entry-1551351976">Spotify Swipe Up Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/video.mp4"><img src="../library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-54.md#entry-1590755623">Apple iOS Mic Options Visualiser</a></td><td width="33%" valign="top"><a href="../library/by-app/Lemo%20FM/shots/0604-lemo-fm-payment-slider/video.mp4"><img src="../library/by-app/Lemo%20FM/shots/0604-lemo-fm-payment-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lemo-fm-e17be756.md"><strong>Lemo FM</strong></a><br><a href="../browse/shots-54.md#entry-1474252130">Lemo FM Payment Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/video.mp4"><img src="../library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-54.md#entry-1868520227">Spotify Speed Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/video.mp4"><img src="../library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-54.md#entry-1500162334">CRED Referral Cashback Promo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0609-threads-likes-count-up-animation/video.mp4"><img src="../library/by-app/Threads/shots/0609-threads-likes-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-54.md#entry-1645499024">Threads Likes Count Up Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/video.mp4"><img src="../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-y-pod-bbbf2468.md"><strong>Y-Pod</strong></a><br><a href="../browse/shots-54.md#entry-1980081694">Y-Pod Rainbow Mesh Gradient Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/video.mp4"><img src="../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-y-pod-bbbf2468.md"><strong>Y-Pod</strong></a><br><a href="../browse/shots-54.md#entry-1395343776">Y-Pod Life Areas Flower Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/video.mp4"><img src="../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-54.md#entry-1491524702">Captions AI Creators Intro Shuffle</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4"><img src="../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-54.md#entry-1179661504">Captions Create Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4"><img src="../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-54.md#entry-1325396932">Captions Pricing Tabs Theme Change</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0615-cred-travel-story-swipes/video.mp4"><img src="../library/by-app/CRED/shots/0615-cred-travel-story-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-54.md#entry-1464991234">CRED Travel Story Swipes</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0619-airbnb-listing-onboarding-finish-home-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0619-airbnb-listing-onboarding-finish-home-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-54.md#entry-1111778398">Airbnb Listing Onboarding Finish Home Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/video.mp4"><img src="../library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-54.md#entry-1155571812">Instagram Share Profile Card Popup</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-54.md#entry-1911427648">Airbnb Listing Onboarding Amenities Home Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [51](shots-51.md)　 [52](shots-52.md)　 [53](shots-53.md)　 **54**　 [55](shots-55.md)　 [56](shots-56.md)　 [57](shots-57.md)　 [91](shots-91.md)
 
-## Entry 0593
+<a id="entry-0593"></a>
+## Entry 1805503993
 
 **Play Spatial Card Gyroscope**　 ·　 [Play video](../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 16.1 s
 
-[Design guide](../guides/shots/0593/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
+[Design guide](../guides/references/1805503993/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Play Spatial Card Gyroscope” for my current project. Read Shots ID 0593 in library/index/shots.json and inspect library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4. Review guides/shots/0593/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Play Spatial Card Gyroscope” for my current project. Look up OpenUI reference 1805503993 in library/index/shots.json and inspect library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4. Review guides/references/1805503993/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This interaction showcases a spatial movie card carousel. Tilting the device tri
 
 </details>
 
-## Entry 0594
+<a id="entry-0594"></a>
+## Entry 1505364367
 
 **Apple App Clips Scan Sheet Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/0594/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1505364367/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple App Clips Scan Sheet Interaction” for my current project. Read Shots ID 0594 in library/index/shots.json and inspect library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/video.mp4. Review guides/shots/0594/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple App Clips Scan Sheet Interaction” for my current project. Look up OpenUI reference 1505364367 in library/index/shots.json and inspect library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/video.mp4. Review guides/references/1505364367/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases the seamless transition from camera scanning to launc
 
 </details>
 
-## Entry 0596
+<a id="entry-0596"></a>
+## Entry 1541738303
 
 **Monopoly Go Age Slider**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0596-monopoly-go-age-slider/video.mp4)　 ·　 2000 × 2000　 ·　 10.3 s
 
-[Design guide](../guides/shots/0596/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1541738303/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Age Slider” for my current project. Read Shots ID 0596 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0596-monopoly-go-age-slider/video.mp4. Review guides/shots/0596/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Age Slider” for my current project. Look up OpenUI reference 1541738303 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0596-monopoly-go-age-slider/video.mp4. Review guides/references/1541738303/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ During the onboarding setup, the user drags a horizontal slider to select their 
 
 </details>
 
-## Entry 0599
+<a id="entry-0599"></a>
+## Entry 1785298382
 
 **Monopoly Go Race Event Splash Animation**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0599-monopoly-go-race-event-splash-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0599/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1785298382/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Race Event Splash Animation” for my current project. Read Shots ID 0599 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0599-monopoly-go-race-event-splash-animation/video.mp4. Review guides/shots/0599/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Race Event Splash Animation” for my current project. Look up OpenUI reference 1785298382 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0599-monopoly-go-race-event-splash-animation/video.mp4. Review guides/references/1785298382/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon tapping the green &#x27;LET&#x27;S RACE!&#x27; button on the Avengers Racer
 
 </details>
 
-## Entry 0600
+<a id="entry-0600"></a>
+## Entry 1212481100
 
 **ChatGPT Choose Voice Swipe Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 33.0 s
 
-[Design guide](../guides/shots/0600/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1212481100/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Choose Voice Swipe Interaction” for my current project. Read Shots ID 0600 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4. Review guides/shots/0600/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Choose Voice Swipe Interaction” for my current project. Look up OpenUI reference 1212481100 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4. Review guides/references/1212481100/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In the ChatGPT onboarding flow, users select an assistant voice by swiping horiz
 
 </details>
 
-## Entry 0597
+<a id="entry-0597"></a>
+## Entry 1309134468
 
 **Lemo FM Onboarding Swipes**　 ·　 [Play video](../library/by-app/Lemo%20FM/shots/0597-lemo-fm-onboarding-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/0597/DESIGN.md) · [App design](../guides/apps/lemo-fm-e17be756/DESIGN.md)
+[Design guide](../guides/references/1309134468/DESIGN.md) · [App design](../guides/apps/lemo-fm-e17be756/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lemo FM Onboarding Swipes” for my current project. Read Shots ID 0597 in library/index/shots.json and inspect library/by-app/Lemo FM/shots/0597-lemo-fm-onboarding-swipes/video.mp4. Review guides/shots/0597/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lemo FM Onboarding Swipes” for my current project. Look up OpenUI reference 1309134468 in library/index/shots.json and inspect library/by-app/Lemo FM/shots/0597-lemo-fm-onboarding-swipes/video.mp4. Review guides/references/1309134468/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ During the onboarding flow of Lemo FM, tapping the primary action button (&#x27;
 
 </details>
 
-## Entry 0601
+<a id="entry-0601"></a>
+## Entry 1278155757
 
 **Opal Splash**　 ·　 [Play video](../library/by-app/Opal/shots/0601-opal-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0601/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1278155757/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Splash” for my current project. Read Shots ID 0601 in library/index/shots.json and inspect library/by-app/Opal/shots/0601-opal-splash/video.mp4. Review guides/shots/0601/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Splash” for my current project. Look up OpenUI reference 1278155757 in library/index/shots.json and inspect library/by-app/Opal/shots/0601-opal-splash/video.mp4. Review guides/references/1278155757/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ Brand Identity
 
 </details>
 
-## Entry 0602
+<a id="entry-0602"></a>
+## Entry 1559290696
 
 **Smallcase Investment Score Meter Animation**　 ·　 [Play video](../library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.8 s
 
-[Design guide](../guides/shots/0602/DESIGN.md) · [App design](../guides/apps/smallcase-7fbd36ad/DESIGN.md)
+[Design guide](../guides/references/1559290696/DESIGN.md) · [App design](../guides/apps/smallcase-7fbd36ad/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Smallcase Investment Score Meter Animation” for my current project. Read Shots ID 0602 in library/index/shots.json and inspect library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/video.mp4. Review guides/shots/0602/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Smallcase Investment Score Meter Animation” for my current project. Look up OpenUI reference 1559290696 in library/index/shots.json and inspect library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/video.mp4. Review guides/references/1559290696/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ Upon loading the investment score screen, the circular gauge animates to reflect
 
 </details>
 
-## Entry 0618
+<a id="entry-0618"></a>
+## Entry 1670940352
 
 **WallpaperZ 3D Circular Slider Interaction**　 ·　 [Play video](../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0618/DESIGN.md) · [App design](../guides/apps/wallpaperz-c6b4810e/DESIGN.md)
+[Design guide](../guides/references/1670940352/DESIGN.md) · [App design](../guides/apps/wallpaperz-c6b4810e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WallpaperZ 3D Circular Slider Interaction” for my current project. Read Shots ID 0618 in library/index/shots.json and inspect library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4. Review guides/shots/0618/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WallpaperZ 3D Circular Slider Interaction” for my current project. Look up OpenUI reference 1670940352 in library/index/shots.json and inspect library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4. Review guides/references/1670940352/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ This interaction features a 3D cylindrical carousel for browsing wallpaper cards
 
 </details>
 
-## Entry 0603
+<a id="entry-0603"></a>
+## Entry 1551351976
 
 **Spotify Swipe Up Tooltip**　 ·　 [Play video](../library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 11.1 s
 
-[Design guide](../guides/shots/0603/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1551351976/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Swipe Up Tooltip” for my current project. Read Shots ID 0603 in library/index/shots.json and inspect library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/video.mp4. Review guides/shots/0603/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Swipe Up Tooltip” for my current project. Look up OpenUI reference 1551351976 in library/index/shots.json and inspect library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/video.mp4. Review guides/references/1551351976/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ When the podcast player is active, an onboarding tooltip appears near the bottom
 
 </details>
 
-## Entry 0617
+<a id="entry-0617"></a>
+## Entry 1590755623
 
 **Apple iOS Mic Options Visualiser**　 ·　 [Play video](../library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/video.mp4)　 ·　 2000 × 2000　 ·　 11.1 s
 
-[Design guide](../guides/shots/0617/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1590755623/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iOS Mic Options Visualiser” for my current project. Read Shots ID 0617 in library/index/shots.json and inspect library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/video.mp4. Review guides/shots/0617/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iOS Mic Options Visualiser” for my current project. Look up OpenUI reference 1590755623 in library/index/shots.json and inspect library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/video.mp4. Review guides/references/1590755623/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ When switching between microphone modes (Automatic, Standard, Voice Isolation) i
 
 </details>
 
-## Entry 0604
+<a id="entry-0604"></a>
+## Entry 1474252130
 
 **Lemo FM Payment Slider**　 ·　 [Play video](../library/by-app/Lemo%20FM/shots/0604-lemo-fm-payment-slider/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0604/DESIGN.md) · [App design](../guides/apps/lemo-fm-e17be756/DESIGN.md)
+[Design guide](../guides/references/1474252130/DESIGN.md) · [App design](../guides/apps/lemo-fm-e17be756/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lemo FM Payment Slider” for my current project. Read Shots ID 0604 in library/index/shots.json and inspect library/by-app/Lemo FM/shots/0604-lemo-fm-payment-slider/video.mp4. Review guides/shots/0604/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lemo FM Payment Slider” for my current project. Look up OpenUI reference 1474252130 in library/index/shots.json and inspect library/by-app/Lemo FM/shots/0604-lemo-fm-payment-slider/video.mp4. Review guides/references/1474252130/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This interaction features a custom slider on a subscription paywall allowing use
 
 </details>
 
-## Entry 0606
+<a id="entry-0606"></a>
+## Entry 1868520227
 
 **Spotify Speed Slider Interaction**　 ·　 [Play video](../library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.9 s
 
-[Design guide](../guides/shots/0606/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1868520227/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Speed Slider Interaction” for my current project. Read Shots ID 0606 in library/index/shots.json and inspect library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/video.mp4. Review guides/shots/0606/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Speed Slider Interaction” for my current project. Look up OpenUI reference 1868520227 in library/index/shots.json and inspect library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/video.mp4. Review guides/references/1868520227/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ When the user taps the playback speed button, a bottom sheet slides up to reveal
 
 </details>
 
-## Entry 0608
+<a id="entry-0608"></a>
+## Entry 1500162334
 
 **CRED Referral Cashback Promo Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0608/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1500162334/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Referral Cashback Promo Animation” for my current project. Read Shots ID 0608 in library/index/shots.json and inspect library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/video.mp4. Review guides/shots/0608/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Referral Cashback Promo Animation” for my current project. Look up OpenUI reference 1500162334 in library/index/shots.json and inspect library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/video.mp4. Review guides/references/1500162334/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ This auto-playing promotional sequence showcases a gamified referral system. It 
 
 </details>
 
-## Entry 0609
+<a id="entry-0609"></a>
+## Entry 1645499024
 
 **Threads Likes Count Up Animation**　 ·　 [Play video](../library/by-app/Threads/shots/0609-threads-likes-count-up-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0609/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1645499024/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Likes Count Up Animation” for my current project. Read Shots ID 0609 in library/index/shots.json and inspect library/by-app/Threads/shots/0609-threads-likes-count-up-animation/video.mp4. Review guides/shots/0609/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Likes Count Up Animation” for my current project. Look up OpenUI reference 1645499024 in library/index/shots.json and inspect library/by-app/Threads/shots/0609-threads-likes-count-up-animation/video.mp4. Review guides/references/1645499024/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ When the user taps the heart icon to like a post, the heart scales up and down w
 
 </details>
 
-## Entry 0616
+<a id="entry-0616"></a>
+## Entry 1980081694
 
 **Y-Pod Rainbow Mesh Gradient Effect**　 ·　 [Play video](../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/video.mp4)　 ·　 2000 × 2000　 ·　 9.9 s
 
-[Design guide](../guides/shots/0616/DESIGN.md) · [App design](../guides/apps/y-pod-bbbf2468/DESIGN.md)
+[Design guide](../guides/references/1980081694/DESIGN.md) · [App design](../guides/apps/y-pod-bbbf2468/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Y-Pod Rainbow Mesh Gradient Effect” for my current project. Read Shots ID 0616 in library/index/shots.json and inspect library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/video.mp4. Review guides/shots/0616/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Y-Pod Rainbow Mesh Gradient Effect” for my current project. Look up OpenUI reference 1980081694 in library/index/shots.json and inspect library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/video.mp4. Review guides/references/1980081694/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ A fluid and vibrant mesh gradient background slowly morphs and shifts colors beh
 
 </details>
 
-## Entry 0610
+<a id="entry-0610"></a>
+## Entry 1395343776
 
 **Y-Pod Life Areas Flower Graph Animation**　 ·　 [Play video](../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0610/DESIGN.md) · [App design](../guides/apps/y-pod-bbbf2468/DESIGN.md)
+[Design guide](../guides/references/1395343776/DESIGN.md) · [App design](../guides/apps/y-pod-bbbf2468/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Y-Pod Life Areas Flower Graph Animation” for my current project. Read Shots ID 0610 in library/index/shots.json and inspect library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/video.mp4. Review guides/shots/0610/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Y-Pod Life Areas Flower Graph Animation” for my current project. Look up OpenUI reference 1395343776 in library/index/shots.json and inspect library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/video.mp4. Review guides/references/1395343776/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Upon tapping the life areas icon in the navigation bar, the screen transitions t
 
 </details>
 
-## Entry 0611
+<a id="entry-0611"></a>
+## Entry 1491524702
 
 **Captions AI Creators Intro Shuffle**　 ·　 [Play video](../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0611/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
+[Design guide](../guides/references/1491524702/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions AI Creators Intro Shuffle” for my current project. Read Shots ID 0611 in library/index/shots.json and inspect library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/video.mp4. Review guides/shots/0611/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions AI Creators Intro Shuffle” for my current project. Look up OpenUI reference 1491524702 in library/index/shots.json and inspect library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/video.mp4. Review guides/references/1491524702/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ The interaction begins on an AI Creators intro screen where a video preview cont
 
 </details>
 
-## Entry 0612
+<a id="entry-0612"></a>
+## Entry 1179661504
 
 **Captions Create Sheet Interaction**　 ·　 [Play video](../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0612/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
+[Design guide](../guides/references/1179661504/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions Create Sheet Interaction” for my current project. Read Shots ID 0612 in library/index/shots.json and inspect library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4. Review guides/shots/0612/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions Create Sheet Interaction” for my current project. Look up OpenUI reference 1179661504 in library/index/shots.json and inspect library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4. Review guides/references/1179661504/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ When the user taps the &#x27;Create&#x27; button, a bottom sheet slides up from 
 
 </details>
 
-## Entry 0613
+<a id="entry-0613"></a>
+## Entry 1325396932
 
 **Captions Pricing Tabs Theme Change**　 ·　 [Play video](../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0613/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
+[Design guide](../guides/references/1325396932/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions Pricing Tabs Theme Change” for my current project. Read Shots ID 0613 in library/index/shots.json and inspect library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4. Review guides/shots/0613/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions Pricing Tabs Theme Change” for my current project. Look up OpenUI reference 1325396932 in library/index/shots.json and inspect library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4. Review guides/references/1325396932/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ When switching between pricing tiers (PRO, MAX, and SCALE), the entire screen&#x
 
 </details>
 
-## Entry 0615
+<a id="entry-0615"></a>
+## Entry 1464991234
 
 **CRED Travel Story Swipes**　 ·　 [Play video](../library/by-app/CRED/shots/0615-cred-travel-story-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 19.0 s
 
-[Design guide](../guides/shots/0615/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1464991234/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Travel Story Swipes” for my current project. Read Shots ID 0615 in library/index/shots.json and inspect library/by-app/CRED/shots/0615-cred-travel-story-swipes/video.mp4. Review guides/shots/0615/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Travel Story Swipes” for my current project. Look up OpenUI reference 1464991234 in library/index/shots.json and inspect library/by-app/CRED/shots/0615-cred-travel-story-swipes/video.mp4. Review guides/references/1464991234/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This interaction showcases a premium travel story carousel. Swiping horizontally
 
 </details>
 
-## Entry 0619
+<a id="entry-0619"></a>
+## Entry 1111778398
 
 **Airbnb Listing Onboarding Finish Home Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0619-airbnb-listing-onboarding-finish-home-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0619/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1111778398/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Listing Onboarding Finish Home Animation” for my current project. Read Shots ID 0619 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0619-airbnb-listing-onboarding-finish-home-animation/video.mp4. Review guides/shots/0619/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Listing Onboarding Finish Home Animation” for my current project. Look up OpenUI reference 1111778398 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0619-airbnb-listing-onboarding-finish-home-animation/video.mp4. Review guides/references/1111778398/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ On the final step of the onboarding flow, a 3D isometric illustration of a house
 
 </details>
 
-## Entry 0621
+<a id="entry-0621"></a>
+## Entry 1155571812
 
 **Instagram Share Profile Card Popup**　 ·　 [Play video](../library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0621/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1155571812/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Share Profile Card Popup” for my current project. Read Shots ID 0621 in library/index/shots.json and inspect library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/video.mp4. Review guides/shots/0621/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Share Profile Card Popup” for my current project. Look up OpenUI reference 1155571812 in library/index/shots.json and inspect library/by-app/Instagram/shots/0621-instagram-share-profile-card-popup/video.mp4. Review guides/references/1155571812/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ Upon opening the share profile screen, a vibrant gradient card containing a QR c
 
 </details>
 
-## Entry 0622
+<a id="entry-0622"></a>
+## Entry 1911427648
 
 **Airbnb Listing Onboarding Amenities Home Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0622/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1911427648/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Listing Onboarding Amenities Home Animation” for my current project. Read Shots ID 0622 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/video.mp4. Review guides/shots/0622/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Listing Onboarding Amenities Home Animation” for my current project. Look up OpenUI reference 1911427648 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/video.mp4. Review guides/references/1911427648/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

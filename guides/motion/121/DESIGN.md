@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-121)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4642041935)
 
-# Motion 121 · Instagram by Koto
+# Motion 4642041935 · Instagram by Koto
 
 [<img src="../../../library/by-app/Instagram/motion/121-instagram-by-koto/image-1.png" width="260" alt="Reference">](../../../library/by-app/Instagram/motion/121-instagram-by-koto/video.mp4)
 

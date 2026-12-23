@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [JioHotstar](../../apps/jiohotstar-60a2e001/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1910)
+[Open UI](../../../README.md) · [JioHotstar](../../apps/jiohotstar-60a2e001/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1664650584)
 
-# Shots 1910 · JioHotstar Top Carousel Cards Scroll Interaction
+# Shots 1664650584 · JioHotstar Top Carousel Cards Scroll Interaction
 
 [<img src="../../../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/video.mp4)
 

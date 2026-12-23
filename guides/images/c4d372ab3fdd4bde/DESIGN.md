@@ -1,4 +1,4 @@
-# Shots 0962 · Remy AI Sleep Quality Time Bar Animation · Poster
+# Shots 1281056453 · Remy AI Sleep Quality Time Bar Animation · Poster
 
 <img src="../../../library/by-app/Remy%20AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0962 · Remy AI Sleep Quality Time Bar Animation](../../shots/0962/DESIGN.md)
+- Poster · [Shots 1281056453 · Remy AI Sleep Quality Time Bar Animation](../../references/1281056453/DESIGN.md)
 
 The animation begins with a &#x27;Preparing...&#x27; loading state. Horizontal grid lines fade in sequentially, followed by circular markers sliding in from the left. These markers then draw out into colored progress bars representing sleep metrics, accompanied by floating text labels showing the exact times. Finally, the loading text fades out to reveal a large sleep quality score (87) at the top, and a &#x27;View trends&#x27; button slides up from the bottom, completing the data visualization sequence.
 

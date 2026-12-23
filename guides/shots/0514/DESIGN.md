@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0514)
+[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1834998467)
 
-# Shots 0514 · Pinterest Background Color Picker
+# Shots 1834998467 · Pinterest Background Color Picker
 
 [<img src="../../../library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/video.mp4)
 

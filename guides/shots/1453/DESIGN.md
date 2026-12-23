@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1453)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1340250098)
 
-# Shots 1453 · Revolut Coin Roll Animation
+# Shots 1340250098 · Revolut Coin Roll Animation
 
 [<img src="../../../library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/video.mp4)
 

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Zellerfeld by Studio Dumbar](../../motion/147/DESIGN.md)
+### [Zellerfeld by Studio Dumbar](../../references/4694507714/DESIGN.md)
 
 [<img src="../../../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/image-2.png" width="184" alt="Reference">](../../../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#DEDCDA` `#8B5A37`
 
 ## All examples
 
-- [Motion 147 · Zellerfeld by Studio Dumbar](../../motion/147/DESIGN.md) · [Video](../../../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/video.mp4)
+- [Motion 4694507714 · Zellerfeld by Studio Dumbar](../../references/4694507714/DESIGN.md) · [Video](../../../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/video.mp4)

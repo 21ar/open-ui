@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1072)
+[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1395430546)
 
-# Shots 1072 · Ultrahuman Winding Down Timer Text Animation
+# Shots 1395430546 · Ultrahuman Winding Down Timer Text Animation
 
 [<img src="../../../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Klima](../../apps/klima-4f8f1761/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0405)
+[Open UI](../../../README.md) · [Klima](../../apps/klima-4f8f1761/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1872701209)
 
-# Shots 0405 · Klima Splash Background Shuffle
+# Shots 1872701209 · Klima Splash Background Shuffle
 
 [<img src="../../../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/image-0.png" width="260" alt="Reference">](../../../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4)
 

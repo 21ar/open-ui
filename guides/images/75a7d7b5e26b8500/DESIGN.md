@@ -1,4 +1,4 @@
-# Shots 0746 · Mist Settings Knob Interaction · Poster
+# Shots 1041393877 · Mist Settings Knob Interaction · Poster
 
 <img src="../../../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0746 · Mist Settings Knob Interaction](../../shots/0746/DESIGN.md)
+- Poster · [Shots 1041393877 · Mist Settings Knob Interaction](../../references/1041393877/DESIGN.md)
 
 This interaction showcases a highly skeuomorphic, hardware-inspired settings interface. Users navigate a pixelated menu by dragging a virtual purple joystick knob, which moves a selection arrow up and down with snappy, instant transitions. Pressing the red physical button selects an option. When switching the skin from dark to light, the entire device frame, screen background, and button colors instantly swap to their light-mode counterparts, providing immediate visual feedback that matches the tactile, retro aesthetic.
 

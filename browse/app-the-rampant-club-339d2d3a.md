@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Rampant%20Club/motion/183-the-rampant-club-by-m-n-associates/video.mp4"><img src="../library/by-app/The%20Rampant%20Club/motion/183-the-rampant-club-by-m-n-associates/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-rampant-club-339d2d3a.md"><strong>The Rampant Club</strong></a><br><a href="../browse/motion.md#entry-183">The Rampant Club by M-N Associates</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Rampant%20Club/motion/183-the-rampant-club-by-m-n-associates/video.mp4"><img src="../library/by-app/The%20Rampant%20Club/motion/183-the-rampant-club-by-m-n-associates/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-rampant-club-339d2d3a.md"><strong>The Rampant Club</strong></a><br><a href="../browse/motion.md#entry-4297158418">The Rampant Club by M-N Associates</a></td></tr>
 </table>
 

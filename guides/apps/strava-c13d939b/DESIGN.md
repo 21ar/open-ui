@@ -8,6 +8,8 @@
 
 Strava helps people track runs, rides, and workouts while sharing their fitness journey with friends. The interactions feature multi-screen story sequences with dynamic 3D maps and full-screen GPS path transitions.
 
+**OpenUI reference:** 2102990836
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 29.58 s
@@ -16,18 +18,18 @@ Button (2) · Card (2) · Draw (2) · Fade (2) · Map (2) · Reveal (2) · Slide
 
 ## Input and response
 
-- [Shots 1843](../../shots/1843/DESIGN.md) · Upon tapping the &#x27;Save Activity&#x27; button, a vibrant orange GPS track path morphs and scales up rapidly to sweep across the viewport, transitioning the interface into a dark celebration screen.
-- [Shots 1938](../../shots/1938/DESIGN.md) · The story progresses through multiple personalized data cards: a 3D flyover map that traces a route while updating stats, a scrolling &#x27;Top Sports&#x27; list, an animated flame for streaks, a staggered grid of colorful playbook tiles, a zooming heatmap, and an interactive quiz.
+- [Shots 1732845544](../../references/1732845544/DESIGN.md) · Upon tapping the &#x27;Save Activity&#x27; button, a vibrant orange GPS track path morphs and scales up rapidly to sweep across the viewport, transitioning the interface into a dark celebration screen.
+- [Shots 1516094944](../../references/1516094944/DESIGN.md) · The story progresses through multiple personalized data cards: a 3D flyover map that traces a route while updating stats, a scrolling &#x27;Top Sports&#x27; list, an animated flame for streaks, a staggered grid of colorful playbook tiles, a zooming heatmap, and an interactive quiz.
 
 ## Patterns to study
 
-### [Strava Save Activity Morph Path Animation](../../shots/1843/DESIGN.md)
+### [Strava Save Activity Morph Path Animation](../../references/1732845544/DESIGN.md)
 
 [<img src="../../../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4)
 
 Upon tapping the &#x27;Save Activity&#x27; button, a vibrant orange GPS track path morphs and scales up rapidly to sweep across the viewport, transitioning the interface into a dark celebration screen. On this celebration screen, a stylized orange path continues to animate in the background behind a &#x27;Nice work!&#x27; message. The celebration screen then fades away to reveal the final activity details page, complete with a map and a subscription promo card that slides up from the bottom.
 
-### [Strava Year in Sports Review Story Interaction Sequence](../../shots/1938/DESIGN.md)
+### [Strava Year in Sports Review Story Interaction Sequence](../../references/1516094944/DESIGN.md)
 
 [<img src="../../../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/image-0.png" width="184" alt="Reference">](../../../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#010003` `#000000` `#FDFDFD`
 
 ## All examples
 
-- [Shots 1938 · Strava Year in Sports Review Story Interaction Sequence](../../shots/1938/DESIGN.md) · [Video](../../../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/video.mp4)
-- [Shots 1843 · Strava Save Activity Morph Path Animation](../../shots/1843/DESIGN.md) · [Video](../../../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4)
+- [Shots 1516094944 · Strava Year in Sports Review Story Interaction Sequence](../../references/1516094944/DESIGN.md) · [Video](../../../library/by-app/Strava/shots/1938-strava-year-in-sports-review-story-interaction-sequence/video.mp4)
+- [Shots 1732845544 · Strava Save Activity Morph Path Animation](../../references/1732845544/DESIGN.md) · [Video](../../../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4)

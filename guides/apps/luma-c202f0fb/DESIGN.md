@@ -8,6 +8,8 @@
 
 Luma helps users discover local events, chat with attendees, and host gatherings. Its pages use dynamic color shifts and animated icon bursts.
 
+**OpenUI reference:** 2998653369
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 3.20 s
@@ -16,17 +18,17 @@ Button (2) · Color (2) · Fade (2) · Icon (2) · Blur (1) · Bottom Sheet (1) 
 
 ## Input and response
 
-- [Shots 0117](../../shots/0117/DESIGN.md) · In the event creation screen, tapping the shuffle icon on the bottom-right corner of the invitation card triggers a random theme change.
+- [Shots 1432511689](../../references/1432511689/DESIGN.md) · In the event creation screen, tapping the shuffle icon on the bottom-right corner of the invitation card triggers a random theme change.
 
 ## Patterns to study
 
-### [Luma Splash](../../shots/0020/DESIGN.md)
+### [Luma Splash](../../references/1003411745/DESIGN.md)
 
 [<img src="../../../library/by-app/Luma/shots/0020-luma-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Luma/shots/0020-luma-splash/video.mp4)
 
 The interaction begins with a pulsing, glowing star logo centered on a white screen. It quickly scales up and triggers a radial burst, scattering a circular constellation of illustrated event-themed icons with a playful spring bounce. Simultaneously, the background shifts to a soft gradient, and the branding text, tagline, and &#x27;Get Started&#x27; button slide up from the bottom with a subtle staggered fade-in, creating a delightful and welcoming onboarding entry.
 
-### [Luma Create Event Random Theme](../../shots/0117/DESIGN.md)
+### [Luma Create Event Random Theme](../../references/1432511689/DESIGN.md)
 
 [<img src="../../../library/by-app/Luma/shots/0117-luma-create-event-random-theme/image-0.png" width="184" alt="Reference">](../../../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#3F3934` `#4E5453`
 
 ## All examples
 
-- [Shots 0117 · Luma Create Event Random Theme](../../shots/0117/DESIGN.md) · [Video](../../../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4)
-- [Shots 0020 · Luma Splash](../../shots/0020/DESIGN.md) · [Video](../../../library/by-app/Luma/shots/0020-luma-splash/video.mp4)
+- [Shots 1432511689 · Luma Create Event Random Theme](../../references/1432511689/DESIGN.md) · [Video](../../../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4)
+- [Shots 1003411745 · Luma Splash](../../references/1003411745/DESIGN.md) · [Video](../../../library/by-app/Luma/shots/0020-luma-splash/video.mp4)

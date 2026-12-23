@@ -8,6 +8,8 @@
 
 Mozi is a social networking app that helps people stay in touch with friends and track upcoming events. Its interface syncs horizontal carousel transitions with pulsing bottom tab bar highlights during onboarding.
 
+**OpenUI reference:** 2054138758
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.88 s
@@ -16,11 +18,11 @@ Button (1) · Card (1) · Carousel (1) · Fade (1) · Get Started (1) · Glow (1
 
 ## Input and response
 
-- [Shots 1539](../../shots/1539/DESIGN.md) · During onboarding, tapping the primary &#x27;Next&#x27; button triggers a smooth horizontal card carousel slide to introduce key app features.
+- [Shots 1935423164](../../references/1935423164/DESIGN.md) · During onboarding, tapping the primary &#x27;Next&#x27; button triggers a smooth horizontal card carousel slide to introduce key app features.
 
 ## Patterns to study
 
-### [Mozi Onboarding Carousel Tabs Pulse Interaction](../../shots/1539/DESIGN.md)
+### [Mozi Onboarding Carousel Tabs Pulse Interaction](../../references/1935423164/DESIGN.md)
 
 [<img src="../../../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDF9F7` `#282727` `#ECE7E5`
 
 ## All examples
 
-- [Shots 1539 · Mozi Onboarding Carousel Tabs Pulse Interaction](../../shots/1539/DESIGN.md) · [Video](../../../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4)
+- [Shots 1935423164 · Mozi Onboarding Carousel Tabs Pulse Interaction](../../references/1935423164/DESIGN.md) · [Video](../../../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4)

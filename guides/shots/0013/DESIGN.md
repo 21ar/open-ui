@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Vercel](../../apps/vercel-4a7b27e9/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-0013)
+[Open UI](../../../README.md) · [Vercel](../../apps/vercel-4a7b27e9/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1785371863)
 
-# Shots 0013 · Vercel Preview Feature Interaction
+# Shots 1785371863 · Vercel Preview Feature Interaction
 
 [<img src="../../../library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/video.mp4)
 

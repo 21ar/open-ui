@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1021)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1547477524)
 
-# Shots 1021 · Grok App Launch Fade Interaction
+# Shots 1547477524 · Grok App Launch Fade Interaction
 
 [<img src="../../../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4)
 

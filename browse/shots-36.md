@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/video.mp4"><img src="../library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lumy-8e5d1cbd.md"><strong>Lumy</strong></a><br><a href="../browse/shots-36.md#entry-1578">Lumy Pick Mode Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/video.mp4"><img src="../library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lumy-8e5d1cbd.md"><strong>Lumy</strong></a><br><a href="../browse/shots-36.md#entry-1577">Lumy Select Location Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4"><img src="../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lights-out-7bbd0834.md"><strong>Lights Out</strong></a><br><a href="../browse/shots-36.md#entry-1572">Lights Out Swipe to Switch Race Map Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1571-cred-invite-members-animation/video.mp4"><img src="../library/by-app/CRED/shots/1571-cred-invite-members-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-36.md#entry-1571">CRED Invite Members Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4"><img src="../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-36.md#entry-1569">FocusFlight Get Started Map Zoom In Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/video.mp4"><img src="../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-co-star-945c7bb5.md"><strong>Co–Star</strong></a><br><a href="../browse/shots-36.md#entry-1568">Co-Star App Launch Loading Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/video.mp4"><img src="../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-movies-bf07bf4f.md"><strong>Queue · Movies</strong></a><br><a href="../browse/shots-36.md#entry-1567">Queue Ask AI Chat Random Prompt Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1563-go-club-ai-plan-creation-dots-animation/video.mp4"><img src="../library/by-app/GO%20Club/shots/1563-go-club-ai-plan-creation-dots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-36.md#entry-1563">GO Club AI Plan Creation Dots Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1561-whistle-value-prop-animation/video.mp4"><img src="../library/by-app/Whistle/shots/1561-whistle-value-prop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-36.md#entry-1561">Whistle Value Prop Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/video.mp4"><img src="../library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-36.md#entry-1560">Whistle Plan Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4"><img src="../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-36.md#entry-1559">AllTrails Plan Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4"><img src="../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-36.md#entry-1558">AllTrails Tab Icon Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1557-whistle-plus-menu-interaction/video.mp4"><img src="../library/by-app/Whistle/shots/1557-whistle-plus-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-36.md#entry-1557">Whistle Plus Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/video.mp4"><img src="../library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-36.md#entry-1556">Whistle Intro Card Auto Scroll Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4"><img src="../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-36.md#entry-1555">FocusFlight Onboarding Sequence Scale Back Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1554-namma-yatri-book-metro-3d-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1554-namma-yatri-book-metro-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-36.md#entry-1554">Namma Yatri Book Metro 3D Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/video.mp4"><img src="../library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-36.md#entry-1553">Opal Streak 1 Day to 0 Day Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/video.mp4"><img src="../library/by-app/Arc%20Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-36.md#entry-1550">Arc Search Gradient Transition on Button Tap Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-36.md#entry-1549">Retro Premium Value Prop Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/video.mp4"><img src="../library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-36.md#entry-1548">Perplexity Enterprise Max Chat Golden Stroke Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/video.mp4"><img src="../library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-36.md#entry-1546">Retro Profile Member Since Circular Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-36.md#entry-1544">Revolut Donate Heart Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-36.md#entry-1419">MD Vinyl Grid to 3D Album List Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-36.md#entry-1418">MD Vinyl Tab Switch Queue List Transition</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/video.mp4"><img src="../library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lumy-8e5d1cbd.md"><strong>Lumy</strong></a><br><a href="../browse/shots-36.md#entry-1838202380">Lumy Pick Mode Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/video.mp4"><img src="../library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lumy-8e5d1cbd.md"><strong>Lumy</strong></a><br><a href="../browse/shots-36.md#entry-1617880765">Lumy Select Location Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4"><img src="../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lights-out-7bbd0834.md"><strong>Lights Out</strong></a><br><a href="../browse/shots-36.md#entry-1820973818">Lights Out Swipe to Switch Race Map Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1571-cred-invite-members-animation/video.mp4"><img src="../library/by-app/CRED/shots/1571-cred-invite-members-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-36.md#entry-1176461381">CRED Invite Members Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4"><img src="../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-36.md#entry-1343577782">FocusFlight Get Started Map Zoom In Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/video.mp4"><img src="../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-co-star-945c7bb5.md"><strong>Co–Star</strong></a><br><a href="../browse/shots-36.md#entry-1979787957">Co-Star App Launch Loading Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/video.mp4"><img src="../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-movies-bf07bf4f.md"><strong>Queue · Movies</strong></a><br><a href="../browse/shots-36.md#entry-1327996219">Queue Ask AI Chat Random Prompt Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1563-go-club-ai-plan-creation-dots-animation/video.mp4"><img src="../library/by-app/GO%20Club/shots/1563-go-club-ai-plan-creation-dots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-36.md#entry-1985160189">GO Club AI Plan Creation Dots Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1561-whistle-value-prop-animation/video.mp4"><img src="../library/by-app/Whistle/shots/1561-whistle-value-prop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-36.md#entry-1772219988">Whistle Value Prop Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/video.mp4"><img src="../library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-36.md#entry-1606983070">Whistle Plan Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4"><img src="../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-36.md#entry-1301484419">AllTrails Plan Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4"><img src="../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-36.md#entry-1888990315">AllTrails Tab Icon Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1557-whistle-plus-menu-interaction/video.mp4"><img src="../library/by-app/Whistle/shots/1557-whistle-plus-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-36.md#entry-1505338957">Whistle Plus Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/video.mp4"><img src="../library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-36.md#entry-1447341508">Whistle Intro Card Auto Scroll Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4"><img src="../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-36.md#entry-1351666229">FocusFlight Onboarding Sequence Scale Back Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1554-namma-yatri-book-metro-3d-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1554-namma-yatri-book-metro-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-36.md#entry-1564182425">Namma Yatri Book Metro 3D Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/video.mp4"><img src="../library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-36.md#entry-1706262041">Opal Streak 1 Day to 0 Day Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/video.mp4"><img src="../library/by-app/Arc%20Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-36.md#entry-1982329639">Arc Search Gradient Transition on Button Tap Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-36.md#entry-1459543584">Retro Premium Value Prop Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/video.mp4"><img src="../library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-36.md#entry-1817746916">Perplexity Enterprise Max Chat Golden Stroke Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/video.mp4"><img src="../library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-36.md#entry-1688949229">Retro Profile Member Since Circular Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-36.md#entry-1364224040">Revolut Donate Heart Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-36.md#entry-1815314072">MD Vinyl Grid to 3D Album List Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-36.md#entry-1435196038">MD Vinyl Tab Switch Queue List Transition</a></td></tr>
 </table>
 
 [1](shots.md)　 [33](shots-33.md)　 [34](shots-34.md)　 [35](shots-35.md)　 **36**　 [37](shots-37.md)　 [38](shots-38.md)　 [39](shots-39.md)　 [91](shots-91.md)
 
-## Entry 1578
+<a id="entry-1578"></a>
+## Entry 1838202380
 
 **Lumy Pick Mode Sheet Interaction**　 ·　 [Play video](../library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/1578/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md)
+[Design guide](../guides/references/1838202380/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lumy Pick Mode Sheet Interaction” for my current project. Read Shots ID 1578 in library/index/shots.json and inspect library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/video.mp4. Review guides/shots/1578/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lumy Pick Mode Sheet Interaction” for my current project. Look up OpenUI reference 1838202380 in library/index/shots.json and inspect library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/video.mp4. Review guides/references/1838202380/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Tapping the Modes icon in the floating bottom toolbar smoothly triggers an anima
 
 </details>
 
-## Entry 1577
+<a id="entry-1577"></a>
+## Entry 1617880765
 
 **Lumy Select Location Sheet Interaction**　 ·　 [Play video](../library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.7 s
 
-[Design guide](../guides/shots/1577/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md)
+[Design guide](../guides/references/1617880765/DESIGN.md) · [App design](../guides/apps/lumy-8e5d1cbd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lumy Select Location Sheet Interaction” for my current project. Read Shots ID 1577 in library/index/shots.json and inspect library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/video.mp4. Review guides/shots/1577/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lumy Select Location Sheet Interaction” for my current project. Look up OpenUI reference 1617880765 in library/index/shots.json and inspect library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/video.mp4. Review guides/references/1617880765/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Tapping the Select button on the main welcome screen triggers a dark location pi
 
 </details>
 
-## Entry 1572
+<a id="entry-1572"></a>
+## Entry 1820973818
 
 **Lights Out Swipe to Switch Race Map Interaction**　 ·　 [Play video](../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 19.4 s
 
-[Design guide](../guides/shots/1572/DESIGN.md) · [App design](../guides/apps/lights-out-7bbd0834/DESIGN.md)
+[Design guide](../guides/references/1820973818/DESIGN.md) · [App design](../guides/apps/lights-out-7bbd0834/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lights Out Swipe to Switch Race Map Interaction” for my current project. Read Shots ID 1572 in library/index/shots.json and inspect library/by-app/Lights Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4. Review guides/shots/1572/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lights Out Swipe to Switch Race Map Interaction” for my current project. Look up OpenUI reference 1820973818 in library/index/shots.json and inspect library/by-app/Lights Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4. Review guides/references/1820973818/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction uses a horizontal swipe gesture to navigate between Formula 1 r
 
 </details>
 
-## Entry 1571
+<a id="entry-1571"></a>
+## Entry 1176461381
 
 **CRED Invite Members Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1571-cred-invite-members-animation/video.mp4)　 ·　 2160 × 2160　 ·　 15.4 s
 
-[Design guide](../guides/shots/1571/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1176461381/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Invite Members Animation” for my current project. Read Shots ID 1571 in library/index/shots.json and inspect library/by-app/CRED/shots/1571-cred-invite-members-animation/video.mp4. Review guides/shots/1571/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Invite Members Animation” for my current project. Look up OpenUI reference 1176461381 in library/index/shots.json and inspect library/by-app/CRED/shots/1571-cred-invite-members-animation/video.mp4. Review guides/references/1176461381/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ The interaction starts with a grid-patterned intro where a 3D skeuomorphic rewar
 
 </details>
 
-## Entry 1569
+<a id="entry-1569"></a>
+## Entry 1343577782
 
 **FocusFlight Get Started Map Zoom In Animation**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/1569/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/references/1343577782/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Get Started Map Zoom In Animation” for my current project. Read Shots ID 1569 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4. Review guides/shots/1569/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Get Started Map Zoom In Animation” for my current project. Look up OpenUI reference 1343577782 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4. Review guides/references/1343577782/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ During the onboarding sequence, the initial blurred view clears to reveal a dark
 
 </details>
 
-## Entry 1568
+<a id="entry-1568"></a>
+## Entry 1979787957
 
 **Co-Star App Launch Loading Animation**　 ·　 [Play video](../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.9 s
 
-[Design guide](../guides/shots/1568/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md)
+[Design guide](../guides/references/1979787957/DESIGN.md) · [App design](../guides/apps/co-star-945c7bb5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Co-Star App Launch Loading Animation” for my current project. Read Shots ID 1568 in library/index/shots.json and inspect library/by-app/Co–Star/shots/1568-co-star-app-launch-loading-animation/video.mp4. Review guides/shots/1568/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Co-Star App Launch Loading Animation” for my current project. Look up OpenUI reference 1979787957 in library/index/shots.json and inspect library/by-app/Co–Star/shots/1568-co-star-app-launch-loading-animation/video.mp4. Review guides/references/1979787957/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Upon launching the app, a centered monochrome 3D sculpture continually morphs, t
 
 </details>
 
-## Entry 1567
+<a id="entry-1567"></a>
+## Entry 1327996219
 
 **Queue Ask AI Chat Random Prompt Interaction**　 ·　 [Play video](../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.7 s
 
-[Design guide](../guides/shots/1567/DESIGN.md) · [App design](../guides/apps/queue-movies-bf07bf4f/DESIGN.md)
+[Design guide](../guides/references/1327996219/DESIGN.md) · [App design](../guides/apps/queue-movies-bf07bf4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Ask AI Chat Random Prompt Interaction” for my current project. Read Shots ID 1567 in library/index/shots.json and inspect library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/video.mp4. Review guides/shots/1567/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Ask AI Chat Random Prompt Interaction” for my current project. Look up OpenUI reference 1327996219 in library/index/shots.json and inspect library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/video.mp4. Review guides/references/1327996219/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ In this AI movie search assistant, tapping a prompt suggestion or entering text 
 
 </details>
 
-## Entry 1563
+<a id="entry-1563"></a>
+## Entry 1985160189
 
 **GO Club AI Plan Creation Dots Animation**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1563-go-club-ai-plan-creation-dots-animation/video.mp4)　 ·　 2000 × 2000　 ·　 17.6 s
 
-[Design guide](../guides/shots/1563/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/references/1985160189/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club AI Plan Creation Dots Animation” for my current project. Read Shots ID 1563 in library/index/shots.json and inspect library/by-app/GO Club/shots/1563-go-club-ai-plan-creation-dots-animation/video.mp4. Review guides/shots/1563/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club AI Plan Creation Dots Animation” for my current project. Look up OpenUI reference 1985160189 in library/index/shots.json and inspect library/by-app/GO Club/shots/1563-go-club-ai-plan-creation-dots-animation/video.mp4. Review guides/references/1985160189/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The interaction begins with a tap on a &#x27;Continue&#x27; button, triggering a
 
 </details>
 
-## Entry 1561
+<a id="entry-1561"></a>
+## Entry 1772219988
 
 **Whistle Value Prop Animation**　 ·　 [Play video](../library/by-app/Whistle/shots/1561-whistle-value-prop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 71.7 s
 
-[Design guide](../guides/shots/1561/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
+[Design guide](../guides/references/1772219988/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Value Prop Animation” for my current project. Read Shots ID 1561 in library/index/shots.json and inspect library/by-app/Whistle/shots/1561-whistle-value-prop-animation/video.mp4. Review guides/shots/1561/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Value Prop Animation” for my current project. Look up OpenUI reference 1772219988 in library/index/shots.json and inspect library/by-app/Whistle/shots/1561-whistle-value-prop-animation/video.mp4. Review guides/references/1772219988/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ A paywall and value proposition showcase sequence presenting Whistle Ultra capab
 
 </details>
 
-## Entry 1560
+<a id="entry-1560"></a>
+## Entry 1606983070
 
 **Whistle Plan Selection Interaction**　 ·　 [Play video](../library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 26.4 s
 
-[Design guide](../guides/shots/1560/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
+[Design guide](../guides/references/1606983070/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Plan Selection Interaction” for my current project. Read Shots ID 1560 in library/index/shots.json and inspect library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/video.mp4. Review guides/shots/1560/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Plan Selection Interaction” for my current project. Look up OpenUI reference 1606983070 in library/index/shots.json and inspect library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/video.mp4. Review guides/references/1606983070/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ In the Whistle paywall, the user scrolls through plan features, pricing cards, a
 
 </details>
 
-## Entry 1559
+<a id="entry-1559"></a>
+## Entry 1301484419
 
 **AllTrails Plan Selection Interaction**　 ·　 [Play video](../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.9 s
 
-[Design guide](../guides/shots/1559/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
+[Design guide](../guides/references/1301484419/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AllTrails Plan Selection Interaction” for my current project. Read Shots ID 1559 in library/index/shots.json and inspect library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4. Review guides/shots/1559/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AllTrails Plan Selection Interaction” for my current project. Look up OpenUI reference 1301484419 in library/index/shots.json and inspect library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4. Review guides/references/1301484419/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ This interaction features a subscription selection screen for AllTrails. Users c
 
 </details>
 
-## Entry 1558
+<a id="entry-1558"></a>
+## Entry 1888990315
 
 **AllTrails Tab Icon Animation**　 ·　 [Play video](../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 36.3 s
 
-[Design guide](../guides/shots/1558/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
+[Design guide](../guides/references/1888990315/DESIGN.md) · [App design](../guides/apps/alltrails-026a28ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AllTrails Tab Icon Animation” for my current project. Read Shots ID 1558 in library/index/shots.json and inspect library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4. Review guides/shots/1558/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AllTrails Tab Icon Animation” for my current project. Look up OpenUI reference 1888990315 in library/index/shots.json and inspect library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4. Review guides/references/1888990315/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ In the AllTrails app, switching between categories triggers a sophisticated set 
 
 </details>
 
-## Entry 1557
+<a id="entry-1557"></a>
+## Entry 1505338957
 
 **Whistle Plus Menu Interaction**　 ·　 [Play video](../library/by-app/Whistle/shots/1557-whistle-plus-menu-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/1557/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
+[Design guide](../guides/references/1505338957/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Plus Menu Interaction” for my current project. Read Shots ID 1557 in library/index/shots.json and inspect library/by-app/Whistle/shots/1557-whistle-plus-menu-interaction/video.mp4. Review guides/shots/1557/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Plus Menu Interaction” for my current project. Look up OpenUI reference 1505338957 in library/index/shots.json and inspect library/by-app/Whistle/shots/1557-whistle-plus-menu-interaction/video.mp4. Review guides/references/1505338957/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ Upon tapping the central floating action button, the background content undergoe
 
 </details>
 
-## Entry 1556
+<a id="entry-1556"></a>
+## Entry 1447341508
 
 **Whistle Intro Card Auto Scroll Animation**　 ·　 [Play video](../library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.7 s
 
-[Design guide](../guides/shots/1556/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
+[Design guide](../guides/references/1447341508/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Intro Card Auto Scroll Animation” for my current project. Read Shots ID 1556 in library/index/shots.json and inspect library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/video.mp4. Review guides/shots/1556/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Intro Card Auto Scroll Animation” for my current project. Look up OpenUI reference 1447341508 in library/index/shots.json and inspect library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/video.mp4. Review guides/references/1447341508/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ During an onboarding goal-setting screen, a continuous auto-scrolling vertical l
 
 </details>
 
-## Entry 1555
+<a id="entry-1555"></a>
+## Entry 1351666229
 
 **FocusFlight Onboarding Sequence Scale Back Interaction**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 20.5 s
 
-[Design guide](../guides/shots/1555/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/references/1351666229/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Onboarding Sequence Scale Back Interaction” for my current project. Read Shots ID 1555 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4. Review guides/shots/1555/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Onboarding Sequence Scale Back Interaction” for my current project. Look up OpenUI reference 1351666229 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4. Review guides/references/1351666229/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The onboarding flow for FocusFlight uses a consistent depth-based transition. Wh
 
 </details>
 
-## Entry 1554
+<a id="entry-1554"></a>
+## Entry 1564182425
 
 **Namma Yatri Book Metro 3D Animation**　 ·　 [Play video](../library/by-app/Namma%20Yatri/shots/1554-namma-yatri-book-metro-3d-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/1554/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
+[Design guide](../guides/references/1564182425/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Book Metro 3D Animation” for my current project. Read Shots ID 1554 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1554-namma-yatri-book-metro-3d-animation/video.mp4. Review guides/shots/1554/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Book Metro 3D Animation” for my current project. Look up OpenUI reference 1564182425 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1554-namma-yatri-book-metro-3d-animation/video.mp4. Review guides/references/1564182425/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ The interaction features a looped 3D isometric illustration at the top of a metr
 
 </details>
 
-## Entry 1553
+<a id="entry-1553"></a>
+## Entry 1706262041
 
 **Opal Streak 1 Day to 0 Day Text Animation**　 ·　 [Play video](../library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/1553/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1706262041/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Streak 1 Day to 0 Day Text Animation” for my current project. Read Shots ID 1553 in library/index/shots.json and inspect library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/video.mp4. Review guides/shots/1553/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Streak 1 Day to 0 Day Text Animation” for my current project. Look up OpenUI reference 1706262041 in library/index/shots.json and inspect library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/video.mp4. Review guides/references/1706262041/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This interaction demonstrates a negative state change in a gamification streak. 
 
 </details>
 
-## Entry 1550
+<a id="entry-1550"></a>
+## Entry 1982329639
 
 **Arc Search Gradient Transition on Button Tap Interaction**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/shots/1550/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1982329639/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Gradient Transition on Button Tap Interaction” for my current project. Read Shots ID 1550 in library/index/shots.json and inspect library/by-app/Arc Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/video.mp4. Review guides/shots/1550/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Gradient Transition on Button Tap Interaction” for my current project. Look up OpenUI reference 1982329639 in library/index/shots.json and inspect library/by-app/Arc Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/video.mp4. Review guides/references/1982329639/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ In this onboarding flow, tapping the primary action button triggers a seamless t
 
 </details>
 
-## Entry 1549
+<a id="entry-1549"></a>
+## Entry 1459543584
 
 **Retro Premium Value Prop Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 39.7 s
 
-[Design guide](../guides/shots/1549/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/references/1459543584/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Premium Value Prop Carousel Swipe Interaction” for my current project. Read Shots ID 1549 in library/index/shots.json and inspect library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/video.mp4. Review guides/shots/1549/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Premium Value Prop Carousel Swipe Interaction” for my current project. Look up OpenUI reference 1459543584 in library/index/shots.json and inspect library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/video.mp4. Review guides/references/1459543584/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ This interaction demonstrates a premium value proposition screen where features 
 
 </details>
 
-## Entry 1548
+<a id="entry-1548"></a>
+## Entry 1817746916
 
 **Perplexity Enterprise Max Chat Golden Stroke Animation**　 ·　 [Play video](../library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/1548/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1817746916/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Enterprise Max Chat Golden Stroke Animation” for my current project. Read Shots ID 1548 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/video.mp4. Review guides/shots/1548/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Enterprise Max Chat Golden Stroke Animation” for my current project. Look up OpenUI reference 1817746916 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/video.mp4. Review guides/references/1817746916/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ Upon tapping the input field to begin a search or query, a premium golden border
 
 </details>
 
-## Entry 1546
+<a id="entry-1546"></a>
+## Entry 1688949229
 
 **Retro Profile Member Since Circular Text Animation**　 ·　 [Play video](../library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/1546/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/references/1688949229/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Profile Member Since Circular Text Animation” for my current project. Read Shots ID 1546 in library/index/shots.json and inspect library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/video.mp4. Review guides/shots/1546/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Profile Member Since Circular Text Animation” for my current project. Look up OpenUI reference 1688949229 in library/index/shots.json and inspect library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/video.mp4. Review guides/references/1688949229/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ Upon tapping the &quot;Claim&quot; button in the settings menu, a bottom sheet s
 
 </details>
 
-## Entry 1544
+<a id="entry-1544"></a>
+## Entry 1364224040
 
 **Revolut Donate Heart Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1544/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1364224040/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Donate Heart Animation” for my current project. Read Shots ID 1544 in library/index/shots.json and inspect library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/video.mp4. Review guides/shots/1544/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Donate Heart Animation” for my current project. Look up OpenUI reference 1364224040 in library/index/shots.json and inspect library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/video.mp4. Review guides/references/1364224040/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ On the Revolut donation intro screen, a central heart graphic made of glossy, re
 
 </details>
 
-## Entry 1419
+<a id="entry-1419"></a>
+## Entry 1815314072
 
 **MD Vinyl Grid to 3D Album List Transition**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1419/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/references/1815314072/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Grid to 3D Album List Transition” for my current project. Read Shots ID 1419 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/video.mp4. Review guides/shots/1419/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Grid to 3D Album List Transition” for my current project. Look up OpenUI reference 1815314072 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/video.mp4. Review guides/references/1815314072/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ Tapping the top-right view toggle button morphs music album covers between a fla
 
 </details>
 
-## Entry 1418
+<a id="entry-1418"></a>
+## Entry 1435196038
 
 **MD Vinyl Tab Switch Queue List Transition**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/video.mp4)　 ·　 2000 × 2000　 ·　 16.0 s
 
-[Design guide](../guides/shots/1418/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/references/1435196038/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Tab Switch Queue List Transition” for my current project. Read Shots ID 1418 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/video.mp4. Review guides/shots/1418/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl Tab Switch Queue List Transition” for my current project. Look up OpenUI reference 1435196038 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/video.mp4. Review guides/references/1435196038/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

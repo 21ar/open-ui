@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gulpo](../../apps/gulpo-77a0cd3a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-2190)
+[Open UI](../../../README.md) · [Gulpo](../../apps/gulpo-77a0cd3a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1956202376)
 
-# Shots 2190 · Gulpo Apple Health Badge Water Drop Animation
+# Shots 1956202376 · Gulpo Apple Health Badge Water Drop Animation
 
 [<img src="../../../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4)
 

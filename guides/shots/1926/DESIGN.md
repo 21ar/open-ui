@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Oura](../../apps/oura-08991236/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1926)
+[Open UI](../../../README.md) · [Oura](../../apps/oura-08991236/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1200034500)
 
-# Shots 1926 · Oura Splash Text Sweep Reveal Animation
+# Shots 1200034500 · Oura Splash Text Sweep Reveal Animation
 
 [<img src="../../../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4)
 

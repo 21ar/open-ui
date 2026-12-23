@@ -1,4 +1,4 @@
-# Motion 187 · Konum by Velvele · Poster
+# Motion 4118233762 · Konum by Velvele · Poster
 
 <img src="../../../library/by-app/Konum/motion/187-konum-by-velvele/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 187 · Konum by Velvele](../../motion/187/DESIGN.md)
+- Poster · [Motion 4118233762 · Konum by Velvele](../../references/4118233762/DESIGN.md)
 
 The identity centers on a raw, scribbled logotype that feels tactile and human, animated through a frame-by-frame boiling motion that suggests constant evolution. This organic mark is applied across a minimalist yet vibrant system of yellow menus, white apparel, and utilitarian signage, creating a bridge between DIY aesthetics and modern hospitality.
 

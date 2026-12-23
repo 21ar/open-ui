@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0878)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1297988172)
 
-# Shots 0878 · Duolingo Max Reminder Bell Animation
+# Shots 1297988172 · Duolingo Max Reminder Bell Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/video.mp4)
 

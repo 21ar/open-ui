@@ -1,4 +1,4 @@
-# Shots 1568 · Co-Star App Launch Loading Animation · Poster
+# Shots 1979787957 · Co-Star App Launch Loading Animation · Poster
 
 <img src="../../../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1568 · Co-Star App Launch Loading Animation](../../shots/1568/DESIGN.md)
+- Poster · [Shots 1979787957 · Co-Star App Launch Loading Animation](../../references/1979787957/DESIGN.md)
 
 Upon launching the app, a centered monochrome 3D sculpture continually morphs, twists, and rotates through fluid geometric and organic forms against a deep dark background. The animation serves as an artistic loading state, replacing traditional spinners or progress bars with a mesmerizing visual sequence.
 

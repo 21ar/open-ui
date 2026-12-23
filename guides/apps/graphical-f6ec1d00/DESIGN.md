@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 093](../../appsites/093/DESIGN.md) · Tapping any pill cycles through alternative options (e.g., switching from &#x27;components&#x27; to &#x27;colors&#x27;, or &#x27;Cursor&#x27; to &#x27;ChatGPT&#x27;).
+- [App Sites 3974087381](../../references/3974087381/DESIGN.md) · Tapping any pill cycles through alternative options (e.g., switching from &#x27;components&#x27; to &#x27;colors&#x27;, or &#x27;Cursor&#x27; to &#x27;ChatGPT&#x27;).
 
 ## Patterns to study
 
-### [Graphical Header Pill Tap Interaction](../../appsites/093/DESIGN.md)
+### [Graphical Header Pill Tap Interaction](../../references/3974087381/DESIGN.md)
 
 [<img src="../../../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#F8F8F7` `#F5F5F4`
 
 ## All examples
 
-- [App Sites 093 · Graphical Header Pill Tap Interaction](../../appsites/093/DESIGN.md) · [Video](../../../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4)
+- [App Sites 3974087381 · Graphical Header Pill Tap Interaction](../../references/3974087381/DESIGN.md) · [Video](../../../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4)

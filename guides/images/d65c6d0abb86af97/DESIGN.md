@@ -1,4 +1,4 @@
-# Shots 1752 · ChatGPT Your Year Scribble Interaction · Poster
+# Shots 1378157725 · ChatGPT Your Year Scribble Interaction · Poster
 
 <img src="../../../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1752 · ChatGPT Your Year Scribble Interaction](../../shots/1752/DESIGN.md)
+- Poster · [Shots 1378157725 · ChatGPT Your Year Scribble Interaction](../../references/1378157725/DESIGN.md)
 
 An engaging, gamified interaction where the user rubs or scribbles across a misty, frosted gradient area to reveal a hidden text prediction. As the user drags their finger, the blurred, illegible placeholder text is cleared away to reveal crisp typography, accompanied by a trail of glowing, colorful particle sparks that follow the touch path.
 

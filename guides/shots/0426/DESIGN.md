@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Health](../../apps/health-3703cd21/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0426)
+[Open UI](../../../README.md) · [Health](../../apps/health-3703cd21/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1164932888)
 
-# Shots 0426 · Apple Health Watch Section Scroll
+# Shots 1164932888 · Apple Health Watch Section Scroll
 
 [<img src="../../../library/by-app/Health/shots/0426-apple-health-watch-section-scroll/image-0.png" width="260" alt="Reference">](../../../library/by-app/Health/shots/0426-apple-health-watch-section-scroll/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1036 · BLKJCK Bet Chips Interaction · Poster
+# Shots 1458585794 · BLKJCK Bet Chips Interaction · Poster
 
 <img src="../../../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1036 · BLKJCK Bet Chips Interaction](../../shots/1036/DESIGN.md)
+- Poster · [Shots 1458585794 · BLKJCK Bet Chips Interaction](../../references/1458585794/DESIGN.md)
 
 In this betting interface, tapping any of the chip buttons at the bottom triggers a physical-feeling motion sequence. A duplicate of the tapped chip spawns and flies upward toward the main bet display, scaling down and fading out as it travels. Simultaneously, the main bet counter increments using a smooth vertical rolling odometer effect for each digit, providing clear visual feedback of the added value.
 

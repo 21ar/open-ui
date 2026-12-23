@@ -1,4 +1,4 @@
-# Shots 0887 · Fold Successful Payment Check Animation · Poster
+# Shots 1441611695 · Fold Successful Payment Check Animation · Poster
 
 <img src="../../../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0887 · Fold Successful Payment Check Animation](../../shots/0887/DESIGN.md)
+- Poster · [Shots 1441611695 · Fold Successful Payment Check Animation](../../references/1441611695/DESIGN.md)
 
 This success state animation begins with a central green badge where a checkmark draws itself in. Simultaneously, small green circular particles burst outwards in a radial pattern, creating a celebratory feel. Following this micro-interaction, the success message and transaction details fade and slide upwards, immediately followed by the payment card details card sliding up from the bottom with a subtle springy settle.
 

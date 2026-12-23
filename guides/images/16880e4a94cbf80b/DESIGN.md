@@ -1,4 +1,4 @@
-# Shots 1644 · Pika Video Onboarding · Poster
+# Shots 1382985478 · Pika Video Onboarding · Poster
 
 <img src="../../../library/by-app/Pika/shots/1644-pika-video-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1644 · Pika Video Onboarding](../../shots/1644/DESIGN.md)
+- Poster · [Shots 1382985478 · Pika Video Onboarding](../../references/1382985478/DESIGN.md)
 
 The onboarding screen for Pika displays a continuous, looping sequence of diverse AI-generated videos in the background, showcasing the app&#x27;s capabilities. A dark, semi-transparent bottom sheet containing login options (&#x27;Continue with Phone&#x27;, social icons, and terms) remains static in the foreground. The background videos transition smoothly, using quick crossfades to cycle through different styles of AI video generation, from realistic scenes to stylized animations.
 

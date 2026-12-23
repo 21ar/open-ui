@@ -1,4 +1,4 @@
-# Shots 0038 · Dot Onboarding · Poster
+# Shots 1336985942 · Dot Onboarding · Poster
 
 <img src="../../../library/by-app/Dot/shots/0038-dot-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0038 · Dot Onboarding](../../shots/0038/DESIGN.md)
+- Poster · [Shots 1336985942 · Dot Onboarding](../../references/1336985942/DESIGN.md)
 
 Upon tapping the &#x27;Start your journey&#x27; button, the light gradient onboarding screen fades to black. Simultaneously, the central white letter card rotates slightly, shrinks, and moves to the center of the screen before completely disappearing. This transitions into a dark loading state featuring the text &#x27;Dot is reflecting on your letter...&#x27; and two organic, soft-pink blobs (the Dot logo) that spin gracefully around one another in a continuous, fluid loop.
 

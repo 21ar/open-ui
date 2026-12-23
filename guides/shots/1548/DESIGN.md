@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1548)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1817746916)
 
-# Shots 1548 · Perplexity Enterprise Max Chat Golden Stroke Animation
+# Shots 1817746916 · Perplexity Enterprise Max Chat Golden Stroke Animation
 
 [<img src="../../../library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/1548-perplexity-enterprise-max-chat-golden-stroke-animation/video.mp4)
 

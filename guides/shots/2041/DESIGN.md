@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-2041)
+[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1537470026)
 
-# Shots 2041 · Monogram Keyboard Icon Morph to Chat Input Interaction
+# Shots 1537470026 · Monogram Keyboard Icon Morph to Chat Input Interaction
 
 [<img src="../../../library/by-app/Monogram/shots/2041-monogram-keyboard-icon-morph-to-chat-input-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monogram/shots/2041-monogram-keyboard-icon-morph-to-chat-input-interaction/video.mp4)
 

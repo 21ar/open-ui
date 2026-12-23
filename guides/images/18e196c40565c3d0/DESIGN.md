@@ -1,4 +1,4 @@
-# Shots 1864 · Duolingo Copy Link Toast Bounce Interaction · Poster
+# Shots 1564132383 · Duolingo Copy Link Toast Bounce Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1864-duolingo-copy-link-toast-bounce-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1864 · Duolingo Copy Link Toast Bounce Interaction](../../shots/1864/DESIGN.md)
+- Poster · [Shots 1564132383 · Duolingo Copy Link Toast Bounce Interaction](../../references/1564132383/DESIGN.md)
 
 Upon tapping the &#x27;Copy link&#x27; button, a dark toast notification emerges from the bottom of the screen. The motion uses energetic spring physics, causing the toast to overshoot its final position and bounce slightly before settling. This tactile feedback provides a playful and clear confirmation that the link has been successfully copied to the clipboard.
 

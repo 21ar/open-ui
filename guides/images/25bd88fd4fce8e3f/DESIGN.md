@@ -1,4 +1,4 @@
-# Shots 0150 · Monopoly Go Multiplier to Auto Dice to Shield · Poster
+# Shots 1163638599 · Monopoly Go Multiplier to Auto Dice to Shield · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0150 · Monopoly Go Multiplier to Auto Dice to Shield](../../shots/0150/DESIGN.md)
+- Poster · [Shots 1163638599 · Monopoly Go Multiplier to Auto Dice to Shield](../../references/1163638599/DESIGN.md)
 
 The interaction begins with the user tapping the multiplier badge next to the main GO button. Each tap triggers a bouncy scale animation on the badge and reveals a temporary banner indicating the reward multiplier. Next, a long-press on the GO button activates the auto-roll feature, morphing the button into a green &#x27;TAP TO STOP&#x27; state. The camera zooms out to show the full board as the dice roll automatically. Upon landing on a shield tile, a vibrant, multi-layered shield graphic bursts onto the screen with a playful spring, pulses with multiplier text, and then flies up to the shield meter in the top-right corner, accompanied by particle effects.
 

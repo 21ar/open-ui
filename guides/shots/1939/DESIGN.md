@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1939)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1749962984)
 
-# Shots 1939 · Swiggy Scenes Circular Filter Menu Interaction
+# Shots 1749962984 · Swiggy Scenes Circular Filter Menu Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/video.mp4)
 

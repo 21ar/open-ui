@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0680)
+[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1224534587)
 
-# Shots 0680 · YouTube Shots Like Animation
+# Shots 1224534587 · YouTube Shots Like Animation
 
 [<img src="../../../library/by-app/YouTube/shots/0680-youtube-shots-like-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/YouTube/shots/0680-youtube-shots-like-animation/video.mp4)
 

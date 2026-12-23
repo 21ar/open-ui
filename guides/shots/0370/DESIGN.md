@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0370)
+[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1293477807)
 
-# Shots 0370 · Push Start Workout Timer Countdown Animation
+# Shots 1293477807 · Push Start Workout Timer Countdown Animation
 
 [<img src="../../../library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/video.mp4)
 

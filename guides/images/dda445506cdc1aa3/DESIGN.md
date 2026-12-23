@@ -1,4 +1,4 @@
-# Shots 1897 · Adidas Onboarding Story Stepper Interaction · Poster
+# Shots 1333912452 · Adidas Onboarding Story Stepper Interaction · Poster
 
 <img src="../../../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1897 · Adidas Onboarding Story Stepper Interaction](../../shots/1897/DESIGN.md)
+- Poster · [Shots 1333912452 · Adidas Onboarding Story Stepper Interaction](../../references/1333912452/DESIGN.md)
 
 The onboarding flow uses a segmented progress bar at the top, reminiscent of social media stories, to guide users through permissions and preferences. When a user taps the primary action button, the current screen&#x27;s content fades out completely before the next screen&#x27;s elements fade in. This sequential fade-out and fade-in transition keeps the interface clean and focused, preventing visual overlap. System permission dialogs are triggered seamlessly between these transitions, and the final step presents a clean list of shopping preferences that instantly advances the user upon selection.
 

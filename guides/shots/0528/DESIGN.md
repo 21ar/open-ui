@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Safari](../../apps/safari-424dd456/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0528)
+[Open UI](../../../README.md) · [Safari](../../apps/safari-424dd456/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1619147948)
 
-# Shots 0528 · Apple Safari Hide Items Animation
+# Shots 1619147948 · Apple Safari Hide Items Animation
 
 [<img src="../../../library/by-app/Safari/shots/0528-safari-hide-items-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Safari/shots/0528-safari-hide-items-animation/video.mp4)
 

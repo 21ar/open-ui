@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0710)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1990791359)
 
-# Shots 0710 · Retro Text Flip Animation in Page Transition
+# Shots 1990791359 · Retro Text Flip Animation in Page Transition
 
 [<img src="../../../library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/video.mp4)
 

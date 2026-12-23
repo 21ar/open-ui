@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Bread](../../apps/bread-c61eb5df/DESIGN.md)
-- Supporting image · [App Sites 076 · Bread Daily Points Card Scratch Interaction](../../appsites/076/DESIGN.md)
+- Supporting image · [App Sites 3291901830 · Bread Daily Points Card Scratch Interaction](../../references/3291901830/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

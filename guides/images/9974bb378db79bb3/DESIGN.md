@@ -1,4 +1,4 @@
-# Shots 0837 · Pinterest Add Widget Tooltip Animation in Sheet · Poster
+# Shots 1077198376 · Pinterest Add Widget Tooltip Animation in Sheet · Poster
 
 <img src="../../../library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0837 · Pinterest Add Widget Tooltip Animation in Sheet](../../shots/0837/DESIGN.md)
+- Poster · [Shots 1077198376 · Pinterest Add Widget Tooltip Animation in Sheet](../../references/1077198376/DESIGN.md)
 
 This onboarding flow uses an animated slideshow inside a bottom sheet to guide users through adding a widget. When the user taps &#x27;Learn how&#x27;, the sheet transitions to Step 1. Each step features a clean, flat-style mobile phone illustration with a simulated hand cursor performing the necessary gestures (long-pressing, tapping &#x27;+&#x27;, searching, and adding). The transitions between steps slide horizontally, while the internal illustrations use playful, springy animations to demonstrate the OS-level actions.
 

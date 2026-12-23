@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ojala/motion/119-ojala-by-wedge/video.mp4"><img src="../library/by-app/Ojala/motion/119-ojala-by-wedge/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-ojala-8330673b.md"><strong>Ojala</strong></a><br><a href="../browse/motion-8.md#entry-119">Ojala by Wedge</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ojala/motion/119-ojala-by-wedge/video.mp4"><img src="../library/by-app/Ojala/motion/119-ojala-by-wedge/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-ojala-8330673b.md"><strong>Ojala</strong></a><br><a href="../browse/motion-8.md#entry-4434307167">Ojala by Wedge</a></td></tr>
 </table>
 

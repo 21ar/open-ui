@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Weather](../../apps/not-boring-weather-9a3b2e9f/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1983)
+[Open UI](../../../README.md) · [Not Boring Weather](../../apps/not-boring-weather-9a3b2e9f/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1684705223)
 
-# Shots 1983 · Not Boring Weather Cloudburst Pop Interaction
+# Shots 1684705223 · Not Boring Weather Cloudburst Pop Interaction
 
 [<img src="../../../library/by-app/Not%20Boring%20Weather/shots/1983-not-boring-weather-cloudburst-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Weather/shots/1983-not-boring-weather-cloudburst-pop-interaction/video.mp4)
 

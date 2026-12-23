@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zero](../../apps/zero-afc6c457/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-084)
+[Open UI](../../../README.md) · [Zero](../../apps/zero-afc6c457/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3322050537)
 
-# App Sites 084 · Zero Interactive Story Scroll Tap Interaction
+# App Sites 3322050537 · Zero Interactive Story Scroll Tap Interaction
 
 [<img src="../../../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/video.mp4)
 

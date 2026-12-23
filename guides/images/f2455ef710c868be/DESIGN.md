@@ -1,4 +1,4 @@
-# Shots 0412 · Peace Out Timer Screen Animation · Poster
+# Shots 1676497328 · Peace Out Timer Screen Animation · Poster
 
 <img src="../../../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0412 · Peace Out Timer Screen Animation](../../shots/0412/DESIGN.md)
+- Poster · [Shots 1676497328 · Peace Out Timer Screen Animation](../../references/1676497328/DESIGN.md)
 
 The interaction begins on a vibrant red radial gradient screen with the text &#x27;tap to start&#x27;. Upon tapping, the background dramatically shrinks and collapses inward like a black hole, fading into a dark, minimalist timer interface. The timer counts up in a calm, dark environment. When the session ends, a similar reverse animation occurs: a purple-to-blue radial gradient expands outward from the center, filling the screen and revealing the text &#x27;peace out&#x27; in a smooth, immersive transition.
 

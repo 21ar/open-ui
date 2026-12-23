@@ -8,6 +8,8 @@
 
 Rapido connects riders with bike taxis, auto rickshaws, and cabs for city commutes. The interface features a stepped price slider with springy snapping physics and dynamic text updates.
 
+**OpenUI reference:** 2299330018
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.58 s
@@ -16,11 +18,11 @@ Bottom Sheet (1) · Button (1) · Color (1) · Fade (1) · Picker (1) · Pricing
 
 ## Input and response
 
-- [Shots 1206](../../shots/1206/DESIGN.md) · A price bidding slider where tapping increments snaps the thumb with springy physics.
+- [Shots 1632817038](../../references/1632817038/DESIGN.md) · A price bidding slider where tapping increments snaps the thumb with springy physics.
 
 ## Patterns to study
 
-### [Rapido Set Price Slider Interaction](../../shots/1206/DESIGN.md)
+### [Rapido Set Price Slider Interaction](../../references/1632817038/DESIGN.md)
 
 [<img src="../../../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#B7A05F` `#FCFCFE`
 
 ## All examples
 
-- [Shots 1206 · Rapido Set Price Slider Interaction](../../shots/1206/DESIGN.md) · [Video](../../../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/video.mp4)
+- [Shots 1632817038 · Rapido Set Price Slider Interaction](../../references/1632817038/DESIGN.md) · [Video](../../../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/video.mp4)

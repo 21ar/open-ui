@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-2020)
+[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1567507737)
 
-# Shots 2020 · Recollect Splash
+# Shots 1567507737 · Recollect Splash
 
 [<img src="../../../library/by-app/Recollect/shots/2020-recollect-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Recollect/shots/2020-recollect-splash/video.mp4)
 

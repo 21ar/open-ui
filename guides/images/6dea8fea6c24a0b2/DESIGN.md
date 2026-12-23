@@ -1,4 +1,4 @@
-# Shots 1536 · FirstClub Intro Button Progress Animation · Poster
+# Shots 1618339023 · FirstClub Intro Button Progress Animation · Poster
 
 <img src="../../../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1536 · FirstClub Intro Button Progress Animation](../../shots/1536/DESIGN.md)
+- Poster · [Shots 1618339023 · FirstClub Intro Button Progress Animation](../../references/1618339023/DESIGN.md)
 
 This onboarding sequence utilizes a primary CTA button as a visual timer. A green progress bar fills the button&#x27;s background, acting as a trigger for sequential content updates in the main view. Each transition features staggered text reveals and product photography that slides into position. Users can also manually swipe through the slides, which instantly updates the progress bar&#x27;s state. The sequence concludes with a centered logo reveal.
 

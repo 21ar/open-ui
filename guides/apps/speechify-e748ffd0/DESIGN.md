@@ -8,6 +8,8 @@
 
 Speechify is a text to speech reader for documents and books. The interactions include interactive bottom sheet sliders, staggered list animations, and sliding document import sheets.
 
+**OpenUI reference:** 2796194596
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 9.50 s
@@ -16,24 +18,24 @@ Button (3) · Tap (3) · Bottom Sheet (2) · Slide (2) · Spring Physics (2) · 
 
 ## Input and response
 
-- [Shots 0503](../../shots/0503/DESIGN.md) · The user scrolls up on the sheet to reveal additional import sources like Google Drive and Dropbox, which smoothly slide into view.
-- [Shots 0508](../../shots/0508/DESIGN.md) · When the user taps the speed badge in the player, a bottom sheet slides up to reveal speed controls.
+- [Shots 1084018176](../../references/1084018176/DESIGN.md) · The user scrolls up on the sheet to reveal additional import sources like Google Drive and Dropbox, which smoothly slide into view.
+- [Shots 1284835893](../../references/1284835893/DESIGN.md) · When the user taps the speed badge in the player, a bottom sheet slides up to reveal speed controls.
 
 ## Patterns to study
 
-### [Speechify Onboarding](../../shots/0505/DESIGN.md)
+### [Speechify Onboarding](../../references/1079206688/DESIGN.md)
 
 [<img src="../../../library/by-app/Speechify/shots/0505-speechify-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4)
 
 The onboarding experience uses delightful, high-energy animations to communicate value. On the first screen, a stack of books representing reading speed rapidly builds itself book-by-book with a bouncy, staggered animation, while key text is highlighted with a smooth background draw-in. On the second screen, a cute yellow mascot wearing headphones gently bounces with pulsing soundwave graphics to create a friendly, welcoming atmosphere during the setup process.
 
-### [Speechify Speed Slider](../../shots/0508/DESIGN.md)
+### [Speechify Speed Slider](../../references/1284835893/DESIGN.md)
 
 [<img src="../../../library/by-app/Speechify/shots/0508-speechify-speed-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4)
 
 When the user taps the speed badge in the player, a bottom sheet slides up to reveal speed controls. The interface features a prominent vertical slider on the right, which the user can drag to adjust playback speed from slow to extremely fast. As the slider is scrubbed, the fill level animates smoothly, and the textual speed multiplier, words-per-minute count, and productivity boost percentage update in real-time. Crucially, the app provides instant audio feedback, playing a looped speech preview at the selected speed to help the user gauge their preference before committing.
 
-### [Speechify Add Document Sheet](../../shots/0503/DESIGN.md)
+### [Speechify Add Document Sheet](../../references/1084018176/DESIGN.md)
 
 [<img src="../../../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#FDFDFD` `#EFF2F7` `#F0F3F8`
 
 ## All examples
 
-- [Shots 0508 · Speechify Speed Slider](../../shots/0508/DESIGN.md) · [Video](../../../library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4)
-- [Shots 0505 · Speechify Onboarding](../../shots/0505/DESIGN.md) · [Video](../../../library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4)
-- [Shots 0503 · Speechify Add Document Sheet](../../shots/0503/DESIGN.md) · [Video](../../../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4)
+- [Shots 1284835893 · Speechify Speed Slider](../../references/1284835893/DESIGN.md) · [Video](../../../library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4)
+- [Shots 1079206688 · Speechify Onboarding](../../references/1079206688/DESIGN.md) · [Video](../../../library/by-app/Speechify/shots/0505-speechify-onboarding/video.mp4)
+- [Shots 1084018176 · Speechify Add Document Sheet](../../references/1084018176/DESIGN.md) · [Video](../../../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4)

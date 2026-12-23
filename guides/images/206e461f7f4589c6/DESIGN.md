@@ -1,4 +1,4 @@
-# Motion 186 · QSAM by M-N Associates · Supporting image
+# Motion 4981306672 · QSAM by M-N Associates · Supporting image
 
 <img src="../../../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/image-1.svg" width="320" alt="Reference">
 
@@ -8,9 +8,9 @@ Inspect the linked image for color and proportion.
 
 ## Context
 
-- Supporting image · [Motion 186 · QSAM by M-N Associates](../../motion/186/DESIGN.md)
-- Supporting image · [Motion 183 · The Rampant Club by M-N Associates](../../motion/183/DESIGN.md)
-- Supporting image · [Motion 134 · Tabbbb by M-N Associates](../../motion/134/DESIGN.md)
+- Supporting image · [Motion 4981306672 · QSAM by M-N Associates](../../references/4981306672/DESIGN.md)
+- Supporting image · [Motion 4297158418 · The Rampant Club by M-N Associates](../../references/4297158418/DESIGN.md)
+- Supporting image · [Motion 4953974251 · Tabbbb by M-N Associates](../../references/4953974251/DESIGN.md)
 
 The identity for Quang San Art Museum (QSAM) is built around a rigid typographic grid that frames classical and modern Vietnamese art. Motion is characterized by rapid, rhythmic cuts between architectural blueprints, close-ups of oil paintings, and a square-contained wordmark that masks and shifts. The visual language balances a traditional deep red and cream palette with modern, bold sans-serif typography that scales and slides to reveal exhibition details across digital and environmental applications.
 

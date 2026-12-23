@@ -1,4 +1,4 @@
-# Shots 0624 · Shuffles Animator Welcome Tooltip Animation · Poster
+# Shots 1437833238 · Shuffles Animator Welcome Tooltip Animation · Poster
 
 <img src="../../../library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0624 · Shuffles Animator Welcome Tooltip Animation](../../shots/0624/DESIGN.md)
+- Poster · [Shots 1437833238 · Shuffles Animator Welcome Tooltip Animation](../../references/1437833238/DESIGN.md)
 
 The onboarding tooltip card features a playful, looping instructional animation that explains how to use the &#x27;Animator&#x27; feature. A simulated hand cursor guides the user by tapping and dragging an ice cream sticker from one frame to another, showing how to reposition objects. It then transitions to show a dinosaur sticker being animated in the same manner. The hand cursor&#x27;s movement is smooth and realistically mimics touch gestures like dragging and releasing, while the frames update in sequence to visually demonstrate the concept of frame-by-frame animation.
 

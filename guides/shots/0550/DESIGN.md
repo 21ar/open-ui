@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Phantom](../../apps/phantom-023f16c0/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0550)
+[Open UI](../../../README.md) · [Phantom](../../apps/phantom-023f16c0/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1090025629)
 
-# Shots 0550 · Phantom Bottom Tabs Icon Animation
+# Shots 1090025629 · Phantom Bottom Tabs Icon Animation
 
 [<img src="../../../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4)
 

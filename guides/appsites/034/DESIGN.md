@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Todd Hamilton](../../apps/todd-hamilton-e0610c8d/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-034)
+[Open UI](../../../README.md) · [Todd Hamilton](../../apps/todd-hamilton-e0610c8d/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3275713340)
 
-# App Sites 034 · Todd Hamilton Retro Mac Page Zoom Interaction
+# App Sites 3275713340 · Todd Hamilton Retro Mac Page Zoom Interaction
 
 [<img src="../../../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4)
 

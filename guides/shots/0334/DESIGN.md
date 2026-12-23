@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0334)
+[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1189090252)
 
-# Shots 0334 · Duolingo ABC Loading and Permission Popup
+# Shots 1189090252 · Duolingo ABC Loading and Permission Popup
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4)
 

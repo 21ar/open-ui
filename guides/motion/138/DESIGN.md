@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Weekend](../../apps/weekend-0a4171b1/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-138)
+[Open UI](../../../README.md) · [Weekend](../../apps/weekend-0a4171b1/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4357794771)
 
-# Motion 138 · Weekend by Jekyll
+# Motion 4357794771 · Weekend by Jekyll
 
 [<img src="../../../library/by-app/Weekend/motion/138-weekend-by-jekyll/image-2.png" width="260" alt="Reference">](../../../library/by-app/Weekend/motion/138-weekend-by-jekyll/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0351)
+[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1951427957)
 
-# Shots 0351 · OK Video Action Menu
+# Shots 1951427957 · OK Video Action Menu
 
 [<img src="../../../library/by-app/OK%20Video/shots/0351-ok-video-action-menu/image-0.png" width="260" alt="Reference">](../../../library/by-app/OK%20Video/shots/0351-ok-video-action-menu/video.mp4)
 

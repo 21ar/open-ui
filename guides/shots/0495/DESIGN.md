@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0495)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1119296000)
 
-# Shots 0495 · Blinkit Tab Icon Animation
+# Shots 1119296000 · Blinkit Tab Icon Animation
 
 [<img src="../../../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/video.mp4)
 

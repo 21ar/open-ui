@@ -8,6 +8,8 @@
 
 ID is a messaging app for friends to chat on an unlimited canvas. The interactions include fade transitions and system permission popups.
 
+**OpenUI reference:** 2915536875
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.18 s
@@ -16,7 +18,7 @@ Color (1) · Fade (1) · Illustration (1) · Loading (1) · Onboarding (1) · Pe
 
 ## Patterns to study
 
-### [ID Splash Permission Popup](../../shots/0249/DESIGN.md)
+### [ID Splash Permission Popup](../../references/1003574554/DESIGN.md)
 
 [<img src="../../../library/by-app/ID/shots/0249-id-splash-permission-popup/image-0.png" width="184" alt="Reference">](../../../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#EEE8E7` `#E4DEDD` `#ECE6E5`
 
 ## All examples
 
-- [Shots 0249 · ID Splash Permission Popup](../../shots/0249/DESIGN.md) · [Video](../../../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4)
+- [Shots 1003574554 · ID Splash Permission Popup](../../references/1003574554/DESIGN.md) · [Video](../../../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4)

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Hatching Dragons](../../apps/hatching-dragons-9b9776ed/DESIGN.md)
-- Supporting image · [Motion 091 · Hatching Dragons by Kind Studio](../../motion/091/DESIGN.md)
+- Supporting image · [Motion 4901429501 · Hatching Dragons by Kind Studio](../../references/4901429501/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

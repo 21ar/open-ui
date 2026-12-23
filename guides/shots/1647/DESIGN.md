@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Watch](../../apps/watch-d91ebf58/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1647)
+[Open UI](../../../README.md) · [Watch](../../apps/watch-d91ebf58/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1866481142)
 
-# Shots 1647 · Watch Setup Apple Watch Camera Scan Interaction
+# Shots 1866481142 · Watch Setup Apple Watch Camera Scan Interaction
 
 [<img src="../../../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/video.mp4)
 

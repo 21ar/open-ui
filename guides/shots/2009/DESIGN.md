@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Avec](../../apps/avec-1c71daf7/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2009)
+[Open UI](../../../README.md) · [Avec](../../apps/avec-1c71daf7/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1196311687)
 
-# Shots 2009 · Avec Email Clean Stack Up Timeline Animation
+# Shots 1196311687 · Avec Email Clean Stack Up Timeline Animation
 
 [<img src="../../../library/by-app/Avec/shots/2009-avec-email-clean-stack-up-timeline-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Avec/shots/2009-avec-email-clean-stack-up-timeline-animation/video.mp4)
 

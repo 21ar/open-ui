@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Arrive](../../apps/arrive-342a8575/DESIGN.md)
-- Supporting image · [Motion 016 · Arrive by Bold Scandinavia](../../motion/016/DESIGN.md)
+- Supporting image · [Motion 4042351408 · Arrive by Bold Scandinavia](../../references/4042351408/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

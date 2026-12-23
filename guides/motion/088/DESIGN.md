@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Reci](../../apps/reci-dc9ba614/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-088)
+[Open UI](../../../README.md) · [Reci](../../apps/reci-dc9ba614/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4722148460)
 
-# Motion 088 · Reci by OB Studio
+# Motion 4722148460 · Reci by OB Studio
 
 [<img src="../../../library/by-app/Reci/motion/088-reci-by-ob-studio/image-1.png" width="260" alt="Reference">](../../../library/by-app/Reci/motion/088-reci-by-ob-studio/video.mp4)
 

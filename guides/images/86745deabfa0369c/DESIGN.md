@@ -1,4 +1,4 @@
-# Shots 0076 · Skratch Onboarding Slides · Poster
+# Shots 1153362929 · Skratch Onboarding Slides · Poster
 
 <img src="../../../library/by-app/Skratch/shots/0076-skratch-onboarding-slides/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0076 · Skratch Onboarding Slides](../../shots/0076/DESIGN.md)
+- Poster · [Shots 1153362929 · Skratch Onboarding Slides](../../references/1153362929/DESIGN.md)
 
 The onboarding flow begins with a clean splash screen that transitions smoothly into a series of vibrant, color-coded slides. Each slide showcases a core feature with tailored animations: the first slide highlights countries on a world map in a staggered sequence; the second drops map pins with a bouncy spring effect; the third features an auto-scrolling horizontal carousel of destination cards and utility icons; and the final slide animates circular progress indicators within statistical cards. The transitions between slides are seamless, using distinct background colors to segment the features while maintaining a playful, energetic tone.
 

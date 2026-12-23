@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4"><img src="../library/by-app/Grafana/motion/007-grafana-by-hex/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-grafana-2fe5da1f.md"><strong>Grafana</strong></a><br><a href="../browse/motion-3.md#entry-007">Grafana by HEX</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4"><img src="../library/by-app/Grafana/motion/007-grafana-by-hex/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-grafana-2fe5da1f.md"><strong>Grafana</strong></a><br><a href="../browse/motion-3.md#entry-4515687631">Grafana by HEX</a></td></tr>
 </table>
 

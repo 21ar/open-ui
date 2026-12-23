@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1889)
+[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1630284011)
 
-# Shots 1889 · Elevate Wrong Answer Words Collapse Interaction
+# Shots 1630284011 · Elevate Wrong Answer Words Collapse Interaction
 
 [<img src="../../../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/video.mp4)
 

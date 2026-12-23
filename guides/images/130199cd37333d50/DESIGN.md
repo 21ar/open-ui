@@ -1,4 +1,4 @@
-# Shots 1111 · GO Club Splash · Poster
+# Shots 1554372308 · GO Club Splash · Poster
 
 <img src="../../../library/by-app/GO%20Club/shots/1111-go-club-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1111 · GO Club Splash](../../shots/1111/DESIGN.md)
+- Poster · [Shots 1554372308 · GO Club Splash](../../references/1554372308/DESIGN.md)
 
 The splash screen begins with a minimalist white loading arc spinning on a solid blue background. Upon loading completion, the arc smoothly morphs and expands outward to form the outer boundary of the &#x27;GO&#x27; logo. Concurrently, the inner letters scale up from the center, settling into place with a subtle springy overshoot to create a continuous and engaging transition from loading state to brand identity.
 

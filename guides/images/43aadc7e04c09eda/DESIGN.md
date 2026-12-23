@@ -1,4 +1,4 @@
-# Shots 0449 · GrowPal Watch Scroll · Poster
+# Shots 1810721124 · GrowPal Watch Scroll · Poster
 
 <img src="../../../library/by-app/GrowPal/shots/0449-growpal-watch-scroll/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0449 · GrowPal Watch Scroll](../../shots/0449/DESIGN.md)
+- Poster · [Shots 1810721124 · GrowPal Watch Scroll](../../references/1810721124/DESIGN.md)
 
 This watch interaction showcases a vertical paging scroll between colorful health metrics screens, followed by a list view navigation. Users scroll vertically to snap between full-screen metric cards (Perfect Day, Drink Water, Walk, Sleep, Burn Calories), each featuring custom illustrations, vibrant background colors, and animated progress rings or graphs. Tapping a card in the list view triggers a smooth transition that scales and fades into the detailed metric view.
 

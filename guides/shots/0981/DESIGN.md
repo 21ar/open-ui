@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0981)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1110269482)
 
-# Shots 0981 · Monopoly Go Cloud Fade Out Animation
+# Shots 1110269482 · Monopoly Go Cloud Fade Out Animation
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0981-monopoly-go-cloud-fade-out-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0981-monopoly-go-cloud-fade-out-animation/video.mp4)
 

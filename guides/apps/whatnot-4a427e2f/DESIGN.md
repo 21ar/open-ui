@@ -8,6 +8,8 @@
 
 Whatnot is a live shopping marketplace where users buy and sell collectibles, fashion, and everyday goods. Its onboarding uses a dynamic collage that transitions directly into the sign up screen.
 
+**OpenUI reference:** 2631915737
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.78 s
@@ -16,7 +18,7 @@ Button (1) · Fade (1) · Get Started (1) · Intro (1) · Logo (1) · Onboarding
 
 ## Patterns to study
 
-### [Whatnot Splash Animation](../../shots/2132/DESIGN.md)
+### [Whatnot Splash Animation](../../references/1009572936/DESIGN.md)
 
 [<img src="../../../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#D0B410` `#0C0A03` `#CAAF13`
 
 ## All examples
 
-- [Shots 2132 · Whatnot Splash Animation](../../shots/2132/DESIGN.md) · [Video](../../../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4)
+- [Shots 1009572936 · Whatnot Splash Animation](../../references/1009572936/DESIGN.md) · [Video](../../../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4)

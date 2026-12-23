@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0825)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1533935253)
 
-# Shots 0825 · Apple Wallpapers Swipe Interaction
+# Shots 1533935253 · Apple Wallpapers Swipe Interaction
 
 [<img src="../../../library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/video.mp4)
 

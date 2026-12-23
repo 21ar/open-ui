@@ -1,4 +1,4 @@
-# Shots 2049 · Opal Code Copied Text Pop Interaction · Poster
+# Shots 1138196736 · Opal Code Copied Text Pop Interaction · Poster
 
 <img src="../../../library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2049 · Opal Code Copied Text Pop Interaction](../../shots/2049/DESIGN.md)
+- Poster · [Shots 1138196736 · Opal Code Copied Text Pop Interaction](../../references/1138196736/DESIGN.md)
 
 Upon tapping the referral code element, the alphanumeric code characters scale up and bounce into place letter-by-letter with a pronounced spring stagger, replacing the code with the text COPIED.
 

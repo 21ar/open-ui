@@ -1,4 +1,4 @@
-# Shots 1954 · Google Gemini Response Gradient Animation · Poster
+# Shots 1568317041 · Google Gemini Response Gradient Animation · Poster
 
 <img src="../../../library/by-app/Google%20Gemini/shots/1954-google-gemini-response-gradient-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1954 · Google Gemini Response Gradient Animation](../../shots/1954/DESIGN.md)
+- Poster · [Shots 1568317041 · Google Gemini Response Gradient Animation](../../references/1568317041/DESIGN.md)
 
 The interaction triggers an AI greeting that fades and slides up into the chat area. Simultaneously, the background undergoes a smooth color transition from blue to green to amber, creating an atmospheric glow. The header text and icons subtly shift their luminosity to match the background. In the bottom right corner, a voice waveform pill expands from the input field, providing a visual indicator of the assistant&#x27;s active state.
 

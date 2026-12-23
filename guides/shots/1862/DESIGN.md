@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1862)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1285168486)
 
-# Shots 1862 · CRED 3D Gold Vault Animation
+# Shots 1285168486 · CRED 3D Gold Vault Animation
 
 [<img src="../../../library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/video.mp4)
 

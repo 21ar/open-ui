@@ -4,7 +4,7 @@
 
 # Pico Cam
 
-[Read DESIGN.md](../guides/apps/pico-cam-dfdc3016/DESIGN.md)
+**Reference 2748047571** · [Read DESIGN.md](../guides/references/2748047571/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4"><img src="../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pico-cam-dfdc3016.md"><strong>Pico Cam</strong></a><br><a href="../browse/shots-78.md#entry-2010">Pico Cam Pull Down Notch Camera Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4"><img src="../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pico-cam-dfdc3016.md"><strong>Pico Cam</strong></a><br><a href="../browse/shots-33.md#entry-2007">Pico Cam Shake and Swipe Coach Mark Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4"><img src="../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pico-cam-dfdc3016.md"><strong>Pico Cam</strong></a><br><a href="../browse/shots-78.md#entry-1356910711">Pico Cam Pull Down Notch Camera Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4"><img src="../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pico-cam-dfdc3016.md"><strong>Pico Cam</strong></a><br><a href="../browse/shots-33.md#entry-1349404486">Pico Cam Shake and Swipe Coach Mark Animation</a></td></tr>
 </table>
 

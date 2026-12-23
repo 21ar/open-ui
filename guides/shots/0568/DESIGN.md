@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superchat](../../apps/superchat-9097dcd1/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0568)
+[Open UI](../../../README.md) · [Superchat](../../apps/superchat-9097dcd1/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1031163873)
 
-# Shots 0568 · Superchat Message Text Size Slider
+# Shots 1031163873 · Superchat Message Text Size Slider
 
 [<img src="../../../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4)
 

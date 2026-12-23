@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Co–Star](../../apps/co-star-945c7bb5/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1844)
+[Open UI](../../../README.md) · [Co–Star](../../apps/co-star-945c7bb5/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1532317892)
 
-# Shots 1844 · Co-Star Globe Zoom Out Animation
+# Shots 1532317892 · Co-Star Globe Zoom Out Animation
 
 [<img src="../../../library/by-app/Co%E2%80%93Star/shots/1844-co-star-globe-zoom-out-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Co%E2%80%93Star/shots/1844-co-star-globe-zoom-out-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1269)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1923201041)
 
-# Shots 1269 · Airbnb Quality Seal Animation
+# Shots 1923201041 · Airbnb Quality Seal Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/video.mp4)
 

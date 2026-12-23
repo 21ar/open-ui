@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1517)
+[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1919537183)
 
-# Shots 1517 · Spielwerk Pricing Button Text Animation
+# Shots 1919537183 · Spielwerk Pricing Button Text Animation
 
 [<img src="../../../library/by-app/Spielwerk/shots/1517-spielwerk-pricing-button-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spielwerk/shots/1517-spielwerk-pricing-button-text-animation/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Neuecast is a podcast player for finding, organizing, and listening to audio shows. The app features scroll-driven transitions that collapse full-screen players into sticky mini players, alongside morphing bottom tabs.
 
+**OpenUI reference:** 2789904643
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 5.54 s
@@ -16,17 +18,17 @@ Button (2) · Icon (2) · Morph (2) · Slide (2) · Spring Physics (2) · Text (
 
 ## Input and response
 
-- [Shots 1162](../../shots/1162/DESIGN.md) · When the user scrolls down on the podcast episode notes, the full-screen player smoothly collapses.
+- [Shots 1255459263](../../references/1255459263/DESIGN.md) · When the user scrolls down on the podcast episode notes, the full-screen player smoothly collapses.
 
 ## Patterns to study
 
-### [Neuecast Bottom Tabs Swipe Interaction](../../shots/1023/DESIGN.md)
+### [Neuecast Bottom Tabs Swipe Interaction](../../references/1817742964/DESIGN.md)
 
 [<img src="../../../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4)
 
 In this bottom navigation bar interaction, switching tabs triggers a fluid transition where the active tab indicator, a rounded pill containing both the icon and text, morphs and slides horizontally to the new selection. As the active state moves, the text label of the previous tab fades out and collapses, while the new tab&#x27;s label expands and fades in. The transition is driven by a spring-like physics curve, giving the sliding pill a subtle elastic stretch and overshoot. The main content area simultaneously slides horizontally to match the selected tab.
 
-### [Neuecast Snap Scroll Convert to Mini Player Interaction](../../shots/1162/DESIGN.md)
+### [Neuecast Snap Scroll Convert to Mini Player Interaction](../../references/1255459263/DESIGN.md)
 
 [<img src="../../../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#100D11` `#F2EFF4` `#111011`
 
 ## All examples
 
-- [Shots 1162 · Neuecast Snap Scroll Convert to Mini Player Interaction](../../shots/1162/DESIGN.md) · [Video](../../../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4)
-- [Shots 1023 · Neuecast Bottom Tabs Swipe Interaction](../../shots/1023/DESIGN.md) · [Video](../../../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4)
+- [Shots 1255459263 · Neuecast Snap Scroll Convert to Mini Player Interaction](../../references/1255459263/DESIGN.md) · [Video](../../../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4)
+- [Shots 1817742964 · Neuecast Bottom Tabs Swipe Interaction](../../references/1817742964/DESIGN.md) · [Video](../../../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4)

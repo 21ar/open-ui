@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fermat/motion/174-fermat-by-office-of-overview/video.mp4"><img src="../library/by-app/Fermat/motion/174-fermat-by-office-of-overview/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-fermat-b3cbc43b.md"><strong>Fermat</strong></a><br><a href="../browse/motion-5.md#entry-174">Fermat by Office of Overview</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fermat/motion/174-fermat-by-office-of-overview/video.mp4"><img src="../library/by-app/Fermat/motion/174-fermat-by-office-of-overview/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-fermat-b3cbc43b.md"><strong>Fermat</strong></a><br><a href="../browse/motion-5.md#entry-4650652686">Fermat by Office of Overview</a></td></tr>
 </table>
 

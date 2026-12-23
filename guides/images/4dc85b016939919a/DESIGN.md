@@ -1,4 +1,4 @@
-# Motion 099 · fatty15 by Design Dept® · Poster
+# Motion 4210458294 · fatty15 by Design Dept® · Poster
 
 <img src="../../../library/by-app/fatty15/motion/099-fatty15-by-design-dept/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 099 · fatty15 by Design Dept®](../../motion/099/DESIGN.md)
+- Poster · [Motion 4210458294 · fatty15 by Design Dept®](../../references/4210458294/DESIGN.md)
 
 The identity for fatty15 pairs a friendly lowercase sans-serif wordmark with a natural palette of sage green, forest green, warm white, and wood textures. Across the showcase, cardboard and dark green packaging boxes smoothly fold open to reveal supplement jars, while a capsule-shaped badge animates the 150mg dosage with rapid vertical character shuffling.
 

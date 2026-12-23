@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Inbox Monster by Verve](../../motion/123/DESIGN.md)
+### [Inbox Monster by Verve](../../references/4010899628/DESIGN.md)
 
 [<img src="../../../library/by-app/Inbox%20Monster/motion/123-an-iconic-identity-for-the-new-leaders-in-email-by-verve/image-2.png" width="184" alt="Reference">](../../../library/by-app/Inbox%20Monster/motion/123-an-iconic-identity-for-the-new-leaders-in-email-by-verve/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#ECEFF1` `#584759` `#FEFEFF`
 
 ## All examples
 
-- [Motion 123 · Inbox Monster by Verve](../../motion/123/DESIGN.md) · [Video](../../../library/by-app/Inbox%20Monster/motion/123-an-iconic-identity-for-the-new-leaders-in-email-by-verve/video.mp4)
+- [Motion 4010899628 · Inbox Monster by Verve](../../references/4010899628/DESIGN.md) · [Video](../../../library/by-app/Inbox%20Monster/motion/123-an-iconic-identity-for-the-new-leaders-in-email-by-verve/video.mp4)

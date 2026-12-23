@@ -1,4 +1,4 @@
-# Shots 0512 · MD Calculator Customize Slider Picker · Poster
+# Shots 1721186042 · MD Calculator Customize Slider Picker · Poster
 
 <img src="../../../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0512 · MD Calculator Customize Slider Picker](../../shots/0512/DESIGN.md)
+- Poster · [Shots 1721186042 · MD Calculator Customize Slider Picker](../../references/1721186042/DESIGN.md)
 
 A customization screen where dragging a horizontal slider dynamically updates the calculator preview&#x27;s color scheme. The background, button colors, and typography adapt instantly to the selected palette, providing immediate visual feedback.
 

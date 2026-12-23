@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lights Out](../../apps/lights-out-7bbd0834/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1572)
+[Open UI](../../../README.md) · [Lights Out](../../apps/lights-out-7bbd0834/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1820973818)
 
-# Shots 1572 · Lights Out Swipe to Switch Race Map Interaction
+# Shots 1820973818 · Lights Out Swipe to Switch Race Map Interaction
 
 [<img src="../../../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4)
 

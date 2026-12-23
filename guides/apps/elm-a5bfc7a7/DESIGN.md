@@ -14,11 +14,11 @@ Blue (1) · Editorial (1) · Elegant (1) · Food (1) · Handdrawn (1) · Identit
 
 ## Input and response
 
-- [Motion 170](../../motion/170/DESIGN.md) · The hand-drawn logo mark is revealed through organic drawing paths, while photography of interiors and culinary details are presented through smooth vertical scrolls and subtle fades, emphasizing a sophisticated and artisanal atmosphere.
+- [Motion 4168680998](../../references/4168680998/DESIGN.md) · The hand-drawn logo mark is revealed through organic drawing paths, while photography of interiors and culinary details are presented through smooth vertical scrolls and subtle fades, emphasizing a sophisticated and artisanal atmosphere.
 
 ## Patterns to study
 
-### [Elm by Classmate Studio](../../motion/170/DESIGN.md)
+### [Elm by Classmate Studio](../../references/4168680998/DESIGN.md)
 
 [<img src="../../../library/by-app/Elm/motion/170-elm-by-classmate-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Elm/motion/170-elm-by-classmate-studio/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#0450A1` `#1A5FA4` `#F4F9FB`
 
 ## All examples
 
-- [Motion 170 · Elm by Classmate Studio](../../motion/170/DESIGN.md) · [Video](../../../library/by-app/Elm/motion/170-elm-by-classmate-studio/video.mp4)
+- [Motion 4168680998 · Elm by Classmate Studio](../../references/4168680998/DESIGN.md) · [Video](../../../library/by-app/Elm/motion/170-elm-by-classmate-studio/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0230)
+[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1105349669)
 
-# Shots 0230 · Spoil Me Really Really Want
+# Shots 1105349669 · Spoil Me Really Really Want
 
 [<img src="../../../library/by-app/Spoil%20Me/shots/0230-spoil-me-really-really-want/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spoil%20Me/shots/0230-spoil-me-really-really-want/video.mp4)
 

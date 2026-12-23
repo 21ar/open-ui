@@ -1,4 +1,4 @@
-# Shots 1072 · Ultrahuman Winding Down Timer Text Animation · Poster
+# Shots 1395430546 · Ultrahuman Winding Down Timer Text Animation · Poster
 
 <img src="../../../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1072 · Ultrahuman Winding Down Timer Text Animation](../../shots/1072/DESIGN.md)
+- Poster · [Shots 1395430546 · Ultrahuman Winding Down Timer Text Animation](../../references/1395430546/DESIGN.md)
 
 The countdown timer features a smooth vertical rolling ticker effect. As each second ticks down, the changing digit slides vertically out of frame while the next digit slides in to replace it, accompanied by a subtle fade.
 

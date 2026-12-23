@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Carrot](../../apps/carrot-617fec0e/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0401)
+[Open UI](../../../README.md) · [Carrot](../../apps/carrot-617fec0e/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1889865617)
 
-# Shots 0401 · Carrot Personality Slider
+# Shots 1889865617 · Carrot Personality Slider
 
 [<img src="../../../library/by-app/Carrot/shots/0401-carrot-personality-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Carrot/shots/0401-carrot-personality-slider/video.mp4)
 

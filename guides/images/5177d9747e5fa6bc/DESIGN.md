@@ -1,4 +1,4 @@
-# Shots 2166 · Plasma Card Details Reveal Interaction · Poster
+# Shots 1351229245 · Plasma Card Details Reveal Interaction · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2166-plasma-card-details-reveal-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2166 · Plasma Card Details Reveal Interaction](../../shots/2166/DESIGN.md)
+- Poster · [Shots 1351229245 · Plasma Card Details Reveal Interaction](../../references/1351229245/DESIGN.md)
 
 In the Plasma fintech app, a dark credit card displays masked numbers and a user name. Tapping the Reveal quick-action button below the card smoothly transitions the masked digits into the full 16-digit card number while fading in the expiration date and CVV inside the card graphic. Simultaneously, the action button icon and label crossfade to Hide. Tapping Hide reverses the animation, returning the card to its secure masked state.
 

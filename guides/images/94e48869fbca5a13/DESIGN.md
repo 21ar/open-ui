@@ -1,4 +1,4 @@
-# Shots 1067 · CRED Checking Details Animation · Poster
+# Shots 1724170773 · CRED Checking Details Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/1067-cred-checking-details-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1067 · CRED Checking Details Animation](../../shots/1067/DESIGN.md)
+- Poster · [Shots 1724170773 · CRED Checking Details Animation](../../references/1724170773/DESIGN.md)
 
 This onboarding animation visualizes the &#x27;checking your details&#x27; process. It features a stylized 3D-angled card slot from which different cards slide up and swap in sequence. Each card displays a distinct graphic: a node-link network, a profile ID card, and a credit card layout. After cycling through these states, the slot and card morph into a circular success badge with a green checkmark that scales up with a springy bounce.
 

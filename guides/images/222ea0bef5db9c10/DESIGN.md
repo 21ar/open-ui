@@ -1,4 +1,4 @@
-# Shots 1128 · Vocabulary Streak Sheet Interaction · Poster
+# Shots 1696001888 · Vocabulary Streak Sheet Interaction · Poster
 
 <img src="../../../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1128 · Vocabulary Streak Sheet Interaction](../../shots/1128/DESIGN.md)
+- Poster · [Shots 1696001888 · Vocabulary Streak Sheet Interaction](../../references/1696001888/DESIGN.md)
 
 Upon opening the commitment sheet, the central flame illustration comes to life with a gentle, looping idle animation. A secondary teal flame layer expands and morphs behind the primary pink flame, while tiny pink sparks float upward and fade out. This continuous, organic motion draws attention to the streak milestone and adds a sense of playful reward to the habit-building interface.
 

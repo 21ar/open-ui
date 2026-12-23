@@ -1,4 +1,4 @@
-# App Sites 057 · Notion Header Illustration Animation · Poster
+# App Sites 3881444642 · Notion Header Illustration Animation · Poster
 
 <img src="../../../library/by-app/Notion/appsites/057-notion-header-illustration-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 057 · Notion Header Illustration Animation](../../appsites/057/DESIGN.md)
+- Poster · [App Sites 3881444642 · Notion Header Illustration Animation](../../references/3881444642/DESIGN.md)
 
 On Notion&#x27;s mobile website landing page, the central character illustration features a subtle autoplaying animation where the eyes smoothly rotate in a continuous circular motion. Surrounded by hand-drawn iconography representing various workspace tasks, this micro-animation breathes life into the brand&#x27;s signature aesthetic while maintaining focus on the primary headline and call-to-action buttons.
 

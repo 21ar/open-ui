@@ -1,4 +1,4 @@
-# Shots 0325 · Amie Search Sheet · Poster
+# Shots 1262776232 · Amie Search Sheet · Poster
 
 <img src="../../../library/by-app/Amie/shots/0325-amie-search-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0325 · Amie Search Sheet](../../shots/0325/DESIGN.md)
+- Poster · [Shots 1262776232 · Amie Search Sheet](../../references/1262776232/DESIGN.md)
 
 When the search icon in the bottom navigation bar is tapped, a search sheet swiftly slides up from the bottom of the screen. Simultaneously, the system keyboard animates upward in perfect sync with the sheet&#x27;s arrival. The search sheet features a clean dark layout with a placeholder input field. The transition is incredibly snappy, utilizing a tight spring curve that minimizes latency and makes the search function feel instantly accessible.
 

@@ -1,4 +1,4 @@
-# Shots 0296 · Apple App Store Arcade Previews · Poster
+# Shots 1607622919 · Apple App Store Arcade Previews · Poster
 
 <img src="../../../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0296 · Apple App Store Arcade Previews](../../shots/0296/DESIGN.md)
+- Poster · [Shots 1607622919 · Apple App Store Arcade Previews](../../references/1607622919/DESIGN.md)
 
 The hero carousel at the top of the Apple App Store Arcade tab automatically transitions between featured game cards. Each transition is a smooth horizontal slide where the outgoing card slides off-screen to the left while the incoming card slides in from the right. Once a card settles, its embedded video preview begins playing seamlessly, creating an engaging, dynamic showcase. The page indicator dots at the bottom of the card update in sync with the transition.
 

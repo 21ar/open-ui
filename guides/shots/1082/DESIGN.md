@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Co–Star](../../apps/co-star-945c7bb5/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1082)
+[Open UI](../../../README.md) · [Co–Star](../../apps/co-star-945c7bb5/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1442910542)
 
-# Shots 1082 · Co-Star Loading Animation
+# Shots 1442910542 · Co-Star Loading Animation
 
 [<img src="../../../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/video.mp4)
 

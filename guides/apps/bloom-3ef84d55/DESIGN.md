@@ -8,6 +8,8 @@
 
 Bloom is a health and fitness application. The interface features a splash screen transition where a logo scales to fill the screen.
 
+**OpenUI reference:** 2734844154
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.00 s
@@ -16,7 +18,7 @@ Fade (1) · Logo (1) · Morph (1) · Reveal (1) · Sequence (1) · Shrink (1) ·
 
 ## Patterns to study
 
-### [Bloom Splash](../../shots/0235/DESIGN.md)
+### [Bloom Splash](../../references/1570727868/DESIGN.md)
 
 [<img src="../../../library/by-app/Bloom/shots/0235-bloom-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Bloom/shots/0235-bloom-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FBF9FD` `#FDF9FD` `#FDFDFD`
 
 ## All examples
 
-- [Shots 0235 · Bloom Splash](../../shots/0235/DESIGN.md) · [Video](../../../library/by-app/Bloom/shots/0235-bloom-splash/video.mp4)
+- [Shots 1570727868 · Bloom Splash](../../references/1570727868/DESIGN.md) · [Video](../../../library/by-app/Bloom/shots/0235-bloom-splash/video.mp4)

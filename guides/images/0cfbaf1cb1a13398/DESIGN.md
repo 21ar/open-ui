@@ -1,4 +1,4 @@
-# Motion 083 · Gusto by Smith &amp; Diction · Supporting image
+# Motion 4616690706 · Gusto by Smith &amp; Diction · Supporting image
 
 <img src="../../../library/by-app/Gusto/motion/083-gusto-by-smith-diction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 083 · Gusto by Smith &amp; Diction](../../motion/083/DESIGN.md)
+- Supporting image · [Motion 4616690706 · Gusto by Smith &amp; Diction](../../references/4616690706/DESIGN.md)
 
 Gusto&#x27;s brand identity balances human warmth with modern fintech clarity through energetic character illustrations and custom typography. A cycling sequence showcases a trotting piggy bank with celebratory props, an expanding grid of colorful icons, kinetic text slides featuring Gusto Brut and Gusto Matter typefaces, and smooth mobile screen card transitions.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Okuri](../../apps/okuri-a7441cb2/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2054)
+[Open UI](../../../README.md) · [Okuri](../../apps/okuri-a7441cb2/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1525449073)
 
-# Shots 2054 · Okuri Page Flip Interaction
+# Shots 1525449073 · Okuri Page Flip Interaction
 
 [<img src="../../../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4)
 

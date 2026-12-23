@@ -1,4 +1,4 @@
-# Shots 1331 · Sunlit Arrow Gyroscope Interaction · Poster
+# Shots 1197240917 · Sunlit Arrow Gyroscope Interaction · Poster
 
 <img src="../../../library/by-app/Sunlitt/shots/1331-sunlit-arrow-gyroscope-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1331 · Sunlit Arrow Gyroscope Interaction](../../shots/1331/DESIGN.md)
+- Poster · [Shots 1197240917 · Sunlit Arrow Gyroscope Interaction](../../references/1197240917/DESIGN.md)
 
 This interaction showcases real-time solar positioning using device motion and gyroscope tracking. As the user tilts and pans the device in space, a floating 3D directional arrow continuously rotates toward the sun position while spatial time badges and trajectory lines adjust with smooth parallax.
 

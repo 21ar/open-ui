@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0067)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1024906453)
 
-# Shots 0067 · Arc Search AI Generation Loader
+# Shots 1024906453 · Arc Search AI Generation Loader
 
 [<img src="../../../library/by-app/Arc%20Search/shots/0067-arc-search-ai-generation-loader/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/0067-arc-search-ai-generation-loader/video.mp4)
 

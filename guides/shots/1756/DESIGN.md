@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1756)
+[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1842505874)
 
-# Shots 1756 · Methods Posts Slider Interaction
+# Shots 1842505874 · Methods Posts Slider Interaction
 
 [<img src="../../../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/video.mp4)
 

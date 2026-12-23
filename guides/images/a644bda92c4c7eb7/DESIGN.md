@@ -1,4 +1,4 @@
-# Shots 0931 · Threads Snow Gyroscope Interaction · Poster
+# Shots 1224681200 · Threads Snow Gyroscope Interaction · Poster
 
 <img src="../../../library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0931 · Threads Snow Gyroscope Interaction](../../shots/0931/DESIGN.md)
+- Poster · [Shots 1224681200 · Threads Snow Gyroscope Interaction](../../references/1224681200/DESIGN.md)
 
 This seasonal easter egg in the Threads app introduces falling snowflake particles across the screen. The snowflakes drift downwards, but their direction and speed of fall dynamically shift in real-time as the user tilts their mobile device. This physical-to-digital connection is powered by the device&#x27;s gyroscope, creating an immersive, playful, and delightful micro-interaction that enhances the user experience during festive periods without obstructing the main content.
 

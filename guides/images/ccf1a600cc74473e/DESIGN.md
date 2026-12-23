@@ -1,4 +1,4 @@
-# Shots 2012 · Good Air Time Slider Dynamic Weather Interaction · Poster
+# Shots 1490070453 · Good Air Time Slider Dynamic Weather Interaction · Poster
 
 <img src="../../../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2012 · Good Air Time Slider Dynamic Weather Interaction](../../shots/2012/DESIGN.md)
+- Poster · [Shots 1490070453 · Good Air Time Slider Dynamic Weather Interaction](../../references/1490070453/DESIGN.md)
 
 Scrubbing or playing through the horizontal time slider along the bottom advances through hourly forecast points, triggering fluid background transitions. The sky aesthetic shifts realistically from bright daytime blue to deep starry nighttime, dawn, and back. As the slider moves, temperature values, condition labels, and contextual weather summaries crossfade and update in lockstep with time.
 

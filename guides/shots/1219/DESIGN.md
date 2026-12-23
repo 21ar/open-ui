@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1219)
+[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1330714692)
 
-# Shots 1219 · CapWords Onboarding Capture Interaction
+# Shots 1330714692 · CapWords Onboarding Capture Interaction
 
 [<img src="../../../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/video.mp4)
 

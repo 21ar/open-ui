@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/District/shots/2060-district-no-internet-connection-empty-state-animation/video.mp4"><img src="../library/by-app/District/shots/2060-district-no-internet-connection-empty-state-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-79.md#entry-2060">District No Internet Connection Empty State Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4"><img src="../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yazio-ff6e02ae.md"><strong>Yazio</strong></a><br><a href="../browse/shots-79.md#entry-2059">Yazio Mascot Apple Health Permission Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2041-monogram-keyboard-icon-morph-to-chat-input-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2041-monogram-keyboard-icon-morph-to-chat-input-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots-79.md#entry-2041">Monogram Keyboard Icon Morph to Chat Input Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-79.md#entry-2039">ChatGPT Voice Blob Gradient Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-79.md#entry-2033">Duolingo Cards Spin Mascot Word Wizard Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/video.mp4"><img src="../library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-recollect-10215d76.md"><strong>Recollect</strong></a><br><a href="../browse/shots-79.md#entry-2021">Recollect Logo Morph to Features Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/video.mp4"><img src="../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-good-air-7cdb958e.md"><strong>Good Air</strong></a><br><a href="../browse/shots-79.md#entry-2012">Good Air Time Slider Dynamic Weather Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/video.mp4"><img src="../library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-79.md#entry-1993">District Best Seats Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/video.mp4"><img src="../library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-burnbar-38163aac.md"><strong>BurnBar</strong></a><br><a href="../browse/shots-79.md#entry-1986">BurnBar Drinks Marquee Animation in Pricing Page</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/1981-x-themed-like-animation/video.mp4"><img src="../library/by-app/X/shots/1981-x-themed-like-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-79.md#entry-1981">X Themed Like Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-79.md#entry-1973">Google Gemini Input Gradient Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/video.mp4"><img src="../library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-79.md#entry-1955">Bevel Fab Icon Rotate Menu Pop Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/1954-google-gemini-response-gradient-animation/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/1954-google-gemini-response-gradient-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-79.md#entry-1954">Google Gemini Response Gradient Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-79.md#entry-1953">Cosmos Share Shots Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/video.mp4"><img src="../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-79.md#entry-1949">Google Chrome Gemini Feature Intro Sheet Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4"><img src="../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-avec-1c71daf7.md"><strong>Avec</strong></a><br><a href="../browse/shots-79.md#entry-1945">Avec Hold and Speak Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-79.md#entry-1939">Swiggy Scenes Circular Filter Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4"><img src="../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zara-3e08adeb.md"><strong>Zara</strong></a><br><a href="../browse/shots-79.md#entry-1901">Zara Menu Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/video.mp4"><img src="../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sarvam-d933135d.md"><strong>Sarvam</strong></a><br><a href="../browse/shots-79.md#entry-1894">Sarvam Indus Splash Zoom Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/video.mp4"><img src="../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spark-85f5955f.md"><strong>Spark</strong></a><br><a href="../browse/shots-79.md#entry-1866">Spark Elements Shuffle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/video.mp4"><img src="../library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-79.md#entry-1861">District Ask AI Intro Sheet Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/video.mp4"><img src="../library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-79.md#entry-1853">Eimi Card Pull Down to Star Favourite Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1851-eimi-tooltip-pop-animation/video.mp4"><img src="../library/by-app/Eimi/shots/1851-eimi-tooltip-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-79.md#entry-1851">Eimi Tooltip Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/video.mp4"><img src="../library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-79.md#entry-1850">Instagram Celebrate Reel Views Confetti Pop Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/District/shots/2060-district-no-internet-connection-empty-state-animation/video.mp4"><img src="../library/by-app/District/shots/2060-district-no-internet-connection-empty-state-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-79.md#entry-1962185361">District No Internet Connection Empty State Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4"><img src="../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yazio-ff6e02ae.md"><strong>Yazio</strong></a><br><a href="../browse/shots-79.md#entry-1405705674">Yazio Mascot Apple Health Permission Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2041-monogram-keyboard-icon-morph-to-chat-input-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2041-monogram-keyboard-icon-morph-to-chat-input-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots-79.md#entry-1537470026">Monogram Keyboard Icon Morph to Chat Input Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-79.md#entry-1334528278">ChatGPT Voice Blob Gradient Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-79.md#entry-1434288002">Duolingo Cards Spin Mascot Word Wizard Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/video.mp4"><img src="../library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-recollect-10215d76.md"><strong>Recollect</strong></a><br><a href="../browse/shots-79.md#entry-1408456696">Recollect Logo Morph to Features Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/video.mp4"><img src="../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-good-air-7cdb958e.md"><strong>Good Air</strong></a><br><a href="../browse/shots-79.md#entry-1490070453">Good Air Time Slider Dynamic Weather Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/video.mp4"><img src="../library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-79.md#entry-1807474958">District Best Seats Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/video.mp4"><img src="../library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-burnbar-38163aac.md"><strong>BurnBar</strong></a><br><a href="../browse/shots-79.md#entry-1763556621">BurnBar Drinks Marquee Animation in Pricing Page</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/1981-x-themed-like-animation/video.mp4"><img src="../library/by-app/X/shots/1981-x-themed-like-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-79.md#entry-1430661930">X Themed Like Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-79.md#entry-1636643394">Google Gemini Input Gradient Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/video.mp4"><img src="../library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-79.md#entry-1442439473">Bevel Fab Icon Rotate Menu Pop Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/1954-google-gemini-response-gradient-animation/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/1954-google-gemini-response-gradient-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-79.md#entry-1568317041">Google Gemini Response Gradient Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-79.md#entry-1691100190">Cosmos Share Shots Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/video.mp4"><img src="../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-79.md#entry-1777652546">Google Chrome Gemini Feature Intro Sheet Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4"><img src="../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-avec-1c71daf7.md"><strong>Avec</strong></a><br><a href="../browse/shots-79.md#entry-1469223142">Avec Hold and Speak Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-79.md#entry-1749962984">Swiggy Scenes Circular Filter Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4"><img src="../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zara-3e08adeb.md"><strong>Zara</strong></a><br><a href="../browse/shots-79.md#entry-1344559938">Zara Menu Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/video.mp4"><img src="../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sarvam-d933135d.md"><strong>Sarvam</strong></a><br><a href="../browse/shots-79.md#entry-1763649636">Sarvam Indus Splash Zoom Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/video.mp4"><img src="../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spark-85f5955f.md"><strong>Spark</strong></a><br><a href="../browse/shots-79.md#entry-1608218156">Spark Elements Shuffle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/video.mp4"><img src="../library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-79.md#entry-1517645632">District Ask AI Intro Sheet Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/video.mp4"><img src="../library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-79.md#entry-1881948698">Eimi Card Pull Down to Star Favourite Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1851-eimi-tooltip-pop-animation/video.mp4"><img src="../library/by-app/Eimi/shots/1851-eimi-tooltip-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-79.md#entry-1823367348">Eimi Tooltip Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/video.mp4"><img src="../library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-79.md#entry-1869282603">Instagram Celebrate Reel Views Confetti Pop Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [76](shots-76.md)　 [77](shots-77.md)　 [78](shots-78.md)　 **79**　 [80](shots-80.md)　 [81](shots-81.md)　 [82](shots-82.md)　 [91](shots-91.md)
 
-## Entry 2060
+<a id="entry-2060"></a>
+## Entry 1962185361
 
 **District No Internet Connection Empty State Animation**　 ·　 [Play video](../library/by-app/District/shots/2060-district-no-internet-connection-empty-state-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/2060/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1962185361/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District No Internet Connection Empty State Animation” for my current project. Read Shots ID 2060 in library/index/shots.json and inspect library/by-app/District/shots/2060-district-no-internet-connection-empty-state-animation/video.mp4. Review guides/shots/2060/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District No Internet Connection Empty State Animation” for my current project. Look up OpenUI reference 1962185361 in library/index/shots.json and inspect library/by-app/District/shots/2060-district-no-internet-connection-empty-state-animation/video.mp4. Review guides/references/1962185361/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This idle animation features a stylized 3D flashlight on a dark background. The 
 
 </details>
 
-## Entry 2059
+<a id="entry-2059"></a>
+## Entry 1405705674
 
 **Yazio Mascot Apple Health Permission Animation**　 ·　 [Play video](../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/2059/DESIGN.md) · [App design](../guides/apps/yazio-ff6e02ae/DESIGN.md)
+[Design guide](../guides/references/1405705674/DESIGN.md) · [App design](../guides/apps/yazio-ff6e02ae/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yazio Mascot Apple Health Permission Animation” for my current project. Read Shots ID 2059 in library/index/shots.json and inspect library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4. Review guides/shots/2059/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yazio Mascot Apple Health Permission Animation” for my current project. Look up OpenUI reference 1405705674 in library/index/shots.json and inspect library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4. Review guides/references/1405705674/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ On the Apple Health permission screen, the Yazio mascot and the Apple Health hea
 
 </details>
 
-## Entry 2041
+<a id="entry-2041"></a>
+## Entry 1537470026
 
 **Monogram Keyboard Icon Morph to Chat Input Interaction**　 ·　 [Play video](../library/by-app/Monogram/shots/2041-monogram-keyboard-icon-morph-to-chat-input-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/2041/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
+[Design guide](../guides/references/1537470026/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Keyboard Icon Morph to Chat Input Interaction” for my current project. Read Shots ID 2041 in library/index/shots.json and inspect library/by-app/Monogram/shots/2041-monogram-keyboard-icon-morph-to-chat-input-interaction/video.mp4. Review guides/shots/2041/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Keyboard Icon Morph to Chat Input Interaction” for my current project. Look up OpenUI reference 1537470026 in library/index/shots.json and inspect library/by-app/Monogram/shots/2041-monogram-keyboard-icon-morph-to-chat-input-interaction/video.mp4. Review guides/references/1537470026/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ When the keyboard dismisses, the multiline text input container collapses and tr
 
 </details>
 
-## Entry 2039
+<a id="entry-2039"></a>
+## Entry 1334528278
 
 **ChatGPT Voice Blob Gradient Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.8 s
 
-[Design guide](../guides/shots/2039/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1334528278/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Voice Blob Gradient Interaction” for my current project. Read Shots ID 2039 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/video.mp4. Review guides/shots/2039/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Voice Blob Gradient Interaction” for my current project. Look up OpenUI reference 1334528278 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/video.mp4. Review guides/references/1334528278/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ In ChatGPT voice mode, a fluid blue gradient orb gently pulses and morphs in the
 
 </details>
 
-## Entry 2033
+<a id="entry-2033"></a>
+## Entry 1434288002
 
 **Duolingo Cards Spin Mascot Word Wizard Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.6 s
 
-[Design guide](../guides/shots/2033/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1434288002/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Cards Spin Mascot Word Wizard Animation” for my current project. Read Shots ID 2033 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/video.mp4. Review guides/shots/2033/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Cards Spin Mascot Word Wizard Animation” for my current project. Look up OpenUI reference 1434288002 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/video.mp4. Review guides/references/1434288002/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon lesson completion, the interface transitions from a green splash screen to 
 
 </details>
 
-## Entry 2021
+<a id="entry-2021"></a>
+## Entry 1408456696
 
 **Recollect Logo Morph to Features Animation**　 ·　 [Play video](../library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/video.mp4)　 ·　 2160 × 2160　 ·　 19.4 s
 
-[Design guide](../guides/shots/2021/DESIGN.md) · [App design](../guides/apps/recollect-10215d76/DESIGN.md)
+[Design guide](../guides/references/1408456696/DESIGN.md) · [App design](../guides/apps/recollect-10215d76/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Recollect Logo Morph to Features Animation” for my current project. Read Shots ID 2021 in library/index/shots.json and inspect library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/video.mp4. Review guides/shots/2021/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Recollect Logo Morph to Features Animation” for my current project. Look up OpenUI reference 1408456696 in library/index/shots.json and inspect library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/video.mp4. Review guides/references/1408456696/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The animation begins with the Recollect icon mark centered on a dark screen. The
 
 </details>
 
-## Entry 2012
+<a id="entry-2012"></a>
+## Entry 1490070453
 
 **Good Air Time Slider Dynamic Weather Interaction**　 ·　 [Play video](../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 18.2 s
 
-[Design guide](../guides/shots/2012/DESIGN.md) · [App design](../guides/apps/good-air-7cdb958e/DESIGN.md)
+[Design guide](../guides/references/1490070453/DESIGN.md) · [App design](../guides/apps/good-air-7cdb958e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Good Air Time Slider Dynamic Weather Interaction” for my current project. Read Shots ID 2012 in library/index/shots.json and inspect library/by-app/Good Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/video.mp4. Review guides/shots/2012/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Good Air Time Slider Dynamic Weather Interaction” for my current project. Look up OpenUI reference 1490070453 in library/index/shots.json and inspect library/by-app/Good Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/video.mp4. Review guides/references/1490070453/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ Scrubbing or playing through the horizontal time slider along the bottom advance
 
 </details>
 
-## Entry 1993
+<a id="entry-1993"></a>
+## Entry 1807474958
 
 **District Best Seats Feature Intro Animation**　 ·　 [Play video](../library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.4 s
 
-[Design guide](../guides/shots/1993/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1807474958/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Best Seats Feature Intro Animation” for my current project. Read Shots ID 1993 in library/index/shots.json and inspect library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/video.mp4. Review guides/shots/1993/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Best Seats Feature Intro Animation” for my current project. Look up OpenUI reference 1807474958 in library/index/shots.json and inspect library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/video.mp4. Review guides/references/1807474958/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ A dark-mode centered modal card displays an electric blue glow while walking thr
 
 </details>
 
-## Entry 1986
+<a id="entry-1986"></a>
+## Entry 1763556621
 
 **BurnBar Drinks Marquee Animation in Pricing Page**　 ·　 [Play video](../library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/video.mp4)　 ·　 2160 × 2160　 ·　 14.7 s
 
-[Design guide](../guides/shots/1986/DESIGN.md) · [App design](../guides/apps/burnbar-38163aac/DESIGN.md)
+[Design guide](../guides/references/1763556621/DESIGN.md) · [App design](../guides/apps/burnbar-38163aac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BurnBar Drinks Marquee Animation in Pricing Page” for my current project. Read Shots ID 1986 in library/index/shots.json and inspect library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/video.mp4. Review guides/shots/1986/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BurnBar Drinks Marquee Animation in Pricing Page” for my current project. Look up OpenUI reference 1763556621 in library/index/shots.json and inspect library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/video.mp4. Review guides/references/1763556621/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The paywall screen features an automated, continuously scrolling ticker of color
 
 </details>
 
-## Entry 1981
+<a id="entry-1981"></a>
+## Entry 1430661930
 
 **X Themed Like Animation**　 ·　 [Play video](../library/by-app/X/shots/1981-x-themed-like-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/shots/1981/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/references/1430661930/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Themed Like Animation” for my current project. Read Shots ID 1981 in library/index/shots.json and inspect library/by-app/X/shots/1981-x-themed-like-animation/video.mp4. Review guides/shots/1981/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Themed Like Animation” for my current project. Look up OpenUI reference 1430661930 in library/index/shots.json and inspect library/by-app/X/shots/1981-x-themed-like-animation/video.mp4. Review guides/references/1430661930/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Tapping the like button triggers a custom SpaceX themed easter egg animation. Th
 
 </details>
 
-## Entry 1973
+<a id="entry-1973"></a>
+## Entry 1636643394
 
 **Google Gemini Input Gradient Pulse Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.6 s
 
-[Design guide](../guides/shots/1973/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/references/1636643394/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Input Gradient Pulse Animation” for my current project. Read Shots ID 1973 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/video.mp4. Review guides/shots/1973/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Input Gradient Pulse Animation” for my current project. Look up OpenUI reference 1636643394 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/video.mp4. Review guides/references/1636643394/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ When the user taps the input field, the keyboard slides up from the bottom, and 
 
 </details>
 
-## Entry 1955
+<a id="entry-1955"></a>
+## Entry 1442439473
 
 **Bevel Fab Icon Rotate Menu Pop Interaction**　 ·　 [Play video](../library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1955/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/references/1442439473/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Fab Icon Rotate Menu Pop Interaction” for my current project. Read Shots ID 1955 in library/index/shots.json and inspect library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/video.mp4. Review guides/shots/1955/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Fab Icon Rotate Menu Pop Interaction” for my current project. Look up OpenUI reference 1442439473 in library/index/shots.json and inspect library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/video.mp4. Review guides/references/1442439473/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ Tapping the floating action button (FAB) at the bottom right triggers a cohesive
 
 </details>
 
-## Entry 1954
+<a id="entry-1954"></a>
+## Entry 1568317041
 
 **Google Gemini Response Gradient Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/1954-google-gemini-response-gradient-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1954/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/references/1568317041/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Response Gradient Animation” for my current project. Read Shots ID 1954 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/1954-google-gemini-response-gradient-animation/video.mp4. Review guides/shots/1954/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Response Gradient Animation” for my current project. Look up OpenUI reference 1568317041 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/1954-google-gemini-response-gradient-animation/video.mp4. Review guides/references/1568317041/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ The interaction triggers an AI greeting that fades and slides up into the chat a
 
 </details>
 
-## Entry 1953
+<a id="entry-1953"></a>
+## Entry 1691100190
 
 **Cosmos Share Shots Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 21.4 s
 
-[Design guide](../guides/shots/1953/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/references/1691100190/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos Share Shots Carousel Swipe Interaction” for my current project. Read Shots ID 1953 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/video.mp4. Review guides/shots/1953/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos Share Shots Carousel Swipe Interaction” for my current project. Look up OpenUI reference 1691100190 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/video.mp4. Review guides/references/1691100190/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ The interaction begins with a bottom sheet modal offering a &#x27;Share&#x27; ac
 
 </details>
 
-## Entry 1949
+<a id="entry-1949"></a>
+## Entry 1777652546
 
 **Google Chrome Gemini Feature Intro Sheet Animation**　 ·　 [Play video](../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.8 s
 
-[Design guide](../guides/shots/1949/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1777652546/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Gemini Feature Intro Sheet Animation” for my current project. Read Shots ID 1949 in library/index/shots.json and inspect library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/video.mp4. Review guides/shots/1949/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Gemini Feature Intro Sheet Animation” for my current project. Look up OpenUI reference 1777652546 in library/index/shots.json and inspect library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/video.mp4. Review guides/references/1777652546/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ Upon presenting the onboarding bottom sheet, the centered Google Chrome logo dyn
 
 </details>
 
-## Entry 1945
+<a id="entry-1945"></a>
+## Entry 1469223142
 
 **Avec Hold and Speak Interaction**　 ·　 [Play video](../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.1 s
 
-[Design guide](../guides/shots/1945/DESIGN.md) · [App design](../guides/apps/avec-1c71daf7/DESIGN.md)
+[Design guide](../guides/references/1469223142/DESIGN.md) · [App design](../guides/apps/avec-1c71daf7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Avec Hold and Speak Interaction” for my current project. Read Shots ID 1945 in library/index/shots.json and inspect library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4. Review guides/shots/1945/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Avec Hold and Speak Interaction” for my current project. Look up OpenUI reference 1469223142 in library/index/shots.json and inspect library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4. Review guides/references/1469223142/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ The interaction begins when the user long-presses the primary &#x27;Hold &amp; s
 
 </details>
 
-## Entry 1939
+<a id="entry-1939"></a>
+## Entry 1749962984
 
 **Swiggy Scenes Circular Filter Menu Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/1939/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1749962984/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Scenes Circular Filter Menu Interaction” for my current project. Read Shots ID 1939 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/video.mp4. Review guides/shots/1939/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Scenes Circular Filter Menu Interaction” for my current project. Look up OpenUI reference 1749962984 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/video.mp4. Review guides/references/1749962984/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This interaction showcases a unique circular filter menu positioned at the botto
 
 </details>
 
-## Entry 1901
+<a id="entry-1901"></a>
+## Entry 1344559938
 
 **Zara Menu Swipe Interaction**　 ·　 [Play video](../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1901/DESIGN.md) · [App design](../guides/apps/zara-3e08adeb/DESIGN.md)
+[Design guide](../guides/references/1344559938/DESIGN.md) · [App design](../guides/apps/zara-3e08adeb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zara Menu Swipe Interaction” for my current project. Read Shots ID 1901 in library/index/shots.json and inspect library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4. Review guides/shots/1901/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zara Menu Swipe Interaction” for my current project. Look up OpenUI reference 1344559938 in library/index/shots.json and inspect library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4. Review guides/references/1344559938/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ The Zara app features a highly tactile menu navigation system where users can sw
 
 </details>
 
-## Entry 1894
+<a id="entry-1894"></a>
+## Entry 1763649636
 
 **Sarvam Indus Splash Zoom Animation**　 ·　 [Play video](../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.9 s
 
-[Design guide](../guides/shots/1894/DESIGN.md) · [App design](../guides/apps/sarvam-d933135d/DESIGN.md)
+[Design guide](../guides/references/1763649636/DESIGN.md) · [App design](../guides/apps/sarvam-d933135d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sarvam Indus Splash Zoom Animation” for my current project. Read Shots ID 1894 in library/index/shots.json and inspect library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/video.mp4. Review guides/shots/1894/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sarvam Indus Splash Zoom Animation” for my current project. Look up OpenUI reference 1763649636 in library/index/shots.json and inspect library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/video.mp4. Review guides/references/1763649636/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Upon launching the app, the central layered orange logo on a white background sc
 
 </details>
 
-## Entry 1866
+<a id="entry-1866"></a>
+## Entry 1608218156
 
 **Spark Elements Shuffle Animation**　 ·　 [Play video](../library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.6 s
 
-[Design guide](../guides/shots/1866/DESIGN.md) · [App design](../guides/apps/spark-85f5955f/DESIGN.md)
+[Design guide](../guides/references/1608218156/DESIGN.md) · [App design](../guides/apps/spark-85f5955f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spark Elements Shuffle Animation” for my current project. Read Shots ID 1866 in library/index/shots.json and inspect library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/video.mp4. Review guides/shots/1866/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spark Elements Shuffle Animation” for my current project. Look up OpenUI reference 1608218156 in library/index/shots.json and inspect library/by-app/Spark/shots/1866-spark-elements-shuffle-animation/video.mp4. Review guides/references/1608218156/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ During an onboarding or intro sequence, the central illustration, consisting of 
 
 </details>
 
-## Entry 1861
+<a id="entry-1861"></a>
+## Entry 1517645632
 
 **District Ask AI Intro Sheet Animation**　 ·　 [Play video](../library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.8 s
 
-[Design guide](../guides/shots/1861/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1517645632/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Ask AI Intro Sheet Animation” for my current project. Read Shots ID 1861 in library/index/shots.json and inspect library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/video.mp4. Review guides/shots/1861/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Ask AI Intro Sheet Animation” for my current project. Look up OpenUI reference 1517645632 in library/index/shots.json and inspect library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/video.mp4. Review guides/references/1517645632/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ This AI intro sheet showcases an automated search demonstration. The interaction
 
 </details>
 
-## Entry 1853
+<a id="entry-1853"></a>
+## Entry 1881948698
 
 **Eimi Card Pull Down to Star Favourite Interaction**　 ·　 [Play video](../library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.3 s
 
-[Design guide](../guides/shots/1853/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
+[Design guide](../guides/references/1881948698/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Card Pull Down to Star Favourite Interaction” for my current project. Read Shots ID 1853 in library/index/shots.json and inspect library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/video.mp4. Review guides/shots/1853/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Card Pull Down to Star Favourite Interaction” for my current project. Look up OpenUI reference 1881948698 in library/index/shots.json and inspect library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/video.mp4. Review guides/references/1881948698/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ Control, Feedback, Ownership, Retention, Delight.
 
 </details>
 
-## Entry 1851
+<a id="entry-1851"></a>
+## Entry 1823367348
 
 **Eimi Tooltip Pop Animation**　 ·　 [Play video](../library/by-app/Eimi/shots/1851-eimi-tooltip-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.5 s
 
-[Design guide](../guides/shots/1851/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
+[Design guide](../guides/references/1823367348/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Tooltip Pop Animation” for my current project. Read Shots ID 1851 in library/index/shots.json and inspect library/by-app/Eimi/shots/1851-eimi-tooltip-pop-animation/video.mp4. Review guides/shots/1851/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Tooltip Pop Animation” for my current project. Look up OpenUI reference 1823367348 in library/index/shots.json and inspect library/by-app/Eimi/shots/1851-eimi-tooltip-pop-animation/video.mp4. Review guides/references/1823367348/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ An onboarding tooltip is anchored above a content card, providing instructional 
 
 </details>
 
-## Entry 1850
+<a id="entry-1850"></a>
+## Entry 1869282603
 
 **Instagram Celebrate Reel Views Confetti Pop Animation**　 ·　 [Play video](../library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.8 s
 
-[Design guide](../guides/shots/1850/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1869282603/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Celebrate Reel Views Confetti Pop Animation” for my current project. Read Shots ID 1850 in library/index/shots.json and inspect library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/video.mp4. Review guides/shots/1850/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Celebrate Reel Views Confetti Pop Animation” for my current project. Look up OpenUI reference 1869282603 in library/index/shots.json and inspect library/by-app/Instagram/shots/1850-instagram-celebrate-reel-views-confetti-pop-animation/video.mp4. Review guides/references/1869282603/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

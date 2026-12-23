@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1689)
+[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1598591177)
 
-# Shots 1689 · FocusFlight Animated Text and Video Background Onboarding
+# Shots 1598591177 · FocusFlight Animated Text and Video Background Onboarding
 
 [<img src="../../../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4)
 

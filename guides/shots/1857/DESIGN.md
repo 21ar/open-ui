@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1857)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1219984828)
 
-# Shots 1857 · Airbnb Photo Pop and Slide Animation
+# Shots 1219984828 · Airbnb Photo Pop and Slide Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/video.mp4)
 

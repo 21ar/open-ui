@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Lightspark](../../apps/lightspark-6956ecf9/DESIGN.md)
-- Supporting image · [App Sites 083 · Lightspark Hero Assets Slide Scale Blur Interaction](../../appsites/083/DESIGN.md)
+- Supporting image · [App Sites 3109309627 · Lightspark Hero Assets Slide Scale Blur Interaction](../../references/3109309627/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

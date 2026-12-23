@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1992)
+[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1523494527)
 
-# Shots 1992 · Cosmos No Internet Spot Illustration Animation
+# Shots 1523494527 · Cosmos No Internet Spot Illustration Animation
 
 [<img src="../../../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/video.mp4)
 

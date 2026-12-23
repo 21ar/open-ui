@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [TikTok](../../apps/tiktok-fc49f156/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1661)
+[Open UI](../../../README.md) · [TikTok](../../apps/tiktok-fc49f156/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1124640381)
 
-# Shots 1661 · TikTok Background Color Pulse Change on Tap Interaction
+# Shots 1124640381 · TikTok Background Color Pulse Change on Tap Interaction
 
 [<img src="../../../library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/video.mp4)
 

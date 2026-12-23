@@ -8,6 +8,8 @@
 
 Clear is a task management app with a minimalist design and a color-coded heatmap for organizing lists. The interface relies on tactile gestures like pulling down to add items, swiping to complete tasks, and pinching to zoom between lists.
 
+**OpenUI reference:** 2019554895
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 3.15 s
@@ -16,26 +18,26 @@ Sound (5) · Reveal (4) · Text (4) · Color (3) · Drag (3) · Slide (3) · Spr
 
 ## Input and response
 
-- [Shots 0381](../../shots/0381/DESIGN.md) · Upon release, the item is marked as completed with a strikethrough, then dynamically slides down to the bottom of the list.
-- [Shots 0382](../../shots/0382/DESIGN.md) · Pinching inward on an active list shrinks and morphs the entire screen into a single list item within the directory.
-- [Shots 0383](../../shots/0383/DESIGN.md) · This interaction showcases a highly tactile pull-to-add gesture.
-- [Shots 0859](../../shots/0859/DESIGN.md) · In the Clear app, pulling up from the bottom of the list triggers a &#x27;Pull to Clear&#x27; action.
+- [Shots 1939126436](../../references/1939126436/DESIGN.md) · Upon release, the item is marked as completed with a strikethrough, then dynamically slides down to the bottom of the list.
+- [Shots 1603302094](../../references/1603302094/DESIGN.md) · Pinching inward on an active list shrinks and morphs the entire screen into a single list item within the directory.
+- [Shots 1243747108](../../references/1243747108/DESIGN.md) · This interaction showcases a highly tactile pull-to-add gesture.
+- [Shots 1779917968](../../references/1779917968/DESIGN.md) · In the Clear app, pulling up from the bottom of the list triggers a &#x27;Pull to Clear&#x27; action.
 
 ## Patterns to study
 
-### [Clear Swipe Right to Check Interaction](../../shots/0381/DESIGN.md)
+### [Clear Swipe Right to Check Interaction](../../references/1939126436/DESIGN.md)
 
 [<img src="../../../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4)
 
 In the Clear app, swiping a list item to the right reveals a vibrant green background and a checkmark icon. Upon release, the item is marked as completed with a strikethrough, then dynamically slides down to the bottom of the list. Simultaneously, the remaining list items slide up to fill the vacant space, and a subtle status counter updates at the bottom of the screen. The entire sequence uses highly responsive spring physics, making the task completion feel tactile and rewarding.
 
-### [Clear Back Screen Morph](../../shots/0382/DESIGN.md)
+### [Clear Back Screen Morph](../../references/1603302094/DESIGN.md)
 
 [<img src="../../../library/by-app/Clear/shots/0382-clear-back-screen-morph/image-0.png" width="184" alt="Reference">](../../../library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4)
 
 Pinching inward on an active list shrinks and morphs the entire screen into a single list item within the directory. Repeating the pinch gesture collapses the directory into the main menu. The transition uses highly responsive spring physics and seamless color morphing to maintain spatial context.
 
-### [Clear Pull Up to Clear Interaction](../../shots/0859/DESIGN.md)
+### [Clear Pull Up to Clear Interaction](../../references/1779917968/DESIGN.md)
 
 [<img src="../../../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/video.mp4)
 
@@ -53,8 +55,8 @@ Frequently sampled colors across the clips include `#010002` `#050306` `#CB1E1D`
 
 ## All examples
 
-- [Shots 0933 · Clear Support Mail Sheet Interaction](../../shots/0933/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/video.mp4)
-- [Shots 0859 · Clear Pull Up to Clear Interaction](../../shots/0859/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/video.mp4)
-- [Shots 0383 · Clear Pull Down to Add Interaction](../../shots/0383/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/video.mp4)
-- [Shots 0382 · Clear Back Screen Morph](../../shots/0382/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4)
-- [Shots 0381 · Clear Swipe Right to Check Interaction](../../shots/0381/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4)
+- [Shots 1889047730 · Clear Support Mail Sheet Interaction](../../references/1889047730/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/video.mp4)
+- [Shots 1779917968 · Clear Pull Up to Clear Interaction](../../references/1779917968/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/video.mp4)
+- [Shots 1243747108 · Clear Pull Down to Add Interaction](../../references/1243747108/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/video.mp4)
+- [Shots 1603302094 · Clear Back Screen Morph](../../references/1603302094/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4)
+- [Shots 1939126436 · Clear Swipe Right to Check Interaction](../../references/1939126436/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4)

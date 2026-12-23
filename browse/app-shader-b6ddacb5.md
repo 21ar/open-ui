@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4"><img src="../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shader-b6ddacb5.md"><strong>Shader</strong></a><br><a href="../browse/appsites-3.md#entry-079">Shader Paper Shred Scroll Parallax Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4"><img src="../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shader-b6ddacb5.md"><strong>Shader</strong></a><br><a href="../browse/appsites-3.md#entry-3674018822">Shader Paper Shred Scroll Parallax Interaction</a></td></tr>
 </table>
 

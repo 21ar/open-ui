@@ -14,11 +14,11 @@ Apparel (1) · Brand Identity (1) · Consumer Brands (1) · Digital (1) · Edito
 
 ## Input and response
 
-- [Motion 178](../../motion/178/DESIGN.md) · Rapid background cuts in the secondary panels cycle through embossed stone, paper press, and soft editorial portraiture, establishing a serene, tactile luxury aesthetic.
+- [Motion 4333199570](../../references/4333199570/DESIGN.md) · Rapid background cuts in the secondary panels cycle through embossed stone, paper press, and soft editorial portraiture, establishing a serene, tactile luxury aesthetic.
 
 ## Patterns to study
 
-### [Riya by Bandit® Branding &amp; Design Project](../../motion/178/DESIGN.md)
+### [Riya by Bandit® Branding &amp; Design Project](../../references/4333199570/DESIGN.md)
 
 [<img src="../../../library/by-app/Riya/motion/178-riya-by-bandit-branding-design-project/image-2.png" width="184" alt="Reference">](../../../library/by-app/Riya/motion/178-riya-by-bandit-branding-design-project/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#E9E6E0` `#20120E` `#8D745D`
 
 ## All examples
 
-- [Motion 178 · Riya by Bandit® Branding &amp; Design Project](../../motion/178/DESIGN.md) · [Video](../../../library/by-app/Riya/motion/178-riya-by-bandit-branding-design-project/video.mp4)
+- [Motion 4333199570 · Riya by Bandit® Branding &amp; Design Project](../../references/4333199570/DESIGN.md) · [Video](../../../library/by-app/Riya/motion/178-riya-by-bandit-branding-design-project/video.mp4)

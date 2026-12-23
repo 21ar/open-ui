@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-049)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3389742517)
 
-# App Sites 049 · Apple iMac Morph Zoom Animation
+# App Sites 3389742517 · Apple iMac Morph Zoom Animation
 
 [<img src="../../../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/video.mp4)
 

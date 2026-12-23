@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Nurture](../../apps/nurture-43c3a157/DESIGN.md)
-- Supporting image · [Motion 148 · Nurture by Under After](../../motion/148/DESIGN.md)
+- Supporting image · [Motion 4174531300 · Nurture by Under After](../../references/4174531300/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

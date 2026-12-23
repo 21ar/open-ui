@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1130)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1141266508)
 
-# Shots 1130 · Swiggy One Blck Invitation Reveal Animation
+# Shots 1141266508 · Swiggy One Blck Invitation Reveal Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/video.mp4)
 

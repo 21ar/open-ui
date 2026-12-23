@@ -1,4 +1,4 @@
-# Shots 0499 · Instagram Heart Like Animation · Poster
+# Shots 1445887131 · Instagram Heart Like Animation · Poster
 
 <img src="../../../library/by-app/Instagram/shots/0499-instagram-heart-like-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0499 · Instagram Heart Like Animation](../../shots/0499/DESIGN.md)
+- Poster · [Shots 1445887131 · Instagram Heart Like Animation](../../references/1445887131/DESIGN.md)
 
 Double-tapping a post triggers a large, gradient-filled pink heart to burst from the center of the screen with a springy scale-up and subtle rotation. Simultaneously, smaller secondary hearts drift upwards and outwards, mimicking a bubbly, floating effect. The main heart quickly shrinks and fades away, while the bottom-bar heart icon fills in red, providing a satisfying and delightful micro-interaction that confirms the user&#x27;s action.
 

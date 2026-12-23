@@ -8,6 +8,8 @@
 
 One Sec helps users reduce screen time by adding mindful delays before opening distracting apps. Its interactions feature expanding gradients and staggered button reveals.
 
+**OpenUI reference:** 2830737755
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 14.50 s
@@ -16,7 +18,7 @@ Bottom Sheet (1) · Button (1) · Color (1) · Fade (1) · Reveal (1) · Sequenc
 
 ## Patterns to study
 
-### [One Sec Screen Block Interaction](../../shots/0429/DESIGN.md)
+### [One Sec Screen Block Interaction](../../references/1753432759/DESIGN.md)
 
 [<img src="../../../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#010002` `#4E5658`
 
 ## All examples
 
-- [Shots 0429 · One Sec Screen Block Interaction](../../shots/0429/DESIGN.md) · [Video](../../../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/video.mp4)
+- [Shots 1753432759 · One Sec Screen Block Interaction](../../references/1753432759/DESIGN.md) · [Video](../../../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Loowner](../../apps/loowner-ddd4bc03/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-0022)
+[Open UI](../../../README.md) · [Loowner](../../apps/loowner-ddd4bc03/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1494799007)
 
-# Shots 0022 · Loowner Splash
+# Shots 1494799007 · Loowner Splash
 
 [<img src="../../../library/by-app/Loowner/shots/0022-loowner-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Loowner/shots/0022-loowner-splash/video.mp4)
 

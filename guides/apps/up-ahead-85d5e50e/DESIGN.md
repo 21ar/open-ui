@@ -8,6 +8,8 @@
 
 Up Ahead is a countdown widget app for keeping track of events. The interactions include step by step modal guides and typographic onboarding sequences.
 
+**OpenUI reference:** 2504903124
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 6.91 s
@@ -16,17 +18,17 @@ Button (2) · Fade (2) · Get Started (2) · Onboarding (2) · Sequence (2) · S
 
 ## Input and response
 
-- [Shots 0860](../../shots/0860/DESIGN.md) · As the user taps through the pagination, the guide animates through key system actions: icons wiggle in jiggle mode, a widget gallery slides up, a widget drops onto the screen with a subtle spring bounce, and a long-press reveals the edit widget context menu.
+- [Shots 1216973363](../../references/1216973363/DESIGN.md) · As the user taps through the pagination, the guide animates through key system actions: icons wiggle in jiggle mode, a widget gallery slides up, a widget drops onto the screen with a subtle spring bounce, and a long-press reveals the edit widget context menu.
 
 ## Patterns to study
 
-### [Up Ahead Add Widget Tooltip Animation in Sheet](../../shots/0860/DESIGN.md)
+### [Up Ahead Add Widget Tooltip Animation in Sheet](../../references/1216973363/DESIGN.md)
 
 [<img src="../../../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/video.mp4)
 
 This onboarding guide uses a simulated iOS Home Screen to walk users through adding and customizing a widget. As the user taps through the pagination, the guide animates through key system actions: icons wiggle in jiggle mode, a widget gallery slides up, a widget drops onto the screen with a subtle spring bounce, and a long-press reveals the edit widget context menu. The smooth transitions and realistic system animations make the setup process highly intuitive.
 
-### [Up Ahead Onboarding](../../shots/0496/DESIGN.md)
+### [Up Ahead Onboarding](../../references/1062286417/DESIGN.md)
 
 [<img src="../../../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#E8EBED` `#838486`
 
 ## All examples
 
-- [Shots 0860 · Up Ahead Add Widget Tooltip Animation in Sheet](../../shots/0860/DESIGN.md) · [Video](../../../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/video.mp4)
-- [Shots 0496 · Up Ahead Onboarding](../../shots/0496/DESIGN.md) · [Video](../../../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/video.mp4)
+- [Shots 1216973363 · Up Ahead Add Widget Tooltip Animation in Sheet](../../references/1216973363/DESIGN.md) · [Video](../../../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/video.mp4)
+- [Shots 1062286417 · Up Ahead Onboarding](../../references/1062286417/DESIGN.md) · [Video](../../../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/video.mp4)

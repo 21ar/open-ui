@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Peaks](../../apps/peaks-d11a8856/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1412)
+[Open UI](../../../README.md) · [Peaks](../../apps/peaks-d11a8856/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1086759814)
 
-# Shots 1412 · Peaks Splash
+# Shots 1086759814 · Peaks Splash
 
 [<img src="../../../library/by-app/Peaks/shots/1412-peaks-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Peaks/shots/1412-peaks-splash/video.mp4)
 

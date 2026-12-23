@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0206)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1764712813)
 
-# Shots 0206 · Instagram Account Setup Step Complete
+# Shots 1764712813 · Instagram Account Setup Step Complete
 
 [<img src="../../../library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/video.mp4)
 

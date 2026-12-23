@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1763)
+[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1817241790)
 
-# Shots 1763 · Methods Compare Bar Animation
+# Shots 1817241790 · Methods Compare Bar Animation
 
 [<img src="../../../library/by-app/Methods/shots/1763-methods-compare-bar-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Methods/shots/1763-methods-compare-bar-animation/video.mp4)
 

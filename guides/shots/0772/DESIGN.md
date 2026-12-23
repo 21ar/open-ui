@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0772)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1044239548)
 
-# Shots 0772 · Family QR Pupils Slider
+# Shots 1044239548 · Family QR Pupils Slider
 
 [<img src="../../../library/by-app/Family/shots/0772-family-qr-pupils-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0772-family-qr-pupils-slider/video.mp4)
 

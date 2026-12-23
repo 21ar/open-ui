@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Avara](../../apps/avara-63819239/DESIGN.md)
-- Supporting image · [App Sites 069 · Avara Product Tap Scale Sheet Info Transition](../../appsites/069/DESIGN.md)
+- Supporting image · [App Sites 3818276127 · Avara Product Tap Scale Sheet Info Transition](../../references/3818276127/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

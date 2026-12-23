@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Vantage](../../apps/vantage-edeabd85/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0284)
+[Open UI](../../../README.md) · [Vantage](../../apps/vantage-edeabd85/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1137626008)
 
-# Shots 0284 · Vantage Calendar Swipes
+# Shots 1137626008 · Vantage Calendar Swipes
 
 [<img src="../../../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/video.mp4)
 

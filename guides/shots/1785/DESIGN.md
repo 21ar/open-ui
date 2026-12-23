@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1785)
+[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1786923277)
 
-# Shots 1785 · Craft Swipe Left Right to Change Block Style Coachmark Interaction
+# Shots 1786923277 · Craft Swipe Left Right to Change Block Style Coachmark Interaction
 
 [<img src="../../../library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/video.mp4)
 

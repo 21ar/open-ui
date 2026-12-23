@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1960)
+[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1709078722)
 
-# Shots 1960 · Google Chrome IPL Live Score Illustration Animation
+# Shots 1709078722 · Google Chrome IPL Live Score Illustration Animation
 
 [<img src="../../../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/video.mp4)
 

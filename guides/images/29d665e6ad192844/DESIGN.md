@@ -1,4 +1,4 @@
-# Shots 0493 · Apple Airpods Move Your Head Animation · Poster
+# Shots 1779998731 · Apple Airpods Move Your Head Animation · Poster
 
 <img src="../../../library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0493 · Apple Airpods Move Your Head Animation](../../shots/0493/DESIGN.md)
+- Poster · [Shots 1779998731 · Apple Airpods Move Your Head Animation](../../references/1779998731/DESIGN.md)
 
 This interaction showcases an onboarding modal for AirPods head gesture controls. The central focus is a minimalist, line-art face illustration that smoothly nods up and down, then shakes side to side. This looping animation visually guides the user on how to perform head movements to accept or decline calls, paired with clear system buttons below.
 

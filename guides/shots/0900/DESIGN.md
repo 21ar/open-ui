@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0900)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1016003574)
 
-# Shots 0900 · Duolingo Check Steps Bounce Interaction
+# Shots 1016003574 · Duolingo Check Steps Bounce Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/video.mp4)
 

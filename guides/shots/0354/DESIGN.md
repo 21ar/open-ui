@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0354)
+[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1340196945)
 
-# Shots 0354 · Shop Get Started Intro
+# Shots 1340196945 · Shop Get Started Intro
 
 [<img src="../../../library/by-app/Shop/shots/0354-shop-get-started-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4)
 

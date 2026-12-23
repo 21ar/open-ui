@@ -8,6 +8,8 @@
 
 Swatch This is a camera app that detects real-world colors in photos to build a personal color palette. Its core capture flow uses a skeuomorphic camera body that flips in three dimensions. The shutter press triggers a screen flash and physically ejects a color card from the bottom of the device.
 
+**OpenUI reference:** 2779878429
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.07 s
@@ -16,11 +18,11 @@ Swatch This is a camera app that detects real-world colors in photos to build a 
 
 ## Input and response
 
-- [Shots 2087](../../shots/2087/DESIGN.md) · Upon tapping the camera icon, it rotates 180 degrees with a 3D flip effect to reveal a functional camera interface.
+- [Shots 1040156326](../../references/1040156326/DESIGN.md) · Upon tapping the camera icon, it rotates 180 degrees with a 3D flip effect to reveal a functional camera interface.
 
 ## Patterns to study
 
-### [Swatch This 3D Camera Flip Interaction](../../shots/2087/DESIGN.md)
+### [Swatch This 3D Camera Flip Interaction](../../references/1040156326/DESIGN.md)
 
 [<img src="../../../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#F3EEE1` `#ECE8E1` `#F1EDDF`
 
 ## All examples
 
-- [Shots 2087 · Swatch This 3D Camera Flip Interaction](../../shots/2087/DESIGN.md) · [Video](../../../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/video.mp4)
+- [Shots 1040156326 · Swatch This 3D Camera Flip Interaction](../../references/1040156326/DESIGN.md) · [Video](../../../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/video.mp4)

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Agentic UI Logo Glitch Spin Animation](../../appsites/050/DESIGN.md)
+### [Agentic UI Logo Glitch Spin Animation](../../references/3912296678/DESIGN.md)
 
 [<img src="../../../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F3F3F3` `#F1F1F1` `#E2E2E2`
 
 ## All examples
 
-- [App Sites 050 · Agentic UI Logo Glitch Spin Animation](../../appsites/050/DESIGN.md) · [Video](../../../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4)
+- [App Sites 3912296678 · Agentic UI Logo Glitch Spin Animation](../../references/3912296678/DESIGN.md) · [Video](../../../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4)

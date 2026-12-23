@@ -1,4 +1,4 @@
-# Shots 1203 · Cathay Pacific Scan Passport Animation · Poster
+# Shots 1159151982 · Cathay Pacific Scan Passport Animation · Poster
 
 <img src="../../../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1203 · Cathay Pacific Scan Passport Animation](../../shots/1203/DESIGN.md)
+- Poster · [Shots 1159151982 · Cathay Pacific Scan Passport Animation](../../references/1159151982/DESIGN.md)
 
 This onboarding screen features a looping vector illustration demonstrating the passport scanning process. The animation shows a hand aligning a phone over a passport, displaying a circular progress loader, and completing the scan. This visual guide sets clear expectations before the user initiates the camera.
 

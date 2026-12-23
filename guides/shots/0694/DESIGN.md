@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clubhouse](../../apps/clubhouse-8e9158ac/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0694)
+[Open UI](../../../README.md) · [Clubhouse](../../apps/clubhouse-8e9158ac/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1120301160)
 
-# Shots 0694 · Clubhouse Tab Icon Animation
+# Shots 1120301160 · Clubhouse Tab Icon Animation
 
 [<img src="../../../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4)
 

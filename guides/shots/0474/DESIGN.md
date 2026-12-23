@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple Maps](../../apps/apple-maps-204a9876/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0474)
+[Open UI](../../../README.md) · [Apple Maps](../../apps/apple-maps-204a9876/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1552325629)
 
-# Shots 0474 · Apple Maps Route Direction Top Sheet Interaction
+# Shots 1552325629 · Apple Maps Route Direction Top Sheet Interaction
 
 [<img src="../../../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4)
 

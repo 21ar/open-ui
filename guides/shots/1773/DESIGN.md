@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1773)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1621075950)
 
-# Shots 1773 · Swiggy How India Swiggy&#x27;d 2025 Level 2 Celebration Animation
+# Shots 1621075950 · Swiggy How India Swiggy&#x27;d 2025 Level 2 Celebration Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1773-swiggy-how-india-swiggy-d-2025-level-2-celebration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1773-swiggy-how-india-swiggy-d-2025-level-2-celebration-animation/video.mp4)
 

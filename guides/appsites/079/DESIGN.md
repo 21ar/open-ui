@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shader](../../apps/shader-b6ddacb5/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-079)
+[Open UI](../../../README.md) · [Shader](../../apps/shader-b6ddacb5/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3674018822)
 
-# App Sites 079 · Shader Paper Shred Scroll Parallax Interaction
+# App Sites 3674018822 · Shader Paper Shred Scroll Parallax Interaction
 
 [<img src="../../../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Shader/appsites/079-shader-paper-shred-scroll-parallax-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1871 · Dtd Sounds Sun Morph Screensaver Animation · Poster
+# Shots 1208847230 · Dtd Sounds Sun Morph Screensaver Animation · Poster
 
 <img src="../../../library/by-app/Dtd%20Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1871 · Dtd Sounds Sun Morph Screensaver Animation](../../shots/1871/DESIGN.md)
+- Poster · [Shots 1208847230 · Dtd Sounds Sun Morph Screensaver Animation](../../references/1208847230/DESIGN.md)
 
 When the user stops the focus timer, the interface transitions from a cozy indoor cat illustration to an outdoor landscape. The orange sun element acts as a shared visual anchor, scaling up and shifting position as the indoor scene slides upward and fades out, while the new outdoor scene fades in. This morphing effect creates a continuous, delightful narrative flow rather than a harsh screen cut.
 

@@ -1,4 +1,4 @@
-# Shots 1896 · Threads Ghost Posts Toggle Interaction · Poster
+# Shots 1902167031 · Threads Ghost Posts Toggle Interaction · Poster
 
 <img src="../../../library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1896 · Threads Ghost Posts Toggle Interaction](../../shots/1896/DESIGN.md)
+- Poster · [Shots 1902167031 · Threads Ghost Posts Toggle Interaction](../../references/1902167031/DESIGN.md)
 
 Tapping the ghost icon toggle above the keyboard triggers a smooth, springy reveal of an informational tooltip card. The card slides upward from the input bar while fading in, presenting details about ghost posts and reply options. The ghost toggle icon itself transitions from an outline to a solid filled state with a subtle scale pop. Tapping the toggle again collapses the card back down into the input bar with a matching springy slide and fade-out.
 

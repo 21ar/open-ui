@@ -8,6 +8,8 @@
 
 Ather is a lifestyle app for connecting to an Ather scooter to check battery range, locate the vehicle, and plan trips. Its onboarding flow uses animated wireframe previews and step by step feature tutorials.
 
+**OpenUI reference:** 2467381145
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 23.02 s
@@ -16,13 +18,13 @@ Card (2) · Color (2) · Fade (2) · Get Started (2) · Grow (2) · Onboarding (
 
 ## Patterns to study
 
-### [Ather Tutorial](../../shots/0029/DESIGN.md)
+### [Ather Tutorial](../../references/1181002554/DESIGN.md)
 
 [<img src="../../../library/by-app/Ather/shots/0029-ather-tutorial/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ather/shots/0029-ather-tutorial/video.mp4)
 
 This onboarding tutorial sequence guides users through the app&#x27;s key features using dynamic transitions. It begins with vehicle status cards that slide and crossfade to display different alerts. Next, a map interface illustrates trip planning by drawing routes and popping up location pins. The experience then shifts to a dark theme, presenting ride statistics with a monthly calendar animation that transitions into full-screen cityscapes and 3D achievement badges. Finally, service icons stagger into a grid before settling on the main login screen with floating interactive cards.
 
-### [Ather Splash](../../shots/0028/DESIGN.md)
+### [Ather Splash](../../references/1094543957/DESIGN.md)
 
 [<img src="../../../library/by-app/Ather/shots/0028-ather-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ather/shots/0028-ather-splash/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#F2EFF3` `#171719` `#FDFBFE`
 
 ## All examples
 
-- [Shots 0029 · Ather Tutorial](../../shots/0029/DESIGN.md) · [Video](../../../library/by-app/Ather/shots/0029-ather-tutorial/video.mp4)
-- [Shots 0028 · Ather Splash](../../shots/0028/DESIGN.md) · [Video](../../../library/by-app/Ather/shots/0028-ather-splash/video.mp4)
+- [Shots 1181002554 · Ather Tutorial](../../references/1181002554/DESIGN.md) · [Video](../../../library/by-app/Ather/shots/0029-ather-tutorial/video.mp4)
+- [Shots 1094543957 · Ather Splash](../../references/1094543957/DESIGN.md) · [Video](../../../library/by-app/Ather/shots/0028-ather-splash/video.mp4)

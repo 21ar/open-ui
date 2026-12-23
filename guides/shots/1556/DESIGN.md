@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1556)
+[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1447341508)
 
-# Shots 1556 · Whistle Intro Card Auto Scroll Animation
+# Shots 1447341508 · Whistle Intro Card Auto Scroll Animation
 
 [<img src="../../../library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/video.mp4)
 

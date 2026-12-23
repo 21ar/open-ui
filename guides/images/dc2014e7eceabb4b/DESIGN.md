@@ -1,4 +1,4 @@
-# Shots 0730 · Queue Splash · Poster
+# Shots 1378060524 · Queue Splash · Poster
 
 <img src="../../../library/by-app/Queue/shots/0730-queue-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0730 · Queue Splash](../../shots/0730/DESIGN.md)
+- Poster · [Shots 1378060524 · Queue Splash](../../references/1378060524/DESIGN.md)
 
 The onboarding sequence begins with a dynamic stream of blurred podcast artwork tiles floating upwards, fading in and sharpening as they pass through the center of the screen before fading back out. After this intro, the screen clears to a soft, shifting gradient background. A minimalist logo spinner appears in the center, followed by a staggered text reveal (&#x27;Welcome to Queue&#x27;). Finally, a &#x27;Sign in with Apple&#x27; button slides up from the bottom of the screen with a subtle spring bounce, completing the onboarding entry state.
 

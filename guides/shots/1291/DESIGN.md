@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1291)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1464548611)
 
-# Shots 1291 · Honk Call Chat Suggestions Bubble Chat Interaction
+# Shots 1464548611 · Honk Call Chat Suggestions Bubble Chat Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/video.mp4)
 

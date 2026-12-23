@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 016](../../appsites/016/DESIGN.md) · As the user scrolls down from the hero section of the Air mobile website, the introductory copy slides and fades away while the sky background transitions into a serene grassy meadow landscape complete with animated butterflies and mushrooms.
+- [App Sites 3609711044](../../references/3609711044/DESIGN.md) · As the user scrolls down from the hero section of the Air mobile website, the introductory copy slides and fades away while the sky background transitions into a serene grassy meadow landscape complete with animated butterflies and mushrooms.
 
 ## Patterns to study
 
-### [Air Logo Flip to Footer Path Animation](../../appsites/016/DESIGN.md)
+### [Air Logo Flip to Footer Path Animation](../../references/3609711044/DESIGN.md)
 
 [<img src="../../../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#3888EB` `#509AF3` `#1A6FFB`
 
 ## All examples
 
-- [App Sites 016 · Air Logo Flip to Footer Path Animation](../../appsites/016/DESIGN.md) · [Video](../../../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/video.mp4)
+- [App Sites 3609711044 · Air Logo Flip to Footer Path Animation](../../references/3609711044/DESIGN.md) · [Video](../../../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/video.mp4)

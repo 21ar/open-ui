@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tony Robbins](../../apps/tony-robbins-1c60399c/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-130)
+[Open UI](../../../README.md) · [Tony Robbins](../../apps/tony-robbins-1c60399c/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4898784912)
 
-# Motion 130 · Tony Robbins by TinyWins
+# Motion 4898784912 · Tony Robbins by TinyWins
 
 [<img src="../../../library/by-app/Tony%20Robbins/motion/130-tony-robbins-by-tinywins/image-2.png" width="260" alt="Reference">](../../../library/by-app/Tony%20Robbins/motion/130-tony-robbins-by-tinywins/video.mp4)
 

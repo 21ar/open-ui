@@ -1,4 +1,4 @@
-# Shots 0022 · Loowner Splash · Poster
+# Shots 1494799007 · Loowner Splash · Poster
 
 <img src="../../../library/by-app/Loowner/shots/0022-loowner-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0022 · Loowner Splash](../../shots/0022/DESIGN.md)
+- Poster · [Shots 1494799007 · Loowner Splash](../../references/1494799007/DESIGN.md)
 
 Upon launching the app, a subtle loading indicator in the center of a clean white screen morphs into a spinning black circular logo. Once the loading completes, this logo scales up and fades away, acting as a transition mask. Simultaneously, the onboarding screen elements, including a headline, a primary button, and two overlapping app mockups, slide up and scale in with a staggered, springy animation, creating a polished and welcoming intro experience.
 

@@ -1,4 +1,4 @@
-# Shots 1940 · Uber Dropoff Cab Animation · Poster
+# Shots 1509071654 · Uber Dropoff Cab Animation · Poster
 
 <img src="../../../library/by-app/Uber/shots/1940-uber-dropoff-cab-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1940 · Uber Dropoff Cab Animation](../../shots/1940/DESIGN.md)
+- Poster · [Shots 1509071654 · Uber Dropoff Cab Animation](../../references/1509071654/DESIGN.md)
 
 On the Uber home screen, a blue persistent status card displays the ride&#x27;s drop-off time. When tapped, the card seamlessly morphs and expands to fill the screen, transitioning into a live map view. The card&#x27;s content scales and restructures into a bottom sheet displaying ride details, while the map reveals itself from behind the expanding container with a smooth, springy animation.
 

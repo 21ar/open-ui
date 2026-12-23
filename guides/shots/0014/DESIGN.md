@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-0014)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1912751298)
 
-# Shots 0014 · Bevel Log Caffeine Slider
+# Shots 1912751298 · Bevel Log Caffeine Slider
 
 [<img src="../../../library/by-app/Bevel/shots/0014-bevel-log-caffeine-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/0014-bevel-log-caffeine-slider/video.mp4)
 

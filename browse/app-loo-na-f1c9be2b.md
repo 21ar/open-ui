@@ -4,7 +4,7 @@
 
 # Loóna
 
-[Read DESIGN.md](../guides/apps/loo-na-f1c9be2b/DESIGN.md)
+**Reference 2098795184** · [Read DESIGN.md](../guides/references/2098795184/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4"><img src="../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loo-na-f1c9be2b.md"><strong>Loóna</strong></a><br><a href="../browse/shots-48.md#entry-0402">Loóna Setup Escapes Progress</a></td><td width="33%" valign="top"><a href="../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4"><img src="../library/by-app/Loo%CC%81na/shots/0400-loona-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loo-na-f1c9be2b.md"><strong>Loóna</strong></a><br><a href="../browse/shots-48.md#entry-0400">Loóna Intro</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4"><img src="../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loo-na-f1c9be2b.md"><strong>Loóna</strong></a><br><a href="../browse/shots-48.md#entry-1150809668">Loóna Setup Escapes Progress</a></td><td width="33%" valign="top"><a href="../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4"><img src="../library/by-app/Loo%CC%81na/shots/0400-loona-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loo-na-f1c9be2b.md"><strong>Loóna</strong></a><br><a href="../browse/shots-48.md#entry-1579588261">Loóna Intro</a></td></tr>
 </table>
 

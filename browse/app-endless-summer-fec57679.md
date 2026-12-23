@@ -4,7 +4,7 @@
 
 # Endless Summer
 
-[Read DESIGN.md](../guides/apps/endless-summer-fec57679/DESIGN.md)
+**Reference 2148867963** · [Read DESIGN.md](../guides/references/2148867963/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/video.mp4"><img src="../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endless-summer-fec57679.md"><strong>Endless Summer</strong></a><br><a href="../browse/shots-4.md#entry-1616">Endless Summer Intro Video</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/video.mp4"><img src="../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endless-summer-fec57679.md"><strong>Endless Summer</strong></a><br><a href="../browse/shots-4.md#entry-1457214583">Endless Summer Intro Video</a></td></tr>
 </table>
 

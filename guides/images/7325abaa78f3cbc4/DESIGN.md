@@ -1,4 +1,4 @@
-# Motion 078 · Lyft by Koto · Poster
+# Motion 4593454112 · Lyft by Koto · Poster
 
 <img src="../../../library/by-app/Lyft/motion/078-lyft-by-koto/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 078 · Lyft by Koto](../../motion/078/DESIGN.md)
+- Poster · [Motion 4593454112 · Lyft by Koto](../../references/4593454112/DESIGN.md)
 
 Lyft&#x27;s visual identity by Koto pairs vibrant magenta tone with rounded script letterforms and structured UI elements. Motion features springy logo scaling, typed input triggers, sub-brand list reveals, and synchronized media cuts across digital interfaces and out-of-home billboards.
 

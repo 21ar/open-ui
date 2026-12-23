@@ -14,7 +14,7 @@ Advertising (1) · App (1) · Bag (1) · Billboard (1) · Brand Guidelines (1) �
 
 ## Patterns to study
 
-### [Expensify by The Collected Works](../../motion/047/DESIGN.md)
+### [Expensify by The Collected Works](../../references/4770034091/DESIGN.md)
 
 [<img src="../../../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/image-2.png" width="184" alt="Reference">](../../../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#002C1F` `#19463C` `#97B3A5`
 
 ## All examples
 
-- [Motion 047 · Expensify by The Collected Works](../../motion/047/DESIGN.md) · [Video](../../../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4)
+- [Motion 4770034091 · Expensify by The Collected Works](../../references/4770034091/DESIGN.md) · [Video](../../../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4)

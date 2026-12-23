@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Cora Computer](../../apps/cora-computer-4a485083/DESIGN.md)
-- Supporting image · [App Sites 072 · Cora Computer Envelop Scroll Interaction](../../appsites/072/DESIGN.md)
+- Supporting image · [App Sites 3009228742 · Cora Computer Envelop Scroll Interaction](../../references/3009228742/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

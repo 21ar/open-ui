@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/video.mp4"><img src="../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-80.md#entry-1847">Cosmos 3D Pebbles Intro Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4"><img src="../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strava-c13d939b.md"><strong>Strava</strong></a><br><a href="../browse/shots-80.md#entry-1843">Strava Save Activity Morph Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/video.mp4"><img src="../library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-80.md#entry-1838">Eimi Intro Cards Morph Sequence Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/video.mp4"><img src="../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trendy-15c2aa9d.md"><strong>Trendy</strong></a><br><a href="../browse/shots-80.md#entry-1816">Trendy Mascot Splash to Intro Zoom Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/video.mp4"><img src="../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ben-journal-b920951f.md"><strong>Ben Journal</strong></a><br><a href="../browse/shots-80.md#entry-1815">Ben Journal Weather Toggle Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ben%20Journal/shots/1811-ben-journal-pull-down-to-close-interaction/video.mp4"><img src="../library/by-app/Ben%20Journal/shots/1811-ben-journal-pull-down-to-close-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ben-journal-b920951f.md"><strong>Ben Journal</strong></a><br><a href="../browse/shots-80.md#entry-1811">Ben Journal Pull Down to Close Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/video.mp4"><img src="../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiempo-936ef427.md"><strong>Tiempo</strong></a><br><a href="../browse/shots-80.md#entry-1807">Tiempo Watch Screen Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/video.mp4"><img src="../library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-558865a1.md"><strong>YouTube</strong></a><br><a href="../browse/shots-80.md#entry-1803">YouTube 2025 Recap Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/video.mp4"><img src="../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-80.md#entry-1782">Captions Pricing Tab Theme Change Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Methods/shots/1765-methods-notifications-pop-animation/video.mp4"><img src="../library/by-app/Methods/shots/1765-methods-notifications-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-methods-7e4ac680.md"><strong>Methods</strong></a><br><a href="../browse/shots-80.md#entry-1765">Methods Notifications Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Methods/shots/1763-methods-compare-bar-animation/video.mp4"><img src="../library/by-app/Methods/shots/1763-methods-compare-bar-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-methods-7e4ac680.md"><strong>Methods</strong></a><br><a href="../browse/shots-80.md#entry-1763">Methods Compare Bar Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/video.mp4"><img src="../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-methods-7e4ac680.md"><strong>Methods</strong></a><br><a href="../browse/shots-80.md#entry-1758">Methods Payout Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-80.md#entry-1752">ChatGPT Your Year Scribble Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-80.md#entry-1747">Swiggy Black Friday Deal Rush Header Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Letter%20Flow/shots/1655-letter-flow-intro-text-flip-animation/video.mp4"><img src="../library/by-app/Letter%20Flow/shots/1655-letter-flow-intro-text-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-letter-flow-fb200560.md"><strong>Letter Flow</strong></a><br><a href="../browse/shots-80.md#entry-1655">Letter Flow Intro Text Flip Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Letter%20Flow/shots/1653-letter-flow-drag-interaction/video.mp4"><img src="../library/by-app/Letter%20Flow/shots/1653-letter-flow-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-letter-flow-fb200560.md"><strong>Letter Flow</strong></a><br><a href="../browse/shots-80.md#entry-1653">Letter Flow Drag Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/video.mp4"><img src="../library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-80.md#entry-1651">Blinkit Diwali Theme Change Lights Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4"><img src="../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatsapp-b336fc55.md"><strong>WhatsApp</strong></a><br><a href="../browse/shots-80.md#entry-1646">WhatsApp Welcome Logo Illustration Morph Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/video.mp4"><img src="../library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-80.md#entry-1640">Perplexity Conversation Word Sentence Audio Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/video.mp4"><img src="../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-longevity-deck-e9016a78.md"><strong>Longevity Deck</strong></a><br><a href="../browse/shots-80.md#entry-1638">Longevity Deck Swipe Cards Down Stack Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1637-the-outsiders-training-load-ratio-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1637-the-outsiders-training-load-ratio-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-80.md#entry-1637">The Outsiders Training Load Ratio Graph Slide Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4"><img src="../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peloton-c437dcb5.md"><strong>Peloton</strong></a><br><a href="../browse/shots-80.md#entry-1633">Peloton Intro Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/I%20am/shots/1624-i-am-intro-swipe-up-interaction/video.mp4"><img src="../library/by-app/I%20am/shots/1624-i-am-intro-swipe-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-i-am-e3683d05.md"><strong>I am</strong></a><br><a href="../browse/shots-80.md#entry-1624">I am Intro Swipe Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4"><img src="../library/by-app/Saily/shots/1621-saily-auto-topup-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-saily-f1b8bf42.md"><strong>Saily</strong></a><br><a href="../browse/shots-80.md#entry-1621">Saily Auto Topup Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/video.mp4"><img src="../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-80.md#entry-1390684614">Cosmos 3D Pebbles Intro Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4"><img src="../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strava-c13d939b.md"><strong>Strava</strong></a><br><a href="../browse/shots-80.md#entry-1732845544">Strava Save Activity Morph Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/video.mp4"><img src="../library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-80.md#entry-1813026212">Eimi Intro Cards Morph Sequence Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/video.mp4"><img src="../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trendy-15c2aa9d.md"><strong>Trendy</strong></a><br><a href="../browse/shots-80.md#entry-1566916199">Trendy Mascot Splash to Intro Zoom Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/video.mp4"><img src="../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ben-journal-b920951f.md"><strong>Ben Journal</strong></a><br><a href="../browse/shots-80.md#entry-1591455220">Ben Journal Weather Toggle Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ben%20Journal/shots/1811-ben-journal-pull-down-to-close-interaction/video.mp4"><img src="../library/by-app/Ben%20Journal/shots/1811-ben-journal-pull-down-to-close-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ben-journal-b920951f.md"><strong>Ben Journal</strong></a><br><a href="../browse/shots-80.md#entry-1862119436">Ben Journal Pull Down to Close Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/video.mp4"><img src="../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiempo-936ef427.md"><strong>Tiempo</strong></a><br><a href="../browse/shots-80.md#entry-1963894149">Tiempo Watch Screen Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/video.mp4"><img src="../library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-558865a1.md"><strong>YouTube</strong></a><br><a href="../browse/shots-80.md#entry-1944435821">YouTube 2025 Recap Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/video.mp4"><img src="../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-80.md#entry-1523316459">Captions Pricing Tab Theme Change Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Methods/shots/1765-methods-notifications-pop-animation/video.mp4"><img src="../library/by-app/Methods/shots/1765-methods-notifications-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-methods-7e4ac680.md"><strong>Methods</strong></a><br><a href="../browse/shots-80.md#entry-1323836442">Methods Notifications Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Methods/shots/1763-methods-compare-bar-animation/video.mp4"><img src="../library/by-app/Methods/shots/1763-methods-compare-bar-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-methods-7e4ac680.md"><strong>Methods</strong></a><br><a href="../browse/shots-80.md#entry-1817241790">Methods Compare Bar Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/video.mp4"><img src="../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-methods-7e4ac680.md"><strong>Methods</strong></a><br><a href="../browse/shots-80.md#entry-1480338418">Methods Payout Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-80.md#entry-1378157725">ChatGPT Your Year Scribble Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-80.md#entry-1067112518">Swiggy Black Friday Deal Rush Header Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Letter%20Flow/shots/1655-letter-flow-intro-text-flip-animation/video.mp4"><img src="../library/by-app/Letter%20Flow/shots/1655-letter-flow-intro-text-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-letter-flow-fb200560.md"><strong>Letter Flow</strong></a><br><a href="../browse/shots-80.md#entry-1080929089">Letter Flow Intro Text Flip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Letter%20Flow/shots/1653-letter-flow-drag-interaction/video.mp4"><img src="../library/by-app/Letter%20Flow/shots/1653-letter-flow-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-letter-flow-fb200560.md"><strong>Letter Flow</strong></a><br><a href="../browse/shots-80.md#entry-1975148612">Letter Flow Drag Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/video.mp4"><img src="../library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-80.md#entry-1231373307">Blinkit Diwali Theme Change Lights Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4"><img src="../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatsapp-b336fc55.md"><strong>WhatsApp</strong></a><br><a href="../browse/shots-80.md#entry-1130091377">WhatsApp Welcome Logo Illustration Morph Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/video.mp4"><img src="../library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-80.md#entry-1401417897">Perplexity Conversation Word Sentence Audio Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/video.mp4"><img src="../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-longevity-deck-e9016a78.md"><strong>Longevity Deck</strong></a><br><a href="../browse/shots-80.md#entry-1358077458">Longevity Deck Swipe Cards Down Stack Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1637-the-outsiders-training-load-ratio-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1637-the-outsiders-training-load-ratio-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-80.md#entry-1899883876">The Outsiders Training Load Ratio Graph Slide Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4"><img src="../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peloton-c437dcb5.md"><strong>Peloton</strong></a><br><a href="../browse/shots-80.md#entry-1028436678">Peloton Intro Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/I%20am/shots/1624-i-am-intro-swipe-up-interaction/video.mp4"><img src="../library/by-app/I%20am/shots/1624-i-am-intro-swipe-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-i-am-e3683d05.md"><strong>I am</strong></a><br><a href="../browse/shots-80.md#entry-1432238257">I am Intro Swipe Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4"><img src="../library/by-app/Saily/shots/1621-saily-auto-topup-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-saily-f1b8bf42.md"><strong>Saily</strong></a><br><a href="../browse/shots-80.md#entry-1113934150">Saily Auto Topup Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [77](shots-77.md)　 [78](shots-78.md)　 [79](shots-79.md)　 **80**　 [81](shots-81.md)　 [82](shots-82.md)　 [83](shots-83.md)　 [91](shots-91.md)
 
-## Entry 1847
+<a id="entry-1847"></a>
+## Entry 1390684614
 
 **Cosmos 3D Pebbles Intro Spin Animation**　 ·　 [Play video](../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 16.5 s
 
-[Design guide](../guides/shots/1847/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/references/1390684614/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos 3D Pebbles Intro Spin Animation” for my current project. Read Shots ID 1847 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/video.mp4. Review guides/shots/1847/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos 3D Pebbles Intro Spin Animation” for my current project. Look up OpenUI reference 1390684614 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/video.mp4. Review guides/references/1390684614/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ An elegant onboarding splash screen featuring a central ring of six highly detai
 
 </details>
 
-## Entry 1843
+<a id="entry-1843"></a>
+## Entry 1732845544
 
 **Strava Save Activity Morph Path Animation**　 ·　 [Play video](../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.8 s
 
-[Design guide](../guides/shots/1843/DESIGN.md) · [App design](../guides/apps/strava-c13d939b/DESIGN.md)
+[Design guide](../guides/references/1732845544/DESIGN.md) · [App design](../guides/apps/strava-c13d939b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Strava Save Activity Morph Path Animation” for my current project. Read Shots ID 1843 in library/index/shots.json and inspect library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4. Review guides/shots/1843/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Strava Save Activity Morph Path Animation” for my current project. Look up OpenUI reference 1732845544 in library/index/shots.json and inspect library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4. Review guides/references/1732845544/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Upon tapping the &#x27;Save Activity&#x27; button, a vibrant orange GPS track pa
 
 </details>
 
-## Entry 1838
+<a id="entry-1838"></a>
+## Entry 1813026212
 
 **Eimi Intro Cards Morph Sequence Animation**　 ·　 [Play video](../library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.8 s
 
-[Design guide](../guides/shots/1838/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
+[Design guide](../guides/references/1813026212/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Intro Cards Morph Sequence Animation” for my current project. Read Shots ID 1838 in library/index/shots.json and inspect library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/video.mp4. Review guides/shots/1838/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Intro Cards Morph Sequence Animation” for my current project. Look up OpenUI reference 1813026212 in library/index/shots.json and inspect library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/video.mp4. Review guides/references/1813026212/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The animation begins with kinetic text phrases cycling through user goals (&#x27
 
 </details>
 
-## Entry 1816
+<a id="entry-1816"></a>
+## Entry 1566916199
 
 **Trendy Mascot Splash to Intro Zoom Transition**　 ·　 [Play video](../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/shots/1816/DESIGN.md) · [App design](../guides/apps/trendy-15c2aa9d/DESIGN.md)
+[Design guide](../guides/references/1566916199/DESIGN.md) · [App design](../guides/apps/trendy-15c2aa9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trendy Mascot Splash to Intro Zoom Transition” for my current project. Read Shots ID 1816 in library/index/shots.json and inspect library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/video.mp4. Review guides/shots/1816/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trendy Mascot Splash to Intro Zoom Transition” for my current project. Look up OpenUI reference 1566916199 in library/index/shots.json and inspect library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/video.mp4. Review guides/references/1566916199/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ The transition starts with a full-screen orange splash screen featuring a mascot
 
 </details>
 
-## Entry 1815
+<a id="entry-1815"></a>
+## Entry 1591455220
 
 **Ben Journal Weather Toggle Background Animation**　 ·　 [Play video](../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.0 s
 
-[Design guide](../guides/shots/1815/DESIGN.md) · [App design](../guides/apps/ben-journal-b920951f/DESIGN.md)
+[Design guide](../guides/references/1591455220/DESIGN.md) · [App design](../guides/apps/ben-journal-b920951f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ben Journal Weather Toggle Background Animation” for my current project. Read Shots ID 1815 in library/index/shots.json and inspect library/by-app/Ben Journal/shots/1815-ben-journal-weather-toggle-background-animation/video.mp4. Review guides/shots/1815/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ben Journal Weather Toggle Background Animation” for my current project. Look up OpenUI reference 1591455220 in library/index/shots.json and inspect library/by-app/Ben Journal/shots/1815-ben-journal-weather-toggle-background-animation/video.mp4. Review guides/references/1591455220/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ When a user taps a weather icon within the bottom sheet picker, the full-screen 
 
 </details>
 
-## Entry 1811
+<a id="entry-1811"></a>
+## Entry 1862119436
 
 **Ben Journal Pull Down to Close Interaction**　 ·　 [Play video](../library/by-app/Ben%20Journal/shots/1811-ben-journal-pull-down-to-close-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/shots/1811/DESIGN.md) · [App design](../guides/apps/ben-journal-b920951f/DESIGN.md)
+[Design guide](../guides/references/1862119436/DESIGN.md) · [App design](../guides/apps/ben-journal-b920951f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ben Journal Pull Down to Close Interaction” for my current project. Read Shots ID 1811 in library/index/shots.json and inspect library/by-app/Ben Journal/shots/1811-ben-journal-pull-down-to-close-interaction/video.mp4. Review guides/shots/1811/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ben Journal Pull Down to Close Interaction” for my current project. Look up OpenUI reference 1862119436 in library/index/shots.json and inspect library/by-app/Ben Journal/shots/1811-ben-journal-pull-down-to-close-interaction/video.mp4. Review guides/references/1862119436/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The interaction begins in a full-screen note editor. When the keyboard is dismis
 
 </details>
 
-## Entry 1807
+<a id="entry-1807"></a>
+## Entry 1963894149
 
 **Tiempo Watch Screen Animation**　 ·　 [Play video](../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.3 s
 
-[Design guide](../guides/shots/1807/DESIGN.md) · [App design](../guides/apps/tiempo-936ef427/DESIGN.md)
+[Design guide](../guides/references/1963894149/DESIGN.md) · [App design](../guides/apps/tiempo-936ef427/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiempo Watch Screen Animation” for my current project. Read Shots ID 1807 in library/index/shots.json and inspect library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/video.mp4. Review guides/shots/1807/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiempo Watch Screen Animation” for my current project. Look up OpenUI reference 1963894149 in library/index/shots.json and inspect library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/video.mp4. Review guides/references/1963894149/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ This showcase screen features a realistic Apple Watch mockup displaying an activ
 
 </details>
 
-## Entry 1803
+<a id="entry-1803"></a>
+## Entry 1944435821
 
 **YouTube 2025 Recap Intro Animation**　 ·　 [Play video](../library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.7 s
 
-[Design guide](../guides/shots/1803/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
+[Design guide](../guides/references/1944435821/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “YouTube 2025 Recap Intro Animation” for my current project. Read Shots ID 1803 in library/index/shots.json and inspect library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/video.mp4. Review guides/shots/1803/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “YouTube 2025 Recap Intro Animation” for my current project. Look up OpenUI reference 1944435821 in library/index/shots.json and inspect library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/video.mp4. Review guides/references/1944435821/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This intro screen for YouTube&#x27;s yearly recap features a central 3D metallic
 
 </details>
 
-## Entry 1782
+<a id="entry-1782"></a>
+## Entry 1523316459
 
 **Captions Pricing Tab Theme Change Interaction**　 ·　 [Play video](../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.7 s
 
-[Design guide](../guides/shots/1782/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
+[Design guide](../guides/references/1523316459/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions Pricing Tab Theme Change Interaction” for my current project. Read Shots ID 1782 in library/index/shots.json and inspect library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/video.mp4. Review guides/shots/1782/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions Pricing Tab Theme Change Interaction” for my current project. Look up OpenUI reference 1523316459 in library/index/shots.json and inspect library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/video.mp4. Review guides/references/1523316459/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ When switching between the &#x27;MAX&#x27; and &#x27;SCALE&#x27; pricing tiers, 
 
 </details>
 
-## Entry 1765
+<a id="entry-1765"></a>
+## Entry 1323836442
 
 **Methods Notifications Pop Animation**　 ·　 [Play video](../library/by-app/Methods/shots/1765-methods-notifications-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.7 s
 
-[Design guide](../guides/shots/1765/DESIGN.md) · [App design](../guides/apps/methods-7e4ac680/DESIGN.md)
+[Design guide](../guides/references/1323836442/DESIGN.md) · [App design](../guides/apps/methods-7e4ac680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Methods Notifications Pop Animation” for my current project. Read Shots ID 1765 in library/index/shots.json and inspect library/by-app/Methods/shots/1765-methods-notifications-pop-animation/video.mp4. Review guides/shots/1765/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Methods Notifications Pop Animation” for my current project. Look up OpenUI reference 1323836442 in library/index/shots.json and inspect library/by-app/Methods/shots/1765-methods-notifications-pop-animation/video.mp4. Review guides/references/1323836442/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ During an onboarding sequence, a series of payout notifications appear one after
 
 </details>
 
-## Entry 1763
+<a id="entry-1763"></a>
+## Entry 1817241790
 
 **Methods Compare Bar Animation**　 ·　 [Play video](../library/by-app/Methods/shots/1763-methods-compare-bar-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.9 s
 
-[Design guide](../guides/shots/1763/DESIGN.md) · [App design](../guides/apps/methods-7e4ac680/DESIGN.md)
+[Design guide](../guides/references/1817241790/DESIGN.md) · [App design](../guides/apps/methods-7e4ac680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Methods Compare Bar Animation” for my current project. Read Shots ID 1763 in library/index/shots.json and inspect library/by-app/Methods/shots/1763-methods-compare-bar-animation/video.mp4. Review guides/shots/1763/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Methods Compare Bar Animation” for my current project. Look up OpenUI reference 1817241790 in library/index/shots.json and inspect library/by-app/Methods/shots/1763-methods-compare-bar-animation/video.mp4. Review guides/references/1817241790/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ During an onboarding flow, a comparative bar graph dynamically reveals the value
 
 </details>
 
-## Entry 1758
+<a id="entry-1758"></a>
+## Entry 1480338418
 
 **Methods Payout Slider Interaction**　 ·　 [Play video](../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.6 s
 
-[Design guide](../guides/shots/1758/DESIGN.md) · [App design](../guides/apps/methods-7e4ac680/DESIGN.md)
+[Design guide](../guides/references/1480338418/DESIGN.md) · [App design](../guides/apps/methods-7e4ac680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Methods Payout Slider Interaction” for my current project. Read Shots ID 1758 in library/index/shots.json and inspect library/by-app/Methods/shots/1758-methods-payout-slider-interaction/video.mp4. Review guides/shots/1758/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Methods Payout Slider Interaction” for my current project. Look up OpenUI reference 1480338418 in library/index/shots.json and inspect library/by-app/Methods/shots/1758-methods-payout-slider-interaction/video.mp4. Review guides/references/1480338418/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ This interaction features a custom slider used during onboarding to set a desire
 
 </details>
 
-## Entry 1752
+<a id="entry-1752"></a>
+## Entry 1378157725
 
 **ChatGPT Your Year Scribble Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1752/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1378157725/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Your Year Scribble Interaction” for my current project. Read Shots ID 1752 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/video.mp4. Review guides/shots/1752/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Your Year Scribble Interaction” for my current project. Look up OpenUI reference 1378157725 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/video.mp4. Review guides/references/1378157725/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ An engaging, gamified interaction where the user rubs or scribbles across a mist
 
 </details>
 
-## Entry 1747
+<a id="entry-1747"></a>
+## Entry 1067112518
 
 **Swiggy Black Friday Deal Rush Header Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1747/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1067112518/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Black Friday Deal Rush Header Animation” for my current project. Read Shots ID 1747 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/video.mp4. Review guides/shots/1747/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Black Friday Deal Rush Header Animation” for my current project. Look up OpenUI reference 1067112518 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1747-swiggy-black-friday-deal-rush-header-animation/video.mp4. Review guides/references/1067112518/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ A promotional banner for a Black Friday &#x27;Deal Rush&#x27; on Swiggy features
 
 </details>
 
-## Entry 1655
+<a id="entry-1655"></a>
+## Entry 1080929089
 
 **Letter Flow Intro Text Flip Animation**　 ·　 [Play video](../library/by-app/Letter%20Flow/shots/1655-letter-flow-intro-text-flip-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1655/DESIGN.md) · [App design](../guides/apps/letter-flow-fb200560/DESIGN.md)
+[Design guide](../guides/references/1080929089/DESIGN.md) · [App design](../guides/apps/letter-flow-fb200560/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Letter Flow Intro Text Flip Animation” for my current project. Read Shots ID 1655 in library/index/shots.json and inspect library/by-app/Letter Flow/shots/1655-letter-flow-intro-text-flip-animation/video.mp4. Review guides/shots/1655/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Letter Flow Intro Text Flip Animation” for my current project. Look up OpenUI reference 1080929089 in library/index/shots.json and inspect library/by-app/Letter Flow/shots/1655-letter-flow-intro-text-flip-animation/video.mp4. Review guides/references/1080929089/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The interaction begins with the game title &#x27;LETTER FLOW&#x27; where individ
 
 </details>
 
-## Entry 1653
+<a id="entry-1653"></a>
+## Entry 1975148612
 
 **Letter Flow Drag Interaction**　 ·　 [Play video](../library/by-app/Letter%20Flow/shots/1653-letter-flow-drag-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 23.3 s
 
-[Design guide](../guides/shots/1653/DESIGN.md) · [App design](../guides/apps/letter-flow-fb200560/DESIGN.md)
+[Design guide](../guides/references/1975148612/DESIGN.md) · [App design](../guides/apps/letter-flow-fb200560/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Letter Flow Drag Interaction” for my current project. Read Shots ID 1653 in library/index/shots.json and inspect library/by-app/Letter Flow/shots/1653-letter-flow-drag-interaction/video.mp4. Review guides/shots/1653/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Letter Flow Drag Interaction” for my current project. Look up OpenUI reference 1975148612 in library/index/shots.json and inspect library/by-app/Letter Flow/shots/1653-letter-flow-drag-interaction/video.mp4. Review guides/references/1975148612/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ This interaction showcases a playful word puzzle game where players drag letters
 
 </details>
 
-## Entry 1651
+<a id="entry-1651"></a>
+## Entry 1231373307
 
 **Blinkit Diwali Theme Change Lights Interaction**　 ·　 [Play video](../library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.8 s
 
-[Design guide](../guides/shots/1651/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1231373307/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Diwali Theme Change Lights Interaction” for my current project. Read Shots ID 1651 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/video.mp4. Review guides/shots/1651/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Diwali Theme Change Lights Interaction” for my current project. Look up OpenUI reference 1231373307 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/video.mp4. Review guides/references/1231373307/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ The Blinkit app adopts a warm, festive Diwali theme with a rich maroon and gold 
 
 </details>
 
-## Entry 1646
+<a id="entry-1646"></a>
+## Entry 1130091377
 
 **WhatsApp Welcome Logo Illustration Morph Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.6 s
 
-[Design guide](../guides/shots/1646/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/references/1130091377/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WhatsApp Welcome Logo Illustration Morph Animation” for my current project. Read Shots ID 1646 in library/index/shots.json and inspect library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4. Review guides/shots/1646/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WhatsApp Welcome Logo Illustration Morph Animation” for my current project. Look up OpenUI reference 1130091377 in library/index/shots.json and inspect library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4. Review guides/references/1130091377/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ On the welcome screen, the central WhatsApp logo smoothly morphs into a rich, gr
 
 </details>
 
-## Entry 1640
+<a id="entry-1640"></a>
+## Entry 1401417897
 
 **Perplexity Conversation Word Sentence Audio Interaction**　 ·　 [Play video](../library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 26.1 s
 
-[Design guide](../guides/shots/1640/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1401417897/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Conversation Word Sentence Audio Interaction” for my current project. Read Shots ID 1640 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/video.mp4. Review guides/shots/1640/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Conversation Word Sentence Audio Interaction” for my current project. Look up OpenUI reference 1401417897 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/video.mp4. Review guides/references/1401417897/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ This interaction showcases a language learning interface where text is read alou
 
 </details>
 
-## Entry 1638
+<a id="entry-1638"></a>
+## Entry 1358077458
 
 **Longevity Deck Swipe Cards Down Stack Interaction**　 ·　 [Play video](../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.2 s
 
-[Design guide](../guides/shots/1638/DESIGN.md) · [App design](../guides/apps/longevity-deck-e9016a78/DESIGN.md)
+[Design guide](../guides/references/1358077458/DESIGN.md) · [App design](../guides/apps/longevity-deck-e9016a78/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Longevity Deck Swipe Cards Down Stack Interaction” for my current project. Read Shots ID 1638 in library/index/shots.json and inspect library/by-app/Longevity Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/video.mp4. Review guides/shots/1638/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Longevity Deck Swipe Cards Down Stack Interaction” for my current project. Look up OpenUI reference 1358077458 in library/index/shots.json and inspect library/by-app/Longevity Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/video.mp4. Review guides/references/1358077458/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ This interaction showcases a card-stack deck-building mechanic. Swiping a card d
 
 </details>
 
-## Entry 1637
+<a id="entry-1637"></a>
+## Entry 1899883876
 
 **The Outsiders Training Load Ratio Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1637-the-outsiders-training-load-ratio-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 19.6 s
 
-[Design guide](../guides/shots/1637/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1899883876/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Training Load Ratio Graph Slide Interaction” for my current project. Read Shots ID 1637 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1637-the-outsiders-training-load-ratio-graph-slide-interaction/video.mp4. Review guides/shots/1637/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Training Load Ratio Graph Slide Interaction” for my current project. Look up OpenUI reference 1899883876 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1637-the-outsiders-training-load-ratio-graph-slide-interaction/video.mp4. Review guides/references/1899883876/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ This interaction demonstrates a highly polished fitness graph. Tapping the date 
 
 </details>
 
-## Entry 1633
+<a id="entry-1633"></a>
+## Entry 1028436678
 
 **Peloton Intro Carousel Animation**　 ·　 [Play video](../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4)　 ·　 2160 × 2160　 ·　 17.1 s
 
-[Design guide](../guides/shots/1633/DESIGN.md) · [App design](../guides/apps/peloton-c437dcb5/DESIGN.md)
+[Design guide](../guides/references/1028436678/DESIGN.md) · [App design](../guides/apps/peloton-c437dcb5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Peloton Intro Carousel Animation” for my current project. Read Shots ID 1633 in library/index/shots.json and inspect library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4. Review guides/shots/1633/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Peloton Intro Carousel Animation” for my current project. Look up OpenUI reference 1028436678 in library/index/shots.json and inspect library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4. Review guides/references/1028436678/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This onboarding sequence showcases three distinct animated slides. The first sli
 
 </details>
 
-## Entry 1624
+<a id="entry-1624"></a>
+## Entry 1432238257
 
 **I am Intro Swipe Up Interaction**　 ·　 [Play video](../library/by-app/I%20am/shots/1624-i-am-intro-swipe-up-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/1624/DESIGN.md) · [App design](../guides/apps/i-am-e3683d05/DESIGN.md)
+[Design guide](../guides/references/1432238257/DESIGN.md) · [App design](../guides/apps/i-am-e3683d05/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “I am Intro Swipe Up Interaction” for my current project. Read Shots ID 1624 in library/index/shots.json and inspect library/by-app/I am/shots/1624-i-am-intro-swipe-up-interaction/video.mp4. Review guides/shots/1624/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “I am Intro Swipe Up Interaction” for my current project. Look up OpenUI reference 1432238257 in library/index/shots.json and inspect library/by-app/I am/shots/1624-i-am-intro-swipe-up-interaction/video.mp4. Review guides/references/1432238257/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ The interaction begins with a peaceful, sunlit background and a centered welcome
 
 </details>
 
-## Entry 1621
+<a id="entry-1621"></a>
+## Entry 1113934150
 
 **Saily Auto Topup Animation**　 ·　 [Play video](../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.4 s
 
-[Design guide](../guides/shots/1621/DESIGN.md) · [App design](../guides/apps/saily-f1b8bf42/DESIGN.md)
+[Design guide](../guides/references/1113934150/DESIGN.md) · [App design](../guides/apps/saily-f1b8bf42/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Saily Auto Topup Animation” for my current project. Read Shots ID 1621 in library/index/shots.json and inspect library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4. Review guides/shots/1621/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Saily Auto Topup Animation” for my current project. Look up OpenUI reference 1113934150 in library/index/shots.json and inspect library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4. Review guides/references/1113934150/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

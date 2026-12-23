@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2031)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1915487636)
 
-# Shots 2031 · Duolingo Chef Kiss Mascot Zero Mistakes Animation
+# Shots 1915487636 · Duolingo Chef Kiss Mascot Zero Mistakes Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2031-duolingo-chef-kiss-mascot-zero-mistakes-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2031-duolingo-chef-kiss-mascot-zero-mistakes-animation/video.mp4)
 

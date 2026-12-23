@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1502)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1326743440)
 
-# Shots 1502 · CRED Travel 3D Carousel Swipe Interaction
+# Shots 1326743440 · CRED Travel 3D Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1502-cred-travel-3d-carousel-swipe-interaction/video.mp4)
 

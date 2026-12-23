@@ -1,4 +1,4 @@
-# Shots 0153 · How We Feel Onboarding · Poster
+# Shots 1810958425 · How We Feel Onboarding · Poster
 
 <img src="../../../library/by-app/How%20We%20Feel/shots/0153-how-we-feel-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0153 · How We Feel Onboarding](../../shots/0153/DESIGN.md)
+- Poster · [Shots 1810958425 · How We Feel Onboarding](../../references/1810958425/DESIGN.md)
 
 The onboarding flow for How We Feel uses organic, fluid motion to create a calm and supportive atmosphere. Transitions between screens feature soft morphing shapes, crossfades, and staggered text reveals. A key highlight is the interactive emotion grid, where colorful circles representing different energy levels and pleasantness expand, contract, and drift with elastic physics as the user pans. When a specific emotion bubble is tapped, it smoothly scales and morphs into a large, stylized vessel shape that anchors the top of the screen, while contextual check-in options slide up from the bottom. Circular progress bars, hand-drawn illustration reveals, and playful character animations further enrich the experience.
 

@@ -1,4 +1,4 @@
-# Shots 0806 · CRED Pop Challenge Object Pop Tooltip · Poster
+# Shots 1962623306 · CRED Pop Challenge Object Pop Tooltip · Poster
 
 <img src="../../../library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0806 · CRED Pop Challenge Object Pop Tooltip](../../shots/0806/DESIGN.md)
+- Poster · [Shots 1962623306 · CRED Pop Challenge Object Pop Tooltip](../../references/1962623306/DESIGN.md)
 
 In this onboarding sequence for a mini-game, a hand pointer guides the user to tap a yellow triangular object. When tapped, the hand icon and the &#x27;pop this object&#x27; tooltip instantly vanish, replaced by a bright, stylized starburst explosion effect that scales up and fades out. This transition signals the completion of the tutorial step and seamlessly moves the user into the active gameplay state.
 

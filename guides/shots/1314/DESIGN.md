@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1314)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1119835047)
 
-# Shots 1314 · Honk Tic-Tac-Toe Game Win Confetti Animation
+# Shots 1119835047 · Honk Tic-Tac-Toe Game Win Confetti Animation
 
 [<img src="../../../library/by-app/Honk/shots/1314-honk-tic-tac-toe-game-win-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1314-honk-tic-tac-toe-game-win-confetti-animation/video.mp4)
 

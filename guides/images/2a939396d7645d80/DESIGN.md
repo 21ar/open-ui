@@ -1,4 +1,4 @@
-# Motion 004 · Sprint Valley by OHMY · Poster
+# Motion 4117573274 · Sprint Valley by OHMY · Poster
 
 <img src="../../../library/by-app/Sprint%20Valley/motion/004-sprint-valley-by-ohmy/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 004 · Sprint Valley by OHMY](../../motion/004/DESIGN.md)
+- Poster · [Motion 4117573274 · Sprint Valley by OHMY](../../references/4117573274/DESIGN.md)
 
 The Sprint Valley identity centers on an organic cutout squircle mark framing angled pill shapes that rotate, slide, and morph into a clean sans-serif wordmark. High-contrast cream and black layouts are juxtaposed against electric lime green and pastel interface tokens, bridging strategic workshop tools with modern graphic editorial styling.
 

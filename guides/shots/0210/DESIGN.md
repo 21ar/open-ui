@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-0210)
+[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1597036688)
 
-# Shots 0210 · Mindllama Choose Goals
+# Shots 1597036688 · Mindllama Choose Goals
 
 [<img src="../../../library/by-app/Mindllama/shots/0210-mindllama-choose-goals/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mindllama/shots/0210-mindllama-choose-goals/video.mp4)
 

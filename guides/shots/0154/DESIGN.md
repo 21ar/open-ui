@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clay](../../apps/clay-e00d5664/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0154)
+[Open UI](../../../README.md) · [Clay](../../apps/clay-e00d5664/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1733302840)
 
-# Shots 0154 · Clay Splash
+# Shots 1733302840 · Clay Splash
 
 [<img src="../../../library/by-app/Clay/shots/0154-clay-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clay/shots/0154-clay-splash/video.mp4)
 

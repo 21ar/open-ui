@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0778)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1305367282)
 
-# Shots 0778 · Family QR Pixels Radius Slider
+# Shots 1305367282 · Family QR Pixels Radius Slider
 
 [<img src="../../../library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/video.mp4)
 

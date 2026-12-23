@@ -1,4 +1,4 @@
-# Shots 1109 · One Year Launch Pop Animation · Poster
+# Shots 1599526615 · One Year Launch Pop Animation · Poster
 
 <img src="../../../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1109 · One Year Launch Pop Animation](../../shots/1109/DESIGN.md)
+- Poster · [Shots 1599526615 · One Year Launch Pop Animation](../../references/1599526615/DESIGN.md)
 
 Upon launching the app, a dense row of hand-drawn purple illustrations pops into view at the top of the screen. The elements animate using a staggered spring physics model, scaling up from zero with a subtle bounce. This playful entrance is synchronized with the text fade-in, creating a delightful and friendly onboarding or daily launch experience that feels organic and hand-crafted.
 

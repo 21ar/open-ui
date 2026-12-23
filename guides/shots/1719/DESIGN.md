@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1719)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1182601795)
 
-# Shots 1719 · Bevel Activity Icons Morph to List Interaction
+# Shots 1182601795 · Bevel Activity Icons Morph to List Interaction
 
 [<img src="../../../library/by-app/Bevel/shots/1719-bevel-activity-icons-morph-to-list-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/1719-bevel-activity-icons-morph-to-list-interaction/video.mp4)
 

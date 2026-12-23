@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Lebara by Verve](../../motion/071/DESIGN.md)
+### [Lebara by Verve](../../references/4496016134/DESIGN.md)
 
 [<img src="../../../library/by-app/Lebara/motion/071-lebara-by-verve/image-2.png" width="184" alt="Reference">](../../../library/by-app/Lebara/motion/071-lebara-by-verve/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#0835E1` `#222DD9`
 
 ## All examples
 
-- [Motion 071 · Lebara by Verve](../../motion/071/DESIGN.md) · [Video](../../../library/by-app/Lebara/motion/071-lebara-by-verve/video.mp4)
+- [Motion 4496016134 · Lebara by Verve](../../references/4496016134/DESIGN.md) · [Video](../../../library/by-app/Lebara/motion/071-lebara-by-verve/video.mp4)

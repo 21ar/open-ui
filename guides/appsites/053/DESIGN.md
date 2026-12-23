@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stripe Sessions](../../apps/stripe-sessions-1efa68a2/DESIGN.md) · [Prompt](../../../browse/appsites-5.md#entry-053)
+[Open UI](../../../README.md) · [Stripe Sessions](../../apps/stripe-sessions-1efa68a2/DESIGN.md) · [Prompt](../../../browse/appsites-5.md#entry-3248833128)
 
-# App Sites 053 · Stripe Sessions Speakers Card Swipe Tilt Interaction
+# App Sites 3248833128 · Stripe Sessions Speakers Card Swipe Tilt Interaction
 
 [<img src="../../../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4)
 

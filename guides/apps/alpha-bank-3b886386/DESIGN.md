@@ -14,7 +14,7 @@ Blue (1) · Brand Identity (1) · Digital (1) · Editorial (1) · Elegant (1) ·
 
 ## Patterns to study
 
-### [Alpha Bank by Pentagram](../../motion/151/DESIGN.md)
+### [Alpha Bank by Pentagram](../../references/4668223636/DESIGN.md)
 
 [<img src="../../../library/by-app/Alpha%20Bank/motion/151-alpha-bank-by-pentagram/image-2.png" width="184" alt="Reference">](../../../library/by-app/Alpha%20Bank/motion/151-alpha-bank-by-pentagram/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#83706A` `#8A817F` `#B2B5B7`
 
 ## All examples
 
-- [Motion 151 · Alpha Bank by Pentagram](../../motion/151/DESIGN.md) · [Video](../../../library/by-app/Alpha%20Bank/motion/151-alpha-bank-by-pentagram/video.mp4)
+- [Motion 4668223636 · Alpha Bank by Pentagram](../../references/4668223636/DESIGN.md) · [Video](../../../library/by-app/Alpha%20Bank/motion/151-alpha-bank-by-pentagram/video.mp4)

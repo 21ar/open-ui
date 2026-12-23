@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ACKO](../../apps/acko-528436eb/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1525)
+[Open UI](../../../README.md) · [ACKO](../../apps/acko-528436eb/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1926306452)
 
-# Shots 1525 · ACKO Splash
+# Shots 1926306452 · ACKO Splash
 
 [<img src="../../../library/by-app/ACKO/shots/1525-acko-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/ACKO/shots/1525-acko-splash/video.mp4)
 

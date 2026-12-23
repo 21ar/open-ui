@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Oura](../../apps/oura-08991236/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-2018)
+[Open UI](../../../README.md) · [Oura](../../apps/oura-08991236/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1611715674)
 
-# Shots 2018 · Oura Ring Connect Charger Animation
+# Shots 1611715674 · Oura Ring Connect Charger Animation
 
 [<img src="../../../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4)
 

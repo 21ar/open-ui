@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1664)
+[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1307969559)
 
-# Shots 1664 · Alma Intro Image Auto Carousel Animation
+# Shots 1307969559 · Alma Intro Image Auto Carousel Animation
 
 [<img src="../../../library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/video.mp4)
 

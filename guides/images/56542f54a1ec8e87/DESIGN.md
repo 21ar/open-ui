@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Amazon](../../apps/amazon-74c0fda1/DESIGN.md)
-- Supporting image · [Motion 035 · Amazon by Koto](../../motion/035/DESIGN.md)
+- Supporting image · [Motion 4598318240 · Amazon by Koto](../../references/4598318240/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -8,6 +8,8 @@
 
 Atlas is a finance app that helps members book hard to get tables at restaurants and secure tickets to sold out events. The app features a 3D intro sequence that transitions through portals into a reflective metallic credit card.
 
+**OpenUI reference:** 2807879062
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 25.02 s
@@ -16,7 +18,7 @@ Atlas is a finance app that helps members book hard to get tables at restaurants
 
 ## Patterns to study
 
-### [Atlas Intro 3D Animation](../../shots/2184/DESIGN.md)
+### [Atlas Intro 3D Animation](../../references/1405436630/DESIGN.md)
 
 [<img src="../../../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#37424B` `#1D2124` `#495257`
 
 ## All examples
 
-- [Shots 2184 · Atlas Intro 3D Animation](../../shots/2184/DESIGN.md) · [Video](../../../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/video.mp4)
+- [Shots 1405436630 · Atlas Intro 3D Animation](../../references/1405436630/DESIGN.md) · [Video](../../../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/video.mp4)

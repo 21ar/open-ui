@@ -1,4 +1,4 @@
-# Shots 0839 · Google Chrome Tabs Switch Scale Interaction · Poster
+# Shots 1586101568 · Google Chrome Tabs Switch Scale Interaction · Poster
 
 <img src="../../../library/by-app/Chrome/shots/0839-google-chrome-tabs-switch-scale-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0839 · Google Chrome Tabs Switch Scale Interaction](../../shots/0839/DESIGN.md)
+- Poster · [Shots 1586101568 · Google Chrome Tabs Switch Scale Interaction](../../references/1586101568/DESIGN.md)
 
 When the user taps the tab switcher button, the active web page smoothly shrinks and scales down, morphing directly into its corresponding tab pill in the bottom carousel. The background transitions to a dark grey, and the surrounding tab pills animate into place. This spatial zoom effect maintains context, clearly showing where the page goes and how it relates to the other open tabs.
 

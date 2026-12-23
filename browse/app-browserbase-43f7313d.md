@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Browserbase/motion/114-browserbase-by-family-style/video.mp4"><img src="../library/by-app/Browserbase/motion/114-browserbase-by-family-style/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-browserbase-43f7313d.md"><strong>Browserbase</strong></a><br><a href="../browse/motion-8.md#entry-114">Browserbase by Family Style</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Browserbase/motion/114-browserbase-by-family-style/video.mp4"><img src="../library/by-app/Browserbase/motion/114-browserbase-by-family-style/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-browserbase-43f7313d.md"><strong>Browserbase</strong></a><br><a href="../browse/motion-8.md#entry-4079131267">Browserbase by Family Style</a></td></tr>
 </table>
 

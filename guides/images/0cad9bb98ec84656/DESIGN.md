@@ -1,4 +1,4 @@
-# Shots 0026 · Stoic Feeling Story Interaction · Poster
+# Shots 1290719568 · Stoic Feeling Story Interaction · Poster
 
 <img src="../../../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0026 · Stoic Feeling Story Interaction](../../shots/0026/DESIGN.md)
+- Poster · [Shots 1290719568 · Stoic Feeling Story Interaction](../../references/1290719568/DESIGN.md)
 
 When a user selects a mood category using the face icons at the top, the corresponding grid of emotion tags animates in with a highly polished, staggered slide-up and fade-in effect. Tapping a specific emotion tag highlights it with a solid black fill and reveals a floating next button at the bottom right. Switching between mood categories morphs the face icons, slides the active indicator dot, and smoothly replaces the tag grid using a coordinated exit fade and staggered entrance.
 

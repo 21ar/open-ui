@@ -1,4 +1,4 @@
-# Shots 0779 · Persist Rest Day Empty State Dog Chilling Animation · Poster
+# Shots 1572422721 · Persist Rest Day Empty State Dog Chilling Animation · Poster
 
 <img src="../../../library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0779 · Persist Rest Day Empty State Dog Chilling Animation](../../shots/0779/DESIGN.md)
+- Poster · [Shots 1572422721 · Persist Rest Day Empty State Dog Chilling Animation](../../references/1572422721/DESIGN.md)
 
 An empty state illustration featuring a stylized dog listening to music. The dog&#x27;s head gently bobs up and down, its tail wags in a smooth arc, and a small pink musical note pulses nearby. This continuous loop creates a relaxed, delightful atmosphere for a rest day empty state.
 

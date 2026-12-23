@@ -1,4 +1,4 @@
-# Shots 0854 · Bump Scratch Map Into Animation Sequence · Poster
+# Shots 1242784149 · Bump Scratch Map Into Animation Sequence · Poster
 
 <img src="../../../library/by-app/Bump/shots/0854-bump-scratch-map-into-animation-sequence/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0854 · Bump Scratch Map Into Animation Sequence](../../shots/0854/DESIGN.md)
+- Poster · [Shots 1242784149 · Bump Scratch Map Into Animation Sequence](../../references/1242784149/DESIGN.md)
 
 This intro sequence uses a series of auto-playing animations to demonstrate the app&#x27;s core value proposition. It begins with a blue cursor drawing a vibrant, heat-map-like path on a dark blue map, revealing a percentage counter. A vertical pill containing friend avatars slides in to represent social competition, followed by a leaderboard card that dynamically updates a user&#x27;s percentage and rank. The sequence concludes with a bold title screen featuring a rotating 3D globe, utilizing smooth transitions, scaling cards, and vibrant colors to create a highly engaging onboarding experience.
 

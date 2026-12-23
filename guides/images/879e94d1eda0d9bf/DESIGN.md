@@ -1,4 +1,4 @@
-# Shots 0654 · Google Home Plug Device Animation · Poster
+# Shots 1666018771 · Google Home Plug Device Animation · Poster
 
 <img src="../../../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0654 · Google Home Plug Device Animation](../../shots/0654/DESIGN.md)
+- Poster · [Shots 1666018771 · Google Home Plug Device Animation](../../references/1666018771/DESIGN.md)
 
 This looping onboarding animation guides users through plugging in their Google Home device. The illustration transitions from a neutral grey silhouette to a colorful, active state where the blue device drops into place and the yellow plug slides into the outlet. The motion utilizes a friendly bounce and squash-and-stretch effect to create a delightful, approachable setup experience.
 

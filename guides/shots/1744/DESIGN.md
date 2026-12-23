@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mirror](../../apps/mirror-74adc578/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1744)
+[Open UI](../../../README.md) · [Mirror](../../apps/mirror-74adc578/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1584056787)
 
-# Shots 1744 · Mirror Invite Friends Button Gradient Background Animation
+# Shots 1584056787 · Mirror Invite Friends Button Gradient Background Animation
 
 [<img src="../../../library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/video.mp4)
 

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Raycash by Ashfall Studio](../../motion/029/DESIGN.md)
+### [Raycash by Ashfall Studio](../../references/4083930930/DESIGN.md)
 
 [<img src="../../../library/by-app/Raycash/motion/029-raycash-by-ashfall/image-2.png" width="184" alt="Reference">](../../../library/by-app/Raycash/motion/029-raycash-by-ashfall/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#ECECD9` `#2B251C` `#FCFCF4`
 
 ## All examples
 
-- [Motion 029 · Raycash by Ashfall Studio](../../motion/029/DESIGN.md) · [Video](../../../library/by-app/Raycash/motion/029-raycash-by-ashfall/video.mp4)
+- [Motion 4083930930 · Raycash by Ashfall Studio](../../references/4083930930/DESIGN.md) · [Video](../../../library/by-app/Raycash/motion/029-raycash-by-ashfall/video.mp4)

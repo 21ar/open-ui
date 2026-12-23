@@ -4,7 +4,7 @@
 
 # Spotify for Podcasters
 
-[Read DESIGN.md](../guides/apps/spotify-for-podcasters-e7e70c04/DESIGN.md)
+**Reference 2944543729** · [Read DESIGN.md](../guides/references/2944543729/DESIGN.md)
 
 
 ```text

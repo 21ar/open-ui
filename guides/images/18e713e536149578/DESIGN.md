@@ -1,4 +1,4 @@
-# Shots 1121 · Stompers Pack Tear and Pick Interaction · Poster
+# Shots 1170339370 · Stompers Pack Tear and Pick Interaction · Poster
 
 <img src="../../../library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1121 · Stompers Pack Tear and Pick Interaction](../../shots/1121/DESIGN.md)
+- Poster · [Shots 1170339370 · Stompers Pack Tear and Pick Interaction](../../references/1170339370/DESIGN.md)
 
 The interaction begins with a tap on a card pack icon, triggering a full-screen transition where a green pack is torn open with a glowing burst. This transitions into a vibrant &#x27;PICK PACK&#x27; splash screen. Next, a vertical slot-machine reel spins rapidly through various circular item icons before slowing down to select items. Finally, a bottom sheet slides up to reveal the three selected reward cards with a subtle staggered entry.
 

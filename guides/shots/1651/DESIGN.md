@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1651)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1231373307)
 
-# Shots 1651 · Blinkit Diwali Theme Change Lights Interaction
+# Shots 1231373307 · Blinkit Diwali Theme Change Lights Interaction
 
 [<img src="../../../library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/1651-blinkit-diwali-theme-change-lights-interaction/video.mp4)
 

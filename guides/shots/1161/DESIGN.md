@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1161)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1370013444)
 
-# Shots 1161 · CRED Recharge Fastag Animation
+# Shots 1370013444 · CRED Recharge Fastag Animation
 
 [<img src="../../../library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0943 · ShutEye Health Risks Analysis Animation · Poster
+# Shots 1273060172 · ShutEye Health Risks Analysis Animation · Poster
 
 <img src="../../../library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0943 · ShutEye Health Risks Analysis Animation](../../shots/0943/DESIGN.md)
+- Poster · [Shots 1273060172 · ShutEye Health Risks Analysis Animation](../../references/1273060172/DESIGN.md)
 
 This multi-stage onboarding sequence simulates a personalized health analysis. It begins with a futuristic holographic body scan complete with a sweeping green laser line. The scan transitions into a rapid numeric counter ticking up to 52 against a pulsing heartbeat grid. The screen then blurs and transitions to a detailed dashboard mockup where a donut chart draws itself to show risk categories, followed by list items that stagger into view, highlighting a high-risk sleep issue with a warning indicator.
 

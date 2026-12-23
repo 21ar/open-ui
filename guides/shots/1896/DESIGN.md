@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1896)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1902167031)
 
-# Shots 1896 · Threads Ghost Posts Toggle Interaction
+# Shots 1902167031 · Threads Ghost Posts Toggle Interaction
 
 [<img src="../../../library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/video.mp4)
 

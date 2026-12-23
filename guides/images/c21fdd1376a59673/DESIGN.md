@@ -1,4 +1,4 @@
-# Shots 1251 · Finma Create Budgets Progress Text Onboarding Animation · Poster
+# Shots 1270242084 · Finma Create Budgets Progress Text Onboarding Animation · Poster
 
 <img src="../../../library/by-app/Finma/shots/1251-finma-create-budgets-progress-text-onboarding-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1251 · Finma Create Budgets Progress Text Onboarding Animation](../../shots/1251/DESIGN.md)
+- Poster · [Shots 1270242084 · Finma Create Budgets Progress Text Onboarding Animation](../../references/1270242084/DESIGN.md)
 
 Tapping &#x27;Next&#x27; slides in a budget creation card. The progress bar automatically fills from left to right using a spring curve, while the text labels and percentage badge update to show remaining funds.
 

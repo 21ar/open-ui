@@ -1,4 +1,4 @@
-# Shots 2093 · Circle Intro Feature Animation · Poster
+# Shots 1422545019 · Circle Intro Feature Animation · Poster
 
 <img src="../../../library/by-app/Circle/shots/2093-circle-intro-feature-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2093 · Circle Intro Feature Animation](../../shots/2093/DESIGN.md)
+- Poster · [Shots 1422545019 · Circle Intro Feature Animation](../../references/1422545019/DESIGN.md)
 
 vertical chat feedback cards scroll and shift, followed by a radial expansion mask that reveals a horizontal dynamic 3D carousel. Topic icons including Money, Careers, Wellness, Dating, and Relationships glide sequentially along a curved axis with smooth 3D depth and subtle perspective scale.
 

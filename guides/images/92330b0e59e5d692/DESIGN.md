@@ -1,4 +1,4 @@
-# Shots 2020 · Recollect Splash · Poster
+# Shots 1567507737 · Recollect Splash · Poster
 
 <img src="../../../library/by-app/Recollect/shots/2020-recollect-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2020 · Recollect Splash](../../shots/2020/DESIGN.md)
+- Poster · [Shots 1567507737 · Recollect Splash](../../references/1567507737/DESIGN.md)
 
 The interaction begins with a staggered reveal of illustrated cards across the screen. A bookmark icon appears near the bottom center. All cards then rapidly accelerate towards this icon, shrinking in scale and applying a motion blur effect as they converge. The cards disappear into the bookmark, which then settles into the center of the screen as the primary brand mark.
 

@@ -1,4 +1,4 @@
-# Shots 1567 · Queue Ask AI Chat Random Prompt Interaction · Poster
+# Shots 1327996219 · Queue Ask AI Chat Random Prompt Interaction · Poster
 
 <img src="../../../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1567 · Queue Ask AI Chat Random Prompt Interaction](../../shots/1567/DESIGN.md)
+- Poster · [Shots 1327996219 · Queue Ask AI Chat Random Prompt Interaction](../../references/1327996219/DESIGN.md)
 
 In this AI movie search assistant, tapping a prompt suggestion or entering text populates the prompt into the chat thread. As the query processes, the credit counter in the upper right header counts down, and a 3D rotating poster orb appears as a tactile loading state. Once ready, the new movie recommendation card slides up into the message list with subtle spring physics.
 

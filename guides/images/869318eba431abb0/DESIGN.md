@@ -1,4 +1,4 @@
-# Shots 2027 · Duolingo Strong Lighting Mascot Combo Animation · Poster
+# Shots 1611139222 · Duolingo Strong Lighting Mascot Combo Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2027-duolingo-strong-lighting-mascot-combo-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2027 · Duolingo Strong Lighting Mascot Combo Animation](../../shots/2027/DESIGN.md)
+- Poster · [Shots 1611139222 · Duolingo Strong Lighting Mascot Combo Animation](../../references/1611139222/DESIGN.md)
 
 Upon achieving a combo streak, the Duolingo owl mascot undergoes an energetic power-up sequence. The character jumps and flexes its muscles as a bright lime glow and lightning outline burst around it, accompanied by a popping &#x27;COMBO x15&#x27; text label that springs into view above.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1039)
+[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1830951149)
 
-# Shots 1039 · BLKJCK Intro Hit Action Animation
+# Shots 1830951149 · BLKJCK Intro Hit Action Animation
 
 [<img src="../../../library/by-app/BLKJCK/shots/1039-blkjck-intro-hit-action-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BLKJCK/shots/1039-blkjck-intro-hit-action-animation/video.mp4)
 

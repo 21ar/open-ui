@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/AgentMail/motion/126-agentmail-by-hex/video.mp4"><img src="../library/by-app/AgentMail/motion/126-agentmail-by-hex/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-agentmail-cabf7a9f.md"><strong>AgentMail</strong></a><br><a href="../browse/motion-7.md#entry-126">AgentMail by HEX</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/AgentMail/motion/126-agentmail-by-hex/video.mp4"><img src="../library/by-app/AgentMail/motion/126-agentmail-by-hex/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-agentmail-cabf7a9f.md"><strong>AgentMail</strong></a><br><a href="../browse/motion-7.md#entry-4343041138">AgentMail by HEX</a></td></tr>
 </table>
 

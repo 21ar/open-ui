@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0204)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1544445861)
 
-# Shots 0204 · Threads Logo Pull Down to Refresh
+# Shots 1544445861 · Threads Logo Pull Down to Refresh
 
 [<img src="../../../library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/video.mp4)
 

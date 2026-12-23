@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-13.md#entry-1316">Honk Trivia Game Category Picker Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-13.md#entry-1308">Honk Image Caption Scale Up Down Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-13.md#entry-1291">Honk Call Chat Suggestions Bubble Chat Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1288-honk-set-status-sheet-stack-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1288-honk-set-status-sheet-stack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-13.md#entry-1288">Honk Set Status Sheet Stack Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/video.mp4"><img src="../library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clocks-0dea3f5e.md"><strong>Clocks</strong></a><br><a href="../browse/shots-13.md#entry-1264">Clocks Get Started Page Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-13.md#entry-1247">Edits Resolution Menu Tab Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/video.mp4"><img src="../library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-13.md#entry-1227">CapWords Streak Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/video.mp4"><img src="../library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-13.md#entry-1208">CRED Verifying Documents Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/video.mp4"><img src="../library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-toss-94a4ce7d.md"><strong>Toss</strong></a><br><a href="../browse/shots-13.md#entry-1167">Toss Accept Terms Check Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/video.mp4"><img src="../library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ucal-b566d30b.md"><strong>uCal</strong></a><br><a href="../browse/shots-13.md#entry-1156">uCal Swipe to Change Time Day Week Month Year Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/video.mp4"><img src="../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-numo-21c064b0.md"><strong>Numo</strong></a><br><a href="../browse/shots-13.md#entry-1127">Numo Toast Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Maps/shots/1126-google-maps-vehicle-customization-interaction/video.mp4"><img src="../library/by-app/Google%20Maps/shots/1126-google-maps-vehicle-customization-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-maps-40cd7fa7.md"><strong>Google Maps</strong></a><br><a href="../browse/shots-13.md#entry-1126">Google Maps Vehicle Customization Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/video.mp4"><img src="../library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-13.md#entry-1100">Bevel Onboarding Continue Page Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-13.md#entry-1085">CRED Claw Rewards Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/video.mp4"><img src="../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-13.md#entry-1036">BLKJCK Bet Chips Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/video.mp4"><img src="../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-13.md#entry-1035">BLKJCK Winner Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Converter/shots/1033-currency-converter-keyboard-morph-interaction/video.mp4"><img src="../library/by-app/Currency%20Converter/shots/1033-currency-converter-keyboard-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-converter-755ca5a4.md"><strong>Currency Converter</strong></a><br><a href="../browse/shots-13.md#entry-1033">Currency Converter Keyboard Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/video.mp4"><img src="../library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-558865a1.md"><strong>YouTube</strong></a><br><a href="../browse/shots-13.md#entry-0130">YouTube Channel Tabs Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/1002-gentler-streak-activity-recap-active-days/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/1002-gentler-streak-activity-recap-active-days/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-13.md#entry-1002">Gentler Streak Activity Recap Active Days</a></td><td width="33%" valign="top"><a href="../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4"><img src="../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kann-c7f24db7.md"><strong>Kann</strong></a><br><a href="../browse/shots-13.md#entry-0998">Kann Curvy Bottom Tab Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Portal/shots/0972-portal-splash/video.mp4"><img src="../library/by-app/Portal/shots/0972-portal-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-portal-b55223c7.md"><strong>Portal</strong></a><br><a href="../browse/shots-13.md#entry-0972">Portal Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-13.md#entry-0797">Swiggy Category Tabs Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/video.mp4"><img src="../library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-13.md#entry-0764">Bump Notification Bell Swing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0748-mist-knob-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0748-mist-knob-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-13.md#entry-0748">Mist Knob Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-13.md#entry-1179789914">Honk Trivia Game Category Picker Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-13.md#entry-1692081680">Honk Image Caption Scale Up Down Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-13.md#entry-1464548611">Honk Call Chat Suggestions Bubble Chat Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1288-honk-set-status-sheet-stack-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1288-honk-set-status-sheet-stack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-13.md#entry-1019767357">Honk Set Status Sheet Stack Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/video.mp4"><img src="../library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clocks-0dea3f5e.md"><strong>Clocks</strong></a><br><a href="../browse/shots-13.md#entry-1816821286">Clocks Get Started Page Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-13.md#entry-1125356806">Edits Resolution Menu Tab Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/video.mp4"><img src="../library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-13.md#entry-1984411091">CapWords Streak Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/video.mp4"><img src="../library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-13.md#entry-1014960105">CRED Verifying Documents Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/video.mp4"><img src="../library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-toss-94a4ce7d.md"><strong>Toss</strong></a><br><a href="../browse/shots-13.md#entry-1025110028">Toss Accept Terms Check Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/video.mp4"><img src="../library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ucal-b566d30b.md"><strong>uCal</strong></a><br><a href="../browse/shots-13.md#entry-1621768183">uCal Swipe to Change Time Day Week Month Year Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/video.mp4"><img src="../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-numo-21c064b0.md"><strong>Numo</strong></a><br><a href="../browse/shots-13.md#entry-1948942812">Numo Toast Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Maps/shots/1126-google-maps-vehicle-customization-interaction/video.mp4"><img src="../library/by-app/Google%20Maps/shots/1126-google-maps-vehicle-customization-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-maps-40cd7fa7.md"><strong>Google Maps</strong></a><br><a href="../browse/shots-13.md#entry-1552942114">Google Maps Vehicle Customization Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/video.mp4"><img src="../library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-13.md#entry-1912445398">Bevel Onboarding Continue Page Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-13.md#entry-1985609122">CRED Claw Rewards Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/video.mp4"><img src="../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-13.md#entry-1458585794">BLKJCK Bet Chips Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/video.mp4"><img src="../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-13.md#entry-1027769892">BLKJCK Winner Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Converter/shots/1033-currency-converter-keyboard-morph-interaction/video.mp4"><img src="../library/by-app/Currency%20Converter/shots/1033-currency-converter-keyboard-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-converter-755ca5a4.md"><strong>Currency Converter</strong></a><br><a href="../browse/shots-13.md#entry-1990049617">Currency Converter Keyboard Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/video.mp4"><img src="../library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-558865a1.md"><strong>YouTube</strong></a><br><a href="../browse/shots-13.md#entry-1219920130">YouTube Channel Tabs Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/1002-gentler-streak-activity-recap-active-days/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/1002-gentler-streak-activity-recap-active-days/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-13.md#entry-1250579274">Gentler Streak Activity Recap Active Days</a></td><td width="33%" valign="top"><a href="../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4"><img src="../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kann-c7f24db7.md"><strong>Kann</strong></a><br><a href="../browse/shots-13.md#entry-1203630138">Kann Curvy Bottom Tab Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Portal/shots/0972-portal-splash/video.mp4"><img src="../library/by-app/Portal/shots/0972-portal-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-portal-b55223c7.md"><strong>Portal</strong></a><br><a href="../browse/shots-13.md#entry-1976965183">Portal Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-13.md#entry-1201534874">Swiggy Category Tabs Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/video.mp4"><img src="../library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-13.md#entry-1056637342">Bump Notification Bell Swing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0748-mist-knob-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0748-mist-knob-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-13.md#entry-1852978705">Mist Knob Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [10](shots-10.md)　 [11](shots-11.md)　 [12](shots-12.md)　 **13**　 [14](shots-14.md)　 [15](shots-15.md)　 [16](shots-16.md)　 [91](shots-91.md)
 
-## Entry 1316
+<a id="entry-1316"></a>
+## Entry 1179789914
 
 **Honk Trivia Game Category Picker Morph Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.9 s
 
-[Design guide](../guides/shots/1316/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1179789914/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Trivia Game Category Picker Morph Interaction” for my current project. Read Shots ID 1316 in library/index/shots.json and inspect library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/video.mp4. Review guides/shots/1316/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Trivia Game Category Picker Morph Interaction” for my current project. Look up OpenUI reference 1179789914 in library/index/shots.json and inspect library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/video.mp4. Review guides/references/1179789914/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ When the user taps the Trivia game icon inside the bottom sheet, the container s
 
 </details>
 
-## Entry 1308
+<a id="entry-1308"></a>
+## Entry 1692081680
 
 **Honk Image Caption Scale Up Down Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.4 s
 
-[Design guide](../guides/shots/1308/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1692081680/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Image Caption Scale Up Down Interaction” for my current project. Read Shots ID 1308 in library/index/shots.json and inspect library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/video.mp4. Review guides/shots/1308/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Image Caption Scale Up Down Interaction” for my current project. Look up OpenUI reference 1692081680 in library/index/shots.json and inspect library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/video.mp4. Review guides/references/1692081680/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ In this real-time messaging interface, typing a caption for an image triggers a 
 
 </details>
 
-## Entry 1291
+<a id="entry-1291"></a>
+## Entry 1464548611
 
 **Honk Call Chat Suggestions Bubble Chat Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1291/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1464548611/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Call Chat Suggestions Bubble Chat Interaction” for my current project. Read Shots ID 1291 in library/index/shots.json and inspect library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/video.mp4. Review guides/shots/1291/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Call Chat Suggestions Bubble Chat Interaction” for my current project. Look up OpenUI reference 1464548611 in library/index/shots.json and inspect library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/video.mp4. Review guides/references/1464548611/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Upon tapping a quick-reply suggestion from the bottom sheet, the sheet instantly
 
 </details>
 
-## Entry 1288
+<a id="entry-1288"></a>
+## Entry 1019767357
 
 **Honk Set Status Sheet Stack Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1288-honk-set-status-sheet-stack-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.4 s
 
-[Design guide](../guides/shots/1288/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1019767357/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Set Status Sheet Stack Interaction” for my current project. Read Shots ID 1288 in library/index/shots.json and inspect library/by-app/Honk/shots/1288-honk-set-status-sheet-stack-interaction/video.mp4. Review guides/shots/1288/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Set Status Sheet Stack Interaction” for my current project. Look up OpenUI reference 1019767357 in library/index/shots.json and inspect library/by-app/Honk/shots/1288-honk-set-status-sheet-stack-interaction/video.mp4. Review guides/references/1019767357/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This interaction showcases a nested bottom sheet pattern. Tapping the status inp
 
 </details>
 
-## Entry 1264
+<a id="entry-1264"></a>
+## Entry 1816821286
 
 **Clocks Get Started Page Transition**　 ·　 [Play video](../library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/1264/DESIGN.md) · [App design](../guides/apps/clocks-0dea3f5e/DESIGN.md)
+[Design guide](../guides/references/1816821286/DESIGN.md) · [App design](../guides/apps/clocks-0dea3f5e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clocks Get Started Page Transition” for my current project. Read Shots ID 1264 in library/index/shots.json and inspect library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/video.mp4. Review guides/shots/1264/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clocks Get Started Page Transition” for my current project. Look up OpenUI reference 1816821286 in library/index/shots.json and inspect library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/video.mp4. Review guides/references/1816821286/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ On tapping the &#x27;Get Started&#x27; button, the onboarding screen transitions
 
 </details>
 
-## Entry 1247
+<a id="entry-1247"></a>
+## Entry 1125356806
 
 **Edits Resolution Menu Tab Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1247/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/references/1125356806/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Resolution Menu Tab Interaction” for my current project. Read Shots ID 1247 in library/index/shots.json and inspect library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/video.mp4. Review guides/shots/1247/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Resolution Menu Tab Interaction” for my current project. Look up OpenUI reference 1125356806 in library/index/shots.json and inspect library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/video.mp4. Review guides/references/1125356806/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ In this camera interface, tapping options within the resolution, frame rate, and
 
 </details>
 
-## Entry 1227
+<a id="entry-1227"></a>
+## Entry 1984411091
 
 **CapWords Streak Confetti Animation**　 ·　 [Play video](../library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.1 s
 
-[Design guide](../guides/shots/1227/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/references/1984411091/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Streak Confetti Animation” for my current project. Read Shots ID 1227 in library/index/shots.json and inspect library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/video.mp4. Review guides/shots/1227/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Streak Confetti Animation” for my current project. Look up OpenUI reference 1984411091 in library/index/shots.json and inspect library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/video.mp4. Review guides/references/1984411091/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction begins with a voice input completion that triggers a spinning ci
 
 </details>
 
-## Entry 1208
+<a id="entry-1208"></a>
+## Entry 1014960105
 
 **CRED Verifying Documents Loader Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1208/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1014960105/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Verifying Documents Loader Animation” for my current project. Read Shots ID 1208 in library/index/shots.json and inspect library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/video.mp4. Review guides/shots/1208/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Verifying Documents Loader Animation” for my current project. Look up OpenUI reference 1014960105 in library/index/shots.json and inspect library/by-app/CRED/shots/1208-cred-verifying-documents-loader-animation/video.mp4. Review guides/references/1014960105/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This screen displays a document verification loading state with CRED&#x27;s sign
 
 </details>
 
-## Entry 1167
+<a id="entry-1167"></a>
+## Entry 1025110028
 
 **Toss Accept Terms Check Interaction**　 ·　 [Play video](../library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1167/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/references/1025110028/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Toss Accept Terms Check Interaction” for my current project. Read Shots ID 1167 in library/index/shots.json and inspect library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/video.mp4. Review guides/shots/1167/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Toss Accept Terms Check Interaction” for my current project. Look up OpenUI reference 1025110028 in library/index/shots.json and inspect library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/video.mp4. Review guides/references/1025110028/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Upon tapping the primary agreement button, the red &#x27;Required&#x27; text lab
 
 </details>
 
-## Entry 1156
+<a id="entry-1156"></a>
+## Entry 1621768183
 
 **uCal Swipe to Change Time Day Week Month Year Interaction**　 ·　 [Play video](../library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 21.6 s
 
-[Design guide](../guides/shots/1156/DESIGN.md) · [App design](../guides/apps/ucal-b566d30b/DESIGN.md)
+[Design guide](../guides/references/1621768183/DESIGN.md) · [App design](../guides/apps/ucal-b566d30b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “uCal Swipe to Change Time Day Week Month Year Interaction” for my current project. Read Shots ID 1156 in library/index/shots.json and inspect library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/video.mp4. Review guides/shots/1156/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “uCal Swipe to Change Time Day Week Month Year Interaction” for my current project. Look up OpenUI reference 1621768183 in library/index/shots.json and inspect library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/video.mp4. Review guides/references/1621768183/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This interaction showcases a highly tactile calendar navigation system where dra
 
 </details>
 
-## Entry 1127
+<a id="entry-1127"></a>
+## Entry 1948942812
 
 **Numo Toast Slide Interaction**　 ·　 [Play video](../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/1127/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md)
+[Design guide](../guides/references/1948942812/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Numo Toast Slide Interaction” for my current project. Read Shots ID 1127 in library/index/shots.json and inspect library/by-app/Numo/shots/1127-numo-toast-slide-interaction/video.mp4. Review guides/shots/1127/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Numo Toast Slide Interaction” for my current project. Look up OpenUI reference 1948942812 in library/index/shots.json and inspect library/by-app/Numo/shots/1127-numo-toast-slide-interaction/video.mp4. Review guides/references/1948942812/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ In this onboarding flow, a pill-shaped reward toast slides down from the top scr
 
 </details>
 
-## Entry 1126
+<a id="entry-1126"></a>
+## Entry 1552942114
 
 **Google Maps Vehicle Customization Interaction**　 ·　 [Play video](../library/by-app/Google%20Maps/shots/1126-google-maps-vehicle-customization-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.0 s
 
-[Design guide](../guides/shots/1126/DESIGN.md) · [App design](../guides/apps/google-maps-40cd7fa7/DESIGN.md)
+[Design guide](../guides/references/1552942114/DESIGN.md) · [App design](../guides/apps/google-maps-40cd7fa7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Maps Vehicle Customization Interaction” for my current project. Read Shots ID 1126 in library/index/shots.json and inspect library/by-app/Google Maps/shots/1126-google-maps-vehicle-customization-interaction/video.mp4. Review guides/shots/1126/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Maps Vehicle Customization Interaction” for my current project. Look up OpenUI reference 1552942114 in library/index/shots.json and inspect library/by-app/Google Maps/shots/1126-google-maps-vehicle-customization-interaction/video.mp4. Review guides/references/1552942114/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ This interaction showcases the vehicle icon customization flow in Google Maps. T
 
 </details>
 
-## Entry 1100
+<a id="entry-1100"></a>
+## Entry 1912445398
 
 **Bevel Onboarding Continue Page Transition**　 ·　 [Play video](../library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1100/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/references/1912445398/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Onboarding Continue Page Transition” for my current project. Read Shots ID 1100 in library/index/shots.json and inspect library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/video.mp4. Review guides/shots/1100/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Onboarding Continue Page Transition” for my current project. Look up OpenUI reference 1912445398 in library/index/shots.json and inspect library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/video.mp4. Review guides/references/1912445398/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ When the user taps the &#x27;Continue&#x27; button, the onboarding flow transiti
 
 </details>
 
-## Entry 1085
+<a id="entry-1085"></a>
+## Entry 1985609122
 
 **CRED Claw Rewards Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/1085/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1985609122/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Claw Rewards Interaction” for my current project. Read Shots ID 1085 in library/index/shots.json and inspect library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/video.mp4. Review guides/shots/1085/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Claw Rewards Interaction” for my current project. Look up OpenUI reference 1985609122 in library/index/shots.json and inspect library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/video.mp4. Review guides/references/1985609122/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This gamified reward interaction mimics a classic arcade claw machine. Users wat
 
 </details>
 
-## Entry 1036
+<a id="entry-1036"></a>
+## Entry 1458585794
 
 **BLKJCK Bet Chips Interaction**　 ·　 [Play video](../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/1036/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
+[Design guide](../guides/references/1458585794/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Bet Chips Interaction” for my current project. Read Shots ID 1036 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/video.mp4. Review guides/shots/1036/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Bet Chips Interaction” for my current project. Look up OpenUI reference 1458585794 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/video.mp4. Review guides/references/1458585794/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ In this betting interface, tapping any of the chip buttons at the bottom trigger
 
 </details>
 
-## Entry 1035
+<a id="entry-1035"></a>
+## Entry 1027769892
 
 **BLKJCK Winner Sequence Animation**　 ·　 [Play video](../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.4 s
 
-[Design guide](../guides/shots/1035/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
+[Design guide](../guides/references/1027769892/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Winner Sequence Animation” for my current project. Read Shots ID 1035 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/video.mp4. Review guides/shots/1035/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Winner Sequence Animation” for my current project. Look up OpenUI reference 1027769892 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/video.mp4. Review guides/references/1027769892/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ The dealer reveals a hidden card and busts, causing the score to wiggle and turn
 
 </details>
 
-## Entry 1033
+<a id="entry-1033"></a>
+## Entry 1990049617
 
 **Currency Converter Keyboard Morph Interaction**　 ·　 [Play video](../library/by-app/Currency%20Converter/shots/1033-currency-converter-keyboard-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1033/DESIGN.md) · [App design](../guides/apps/currency-converter-755ca5a4/DESIGN.md)
+[Design guide](../guides/references/1990049617/DESIGN.md) · [App design](../guides/apps/currency-converter-755ca5a4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Converter Keyboard Morph Interaction” for my current project. Read Shots ID 1033 in library/index/shots.json and inspect library/by-app/Currency Converter/shots/1033-currency-converter-keyboard-morph-interaction/video.mp4. Review guides/shots/1033/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Converter Keyboard Morph Interaction” for my current project. Look up OpenUI reference 1990049617 in library/index/shots.json and inspect library/by-app/Currency Converter/shots/1033-currency-converter-keyboard-morph-interaction/video.mp4. Review guides/references/1990049617/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This interaction showcases a highly polished transition in a currency converter 
 
 </details>
 
-## Entry 0130
+<a id="entry-0130"></a>
+## Entry 1219920130
 
 **YouTube Channel Tabs Interaction**　 ·　 [Play video](../library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.9 s
 
-[Design guide](../guides/shots/0130/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
+[Design guide](../guides/references/1219920130/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “YouTube Channel Tabs Interaction” for my current project. Read Shots ID 0130 in library/index/shots.json and inspect library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/video.mp4. Review guides/shots/0130/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “YouTube Channel Tabs Interaction” for my current project. Look up OpenUI reference 1219920130 in library/index/shots.json and inspect library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/video.mp4. Review guides/references/1219920130/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ This interaction demonstrates navigating through a creator&#x27;s channel tabs (
 
 </details>
 
-## Entry 1002
+<a id="entry-1002"></a>
+## Entry 1250579274
 
 **Gentler Streak Activity Recap Active Days**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/1002-gentler-streak-activity-recap-active-days/video.mp4)　 ·　 2000 × 2000　 ·　 28.2 s
 
-[Design guide](../guides/shots/1002/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1250579274/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Active Days” for my current project. Read Shots ID 1002 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/1002-gentler-streak-activity-recap-active-days/video.mp4. Review guides/shots/1002/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Active Days” for my current project. Look up OpenUI reference 1250579274 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/1002-gentler-streak-activity-recap-active-days/video.mp4. Review guides/references/1250579274/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ This interaction is part of an annual activity recap styled as a social media st
 
 </details>
 
-## Entry 0998
+<a id="entry-0998"></a>
+## Entry 1203630138
 
 **Kann Curvy Bottom Tab Interaction**　 ·　 [Play video](../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0998/DESIGN.md) · [App design](../guides/apps/kann-c7f24db7/DESIGN.md)
+[Design guide](../guides/references/1203630138/DESIGN.md) · [App design](../guides/apps/kann-c7f24db7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kann Curvy Bottom Tab Interaction” for my current project. Read Shots ID 0998 in library/index/shots.json and inspect library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4. Review guides/shots/0998/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kann Curvy Bottom Tab Interaction” for my current project. Look up OpenUI reference 1203630138 in library/index/shots.json and inspect library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4. Review guides/references/1203630138/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ When the user taps different items in the floating bottom navigation bar, the ac
 
 </details>
 
-## Entry 0972
+<a id="entry-0972"></a>
+## Entry 1976965183
 
 **Portal Splash**　 ·　 [Play video](../library/by-app/Portal/shots/0972-portal-splash/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0972/DESIGN.md) · [App design](../guides/apps/portal-b55223c7/DESIGN.md)
+[Design guide](../guides/references/1976965183/DESIGN.md) · [App design](../guides/apps/portal-b55223c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Portal Splash” for my current project. Read Shots ID 0972 in library/index/shots.json and inspect library/by-app/Portal/shots/0972-portal-splash/video.mp4. Review guides/shots/0972/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Portal Splash” for my current project. Look up OpenUI reference 1976965183 in library/index/shots.json and inspect library/by-app/Portal/shots/0972-portal-splash/video.mp4. Review guides/references/1976965183/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ Upon launching the app, a full-screen video background of Earth plays immediatel
 
 </details>
 
-## Entry 0797
+<a id="entry-0797"></a>
+## Entry 1201534874
 
 **Swiggy Category Tabs Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0797/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1201534874/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Category Tabs Animation” for my current project. Read Shots ID 0797 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/video.mp4. Review guides/shots/0797/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Category Tabs Animation” for my current project. Look up OpenUI reference 1201534874 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/video.mp4. Review guides/references/1201534874/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ When a user taps a category tab, the entire header background smoothly transitio
 
 </details>
 
-## Entry 0764
+<a id="entry-0764"></a>
+## Entry 1056637342
 
 **Bump Notification Bell Swing Animation**　 ·　 [Play video](../library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0764/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/references/1056637342/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Notification Bell Swing Animation” for my current project. Read Shots ID 0764 in library/index/shots.json and inspect library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/video.mp4. Review guides/shots/0764/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Notification Bell Swing Animation” for my current project. Look up OpenUI reference 1056637342 in library/index/shots.json and inspect library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/video.mp4. Review guides/references/1056637342/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ An elegant, looping 3D bell animation designed for an empty notification screen.
 
 </details>
 
-## Entry 0748
+<a id="entry-0748"></a>
+## Entry 1852978705
 
 **Mist Knob Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0748-mist-knob-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.6 s
 
-[Design guide](../guides/shots/0748/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1852978705/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Knob Interaction” for my current project. Read Shots ID 0748 in library/index/shots.json and inspect library/by-app/Mist/shots/0748-mist-knob-interaction/video.mp4. Review guides/shots/0748/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Knob Interaction” for my current project. Look up OpenUI reference 1852978705 in library/index/shots.json and inspect library/by-app/Mist/shots/0748-mist-knob-interaction/video.mp4. Review guides/references/1852978705/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

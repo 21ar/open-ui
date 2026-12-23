@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1832)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1775416233)
 
-# Shots 1832 · Retro Year in Photos Bubble Drop Interaction
+# Shots 1775416233 · Retro Year in Photos Bubble Drop Interaction
 
 [<img src="../../../library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/video.mp4)
 

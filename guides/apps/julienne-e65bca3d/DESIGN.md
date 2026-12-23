@@ -8,6 +8,8 @@
 
 Julienne is an AI powered recipe app that helps you discover meals, save online recipes, and plan grocery shopping. The interactions feature card stack swiping gestures with physics based dismissals.
 
+**OpenUI reference:** 2369447877
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 8.30 s
@@ -16,11 +18,11 @@ Button (1) · Card (1) · Card Stack (1) · Color (1) · Drag (1) · Empty State
 
 ## Input and response
 
-- [Shots 1244](../../shots/1244/DESIGN.md) · This interaction showcases a recipe discovery card stack where users swipe cards to dismiss them.
+- [Shots 1984773191](../../references/1984773191/DESIGN.md) · This interaction showcases a recipe discovery card stack where users swipe cards to dismiss them.
 
 ## Patterns to study
 
-### [Julienne Swipe Cards Interaction](../../shots/1244/DESIGN.md)
+### [Julienne Swipe Cards Interaction](../../references/1984773191/DESIGN.md)
 
 [<img src="../../../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#F6F2F4` `#A18777`
 
 ## All examples
 
-- [Shots 1244 · Julienne Swipe Cards Interaction](../../shots/1244/DESIGN.md) · [Video](../../../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4)
+- [Shots 1984773191 · Julienne Swipe Cards Interaction](../../references/1984773191/DESIGN.md) · [Video](../../../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4)

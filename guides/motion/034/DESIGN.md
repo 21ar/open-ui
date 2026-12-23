@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cursor](../../apps/cursor-2239943c/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-034)
+[Open UI](../../../README.md) · [Cursor](../../apps/cursor-2239943c/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4359499513)
 
-# Motion 034 · Cursor by Kimera
+# Motion 4359499513 · Cursor by Kimera
 
 [<img src="../../../library/by-app/Cursor/motion/034-kimera/image-2.png" width="260" alt="Reference">](../../../library/by-app/Cursor/motion/034-kimera/video.mp4)
 

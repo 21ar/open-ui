@@ -1,4 +1,4 @@
-# Shots 0878 · Duolingo Max Reminder Bell Animation · Poster
+# Shots 1297988172 · Duolingo Max Reminder Bell Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0878 · Duolingo Max Reminder Bell Animation](../../shots/0878/DESIGN.md)
+- Poster · [Shots 1297988172 · Duolingo Max Reminder Bell Animation](../../references/1297988172/DESIGN.md)
 
 On the trial reminder screen, a vampire-themed Duolingo mascot floats gently up and down in a seamless loop. Next to the mascot, a speech bubble contains a purple notification bell that wiggles back and forth with a springy, energetic rotation. Concentric signal waves pulse outward from the bell, scaling up and fading away to visually reinforce the concept of an active reminder.
 

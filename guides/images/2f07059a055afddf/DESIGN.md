@@ -1,4 +1,4 @@
-# Motion 085 · Wana by Stout Design, Inc. · Poster
+# Motion 4896550057 · Wana by Stout Design, Inc. · Poster
 
 <img src="../../../library/by-app/Wana/motion/085-wana-by-stout-design-inc/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 085 · Wana by Stout Design, Inc.](../../motion/085/DESIGN.md)
+- Poster · [Motion 4896550057 · Wana by Stout Design, Inc.](../../references/4896550057/DESIGN.md)
 
 Wana&#x27;s visual identity centers around a distinctive three-pointed leaf emblem and custom rounded wordmark, paired with a dynamic, continuously scrolling spectrum of fruit-inspired color swatches. The design system comes alive through 3D debossed surface renders that shift lighting and colorways, kinetic line art tracing geometric paths, modular icon grid patterns, and real-world applications including outdoor billboards and product packaging boxes.
 

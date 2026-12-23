@@ -14,7 +14,7 @@ Inspect the linked image for color and proportion. · [Image notes](../../images
 
 ## Patterns to study
 
-### [Tula Louise by Twice Shy](../../motion/168/DESIGN.md)
+### [Tula Louise by Twice Shy](../../references/4699706212/DESIGN.md)
 
 [<img src="../../../library/by-app/Tula%20Louise/motion/168-tula-louise-by-twice-shy/image-2.png" width="184" alt="Reference">](../../../library/by-app/Tula%20Louise/motion/168-tula-louise-by-twice-shy/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#97A0A8` `#999FA6` `#BDBDBA`
 
 ## All examples
 
-- [Motion 168 · Tula Louise by Twice Shy](../../motion/168/DESIGN.md) · [Video](../../../library/by-app/Tula%20Louise/motion/168-tula-louise-by-twice-shy/video.mp4)
+- [Motion 4699706212 · Tula Louise by Twice Shy](../../references/4699706212/DESIGN.md) · [Video](../../../library/by-app/Tula%20Louise/motion/168-tula-louise-by-twice-shy/video.mp4)

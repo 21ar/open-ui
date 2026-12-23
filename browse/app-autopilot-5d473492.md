@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Autopilot/motion/152-the-art-of-playing-a-supporting-role-by-microsoft-design/video.mp4"><img src="../library/by-app/Autopilot/motion/152-the-art-of-playing-a-supporting-role-by-microsoft-design/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-autopilot-5d473492.md"><strong>Autopilot</strong></a><br><a href="../browse/motion-6.md#entry-152">Autopilot by Microsoft Design</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Autopilot/motion/152-the-art-of-playing-a-supporting-role-by-microsoft-design/video.mp4"><img src="../library/by-app/Autopilot/motion/152-the-art-of-playing-a-supporting-role-by-microsoft-design/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-autopilot-5d473492.md"><strong>Autopilot</strong></a><br><a href="../browse/motion-6.md#entry-4252103133">Autopilot by Microsoft Design</a></td></tr>
 </table>
 

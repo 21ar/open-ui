@@ -1,4 +1,4 @@
-# Shots 0796 · Apple Touch and Hold Gesture · Poster
+# Shots 1421401275 · Apple Touch and Hold Gesture · Poster
 
 <img src="../../../library/by-app/Apple/shots/0796-apple-touch-and-hold-gesture/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0796 · Apple Touch and Hold Gesture](../../shots/0796/DESIGN.md)
+- Poster · [Shots 1421401275 · Apple Touch and Hold Gesture](../../references/1421401275/DESIGN.md)
 
 The interaction begins with a tutorial card prompting the user to try selecting text. Upon tapping &#x27;Try It&#x27;, the interface transitions to a full-screen practice canvas. The user touches and holds a word, triggering a native magnifying loupe before highlighting the word with blue grab handles. Dragging the grab handle expands the selection smoothly across multiple lines. Once the selection is complete, a context menu fades and slides in above the text, accompanied by a success checkmark and a &#x27;Practice Again&#x27; button sliding up from the bottom.
 

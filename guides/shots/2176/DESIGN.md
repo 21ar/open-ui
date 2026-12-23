@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2176)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1804433641)
 
-# Shots 2176 · Wabi Connect Gmail Icon Stack Animation
+# Shots 1804433641 · Wabi Connect Gmail Icon Stack Animation
 
 [<img src="../../../library/by-app/Wabi/shots/2176-wabi-connect-gmail-icon-stack-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/2176-wabi-connect-gmail-icon-stack-animation/video.mp4)
 

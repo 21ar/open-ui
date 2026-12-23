@@ -1,4 +1,4 @@
-# Motion 130 · Tony Robbins by TinyWins · Poster
+# Motion 4898784912 · Tony Robbins by TinyWins · Poster
 
 <img src="../../../library/by-app/Tony%20Robbins/motion/130-tony-robbins-by-tinywins/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 130 · Tony Robbins by TinyWins](../../motion/130/DESIGN.md)
+- Poster · [Motion 4898784912 · Tony Robbins by TinyWins](../../references/4898784912/DESIGN.md)
 
 Built around high-impact typography, energetic photography, and a vibrant color palette of yellow, purple, teal, and blue, the identity extends across digital platforms and physical event collateral. Flat UI cards smoothly slide through event titles like Business Mastery and Unleash the Power Within, while 3D VIP wristbands continuously spin and geometric brand primitives morph and snap in rhythmic synchronization.
 

@@ -1,4 +1,4 @@
-# Shots 0907 · Riveo Move Handles to Edit Tooltip · Poster
+# Shots 1659162359 · Riveo Move Handles to Edit Tooltip · Poster
 
 <img src="../../../library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0907 · Riveo Move Handles to Edit Tooltip](../../shots/0907/DESIGN.md)
+- Poster · [Shots 1659162359 · Riveo Move Handles to Edit Tooltip](../../references/1659162359/DESIGN.md)
 
 A simulated hand cursor guides the user by fading in, snapping to the timeline handle, and dragging it back and forth to demonstrate clip trimming. At the same time, a clear text instruction sits below the timeline. The timeline track and video preview update in real-time with the simulated drag, creating a highly clear and contextual onboarding tutorial.
 

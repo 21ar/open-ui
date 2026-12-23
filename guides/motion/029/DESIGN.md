@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Raycash](../../apps/raycash-34b5aa5e/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-029)
+[Open UI](../../../README.md) · [Raycash](../../apps/raycash-34b5aa5e/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4083930930)
 
-# Motion 029 · Raycash by Ashfall Studio
+# Motion 4083930930 · Raycash by Ashfall Studio
 
 [<img src="../../../library/by-app/Raycash/motion/029-raycash-by-ashfall/image-2.png" width="260" alt="Reference">](../../../library/by-app/Raycash/motion/029-raycash-by-ashfall/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0383)
+[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1243747108)
 
-# Shots 0383 · Clear Pull Down to Add Interaction
+# Shots 1243747108 · Clear Pull Down to Add Interaction
 
 [<img src="../../../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/video.mp4)
 

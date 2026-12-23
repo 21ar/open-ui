@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Easlo Experiments](../../apps/easlo-experiments-5d1ebf8b/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1520)
+[Open UI](../../../README.md) · [Easlo Experiments](../../apps/easlo-experiments-5d1ebf8b/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1780271599)
 
-# Shots 1520 · Easlo Experiments Onboarding
+# Shots 1780271599 · Easlo Experiments Onboarding
 
 [<img src="../../../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/video.mp4)
 

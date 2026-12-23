@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LG ThinQ](../../apps/lg-thinq-a5512c49/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1177)
+[Open UI](../../../README.md) · [LG ThinQ](../../apps/lg-thinq-a5512c49/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1637388995)
 
-# Shots 1177 · LG ThinQ Onboarding Assets 3D Animation
+# Shots 1637388995 · LG ThinQ Onboarding Assets 3D Animation
 
 [<img src="../../../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/video.mp4)
 

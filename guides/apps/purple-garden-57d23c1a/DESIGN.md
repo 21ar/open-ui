@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Purple Garden by Mother Design](../../motion/139/DESIGN.md)
+### [Purple Garden by Mother Design](../../references/4680709680/DESIGN.md)
 
 [<img src="../../../library/by-app/Purple%20Garden/motion/139-purple-garden-by-mother-design/image-2.png" width="184" alt="Reference">](../../../library/by-app/Purple%20Garden/motion/139-purple-garden-by-mother-design/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#371B21` `#5C3730` `#9A7678`
 
 ## All examples
 
-- [Motion 139 · Purple Garden by Mother Design](../../motion/139/DESIGN.md) · [Video](../../../library/by-app/Purple%20Garden/motion/139-purple-garden-by-mother-design/video.mp4)
+- [Motion 4680709680 · Purple Garden by Mother Design](../../references/4680709680/DESIGN.md) · [Video](../../../library/by-app/Purple%20Garden/motion/139-purple-garden-by-mother-design/video.mp4)

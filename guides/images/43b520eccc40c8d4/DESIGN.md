@@ -1,4 +1,4 @@
-# Shots 0811 · Airlearn Topic Completion Confetti Animation · Poster
+# Shots 1696092644 · Airlearn Topic Completion Confetti Animation · Poster
 
 <img src="../../../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0811 · Airlearn Topic Completion Confetti Animation](../../shots/0811/DESIGN.md)
+- Poster · [Shots 1696092644 · Airlearn Topic Completion Confetti Animation](../../references/1696092644/DESIGN.md)
 
 Upon completing a topic, the screen transitions into a celebratory state. Confetti bursts from the sides, cascading down over a playful cat mascot. Simultaneously, a success chime plays, and the XP stat counter rapidly ticks up from 150 to 300. The interactive elements, including the &#x27;Next lesson&#x27; button and progress indicators, remain static but clear, ensuring the user&#x27;s achievement is the central focus before they proceed.
 

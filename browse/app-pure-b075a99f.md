@@ -4,7 +4,7 @@
 
 # Pure
 
-[Read DESIGN.md](../guides/apps/pure-b075a99f/DESIGN.md)
+**Reference 2823229907** · [Read DESIGN.md](../guides/references/2823229907/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4"><img src="../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pure-b075a99f.md"><strong>Pure</strong></a><br><a href="../browse/shots-59.md#entry-0789">Pure Value Prop Carousel Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4"><img src="../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pure-b075a99f.md"><strong>Pure</strong></a><br><a href="../browse/shots-59.md#entry-1156422414">Pure Value Prop Carousel Sheet</a></td></tr>
 </table>
 

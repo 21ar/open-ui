@@ -8,6 +8,8 @@
 
 1Password is a password manager that helps users create and store strong passwords, logins, and private documents securely across devices. Its interface features an animated security score meter with a rapid numerical ticker.
 
+**OpenUI reference:** 2251575870
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.62 s
@@ -16,11 +18,11 @@ Blur (1) · Color (1) · Counter (1) · Draw (1) · Goal (1) · Graph (1) · Loa
 
 ## Input and response
 
-- [Shots 0057](../../shots/0057/DESIGN.md) · A colorful gauge arc sweeps clockwise from red to green, representing the user&#x27;s security health.
+- [Shots 1932119436](../../references/1932119436/DESIGN.md) · A colorful gauge arc sweeps clockwise from red to green, representing the user&#x27;s security health.
 
 ## Patterns to study
 
-### [1Password Watchtower Meter](../../shots/0057/DESIGN.md)
+### [1Password Watchtower Meter](../../references/1932119436/DESIGN.md)
 
 [<img src="../../../library/by-app/1Password/shots/0057-1password-watchtower-meter/image-0.png" width="184" alt="Reference">](../../../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#0F0C10` `#151317` `#29282C`
 
 ## All examples
 
-- [Shots 0057 · 1Password Watchtower Meter](../../shots/0057/DESIGN.md) · [Video](../../../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4)
+- [Shots 1932119436 · 1Password Watchtower Meter](../../references/1932119436/DESIGN.md) · [Video](../../../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4)

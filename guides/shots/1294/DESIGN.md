@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1294)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1872101738)
 
-# Shots 1294 · Honk End Chat Profile Feedback Slider Interaction
+# Shots 1872101738 · Honk End Chat Profile Feedback Slider Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1294-honk-end-chat-profile-feedback-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1294-honk-end-chat-profile-feedback-slider-interaction/video.mp4)
 

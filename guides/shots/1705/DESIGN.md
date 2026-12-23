@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1705)
+[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1172592418)
 
-# Shots 1705 · FocusFlight Duration Slider Swipe Interaction
+# Shots 1172592418 · FocusFlight Duration Slider Swipe Interaction
 
 [<img src="../../../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4)
 

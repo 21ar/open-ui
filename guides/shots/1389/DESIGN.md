@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1389)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1602154056)
 
-# Shots 1389 · Family Easter Egg Amount Exceeds Maximum Balance Interaction
+# Shots 1602154056 · Family Easter Egg Amount Exceeds Maximum Balance Interaction
 
 [<img src="../../../library/by-app/Family/shots/1389-family-easter-egg-amount-exceeds-maximum-balance-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1389-family-easter-egg-amount-exceeds-maximum-balance-interaction/video.mp4)
 

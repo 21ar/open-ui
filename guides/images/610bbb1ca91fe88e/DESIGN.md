@@ -1,4 +1,4 @@
-# Shots 0528 · Apple Safari Hide Items Animation · Poster
+# Shots 1619147948 · Apple Safari Hide Items Animation · Poster
 
 <img src="../../../library/by-app/Safari/shots/0528-safari-hide-items-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0528 · Apple Safari Hide Items Animation](../../shots/0528/DESIGN.md)
+- Poster · [Shots 1619147948 · Apple Safari Hide Items Animation](../../references/1619147948/DESIGN.md)
 
 When a user selects &#x27;Hide Distracting Items&#x27; in Safari and taps an element to hide, the selected element dissolves into a highly detailed cloud of tiny particles that disperse and fade away, mimicking a dusting or disintegration effect. Once the element vanishes, the surrounding webpage content smoothly shifts to fill the vacant space, and the bottom toolbar updates to show the count of hidden items.
 

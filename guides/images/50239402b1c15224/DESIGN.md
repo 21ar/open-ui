@@ -1,4 +1,4 @@
-# Shots 0284 · Vantage Calendar Swipes · Poster
+# Shots 1137626008 · Vantage Calendar Swipes · Poster
 
 <img src="../../../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0284 · Vantage Calendar Swipes](../../shots/0284/DESIGN.md)
+- Poster · [Shots 1137626008 · Vantage Calendar Swipes](../../references/1137626008/DESIGN.md)
 
 This interaction showcases a unique 3D calendar interface where days are stacked as perspective cards. Scrolling vertically scrubs through the dates, scaling and fading cards as they recede into the distance or advance forward. Swiping horizontally from the screen edges reveals adjacent panels: a vertical schedule timeline on the right, and a task/to-do setup screen on the left. The transitions are snappy and responsive, utilizing 3D depth and clean masking to separate views.
 

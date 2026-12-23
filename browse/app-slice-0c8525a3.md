@@ -4,7 +4,7 @@
 
 # Slice
 
-[Read DESIGN.md](../guides/apps/slice-0c8525a3/DESIGN.md)
+**Reference 2089902745** · [Read DESIGN.md](../guides/references/2089902745/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4"><img src="../library/by-app/Slice/shots/1239-slice-splash-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slice-0c8525a3.md"><strong>Slice</strong></a><br><a href="../browse/shots-73.md#entry-1239">Slice Splash Intro</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4"><img src="../library/by-app/Slice/shots/1239-slice-splash-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slice-0c8525a3.md"><strong>Slice</strong></a><br><a href="../browse/shots-73.md#entry-1397623368">Slice Splash Intro</a></td></tr>
 </table>
 

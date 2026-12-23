@@ -1,6 +1,6 @@
 # Updating Open UI
 
-Store media under `library/by-app` and add a record to the appropriate JSON array in `library/index`. Follow an existing record for the same collection. Use a unique ID, relative file paths, original dimensions and a poster. Update the CSV inventory separately when needed.
+Store media under `library/by-app` and add a record to the appropriate JSON array in `library/index`. Follow an existing record for the same collection. Retain a unique source ID, original relative file paths, dimensions and poster. The builder assigns a stable ten-digit OpenUI reference code and includes it in the metadata and CSV inventory.
 
 The four JSON arrays determine the collection totals. The builder also refreshes the app directory, GitHub galleries, prompts and tag pages. Run `python3 tools/build.py` from the repository root to rebuild manually.
 
@@ -14,7 +14,7 @@ The original inventory lacked 25 shot IDs, one app site and four app records com
 
 ## Design evidence
 
-The generator writes app, entry, image and taxonomy guides in `guides/`. [The agent manual](../AI.md) covers lookup and measurement details. Use the original section name and ID to disambiguate clips.
+The generator writes app, entry, image and taxonomy guides in `guides/`. [The agent manual](../AI.md) covers lookup and measurement details. Use the ten-digit reference code as the canonical identifier. The compatibility index and original section/ID fields preserve provenance and older links.
 
 The Shots and App Sites MP4s were encoded from full-size originals using H.264 at CRF 16. The marked corner was replaced in each decoded frame with nearby background pixels. No display crop is needed. The matching posters show the first displayed frame. Historical commits retain earlier media.
 

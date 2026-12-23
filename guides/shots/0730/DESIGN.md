@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0730)
+[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1378060524)
 
-# Shots 0730 · Queue Splash
+# Shots 1378060524 · Queue Splash
 
 [<img src="../../../library/by-app/Queue/shots/0730-queue-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/0730-queue-splash/video.mp4)
 

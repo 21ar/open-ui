@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0777)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1842126978)
 
-# Shots 0777 · Family Floating Navbar More and Back Interaction
+# Shots 1842126978 · Family Floating Navbar More and Back Interaction
 
 [<img src="../../../library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/video.mp4)
 

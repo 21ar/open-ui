@@ -4,7 +4,7 @@
 
 # Notion
 
-[Read DESIGN.md](../guides/apps/notion-486af5da/DESIGN.md)
+**Reference 2045799314** · [Read DESIGN.md](../guides/references/2045799314/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/video.mp4"><img src="../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-notion-486af5da.md"><strong>Notion</strong></a><br><a href="../browse/shots-73.md#entry-1277">Notion AI Sheet Intro Action Trail Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Notion/appsites/057-notion-header-illustration-animation/video.mp4"><img src="../library/by-app/Notion/appsites/057-notion-header-illustration-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-notion-486af5da.md"><strong>Notion</strong></a><br><a href="../browse/appsites-4.md#entry-057">Notion Header Illustration Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/video.mp4"><img src="../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-notion-486af5da.md"><strong>Notion</strong></a><br><a href="../browse/shots-73.md#entry-1135733445">Notion AI Sheet Intro Action Trail Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Notion/appsites/057-notion-header-illustration-animation/video.mp4"><img src="../library/by-app/Notion/appsites/057-notion-header-illustration-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-notion-486af5da.md"><strong>Notion</strong></a><br><a href="../browse/appsites-4.md#entry-3881444642">Notion Header Illustration Animation</a></td></tr>
 </table>
 

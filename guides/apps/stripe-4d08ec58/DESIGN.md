@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Stripe by Play Studio](../../motion/057/DESIGN.md)
+### [Stripe by Play Studio](../../references/4761887645/DESIGN.md)
 
 [<img src="../../../library/by-app/Stripe/motion/057-stripe-by-play-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Stripe/motion/057-stripe-by-play-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#6D38ED` `#F3F3FB` `#28267A`
 
 ## All examples
 
-- [Motion 057 · Stripe by Play Studio](../../motion/057/DESIGN.md) · [Video](../../../library/by-app/Stripe/motion/057-stripe-by-play-studio/video.mp4)
+- [Motion 4761887645 · Stripe by Play Studio](../../references/4761887645/DESIGN.md) · [Video](../../../library/by-app/Stripe/motion/057-stripe-by-play-studio/video.mp4)

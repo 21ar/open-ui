@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Avenga](../../apps/avenga-77cf90d3/DESIGN.md)
-- Supporting image · [Motion 012 · Avenga by Studio Najbrt](../../motion/012/DESIGN.md)
+- Supporting image · [Motion 4934683707 · Avenga by Studio Najbrt](../../references/4934683707/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

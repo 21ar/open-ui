@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0561)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1881234942)
 
-# Shots 0561 · Lake Onboarding Illustration Paint Effect
+# Shots 1881234942 · Lake Onboarding Illustration Paint Effect
 
 [<img src="../../../library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/video.mp4)
 

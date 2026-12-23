@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1482)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1141652203)
 
-# Shots 1482 · CRED Rewards Feature Icon Spin Animation
+# Shots 1141652203 · CRED Rewards Feature Icon Spin Animation
 
 [<img src="../../../library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/video.mp4)
 

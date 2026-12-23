@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1392)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1336465393)
 
-# Shots 1392 · Family Wallet Grouping Sort Animation
+# Shots 1336465393 · Family Wallet Grouping Sort Animation
 
 [<img src="../../../library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/video.mp4)
 

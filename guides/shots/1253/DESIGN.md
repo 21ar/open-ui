@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1253)
+[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1407630939)
 
-# Shots 1253 · Finma Private Secure Lock Onboarding Animation
+# Shots 1407630939 · Finma Private Secure Lock Onboarding Animation
 
 [<img src="../../../library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/video.mp4)
 

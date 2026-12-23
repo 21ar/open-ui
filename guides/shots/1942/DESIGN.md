@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1942)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1889105194)
 
-# Shots 1942 · Apple Music Player Controls Collapse Interaction
+# Shots 1889105194 · Apple Music Player Controls Collapse Interaction
 
 [<img src="../../../library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/video.mp4)
 

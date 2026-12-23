@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Scribe](../../apps/scribe-c280f481/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-0938)
+[Open UI](../../../README.md) · [Scribe](../../apps/scribe-c280f481/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1210268173)
 
-# Shots 0938 · Scribe Recording Sheet Disk Morph
+# Shots 1210268173 · Scribe Recording Sheet Disk Morph
 
 [<img src="../../../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/video.mp4)
 

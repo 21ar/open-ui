@@ -4,7 +4,7 @@
 
 # Rooms
 
-[Read DESIGN.md](../guides/apps/rooms-3a28d6f0/DESIGN.md)
+**Reference 2692156012** · [Read DESIGN.md](../guides/references/2692156012/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4"><img src="../library/by-app/Rooms/shots/0124-rooms-canvas-explore/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rooms-3a28d6f0.md"><strong>Rooms</strong></a><br><a href="../browse/shots-39.md#entry-0124">Rooms Canvas Explore</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4"><img src="../library/by-app/Rooms/shots/0124-rooms-canvas-explore/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rooms-3a28d6f0.md"><strong>Rooms</strong></a><br><a href="../browse/shots-39.md#entry-1055695433">Rooms Canvas Explore</a></td></tr>
 </table>
 

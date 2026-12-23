@@ -1,4 +1,4 @@
-# Shots 1706 · GO Club Share Cards Swipe Interaction · Poster
+# Shots 1194282554 · GO Club Share Cards Swipe Interaction · Poster
 
 <img src="../../../library/by-app/GO%20Club/shots/1706-go-club-share-cards-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1706 · GO Club Share Cards Swipe Interaction](../../shots/1706/DESIGN.md)
+- Poster · [Shots 1194282554 · GO Club Share Cards Swipe Interaction](../../references/1194282554/DESIGN.md)
 
 This interaction showcases a card carousel for sharing workout achievements. Users can swipe horizontally to cycle through different stylized graphic themes, including illustrations and custom image upload placeholders. The swipe gesture uses spring physics, snapping cards into place with a subtle bounce. Tapping the &#x27;Share&#x27; button triggers a dramatic transition where the card expands to fill the screen, and the step count text scales up to become a bold, full-screen graphic.
 

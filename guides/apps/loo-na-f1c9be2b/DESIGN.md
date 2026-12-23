@@ -8,6 +8,8 @@
 
 Loona helps users disconnect from stressful days and prepare emotionally for sleep. The interactions feature sequential multi-step loading screens with progress bars and fading text transitions against a starry background.
 
+**OpenUI reference:** 2098795184
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 12.26 s
@@ -16,13 +18,13 @@ Onboarding (2) · Particles (2) · Sequence (2) · Text (2) · Button (1) · Che
 
 ## Patterns to study
 
-### [Loóna Setup Escapes Progress](../../shots/0402/DESIGN.md)
+### [Loóna Setup Escapes Progress](../../references/1150809668/DESIGN.md)
 
 [<img src="../../../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/image-0.png" width="184" alt="Reference">](../../../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4)
 
 This onboarding setup screen features a series of stacked progress bars that load sequentially. When a step begins, its label shifts to an active state (e.g., &#x27;Adjusting color palette&#x27;) and a percentage counter fades in on the right. The purple progress bar fills smoothly. Upon reaching 100%, the percentage is replaced by a green checkmark that scales and fades in, while the label reverts to its static name. The next progress bar then immediately begins its loading sequence, creating a clear, satisfying sense of progression.
 
-### [Loóna Intro](../../shots/0400/DESIGN.md)
+### [Loóna Intro](../../references/1579588261/DESIGN.md)
 
 [<img src="../../../library/by-app/Loo%CC%81na/shots/0400-loona-intro/image-0.png" width="184" alt="Reference">](../../../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#0A0010` `#000015` `#090523`
 
 ## All examples
 
-- [Shots 0402 · Loóna Setup Escapes Progress](../../shots/0402/DESIGN.md) · [Video](../../../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4)
-- [Shots 0400 · Loóna Intro](../../shots/0400/DESIGN.md) · [Video](../../../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4)
+- [Shots 1150809668 · Loóna Setup Escapes Progress](../../references/1150809668/DESIGN.md) · [Video](../../../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4)
+- [Shots 1579588261 · Loóna Intro](../../references/1579588261/DESIGN.md) · [Video](../../../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4)

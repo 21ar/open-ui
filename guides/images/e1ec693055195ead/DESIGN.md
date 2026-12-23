@@ -1,4 +1,4 @@
-# Shots 0529 · Outlook Fab Button Expand · Poster
+# Shots 1496420209 · Outlook Fab Button Expand · Poster
 
 <img src="../../../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0529 · Outlook Fab Button Expand](../../shots/0529/DESIGN.md)
+- Poster · [Shots 1496420209 · Outlook Fab Button Expand](../../references/1496420209/DESIGN.md)
 
 Upon tapping the floating action button, the background blurs to focus attention on the emerging options. The primary pill-shaped button morphs into a circular icon button while launching a vertical stack of quick action menu items. These items slide upward and fade in with a staggered, springy animation, creating a playful yet organized reveal.
 

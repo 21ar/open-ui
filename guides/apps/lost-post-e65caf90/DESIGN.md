@@ -8,6 +8,8 @@
 
 Lost Post is a lifestyle app that lets users answer daily prompts and exchange anonymous postcards with people around the world. The interactions include a 3D notebook card that flips and scales up to open a full screen text editor.
 
+**OpenUI reference:** 2900743811
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.37 s
@@ -16,11 +18,11 @@ Lost Post is a lifestyle app that lets users answer daily prompts and exchange a
 
 ## Input and response
 
-- [Shots 1884](../../shots/1884/DESIGN.md) · Tapping on a skeuomorphic 3D notebook card triggers a rapid Y-axis flip combined with a scale-up and fade-out effect.
+- [Shots 1185497639](../../references/1185497639/DESIGN.md) · Tapping on a skeuomorphic 3D notebook card triggers a rapid Y-axis flip combined with a scale-up and fade-out effect.
 
 ## Patterns to study
 
-### [Lost Post 3D Card Flip Interaction](../../shots/1884/DESIGN.md)
+### [Lost Post 3D Card Flip Interaction](../../references/1185497639/DESIGN.md)
 
 [<img src="../../../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#C2C2C2` `#C2C0C1` `#BAB9BB`
 
 ## All examples
 
-- [Shots 1884 · Lost Post 3D Card Flip Interaction](../../shots/1884/DESIGN.md) · [Video](../../../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/video.mp4)
+- [Shots 1185497639 · Lost Post 3D Card Flip Interaction](../../references/1185497639/DESIGN.md) · [Video](../../../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/video.mp4)

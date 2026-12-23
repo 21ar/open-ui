@@ -1,4 +1,4 @@
-# Shots 1426 · Duolingo Pricing and Notification Page Animation · Poster
+# Shots 1454078706 · Duolingo Pricing and Notification Page Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1426-duolingo-pricing-and-notification-page-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1426 · Duolingo Pricing and Notification Page Animation](../../shots/1426/DESIGN.md)
+- Poster · [Shots 1454078706 · Duolingo Pricing and Notification Page Animation](../../references/1454078706/DESIGN.md)
 
 The interaction begins with a pricing comparison table where the premium tier column slides in from the right, accompanied by staggered checkmarks that scale into place with spring physics. A primary call-to-action button slides up from the bottom edge. Upon transitioning to the next step, a notification reminder page appears featuring the Duolingo mascot. The mascot performs a subtle idle bounce while a notification bell wiggles to draw focus. Simultaneously, a tooltip detailing the reminder date scales up with a springy overshoot effect.
 

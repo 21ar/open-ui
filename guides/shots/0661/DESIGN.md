@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0661)
+[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1375253622)
 
-# Shots 0661 · Endel Premium Screen Animation
+# Shots 1375253622 · Endel Premium Screen Animation
 
 [<img src="../../../library/by-app/Endel/shots/0661-endel-premium-screen-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Endel/shots/0661-endel-premium-screen-animation/video.mp4)
 

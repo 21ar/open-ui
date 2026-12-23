@@ -8,6 +8,8 @@
 
 Substack is a news and media platform connecting readers with independent writers, artists, and podcasters. Its key interaction features an embedded video loop playing inside a bottom sheet permissions prompt.
 
+**OpenUI reference:** 2992154827
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 15.93 s
@@ -16,11 +18,11 @@ Blur (1) · Bottom Sheet (1) · Button (1) · Card (1) · Fade (1) · Notificati
 
 ## Input and response
 
-- [Shots 1454](../../shots/1454/DESIGN.md) · As the video progresses, a notification banner animates onto the lock screen mockup alongside dynamic text overlays explaining the value of push notifications before prompting the user with an Enable notifications button.
+- [Shots 1401241368](../../references/1401241368/DESIGN.md) · As the video progresses, a notification banner animates onto the lock screen mockup alongside dynamic text overlays explaining the value of push notifications before prompting the user with an Enable notifications button.
 
 ## Patterns to study
 
-### [Substack Enable Notification Video in Sheet](../../shots/1454/DESIGN.md)
+### [Substack Enable Notification Video in Sheet](../../references/1401241368/DESIGN.md)
 
 [<img src="../../../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#E1DADA` `#3D3730` `#C7BEB9`
 
 ## All examples
 
-- [Shots 1454 · Substack Enable Notification Video in Sheet](../../shots/1454/DESIGN.md) · [Video](../../../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4)
+- [Shots 1401241368 · Substack Enable Notification Video in Sheet](../../references/1401241368/DESIGN.md) · [Video](../../../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1617)
+[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1355388995)
 
-# Shots 1617 · I am Daily Habit Sheet Check and Illustration Animation
+# Shots 1355388995 · I am Daily Habit Sheet Check and Illustration Animation
 
 [<img src="../../../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/video.mp4)
 

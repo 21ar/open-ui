@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mileways](../../apps/mileways-6d59ff78/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0050)
+[Open UI](../../../README.md) · [Mileways](../../apps/mileways-6d59ff78/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1691649778)
 
-# Shots 0050 · Mileways Pricing
+# Shots 1691649778 · Mileways Pricing
 
 [<img src="../../../library/by-app/Mileways/shots/0050-mileways-pricing/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mileways/shots/0050-mileways-pricing/video.mp4)
 

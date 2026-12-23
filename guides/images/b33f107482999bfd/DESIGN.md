@@ -1,4 +1,4 @@
-# Shots 2083 · Duolingo Family Plan Free Super Comparison Table Animation · Poster
+# Shots 1601675989 · Duolingo Family Plan Free Super Comparison Table Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2083 · Duolingo Family Plan Free Super Comparison Table Animation](../../shots/2083/DESIGN.md)
+- Poster · [Shots 1601675989 · Duolingo Family Plan Free Super Comparison Table Animation](../../references/1601675989/DESIGN.md)
 
 On screen entrance, the hero promo header updates its copy while the mascot animates in with a cheerful spring bounce. A comparison table then builds sequentially below: first revealing the column headers (Free vs Super), followed by a swift downward staggered pop of colorful checkmarks down the Super column to emphasize premium features.
 

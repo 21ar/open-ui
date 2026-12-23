@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Daylights](../../apps/daylights-bf9eefe6/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0413)
+[Open UI](../../../README.md) · [Daylights](../../apps/daylights-bf9eefe6/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1019454266)
 
-# Shots 0413 · Daylights Color Picker
+# Shots 1019454266 · Daylights Color Picker
 
 [<img src="../../../library/by-app/Daylights/shots/0413-daylights-color-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Daylights/shots/0413-daylights-color-picker/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1787)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1599292056)
 
-# Shots 1787 · Duolingo Quest Point Trail Animation
+# Shots 1599292056 · Duolingo Quest Point Trail Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/video.mp4)
 

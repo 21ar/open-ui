@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1171)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1611647251)
 
-# Shots 1171 · Threads Add Interests Button Sparkle Animation
+# Shots 1611647251 · Threads Add Interests Button Sparkle Animation
 
 [<img src="../../../library/by-app/Threads/shots/1171-threads-add-interests-button-sparkle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/1171-threads-add-interests-button-sparkle-animation/video.mp4)
 

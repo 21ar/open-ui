@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amazon](../../apps/amazon-74c0fda1/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-035)
+[Open UI](../../../README.md) · [Amazon](../../apps/amazon-74c0fda1/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4598318240)
 
-# Motion 035 · Amazon by Koto
+# Motion 4598318240 · Amazon by Koto
 
 [<img src="../../../library/by-app/Amazon/motion/035-amazon-by-koto/image-2.png" width="260" alt="Reference">](../../../library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4)
 

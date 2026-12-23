@@ -1,4 +1,4 @@
-# Motion 038 · Coda by Koto · Poster
+# Motion 4460941963 · Coda by Koto · Poster
 
 <img src="../../../library/by-app/Coda/motion/038-coda-by-koto/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 038 · Coda by Koto](../../motion/038/DESIGN.md)
+- Poster · [Motion 4460941963 · Coda by Koto](../../references/4460941963/DESIGN.md)
 
 Coda&#x27;s identity system centers around soft, pillowy squircle geometry that morphs into volumetric 3D cellular organisms. Across synchronized brand tiles, frosted jelly-like primitives expand, multiply, and push apart typographic frames in energetic, synchronized pulses. Kinetic typography, rounded outline iconography, and rubbery extrusions snap to an upbeat, rhythmic tempo.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2047)
+[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1694551487)
 
-# Shots 2047 · Monogram Pulse Calendar Connect Reveal Interaction
+# Shots 1694551487 · Monogram Pulse Calendar Connect Reveal Interaction
 
 [<img src="../../../library/by-app/Monogram/shots/2047-monogram-pulse-calendar-connect-reveal-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monogram/shots/2047-monogram-pulse-calendar-connect-reveal-interaction/video.mp4)
 

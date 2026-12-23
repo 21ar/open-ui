@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1549)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1459543584)
 
-# Shots 1549 · Retro Premium Value Prop Carousel Swipe Interaction
+# Shots 1459543584 · Retro Premium Value Prop Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/video.mp4)
 

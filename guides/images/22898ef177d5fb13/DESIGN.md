@@ -1,4 +1,4 @@
-# Shots 0142 · Ahead Onboarding Slider · Poster
+# Shots 1715727965 · Ahead Onboarding Slider · Poster
 
 <img src="../../../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0142 · Ahead Onboarding Slider](../../shots/0142/DESIGN.md)
+- Poster · [Shots 1715727965 · Ahead Onboarding Slider](../../references/1715727965/DESIGN.md)
 
 The onboarding flow begins with illustrative transition screens. Selecting a choice on the multiple-choice screen triggers a floating action button to slide and spring into view from the bottom right. On the subsequent questionnaire screen, a custom slider styled as a bar graph allows the user to scrub horizontally. As the slider handle moves, the corresponding vertical bars dynamically scale in height with a smooth, responsive transition, providing a highly tactile and playful feedback mechanism.
 

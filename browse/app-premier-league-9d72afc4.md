@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/video.mp4"><img src="../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-premier-league-9d72afc4.md"><strong>Premier League</strong></a><br><a href="../browse/motion-2.md#entry-056">Premier League by Nomad Studio</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/video.mp4"><img src="../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-premier-league-9d72afc4.md"><strong>Premier League</strong></a><br><a href="../browse/motion-2.md#entry-4619533048">Premier League by Nomad Studio</a></td></tr>
 </table>
 

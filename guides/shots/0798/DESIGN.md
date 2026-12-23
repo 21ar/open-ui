@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0798)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1934557462)
 
-# Shots 0798 · X Swipe to Like and Bookmark Interaction
+# Shots 1934557462 · X Swipe to Like and Bookmark Interaction
 
 [<img src="../../../library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/video.mp4)
 

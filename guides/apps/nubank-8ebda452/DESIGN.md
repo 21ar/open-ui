@@ -14,7 +14,7 @@ App (1) · Bold (1) · Brand Identity (1) · Digital (1) · Finance (1) · Ident
 
 ## Patterns to study
 
-### [Nubank by Koto](../../motion/165/DESIGN.md)
+### [Nubank by Koto](../../references/4072764008/DESIGN.md)
 
 [<img src="../../../library/by-app/Nubank/motion/165-nubank-by-koto/image-2.png" width="184" alt="Reference">](../../../library/by-app/Nubank/motion/165-nubank-by-koto/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#8C0CD8` `#CB765C` `#300F41`
 
 ## All examples
 
-- [Motion 165 · Nubank by Koto](../../motion/165/DESIGN.md) · [Video](../../../library/by-app/Nubank/motion/165-nubank-by-koto/video.mp4)
+- [Motion 4072764008 · Nubank by Koto](../../references/4072764008/DESIGN.md) · [Video](../../../library/by-app/Nubank/motion/165-nubank-by-koto/video.mp4)

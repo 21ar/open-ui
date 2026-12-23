@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Magnific/motion/028-magnific-by-area-17/video.mp4"><img src="../library/by-app/Magnific/motion/028-magnific-by-area-17/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-magnific-4fce3fa3.md"><strong>Magnific</strong></a><br><a href="../browse/motion-4.md#entry-028">Magnific by AREA 17</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Magnific/motion/028-magnific-by-area-17/video.mp4"><img src="../library/by-app/Magnific/motion/028-magnific-by-area-17/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-magnific-4fce3fa3.md"><strong>Magnific</strong></a><br><a href="../browse/motion-4.md#entry-4048176466">Magnific by AREA 17</a></td></tr>
 </table>
 

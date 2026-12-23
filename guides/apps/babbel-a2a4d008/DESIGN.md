@@ -8,6 +8,8 @@
 
 Babbel is a language learning app for students. Its interactions feature mascot loading animations, interactive question types, and level-confirmation sequences.
 
+**OpenUI reference:** 2381023694
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 26.88 s
@@ -16,11 +18,11 @@ Button (1) · Card (1) · Confetti (1) · Fade (1) · Loading (1) · Mascot (1) 
 
 ## Input and response
 
-- [Shots 0234](../../shots/0234/DESIGN.md) · The interaction begins with a tap on the &#x27;Find level&#x27; card, triggering a playful loading screen where a blocky mascot bounces and cycles through vibrant colors.
+- [Shots 1155399520](../../references/1155399520/DESIGN.md) · The interaction begins with a tap on the &#x27;Find level&#x27; card, triggering a playful loading screen where a blocky mascot bounces and cycles through vibrant colors.
 
 ## Patterns to study
 
-### [Babbel Find Level Quiz](../../shots/0234/DESIGN.md)
+### [Babbel Find Level Quiz](../../references/1155399520/DESIGN.md)
 
 [<img src="../../../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/image-0.png" width="184" alt="Reference">](../../../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FD4302` `#E7DDDB`
 
 ## All examples
 
-- [Shots 0234 · Babbel Find Level Quiz](../../shots/0234/DESIGN.md) · [Video](../../../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4)
+- [Shots 1155399520 · Babbel Find Level Quiz](../../references/1155399520/DESIGN.md) · [Video](../../../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4)

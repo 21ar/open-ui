@@ -1,4 +1,4 @@
-# Shots 0489 · Dtd Sounds Inspiration Note Interaction · Poster
+# Shots 1374566533 · Dtd Sounds Inspiration Note Interaction · Poster
 
 <img src="../../../library/by-app/Dtd%20Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0489 · Dtd Sounds Inspiration Note Interaction](../../shots/0489/DESIGN.md)
+- Poster · [Shots 1374566533 · Dtd Sounds Inspiration Note Interaction](../../references/1374566533/DESIGN.md)
 
 In this ambient sound app, selecting a mood triggers a skeuomorphic yellow sticky note to print out from a slot above the flip clock. The note slides downward with a stepped, realistic printing animation. Tapping on this printed inspiration note triggers a smooth scale-up transition, expanding it into a full-screen modal where users can save or share the daily quote.
 

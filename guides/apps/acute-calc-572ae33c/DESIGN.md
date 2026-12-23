@@ -8,6 +8,8 @@
 
 Acute Calculator is a utility app providing a visual editor, math functions, a history tape, and variable storage for calculations. Its interactions include expanding menus with blurred backgrounds and dynamic theme pickers.
 
+**OpenUI reference:** 2389983025
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.49 s
@@ -16,18 +18,18 @@ Blur (2) · Button (2) · Fade (2) · Tap (2) · Bottom Sheet (1) · Carousel (1
 
 ## Input and response
 
-- [Shots 0018](../../shots/0018/DESIGN.md) · Tapping &#x27;Get Started&#x27; slides in a &#x27;Quick Setup&#x27; screen.
-- [Shots 0258](../../shots/0258/DESIGN.md) · When the user taps the ellipsis button in the top row of the calculator, a secondary menu containing advanced functions and variables expands downwards.
+- [Shots 1428021235](../../references/1428021235/DESIGN.md) · Tapping &#x27;Get Started&#x27; slides in a &#x27;Quick Setup&#x27; screen.
+- [Shots 1977389275](../../references/1977389275/DESIGN.md) · When the user taps the ellipsis button in the top row of the calculator, a secondary menu containing advanced functions and variables expands downwards.
 
 ## Patterns to study
 
-### [Acute Calc Onboarding](../../shots/0018/DESIGN.md)
+### [Acute Calc Onboarding](../../references/1428021235/DESIGN.md)
 
 [<img src="../../../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/video.mp4)
 
 The interaction begins with a calculator interface that smoothly transitions into an onboarding welcome overlay. The overlay uses a blurred, colorful background with floating star elements. Tapping &#x27;Get Started&#x27; slides in a &#x27;Quick Setup&#x27; screen. Here, users can horizontally scroll through a theme picker. As different themes are selected, the app&#x27;s primary buttons and accent colors dynamically update to preview the selected theme, showcasing a highly responsive and playful setup experience.
 
-### [Acute Calc Menu](../../shots/0258/DESIGN.md)
+### [Acute Calc Menu](../../references/1977389275/DESIGN.md)
 
 [<img src="../../../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/image-0.png" width="184" alt="Reference">](../../../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#000001` `#100F14` `#38617B`
 
 ## All examples
 
-- [Shots 0258 · Acute Calc Menu](../../shots/0258/DESIGN.md) · [Video](../../../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/video.mp4)
-- [Shots 0018 · Acute Calc Onboarding](../../shots/0018/DESIGN.md) · [Video](../../../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/video.mp4)
+- [Shots 1977389275 · Acute Calc Menu](../../references/1977389275/DESIGN.md) · [Video](../../../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/video.mp4)
+- [Shots 1428021235 · Acute Calc Onboarding](../../references/1428021235/DESIGN.md) · [Video](../../../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 2032 · Duolingo Lighting Mascot Score Increase Animation · Poster
+# Shots 1881943797 · Duolingo Lighting Mascot Score Increase Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2032-duolingo-lighting-mascot-score-increase-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2032 · Duolingo Lighting Mascot Score Increase Animation](../../shots/2032/DESIGN.md)
+- Poster · [Shots 1881943797 · Duolingo Lighting Mascot Score Increase Animation](../../references/1881943797/DESIGN.md)
 
 A post-lesson score celebration begins with Duo the owl charging up with an electric lightning burst and radiating star particles. As Duo settles into a gentle floating idle animation, the progress bar below fills with an animated glowing gradient, followed by the appearance of score context text and a primary continue button sliding up from the bottom.
 

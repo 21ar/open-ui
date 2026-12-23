@@ -1,4 +1,4 @@
-# Shots 2092 · Gentle Breathwork Selection Illustration Animation · Poster
+# Shots 1234364481 · Gentle Breathwork Selection Illustration Animation · Poster
 
 <img src="../../../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2092 · Gentle Breathwork Selection Illustration Animation](../../shots/2092/DESIGN.md)
+- Poster · [Shots 1234364481 · Gentle Breathwork Selection Illustration Animation](../../references/1234364481/DESIGN.md)
 
 Swiping horizontally navigates between different breathwork techniques in a minimal dark-mode interface. Each technique features a dedicated geometric illustration with an intricate, continuous idle animation representing breathing cycles (such as expanding circles, orbiting dots, and wave matrices). As the user swipes, the illustration, mode title, and subtitle transition smoothly with a slide and crossfade, while the pagination dots update their active index below.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1457)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1507074058)
 
-# Shots 1457 · Duolingo League Promotion Zone Move Up Animation
+# Shots 1507074058 · Duolingo League Promotion Zone Move Up Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1457-duolingo-league-promotion-zone-move-up-animation/video.mp4)
 

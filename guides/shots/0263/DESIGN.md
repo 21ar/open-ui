@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0263)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1825805006)
 
-# Shots 0263 · Instagram Achievement
+# Shots 1825805006 · Instagram Achievement
 
 [<img src="../../../library/by-app/Instagram/shots/0263-instagram-achievement/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0263-instagram-achievement/video.mp4)
 

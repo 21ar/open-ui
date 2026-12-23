@@ -14,7 +14,7 @@ Art & Design (1) · Billboard (1) · Black (1) · Bold (1) · Digital (1) · Edi
 
 ## Patterns to study
 
-### [Omnui by Velvele](../../motion/108/DESIGN.md)
+### [Omnui by Velvele](../../references/4002852962/DESIGN.md)
 
 [<img src="../../../library/by-app/Omnui/motion/108-omnui-by-velvele/image-2.png" width="184" alt="Reference">](../../../library/by-app/Omnui/motion/108-omnui-by-velvele/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F7ED76` `#F8EE7D` `#4B4B3A`
 
 ## All examples
 
-- [Motion 108 · Omnui by Velvele](../../motion/108/DESIGN.md) · [Video](../../../library/by-app/Omnui/motion/108-omnui-by-velvele/video.mp4)
+- [Motion 4002852962 · Omnui by Velvele](../../references/4002852962/DESIGN.md) · [Video](../../../library/by-app/Omnui/motion/108-omnui-by-velvele/video.mp4)

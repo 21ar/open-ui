@@ -8,6 +8,8 @@
 
 Dreams is a lifestyle app designed for daily routines. Its onboarding uses a quiet looping video background paired with staggered text fades.
 
+**OpenUI reference:** 2080500470
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 20.42 s
@@ -16,11 +18,11 @@ Apple (1) · Button (1) · Fade (1) · Get Started (1) · Intro (1) · Logo (1) 
 
 ## Input and response
 
-- [Shots 1801](../../shots/1801/DESIGN.md) · The background video continuously transitions through various aspirational lifestyle clips using crossfades, creating a dynamic yet calm atmosphere for the user&#x27;s first entry into the app.
+- [Shots 1614122909](../../references/1614122909/DESIGN.md) · The background video continuously transitions through various aspirational lifestyle clips using crossfades, creating a dynamic yet calm atmosphere for the user&#x27;s first entry into the app.
 
 ## Patterns to study
 
-### [Dreams Intro Video Background Text Animation](../../shots/1801/DESIGN.md)
+### [Dreams Intro Video Background Text Animation](../../references/1614122909/DESIGN.md)
 
 [<img src="../../../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000000` `#101010` `#141417`
 
 ## All examples
 
-- [Shots 1801 · Dreams Intro Video Background Text Animation](../../shots/1801/DESIGN.md) · [Video](../../../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/video.mp4)
+- [Shots 1614122909 · Dreams Intro Video Background Text Animation](../../references/1614122909/DESIGN.md) · [Video](../../../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/video.mp4)

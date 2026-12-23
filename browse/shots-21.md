@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Recollect/shots/2020-recollect-splash/video.mp4"><img src="../library/by-app/Recollect/shots/2020-recollect-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-recollect-10215d76.md"><strong>Recollect</strong></a><br><a href="../browse/shots-21.md#entry-2020">Recollect Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/video.mp4"><img src="../library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-21.md#entry-2014">Bevel New Features Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/video.mp4"><img src="../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-roll-camera-6326e687.md"><strong>Roll Camera</strong></a><br><a href="../browse/shots-21.md#entry-2004">Roll Camera 3D Film Spin Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spark/shots/1996-spark-streak-flame-animation/video.mp4"><img src="../library/by-app/Spark/shots/1996-spark-streak-flame-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spark-85f5955f.md"><strong>Spark</strong></a><br><a href="../browse/shots-21.md#entry-1996">Spark Streak Flame Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-21.md#entry-1977">ChatGPT Intelligence Picker Long Press Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/video.mp4"><img src="../library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-21.md#entry-1971">CRED Gold Coin Invite Card Flip Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4"><img src="../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-21.md#entry-1967">Slash Input Unfocus Cards Stack Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/video.mp4"><img src="../library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-21.md#entry-1965">Threads Music Lyrics Highlight Sync Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/video.mp4"><img src="../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-21.md#entry-1960">Google Chrome IPL Live Score Illustration Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/video.mp4"><img src="../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-21.md#entry-1951">Google Chrome Customize Homepage Background Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/video.mp4"><img src="../library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiktok-fc49f156.md"><strong>TikTok</strong></a><br><a href="../browse/shots-21.md#entry-1924">TikTok Swipe Up Coach Mark Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/video.mp4"><img src="../library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-21.md#entry-1923">Spotify BTS ARMY Campaign Popover Modal Carousel Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/video.mp4"><img src="../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-21.md#entry-1890">Elevate Correct Answer Words Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4"><img src="../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-simple-converter-0bdf6389.md"><strong>Currency Simple Converter</strong></a><br><a href="../browse/shots-21.md#entry-1885">Currency Simple Converter Draw Symbol Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/video.mp4"><img src="../library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-21.md#entry-1881">Apple Astronomy Wallpaper 3D Planets Morph Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/222/shots/1879-222-intro-video-sequence/video.mp4"><img src="../library/by-app/222/shots/1879-222-intro-video-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-222-1c6637a8.md"><strong>222</strong></a><br><a href="../browse/shots-21.md#entry-1879">222 Intro Video Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4"><img src="../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agbr-774d828b.md"><strong>AgBr</strong></a><br><a href="../browse/shots-21.md#entry-1878">AgBr Film Emulation Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/1860-district-icon-grid-to-tabs-morph-interaction/video.mp4"><img src="../library/by-app/District/shots/1860-district-icon-grid-to-tabs-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-21.md#entry-1860">District Icon Grid to Tabs Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4"><img src="../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-21.md#entry-0019">Google Photos Feature Intro Bottom Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/video.mp4"><img src="../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tapestry-9ff16f8a.md"><strong>Tapestry</strong></a><br><a href="../browse/shots-21.md#entry-1854">Tapestry Onboarding Header Icons Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/video.mp4"><img src="../library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-21.md#entry-1848">Eimi Generating Card Preview Morph Pop Scale in Sheet Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-21.md#entry-1818">The Outsiders Sleep Expand Value Prop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/video.mp4"><img src="../library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlys-d469310d.md"><strong>Atlys</strong></a><br><a href="../browse/shots-21.md#entry-1817">Atlys Rewards 3D Coin Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/video.mp4"><img src="../library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-21.md#entry-1800">Craft Snappy Scroll Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Recollect/shots/2020-recollect-splash/video.mp4"><img src="../library/by-app/Recollect/shots/2020-recollect-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-recollect-10215d76.md"><strong>Recollect</strong></a><br><a href="../browse/shots-21.md#entry-1567507737">Recollect Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/video.mp4"><img src="../library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-21.md#entry-1724410756">Bevel New Features Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/video.mp4"><img src="../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-roll-camera-6326e687.md"><strong>Roll Camera</strong></a><br><a href="../browse/shots-21.md#entry-1505817858">Roll Camera 3D Film Spin Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spark/shots/1996-spark-streak-flame-animation/video.mp4"><img src="../library/by-app/Spark/shots/1996-spark-streak-flame-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spark-85f5955f.md"><strong>Spark</strong></a><br><a href="../browse/shots-21.md#entry-1461291792">Spark Streak Flame Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-21.md#entry-1784350657">ChatGPT Intelligence Picker Long Press Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/video.mp4"><img src="../library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-21.md#entry-1147475228">CRED Gold Coin Invite Card Flip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4"><img src="../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-21.md#entry-1275166736">Slash Input Unfocus Cards Stack Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/video.mp4"><img src="../library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-21.md#entry-1506067874">Threads Music Lyrics Highlight Sync Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/video.mp4"><img src="../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-21.md#entry-1709078722">Google Chrome IPL Live Score Illustration Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/video.mp4"><img src="../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-21.md#entry-1149389086">Google Chrome Customize Homepage Background Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/video.mp4"><img src="../library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiktok-fc49f156.md"><strong>TikTok</strong></a><br><a href="../browse/shots-21.md#entry-1239188783">TikTok Swipe Up Coach Mark Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/video.mp4"><img src="../library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-21.md#entry-1071088605">Spotify BTS ARMY Campaign Popover Modal Carousel Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/video.mp4"><img src="../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-21.md#entry-1708496120">Elevate Correct Answer Words Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4"><img src="../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-simple-converter-0bdf6389.md"><strong>Currency Simple Converter</strong></a><br><a href="../browse/shots-21.md#entry-1879570296">Currency Simple Converter Draw Symbol Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/video.mp4"><img src="../library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-21.md#entry-1701563220">Apple Astronomy Wallpaper 3D Planets Morph Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/222/shots/1879-222-intro-video-sequence/video.mp4"><img src="../library/by-app/222/shots/1879-222-intro-video-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-222-1c6637a8.md"><strong>222</strong></a><br><a href="../browse/shots-21.md#entry-1984467191">222 Intro Video Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4"><img src="../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agbr-774d828b.md"><strong>AgBr</strong></a><br><a href="../browse/shots-21.md#entry-1850132901">AgBr Film Emulation Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/1860-district-icon-grid-to-tabs-morph-interaction/video.mp4"><img src="../library/by-app/District/shots/1860-district-icon-grid-to-tabs-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-21.md#entry-1937456720">District Icon Grid to Tabs Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4"><img src="../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-21.md#entry-1131982282">Google Photos Feature Intro Bottom Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/video.mp4"><img src="../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tapestry-9ff16f8a.md"><strong>Tapestry</strong></a><br><a href="../browse/shots-21.md#entry-1837202381">Tapestry Onboarding Header Icons Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/video.mp4"><img src="../library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-eimi-60e77c9e.md"><strong>Eimi</strong></a><br><a href="../browse/shots-21.md#entry-1081295109">Eimi Generating Card Preview Morph Pop Scale in Sheet Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-21.md#entry-1276549882">The Outsiders Sleep Expand Value Prop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/video.mp4"><img src="../library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlys-d469310d.md"><strong>Atlys</strong></a><br><a href="../browse/shots-21.md#entry-1067238520">Atlys Rewards 3D Coin Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/video.mp4"><img src="../library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-21.md#entry-1144241821">Craft Snappy Scroll Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [18](shots-18.md)　 [19](shots-19.md)　 [20](shots-20.md)　 **21**　 [22](shots-22.md)　 [23](shots-23.md)　 [24](shots-24.md)　 [91](shots-91.md)
 
-## Entry 2020
+<a id="entry-2020"></a>
+## Entry 1567507737
 
 **Recollect Splash**　 ·　 [Play video](../library/by-app/Recollect/shots/2020-recollect-splash/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/2020/DESIGN.md) · [App design](../guides/apps/recollect-10215d76/DESIGN.md)
+[Design guide](../guides/references/1567507737/DESIGN.md) · [App design](../guides/apps/recollect-10215d76/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Recollect Splash” for my current project. Read Shots ID 2020 in library/index/shots.json and inspect library/by-app/Recollect/shots/2020-recollect-splash/video.mp4. Review guides/shots/2020/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Recollect Splash” for my current project. Look up OpenUI reference 1567507737 in library/index/shots.json and inspect library/by-app/Recollect/shots/2020-recollect-splash/video.mp4. Review guides/references/1567507737/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The interaction begins with a staggered reveal of illustrated cards across the s
 
 </details>
 
-## Entry 2014
+<a id="entry-2014"></a>
+## Entry 1724410756
 
 **Bevel New Features Story Interaction**　 ·　 [Play video](../library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 21.8 s
 
-[Design guide](../guides/shots/2014/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/references/1724410756/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel New Features Story Interaction” for my current project. Read Shots ID 2014 in library/index/shots.json and inspect library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/video.mp4. Review guides/shots/2014/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel New Features Story Interaction” for my current project. Look up OpenUI reference 1724410756 in library/index/shots.json and inspect library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/video.mp4. Review guides/references/1724410756/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ A feature walkthrough story viewer displaying embedded video clips and app previ
 
 </details>
 
-## Entry 2004
+<a id="entry-2004"></a>
+## Entry 1505817858
 
 **Roll Camera 3D Film Spin Animation**　 ·　 [Play video](../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/2004/DESIGN.md) · [App design](../guides/apps/roll-camera-6326e687/DESIGN.md)
+[Design guide](../guides/references/1505817858/DESIGN.md) · [App design](../guides/apps/roll-camera-6326e687/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Roll Camera 3D Film Spin Animation” for my current project. Read Shots ID 2004 in library/index/shots.json and inspect library/by-app/Roll Camera/shots/2004-roll-camera-3d-film-spin-animation/video.mp4. Review guides/shots/2004/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Roll Camera 3D Film Spin Animation” for my current project. Look up OpenUI reference 1505817858 in library/index/shots.json and inspect library/by-app/Roll Camera/shots/2004-roll-camera-3d-film-spin-animation/video.mp4. Review guides/references/1505817858/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ In a camera application, a film filter detail view enters with a centered 3D fil
 
 </details>
 
-## Entry 1996
+<a id="entry-1996"></a>
+## Entry 1461291792
 
 **Spark Streak Flame Animation**　 ·　 [Play video](../library/by-app/Spark/shots/1996-spark-streak-flame-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.4 s
 
-[Design guide](../guides/shots/1996/DESIGN.md) · [App design](../guides/apps/spark-85f5955f/DESIGN.md)
+[Design guide](../guides/references/1461291792/DESIGN.md) · [App design](../guides/apps/spark-85f5955f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spark Streak Flame Animation” for my current project. Read Shots ID 1996 in library/index/shots.json and inspect library/by-app/Spark/shots/1996-spark-streak-flame-animation/video.mp4. Review guides/shots/1996/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spark Streak Flame Animation” for my current project. Look up OpenUI reference 1461291792 in library/index/shots.json and inspect library/by-app/Spark/shots/1996-spark-streak-flame-animation/video.mp4. Review guides/references/1461291792/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon completing a activity or loading the modal, a monochrome placeholder transf
 
 </details>
 
-## Entry 1977
+<a id="entry-1977"></a>
+## Entry 1784350657
 
 **ChatGPT Intelligence Picker Long Press Slider Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/shots/1977/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1784350657/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Intelligence Picker Long Press Slider Interaction” for my current project. Read Shots ID 1977 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/video.mp4. Review guides/shots/1977/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Intelligence Picker Long Press Slider Interaction” for my current project. Look up OpenUI reference 1784350657 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/video.mp4. Review guides/references/1784350657/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In the ChatGPT app, interacting with the intelligence level selector triggers a 
 
 </details>
 
-## Entry 1971
+<a id="entry-1971"></a>
+## Entry 1147475228
 
 **CRED Gold Coin Invite Card Flip Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.7 s
 
-[Design guide](../guides/shots/1971/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1147475228/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Gold Coin Invite Card Flip Animation” for my current project. Read Shots ID 1971 in library/index/shots.json and inspect library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/video.mp4. Review guides/shots/1971/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Gold Coin Invite Card Flip Animation” for my current project. Look up OpenUI reference 1147475228 in library/index/shots.json and inspect library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/video.mp4. Review guides/references/1147475228/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The referral card in the center of the screen exhibits a continuous, automated i
 
 </details>
 
-## Entry 1967
+<a id="entry-1967"></a>
+## Entry 1275166736
 
 **Slash Input Unfocus Cards Stack Animation**　 ·　 [Play video](../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1967/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/references/1275166736/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slash Input Unfocus Cards Stack Animation” for my current project. Read Shots ID 1967 in library/index/shots.json and inspect library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4. Review guides/shots/1967/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slash Input Unfocus Cards Stack Animation” for my current project. Look up OpenUI reference 1275166736 in library/index/shots.json and inspect library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4. Review guides/references/1275166736/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ Focus, Clarity, Feedback, Continuity, Delight.
 
 </details>
 
-## Entry 1965
+<a id="entry-1965"></a>
+## Entry 1506067874
 
 **Threads Music Lyrics Highlight Sync Animation**　 ·　 [Play video](../library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/video.mp4)　 ·　 2160 × 2160　 ·　 17.7 s
 
-[Design guide](../guides/shots/1965/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1506067874/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Music Lyrics Highlight Sync Animation” for my current project. Read Shots ID 1965 in library/index/shots.json and inspect library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/video.mp4. Review guides/shots/1965/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Music Lyrics Highlight Sync Animation” for my current project. Look up OpenUI reference 1506067874 in library/index/shots.json and inspect library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/video.mp4. Review guides/references/1506067874/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ In a Threads post featuring a music track, lyrics are displayed within a card. A
 
 </details>
 
-## Entry 1960
+<a id="entry-1960"></a>
+## Entry 1709078722
 
 **Google Chrome IPL Live Score Illustration Animation**　 ·　 [Play video](../library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/shots/1960/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1709078722/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome IPL Live Score Illustration Animation” for my current project. Read Shots ID 1960 in library/index/shots.json and inspect library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/video.mp4. Review guides/shots/1960/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome IPL Live Score Illustration Animation” for my current project. Look up OpenUI reference 1709078722 in library/index/shots.json and inspect library/by-app/Chrome/shots/1960-google-chrome-ipl-live-score-illustration-animation/video.mp4. Review guides/references/1709078722/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ Upon loading the IPL search results, a celebratory cricket-themed illustration d
 
 </details>
 
-## Entry 1951
+<a id="entry-1951"></a>
+## Entry 1149389086
 
 **Google Chrome Customize Homepage Background Interaction**　 ·　 [Play video](../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.2 s
 
-[Design guide](../guides/shots/1951/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1149389086/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Customize Homepage Background Interaction” for my current project. Read Shots ID 1951 in library/index/shots.json and inspect library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/video.mp4. Review guides/shots/1951/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Customize Homepage Background Interaction” for my current project. Look up OpenUI reference 1149389086 in library/index/shots.json and inspect library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/video.mp4. Review guides/references/1149389086/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ In the Google app, opening the homepage customization bottom sheet reveals a hor
 
 </details>
 
-## Entry 1924
+<a id="entry-1924"></a>
+## Entry 1239188783
 
 **TikTok Swipe Up Coach Mark Interaction**　 ·　 [Play video](../library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.0 s
 
-[Design guide](../guides/shots/1924/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md)
+[Design guide](../guides/references/1239188783/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TikTok Swipe Up Coach Mark Interaction” for my current project. Read Shots ID 1924 in library/index/shots.json and inspect library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/video.mp4. Review guides/shots/1924/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TikTok Swipe Up Coach Mark Interaction” for my current project. Look up OpenUI reference 1239188783 in library/index/shots.json and inspect library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/video.mp4. Review guides/references/1239188783/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This onboarding interaction starts with a minimalist white screen featuring a lo
 
 </details>
 
-## Entry 1923
+<a id="entry-1923"></a>
+## Entry 1071088605
 
 **Spotify BTS ARMY Campaign Popover Modal Carousel Interaction**　 ·　 [Play video](../library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.3 s
 
-[Design guide](../guides/shots/1923/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1071088605/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify BTS ARMY Campaign Popover Modal Carousel Interaction” for my current project. Read Shots ID 1923 in library/index/shots.json and inspect library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/video.mp4. Review guides/shots/1923/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify BTS ARMY Campaign Popover Modal Carousel Interaction” for my current project. Look up OpenUI reference 1071088605 in library/index/shots.json and inspect library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/video.mp4. Review guides/references/1071088605/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This interaction showcases a promotional popover modal in Spotify designed for t
 
 </details>
 
-## Entry 1890
+<a id="entry-1890"></a>
+## Entry 1708496120
 
 **Elevate Correct Answer Words Morph Interaction**　 ·　 [Play video](../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1890/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1708496120/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Correct Answer Words Morph Interaction” for my current project. Read Shots ID 1890 in library/index/shots.json and inspect library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/video.mp4. Review guides/shots/1890/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Correct Answer Words Morph Interaction” for my current project. Look up OpenUI reference 1708496120 in library/index/shots.json and inspect library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/video.mp4. Review guides/references/1708496120/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ Upon tapping the &#x27;ERROR&#x27; button to identify a spelling mistake, the mi
 
 </details>
 
-## Entry 1885
+<a id="entry-1885"></a>
+## Entry 1879570296
 
 **Currency Simple Converter Draw Symbol Interaction**　 ·　 [Play video](../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.0 s
 
-[Design guide](../guides/shots/1885/DESIGN.md) · [App design](../guides/apps/currency-simple-converter-0bdf6389/DESIGN.md)
+[Design guide](../guides/references/1879570296/DESIGN.md) · [App design](../guides/apps/currency-simple-converter-0bdf6389/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Simple Converter Draw Symbol Interaction” for my current project. Read Shots ID 1885 in library/index/shots.json and inspect library/by-app/Currency Simple Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4. Review guides/shots/1885/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Simple Converter Draw Symbol Interaction” for my current project. Look up OpenUI reference 1879570296 in library/index/shots.json and inspect library/by-app/Currency Simple Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4. Review guides/references/1879570296/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ The interaction allows users to search for currencies by drawing their symbols d
 
 </details>
 
-## Entry 1881
+<a id="entry-1881"></a>
+## Entry 1701563220
 
 **Apple Astronomy Wallpaper 3D Planets Morph Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.0 s
 
-[Design guide](../guides/shots/1881/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1701563220/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Astronomy Wallpaper 3D Planets Morph Swipe Interaction” for my current project. Read Shots ID 1881 in library/index/shots.json and inspect library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/video.mp4. Review guides/shots/1881/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Astronomy Wallpaper 3D Planets Morph Swipe Interaction” for my current project. Look up OpenUI reference 1701563220 in library/index/shots.json and inspect library/by-app/Apple/shots/1881-apple-astronomy-wallpaper-3d-planets-morph-swipe-interaction/video.mp4. Review guides/references/1701563220/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ A horizontal swipe gesture navigates through a carousel of 3D celestial bodies. 
 
 </details>
 
-## Entry 1879
+<a id="entry-1879"></a>
+## Entry 1984467191
 
 **222 Intro Video Sequence**　 ·　 [Play video](../library/by-app/222/shots/1879-222-intro-video-sequence/video.mp4)　 ·　 2160 × 2160　 ·　 53.2 s
 
-[Design guide](../guides/shots/1879/DESIGN.md) · [App design](../guides/apps/222-1c6637a8/DESIGN.md)
+[Design guide](../guides/references/1984467191/DESIGN.md) · [App design](../guides/apps/222-1c6637a8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “222 Intro Video Sequence” for my current project. Read Shots ID 1879 in library/index/shots.json and inspect library/by-app/222/shots/1879-222-intro-video-sequence/video.mp4. Review guides/shots/1879/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “222 Intro Video Sequence” for my current project. Look up OpenUI reference 1984467191 in library/index/shots.json and inspect library/by-app/222/shots/1879-222-intro-video-sequence/video.mp4. Review guides/references/1984467191/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ An atmospheric onboarding video intro sequence that sets the tone for the 222 ap
 
 </details>
 
-## Entry 1878
+<a id="entry-1878"></a>
+## Entry 1850132901
 
 **AgBr Film Emulation Slider Interaction**　 ·　 [Play video](../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.0 s
 
-[Design guide](../guides/shots/1878/DESIGN.md) · [App design](../guides/apps/agbr-774d828b/DESIGN.md)
+[Design guide](../guides/references/1850132901/DESIGN.md) · [App design](../guides/apps/agbr-774d828b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AgBr Film Emulation Slider Interaction” for my current project. Read Shots ID 1878 in library/index/shots.json and inspect library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4. Review guides/shots/1878/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AgBr Film Emulation Slider Interaction” for my current project. Look up OpenUI reference 1850132901 in library/index/shots.json and inspect library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4. Review guides/references/1850132901/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ This interaction demonstrates a highly responsive film-preset selector in a blac
 
 </details>
 
-## Entry 1860
+<a id="entry-1860"></a>
+## Entry 1937456720
 
 **District Icon Grid to Tabs Morph Interaction**　 ·　 [Play video](../library/by-app/District/shots/1860-district-icon-grid-to-tabs-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 1.4 s
 
-[Design guide](../guides/shots/1860/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1937456720/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Icon Grid to Tabs Morph Interaction” for my current project. Read Shots ID 1860 in library/index/shots.json and inspect library/by-app/District/shots/1860-district-icon-grid-to-tabs-morph-interaction/video.mp4. Review guides/shots/1860/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Icon Grid to Tabs Morph Interaction” for my current project. Look up OpenUI reference 1937456720 in library/index/shots.json and inspect library/by-app/District/shots/1860-district-icon-grid-to-tabs-morph-interaction/video.mp4. Review guides/references/1937456720/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ Upon scrolling up on the home screen, the 3x2 grid of large, stylized category i
 
 </details>
 
-## Entry 0019
+<a id="entry-0019"></a>
+## Entry 1131982282
 
 **Google Photos Feature Intro Bottom Sheet**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 10.0 s
 
-[Design guide](../guides/shots/0019/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/references/1131982282/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Photos Feature Intro Bottom Sheet” for my current project. Read Shots ID 0019 in library/index/shots.json and inspect library/by-app/Google Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4. Review guides/shots/0019/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Photos Feature Intro Bottom Sheet” for my current project. Look up OpenUI reference 1131982282 in library/index/shots.json and inspect library/by-app/Google Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4. Review guides/references/1131982282/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ This onboarding bottom sheet introduces the photo stacking feature in Google Pho
 
 </details>
 
-## Entry 1854
+<a id="entry-1854"></a>
+## Entry 1837202381
 
 **Tapestry Onboarding Header Icons Morph Animation**　 ·　 [Play video](../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.2 s
 
-[Design guide](../guides/shots/1854/DESIGN.md) · [App design](../guides/apps/tapestry-9ff16f8a/DESIGN.md)
+[Design guide](../guides/references/1837202381/DESIGN.md) · [App design](../guides/apps/tapestry-9ff16f8a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tapestry Onboarding Header Icons Morph Animation” for my current project. Read Shots ID 1854 in library/index/shots.json and inspect library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/video.mp4. Review guides/shots/1854/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tapestry Onboarding Header Icons Morph Animation” for my current project. Look up OpenUI reference 1837202381 in library/index/shots.json and inspect library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/video.mp4. Review guides/references/1837202381/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ During the onboarding flow of Tapestry, tapping the &#x27;Next&#x27; button trig
 
 </details>
 
-## Entry 1848
+<a id="entry-1848"></a>
+## Entry 1081295109
 
 **Eimi Generating Card Preview Morph Pop Scale in Sheet Animation**　 ·　 [Play video](../library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.6 s
 
-[Design guide](../guides/shots/1848/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
+[Design guide](../guides/references/1081295109/DESIGN.md) · [App design](../guides/apps/eimi-60e77c9e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Generating Card Preview Morph Pop Scale in Sheet Animation” for my current project. Read Shots ID 1848 in library/index/shots.json and inspect library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/video.mp4. Review guides/shots/1848/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Eimi Generating Card Preview Morph Pop Scale in Sheet Animation” for my current project. Look up OpenUI reference 1081295109 in library/index/shots.json and inspect library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/video.mp4. Review guides/references/1081295109/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ The interaction begins with a blue bottom sheet displaying a &#x27;Preparing&#x2
 
 </details>
 
-## Entry 1818
+<a id="entry-1818"></a>
+## Entry 1276549882
 
 **The Outsiders Sleep Expand Value Prop Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.5 s
 
-[Design guide](../guides/shots/1818/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1276549882/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Expand Value Prop Interaction” for my current project. Read Shots ID 1818 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/video.mp4. Review guides/shots/1818/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Expand Value Prop Interaction” for my current project. Look up OpenUI reference 1276549882 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1818-the-outsiders-sleep-expand-value-prop-interaction/video.mp4. Review guides/references/1276549882/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ In this onboarding flow, the user scrolls down to explore the premium features i
 
 </details>
 
-## Entry 1817
+<a id="entry-1817"></a>
+## Entry 1067238520
 
 **Atlys Rewards 3D Coin Spin Animation**　 ·　 [Play video](../library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/1817/DESIGN.md) · [App design](../guides/apps/atlys-d469310d/DESIGN.md)
+[Design guide](../guides/references/1067238520/DESIGN.md) · [App design](../guides/apps/atlys-d469310d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlys Rewards 3D Coin Spin Animation” for my current project. Read Shots ID 1817 in library/index/shots.json and inspect library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/video.mp4. Review guides/shots/1817/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlys Rewards 3D Coin Spin Animation” for my current project. Look up OpenUI reference 1067238520 in library/index/shots.json and inspect library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/video.mp4. Review guides/references/1067238520/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ The interaction begins with a 3D coin featuring the UK flag spinning rapidly on 
 
 </details>
 
-## Entry 1800
+<a id="entry-1800"></a>
+## Entry 1144241821
 
 **Craft Snappy Scroll Interaction**　 ·　 [Play video](../library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 1.6 s
 
-[Design guide](../guides/shots/1800/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/references/1144241821/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Snappy Scroll Interaction” for my current project. Read Shots ID 1800 in library/index/shots.json and inspect library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/video.mp4. Review guides/shots/1800/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Snappy Scroll Interaction” for my current project. Look up OpenUI reference 1144241821 in library/index/shots.json and inspect library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/video.mp4. Review guides/references/1144241821/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

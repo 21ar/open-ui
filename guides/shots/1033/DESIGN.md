@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Currency Converter](../../apps/currency-converter-755ca5a4/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1033)
+[Open UI](../../../README.md) · [Currency Converter](../../apps/currency-converter-755ca5a4/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1990049617)
 
-# Shots 1033 · Currency Converter Keyboard Morph Interaction
+# Shots 1990049617 · Currency Converter Keyboard Morph Interaction
 
 [<img src="../../../library/by-app/Currency%20Converter/shots/1033-currency-converter-keyboard-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Currency%20Converter/shots/1033-currency-converter-keyboard-morph-interaction/video.mp4)
 

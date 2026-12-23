@@ -1,4 +1,4 @@
-# Shots 1089 · Zomato Swipe Full Screen Tooltip · Poster
+# Shots 1823118132 · Zomato Swipe Full Screen Tooltip · Poster
 
 <img src="../../../library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1089 · Zomato Swipe Full Screen Tooltip](../../shots/1089/DESIGN.md)
+- Poster · [Shots 1823118132 · Zomato Swipe Full Screen Tooltip](../../references/1823118132/DESIGN.md)
 
 Upon tapping the &#x27;Got it!&#x27; button, the full-width onboarding tooltip card at the bottom of the screen dismisses by sliding downwards and fading out. Simultaneously, the dark background dimming layer fades away, smoothly transitioning the user back to the active restaurant page.
 

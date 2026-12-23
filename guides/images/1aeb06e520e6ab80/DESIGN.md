@@ -1,4 +1,4 @@
-# Shots 0748 · Mist Knob Interaction · Poster
+# Shots 1852978705 · Mist Knob Interaction · Poster
 
 <img src="../../../library/by-app/Mist/shots/0748-mist-knob-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0748 · Mist Knob Interaction](../../shots/0748/DESIGN.md)
+- Poster · [Shots 1852978705 · Mist Knob Interaction](../../references/1852978705/DESIGN.md)
 
 In this playful interaction, dragging the purple joystick-like knob directly controls the expression and distortion of a retro CRT mascot face. As the user scrubs the knob in 2D space, the mascot&#x27;s eyes and mouth stretch, morph, and wobble, mimicking the physical tension of the input. The real-time feedback combines a tactile physical control with organic, fluid digital distortion, creating a highly engaging, toy-like interface.
 

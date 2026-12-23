@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wildy Riftian](../../apps/wildy-riftian-5cc66b6b/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-010)
+[Open UI](../../../README.md) · [Wildy Riftian](../../apps/wildy-riftian-5cc66b6b/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3613687469)
 
-# App Sites 010 · Wildy Riftian Text Animation
+# App Sites 3613687469 · Wildy Riftian Text Animation
 
 [<img src="../../../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/video.mp4)
 

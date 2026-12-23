@@ -1,4 +1,4 @@
-# Shots 2127 · Runmo Splash Animation · Poster
+# Shots 1008150349 · Runmo Splash Animation · Poster
 
 <img src="../../../library/by-app/Runmo/shots/2127-runmo-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2127 · Runmo Splash Animation](../../shots/2127/DESIGN.md)
+- Poster · [Shots 1008150349 · Runmo Splash Animation](../../references/1008150349/DESIGN.md)
 
 The splash animation opens with a glowing, neon gradient GPS running route displayed on a dark background. A white dot marker rests on the path and remains stationary relative to the track as the composition rapidly zooms forward into camera focus, dissolving into blackness. The main onboarding view then fades in directly, featuring an activity card header, clear value proposition text, continuous pagination dots, and a primary Apple sign-in button.
 

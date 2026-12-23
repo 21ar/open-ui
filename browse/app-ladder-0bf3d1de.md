@@ -4,7 +4,7 @@
 
 # Ladder
 
-[Read DESIGN.md](../guides/apps/ladder-0bf3d1de/DESIGN.md)
+**Reference 2059214199** · [Read DESIGN.md](../guides/references/2059214199/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4"><img src="../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ladder-0bf3d1de.md"><strong>Ladder</strong></a><br><a href="../browse/shots-48.md#entry-0425">Ladder Send Cheers Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4"><img src="../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ladder-0bf3d1de.md"><strong>Ladder</strong></a><br><a href="../browse/shots-48.md#entry-1640483822">Ladder Send Cheers Interaction</a></td></tr>
 </table>
 

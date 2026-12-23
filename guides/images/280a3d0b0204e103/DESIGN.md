@@ -1,4 +1,4 @@
-# Shots 1782 · Captions Pricing Tab Theme Change Interaction · Poster
+# Shots 1523316459 · Captions Pricing Tab Theme Change Interaction · Poster
 
 <img src="../../../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1782 · Captions Pricing Tab Theme Change Interaction](../../shots/1782/DESIGN.md)
+- Poster · [Shots 1523316459 · Captions Pricing Tab Theme Change Interaction](../../references/1523316459/DESIGN.md)
 
 When switching between the &#x27;MAX&#x27; and &#x27;SCALE&#x27; pricing tiers, the entire interface undergoes a coordinated color theme transition. Tapping &#x27;SCALE&#x27; shifts the primary brand color from a warm orange-yellow gradient to a vibrant green, affecting the active tab pill, background radial glows, feature icons, and the primary call-to-action button. The transition uses a smooth crossfade and color morph, creating a distinct visual identity for each tier while maintaining layout consistency.
 

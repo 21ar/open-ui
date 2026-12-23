@@ -1,4 +1,4 @@
-# Shots 0237 · Tiimo Onboarding · Poster
+# Shots 1966930030 · Tiimo Onboarding · Poster
 
 <img src="../../../library/by-app/Tiimo/shots/0237-tiimo-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0237 · Tiimo Onboarding](../../shots/0237/DESIGN.md)
+- Poster · [Shots 1966930030 · Tiimo Onboarding](../../references/1966930030/DESIGN.md)
 
 This onboarding flow guides users through a three-step questionnaire. Selecting an option triggers a &#x27;Continue&#x27; button to slide up smoothly from the bottom of the screen. Tapping &#x27;Continue&#x27; initiates a horizontal slide transition to the next step, while the top progress bar fills incrementally. Once the final step is completed, the screen transitions to a warm gradient loading state where two colored circles merge and spin, signaling progress in a friendly and engaging manner.
 

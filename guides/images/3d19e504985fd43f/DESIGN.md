@@ -1,4 +1,4 @@
-# Motion 192 · Wiwa by Luna Lunares · Poster
+# Motion 4476935562 · Wiwa by Luna Lunares · Poster
 
 <img src="../../../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 192 · Wiwa by Luna Lunares](../../motion/192/DESIGN.md)
+- Poster · [Motion 4476935562 · Wiwa by Luna Lunares](../../references/4476935562/DESIGN.md)
 
 Wiwa&#x27;s visual system centers on conservation and indigenous Ecuadorian iconography, constructed around a handcrafted glyphic wordmark and spiral-patterned animal symbols including turtles, frogs, condors, and monkeys. The reel rapidly cycles through environmental signage, embossed textiles, wildlife photography, and editorial print layouts across an earth-toned palette of olive green, ochre, rich terracotta, and vivid sky blue.
 

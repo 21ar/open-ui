@@ -1,4 +1,4 @@
-# Shots 1422 · World Clock Master Slide Coachmark Interaction · Poster
+# Shots 1336657483 · World Clock Master Slide Coachmark Interaction · Poster
 
 <img src="../../../library/by-app/World%20Clock%20Master/shots/1422-world-clock-master-slide-coachmark-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1422 · World Clock Master Slide Coachmark Interaction](../../shots/1422/DESIGN.md)
+- Poster · [Shots 1336657483 · World Clock Master Slide Coachmark Interaction](../../references/1336657483/DESIGN.md)
 
 In this onboarding tutorial, users are prompted by an animated hand gesture to slide horizontally across the screen. As the user drags, the central 24-hour world clock dial rotates smoothly in real-time, cycling day and night visual states while tracking time offset at the bottom. Upon completing the required scrubbing action, the prompt pill morphs into a circular checkmark with a springy bounce, followed by staggered text reveal and a primary Continue button.
 

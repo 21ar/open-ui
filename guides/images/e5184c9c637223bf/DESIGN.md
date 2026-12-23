@@ -1,4 +1,4 @@
-# Motion 020 · Shareman by Hymn · Poster
+# Motion 4426515303 · Shareman by Hymn · Poster
 
 <img src="../../../library/by-app/Shareman/motion/020-shareman-by-hymn/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 020 · Shareman by Hymn](../../motion/020/DESIGN.md)
+- Poster · [Motion 4426515303 · Shareman by Hymn](../../references/4426515303/DESIGN.md)
 
 Shareman organizes shared residential utilities into color-coded sub-brands: Charge (green), Shine (orange), and Wash (blue). Whimsical illustrated figures bring personality to everyday domestic services, complemented by a clean sans-serif wordmark and animated functional glyphs across mobile, smartwatch, and tablet interfaces.
 

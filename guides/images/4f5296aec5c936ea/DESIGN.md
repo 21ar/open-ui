@@ -1,4 +1,4 @@
-# Shots 2031 · Duolingo Chef Kiss Mascot Zero Mistakes Animation · Poster
+# Shots 1915487636 · Duolingo Chef Kiss Mascot Zero Mistakes Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2031-duolingo-chef-kiss-mascot-zero-mistakes-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2031 · Duolingo Chef Kiss Mascot Zero Mistakes Animation](../../shots/2031/DESIGN.md)
+- Poster · [Shots 1915487636 · Duolingo Chef Kiss Mascot Zero Mistakes Animation](../../references/1915487636/DESIGN.md)
 
 Upon finishing a flawless lesson, Duo the owl in a chef hat animates with a chef kiss gesture and floating heart effects. The screen transitions from a headline splash to a completion view where statistics chips and action buttons slide and bounce up into view in a staggered sequence.
 

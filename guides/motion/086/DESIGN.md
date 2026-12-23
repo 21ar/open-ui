@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Two Blocks](../../apps/two-blocks-55275793/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-086)
+[Open UI](../../../README.md) · [Two Blocks](../../apps/two-blocks-55275793/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4320778108)
 
-# Motion 086 · Two Blocks by Thinking Room Inc.
+# Motion 4320778108 · Two Blocks by Thinking Room Inc.
 
 [<img src="../../../library/by-app/Two%20Blocks/motion/086-two-blocks-by-thinking-room-inc/image-1.png" width="260" alt="Reference">](../../../library/by-app/Two%20Blocks/motion/086-two-blocks-by-thinking-room-inc/video.mp4)
 

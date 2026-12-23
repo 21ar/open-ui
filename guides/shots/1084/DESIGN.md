@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1084)
+[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1314768063)
 
-# Shots 1084 · Ultrahuman Room Score Ring Animation
+# Shots 1314768063 · Ultrahuman Room Score Ring Animation
 
 [<img src="../../../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/video.mp4)
 

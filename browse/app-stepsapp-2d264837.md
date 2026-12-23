@@ -4,7 +4,7 @@
 
 # StepsApp
 
-[Read DESIGN.md](../guides/apps/stepsapp-2d264837/DESIGN.md)
+**Reference 2453103307** · [Read DESIGN.md](../guides/references/2453103307/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4"><img src="../library/by-app/StepsApp/shots/0999-stepsapp-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stepsapp-2d264837.md"><strong>StepsApp</strong></a><br><a href="../browse/shots-17.md#entry-0999">StepsApp Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4"><img src="../library/by-app/StepsApp/shots/0999-stepsapp-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stepsapp-2d264837.md"><strong>StepsApp</strong></a><br><a href="../browse/shots-17.md#entry-1321893641">StepsApp Splash</a></td></tr>
 </table>
 

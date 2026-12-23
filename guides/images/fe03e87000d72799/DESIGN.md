@@ -1,4 +1,4 @@
-# Shots 0299 · Arc Search Raise to Call Arc · Poster
+# Shots 1907845256 · Arc Search Raise to Call Arc · Poster
 
 <img src="../../../library/by-app/Arc%20Search/shots/0299-arc-search-raise-to-call-arc/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0299 · Arc Search Raise to Call Arc](../../shots/0299/DESIGN.md)
+- Poster · [Shots 1907845256 · Arc Search Raise to Call Arc](../../references/1907845256/DESIGN.md)
 
 The interaction begins on the standard Arc Search home screen. Upon triggering the &#x27;Raise to Call&#x27; gesture, the screen seamlessly transitions into a full-screen voice-call interface with a vibrant blue-to-red gradient background. A minimalist smiley face mascot sits at the center. A white speech bubble containing &#x27;What&#x27;s up?&#x27; springs into view with a playful bounce, followed by an active audio visualizer consisting of pulsing vertical bars that react to sound input. The bottom of the screen features standard call controls like Speaker and a prominent red End button.
 

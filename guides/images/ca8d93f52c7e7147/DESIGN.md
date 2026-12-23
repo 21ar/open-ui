@@ -1,4 +1,4 @@
-# Shots 1828 · Mirror Intro Scale Background Particle Animation · Poster
+# Shots 1994099346 · Mirror Intro Scale Background Particle Animation · Poster
 
 <img src="../../../library/by-app/Mirror/shots/1828-mirror-intro-scale-background-particle-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1828 · Mirror Intro Scale Background Particle Animation](../../shots/1828/DESIGN.md)
+- Poster · [Shots 1994099346 · Mirror Intro Scale Background Particle Animation](../../references/1994099346/DESIGN.md)
 
 Upon launching the app, the interface fades in from black. A cosmic background filled with drifting, glowing dust particles slowly scales up, creating a sense of depth and immersion. The app&#x27;s logo, a quote by Carl Jung, and the primary call-to-action buttons fade and scale into place with a gentle, staggered sequence. The entire experience is accompanied by a low, atmospheric ambient soundscape that sets a meditative tone.
 

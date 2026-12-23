@@ -1,4 +1,4 @@
-# Shots 1102 · Revolut 3D Card Rotate Interaction · Poster
+# Shots 1140094502 · Revolut 3D Card Rotate Interaction · Poster
 
 <img src="../../../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1102 · Revolut 3D Card Rotate Interaction](../../shots/1102/DESIGN.md)
+- Poster · [Shots 1140094502 · Revolut 3D Card Rotate Interaction](../../references/1140094502/DESIGN.md)
 
 This interaction showcases Revolut&#x27;s premium card tiers. Users can swipe horizontally to cycle through different card types (Standard, Plus, Premium, Metal, Ultra). Swiping transitions the cards with a smooth 3D perspective shift and depth. Tapping a card triggers a full 3D flip animation to show the card&#x27;s reverse side. For cards with multiple colorways, a color picker appears below; tapping a color dot smoothly updates the card&#x27;s texture and color. Dynamic lighting and metallic reflections respond to the card&#x27;s orientation, creating a highly tactile, skeuomorphic feel.
 

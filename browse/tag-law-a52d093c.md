@@ -2,4 +2,4 @@
 
 # Law
 
-- Motion · [Ivo by Motto®](motion-4.md#entry-033)
+- Motion · [Ivo by Motto®](motion-4.md#entry-4497757408)

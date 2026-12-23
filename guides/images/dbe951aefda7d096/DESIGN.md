@@ -1,4 +1,4 @@
-# Motion 089 · De Koffiejongens by Never Thought Studio · Poster
+# Motion 4367267234 · De Koffiejongens by Never Thought Studio · Poster
 
 <img src="../../../library/by-app/De%20Koffiejongens/motion/089-de-koffiejongens-by-never-thought-studio/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 089 · De Koffiejongens by Never Thought Studio](../../motion/089/DESIGN.md)
+- Poster · [Motion 4367267234 · De Koffiejongens by Never Thought Studio](../../references/4367267234/DESIGN.md)
 
 The motion system focuses on the rhythmic deconstruction of the sans-serif wordmark into bold geometric primitives that morph and scale across the frame. This is complemented by a color-shifting grid representing different coffee blends, while 3D packaging sequences utilize smooth rotations and staggered typographic reveals to highlight product details against natural backdrops.
 

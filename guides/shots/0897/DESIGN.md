@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0897)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1879125417)
 
-# Shots 0897 · Instagram Story Grid Menu Interaction
+# Shots 1879125417 · Instagram Story Grid Menu Interaction
 
 [<img src="../../../library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/video.mp4)
 

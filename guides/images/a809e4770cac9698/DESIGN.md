@@ -1,4 +1,4 @@
-# Shots 2107 · CRED Autopay Bills Stack Animation · Poster
+# Shots 1078636388 · CRED Autopay Bills Stack Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2107 · CRED Autopay Bills Stack Animation](../../shots/2107/DESIGN.md)
+- Poster · [Shots 1078636388 · CRED Autopay Bills Stack Animation](../../references/1078636388/DESIGN.md)
 
 In an onboarding modal, individual bill payment cards cycle automatically through a depth-stacked deck with smooth downward sliding, scaling, and fading. Upon progressing to the next pagination step, the deck smoothly unpacks and expands into a full vertical list displaying all three bill items, accompanied by updated header text and button states.
 

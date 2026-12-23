@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Foodllama](../../apps/foodllama-3252411c/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1504)
+[Open UI](../../../README.md) · [Foodllama](../../apps/foodllama-3252411c/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1303138059)
 
-# Shots 1504 · Foodllama Goal Slider Interaction
+# Shots 1303138059 · Foodllama Goal Slider Interaction
 
 [<img src="../../../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Bop is a music app for building tracks with virtual instruments. The interface relies on 3D drag and drop gestures to place items onto a spinning vinyl deck.
 
+**OpenUI reference:** 2357459793
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 22.88 s
@@ -16,18 +18,18 @@ Card (2) · Drag (2) · Player (2) · Skeuomorphic (2) · Sound (2) · Spin (2) 
 
 ## Input and response
 
-- [Shots 1639](../../shots/1639/DESIGN.md) · Users tap instrument slots to open a grid of options, then drag and drop their choice onto a central spinning vinyl record.
-- [Shots 1643](../../shots/1643/DESIGN.md) · Once loaded, a hand coachmark directs the user to tap the deck, which slides up a selection of drum beats.
+- [Shots 1526404840](../../references/1526404840/DESIGN.md) · Users tap instrument slots to open a grid of options, then drag and drop their choice onto a central spinning vinyl record.
+- [Shots 1487418851](../../references/1487418851/DESIGN.md) · Once loaded, a hand coachmark directs the user to tap the deck, which slides up a selection of drum beats.
 
 ## Patterns to study
 
-### [Bop Custom Music Instruments Drag and Drop Interaction](../../shots/1639/DESIGN.md)
+### [Bop Custom Music Instruments Drag and Drop Interaction](../../references/1526404840/DESIGN.md)
 
 [<img src="../../../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/video.mp4)
 
 Users tap instrument slots to open a grid of options, then drag and drop their choice onto a central spinning vinyl record. Selected instruments float playfully around the turntable with springy physics, subtle wiggles, and idle levitation.
 
-### [Bop Drag and Drop Coachmark Interaction](../../shots/1643/DESIGN.md)
+### [Bop Drag and Drop Coachmark Interaction](../../references/1487418851/DESIGN.md)
 
 [<img src="../../../library/by-app/Bop/shots/1643-bop-drag-and-drop-coachmark-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Bop/shots/1643-bop-drag-and-drop-coachmark-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#0A1013` `#182129` `#191D25`
 
 ## All examples
 
-- [Shots 1643 · Bop Drag and Drop Coachmark Interaction](../../shots/1643/DESIGN.md) · [Video](../../../library/by-app/Bop/shots/1643-bop-drag-and-drop-coachmark-interaction/video.mp4)
-- [Shots 1639 · Bop Custom Music Instruments Drag and Drop Interaction](../../shots/1639/DESIGN.md) · [Video](../../../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/video.mp4)
+- [Shots 1487418851 · Bop Drag and Drop Coachmark Interaction](../../references/1487418851/DESIGN.md) · [Video](../../../library/by-app/Bop/shots/1643-bop-drag-and-drop-coachmark-interaction/video.mp4)
+- [Shots 1526404840 · Bop Custom Music Instruments Drag and Drop Interaction](../../references/1526404840/DESIGN.md) · [Video](../../../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/video.mp4)

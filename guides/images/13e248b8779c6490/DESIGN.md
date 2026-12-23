@@ -1,4 +1,4 @@
-# Shots 0547 · Family Stripe Connection Animation · Poster
+# Shots 1392484540 · Family Stripe Connection Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/0547-family-stripe-connection-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0547 · Family Stripe Connection Animation](../../shots/0547/DESIGN.md)
+- Poster · [Shots 1392484540 · Family Stripe Connection Animation](../../references/1392484540/DESIGN.md)
 
 The animation begins with the Family app logo centered on a white screen. The logo slides to the left as a connecting dash and the Stripe logo slide in from the right, establishing the partnership visually. This combined logo element then scales down and slides up to the top of the screen. Simultaneously, the onboarding details, including a headline, feature list with icons, and action buttons, slide up from the bottom with a staggered fade-in, creating a polished and cohesive setup flow.
 

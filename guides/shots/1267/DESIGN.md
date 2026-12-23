@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1267)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1685187948)
 
-# Shots 1267 · Apple iCloud Storage Icon Animation
+# Shots 1685187948 · Apple iCloud Storage Icon Animation
 
 [<img src="../../../library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/video.mp4)
 

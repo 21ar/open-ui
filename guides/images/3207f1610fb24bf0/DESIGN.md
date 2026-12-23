@@ -1,4 +1,4 @@
-# Shots 0815 · CRED Money Notification Pill Text Flip Animation · Poster
+# Shots 1626903037 · CRED Money Notification Pill Text Flip Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0815 · CRED Money Notification Pill Text Flip Animation](../../shots/0815/DESIGN.md)
+- Poster · [Shots 1626903037 · CRED Money Notification Pill Text Flip Animation](../../references/1626903037/DESIGN.md)
 
 This interaction showcases a persistent floating notification pill at the bottom of the screen cycling through different status updates. When a new update is triggered, the text transitions using a vertical 3D flip animation, rotating along the X-axis. Simultaneously, the pill container smoothly expands or contracts in width to fit the new text length, while the status dot changes color (e.g., green to red) to match the context. The motion is snappy, fluid, and highly polished, drawing attention without disrupting the user experience.
 

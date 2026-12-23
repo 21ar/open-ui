@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stoic](../../apps/stoic-bf8a5cb5/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-0026)
+[Open UI](../../../README.md) · [Stoic](../../apps/stoic-bf8a5cb5/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1290719568)
 
-# Shots 0026 · Stoic Feeling Story Interaction
+# Shots 1290719568 · Stoic Feeling Story Interaction
 
 [<img src="../../../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Calculator](../../apps/md-calculator-b7d0123a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0497)
+[Open UI](../../../README.md) · [MD Calculator](../../apps/md-calculator-b7d0123a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1930216166)
 
-# Shots 0497 · MD Calculator Color Picker
+# Shots 1930216166 · MD Calculator Color Picker
 
 [<img src="../../../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/video.mp4)
 

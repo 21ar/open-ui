@@ -1,4 +1,4 @@
-# Shots 1853 · Eimi Card Pull Down to Star Favourite Interaction · Poster
+# Shots 1881948698 · Eimi Card Pull Down to Star Favourite Interaction · Poster
 
 <img src="../../../library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1853 · Eimi Card Pull Down to Star Favourite Interaction](../../shots/1853/DESIGN.md)
+- Poster · [Shots 1881948698 · Eimi Card Pull Down to Star Favourite Interaction](../../references/1881948698/DESIGN.md)
 
 Pulling down on the quote card triggers a quick favorite action. As the card is dragged downward, a rounded circular container housing a star icon at the bottom right scales up and illuminates. Releasing the pull snaps the card back to its origin while leaving the star icon active.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [SeatGeek](../../apps/seatgeek-8aa6c4e6/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0310)
+[Open UI](../../../README.md) · [SeatGeek](../../apps/seatgeek-8aa6c4e6/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1782833425)
 
-# Shots 0310 · SeatGeek Ticket and Section Picker
+# Shots 1782833425 · SeatGeek Ticket and Section Picker
 
 [<img src="../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1899 · Zara Logo Splash to Permissions Story Interaction · Poster
+# Shots 1470933757 · Zara Logo Splash to Permissions Story Interaction · Poster
 
 <img src="../../../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1899 · Zara Logo Splash to Permissions Story Interaction](../../shots/1899/DESIGN.md)
+- Poster · [Shots 1470933757 · Zara Logo Splash to Permissions Story Interaction](../../references/1470933757/DESIGN.md)
 
 Tapping &#x27;Enter&#x27; on a black splash screen triggers a dramatic scale-up and fade-out of the Zara logo as the background inverts to white. The app then guides the user through permission screens structured like social media stories, using a segmented progress bar, elegant text fades, and delayed button reveals.
 

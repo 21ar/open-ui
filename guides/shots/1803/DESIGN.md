@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1803)
+[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1944435821)
 
-# Shots 1803 · YouTube 2025 Recap Intro Animation
+# Shots 1944435821 · YouTube 2025 Recap Intro Animation
 
 [<img src="../../../library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Measure turns the device into a tape measure to gauge object dimensions and heights. The interface uses gyroscope-driven level interactions with merging circles and liquid bubbles.
 
+**OpenUI reference:** 2703931680
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 15.47 s
@@ -16,18 +18,18 @@ Apple (2) · Counter (2) · Gyroscope (2) · Morph (2) · Text (2) · 3D (1) · 
 
 ## Input and response
 
-- [Shots 0070](../../shots/0070/DESIGN.md) · As the user tilts the device, two large white circles slide in from the top and bottom of the screen, representing the alignment of the phone&#x27;s axes.
-- [Shots 1683](../../shots/1683/DESIGN.md) · As the user tilts the phone, the bubbles drift, morphing and merging with an organic metaball effect when they collide.
+- [Shots 1412845561](../../references/1412845561/DESIGN.md) · As the user tilts the device, two large white circles slide in from the top and bottom of the screen, representing the alignment of the phone&#x27;s axes.
+- [Shots 1290337858](../../references/1290337858/DESIGN.md) · As the user tilts the phone, the bubbles drift, morphing and merging with an organic metaball effect when they collide.
 
 ## Patterns to study
 
-### [Apple Measure Liquid Glass Level Interaction](../../shots/1683/DESIGN.md)
+### [Apple Measure Liquid Glass Level Interaction](../../references/1290337858/DESIGN.md)
 
 [<img src="../../../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/video.mp4)
 
 This interaction showcases the Level tool in Apple&#x27;s Measure app. Utilizing the device&#x27;s gyroscope, two glass-like circular bubbles float across a dark grid. As the user tilts the phone, the bubbles drift, morphing and merging with an organic metaball effect when they collide. The degree text rotates and updates dynamically. When the device reaches a perfect 0 degrees, the entire screen transitions instantly into a vibrant green success state, providing clear visual confirmation of alignment.
 
-### [Apple Measure Level Interaction](../../shots/0070/DESIGN.md)
+### [Apple Measure Level Interaction](../../references/1412845561/DESIGN.md)
 
 [<img src="../../../library/by-app/Measure/shots/0070-apple-measure-level-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#050505` `#0B0B0D` `#000000`
 
 ## All examples
 
-- [Shots 1683 · Apple Measure Liquid Glass Level Interaction](../../shots/1683/DESIGN.md) · [Video](../../../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/video.mp4)
-- [Shots 0070 · Apple Measure Level Interaction](../../shots/0070/DESIGN.md) · [Video](../../../library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4)
+- [Shots 1290337858 · Apple Measure Liquid Glass Level Interaction](../../references/1290337858/DESIGN.md) · [Video](../../../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/video.mp4)
+- [Shots 1412845561 · Apple Measure Level Interaction](../../references/1412845561/DESIGN.md) · [Video](../../../library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4)

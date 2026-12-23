@@ -1,4 +1,4 @@
-# Shots 2147 · DOOD Features Pitch Illustration Swipe Up Animation · Poster
+# Shots 1463729067 · DOOD Features Pitch Illustration Swipe Up Animation · Poster
 
 <img src="../../../library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2147 · DOOD Features Pitch Illustration Swipe Up Animation](../../shots/2147/DESIGN.md)
+- Poster · [Shots 1463729067 · DOOD Features Pitch Illustration Swipe Up Animation](../../references/1463729067/DESIGN.md)
 
 When tapping the feature promotion banner in settings, a modal paywall sheet slides smoothly upward from the bottom of the screen. At the top of the paywall, a horizontal ticker of hand-drawn doodle illustrations automatically scrolls across to showcase app capabilities alongside subscription details.
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4"><img src="../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-uncommon-630e0b25.md"><strong>Uncommon</strong></a><br><a href="../browse/appsites.md#entry-044">Uncommon Image Generating Blur Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4"><img src="../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-uncommon-630e0b25.md"><strong>Uncommon</strong></a><br><a href="../browse/appsites.md#entry-3495347633">Uncommon Image Generating Blur Animation</a></td></tr>
 </table>
 

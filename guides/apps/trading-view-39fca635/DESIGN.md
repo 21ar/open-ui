@@ -8,6 +8,8 @@
 
 TradingView is a finance app for tracking markets, viewing charts, and discussing trends with other traders. The interface relies on interactive scrubbing and range-morphing graph transitions.
 
+**OpenUI reference:** 2952607894
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 11.77 s
@@ -16,11 +18,11 @@ Drag (1) · Graph (1) · Morph (1) · Reveal (1) · Scrub (1) · Slide (1) · Sl
 
 ## Input and response
 
-- [Shots 0138](../../shots/0138/DESIGN.md) · When dragging across the graph, a vertical line indicator and a floating tooltip follow the finger precisely, updating the price and timestamp in real-time.
+- [Shots 1991653654](../../references/1991653654/DESIGN.md) · When dragging across the graph, a vertical line indicator and a floating tooltip follow the finger precisely, updating the price and timestamp in real-time.
 
 ## Patterns to study
 
-### [Trading View Stock Graph](../../shots/0138/DESIGN.md)
+### [Trading View Stock Graph](../../references/1991653654/DESIGN.md)
 
 [<img src="../../../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/image-0.png" width="184" alt="Reference">](../../../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#EDEFF2` `#FBFAFD`
 
 ## All examples
 
-- [Shots 0138 · Trading View Stock Graph](../../shots/0138/DESIGN.md) · [Video](../../../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4)
+- [Shots 1991653654 · Trading View Stock Graph](../../references/1991653654/DESIGN.md) · [Video](../../../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4)

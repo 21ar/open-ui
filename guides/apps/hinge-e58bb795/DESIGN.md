@@ -8,6 +8,8 @@
 
 Hinge is a dating app that helps people find relationships through profile prompts and personal details. The interactions use atmospheric background video montages that play behind static onboarding controls.
 
+**OpenUI reference:** 2819954812
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 16.23 s
@@ -16,11 +18,11 @@ Fade (1) · Get Started (1) · Idle Animation (1) · Intro (1) · Onboarding (1)
 
 ## Input and response
 
-- [Shots 1695](../../shots/1695/DESIGN.md) · The clips transition smoothly, establishing an immediate emotional connection and reinforcing the brand&#x27;s relationship-focused identity before the user even interacts with the interface.
+- [Shots 1304638179](../../references/1304638179/DESIGN.md) · The clips transition smoothly, establishing an immediate emotional connection and reinforcing the brand&#x27;s relationship-focused identity before the user even interacts with the interface.
 
 ## Patterns to study
 
-### [Hinge Intro Background Video](../../shots/1695/DESIGN.md)
+### [Hinge Intro Background Video](../../references/1304638179/DESIGN.md)
 
 [<img src="../../../library/by-app/Hinge/shots/1695-hinge-intro-background-video/image-0.png" width="184" alt="Reference">](../../../library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4)
 
@@ -37,4 +39,4 @@ Frequently sampled colors across the clips include `#FCFCFC` `#E0E0E0` `#151516`
 
 ## All examples
 
-- [Shots 1695 · Hinge Intro Background Video](../../shots/1695/DESIGN.md) · [Video](../../../library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4)
+- [Shots 1304638179 · Hinge Intro Background Video](../../references/1304638179/DESIGN.md) · [Video](../../../library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4)

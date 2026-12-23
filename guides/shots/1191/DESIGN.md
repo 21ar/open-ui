@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LG ThinQ](../../apps/lg-thinq-a5512c49/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1191)
+[Open UI](../../../README.md) · [LG ThinQ](../../apps/lg-thinq-a5512c49/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1950562351)
 
-# Shots 1191 · LG ThinQ Coachmarks Onboarding Interaction
+# Shots 1950562351 · LG ThinQ Coachmarks Onboarding Interaction
 
 [<img src="../../../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/video.mp4)
 

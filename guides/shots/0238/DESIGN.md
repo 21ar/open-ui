@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-0238)
+[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1904611572)
 
-# Shots 0238 · Tilt Splash
+# Shots 1904611572 · Tilt Splash
 
 [<img src="../../../library/by-app/Tilt/shots/0238-tilt-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tilt/shots/0238-tilt-splash/video.mp4)
 

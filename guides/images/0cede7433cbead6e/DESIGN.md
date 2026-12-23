@@ -1,4 +1,4 @@
-# Shots 0395 · Creme Recipe Preview Minimise · Poster
+# Shots 1242079948 · Creme Recipe Preview Minimise · Poster
 
 <img src="../../../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0395 · Creme Recipe Preview Minimise](../../shots/0395/DESIGN.md)
+- Poster · [Shots 1242079948 · Creme Recipe Preview Minimise](../../references/1242079948/DESIGN.md)
 
 In the Creme recipe app, tapping an inline step preview card triggers a smooth transition where the video card expands to fill the entire screen, transforming into a full-screen video player. When dismissed, the video scales down and morphs back into its precise position within the list. The surrounding list items fade and slide out of view during expansion, and gracefully return during minimization, maintaining spatial context.
 

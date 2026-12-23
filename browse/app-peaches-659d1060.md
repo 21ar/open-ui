@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Peaches/motion/104-peaches-by-bandit-design-group/video.mp4"><img src="../library/by-app/Peaches/motion/104-peaches-by-bandit-design-group/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-peaches-659d1060.md"><strong>Peaches</strong></a><br><a href="../browse/motion-8.md#entry-104">Peaches by Bandit Design Group</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Peaches/motion/104-peaches-by-bandit-design-group/video.mp4"><img src="../library/by-app/Peaches/motion/104-peaches-by-bandit-design-group/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-peaches-659d1060.md"><strong>Peaches</strong></a><br><a href="../browse/motion-8.md#entry-4571137449">Peaches by Bandit Design Group</a></td></tr>
 </table>
 

@@ -14,7 +14,7 @@ Bold (1) · Colourful (1) · Digital (1) · Geometric (1) · Gradient (1) · Ide
 
 ## Patterns to study
 
-### [Premier League by Nomad Studio](../../motion/056/DESIGN.md)
+### [Premier League by Nomad Studio](../../references/4619533048/DESIGN.md)
 
 [<img src="../../../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#17191B` `#FC4C53` `#48313B`
 
 ## All examples
 
-- [Motion 056 · Premier League by Nomad Studio](../../motion/056/DESIGN.md) · [Video](../../../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/video.mp4)
+- [Motion 4619533048 · Premier League by Nomad Studio](../../references/4619533048/DESIGN.md) · [Video](../../../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/video.mp4)

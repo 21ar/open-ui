@@ -1,4 +1,4 @@
-# Shots 0572 · Shuffles Left Right Swipe · Poster
+# Shots 1489873740 · Shuffles Left Right Swipe · Poster
 
 <img src="../../../library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0572 · Shuffles Left Right Swipe](../../shots/0572/DESIGN.md)
+- Poster · [Shots 1489873740 · Shuffles Left Right Swipe](../../references/1489873740/DESIGN.md)
 
 In this onboarding flow, users swipe collage cards left or right to tune their feed. As a card is dragged, it rotates and slides in response to the gesture. Simultaneously, a vibrant background gradient emerges on the side of the swipe (pink for left/dislike, green/blue for right/like), and the corresponding bottom button scales up dynamically. If released, the card flies off-screen with a smooth, springy exit, and the next card in the stack is revealed.
 

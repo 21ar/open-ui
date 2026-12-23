@@ -8,6 +8,8 @@
 
 Sarvam is an AI assistant app built to help users research, draft messages, and search in multiple languages. The interface features a dynamic splash screen transition where a central layered logo scales up to fill the screen.
 
+**OpenUI reference:** 2737633405
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.93 s
@@ -16,7 +18,7 @@ Color (1) · Grow (1) · Intro (1) · Logo (1) · Reveal (1) · Splash (1) · Zo
 
 ## Patterns to study
 
-### [Sarvam Indus Splash Zoom Animation](../../shots/1894/DESIGN.md)
+### [Sarvam Indus Splash Zoom Animation](../../references/1763649636/DESIGN.md)
 
 [<img src="../../../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#B76D33` `#F8F6F1`
 
 ## All examples
 
-- [Shots 1894 · Sarvam Indus Splash Zoom Animation](../../shots/1894/DESIGN.md) · [Video](../../../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/video.mp4)
+- [Shots 1763649636 · Sarvam Indus Splash Zoom Animation](../../references/1763649636/DESIGN.md) · [Video](../../../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/video.mp4)

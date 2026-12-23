@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2189)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1891140564)
 
-# Shots 2189 · Threads Custom Reactions Preview Animation
+# Shots 1891140564 · Threads Custom Reactions Preview Animation
 
 [<img src="../../../library/by-app/Threads/shots/2189-threads-custom-reactions-preview-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/2189-threads-custom-reactions-preview-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1073 · Chess Splash · Poster
+# Shots 1908438283 · Chess Splash · Poster
 
 <img src="../../../library/by-app/Chess/shots/1073-chess-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1073 · Chess Splash](../../shots/1073/DESIGN.md)
+- Poster · [Shots 1908438283 · Chess Splash](../../references/1908438283/DESIGN.md)
 
 Upon launching the app, the splash screen displays a dark background with a prominent green pawn illustration flanked by dark silhouettes of a knight and a rook. The Chess.com logo, featuring its signature green pawn icon and white text, smoothly fades in while sliding downwards from the top of the screen to its final resting position above the central illustration.
 

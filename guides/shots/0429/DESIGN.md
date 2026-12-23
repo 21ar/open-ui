@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [One Sec](../../apps/one-sec-9bc481c0/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0429)
+[Open UI](../../../README.md) · [One Sec](../../apps/one-sec-9bc481c0/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1753432759)
 
-# Shots 0429 · One Sec Screen Block Interaction
+# Shots 1753432759 · One Sec Screen Block Interaction
 
 [<img src="../../../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/video.mp4)
 

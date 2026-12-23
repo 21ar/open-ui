@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [SŌM](../../apps/s-m-b701fcf5/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-125)
+[Open UI](../../../README.md) · [SŌM](../../apps/s-m-b701fcf5/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4492474929)
 
-# Motion 125 · SŌM by .raw
+# Motion 4492474929 · SŌM by .raw
 
 [<img src="../../../library/by-app/S%C5%8CM/motion/125-som-by-raw/image-2.png" width="260" alt="Reference">](../../../library/by-app/S%C5%8CM/motion/125-som-by-raw/video.mp4)
 

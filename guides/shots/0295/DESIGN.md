@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0295)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1412971450)
 
-# Shots 0295 · Telegram Copy Link Toast
+# Shots 1412971450 · Telegram Copy Link Toast
 
 [<img src="../../../library/by-app/Telegram/shots/0295-telegram-copy-link-toast/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0295-telegram-copy-link-toast/video.mp4)
 

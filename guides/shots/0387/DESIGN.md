@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Twodos](../../apps/twodos-b96cca6e/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0387)
+[Open UI](../../../README.md) · [Twodos](../../apps/twodos-b96cca6e/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1790716866)
 
-# Shots 0387 · Twodos Swipe to Check Todo Interaction
+# Shots 1790716866 · Twodos Swipe to Check Todo Interaction
 
 [<img src="../../../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Motion 036 · Alipay+ by Further · Supporting image
+# Motion 4767646934 · Alipay+ by Further · Supporting image
 
 <img src="../../../library/by-app/Alipay%2B/motion/036-alipay-by-further/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 036 · Alipay+ by Further](../../motion/036/DESIGN.md)
+- Supporting image · [Motion 4767646934 · Alipay+ by Further](../../references/4767646934/DESIGN.md)
 
 The visual identity centers on translucent rounded rectangles, iridescent glass cards, and a segmented &#x27;+&#x27; motif. Across digital payment states, tactile 3D tiles tumble, rotate, and settle, while UI components toggle from QR codes to payment balances and checkmark confirmations. Smooth radial fan loops and editorial layouts showcase luminous material shading and crisp sans-serif typography.
 

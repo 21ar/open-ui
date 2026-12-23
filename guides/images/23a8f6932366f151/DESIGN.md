@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Desktop FM](../../apps/desktop-fm-dacdcca6/DESIGN.md)
-- Supporting image · [App Sites 043 · Desktop FM 3D Disk Spin Swipe Interaction](../../appsites/043/DESIGN.md)
+- Supporting image · [App Sites 3972163748 · Desktop FM 3D Disk Spin Swipe Interaction](../../references/3972163748/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

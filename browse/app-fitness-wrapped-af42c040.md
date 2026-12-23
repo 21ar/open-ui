@@ -4,7 +4,7 @@
 
 # Fitness Wrapped
 
-[Read DESIGN.md](../guides/apps/fitness-wrapped-af42c040/DESIGN.md)
+**Reference 2792665780** · [Read DESIGN.md](../guides/references/2792665780/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-0915">Fitness Wrapped Into Circle Icon Formation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-0909">Fitness Wrapped Steps Count Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-0906">Fitness Wrapped Minutes Count Up Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-1311617203">Fitness Wrapped Into Circle Icon Formation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-1411828184">Fitness Wrapped Steps Count Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-1401802095">Fitness Wrapped Minutes Count Up Animation</a></td></tr>
 </table>
 

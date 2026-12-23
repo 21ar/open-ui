@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2152)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1312812182)
 
-# Shots 2152 · Uber Year in Review Savings Story Counter Animation
+# Shots 1312812182 · Uber Year in Review Savings Story Counter Animation
 
 [<img src="../../../library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Motion 170 · Elm by Classmate Studio · Supporting image
+# Motion 4168680998 · Elm by Classmate Studio · Supporting image
 
 <img src="../../../library/by-app/Elm/motion/170-elm-by-classmate-studio/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 170 · Elm by Classmate Studio](../../motion/170/DESIGN.md)
+- Supporting image · [Motion 4168680998 · Elm by Classmate Studio](../../references/4168680998/DESIGN.md)
 
 The motion reel explores the Elm brand through a rhythmic sequence of cuts and crossfades, blending tactile cyanotype prints with digital editorial layouts. The hand-drawn logo mark is revealed through organic drawing paths, while photography of interiors and culinary details are presented through smooth vertical scrolls and subtle fades, emphasizing a sophisticated and artisanal atmosphere.
 

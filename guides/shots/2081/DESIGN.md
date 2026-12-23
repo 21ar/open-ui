@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2081)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1378262786)
 
-# Shots 2081 · Revolut Coachmark Button Highlight Glow Interaction
+# Shots 1378262786 · Revolut Coachmark Button Highlight Glow Interaction
 
 [<img src="../../../library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/video.mp4)
 

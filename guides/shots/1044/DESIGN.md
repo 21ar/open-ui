@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Flipboard](../../apps/flipboard-3b713b2b/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1044)
+[Open UI](../../../README.md) · [Flipboard](../../apps/flipboard-3b713b2b/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1787384067)
 
-# Shots 1044 · Flipboard Splash Loading Feed Animation
+# Shots 1787384067 · Flipboard Splash Loading Feed Animation
 
 [<img src="../../../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Flipboard/shots/1044-flipboard-splash-loading-feed-animation/video.mp4)
 

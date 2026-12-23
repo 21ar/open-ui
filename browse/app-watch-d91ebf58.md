@@ -4,7 +4,7 @@
 
 # Watch
 
-[Read DESIGN.md](../guides/apps/watch-d91ebf58/DESIGN.md)
+**Reference 2384664892** · [Read DESIGN.md](../guides/references/2384664892/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/video.mp4"><img src="../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-watch-d91ebf58.md"><strong>Watch</strong></a><br><a href="../browse/shots-22.md#entry-1647">Watch Setup Apple Watch Camera Scan Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/video.mp4"><img src="../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-watch-d91ebf58.md"><strong>Watch</strong></a><br><a href="../browse/shots-22.md#entry-1866481142">Watch Setup Apple Watch Camera Scan Interaction</a></td></tr>
 </table>
 

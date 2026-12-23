@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-025)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3035380924)
 
-# App Sites 025 · Apple Watch Morph Transition
+# App Sites 3035380924 · Apple Watch Morph Transition
 
 [<img src="../../../library/by-app/Apple/appsites/025-apple-watch-morph-transition/image-1.png" width="260" alt="Reference">](../../../library/by-app/Apple/appsites/025-apple-watch-morph-transition/video.mp4)
 

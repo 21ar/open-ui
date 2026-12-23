@@ -1,4 +1,4 @@
-# Shots 1041 · Licious Campaign Tab Animation · Poster
+# Shots 1177607948 · Licious Campaign Tab Animation · Poster
 
 <img src="../../../library/by-app/Licious/shots/1041-licious-campaign-tab-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1041 · Licious Campaign Tab Animation](../../shots/1041/DESIGN.md)
+- Poster · [Shots 1177607948 · Licious Campaign Tab Animation](../../references/1177607948/DESIGN.md)
 
 The central tab bar icon in the bottom navigation menu features a continuous, playful idle animation designed to capture attention. Periodically, the icon scales up, wiggles side-to-side with a springy rotation, and pulses slightly before settling back into its resting state. This micro-interaction persists while the user scrolls through the main category list, serving as an effective visual cue for a promotional campaign without disrupting the primary browsing experience.
 

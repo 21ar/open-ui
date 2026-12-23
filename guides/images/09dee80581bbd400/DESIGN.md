@@ -1,4 +1,4 @@
-# Shots 2161 · Opal Splash Logo Reveal Animation · Poster
+# Shots 1665044104 · Opal Splash Logo Reveal Animation · Poster
 
 <img src="../../../library/by-app/Opal/shots/2161-opal-splash-logo-reveal-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2161 · Opal Splash Logo Reveal Animation](../../shots/2161/DESIGN.md)
+- Poster · [Shots 1665044104 · Opal Splash Logo Reveal Animation](../../references/1665044104/DESIGN.md)
 
 Upon opening the app, a centered glowing ring logo morphs seamlessly into the typography wordmark Opal against a dark backdrop. Once rendered, the brand name smoothly scales up slightly and blurs into the background as the app loads, creating a fluid transition into the app interface.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0355)
+[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1266376332)
 
-# Shots 0355 · Shop Add to Cart Interaction
+# Shots 1266376332 · Shop Add to Cart Interaction
 
 [<img src="../../../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/video.mp4)
 

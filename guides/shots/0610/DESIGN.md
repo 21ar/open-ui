@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Y-Pod](../../apps/y-pod-bbbf2468/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0610)
+[Open UI](../../../README.md) · [Y-Pod](../../apps/y-pod-bbbf2468/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1395343776)
 
-# Shots 0610 · Y-Pod Life Areas Flower Graph Animation
+# Shots 1395343776 · Y-Pod Life Areas Flower Graph Animation
 
 [<img src="../../../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/video.mp4)
 

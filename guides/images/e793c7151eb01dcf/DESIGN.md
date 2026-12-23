@@ -1,4 +1,4 @@
-# Shots 0507 · Breathwrk Onboarding Commit Interaction · Poster
+# Shots 1907181865 · Breathwrk Onboarding Commit Interaction · Poster
 
 <img src="../../../library/by-app/Breathwrk/shots/0507-breathwrk-onboarding-commit-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0507 · Breathwrk Onboarding Commit Interaction](../../shots/0507/DESIGN.md)
+- Poster · [Shots 1907181865 · Breathwrk Onboarding Commit Interaction](../../references/1907181865/DESIGN.md)
 
 In the Breathwrk onboarding flow, selecting a preferred time of day smoothly transitions the chosen option to an active state. This action reveals a circular &#x27;High-Five to Commit&#x27; button sliding up from the bottom. Tapping this button triggers a playful, full-screen confetti explosion, celebrating the user&#x27;s commitment with dynamic, colorful particles that fall and rotate down the screen.
 

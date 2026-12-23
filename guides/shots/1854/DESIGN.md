@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tapestry](../../apps/tapestry-9ff16f8a/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1854)
+[Open UI](../../../README.md) · [Tapestry](../../apps/tapestry-9ff16f8a/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1837202381)
 
-# Shots 1854 · Tapestry Onboarding Header Icons Morph Animation
+# Shots 1837202381 · Tapestry Onboarding Header Icons Morph Animation
 
 [<img src="../../../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tapestry/shots/1854-tapestry-onboarding-header-icons-morph-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1214 · Sudoku Learn to Play Onboarding Interaction · Poster
+# Shots 1898659903 · Sudoku Learn to Play Onboarding Interaction · Poster
 
 <img src="../../../library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1214 · Sudoku Learn to Play Onboarding Interaction](../../shots/1214/DESIGN.md)
+- Poster · [Shots 1898659903 · Sudoku Learn to Play Onboarding Interaction](../../references/1898659903/DESIGN.md)
 
 This onboarding flow guides users through Sudoku basics. It uses animated highlights to explain rows, columns, and 3x3 grids, followed by a staggered fade-in of numbers. An interactive phase slides up a number pad, prompting users to fill empty cells, culminating in a celebratory confetti burst.
 

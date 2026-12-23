@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Gaidelis](../../apps/gaidelis-06ef01f5/DESIGN.md)
-- Supporting image · [Motion 102 · Gaidelis by Sons &amp; Daughters ID](../../motion/102/DESIGN.md)
+- Supporting image · [Motion 4474634344 · Gaidelis by Sons &amp; Daughters ID](../../references/4474634344/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

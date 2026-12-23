@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Eden by Clay](../../motion/101/DESIGN.md)
+### [Eden by Clay](../../references/4087423494/DESIGN.md)
 
 [<img src="../../../library/by-app/Eden/motion/101-eden-by-clay/image-1.png" width="184" alt="Reference">](../../../library/by-app/Eden/motion/101-eden-by-clay/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#023F3E` `#CEDFE4` `#7A95A6`
 
 ## All examples
 
-- [Motion 101 · Eden by Clay](../../motion/101/DESIGN.md) · [Video](../../../library/by-app/Eden/motion/101-eden-by-clay/video.mp4)
+- [Motion 4087423494 · Eden by Clay](../../references/4087423494/DESIGN.md) · [Video](../../../library/by-app/Eden/motion/101-eden-by-clay/video.mp4)

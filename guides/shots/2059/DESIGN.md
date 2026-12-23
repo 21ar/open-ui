@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Yazio](../../apps/yazio-ff6e02ae/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-2059)
+[Open UI](../../../README.md) · [Yazio](../../apps/yazio-ff6e02ae/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1405705674)
 
-# Shots 2059 · Yazio Mascot Apple Health Permission Animation
+# Shots 1405705674 · Yazio Mascot Apple Health Permission Animation
 
 [<img src="../../../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4)
 

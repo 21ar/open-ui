@@ -4,7 +4,7 @@
 
 # Apple Podcasts
 
-[Read DESIGN.md](../guides/apps/apple-podcasts-46101b7e/DESIGN.md)
+**Reference 2706809764** · [Read DESIGN.md](../guides/references/2706809764/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4"><img src="../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-podcasts-46101b7e.md"><strong>Apple Podcasts</strong></a><br><a href="../browse/shots-91.md#entry-1652">Apple Podcasts Playback Speed Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4"><img src="../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-podcasts-46101b7e.md"><strong>Apple Podcasts</strong></a><br><a href="../browse/shots-91.md#entry-1594240226">Apple Podcasts Playback Speed Slider Interaction</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 1592 · Housewarming! Splash · Poster
+# Shots 1675133507 · Housewarming! Splash · Poster
 
 <img src="../../../library/by-app/Housewarming%21/shots/1592-housewarming-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1592 · Housewarming! Splash](../../shots/1592/DESIGN.md)
+- Poster · [Shots 1675133507 · Housewarming! Splash](../../references/1675133507/DESIGN.md)
 
 Upon launching, the app displays a fast-paced sequence of diverse visual styles, textures, and illustrations centered around the brand&#x27;s &#x27;h&#x27; logo. This energetic montage transitions into a dark mode screen where the logo scales down and slides up to reveal the brand name, tagline, and a &#x27;Get started&#x27; button.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [La Balise](../../apps/la-balise-2eb4ab1a/DESIGN.md)
-- Supporting image · [Motion 197 · La Balise by Owmel](../../motion/197/DESIGN.md)
+- Supporting image · [Motion 4953127653 · La Balise by Owmel](../../references/4953127653/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

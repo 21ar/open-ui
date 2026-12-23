@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lemo FM](../../apps/lemo-fm-e17be756/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0604)
+[Open UI](../../../README.md) · [Lemo FM](../../apps/lemo-fm-e17be756/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1474252130)
 
-# Shots 0604 · Lemo FM Payment Slider
+# Shots 1474252130 · Lemo FM Payment Slider
 
 [<img src="../../../library/by-app/Lemo%20FM/shots/0604-lemo-fm-payment-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lemo%20FM/shots/0604-lemo-fm-payment-slider/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Navi is a financial app for payments, insurance, and investments. The interface uses vertical text transitions to cycle through key value propositions.
 
+**OpenUI reference:** 2164666082
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.42 s
@@ -16,7 +18,7 @@ Color (1) · Counter (1) · Fade (1) · Reveal (1) · Sequence (1) · Slide (1) 
 
 ## Patterns to study
 
-### [Navi Mutual Funds Title Text Animation](../../shots/0820/DESIGN.md)
+### [Navi Mutual Funds Title Text Animation](../../references/1975702173/DESIGN.md)
 
 [<img src="../../../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFD` `#F2EBCE` `#807A75`
 
 ## All examples
 
-- [Shots 0820 · Navi Mutual Funds Title Text Animation](../../shots/0820/DESIGN.md) · [Video](../../../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/video.mp4)
+- [Shots 1975702173 · Navi Mutual Funds Title Text Animation](../../references/1975702173/DESIGN.md) · [Video](../../../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/video.mp4)

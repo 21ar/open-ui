@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1479)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1293839551)
 
-# Shots 1479 · CRED Feature Highlight Blurb Animation
+# Shots 1293839551 · CRED Feature Highlight Blurb Animation
 
 [<img src="../../../library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1479-cred-feature-highlight-blurb-animation/video.mp4)
 

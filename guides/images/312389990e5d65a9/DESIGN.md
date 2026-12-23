@@ -1,4 +1,4 @@
-# Shots 0523 · [untitled] Mini Player Seek Interaction · Poster
+# Shots 1532562713 · [untitled] Mini Player Seek Interaction · Poster
 
 <img src="../../../library/by-app/%5Buntitled%5D/shots/0523-untitled-mini-player-seek-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0523 · [untitled] Mini Player Seek Interaction](../../shots/0523/DESIGN.md)
+- Poster · [Shots 1532562713 · [untitled] Mini Player Seek Interaction](../../references/1532562713/DESIGN.md)
 
 This interaction showcases a compact bottom mini-player. Tapping the play and pause button triggers a smooth, springy icon morph. When dragging the yellow playhead to scrub through the audio, a bright yellow timestamp tooltip springs into view directly above the playhead, tracking its horizontal position in real-time. Upon releasing the playhead, the tooltip smoothly scales down and disappears.
 

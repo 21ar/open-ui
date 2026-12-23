@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sunday/motion/022-sunday-by-standard-projects/video.mp4"><img src="../library/by-app/Sunday/motion/022-sunday-by-standard-projects/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunday-bc5dd045.md"><strong>Sunday</strong></a><br><a href="../browse/motion-4.md#entry-022">Sunday by Standard Projects</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sunday/motion/022-sunday-by-standard-projects/video.mp4"><img src="../library/by-app/Sunday/motion/022-sunday-by-standard-projects/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunday-bc5dd045.md"><strong>Sunday</strong></a><br><a href="../browse/motion-4.md#entry-4787613350">Sunday by Standard Projects</a></td></tr>
 </table>
 

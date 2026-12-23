@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1417)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1916220890)
 
-# Shots 1417 · Duolingo Section Unit Complete Trophy Morph Animation
+# Shots 1916220890 · Duolingo Section Unit Complete Trophy Morph Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1417-duolingo-section-unit-complete-trophy-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1417-duolingo-section-unit-complete-trophy-morph-animation/video.mp4)
 

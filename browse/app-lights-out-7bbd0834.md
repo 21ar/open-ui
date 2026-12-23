@@ -4,7 +4,7 @@
 
 # Lights Out
 
-[Read DESIGN.md](../guides/apps/lights-out-7bbd0834/DESIGN.md)
+**Reference 2404453032** · [Read DESIGN.md](../guides/references/2404453032/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4"><img src="../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lights-out-7bbd0834.md"><strong>Lights Out</strong></a><br><a href="../browse/shots-36.md#entry-1572">Lights Out Swipe to Switch Race Map Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4"><img src="../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lights-out-7bbd0834.md"><strong>Lights Out</strong></a><br><a href="../browse/shots-36.md#entry-1820973818">Lights Out Swipe to Switch Race Map Interaction</a></td></tr>
 </table>
 

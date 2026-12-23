@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stocks](../../apps/stocks-a037c2c3/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0591)
+[Open UI](../../../README.md) · [Stocks](../../apps/stocks-a037c2c3/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1206267884)
 
-# Shots 0591 · Apple Stocks Value Props Slide In Animation
+# Shots 1206267884 · Apple Stocks Value Props Slide In Animation
 
 [<img src="../../../library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/video.mp4)
 

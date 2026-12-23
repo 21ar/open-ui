@@ -4,7 +4,7 @@
 
 # Artifact
 
-[Read DESIGN.md](../guides/apps/artifact-aa778b50/DESIGN.md)
+**Reference 2339364793** · [Read DESIGN.md](../guides/references/2339364793/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4"><img src="../library/by-app/Artifact/shots/0051-artifact-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-artifact-aa778b50.md"><strong>Artifact</strong></a><br><a href="../browse/shots-38.md#entry-0051">Artifact Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4"><img src="../library/by-app/Artifact/shots/0051-artifact-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-artifact-aa778b50.md"><strong>Artifact</strong></a><br><a href="../browse/shots-38.md#entry-1732843645">Artifact Splash</a></td></tr>
 </table>
 

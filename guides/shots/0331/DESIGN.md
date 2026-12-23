@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-0331)
+[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1035001654)
 
-# Shots 0331 · Apple App Store Featured Card Morph
+# Shots 1035001654 · Apple App Store Featured Card Morph
 
 [<img src="../../../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4)
 

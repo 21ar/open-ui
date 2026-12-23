@@ -1,4 +1,4 @@
-# Shots 1571 · CRED Invite Members Animation · Poster
+# Shots 1176461381 · CRED Invite Members Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/1571-cred-invite-members-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1571 · CRED Invite Members Animation](../../shots/1571/DESIGN.md)
+- Poster · [Shots 1176461381 · CRED Invite Members Animation](../../references/1176461381/DESIGN.md)
 
 The interaction starts with a grid-patterned intro where a 3D skeuomorphic reward card scales into view. A stack of cards then builds up with pronounced spring physics and overshoot, creating a sense of physical weight. Below the stack, three pill-shaped buttons animate in with a staggered reveal, appearing to morph and expand from the center. The sequence concludes with the cards and buttons flicking upwards to reveal a functional invite screen with a search bar and an orbital avatar display at the top.
 

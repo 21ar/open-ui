@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1395)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1989789294)
 
-# Shots 1395 · Family Wallet Creation Onboarding Sheets Morph Interaction
+# Shots 1989789294 · Family Wallet Creation Onboarding Sheets Morph Interaction
 
 [<img src="../../../library/by-app/Family/shots/1395-family-wallet-creation-onboarding-sheets-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1395-family-wallet-creation-onboarding-sheets-morph-interaction/video.mp4)
 

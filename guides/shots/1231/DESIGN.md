@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1231)
+[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1208751768)
 
-# Shots 1231 · Starbucks Italian Theme Splash
+# Shots 1208751768 · Starbucks Italian Theme Splash
 
 [<img src="../../../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/video.mp4)
 

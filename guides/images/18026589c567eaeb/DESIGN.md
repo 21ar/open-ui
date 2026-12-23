@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Mike Barton](../../apps/mike-barton-f9d67ba5/DESIGN.md)
-- Supporting image · [App Sites 091 · Mike Barton Swipe Boarding Pass to Enter Interaction](../../appsites/091/DESIGN.md)
+- Supporting image · [App Sites 3817714693 · Mike Barton Swipe Boarding Pass to Enter Interaction](../../references/3817714693/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

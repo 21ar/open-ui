@@ -8,6 +8,8 @@
 
 H&amp;M is a retail app for browsing and purchasing clothing, home decor, and beauty items. The main showcase uses vertical swipe paging, where full-screen editorial cards snap into place. As each card moves, category headers shift to display the active section.
 
+**OpenUI reference:** 2723647014
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 11.97 s
@@ -16,11 +18,11 @@ Card (1) · Carousel (1) · Featured (1) · Gallery (1) · Reveal (1) · Scroll 
 
 ## Input and response
 
-- [Shots 1863](../../shots/1863/DESIGN.md) · The interaction uses a vertical swipe gesture to page through a series of full-bleed media cards featuring images and videos.
+- [Shots 1183965233](../../references/1183965233/DESIGN.md) · The interaction uses a vertical swipe gesture to page through a series of full-bleed media cards featuring images and videos.
 
 ## Patterns to study
 
-### [H&amp;M Header Swipe Interaction](../../shots/1863/DESIGN.md)
+### [H&amp;M Header Swipe Interaction](../../references/1183965233/DESIGN.md)
 
 [<img src="../../../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#9EA3A2` `#8C918F` `#939592`
 
 ## All examples
 
-- [Shots 1863 · H&amp;M Header Swipe Interaction](../../shots/1863/DESIGN.md) · [Video](../../../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/video.mp4)
+- [Shots 1183965233 · H&amp;M Header Swipe Interaction](../../references/1183965233/DESIGN.md) · [Video](../../../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/video.mp4)

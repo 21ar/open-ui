@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0888)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1864182538)
 
-# Shots 0888 · Fold Cash Flow Graph Interaction
+# Shots 1864182538 · Fold Cash Flow Graph Interaction
 
 [<img src="../../../library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/video.mp4)
 

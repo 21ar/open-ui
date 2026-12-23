@@ -14,7 +14,7 @@ Black (1) · Brand Guidelines (1) · Digital (1) · Green (1) · Handdrawn (1) �
 
 ## Patterns to study
 
-### [Ivo by Motto®](../../motion/033/DESIGN.md)
+### [Ivo by Motto®](../../references/4497757408/DESIGN.md)
 
 [<img src="../../../library/by-app/Ivo/motion/033-ivo-by-motto/image-2.png" width="184" alt="Reference">](../../../library/by-app/Ivo/motion/033-ivo-by-motto/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#234E3B` `#2F533F`
 
 ## All examples
 
-- [Motion 033 · Ivo by Motto®](../../motion/033/DESIGN.md) · [Video](../../../library/by-app/Ivo/motion/033-ivo-by-motto/video.mp4)
+- [Motion 4497757408 · Ivo by Motto®](../../references/4497757408/DESIGN.md) · [Video](../../../library/by-app/Ivo/motion/033-ivo-by-motto/video.mp4)

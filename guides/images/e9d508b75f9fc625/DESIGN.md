@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Zap Energy](../../apps/zap-energy-8829a9e2/DESIGN.md)
-- Supporting image · [Motion 169 · Zap Energy by M A N U A L](../../motion/169/DESIGN.md)
+- Supporting image · [Motion 4141336420 · Zap Energy by M A N U A L](../../references/4141336420/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

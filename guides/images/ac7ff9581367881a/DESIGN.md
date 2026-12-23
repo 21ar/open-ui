@@ -1,4 +1,4 @@
-# App Sites 007 · Stripe Press 3D Book Navigation Scale Interaction · Poster
+# App Sites 3256296579 · Stripe Press 3D Book Navigation Scale Interaction · Poster
 
 <img src="../../../library/by-app/Stripe%20Press/appsites/007-stripe-press-3d-book-navigation-scale-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 007 · Stripe Press 3D Book Navigation Scale Interaction](../../appsites/007/DESIGN.md)
+- Poster · [App Sites 3256296579 · Stripe Press 3D Book Navigation Scale Interaction](../../references/3256296579/DESIGN.md)
 
 On Stripe Press&#x27;s mobile WebGL experience, scrubbing or scrolling vertically transitions between featured books. Each slide updates the overall site background theme color while the featured book cover rotates in 3D space with tactile depth, scaling and shifting smooth perspective angles. Accompanying typography and metadata crossfade in sync with a vertical slider indicator on the left edge.
 

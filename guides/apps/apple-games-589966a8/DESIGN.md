@@ -8,6 +8,8 @@
 
 Apple Games is a gaming companion app for finding titles, checking events, and connecting with players. The header carousel relies on horizontal swipe navigation and spring animations.
 
+**OpenUI reference:** 2445973034
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 8.87 s
@@ -16,11 +18,11 @@ Apple (1) · Avatar (1) · Button (1) · Card (1) · Carousel (1) · Color (1) �
 
 ## Input and response
 
-- [Shots 1596](../../shots/1596/DESIGN.md) · A featured header carousel in Apple Games transitions smoothly across cards via horizontal swipe gestures.
+- [Shots 1529425763](../../references/1529425763/DESIGN.md) · A featured header carousel in Apple Games transitions smoothly across cards via horizontal swipe gestures.
 
 ## Patterns to study
 
-### [Apple Games Header Carousel Swipe Interaction](../../shots/1596/DESIGN.md)
+### [Apple Games Header Carousel Swipe Interaction](../../references/1529425763/DESIGN.md)
 
 [<img src="../../../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#080203` `#765A5B` `#180407`
 
 ## All examples
 
-- [Shots 1596 · Apple Games Header Carousel Swipe Interaction](../../shots/1596/DESIGN.md) · [Video](../../../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4)
+- [Shots 1529425763 · Apple Games Header Carousel Swipe Interaction](../../references/1529425763/DESIGN.md) · [Video](../../../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4)

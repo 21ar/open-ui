@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [TheCookies](../../apps/thecookies-ec71ff0b/DESIGN.md)
-- Supporting image · [Motion 095 · TheCookies by Reliquia Studio](../../motion/095/DESIGN.md)
+- Supporting image · [Motion 4416080441 · TheCookies by Reliquia Studio](../../references/4416080441/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

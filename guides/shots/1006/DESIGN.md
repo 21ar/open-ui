@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lampa](../../apps/lampa-914b3063/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1006)
+[Open UI](../../../README.md) · [Lampa](../../apps/lampa-914b3063/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1570682363)
 
-# Shots 1006 · Lampa Onboarding Film Profiles Carousel
+# Shots 1570682363 · Lampa Onboarding Film Profiles Carousel
 
 [<img src="../../../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/video.mp4)
 

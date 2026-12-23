@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Movies](../../apps/queue-movies-bf07bf4f/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1567)
+[Open UI](../../../README.md) · [Queue · Movies](../../apps/queue-movies-bf07bf4f/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1327996219)
 
-# Shots 1567 · Queue Ask AI Chat Random Prompt Interaction
+# Shots 1327996219 · Queue Ask AI Chat Random Prompt Interaction
 
 [<img src="../../../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/1567-queue-ask-ai-chat-random-prompt-interaction/video.mp4)
 

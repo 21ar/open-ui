@@ -8,6 +8,8 @@
 
 Must is an entertainment app for users to track, rate, and review movies and television shows. The interface features card-to-page expansions, snap-scrolling feeds, and springy bottom sheets.
 
+**OpenUI reference:** 2045622218
+
 ## Interaction vocabulary
 
 6 distinct recordings · median clip length 9.68 s
@@ -16,26 +18,26 @@ Tap (5) · Card (4) · Scroll (4) · Bottom Sheet (3) · Button (3) · Fade (3) 
 
 ## Input and response
 
-- [Shots 0045](../../shots/0045/DESIGN.md) · Tapping a user profile on the leaderboard triggers a bottom sheet to slide up from the bottom of the screen.
-- [Shots 0046](../../shots/0046/DESIGN.md) · Tapping a poster triggers a fluid, springy expansion animation where the card morphs and scales up into a full-screen detail view.
-- [Shots 0339](../../shots/0339/DESIGN.md) · Upon tapping the button, the video background, text, and button seamlessly fade out, transitioning to a clean white screen with a loading spinner that prepares the user for the main feed.
-- [Shots 0340](../../shots/0340/DESIGN.md) · When the user taps a movie poster, the poster seamlessly morphs and scales up to become the hero header image on the movie&#x27;s detail page, while the supporting UI elements fade and slide into place from below.
+- [Shots 1051048809](../../references/1051048809/DESIGN.md) · Tapping a user profile on the leaderboard triggers a bottom sheet to slide up from the bottom of the screen.
+- [Shots 1182104007](../../references/1182104007/DESIGN.md) · Tapping a poster triggers a fluid, springy expansion animation where the card morphs and scales up into a full-screen detail view.
+- [Shots 1156417595](../../references/1156417595/DESIGN.md) · Upon tapping the button, the video background, text, and button seamlessly fade out, transitioning to a clean white screen with a loading spinner that prepares the user for the main feed.
+- [Shots 1624353654](../../references/1624353654/DESIGN.md) · When the user taps a movie poster, the poster seamlessly morphs and scales up to become the hero header image on the movie&#x27;s detail page, while the supporting UI elements fade and slide into place from below.
 
 ## Patterns to study
 
-### [Must Leaderboard Sheet](../../shots/0045/DESIGN.md)
+### [Must Leaderboard Sheet](../../references/1051048809/DESIGN.md)
 
 [<img src="../../../library/by-app/Must/shots/0045-must-leaderboard-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Must/shots/0045-must-leaderboard-sheet/video.mp4)
 
 Tapping a user profile on the leaderboard triggers a bottom sheet to slide up from the bottom of the screen. Initially, the sheet displays a loading spinner. Once the data is fetched, the profile information, including the user&#x27;s avatar, stats, tabs, and a grid of movie posters, fades and slides upward into view with a coordinated, staggered animation. A floating &#x27;Compare&#x27; button also slides up into place at the bottom of the sheet.
 
-### [Must Feed Preview Cards Snap Interaction](../../shots/1609/DESIGN.md)
+### [Must Feed Preview Cards Snap Interaction](../../references/1016576245/DESIGN.md)
 
 [<img src="../../../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/video.mp4)
 
 In the Must app, scrolling through the &#x27;New and trending&#x27; feed features large movie cards that snap to the top of the screen. As the user scrolls vertically, the active card&#x27;s video preview plays automatically. The transition between cards is governed by a snapping mechanism, ensuring one card is always fully focused. Text elements like movie titles and release dates smoothly transition, and the header area collapses as scrolling begins, maximizing the screen space for the video content.
 
-### [Must Review Sheet Slider](../../shots/0341/DESIGN.md)
+### [Must Review Sheet Slider](../../references/1087589328/DESIGN.md)
 
 [<img src="../../../library/by-app/Must/shots/0341-must-review-sheet-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Must/shots/0341-must-review-sheet-slider/video.mp4)
 
@@ -53,9 +55,9 @@ Frequently sampled colors across the clips include `#FDFBFE` `#F4F2F5` `#FDFDFD`
 
 ## All examples
 
-- [Shots 1609 · Must Feed Preview Cards Snap Interaction](../../shots/1609/DESIGN.md) · [Video](../../../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/video.mp4)
-- [Shots 0341 · Must Review Sheet Slider](../../shots/0341/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0341-must-review-sheet-slider/video.mp4)
-- [Shots 0340 · Must Movie Collection](../../shots/0340/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0340-must-movie-collection/video.mp4)
-- [Shots 0339 · Must Get Started](../../shots/0339/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0339-must-get-started/video.mp4)
-- [Shots 0046 · Must Movie Detail Sheet](../../shots/0046/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0046-must-movie-detail-sheet/video.mp4)
-- [Shots 0045 · Must Leaderboard Sheet](../../shots/0045/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0045-must-leaderboard-sheet/video.mp4)
+- [Shots 1016576245 · Must Feed Preview Cards Snap Interaction](../../references/1016576245/DESIGN.md) · [Video](../../../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/video.mp4)
+- [Shots 1087589328 · Must Review Sheet Slider](../../references/1087589328/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0341-must-review-sheet-slider/video.mp4)
+- [Shots 1624353654 · Must Movie Collection](../../references/1624353654/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0340-must-movie-collection/video.mp4)
+- [Shots 1156417595 · Must Get Started](../../references/1156417595/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0339-must-get-started/video.mp4)
+- [Shots 1182104007 · Must Movie Detail Sheet](../../references/1182104007/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0046-must-movie-detail-sheet/video.mp4)
+- [Shots 1051048809 · Must Leaderboard Sheet](../../references/1051048809/DESIGN.md) · [Video](../../../library/by-app/Must/shots/0045-must-leaderboard-sheet/video.mp4)

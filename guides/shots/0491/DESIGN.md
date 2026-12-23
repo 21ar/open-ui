@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Calculator](../../apps/md-calculator-b7d0123a/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0491)
+[Open UI](../../../README.md) · [MD Calculator](../../apps/md-calculator-b7d0123a/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1745069739)
 
-# Shots 0491 · MD Calculator Pricing Theme Picker
+# Shots 1745069739 · MD Calculator Pricing Theme Picker
 
 [<img src="../../../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/video.mp4)
 

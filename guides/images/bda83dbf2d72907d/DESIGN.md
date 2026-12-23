@@ -1,4 +1,4 @@
-# Shots 0564 · Lake Journal Card Revel Animation · Poster
+# Shots 1653666622 · Lake Journal Card Revel Animation · Poster
 
 <img src="../../../library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0564 · Lake Journal Card Revel Animation](../../shots/0564/DESIGN.md)
+- Poster · [Shots 1653666622 · Lake Journal Card Revel Animation](../../references/1653666622/DESIGN.md)
 
 This interaction features an automatic, looping illustration transition within a featured card. Initially, a cluster of expressive, floating white mood faces is scattered across a soft gradient background. In a smooth, springy sequence, these faces scale down and fade away as if being collected, while a 3D-style coloring journal book scales up, rotates, and settles into the center of the card. This transition visually bridges the concept of tracking emotions with the physical act of journaling.
 

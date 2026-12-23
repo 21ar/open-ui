@@ -14,11 +14,11 @@ Cream (1) · Food (1) · Geometric (1) · Green (1) · Identity (1) · Logo (1) 
 
 ## Input and response
 
-- [Motion 086](../../motion/086/DESIGN.md) · The motion emphasizes tactile physical movement, sliding wooden blocks, lifting cups, and extending pull-tabs, translating the blocky structure of the wordmark into tangible design touches.
+- [Motion 4320778108](../../references/4320778108/DESIGN.md) · The motion emphasizes tactile physical movement, sliding wooden blocks, lifting cups, and extending pull-tabs, translating the blocky structure of the wordmark into tangible design touches.
 
 ## Patterns to study
 
-### [Two Blocks by Thinking Room Inc.](../../motion/086/DESIGN.md)
+### [Two Blocks by Thinking Room Inc.](../../references/4320778108/DESIGN.md)
 
 [<img src="../../../library/by-app/Two%20Blocks/motion/086-two-blocks-by-thinking-room-inc/image-1.png" width="184" alt="Reference">](../../../library/by-app/Two%20Blocks/motion/086-two-blocks-by-thinking-room-inc/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#EEF2E8` `#F0F2E9` `#E5E7DC`
 
 ## All examples
 
-- [Motion 086 · Two Blocks by Thinking Room Inc.](../../motion/086/DESIGN.md) · [Video](../../../library/by-app/Two%20Blocks/motion/086-two-blocks-by-thinking-room-inc/video.mp4)
+- [Motion 4320778108 · Two Blocks by Thinking Room Inc.](../../references/4320778108/DESIGN.md) · [Video](../../../library/by-app/Two%20Blocks/motion/086-two-blocks-by-thinking-room-inc/video.mp4)

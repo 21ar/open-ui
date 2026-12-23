@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [uCal](../../apps/ucal-b566d30b/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1159)
+[Open UI](../../../README.md) · [uCal](../../apps/ucal-b566d30b/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1522334663)
 
-# Shots 1159 · uCal Swipe to Switch Time Day Week Month Year Interaction
+# Shots 1522334663 · uCal Swipe to Switch Time Day Week Month Year Interaction
 
 [<img src="../../../library/by-app/uCal/shots/1159-ucal-swipe-to-switch-time-day-week-month-year-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/uCal/shots/1159-ucal-swipe-to-switch-time-day-week-month-year-interaction/video.mp4)
 

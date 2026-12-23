@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0367)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1352194170)
 
-# Shots 0367 · Apple Music Animated Favourite Icon
+# Shots 1352194170 · Apple Music Animated Favourite Icon
 
 [<img src="../../../library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/video.mp4)
 

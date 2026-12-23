@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-84.md#entry-1805">Swiggy One Blck Expiration Calendar Tear Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2138-revolut-card-ready-animation/video.mp4"><img src="../library/by-app/Revolut/shots/2138-revolut-card-ready-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-84.md#entry-2138">Revolut Card Ready Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-84.md#entry-2090">Opal Border Glow Feature Highlight Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots-84.md#entry-2042">Monogram Rich Chat Response Card Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/DOOD/shots/2136-dood-splash-animation/video.mp4"><img src="../library/by-app/DOOD/shots/2136-dood-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dood-8267c8d1.md"><strong>DOOD</strong></a><br><a href="../browse/shots-84.md#entry-2136">DOOD Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-84.md#entry-2135">Runmo Days Counter Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-84.md#entry-2133">Runmo Fresh Start Loader Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4"><img src="../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatnot-4a427e2f.md"><strong>Whatnot</strong></a><br><a href="../browse/shots-84.md#entry-2132">Whatnot Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/video.mp4"><img src="../library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-circle-1cc7820a.md"><strong>Circle</strong></a><br><a href="../browse/shots-84.md#entry-2131">Circle Splash Bubbles Pop Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4"><img src="../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brick-26abf7a4.md"><strong>Brick</strong></a><br><a href="../browse/shots-84.md#entry-2130">Brick Intro Value Prop Text Flip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-84.md#entry-2129">Runmo Intro Value Prop Carousel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/2103-uber-loading-animation/video.mp4"><img src="../library/by-app/Uber/shots/2103-uber-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-84.md#entry-2103">Uber Loading Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/video.mp4"><img src="../library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-84.md#entry-2086">Sudoku Complete Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/video.mp4"><img src="../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atc-8f375509.md"><strong>ATC</strong></a><br><a href="../browse/shots-84.md#entry-2024">ATC Interactive Flight Onboarding Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/1994-bump-splash-animation/video.mp4"><img src="../library/by-app/Bump/shots/1994-bump-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-84.md#entry-1994">Bump Splash Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-84.md#entry-1974">Duolingo Send Gift Gem Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/video.mp4"><img src="../library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-84.md#entry-1942">Apple Music Player Controls Collapse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/video.mp4"><img src="../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hostelworld-a2c5e535.md"><strong>Hostelworld</strong></a><br><a href="../browse/shots-84.md#entry-1810">Hostelworld Value Prop Onboarding Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-84.md#entry-1789">Duolingo Friends Streak Celebration Emoji Scale Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1679-liquid-cats-change-amount-input-interaction/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1679-liquid-cats-change-amount-input-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-84.md#entry-1679">Liquid Cats Change Amount Input Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1678-liquid-cats-daily-goal-fill-up-interaction/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1678-liquid-cats-daily-goal-fill-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-84.md#entry-1678">Liquid Cats Daily Goal Fill Up Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1677-liquid-cats-progress-reveal-close-button-interaction/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1677-liquid-cats-progress-reveal-close-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-84.md#entry-1677">Liquid Cats Progress Reveal Close Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/video.mp4"><img src="../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aliexpress-d5268432.md"><strong>AliExpress</strong></a><br><a href="../browse/shots-84.md#entry-1658">AliExpress Mystery Box Open Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/video.mp4"><img src="../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-84.md#entry-1657">Apple Fitness Sharing Feature Intro Animation Sequence</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-84.md#entry-1831915838">Swiggy One Blck Expiration Calendar Tear Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2138-revolut-card-ready-animation/video.mp4"><img src="../library/by-app/Revolut/shots/2138-revolut-card-ready-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-84.md#entry-1638923659">Revolut Card Ready Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-84.md#entry-1312717503">Opal Border Glow Feature Highlight Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots-84.md#entry-1465563938">Monogram Rich Chat Response Card Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/DOOD/shots/2136-dood-splash-animation/video.mp4"><img src="../library/by-app/DOOD/shots/2136-dood-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dood-8267c8d1.md"><strong>DOOD</strong></a><br><a href="../browse/shots-84.md#entry-1655785867">DOOD Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-84.md#entry-1874368683">Runmo Days Counter Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-84.md#entry-1743643988">Runmo Fresh Start Loader Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4"><img src="../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatnot-4a427e2f.md"><strong>Whatnot</strong></a><br><a href="../browse/shots-84.md#entry-1009572936">Whatnot Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/video.mp4"><img src="../library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-circle-1cc7820a.md"><strong>Circle</strong></a><br><a href="../browse/shots-84.md#entry-1791067742">Circle Splash Bubbles Pop Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4"><img src="../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brick-26abf7a4.md"><strong>Brick</strong></a><br><a href="../browse/shots-84.md#entry-1682315104">Brick Intro Value Prop Text Flip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-84.md#entry-1985403918">Runmo Intro Value Prop Carousel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/2103-uber-loading-animation/video.mp4"><img src="../library/by-app/Uber/shots/2103-uber-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-84.md#entry-1711826430">Uber Loading Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/video.mp4"><img src="../library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-84.md#entry-1885326727">Sudoku Complete Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/video.mp4"><img src="../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atc-8f375509.md"><strong>ATC</strong></a><br><a href="../browse/shots-84.md#entry-1375552997">ATC Interactive Flight Onboarding Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/1994-bump-splash-animation/video.mp4"><img src="../library/by-app/Bump/shots/1994-bump-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-84.md#entry-1971210716">Bump Splash Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-84.md#entry-1893272550">Duolingo Send Gift Gem Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/video.mp4"><img src="../library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-84.md#entry-1889105194">Apple Music Player Controls Collapse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/video.mp4"><img src="../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hostelworld-a2c5e535.md"><strong>Hostelworld</strong></a><br><a href="../browse/shots-84.md#entry-1255109628">Hostelworld Value Prop Onboarding Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-84.md#entry-1247123667">Duolingo Friends Streak Celebration Emoji Scale Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1679-liquid-cats-change-amount-input-interaction/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1679-liquid-cats-change-amount-input-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-84.md#entry-1492709419">Liquid Cats Change Amount Input Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1678-liquid-cats-daily-goal-fill-up-interaction/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1678-liquid-cats-daily-goal-fill-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-84.md#entry-1291113551">Liquid Cats Daily Goal Fill Up Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1677-liquid-cats-progress-reveal-close-button-interaction/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1677-liquid-cats-progress-reveal-close-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-84.md#entry-1158625010">Liquid Cats Progress Reveal Close Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/video.mp4"><img src="../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aliexpress-d5268432.md"><strong>AliExpress</strong></a><br><a href="../browse/shots-84.md#entry-1219993221">AliExpress Mystery Box Open Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/video.mp4"><img src="../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-84.md#entry-1710101251">Apple Fitness Sharing Feature Intro Animation Sequence</a></td></tr>
 </table>
 
 [1](shots.md)　 [81](shots-81.md)　 [82](shots-82.md)　 [83](shots-83.md)　 **84**　 [85](shots-85.md)　 [86](shots-86.md)　 [87](shots-87.md)　 [91](shots-91.md)
 
-## Entry 1805
+<a id="entry-1805"></a>
+## Entry 1831915838
 
 **Swiggy One Blck Expiration Calendar Tear Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1805/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1831915838/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy One Blck Expiration Calendar Tear Animation” for my current project. Read Shots ID 1805 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/video.mp4. Review guides/shots/1805/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy One Blck Expiration Calendar Tear Animation” for my current project. Look up OpenUI reference 1831915838 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/video.mp4. Review guides/references/1831915838/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Within a promotional banner, a calendar widget displays a countdown of remaining
 
 </details>
 
-## Entry 2138
+<a id="entry-2138"></a>
+## Entry 1638923659
 
 **Revolut Card Ready Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/2138-revolut-card-ready-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.2 s
 
-[Design guide](../guides/shots/2138/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1638923659/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Card Ready Animation” for my current project. Read Shots ID 2138 in library/index/shots.json and inspect library/by-app/Revolut/shots/2138-revolut-card-ready-animation/video.mp4. Review guides/shots/2138/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Card Ready Animation” for my current project. Look up OpenUI reference 1638923659 in library/index/shots.json and inspect library/by-app/Revolut/shots/2138-revolut-card-ready-animation/video.mp4. Review guides/references/1638923659/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ On screen entrance, a large vibrant magenta gradient surface at the top condense
 
 </details>
 
-## Entry 2090
+<a id="entry-2090"></a>
+## Entry 1312717503
 
 **Opal Border Glow Feature Highlight Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.4 s
 
-[Design guide](../guides/shots/2090/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1312717503/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Border Glow Feature Highlight Interaction” for my current project. Read Shots ID 2090 in library/index/shots.json and inspect library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/video.mp4. Review guides/shots/2090/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Border Glow Feature Highlight Interaction” for my current project. Look up OpenUI reference 1312717503 in library/index/shots.json and inspect library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/video.mp4. Review guides/references/1312717503/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction features a featured card with a dynamic, rotating gradient bord
 
 </details>
 
-## Entry 2042
+<a id="entry-2042"></a>
+## Entry 1465563938
 
 **Monogram Rich Chat Response Card Swipe Interaction**　 ·　 [Play video](../library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/2042/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
+[Design guide](../guides/references/1465563938/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Rich Chat Response Card Swipe Interaction” for my current project. Read Shots ID 2042 in library/index/shots.json and inspect library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/video.mp4. Review guides/shots/2042/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Rich Chat Response Card Swipe Interaction” for my current project. Look up OpenUI reference 1465563938 in library/index/shots.json and inspect library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/video.mp4. Review guides/references/1465563938/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Swiping horizontally navigates through a carousel of informational cards within 
 
 </details>
 
-## Entry 2136
+<a id="entry-2136"></a>
+## Entry 1655785867
 
 **DOOD Splash Animation**　 ·　 [Play video](../library/by-app/DOOD/shots/2136-dood-splash-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.0 s
 
-[Design guide](../guides/shots/2136/DESIGN.md) · [App design](../guides/apps/dood-8267c8d1/DESIGN.md)
+[Design guide](../guides/references/1655785867/DESIGN.md) · [App design](../guides/apps/dood-8267c8d1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “DOOD Splash Animation” for my current project. Read Shots ID 2136 in library/index/shots.json and inspect library/by-app/DOOD/shots/2136-dood-splash-animation/video.mp4. Review guides/shots/2136/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “DOOD Splash Animation” for my current project. Look up OpenUI reference 1655785867 in library/index/shots.json and inspect library/by-app/DOOD/shots/2136-dood-splash-animation/video.mp4. Review guides/references/1655785867/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ On launch, the splash screen displays a vibrant collage of hand-drawn character 
 
 </details>
 
-## Entry 2135
+<a id="entry-2135"></a>
+## Entry 1874368683
 
 **Runmo Days Counter Interaction**　 ·　 [Play video](../library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.0 s
 
-[Design guide](../guides/shots/2135/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
+[Design guide](../guides/references/1874368683/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Days Counter Interaction” for my current project. Read Shots ID 2135 in library/index/shots.json and inspect library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/video.mp4. Review guides/shots/2135/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Days Counter Interaction” for my current project. Look up OpenUI reference 1874368683 in library/index/shots.json and inspect library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/video.mp4. Review guides/references/1874368683/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ In this onboarding goal-setting flow, users adjust their target weekly running f
 
 </details>
 
-## Entry 2133
+<a id="entry-2133"></a>
+## Entry 1743643988
 
 **Runmo Fresh Start Loader Interaction**　 ·　 [Play video](../library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.2 s
 
-[Design guide](../guides/shots/2133/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
+[Design guide](../guides/references/1743643988/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Fresh Start Loader Interaction” for my current project. Read Shots ID 2133 in library/index/shots.json and inspect library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/video.mp4. Review guides/shots/2133/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Fresh Start Loader Interaction” for my current project. Look up OpenUI reference 1743643988 in library/index/shots.json and inspect library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/video.mp4. Review guides/references/1743643988/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction begins with an ambient dark loading screen displaying &#x27;Impo
 
 </details>
 
-## Entry 2132
+<a id="entry-2132"></a>
+## Entry 1009572936
 
 **Whatnot Splash Animation**　 ·　 [Play video](../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.8 s
 
-[Design guide](../guides/shots/2132/DESIGN.md) · [App design](../guides/apps/whatnot-4a427e2f/DESIGN.md)
+[Design guide](../guides/references/1009572936/DESIGN.md) · [App design](../guides/apps/whatnot-4a427e2f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whatnot Splash Animation” for my current project. Read Shots ID 2132 in library/index/shots.json and inspect library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4. Review guides/shots/2132/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whatnot Splash Animation” for my current project. Look up OpenUI reference 1009572936 in library/index/shots.json and inspect library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4. Review guides/references/1009572936/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Upon launching the app, a vibrant yellow splash screen filled with cutout lifest
 
 </details>
 
-## Entry 2131
+<a id="entry-2131"></a>
+## Entry 1791067742
 
 **Circle Splash Bubbles Pop Interaction**　 ·　 [Play video](../library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 20.2 s
 
-[Design guide](../guides/shots/2131/DESIGN.md) · [App design](../guides/apps/circle-1cc7820a/DESIGN.md)
+[Design guide](../guides/references/1791067742/DESIGN.md) · [App design](../guides/apps/circle-1cc7820a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Circle Splash Bubbles Pop Interaction” for my current project. Read Shots ID 2131 in library/index/shots.json and inspect library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/video.mp4. Review guides/shots/2131/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Circle Splash Bubbles Pop Interaction” for my current project. Look up OpenUI reference 1791067742 in library/index/shots.json and inspect library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/video.mp4. Review guides/references/1791067742/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ On the splash screen of Circle, a cluster of circular user avatar bubbles and ac
 
 </details>
 
-## Entry 2130
+<a id="entry-2130"></a>
+## Entry 1682315104
 
 **Brick Intro Value Prop Text Flip Interaction**　 ·　 [Play video](../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.2 s
 
-[Design guide](../guides/shots/2130/DESIGN.md) · [App design](../guides/apps/brick-26abf7a4/DESIGN.md)
+[Design guide](../guides/references/1682315104/DESIGN.md) · [App design](../guides/apps/brick-26abf7a4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brick Intro Value Prop Text Flip Interaction” for my current project. Read Shots ID 2130 in library/index/shots.json and inspect library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4. Review guides/shots/2130/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brick Intro Value Prop Text Flip Interaction” for my current project. Look up OpenUI reference 1682315104 in library/index/shots.json and inspect library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4. Review guides/references/1682315104/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ On the initial onboarding screen of the Brick app, the value proposition headlin
 
 </details>
 
-## Entry 2129
+<a id="entry-2129"></a>
+## Entry 1985403918
 
 **Runmo Intro Value Prop Carousel Interaction**　 ·　 [Play video](../library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.8 s
 
-[Design guide](../guides/shots/2129/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
+[Design guide](../guides/references/1985403918/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Intro Value Prop Carousel Interaction” for my current project. Read Shots ID 2129 in library/index/shots.json and inspect library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/video.mp4. Review guides/shots/2129/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Intro Value Prop Carousel Interaction” for my current project. Look up OpenUI reference 1985403918 in library/index/shots.json and inspect library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/video.mp4. Review guides/references/1985403918/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ In the Runmo onboarding flow, an intro value proposition carousel cycles through
 
 </details>
 
-## Entry 2103
+<a id="entry-2103"></a>
+## Entry 1711826430
 
 **Uber Loading Animation**　 ·　 [Play video](../library/by-app/Uber/shots/2103-uber-loading-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.7 s
 
-[Design guide](../guides/shots/2103/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/references/1711826430/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Loading Animation” for my current project. Read Shots ID 2103 in library/index/shots.json and inspect library/by-app/Uber/shots/2103-uber-loading-animation/video.mp4. Review guides/shots/2103/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Loading Animation” for my current project. Look up OpenUI reference 1711826430 in library/index/shots.json and inspect library/by-app/Uber/shots/2103-uber-loading-animation/video.mp4. Review guides/references/1711826430/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ A clean, high-contrast loading screen displays geometric black shapes, a small d
 
 </details>
 
-## Entry 2086
+<a id="entry-2086"></a>
+## Entry 1885326727
 
 **Sudoku Complete Confetti Animation**　 ·　 [Play video](../library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.6 s
 
-[Design guide](../guides/shots/2086/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
+[Design guide](../guides/references/1885326727/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Complete Confetti Animation” for my current project. Read Shots ID 2086 in library/index/shots.json and inspect library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/video.mp4. Review guides/shots/2086/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Complete Confetti Animation” for my current project. Look up OpenUI reference 1885326727 in library/index/shots.json and inspect library/by-app/Sudoku/shots/2086-sudoku-complete-confetti-animation/video.mp4. Review guides/references/1885326727/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ Upon completing the final tile in a Sudoku puzzle, gold and dark confetti partic
 
 </details>
 
-## Entry 2024
+<a id="entry-2024"></a>
+## Entry 1375552997
 
 **ATC Interactive Flight Onboarding Interaction**　 ·　 [Play video](../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/2024/DESIGN.md) · [App design](../guides/apps/atc-8f375509/DESIGN.md)
+[Design guide](../guides/references/1375552997/DESIGN.md) · [App design](../guides/apps/atc-8f375509/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ATC Interactive Flight Onboarding Interaction” for my current project. Read Shots ID 2024 in library/index/shots.json and inspect library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/video.mp4. Review guides/shots/2024/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ATC Interactive Flight Onboarding Interaction” for my current project. Look up OpenUI reference 1375552997 in library/index/shots.json and inspect library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/video.mp4. Review guides/references/1375552997/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ An onboarding sequence for an aviation app demonstrates how air traffic control 
 
 </details>
 
-## Entry 1994
+<a id="entry-1994"></a>
+## Entry 1971210716
 
 **Bump Splash Animation**　 ·　 [Play video](../library/by-app/Bump/shots/1994-bump-splash-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.3 s
 
-[Design guide](../guides/shots/1994/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/references/1971210716/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Splash Animation” for my current project. Read Shots ID 1994 in library/index/shots.json and inspect library/by-app/Bump/shots/1994-bump-splash-animation/video.mp4. Review guides/shots/1994/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Splash Animation” for my current project. Look up OpenUI reference 1971210716 in library/index/shots.json and inspect library/by-app/Bump/shots/1994-bump-splash-animation/video.mp4. Review guides/references/1971210716/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The interaction begins with a minimalist 3D geometric shape on a blue background
 
 </details>
 
-## Entry 1974
+<a id="entry-1974"></a>
+## Entry 1893272550
 
 **Duolingo Send Gift Gem Drop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/1974/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1893272550/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Send Gift Gem Drop Animation” for my current project. Read Shots ID 1974 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/video.mp4. Review guides/shots/1974/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Send Gift Gem Drop Animation” for my current project. Look up OpenUI reference 1893272550 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/video.mp4. Review guides/references/1893272550/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ Upon tapping the &#x27;Send 1 Gift&#x27; button, the button transitions into a d
 
 </details>
 
-## Entry 1942
+<a id="entry-1942"></a>
+## Entry 1889105194
 
 **Apple Music Player Controls Collapse Interaction**　 ·　 [Play video](../library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/1942/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1889105194/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Player Controls Collapse Interaction” for my current project. Read Shots ID 1942 in library/index/shots.json and inspect library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/video.mp4. Review guides/shots/1942/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Player Controls Collapse Interaction” for my current project. Look up OpenUI reference 1889105194 in library/index/shots.json and inspect library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/video.mp4. Review guides/references/1889105194/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This interaction demonstrates the fluid dismissal of the full-screen music playe
 
 </details>
 
-## Entry 1810
+<a id="entry-1810"></a>
+## Entry 1255109628
 
 **Hostelworld Value Prop Onboarding Animation**　 ·　 [Play video](../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/video.mp4)　 ·　 2160 × 2160　 ·　 17.5 s
 
-[Design guide](../guides/shots/1810/DESIGN.md) · [App design](../guides/apps/hostelworld-a2c5e535/DESIGN.md)
+[Design guide](../guides/references/1255109628/DESIGN.md) · [App design](../guides/apps/hostelworld-a2c5e535/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hostelworld Value Prop Onboarding Animation” for my current project. Read Shots ID 1810 in library/index/shots.json and inspect library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/video.mp4. Review guides/shots/1810/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hostelworld Value Prop Onboarding Animation” for my current project. Look up OpenUI reference 1255109628 in library/index/shots.json and inspect library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/video.mp4. Review guides/references/1255109628/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ This onboarding flow introduces Hostelworld&#x27;s social features. It transitio
 
 </details>
 
-## Entry 1789
+<a id="entry-1789"></a>
+## Entry 1247123667
 
 **Duolingo Friends Streak Celebration Emoji Scale Sheet Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.0 s
 
-[Design guide](../guides/shots/1789/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1247123667/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Friends Streak Celebration Emoji Scale Sheet Animation” for my current project. Read Shots ID 1789 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/video.mp4. Review guides/shots/1789/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Friends Streak Celebration Emoji Scale Sheet Animation” for my current project. Look up OpenUI reference 1247123667 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/video.mp4. Review guides/references/1247123667/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ A dark overlay dims the background as a bottom sheet slides up. Two user avatars
 
 </details>
 
-## Entry 1679
+<a id="entry-1679"></a>
+## Entry 1492709419
 
 **Liquid Cats Change Amount Input Interaction**　 ·　 [Play video](../library/by-app/Liquid%20Cats/shots/1679-liquid-cats-change-amount-input-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.1 s
 
-[Design guide](../guides/shots/1679/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
+[Design guide](../guides/references/1492709419/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Change Amount Input Interaction” for my current project. Read Shots ID 1679 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1679-liquid-cats-change-amount-input-interaction/video.mp4. Review guides/shots/1679/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Change Amount Input Interaction” for my current project. Look up OpenUI reference 1492709419 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1679-liquid-cats-change-amount-input-interaction/video.mp4. Review guides/references/1492709419/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ The interaction begins with a tap on the custom amount button, which slides up a
 
 </details>
 
-## Entry 1678
+<a id="entry-1678"></a>
+## Entry 1291113551
 
 **Liquid Cats Daily Goal Fill Up Interaction**　 ·　 [Play video](../library/by-app/Liquid%20Cats/shots/1678-liquid-cats-daily-goal-fill-up-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 17.8 s
 
-[Design guide](../guides/shots/1678/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
+[Design guide](../guides/references/1291113551/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Daily Goal Fill Up Interaction” for my current project. Read Shots ID 1678 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1678-liquid-cats-daily-goal-fill-up-interaction/video.mp4. Review guides/shots/1678/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Daily Goal Fill Up Interaction” for my current project. Look up OpenUI reference 1291113551 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1678-liquid-cats-daily-goal-fill-up-interaction/video.mp4. Review guides/references/1291113551/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ In this onboarding setup, users configure their daily water goal by entering par
 
 </details>
 
-## Entry 1677
+<a id="entry-1677"></a>
+## Entry 1158625010
 
 **Liquid Cats Progress Reveal Close Button Interaction**　 ·　 [Play video](../library/by-app/Liquid%20Cats/shots/1677-liquid-cats-progress-reveal-close-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.6 s
 
-[Design guide](../guides/shots/1677/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
+[Design guide](../guides/references/1158625010/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Progress Reveal Close Button Interaction” for my current project. Read Shots ID 1677 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1677-liquid-cats-progress-reveal-close-button-interaction/video.mp4. Review guides/shots/1677/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Progress Reveal Close Button Interaction” for my current project. Look up OpenUI reference 1158625010 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1677-liquid-cats-progress-reveal-close-button-interaction/video.mp4. Review guides/references/1158625010/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ Upon tapping the close button on the early bird subscription screen, the paywall
 
 </details>
 
-## Entry 1658
+<a id="entry-1658"></a>
+## Entry 1219993221
 
 **AliExpress Mystery Box Open Animation**　 ·　 [Play video](../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/video.mp4)　 ·　 2000 × 2000　 ·　 18.7 s
 
-[Design guide](../guides/shots/1658/DESIGN.md) · [App design](../guides/apps/aliexpress-d5268432/DESIGN.md)
+[Design guide](../guides/references/1219993221/DESIGN.md) · [App design](../guides/apps/aliexpress-d5268432/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AliExpress Mystery Box Open Animation” for my current project. Read Shots ID 1658 in library/index/shots.json and inspect library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/video.mp4. Review guides/shots/1658/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “AliExpress Mystery Box Open Animation” for my current project. Look up OpenUI reference 1219993221 in library/index/shots.json and inspect library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/video.mp4. Review guides/references/1219993221/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ When the user taps the &#x27;Open&#x27; button, the main interface dims as a 3D 
 
 </details>
 
-## Entry 1657
+<a id="entry-1657"></a>
+## Entry 1710101251
 
 **Apple Fitness Sharing Feature Intro Animation Sequence**　 ·　 [Play video](../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/video.mp4)　 ·　 2160 × 2160　 ·　 8.8 s
 
-[Design guide](../guides/shots/1657/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
+[Design guide](../guides/references/1710101251/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Sharing Feature Intro Animation Sequence” for my current project. Read Shots ID 1657 in library/index/shots.json and inspect library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/video.mp4. Review guides/shots/1657/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Sharing Feature Intro Animation Sequence” for my current project. Look up OpenUI reference 1710101251 in library/index/shots.json and inspect library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/video.mp4. Review guides/references/1710101251/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

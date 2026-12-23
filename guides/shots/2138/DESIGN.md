@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2138)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1638923659)
 
-# Shots 2138 · Revolut Card Ready Animation
+# Shots 1638923659 · Revolut Card Ready Animation
 
 [<img src="../../../library/by-app/Revolut/shots/2138-revolut-card-ready-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/2138-revolut-card-ready-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [One Year](../../apps/one-year-f9241a88/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1096)
+[Open UI](../../../README.md) · [One Year](../../apps/one-year-f9241a88/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1124047234)
 
-# Shots 1096 · One Year Dark Mode Toggle Interaction
+# Shots 1124047234 · One Year Dark Mode Toggle Interaction
 
 [<img src="../../../library/by-app/One%20Year/shots/1096-one-year-dark-mode-toggle-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/One%20Year/shots/1096-one-year-dark-mode-toggle-interaction/video.mp4)
 

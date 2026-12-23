@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2083)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1601675989)
 
-# Shots 2083 · Duolingo Family Plan Free Super Comparison Table Animation
+# Shots 1601675989 · Duolingo Family Plan Free Super Comparison Table Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/video.mp4)
 

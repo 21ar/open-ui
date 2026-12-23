@@ -1,4 +1,4 @@
-# Shots 2109 · Platen Typewriter Intro How to Interaction · Poster
+# Shots 1576477528 · Platen Typewriter Intro How to Interaction · Poster
 
 <img src="../../../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2109 · Platen Typewriter Intro How to Interaction](../../shots/2109/DESIGN.md)
+- Poster · [Shots 1576477528 · Platen Typewriter Intro How to Interaction](../../references/1576477528/DESIGN.md)
 
 An onboarding setup screen featuring a skeuomorphic typewriter platen bar control. Pressing and holding either side of the platen projects an animated light beam upward onto retro typed paper text, demonstrating light mode before transitioning the theme UI.
 

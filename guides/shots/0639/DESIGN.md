@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0639)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1398954497)
 
-# Shots 0639 · Duolingo League Advanced Badge Animation
+# Shots 1398954497 · Duolingo League Advanced Badge Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/video.mp4)
 

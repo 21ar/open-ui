@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0830)
+[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1070892307)
 
-# Shots 0830 · Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction
+# Shots 1070892307 · Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction
 
 [<img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple Books](../../apps/apple-books-2a8541d6/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0804)
+[Open UI](../../../README.md) · [Apple Books](../../apps/apple-books-2a8541d6/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1734602785)
 
-# Shots 0804 · Apple Books Page Flip Interaction
+# Shots 1734602785 · Apple Books Page Flip Interaction
 
 [<img src="../../../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4)
 

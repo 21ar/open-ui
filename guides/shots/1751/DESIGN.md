@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1751)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1471013161)
 
-# Shots 1751 · Retro Rewind Feature Intro Sheet Animation
+# Shots 1471013161 · Retro Rewind Feature Intro Sheet Animation
 
 [<img src="../../../library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/video.mp4)
 

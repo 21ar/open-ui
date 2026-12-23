@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Composio](../../apps/composio-e4a478ba/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-026)
+[Open UI](../../../README.md) · [Composio](../../apps/composio-e4a478ba/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4466292462)
 
-# Motion 026 · Composio by HEX
+# Motion 4466292462 · Composio by HEX
 
 [<img src="../../../library/by-app/Composio/motion/026-composio-by-hex/image-2.png" width="260" alt="Reference">](../../../library/by-app/Composio/motion/026-composio-by-hex/video.mp4)
 

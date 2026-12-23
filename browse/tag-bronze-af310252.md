@@ -2,4 +2,4 @@
 
 # Bronze
 
-- Motion · [Veda by Holographik](motion-4.md#entry-031)
+- Motion · [Veda by Holographik](motion-4.md#entry-4205237371)

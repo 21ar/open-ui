@@ -8,6 +8,8 @@
 
 Hoppy is a dating app that helps people build custom profiles using text, videos, and memes. Its interface uses kinetic typography and sticker montages to introduce the app on launch.
 
+**OpenUI reference:** 2966753804
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 26.90 s
@@ -16,7 +18,7 @@ Hoppy is a dating app that helps people build custom profiles using text, videos
 
 ## Patterns to study
 
-### [Hoppy Splash](../../shots/1547/DESIGN.md)
+### [Hoppy Splash](../../references/1104241201/DESIGN.md)
 
 [<img src="../../../library/by-app/Hoppy/shots/1547-hoppy-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FD3DD4` `#FD3DD7`
 
 ## All examples
 
-- [Shots 1547 · Hoppy Splash](../../shots/1547/DESIGN.md) · [Video](../../../library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4)
+- [Shots 1104241201 · Hoppy Splash](../../references/1104241201/DESIGN.md) · [Video](../../../library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4)

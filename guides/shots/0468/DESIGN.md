@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Fit](../../apps/google-fit-e910aaae/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0468)
+[Open UI](../../../README.md) · [Google Fit](../../apps/google-fit-e910aaae/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1993055958)
 
-# Shots 0468 · Google Fit Weekly Recap Story Sheet
+# Shots 1993055958 · Google Fit Weekly Recap Story Sheet
 
 [<img src="../../../library/by-app/Google%20Fit/shots/0468-google-fit-weekly-recap-story-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Fit/shots/0468-google-fit-weekly-recap-story-sheet/video.mp4)
 

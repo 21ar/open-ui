@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Eden](../../apps/eden-770cb7be/DESIGN.md)
-- Supporting image · [Motion 101 · Eden by Clay](../../motion/101/DESIGN.md)
+- Supporting image · [Motion 4087423494 · Eden by Clay](../../references/4087423494/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

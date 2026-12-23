@@ -1,4 +1,4 @@
-# Shots 0187 · Supersonic Set Goals Intro · Poster
+# Shots 1509960067 · Supersonic Set Goals Intro · Poster
 
 <img src="../../../library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0187 · Supersonic Set Goals Intro](../../shots/0187/DESIGN.md)
+- Poster · [Shots 1509960067 · Supersonic Set Goals Intro](../../references/1509960067/DESIGN.md)
 
 An onboarding screen features a continuous, auto-scrolling list of user activities that moves vertically upwards. The list is masked by a dark gradient at the top and bottom, creating a smooth fade-in and fade-out effect. Below the scrolling list, a static call-to-action card presents the headline &#x27;Run. Walk. Move.&#x27; and a prominent green &#x27;Set goals&#x27; button, establishing an active and social context before the user begins setup.
 

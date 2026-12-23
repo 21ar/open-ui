@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Reci](../../apps/reci-dc9ba614/DESIGN.md)
-- Supporting image · [Motion 088 · Reci by OB Studio](../../motion/088/DESIGN.md)
+- Supporting image · [Motion 4722148460 · Reci by OB Studio](../../references/4722148460/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

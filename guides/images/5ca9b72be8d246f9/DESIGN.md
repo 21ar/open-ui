@@ -1,4 +1,4 @@
-# Shots 1355 · Family Backup Codes Card Morph Between Screens · Poster
+# Shots 1867238133 · Family Backup Codes Card Morph Between Screens · Poster
 
 <img src="../../../library/by-app/Family/shots/1355-family-backup-codes-card-morph-between-screens/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1355 · Family Backup Codes Card Morph Between Screens](../../shots/1355/DESIGN.md)
+- Poster · [Shots 1867238133 · Family Backup Codes Card Morph Between Screens](../../references/1867238133/DESIGN.md)
 
 When selecting a backup method (iCloud Backup or Manual Backup), the chosen card scales up and morphs directly into the next screen layout. The purple secret recovery phrase container dynamically repositions and reshapes as a shared element, while secondary controls fade and slide seamlessly. Navigating back reverses the morph fluidly, preserving spatial continuity throughout the onboarding workflow.
 

@@ -1,4 +1,4 @@
-# Shots 0286 · Not Boring Timer Set Stopwatch · Poster
+# Shots 1382026822 · Not Boring Timer Set Stopwatch · Poster
 
 <img src="../../../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0286 · Not Boring Timer Set Stopwatch](../../shots/0286/DESIGN.md)
+- Poster · [Shots 1382026822 · Not Boring Timer Set Stopwatch](../../references/1382026822/DESIGN.md)
 
 The interaction begins with a bold typographic intro screen that transitions into a 3D timer setup. Users drag vertically to scrub through giant, deeply extruded 3D numbers that rotate on a virtual cylindrical drum, casting realistic shadows. This tactile scrolling is followed by a stylized notification permission prompt. Once confirmed, the timer starts with high-contrast white 3D numbers counting down, creating a highly physical and premium interface.
 

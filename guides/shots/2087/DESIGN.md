@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swatch This](../../apps/swatch-this-8f8a0bd8/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2087)
+[Open UI](../../../README.md) · [Swatch This](../../apps/swatch-this-8f8a0bd8/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1040156326)
 
-# Shots 2087 · Swatch This 3D Camera Flip Interaction
+# Shots 1040156326 · Swatch This 3D Camera Flip Interaction
 
 [<img src="../../../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/video.mp4)
 

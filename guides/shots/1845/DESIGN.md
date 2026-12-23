@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1845)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1777369751)
 
-# Shots 1845 · Airbnb Add Guests in Sheet Interaction
+# Shots 1777369751 · Airbnb Add Guests in Sheet Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/1845-airbnb-add-guests-in-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1845-airbnb-add-guests-in-sheet-interaction/video.mp4)
 

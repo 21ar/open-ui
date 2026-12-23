@@ -1,4 +1,4 @@
-# Shots 1415 · Uber One Splash · Poster
+# Shots 1148753548 · Uber One Splash · Poster
 
 <img src="../../../library/by-app/Uber/shots/1415-uber-one-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1415 · Uber One Splash](../../shots/1415/DESIGN.md)
+- Poster · [Shots 1148753548 · Uber One Splash](../../references/1148753548/DESIGN.md)
 
 The interaction begins with a dark splash screen featuring a gold Uber One arch logo. As the app loads, the logo and the &#x27;Uber&#x27; text scale down and translate upwards. Simultaneously, the background color fades from black to white. The home screen elements, including the search bar, a promotional member card, and location history, slide up into view with a subtle stagger. The splash logo eventually settles into the top-left corner as the standard brand logo, creating a continuous flow from launch to the main interface.
 

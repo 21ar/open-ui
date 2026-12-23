@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bloom](../../apps/bloom-3ef84d55/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0235)
+[Open UI](../../../README.md) · [Bloom](../../apps/bloom-3ef84d55/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1570727868)
 
-# Shots 0235 · Bloom Splash
+# Shots 1570727868 · Bloom Splash
 
 [<img src="../../../library/by-app/Bloom/shots/0235-bloom-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bloom/shots/0235-bloom-splash/video.mp4)
 

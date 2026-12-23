@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0318)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1165406904)
 
-# Shots 0318 · Amie Free Busy Toggle
+# Shots 1165406904 · Amie Free Busy Toggle
 
 [<img src="../../../library/by-app/Amie/shots/0318-amie-free-busy-toggle/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4)
 

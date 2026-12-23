@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0996)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1937115222)
 
-# Shots 0996 · Gentler Streak Activity Recap Climbed Up
+# Shots 1937115222 · Gentler Streak Activity Recap Climbed Up
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0996-gentler-streak-activity-recap-climbed-up/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0996-gentler-streak-activity-recap-climbed-up/video.mp4)
 

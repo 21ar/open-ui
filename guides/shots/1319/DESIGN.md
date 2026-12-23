@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1319)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1981802219)
 
-# Shots 1319 · Honk Chat Type Text Scale Effect
+# Shots 1981802219 · Honk Chat Type Text Scale Effect
 
 [<img src="../../../library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/video.mp4)
 

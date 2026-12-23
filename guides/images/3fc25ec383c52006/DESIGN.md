@@ -1,4 +1,4 @@
-# Shots 0349 · OK Video Zoom Slider · Poster
+# Shots 1922836257 · OK Video Zoom Slider · Poster
 
 <img src="../../../library/by-app/OK%20Video/shots/0349-ok-video-zoom-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0349 · OK Video Zoom Slider](../../shots/0349/DESIGN.md)
+- Poster · [Shots 1922836257 · OK Video Zoom Slider](../../references/1922836257/DESIGN.md)
 
 In the OK Video app, interacting with the zoom presets reveals a precise horizontal dial slider. Dragging horizontally scrubs through zoom levels from 0.5x up to 50x. The dial features highly responsive tick marks and a dynamic numeric readout that updates in real-time. The transition between preset buttons and the granular slider is fluid, providing tactile visual feedback that mimics a physical camera lens ring.
 

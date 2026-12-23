@@ -1,4 +1,4 @@
-# App Sites 053 · Stripe Sessions Speakers Card Swipe Tilt Interaction · Poster
+# App Sites 3248833128 · Stripe Sessions Speakers Card Swipe Tilt Interaction · Poster
 
 <img src="../../../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 053 · Stripe Sessions Speakers Card Swipe Tilt Interaction](../../appsites/053/DESIGN.md)
+- Poster · [App Sites 3248833128 · Stripe Sessions Speakers Card Swipe Tilt Interaction](../../references/3248833128/DESIGN.md)
 
 On the Stripe Sessions website mobile viewport, browsing the featured speaker section features a custom card carousel. Swiping or clicking arrow controls slides the cards along a horizontal axis while applying a 3D perspective tilt along the Y-axis. Cards shift depth and tilt dynamically based on swipe gesture distance before snapping cleanly into focus.
 

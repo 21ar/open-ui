@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Claude](../../apps/claude-f60dab43/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-2084)
+[Open UI](../../../README.md) · [Claude](../../apps/claude-f60dab43/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1303079494)
 
-# Shots 2084 · Claude Ultracode Effort Selection Easter Egg Tap Interaction
+# Shots 1303079494 · Claude Ultracode Effort Selection Easter Egg Tap Interaction
 
 [<img src="../../../library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/video.mp4)
 

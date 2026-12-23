@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Moods Faster](../../apps/moods-faster-690e9e20/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2074)
+[Open UI](../../../README.md) · [Moods Faster](../../apps/moods-faster-690e9e20/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1372240287)
 
-# Shots 2074 · Moods Faster Pills Morph Expand Interaction
+# Shots 1372240287 · Moods Faster Pills Morph Expand Interaction
 
 [<img src="../../../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4)
 

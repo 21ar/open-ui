@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ElevenLabs](../../apps/elevenlabs-fc64b48c/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1470)
+[Open UI](../../../README.md) · [ElevenLabs](../../apps/elevenlabs-fc64b48c/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1539108185)
 
-# Shots 1470 · ElevenLabs Model Values Slider Interaction
+# Shots 1539108185 · ElevenLabs Model Values Slider Interaction
 
 [<img src="../../../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/video.mp4)
 

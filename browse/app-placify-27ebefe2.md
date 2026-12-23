@@ -4,7 +4,7 @@
 
 # Placify
 
-[Read DESIGN.md](../guides/apps/placify-27ebefe2/DESIGN.md)
+**Reference 2289547486** · [Read DESIGN.md](../guides/references/2289547486/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Placify/shots/1063-placify-intro-sequence/video.mp4"><img src="../library/by-app/Placify/shots/1063-placify-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-placify-27ebefe2.md"><strong>Placify</strong></a><br><a href="../browse/shots-67.md#entry-1063">Placify Intro Sequence</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Placify/shots/1063-placify-intro-sequence/video.mp4"><img src="../library/by-app/Placify/shots/1063-placify-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-placify-27ebefe2.md"><strong>Placify</strong></a><br><a href="../browse/shots-67.md#entry-1592041499">Placify Intro Sequence</a></td></tr>
 </table>
 

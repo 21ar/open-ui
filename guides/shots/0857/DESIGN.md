@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Miles](../../apps/miles-5fa6c403/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0857)
+[Open UI](../../../README.md) · [Miles](../../apps/miles-5fa6c403/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1527480514)
 
-# Shots 0857 · Miles Numbers Countdown Flip Animation
+# Shots 1527480514 · Miles Numbers Countdown Flip Animation
 
 [<img src="../../../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/video.mp4)
 

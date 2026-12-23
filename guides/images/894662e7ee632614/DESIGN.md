@@ -1,4 +1,4 @@
-# Shots 0560 · Lake Ink Fill Selection Effect · Poster
+# Shots 1156751931 · Lake Ink Fill Selection Effect · Poster
 
 <img src="../../../library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0560 · Lake Ink Fill Selection Effect](../../shots/0560/DESIGN.md)
+- Poster · [Shots 1156751931 · Lake Ink Fill Selection Effect](../../references/1156751931/DESIGN.md)
 
 When a user selects an option on the onboarding screen, the hand-drawn icon fills with color using a soft, organic mask that mimics ink bleeding into paper. The illustration lines maintain a continuous hand-drawn wiggle (boiling line effect), creating a playful and tactile feel that perfectly aligns with the coloring app&#x27;s creative identity.
 

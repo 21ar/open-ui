@@ -1,4 +1,4 @@
-# Shots 0900 · Duolingo Check Steps Bounce Interaction · Poster
+# Shots 1016003574 · Duolingo Check Steps Bounce Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0900 · Duolingo Check Steps Bounce Interaction](../../shots/0900/DESIGN.md)
+- Poster · [Shots 1016003574 · Duolingo Check Steps Bounce Interaction](../../references/1016003574/DESIGN.md)
 
 The interaction begins with the Duolingo mascot jumping across a series of circular step indicators. As the mascot lands on the final step, it triggers a green checkmark success state and a burst of confetti. The mascot then leaps forward and morphs into a giant top-hat character on a clean white score screen. The score screen staggers in the score (&#x27;60&#x27;), a country flag icon, and a &#x27;Continue&#x27; button, while the mascot maintains a subtle idle blinking animation.
 

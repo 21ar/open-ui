@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1602)
+[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1644300685)
 
-# Shots 1602 · GO Club Onboarding Interaction
+# Shots 1644300685 · GO Club Onboarding Interaction
 
 [<img src="../../../library/by-app/GO%20Club/shots/1602-go-club-onboarding-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/GO%20Club/shots/1602-go-club-onboarding-interaction/video.mp4)
 

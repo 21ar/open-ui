@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2095)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1563704783)
 
-# Shots 2095 · Zomato No Internet Offline Game Interaction
+# Shots 1563704783 · Zomato No Internet Offline Game Interaction
 
 [<img src="../../../library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/video.mp4)
 

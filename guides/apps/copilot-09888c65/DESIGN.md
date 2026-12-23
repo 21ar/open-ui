@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Copilot by Microsoft Design](../../motion/167/DESIGN.md)
+### [Copilot by Microsoft Design](../../references/4381230126/DESIGN.md)
 
 [<img src="../../../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/image-2.png" width="184" alt="Reference">](../../../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FFFFFE` `#D96230` `#EFF3E9`
 
 ## All examples
 
-- [Motion 167 · Copilot by Microsoft Design](../../motion/167/DESIGN.md) · [Video](../../../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/video.mp4)
+- [Motion 4381230126 · Copilot by Microsoft Design](../../references/4381230126/DESIGN.md) · [Video](../../../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/video.mp4)

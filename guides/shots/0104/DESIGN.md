@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-0104)
+[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1149118253)
 
-# Shots 0104 · Netflix Rate Interaction
+# Shots 1149118253 · Netflix Rate Interaction
 
 [<img src="../../../library/by-app/Netflix/shots/0104-netflix-rate-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Netflix/shots/0104-netflix-rate-interaction/video.mp4)
 

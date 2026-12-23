@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Joby Aviation by TinyWins](../../motion/023/DESIGN.md)
+### [Joby Aviation by TinyWins](../../references/4496788375/DESIGN.md)
 
 [<img src="../../../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/image-2.png" width="184" alt="Reference">](../../../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#0E79D9` `#AAB1B5`
 
 ## All examples
 
-- [Motion 023 · Joby Aviation by TinyWins](../../motion/023/DESIGN.md) · [Video](../../../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/video.mp4)
+- [Motion 4496788375 · Joby Aviation by TinyWins](../../references/4496788375/DESIGN.md) · [Video](../../../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/video.mp4)

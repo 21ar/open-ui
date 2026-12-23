@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0648)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1048445775)
 
-# Shots 0648 · Telegram Storage Pie Chart Interaction
+# Shots 1048445775 · Telegram Storage Pie Chart Interaction
 
 [<img src="../../../library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/video.mp4)
 

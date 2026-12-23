@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Happn/shots/1141-happn-splash/video.mp4"><img src="../library/by-app/Happn/shots/1141-happn-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happn-07c7f4bd.md"><strong>Happn</strong></a><br><a href="../browse/shots-70.md#entry-1141">Happn Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Rive/shots/1142-rive-create-program-animation/video.mp4"><img src="../library/by-app/Rive/shots/1142-rive-create-program-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rive-94b0d1b1.md"><strong>Rive</strong></a><br><a href="../browse/shots-70.md#entry-1142">Rive Create Program Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1143-unfold-grow-audience-bio-sites-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1143-unfold-grow-audience-bio-sites-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-70.md#entry-1143">Unfold Grow Audience Bio Sites Intro Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4"><img src="../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happn-07c7f4bd.md"><strong>Happn</strong></a><br><a href="../browse/shots-70.md#entry-1152">Happn Daily Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1146-cred-card-list-3d-scroll-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1146-cred-card-list-3d-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1146">CRED Card List 3D Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1147-cred-foresight-score-animation/video.mp4"><img src="../library/by-app/CRED/shots/1147-cred-foresight-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1147">CRED Foresight Score Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1148-cred-foresight-predict-score-animation/video.mp4"><img src="../library/by-app/CRED/shots/1148-cred-foresight-predict-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1148">CRED Foresight Predict Score Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/video.mp4"><img src="../library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1149">CRED Retrieving Credit Score Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1140">CRED Loan Amount Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-70.md#entry-1153">Swiggy Scratch Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1132">CRED Loan Type 3D Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/video.mp4"><img src="../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hero-assistant-213be467.md"><strong>Hero Assistant</strong></a><br><a href="../browse/shots-70.md#entry-1155">Hero Assistant Intro Sequence</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/video.mp4"><img src="../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-70.md#entry-1157">Grok Voice Gradient Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/video.mp4"><img src="../library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1158">CRED Swipe Left Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1160-cred-vehicle-policy-card-unstack-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1160-cred-vehicle-policy-card-unstack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1160">CRED Vehicle Policy Card Unstack Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/video.mp4"><img src="../library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1161">CRED Recharge Fastag Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4"><img src="../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-neuecast-c87256b6.md"><strong>Neuecast</strong></a><br><a href="../browse/shots-70.md#entry-1162">Neuecast Snap Scroll Convert to Mini Player Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-70.md#entry-1169">Spotify Swipe Up Tip Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/video.mp4"><img src="../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phonepe-1590c80f.md"><strong>PhonePe</strong></a><br><a href="../browse/shots-70.md#entry-1168">PhonePe Intro Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4"><img src="../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vakitler-e33eb9cb.md"><strong>Vakitler</strong></a><br><a href="../browse/shots-70.md#entry-1166">Vakitler List Fade In Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-70.md#entry-1165">Duolingo Came Back Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/video.mp4"><img src="../library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-70.md#entry-1164">Perplexity Number Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/video.mp4"><img src="../library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-toss-94a4ce7d.md"><strong>Toss</strong></a><br><a href="../browse/shots-70.md#entry-1163">Toss Verification Code Shimmer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4"><img src="../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-moonlitt-028c01fa.md"><strong>Moonlitt</strong></a><br><a href="../browse/shots-70.md#entry-1170">Moonlitt Intro Scale In Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Happn/shots/1141-happn-splash/video.mp4"><img src="../library/by-app/Happn/shots/1141-happn-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happn-07c7f4bd.md"><strong>Happn</strong></a><br><a href="../browse/shots-70.md#entry-1095222906">Happn Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Rive/shots/1142-rive-create-program-animation/video.mp4"><img src="../library/by-app/Rive/shots/1142-rive-create-program-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rive-94b0d1b1.md"><strong>Rive</strong></a><br><a href="../browse/shots-70.md#entry-1860447345">Rive Create Program Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1143-unfold-grow-audience-bio-sites-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1143-unfold-grow-audience-bio-sites-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-70.md#entry-1508498733">Unfold Grow Audience Bio Sites Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4"><img src="../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happn-07c7f4bd.md"><strong>Happn</strong></a><br><a href="../browse/shots-70.md#entry-1426835374">Happn Daily Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1146-cred-card-list-3d-scroll-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1146-cred-card-list-3d-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1951453194">CRED Card List 3D Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1147-cred-foresight-score-animation/video.mp4"><img src="../library/by-app/CRED/shots/1147-cred-foresight-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1175618020">CRED Foresight Score Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1148-cred-foresight-predict-score-animation/video.mp4"><img src="../library/by-app/CRED/shots/1148-cred-foresight-predict-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1431045725">CRED Foresight Predict Score Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/video.mp4"><img src="../library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1974611190">CRED Retrieving Credit Score Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1915569769">CRED Loan Amount Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-70.md#entry-1486321812">Swiggy Scratch Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1848425468">CRED Loan Type 3D Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/video.mp4"><img src="../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hero-assistant-213be467.md"><strong>Hero Assistant</strong></a><br><a href="../browse/shots-70.md#entry-1676288841">Hero Assistant Intro Sequence</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/video.mp4"><img src="../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-70.md#entry-1559466497">Grok Voice Gradient Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/video.mp4"><img src="../library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1795413884">CRED Swipe Left Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1160-cred-vehicle-policy-card-unstack-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1160-cred-vehicle-policy-card-unstack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1738185469">CRED Vehicle Policy Card Unstack Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/video.mp4"><img src="../library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-70.md#entry-1370013444">CRED Recharge Fastag Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4"><img src="../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-neuecast-c87256b6.md"><strong>Neuecast</strong></a><br><a href="../browse/shots-70.md#entry-1255459263">Neuecast Snap Scroll Convert to Mini Player Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-70.md#entry-1938281374">Spotify Swipe Up Tip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/video.mp4"><img src="../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phonepe-1590c80f.md"><strong>PhonePe</strong></a><br><a href="../browse/shots-70.md#entry-1396779279">PhonePe Intro Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4"><img src="../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vakitler-e33eb9cb.md"><strong>Vakitler</strong></a><br><a href="../browse/shots-70.md#entry-1549975219">Vakitler List Fade In Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-70.md#entry-1723550587">Duolingo Came Back Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/video.mp4"><img src="../library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-70.md#entry-1317191534">Perplexity Number Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/video.mp4"><img src="../library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-toss-94a4ce7d.md"><strong>Toss</strong></a><br><a href="../browse/shots-70.md#entry-1390079480">Toss Verification Code Shimmer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4"><img src="../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-moonlitt-028c01fa.md"><strong>Moonlitt</strong></a><br><a href="../browse/shots-70.md#entry-1769846050">Moonlitt Intro Scale In Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [67](shots-67.md)　 [68](shots-68.md)　 [69](shots-69.md)　 **70**　 [71](shots-71.md)　 [72](shots-72.md)　 [73](shots-73.md)　 [91](shots-91.md)
 
-## Entry 1141
+<a id="entry-1141"></a>
+## Entry 1095222906
 
 **Happn Splash**　 ·　 [Play video](../library/by-app/Happn/shots/1141-happn-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/1141/DESIGN.md) · [App design](../guides/apps/happn-07c7f4bd/DESIGN.md)
+[Design guide](../guides/references/1095222906/DESIGN.md) · [App design](../guides/apps/happn-07c7f4bd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Happn Splash” for my current project. Read Shots ID 1141 in library/index/shots.json and inspect library/by-app/Happn/shots/1141-happn-splash/video.mp4. Review guides/shots/1141/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Happn Splash” for my current project. Look up OpenUI reference 1095222906 in library/index/shots.json and inspect library/by-app/Happn/shots/1141-happn-splash/video.mp4. Review guides/references/1095222906/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ On app launch, a thin white line draws a stylized loop on a black background. On
 
 </details>
 
-## Entry 1142
+<a id="entry-1142"></a>
+## Entry 1860447345
 
 **Rive Create Program Animation**　 ·　 [Play video](../library/by-app/Rive/shots/1142-rive-create-program-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.0 s
 
-[Design guide](../guides/shots/1142/DESIGN.md) · [App design](../guides/apps/rive-94b0d1b1/DESIGN.md)
+[Design guide](../guides/references/1860447345/DESIGN.md) · [App design](../guides/apps/rive-94b0d1b1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rive Create Program Animation” for my current project. Read Shots ID 1142 in library/index/shots.json and inspect library/by-app/Rive/shots/1142-rive-create-program-animation/video.mp4. Review guides/shots/1142/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rive Create Program Animation” for my current project. Look up OpenUI reference 1860447345 in library/index/shots.json and inspect library/by-app/Rive/shots/1142-rive-create-program-animation/video.mp4. Review guides/references/1860447345/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The interaction begins with a circular menu of program options that fades out, l
 
 </details>
 
-## Entry 1143
+<a id="entry-1143"></a>
+## Entry 1508498733
 
 **Unfold Grow Audience Bio Sites Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1143-unfold-grow-audience-bio-sites-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/1143/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/references/1508498733/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Grow Audience Bio Sites Intro Animation” for my current project. Read Shots ID 1143 in library/index/shots.json and inspect library/by-app/Unfold/shots/1143-unfold-grow-audience-bio-sites-intro-animation/video.mp4. Review guides/shots/1143/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Grow Audience Bio Sites Intro Animation” for my current project. Look up OpenUI reference 1508498733 in library/index/shots.json and inspect library/by-app/Unfold/shots/1143-unfold-grow-audience-bio-sites-intro-animation/video.mp4. Review guides/references/1508498733/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The animation begins with a central mobile mockup of a bio site. Gray skeleton p
 
 </details>
 
-## Entry 1152
+<a id="entry-1152"></a>
+## Entry 1426835374
 
 **Happn Daily Feature Intro Animation**　 ·　 [Play video](../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 14.4 s
 
-[Design guide](../guides/shots/1152/DESIGN.md) · [App design](../guides/apps/happn-07c7f4bd/DESIGN.md)
+[Design guide](../guides/references/1426835374/DESIGN.md) · [App design](../guides/apps/happn-07c7f4bd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Happn Daily Feature Intro Animation” for my current project. Read Shots ID 1152 in library/index/shots.json and inspect library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4. Review guides/shots/1152/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Happn Daily Feature Intro Animation” for my current project. Look up OpenUI reference 1426835374 in library/index/shots.json and inspect library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4. Review guides/references/1426835374/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ An automated intro sequence transitions a hot air balloon into a bold &#x27;Dail
 
 </details>
 
-## Entry 1146
+<a id="entry-1146"></a>
+## Entry 1951453194
 
 **CRED Card List 3D Scroll Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1146-cred-card-list-3d-scroll-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1146/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1951453194/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Card List 3D Scroll Interaction” for my current project. Read Shots ID 1146 in library/index/shots.json and inspect library/by-app/CRED/shots/1146-cred-card-list-3d-scroll-interaction/video.mp4. Review guides/shots/1146/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Card List 3D Scroll Interaction” for my current project. Look up OpenUI reference 1951453194 in library/index/shots.json and inspect library/by-app/CRED/shots/1146-cred-card-list-3d-scroll-interaction/video.mp4. Review guides/references/1951453194/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ This interaction demonstrates a premium 3D transition between two distinct sets 
 
 </details>
 
-## Entry 1147
+<a id="entry-1147"></a>
+## Entry 1175618020
 
 **CRED Foresight Score Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1147-cred-foresight-score-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1147/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1175618020/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Foresight Score Animation” for my current project. Read Shots ID 1147 in library/index/shots.json and inspect library/by-app/CRED/shots/1147-cred-foresight-score-animation/video.mp4. Review guides/shots/1147/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Foresight Score Animation” for my current project. Look up OpenUI reference 1175618020 in library/index/shots.json and inspect library/by-app/CRED/shots/1147-cred-foresight-score-animation/video.mp4. Review guides/references/1175618020/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction features a horizontal carousel of 3D-illustrated cards represen
 
 </details>
 
-## Entry 1148
+<a id="entry-1148"></a>
+## Entry 1431045725
 
 **CRED Foresight Predict Score Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1148-cred-foresight-predict-score-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1148/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1431045725/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Foresight Predict Score Animation” for my current project. Read Shots ID 1148 in library/index/shots.json and inspect library/by-app/CRED/shots/1148-cred-foresight-predict-score-animation/video.mp4. Review guides/shots/1148/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Foresight Predict Score Animation” for my current project. Look up OpenUI reference 1431045725 in library/index/shots.json and inspect library/by-app/CRED/shots/1148-cred-foresight-predict-score-animation/video.mp4. Review guides/references/1431045725/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The animation begins with a monochromatic credit score screen. A vibrant multi-c
 
 </details>
 
-## Entry 1149
+<a id="entry-1149"></a>
+## Entry 1974611190
 
 **CRED Retrieving Credit Score Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/1149/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1974611190/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Retrieving Credit Score Animation” for my current project. Read Shots ID 1149 in library/index/shots.json and inspect library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/video.mp4. Review guides/shots/1149/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Retrieving Credit Score Animation” for my current project. Look up OpenUI reference 1974611190 in library/index/shots.json and inspect library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/video.mp4. Review guides/references/1974611190/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The animation begins with a loading state where credit score numbers rapidly cyc
 
 </details>
 
-## Entry 1140
+<a id="entry-1140"></a>
+## Entry 1915569769
 
 **CRED Loan Amount Slider Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1140/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1915569769/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Loan Amount Slider Interaction” for my current project. Read Shots ID 1140 in library/index/shots.json and inspect library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/video.mp4. Review guides/shots/1140/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Loan Amount Slider Interaction” for my current project. Look up OpenUI reference 1915569769 in library/index/shots.json and inspect library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/video.mp4. Review guides/references/1915569769/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ This interaction showcases a highly tactile horizontal ruler slider used to sele
 
 </details>
 
-## Entry 1153
+<a id="entry-1153"></a>
+## Entry 1486321812
 
 **Swiggy Scratch Card Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/1153/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1486321812/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Scratch Card Interaction” for my current project. Read Shots ID 1153 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/video.mp4. Review guides/shots/1153/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Scratch Card Interaction” for my current project. Look up OpenUI reference 1486321812 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/video.mp4. Review guides/references/1486321812/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ The interaction begins with a red scratch card overlay in the center of the scre
 
 </details>
 
-## Entry 1132
+<a id="entry-1132"></a>
+## Entry 1848425468
 
 **CRED Loan Type 3D Picker Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/1132/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1848425468/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Loan Type 3D Picker Interaction” for my current project. Read Shots ID 1132 in library/index/shots.json and inspect library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/video.mp4. Review guides/shots/1132/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Loan Type 3D Picker Interaction” for my current project. Look up OpenUI reference 1848425468 in library/index/shots.json and inspect library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/video.mp4. Review guides/references/1848425468/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ A vertical list of loan options that rotates along a virtual 3D cylinder as the 
 
 </details>
 
-## Entry 1155
+<a id="entry-1155"></a>
+## Entry 1676288841
 
 **Hero Assistant Intro Sequence**　 ·　 [Play video](../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1155/DESIGN.md) · [App design](../guides/apps/hero-assistant-213be467/DESIGN.md)
+[Design guide](../guides/references/1676288841/DESIGN.md) · [App design](../guides/apps/hero-assistant-213be467/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hero Assistant Intro Sequence” for my current project. Read Shots ID 1155 in library/index/shots.json and inspect library/by-app/Hero Assistant/shots/1155-hero-assistant-intro-sequence/video.mp4. Review guides/shots/1155/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hero Assistant Intro Sequence” for my current project. Look up OpenUI reference 1676288841 in library/index/shots.json and inspect library/by-app/Hero Assistant/shots/1155-hero-assistant-intro-sequence/video.mp4. Review guides/references/1676288841/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The sequence begins with a large phone mockup showcasing the app&#x27;s calendar
 
 </details>
 
-## Entry 1157
+<a id="entry-1157"></a>
+## Entry 1559466497
 
 **Grok Voice Gradient Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1157/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1559466497/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Voice Gradient Animation” for my current project. Read Shots ID 1157 in library/index/shots.json and inspect library/by-app/Grok/shots/1157-grok-voice-gradient-animation/video.mp4. Review guides/shots/1157/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Voice Gradient Animation” for my current project. Look up OpenUI reference 1559466497 in library/index/shots.json and inspect library/by-app/Grok/shots/1157-grok-voice-gradient-animation/video.mp4. Review guides/references/1559466497/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ When the voice assistant is in a listening state, a vibrant teal-to-blue gradien
 
 </details>
 
-## Entry 1158
+<a id="entry-1158"></a>
+## Entry 1795413884
 
 **CRED Swipe Left Tooltip**　 ·　 [Play video](../library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 1.7 s
 
-[Design guide](../guides/shots/1158/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1795413884/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Swipe Left Tooltip” for my current project. Read Shots ID 1158 in library/index/shots.json and inspect library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/video.mp4. Review guides/shots/1158/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Swipe Left Tooltip” for my current project. Look up OpenUI reference 1795413884 in library/index/shots.json and inspect library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/video.mp4. Review guides/references/1795413884/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This interaction guides users to discover a hidden detailed view by using an ani
 
 </details>
 
-## Entry 1160
+<a id="entry-1160"></a>
+## Entry 1738185469
 
 **CRED Vehicle Policy Card Unstack Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1160-cred-vehicle-policy-card-unstack-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/1160/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1738185469/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Vehicle Policy Card Unstack Interaction” for my current project. Read Shots ID 1160 in library/index/shots.json and inspect library/by-app/CRED/shots/1160-cred-vehicle-policy-card-unstack-interaction/video.mp4. Review guides/shots/1160/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Vehicle Policy Card Unstack Interaction” for my current project. Look up OpenUI reference 1738185469 in library/index/shots.json and inspect library/by-app/CRED/shots/1160-cred-vehicle-policy-card-unstack-interaction/video.mp4. Review guides/references/1738185469/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ When a user taps on a policy card in the list, the selected card smoothly expand
 
 </details>
 
-## Entry 1161
+<a id="entry-1161"></a>
+## Entry 1370013444
 
 **CRED Recharge Fastag Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1161/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1370013444/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Recharge Fastag Animation” for my current project. Read Shots ID 1161 in library/index/shots.json and inspect library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/video.mp4. Review guides/shots/1161/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Recharge Fastag Animation” for my current project. Look up OpenUI reference 1370013444 in library/index/shots.json and inspect library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/video.mp4. Review guides/references/1370013444/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ An auto-playing, looping line-art illustration inside a promotional card for Fas
 
 </details>
 
-## Entry 1162
+<a id="entry-1162"></a>
+## Entry 1255459263
 
 **Neuecast Snap Scroll Convert to Mini Player Interaction**　 ·　 [Play video](../library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/1162/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md)
+[Design guide](../guides/references/1255459263/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Neuecast Snap Scroll Convert to Mini Player Interaction” for my current project. Read Shots ID 1162 in library/index/shots.json and inspect library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4. Review guides/shots/1162/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Neuecast Snap Scroll Convert to Mini Player Interaction” for my current project. Look up OpenUI reference 1255459263 in library/index/shots.json and inspect library/by-app/Neuecast/shots/1162-neuecast-snap-scroll-convert-to-mini-player-interaction/video.mp4. Review guides/references/1255459263/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ When the user scrolls down on the podcast episode notes, the full-screen player 
 
 </details>
 
-## Entry 1169
+<a id="entry-1169"></a>
+## Entry 1938281374
 
 **Spotify Swipe Up Tip Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1169/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1938281374/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Swipe Up Tip Animation” for my current project. Read Shots ID 1169 in library/index/shots.json and inspect library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/video.mp4. Review guides/shots/1169/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Swipe Up Tip Animation” for my current project. Look up OpenUI reference 1938281374 in library/index/shots.json and inspect library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/video.mp4. Review guides/references/1938281374/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ A looping onboarding tooltip designed to teach users a swipe-up gesture. A hand 
 
 </details>
 
-## Entry 1168
+<a id="entry-1168"></a>
+## Entry 1396779279
 
 **PhonePe Intro Onboarding Animation**　 ·　 [Play video](../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/video.mp4)　 ·　 2000 × 2000　 ·　 29.6 s
 
-[Design guide](../guides/shots/1168/DESIGN.md) · [App design](../guides/apps/phonepe-1590c80f/DESIGN.md)
+[Design guide](../guides/references/1396779279/DESIGN.md) · [App design](../guides/apps/phonepe-1590c80f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “PhonePe Intro Onboarding Animation” for my current project. Read Shots ID 1168 in library/index/shots.json and inspect library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/video.mp4. Review guides/shots/1168/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “PhonePe Intro Onboarding Animation” for my current project. Look up OpenUI reference 1396779279 in library/index/shots.json and inspect library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/video.mp4. Review guides/references/1396779279/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ The onboarding flow starts with a welcoming screen where text and a mockup devic
 
 </details>
 
-## Entry 1166
+<a id="entry-1166"></a>
+## Entry 1549975219
 
 **Vakitler List Fade In Interaction**　 ·　 [Play video](../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1166/DESIGN.md) · [App design](../guides/apps/vakitler-e33eb9cb/DESIGN.md)
+[Design guide](../guides/references/1549975219/DESIGN.md) · [App design](../guides/apps/vakitler-e33eb9cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vakitler List Fade In Interaction” for my current project. Read Shots ID 1166 in library/index/shots.json and inspect library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4. Review guides/shots/1166/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vakitler List Fade In Interaction” for my current project. Look up OpenUI reference 1549975219 in library/index/shots.json and inspect library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4. Review guides/references/1549975219/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ Upon loading, a list of prayer times slides up from the bottom of the screen whi
 
 </details>
 
-## Entry 1165
+<a id="entry-1165"></a>
+## Entry 1723550587
 
 **Duolingo Came Back Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/1165/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1723550587/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Came Back Animation” for my current project. Read Shots ID 1165 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/video.mp4. Review guides/shots/1165/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Came Back Animation” for my current project. Look up OpenUI reference 1723550587 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/video.mp4. Review guides/references/1723550587/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ Upon opening the screen, the sleeping mascot Duo is shown resting on the floor. 
 
 </details>
 
-## Entry 1164
+<a id="entry-1164"></a>
+## Entry 1317191534
 
 **Perplexity Number Flip Animation**　 ·　 [Play video](../library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1164/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1317191534/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Number Flip Animation” for my current project. Read Shots ID 1164 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/video.mp4. Review guides/shots/1164/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Number Flip Animation” for my current project. Look up OpenUI reference 1317191534 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1164-perplexity-number-flip-animation/video.mp4. Review guides/references/1317191534/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This interaction showcases two distinct motion designs within Perplexity. First,
 
 </details>
 
-## Entry 1163
+<a id="entry-1163"></a>
+## Entry 1390079480
 
 **Toss Verification Code Shimmer Animation**　 ·　 [Play video](../library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1163/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/references/1390079480/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Toss Verification Code Shimmer Animation” for my current project. Read Shots ID 1163 in library/index/shots.json and inspect library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/video.mp4. Review guides/shots/1163/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Toss Verification Code Shimmer Animation” for my current project. Look up OpenUI reference 1390079480 in library/index/shots.json and inspect library/by-app/Toss/shots/1163-toss-verification-code-shimmer-animation/video.mp4. Review guides/references/1390079480/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ On the verification code entry screen, the six empty input boxes feature a conti
 
 </details>
 
-## Entry 1170
+<a id="entry-1170"></a>
+## Entry 1769846050
 
 **Moonlitt Intro Scale In Animation**　 ·　 [Play video](../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1170/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md)
+[Design guide](../guides/references/1769846050/DESIGN.md) · [App design](../guides/apps/moonlitt-028c01fa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Moonlitt Intro Scale In Animation” for my current project. Read Shots ID 1170 in library/index/shots.json and inspect library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4. Review guides/shots/1170/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Moonlitt Intro Scale In Animation” for my current project. Look up OpenUI reference 1769846050 in library/index/shots.json and inspect library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4. Review guides/references/1769846050/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

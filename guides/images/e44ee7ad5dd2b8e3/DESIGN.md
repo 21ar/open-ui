@@ -1,4 +1,4 @@
-# Shots 0555 · Airbnb Host Reveal Animation · Poster
+# Shots 1156432232 · Airbnb Host Reveal Animation · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0555 · Airbnb Host Reveal Animation](../../shots/0555/DESIGN.md)
+- Poster · [Shots 1156432232 · Airbnb Host Reveal Animation](../../references/1156432232/DESIGN.md)
 
 Upon tapping the host avatar on a listing card, a floating profile card emerges with a subtle spring. The card then seamlessly expands into a full-screen view, with the host&#x27;s avatar, name, and key stats scaling and repositioning fluidly. The detailed list of host attributes slides up from the bottom with a staggered fade-in, while the background content dims. When dismissed, the transition reverses, shrinking the profile view back into the original listing screen.
 

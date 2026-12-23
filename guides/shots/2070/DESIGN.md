@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LEGO](../../apps/lego-db1439f4/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2070)
+[Open UI](../../../README.md) · [LEGO](../../apps/lego-db1439f4/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1643463131)
 
-# Shots 2070 · LEGO Timelapse Slider Interaction
+# Shots 1643463131 · LEGO Timelapse Slider Interaction
 
 [<img src="../../../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/video.mp4)
 

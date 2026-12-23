@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Cadmus](../../apps/cadmus-3be26189/DESIGN.md)
-- Supporting image · [Motion 146 · Cadmus by Lovework Studio](../../motion/146/DESIGN.md)
+- Supporting image · [Motion 4790664550 · Cadmus by Lovework Studio](../../references/4790664550/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

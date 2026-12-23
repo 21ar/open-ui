@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MLB](../../apps/mlb-d4983f92/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-142)
+[Open UI](../../../README.md) · [MLB](../../apps/mlb-d4983f92/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4251409533)
 
-# Motion 142 · MLB by Mother Design
+# Motion 4251409533 · MLB by Mother Design
 
 [<img src="../../../library/by-app/MLB/motion/142-mlb-by-mother-design/image-2.png" width="260" alt="Reference">](../../../library/by-app/MLB/motion/142-mlb-by-mother-design/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1098)
+[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1555439028)
 
-# Shots 1098 · Queue Dropdown Wiggle Animation
+# Shots 1555439028 · Queue Dropdown Wiggle Animation
 
 [<img src="../../../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1918 · Kuvera Onboarding Animation · Poster
+# Shots 1748186392 · Kuvera Onboarding Animation · Poster
 
 <img src="../../../library/by-app/Kuvera/shots/1918-kuvera-onboarding-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1918 · Kuvera Onboarding Animation](../../shots/1918/DESIGN.md)
+- Poster · [Shots 1748186392 · Kuvera Onboarding Animation](../../references/1748186392/DESIGN.md)
 
 This onboarding flow for the Kuvera app uses a sophisticated transition style where each screen blurs out of focus while the next screen blurs into clarity. The sequence showcases various app features, unified wealth views, investment patterns, and portfolio insights, through centered typography and floating UI cards. The primary motion mechanism is a heavy Gaussian defocus effect combined with opacity changes, creating a calm and premium feel that avoids traditional sliding or wiping movements.
 

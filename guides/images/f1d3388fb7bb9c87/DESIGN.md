@@ -1,4 +1,4 @@
-# Shots 0260 · Nike Run Club Achievements · Poster
+# Shots 1355925763 · Nike Run Club Achievements · Poster
 
 <img src="../../../library/by-app/Nike%20Run%20Club/shots/0260-nike-run-club-achievements/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0260 · Nike Run Club Achievements](../../shots/0260/DESIGN.md)
+- Poster · [Shots 1355925763 · Nike Run Club Achievements](../../references/1355925763/DESIGN.md)
 
 In the Nike Run Club app, tapping an achievement card from a horizontal carousel triggers a seamless fullscreen expansion. The tapped card&#x27;s vibrant neon background scales up rapidly to fill the entire viewport, masking out the main list. Once fullscreen, the achievement badge, title, and description fade and slide up into place. Users can then swipe horizontally to navigate between different unlocked achievements in a story-like presentation, with smooth slide transitions and subtle parallax on the badges.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1798)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1936691379)
 
-# Shots 1798 · Duolingo Mascot Mustache Animation
+# Shots 1936691379 · Duolingo Mascot Mustache Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1798-duolingo-mascot-mustache-animation/video.mp4)
 

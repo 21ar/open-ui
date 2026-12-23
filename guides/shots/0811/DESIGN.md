@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0811)
+[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1696092644)
 
-# Shots 0811 · Airlearn Topic Completion Confetti Animation
+# Shots 1696092644 · Airlearn Topic Completion Confetti Animation
 
 [<img src="../../../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/video.mp4)
 

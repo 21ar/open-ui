@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0044)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1136715592)
 
-# Shots 0044 · Apple Music Lyrics Interaction
+# Shots 1136715592 · Apple Music Lyrics Interaction
 
 [<img src="../../../library/by-app/Music/shots/0044-apple-music-lyrics-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/0044-apple-music-lyrics-interaction/video.mp4)
 

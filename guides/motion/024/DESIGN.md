@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Skyline](../../apps/skyline-cc533875/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-024)
+[Open UI](../../../README.md) · [Skyline](../../apps/skyline-cc533875/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4384827615)
 
-# Motion 024 · Skyline by Mude
+# Motion 4384827615 · Skyline by Mude
 
 [<img src="../../../library/by-app/Skyline/motion/024-skyline-by-mude/image-1.png" width="260" alt="Reference">](../../../library/by-app/Skyline/motion/024-skyline-by-mude/video.mp4)
 

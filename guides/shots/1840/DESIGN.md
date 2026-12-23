@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1840)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1628590737)
 
-# Shots 1840 · Duolingo Super Offer Fireworks Sheet Animation
+# Shots 1628590737 · Duolingo Super Offer Fireworks Sheet Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/video.mp4)
 

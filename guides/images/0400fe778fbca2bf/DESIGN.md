@@ -1,4 +1,4 @@
-# Shots 0141 · Retro Get Started · Poster
+# Shots 1278536886 · Retro Get Started · Poster
 
 <img src="../../../library/by-app/Retro/shots/0141-retro-get-started/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0141 · Retro Get Started](../../shots/0141/DESIGN.md)
+- Poster · [Shots 1278536886 · Retro Get Started](../../references/1278536886/DESIGN.md)
 
 The onboarding screen features an automatic carousel showcasing different brand pillars. A highly tactile, 3D rendered &#x27;R&#x27; logo changes its material (metallic silver, glossy red, vibrant gradient) and slides dynamically from various directions (left, right, top, bottom) with a bouncy, springy overshoot. Simultaneously, the subtitle text crossfades to match the corresponding theme, creating an energetic and premium introduction to the app.
 

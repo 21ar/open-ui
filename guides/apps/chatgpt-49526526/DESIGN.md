@@ -8,6 +8,8 @@
 
 ChatGPT provides users with conversational AI, image generation, and voice features from OpenAI. The interactions feature horizontal card carousels, vertical sliders, and morphing voice orbs.
 
+**OpenUI reference:** 2174627008
+
 ## Interaction vocabulary
 
 14 distinct recordings · median clip length 7.26 s
@@ -16,26 +18,26 @@ AI (14) · Button (8) · Chat (8) · Morph (8) · Assistant (7) · Fade (7) · S
 
 ## Input and response
 
-- [Shots 0052](../../shots/0052/DESIGN.md) · The interaction begins with a tap on the voice icon, transitioning the interface into a dark, immersive voice mode.
-- [Shots 0600](../../shots/0600/DESIGN.md) · The page indicator dots update in sync with the swipe gesture, providing clear spatial feedback during the selection process.
-- [Shots 0908](../../shots/0908/DESIGN.md) · Upon tapping the &#x27;Share&#x27; button, the button transitions into an active loading state.
-- [Shots 1752](../../shots/1752/DESIGN.md) · An engaging, gamified interaction where the user rubs or scribbles across a misty, frosted gradient area to reveal a hidden text prediction.
+- [Shots 1369893032](../../references/1369893032/DESIGN.md) · The interaction begins with a tap on the voice icon, transitioning the interface into a dark, immersive voice mode.
+- [Shots 1212481100](../../references/1212481100/DESIGN.md) · The page indicator dots update in sync with the swipe gesture, providing clear spatial feedback during the selection process.
+- [Shots 1406669000](../../references/1406669000/DESIGN.md) · Upon tapping the &#x27;Share&#x27; button, the button transitions into an active loading state.
+- [Shots 1378157725](../../references/1378157725/DESIGN.md) · An engaging, gamified interaction where the user rubs or scribbles across a misty, frosted gradient area to reveal a hidden text prediction.
 
 ## Patterns to study
 
-### [ChatGPT Choose Voice Swipe Interaction](../../shots/0600/DESIGN.md)
+### [ChatGPT Choose Voice Swipe Interaction](../../references/1212481100/DESIGN.md)
 
 [<img src="../../../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4)
 
 In the ChatGPT onboarding flow, users select an assistant voice by swiping horizontally. Each voice option is represented by a beautiful, fluid 3D-like orb that dynamically morphs, undulates, and pulses to simulate vocal energy while the corresponding audio sample plays. Swiping triggers a smooth horizontal slide transition for the orb, accompanied by a clean crossfade for the voice name and description. The page indicator dots update in sync with the swipe gesture, providing clear spatial feedback during the selection process.
 
-### [ChatGPT Your Year Chat Stats Flip Animation](../../shots/1753/DESIGN.md)
+### [ChatGPT Your Year Chat Stats Flip Animation](../../references/1940858377/DESIGN.md)
 
 [<img src="../../../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4)
 
 Six circular cards featuring the ChatGPT logo flip in a staggered sequence to reveal personalized usage statistics. The 3D rotation features a subtle spring bounce upon completion, creating an engaging recap experience.
 
-### [ChatGPT Listening](../../shots/0052/DESIGN.md)
+### [ChatGPT Listening](../../references/1369893032/DESIGN.md)
 
 [<img src="../../../library/by-app/ChatGPT/shots/0052-chatgpt-listening/image-0.png" width="184" alt="Reference">](../../../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4)
 
@@ -53,17 +55,17 @@ Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#FDFBFE`
 
 ## All examples
 
-- [Shots 2200 · ChatGPT New Chat Drag Up Gesture Animation](../../shots/2200/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2200-chatgpt-new-chat-drag-up-gesture-animation/video.mp4)
-- [Shots 2193 · ChatGPT Dot 3D Mascot Light Onboarding Animation](../../shots/2193/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/video.mp4)
-- [Shots 2192 · ChatGPT Dot 3D Mascot Dark Onboarding Animation](../../shots/2192/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/video.mp4)
-- [Shots 2064 · ChatGPT Plus Get Started Value Prop Story Interaction](../../shots/2064/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/video.mp4)
-- [Shots 2053 · ChatGPT Model Intensity Slider Interaction](../../shots/2053/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2053-chatgpt-model-intensity-slider-interaction/video.mp4)
-- [Shots 2039 · ChatGPT Voice Blob Gradient Interaction](../../shots/2039/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/video.mp4)
-- [Shots 1977 · ChatGPT Intelligence Picker Long Press Slider Interaction](../../shots/1977/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/video.mp4)
-- [Shots 1836 · ChatGPT Your Year Outro Cards Swipe Interaction](../../shots/1836/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/video.mp4)
-- [Shots 1753 · ChatGPT Your Year Chat Stats Flip Animation](../../shots/1753/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4)
-- [Shots 1752 · ChatGPT Your Year Scribble Interaction](../../shots/1752/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/video.mp4)
-- [Shots 0908 · ChatGPT Export Button Fill Animation](../../shots/0908/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/video.mp4)
-- [Shots 0905 · ChatGPT Choose Santa Voice Animation](../../shots/0905/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4)
-- [Shots 0600 · ChatGPT Choose Voice Swipe Interaction](../../shots/0600/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4)
-- [Shots 0052 · ChatGPT Listening](../../shots/0052/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4)
+- [Shots 1182766116 · ChatGPT New Chat Drag Up Gesture Animation](../../references/1182766116/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2200-chatgpt-new-chat-drag-up-gesture-animation/video.mp4)
+- [Shots 1779835124 · ChatGPT Dot 3D Mascot Light Onboarding Animation](../../references/1779835124/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2193-chatgpt-dot-3d-mascot-light-onboarding-animation/video.mp4)
+- [Shots 1729999327 · ChatGPT Dot 3D Mascot Dark Onboarding Animation](../../references/1729999327/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/video.mp4)
+- [Shots 1874926392 · ChatGPT Plus Get Started Value Prop Story Interaction](../../references/1874926392/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/video.mp4)
+- [Shots 1226705455 · ChatGPT Model Intensity Slider Interaction](../../references/1226705455/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2053-chatgpt-model-intensity-slider-interaction/video.mp4)
+- [Shots 1334528278 · ChatGPT Voice Blob Gradient Interaction](../../references/1334528278/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/video.mp4)
+- [Shots 1784350657 · ChatGPT Intelligence Picker Long Press Slider Interaction](../../references/1784350657/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/video.mp4)
+- [Shots 1818151741 · ChatGPT Your Year Outro Cards Swipe Interaction](../../references/1818151741/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/video.mp4)
+- [Shots 1940858377 · ChatGPT Your Year Chat Stats Flip Animation](../../references/1940858377/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4)
+- [Shots 1378157725 · ChatGPT Your Year Scribble Interaction](../../references/1378157725/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/video.mp4)
+- [Shots 1406669000 · ChatGPT Export Button Fill Animation](../../references/1406669000/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/video.mp4)
+- [Shots 1300099451 · ChatGPT Choose Santa Voice Animation](../../references/1300099451/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4)
+- [Shots 1212481100 · ChatGPT Choose Voice Swipe Interaction](../../references/1212481100/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4)
+- [Shots 1369893032 · ChatGPT Listening](../../references/1369893032/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4)

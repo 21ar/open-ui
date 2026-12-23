@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-2127)
+[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1008150349)
 
-# Shots 2127 · Runmo Splash Animation
+# Shots 1008150349 · Runmo Splash Animation
 
 [<img src="../../../library/by-app/Runmo/shots/2127-runmo-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runmo/shots/2127-runmo-splash-animation/video.mp4)
 

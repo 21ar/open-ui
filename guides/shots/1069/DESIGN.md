@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1069)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1657702599)
 
-# Shots 1069 · Revolut Card Reader Hero Animation
+# Shots 1657702599 · Revolut Card Reader Hero Animation
 
 [<img src="../../../library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1069-revolut-card-reader-hero-animation/video.mp4)
 

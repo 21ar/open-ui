@@ -1,4 +1,4 @@
-# Shots 0015 · Instagram Post Slide Interaction · Poster
+# Shots 1324942783 · Instagram Post Slide Interaction · Poster
 
 <img src="../../../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0015 · Instagram Post Slide Interaction](../../shots/0015/DESIGN.md)
+- Poster · [Shots 1324942783 · Instagram Post Slide Interaction](../../references/1324942783/DESIGN.md)
 
 In Instagram&#x27;s post gallery, users can hold and slide directly on the pagination dots (the carousel indicator) to rapidly scrub through images. As the user drags horizontally, the carousel images slide in perfect synchronization with the finger movement, providing a highly responsive and tactile way to navigate multi-image posts without swiping the main image area.
 

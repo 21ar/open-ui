@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Melius](../../apps/melius-6927bfae/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-080)
+[Open UI](../../../README.md) · [Melius](../../apps/melius-6927bfae/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3162257272)
 
-# App Sites 080 · Melius Hero 3D Assets Explode Animation
+# App Sites 3162257272 · Melius Hero 3D Assets Explode Animation
 
 [<img src="../../../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4)
 

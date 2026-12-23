@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brainly](../../apps/brainly-d5d012a7/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0182)
+[Open UI](../../../README.md) · [Brainly](../../apps/brainly-d5d012a7/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1118894113)
 
-# Shots 0182 · Brainly Splash Expert Solution Story
+# Shots 1118894113 · Brainly Splash Expert Solution Story
 
 [<img src="../../../library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1941)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1500534312)
 
-# Shots 1941 · CRED Card Value Props Story Morph Sequence Animation
+# Shots 1500534312 · CRED Card Value Props Story Morph Sequence Animation
 
 [<img src="../../../library/by-app/CRED/shots/1941-cred-card-value-props-story-morph-sequence-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1941-cred-card-value-props-story-morph-sequence-animation/video.mp4)
 

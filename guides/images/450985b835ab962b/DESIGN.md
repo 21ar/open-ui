@@ -1,4 +1,4 @@
-# Shots 2133 · Runmo Fresh Start Loader Interaction · Poster
+# Shots 1743643988 · Runmo Fresh Start Loader Interaction · Poster
 
 <img src="../../../library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2133 · Runmo Fresh Start Loader Interaction](../../shots/2133/DESIGN.md)
+- Poster · [Shots 1743643988 · Runmo Fresh Start Loader Interaction](../../references/1743643988/DESIGN.md)
 
 The interaction begins with an ambient dark loading screen displaying &#x27;Importing your runs&#x27; above a filling horizontal progress pill. Upon completion, the text crossfades to &#x27;Rishi, All Set.&#x27; before dissolving into the main Activity dashboard. As the dashboard reveals, the circular goal dial draws an illuminated neon track from 0 to 31KM while the central metric rapidly counts up from 0KM to 31KM and the goal percentage updates simultaneously.
 

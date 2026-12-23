@@ -14,7 +14,7 @@ App (1) · Blue (1) · Digital (1) · Geometric (1) · Gradient (1) · Icons (1)
 
 ## Patterns to study
 
-### [Calendly by Smith &amp; Diction](../../motion/041/DESIGN.md)
+### [Calendly by Smith &amp; Diction](../../references/4959504450/DESIGN.md)
 
 [<img src="../../../library/by-app/Calendly/motion/041-calendly-by-smith-diction/image-2.png" width="184" alt="Reference">](../../../library/by-app/Calendly/motion/041-calendly-by-smith-diction/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#EFD4C6` `#E1E5E3` `#FAFBF9`
 
 ## All examples
 
-- [Motion 041 · Calendly by Smith &amp; Diction](../../motion/041/DESIGN.md) · [Video](../../../library/by-app/Calendly/motion/041-calendly-by-smith-diction/video.mp4)
+- [Motion 4959504450 · Calendly by Smith &amp; Diction](../../references/4959504450/DESIGN.md) · [Video](../../../library/by-app/Calendly/motion/041-calendly-by-smith-diction/video.mp4)

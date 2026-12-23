@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1915)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1483066862)
 
-# Shots 1915 · CRED Induslnd Credit Card Intro Video
+# Shots 1483066862 · CRED Induslnd Credit Card Intro Video
 
 [<img src="../../../library/by-app/CRED/shots/1915-cred-induslnd-credit-card-intro-video/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1915-cred-induslnd-credit-card-intro-video/video.mp4)
 

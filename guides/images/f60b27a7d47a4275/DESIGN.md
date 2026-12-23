@@ -1,4 +1,4 @@
-# Shots 1253 · Finma Private Secure Lock Onboarding Animation · Poster
+# Shots 1407630939 · Finma Private Secure Lock Onboarding Animation · Poster
 
 <img src="../../../library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1253 · Finma Private Secure Lock Onboarding Animation](../../shots/1253/DESIGN.md)
+- Poster · [Shots 1407630939 · Finma Private Secure Lock Onboarding Animation](../../references/1407630939/DESIGN.md)
 
 In this onboarding screen, a list of transaction cards representing user financial data smoothly shrinks, fades, and blurs. Simultaneously, it morphs into a stylized phone graphic while a padlock outline scales up and locks shut over it. This visually demonstrates the transition of raw data into a secure, encrypted state on the device.
 

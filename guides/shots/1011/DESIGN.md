@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1011)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1646545039)
 
-# Shots 1011 · Lake Greetings Card Unlock Animation
+# Shots 1646545039 · Lake Greetings Card Unlock Animation
 
 [<img src="../../../library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/video.mp4)
 

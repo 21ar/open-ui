@@ -1,4 +1,4 @@
-# Shots 0652 · Craft Zoom Slider Interaction · Poster
+# Shots 1654338123 · Craft Zoom Slider Interaction · Poster
 
 <img src="../../../library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0652 · Craft Zoom Slider Interaction](../../shots/0652/DESIGN.md)
+- Poster · [Shots 1654338123 · Craft Zoom Slider Interaction](../../references/1654338123/DESIGN.md)
 
 In the Craft document editor, tapping the zoom action reveals a horizontal slider composed of discrete dots representing text size levels. As the user drags or scrubs across the slider, the document&#x27;s typography scales up or down instantly. The text reflows smoothly without stuttering, providing immediate visual feedback of the layout changes. The slider handle snaps to each dot with subtle tactile-feeling transitions, and the text size transitions are fluid rather than stepped.
 

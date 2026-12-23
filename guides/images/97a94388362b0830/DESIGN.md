@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Northern Pasta Co.](../../apps/northern-pasta-co-c4a12e22/DESIGN.md)
-- Supporting image · [Motion 190 · Northern Pasta Co. by Roleplay](../../motion/190/DESIGN.md)
+- Supporting image · [Motion 4903759280 · Northern Pasta Co. by Roleplay](../../references/4903759280/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

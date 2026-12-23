@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Toss](../../apps/toss-94a4ce7d/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1220)
+[Open UI](../../../README.md) · [Toss](../../apps/toss-94a4ce7d/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1625659006)
 
-# Shots 1220 · Toss OTP Successful Animation
+# Shots 1625659006 · Toss OTP Successful Animation
 
 [<img src="../../../library/by-app/Toss/shots/1220-toss-otp-successful-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Toss/shots/1220-toss-otp-successful-animation/video.mp4)
 

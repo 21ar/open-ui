@@ -1,4 +1,4 @@
-# Shots 1311 · Honk Rock-Paper-Scissors Game Emoji Drop Interaction · Poster
+# Shots 1425225358 · Honk Rock-Paper-Scissors Game Emoji Drop Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1311-honk-rock-paper-scissors-game-emoji-drop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1311 · Honk Rock-Paper-Scissors Game Emoji Drop Interaction](../../shots/1311/DESIGN.md)
+- Poster · [Shots 1425225358 · Honk Rock-Paper-Scissors Game Emoji Drop Interaction](../../references/1425225358/DESIGN.md)
 
 When a player selects rock, paper, or scissors, a dense cascade of the corresponding emoji rains down from the top of the screen, bouncing and colliding using physics-based motion before clearing. Once the round resolves, the winner is announced, and their score badge increments with a playful, springy scale-up animation. The selection cards highlight on tap, and the game state transitions smoothly between rounds.
 

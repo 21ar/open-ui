@@ -8,6 +8,8 @@
 
 Compass is a navigation app for checking directions, latitude, longitude, and elevation. Its interactions feature responsive gyroscope dials and 3D directional arrows.
 
+**OpenUI reference:** 2281971446
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 17.41 s
@@ -16,18 +18,18 @@ Apple (2) · Color (2) · Gyroscope (2) · Reveal (2) · Spin (2) · Tap (2) · 
 
 ## Input and response
 
-- [Shots 0437](../../shots/0437/DESIGN.md) · As the user rotates the device, the 3D arrow and heading text update dynamically in real-time, driven by the gyroscope, before smoothly transitioning back to the full dial view.
-- [Shots 0469](../../shots/0469/DESIGN.md) · Tapping the dial locks a target bearing (marked with a white line and degree text).
+- [Shots 1787026837](../../references/1787026837/DESIGN.md) · As the user rotates the device, the 3D arrow and heading text update dynamically in real-time, driven by the gyroscope, before smoothly transitioning back to the full dial view.
+- [Shots 1365767495](../../references/1365767495/DESIGN.md) · Tapping the dial locks a target bearing (marked with a white line and degree text).
 
 ## Patterns to study
 
-### [Apple Compass Watch Gyroscope](../../shots/0437/DESIGN.md)
+### [Apple Compass Watch Gyroscope](../../references/1787026837/DESIGN.md)
 
 [<img src="../../../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/image-0.png" width="184" alt="Reference">](../../../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4)
 
 This interaction showcases the fluid transitions within the Apple Watch Compass app. It begins with a basic compass dial on a dark background. Upon interaction, the dial expands outwards to reveal granular degree markings, elevation, incline, and GPS coordinates. The interface then morphs into a clean, high-contrast white face before zooming in completely to display a bold, 3D red arrow. As the user rotates the device, the 3D arrow and heading text update dynamically in real-time, driven by the gyroscope, before smoothly transitioning back to the full dial view.
 
-### [Apple Compass Gyroscope](../../shots/0469/DESIGN.md)
+### [Apple Compass Gyroscope](../../references/1365767495/DESIGN.md)
 
 [<img src="../../../library/by-app/Compass/shots/0469-apple-compass-gyroscope/image-0.png" width="184" alt="Reference">](../../../library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#000001` `#010002` `#EFEBEE`
 
 ## All examples
 
-- [Shots 0469 · Apple Compass Gyroscope](../../shots/0469/DESIGN.md) · [Video](../../../library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4)
-- [Shots 0437 · Apple Compass Watch Gyroscope](../../shots/0437/DESIGN.md) · [Video](../../../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4)
+- [Shots 1365767495 · Apple Compass Gyroscope](../../references/1365767495/DESIGN.md) · [Video](../../../library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4)
+- [Shots 1787026837 · Apple Compass Watch Gyroscope](../../references/1787026837/DESIGN.md) · [Video](../../../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4)

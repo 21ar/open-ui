@@ -1,4 +1,4 @@
-# Shots 1770 · Duolingo Combo Thunder Mascot Fall Animation · Poster
+# Shots 1304053667 · Duolingo Combo Thunder Mascot Fall Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1770 · Duolingo Combo Thunder Mascot Fall Animation](../../shots/1770/DESIGN.md)
+- Poster · [Shots 1304053667 · Duolingo Combo Thunder Mascot Fall Animation](../../references/1304053667/DESIGN.md)
 
 Upon successfully completing a chess puzzle, the mascot drops down from his speech bubble perch with a gravity-defying fall, landing triumphantly on top of a newly revealed bottom sheet. Simultaneously, a combo bar at the top flashes and increments with a thunder effect, confetti bursts from the bottom, and a success bottom sheet slides up with a green continue button. The mascot&#x27;s fall is bouncy and playful, perfectly synchronized with the haptic-like visual feedback of the UI elements.
 

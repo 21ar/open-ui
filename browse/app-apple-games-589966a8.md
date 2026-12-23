@@ -4,7 +4,7 @@
 
 # Apple Games
 
-[Read DESIGN.md](../guides/apps/apple-games-589966a8/DESIGN.md)
+**Reference 2445973034** · [Read DESIGN.md](../guides/references/2445973034/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-games-589966a8.md"><strong>Apple Games</strong></a><br><a href="../browse/shots-30.md#entry-1596">Apple Games Header Carousel Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-games-589966a8.md"><strong>Apple Games</strong></a><br><a href="../browse/shots-30.md#entry-1529425763">Apple Games Header Carousel Swipe Interaction</a></td></tr>
 </table>
 

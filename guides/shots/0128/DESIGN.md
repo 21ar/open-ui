@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0128)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1152666142)
 
-# Shots 0128 · Monopoly Go Event Rewards
+# Shots 1152666142 · Monopoly Go Event Rewards
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0128-monopoly-go-event-rewards/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0128-monopoly-go-event-rewards/video.mp4)
 

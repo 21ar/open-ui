@@ -1,4 +1,4 @@
-# Shots 0274 · Duolingo Streak Commit and Rewards · Poster
+# Shots 1362835624 · Duolingo Streak Commit and Rewards · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0274 · Duolingo Streak Commit and Rewards](../../shots/0274/DESIGN.md)
+- Poster · [Shots 1362835624 · Duolingo Streak Commit and Rewards](../../references/1362835624/DESIGN.md)
 
 This flow guides users through confirming their daily streak, setting a commitment goal, unlocking a streak freeze, and claiming a daily quest reward. It uses bouncy spring transitions, horizontal page slides, and playful character animations.
 

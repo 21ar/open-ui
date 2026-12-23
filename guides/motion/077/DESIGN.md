@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Rivian](../../apps/rivian-5087aa0e/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-077)
+[Open UI](../../../README.md) · [Rivian](../../apps/rivian-5087aa0e/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4889383569)
 
-# Motion 077 · Rivian by Pentagram
+# Motion 4889383569 · Rivian by Pentagram
 
 [<img src="../../../library/by-app/Rivian/motion/077-rivian-by-pentagram/image-2.png" width="260" alt="Reference">](../../../library/by-app/Rivian/motion/077-rivian-by-pentagram/video.mp4)
 

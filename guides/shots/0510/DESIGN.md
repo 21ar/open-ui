@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Miles](../../apps/miles-5fa6c403/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-0510)
+[Open UI](../../../README.md) · [Miles](../../apps/miles-5fa6c403/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1175500111)
 
-# Shots 0510 · Miles Graph Scroll Interaction
+# Shots 1175500111 · Miles Graph Scroll Interaction
 
 [<img src="../../../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4)
 

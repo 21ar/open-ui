@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1522)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1969117841)
 
-# Shots 1522 · Grok Voice Speed Slider Interaction
+# Shots 1969117841 · Grok Voice Speed Slider Interaction
 
 [<img src="../../../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4)
 

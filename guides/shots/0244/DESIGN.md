@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0244)
+[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1118790957)
 
-# Shots 0244 · Tilt OTP Verified
+# Shots 1118790957 · Tilt OTP Verified
 
 [<img src="../../../library/by-app/Tilt/shots/0244-tilt-otp-verified/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tilt/shots/0244-tilt-otp-verified/video.mp4)
 

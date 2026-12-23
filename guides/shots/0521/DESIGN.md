@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0521)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1159301164)
 
-# Shots 0521 · [untitled] Browse Cards 3D Transform
+# Shots 1159301164 · [untitled] Browse Cards 3D Transform
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/video.mp4)
 

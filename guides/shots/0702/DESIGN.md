@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LottieFiles](../../apps/lottiefiles-f92933ac/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0702)
+[Open UI](../../../README.md) · [LottieFiles](../../apps/lottiefiles-f92933ac/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1252077177)
 
-# Shots 0702 · LottieFiles Splash
+# Shots 1252077177 · LottieFiles Splash
 
 [<img src="../../../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/video.mp4)
 

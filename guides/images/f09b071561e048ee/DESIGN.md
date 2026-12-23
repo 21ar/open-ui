@@ -1,4 +1,4 @@
-# Shots 0771 · Google Gemini Logo Drop Animation · Poster
+# Shots 1356051359 · Google Gemini Logo Drop Animation · Poster
 
 <img src="../../../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0771 · Google Gemini Logo Drop Animation](../../shots/0771/DESIGN.md)
+- Poster · [Shots 1356051359 · Google Gemini Logo Drop Animation](../../references/1356051359/DESIGN.md)
 
 Upon entering the Gemini Live state, the iconic four-pointed sparkle logo drops down from the center of the screen. As it falls, it seamlessly morphs and expands into a vibrant, fluidly glowing wave at the bottom, representing the active voice assistant. Simultaneously, the UI controls (Hold and End buttons) and a top informational banner fade into place, establishing a clean, futuristic voice interface.
 

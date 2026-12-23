@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/MachineX/motion/081-machinex-by-koto/video.mp4"><img src="../library/by-app/MachineX/motion/081-machinex-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-machinex-bfe9d521.md"><strong>MachineX</strong></a><br><a href="../browse/motion.md#entry-081">MachineX by Koto</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/MachineX/motion/081-machinex-by-koto/video.mp4"><img src="../library/by-app/MachineX/motion/081-machinex-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-machinex-bfe9d521.md"><strong>MachineX</strong></a><br><a href="../browse/motion.md#entry-4722159544">MachineX by Koto</a></td></tr>
 </table>
 

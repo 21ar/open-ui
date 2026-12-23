@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0649)
+[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1760224540)
 
-# Shots 0649 · Apple Fitness Effort Slider
+# Shots 1760224540 · Apple Fitness Effort Slider
 
 [<img src="../../../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/video.mp4)
 

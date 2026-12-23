@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1585)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1778697632)
 
-# Shots 1585 · Duolingo Match Complete Duo Sparkle Animation
+# Shots 1778697632 · Duolingo Match Complete Duo Sparkle Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/video.mp4)
 

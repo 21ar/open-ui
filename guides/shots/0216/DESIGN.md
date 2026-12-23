@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0216)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1521514443)
 
-# Shots 0216 · CRED Rewards Spin
+# Shots 1521514443 · CRED Rewards Spin
 
 [<img src="../../../library/by-app/CRED/shots/0216-cred-rewards-spin/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0216-cred-rewards-spin/video.mp4)
 

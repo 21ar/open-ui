@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Letter Flow](../../apps/letter-flow-fb200560/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1653)
+[Open UI](../../../README.md) · [Letter Flow](../../apps/letter-flow-fb200560/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1975148612)
 
-# Shots 1653 · Letter Flow Drag Interaction
+# Shots 1975148612 · Letter Flow Drag Interaction
 
 [<img src="../../../library/by-app/Letter%20Flow/shots/1653-letter-flow-drag-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Letter%20Flow/shots/1653-letter-flow-drag-interaction/video.mp4)
 

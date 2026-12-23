@@ -8,6 +8,8 @@
 
 Captions is a video editor that uses artificial intelligence to generate content and cut scenes for creators. Interactions use dynamic theme color changes, interactive text crossfades, and sliding bottom sheets.
 
+**OpenUI reference:** 2956459072
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 7.72 s
@@ -16,26 +18,26 @@ Button (5) · Fade (5) · Slide (4) · Tap (4) · Card (3) · AI (2) · Bottom S
 
 ## Input and response
 
-- [Shots 0611](../../shots/0611/DESIGN.md) · Upon tapping the &#x27;AI Twin&#x27; button, the interface transitions to a &#x27;Browse&#x27; screen using a standard iOS push animation, sliding the new screen in from the right while fading out the previous view.
-- [Shots 0612](../../shots/0612/DESIGN.md) · When the user taps the &#x27;Create&#x27; button, a bottom sheet slides up from the bottom of the screen while the background dims.
-- [Shots 0613](../../shots/0613/DESIGN.md) · Tapping a tab triggers a smooth sliding selector pill, while the accent colors of the primary button, background glow, badges, and text highlights morph simultaneously.
-- [Shots 1781](../../shots/1781/DESIGN.md) · Tapping the action button triggers a blurred video card with a circular loading spinner that smoothly resolves into a sharp video preview.
+- [Shots 1491524702](../../references/1491524702/DESIGN.md) · Upon tapping the &#x27;AI Twin&#x27; button, the interface transitions to a &#x27;Browse&#x27; screen using a standard iOS push animation, sliding the new screen in from the right while fading out the previous view.
+- [Shots 1179661504](../../references/1179661504/DESIGN.md) · When the user taps the &#x27;Create&#x27; button, a bottom sheet slides up from the bottom of the screen while the background dims.
+- [Shots 1325396932](../../references/1325396932/DESIGN.md) · Tapping a tab triggers a smooth sliding selector pill, while the accent colors of the primary button, background glow, badges, and text highlights morph simultaneously.
+- [Shots 1666821788](../../references/1666821788/DESIGN.md) · Tapping the action button triggers a blurred video card with a circular loading spinner that smoothly resolves into a sharp video preview.
 
 ## Patterns to study
 
-### [Captions Intro Text Fade Typing Emoji Pop Animation](../../shots/1781/DESIGN.md)
+### [Captions Intro Text Fade Typing Emoji Pop Animation](../../references/1666821788/DESIGN.md)
 
 [<img src="../../../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/video.mp4)
 
 The onboarding sequence begins with a series of smooth text crossfades that introduce the app&#x27;s value proposition. A keyboard slides up, and simulated typing populates the prompt input. Tapping the action button triggers a blurred video card with a circular loading spinner that smoothly resolves into a sharp video preview. After customizing the environment and editing styles, a playful burst of heart emojis pops up from the bottom of the video frame with bouncy, staggered scaling.
 
-### [Captions Pricing Tabs Theme Change](../../shots/0613/DESIGN.md)
+### [Captions Pricing Tabs Theme Change](../../references/1325396932/DESIGN.md)
 
 [<img src="../../../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/image-0.png" width="184" alt="Reference">](../../../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4)
 
 When switching between pricing tiers (PRO, MAX, and SCALE), the entire screen&#x27;s theme color dynamically transitions. Tapping a tab triggers a smooth sliding selector pill, while the accent colors of the primary button, background glow, badges, and text highlights morph simultaneously. The content within the pricing card crossfades and slides horizontally, creating a highly polished and distinct visual identity for each subscription tier.
 
-### [Captions Create Sheet Interaction](../../shots/0612/DESIGN.md)
+### [Captions Create Sheet Interaction](../../references/1179661504/DESIGN.md)
 
 [<img src="../../../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4)
 
@@ -53,8 +55,8 @@ Frequently sampled colors across the clips include `#000001` `#051B21` `#202125`
 
 ## All examples
 
-- [Shots 1782 · Captions Pricing Tab Theme Change Interaction](../../shots/1782/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/video.mp4)
-- [Shots 1781 · Captions Intro Text Fade Typing Emoji Pop Animation](../../shots/1781/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/video.mp4)
-- [Shots 0613 · Captions Pricing Tabs Theme Change](../../shots/0613/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4)
-- [Shots 0612 · Captions Create Sheet Interaction](../../shots/0612/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4)
-- [Shots 0611 · Captions AI Creators Intro Shuffle](../../shots/0611/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/video.mp4)
+- [Shots 1523316459 · Captions Pricing Tab Theme Change Interaction](../../references/1523316459/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/video.mp4)
+- [Shots 1666821788 · Captions Intro Text Fade Typing Emoji Pop Animation](../../references/1666821788/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/video.mp4)
+- [Shots 1325396932 · Captions Pricing Tabs Theme Change](../../references/1325396932/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4)
+- [Shots 1179661504 · Captions Create Sheet Interaction](../../references/1179661504/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4)
+- [Shots 1491524702 · Captions AI Creators Intro Shuffle](../../references/1491524702/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/video.mp4)

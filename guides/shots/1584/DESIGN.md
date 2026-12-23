@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1584)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1475923389)
 
-# Shots 1584 · The Outsiders Sleep Goal Slider Interaction
+# Shots 1475923389 · The Outsiders Sleep Goal Slider Interaction
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/video.mp4)
 

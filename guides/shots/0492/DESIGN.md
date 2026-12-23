@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0492)
+[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1934932376)
 
-# Shots 0492 · Dtd Sounds Pomodoro Timer Slider Interaction
+# Shots 1934932376 · Dtd Sounds Pomodoro Timer Slider Interaction
 
 [<img src="../../../library/by-app/Dtd%20Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dtd%20Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/video.mp4)
 

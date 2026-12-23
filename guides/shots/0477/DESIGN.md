@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0477)
+[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1248872236)
 
-# Shots 0477 · Nike Run Club Send a Cheer
+# Shots 1248872236 · Nike Run Club Send a Cheer
 
 [<img src="../../../library/by-app/Nike%20Run%20Club/shots/0477-nike-run-club-send-a-cheer/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nike%20Run%20Club/shots/0477-nike-run-club-send-a-cheer/video.mp4)
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/video.mp4"><img src="../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-joby-aviation-b848d035.md"><strong>Joby Aviation</strong></a><br><a href="../browse/motion-4.md#entry-023">Joby Aviation by TinyWins</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/video.mp4"><img src="../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-joby-aviation-b848d035.md"><strong>Joby Aviation</strong></a><br><a href="../browse/motion-4.md#entry-4496788375">Joby Aviation by TinyWins</a></td></tr>
 </table>
 

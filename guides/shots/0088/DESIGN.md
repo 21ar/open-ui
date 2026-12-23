@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Globetrotter](../../apps/globetrotter-0f453403/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0088)
+[Open UI](../../../README.md) · [Globetrotter](../../apps/globetrotter-0f453403/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1130451690)
 
-# Shots 0088 · Globetrotter Search Interaction
+# Shots 1130451690 · Globetrotter Search Interaction
 
 [<img src="../../../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/video.mp4)
 

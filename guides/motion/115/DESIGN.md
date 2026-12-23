@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Benifex](../../apps/benifex-25dc8a96/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-115)
+[Open UI](../../../README.md) · [Benifex](../../apps/benifex-25dc8a96/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4425068859)
 
-# Motion 115 · Benifex by For Different
+# Motion 4425068859 · Benifex by For Different
 
 [<img src="../../../library/by-app/Benifex/motion/115-benifex-by-for-different/image-2.png" width="260" alt="Reference">](../../../library/by-app/Benifex/motion/115-benifex-by-for-different/video.mp4)
 

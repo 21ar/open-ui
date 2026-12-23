@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dough Eyes](../../apps/dough-eyes-1fa49011/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-098)
+[Open UI](../../../README.md) · [Dough Eyes](../../apps/dough-eyes-1fa49011/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4963435899)
 
-# Motion 098 · Dough Eyes by Love and Money
+# Motion 4963435899 · Dough Eyes by Love and Money
 
 [<img src="../../../library/by-app/Dough%20Eyes/motion/098-dough-eyes-by-loveandmoney/image-2.png" width="260" alt="Reference">](../../../library/by-app/Dough%20Eyes/motion/098-dough-eyes-by-loveandmoney/video.mp4)
 

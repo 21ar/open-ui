@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1495)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1648312633)
 
-# Shots 1495 · Fold Calculator Morph In Out of Sheet Interaction
+# Shots 1648312633 · Fold Calculator Morph In Out of Sheet Interaction
 
 [<img src="../../../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/video.mp4)
 

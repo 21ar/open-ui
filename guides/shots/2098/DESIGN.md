@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2098)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1955483596)
 
-# Shots 2098 · CRED Swipe to Pay Interaction
+# Shots 1955483596 · CRED Swipe to Pay Interaction
 
 [<img src="../../../library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/2098-cred-swipe-to-pay-interaction/video.mp4)
 

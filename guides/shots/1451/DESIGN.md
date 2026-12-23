@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [VEED](../../apps/veed-6d726ca0/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1451)
+[Open UI](../../../README.md) · [VEED](../../apps/veed-6d726ca0/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1643064986)
 
-# Shots 1451 · VEED Splash
+# Shots 1643064986 · VEED Splash
 
 [<img src="../../../library/by-app/VEED/shots/1451-veed-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/VEED/shots/1451-veed-splash/video.mp4)
 

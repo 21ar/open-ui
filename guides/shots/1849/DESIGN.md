@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1849)
+[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1151903453)
 
-# Shots 1849 · Eimi Card Move from Sheet to Page Interaction
+# Shots 1151903453 · Eimi Card Move from Sheet to Page Interaction
 
 [<img src="../../../library/by-app/Eimi/shots/1849-eimi-card-move-from-sheet-to-page-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Eimi/shots/1849-eimi-card-move-from-sheet-to-page-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0377 · Freeletics Coach Setup Loader · Poster
+# Shots 1358038699 · Freeletics Coach Setup Loader · Poster
 
 <img src="../../../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0377 · Freeletics Coach Setup Loader](../../shots/0377/DESIGN.md)
+- Poster · [Shots 1358038699 · Freeletics Coach Setup Loader](../../references/1358038699/DESIGN.md)
 
 The interaction begins with a splash screen featuring the Freeletics logo, which transitions into a personalized setup screen. A circular dot loader spins continuously at the top. Below, three checklist items represent the setup progress. Each item starts with a three-dot loading animation that pulses. Once an item completes, the dots crossfade into a checkmark icon that scales up with a subtle spring bounce. This sequential transition guides the user through the automated setup process, providing clear visual feedback of progress.
 

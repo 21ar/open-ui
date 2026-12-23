@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0438)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1031079627)
 
-# Shots 0438 · Telegram Pull Up to Jump Channel Interaction
+# Shots 1031079627 · Telegram Pull Up to Jump Channel Interaction
 
 [<img src="../../../library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/video.mp4)
 

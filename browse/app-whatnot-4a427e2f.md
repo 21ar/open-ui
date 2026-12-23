@@ -4,7 +4,7 @@
 
 # Whatnot
 
-[Read DESIGN.md](../guides/apps/whatnot-4a427e2f/DESIGN.md)
+**Reference 2631915737** · [Read DESIGN.md](../guides/references/2631915737/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4"><img src="../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatnot-4a427e2f.md"><strong>Whatnot</strong></a><br><a href="../browse/shots-84.md#entry-2132">Whatnot Splash Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4"><img src="../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatnot-4a427e2f.md"><strong>Whatnot</strong></a><br><a href="../browse/shots-84.md#entry-1009572936">Whatnot Splash Animation</a></td></tr>
 </table>
 

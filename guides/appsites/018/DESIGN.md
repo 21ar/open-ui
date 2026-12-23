@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dub](../../apps/dub-a40af3a7/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-018)
+[Open UI](../../../README.md) · [Dub](../../apps/dub-a40af3a7/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3693817377)
 
-# App Sites 018 · Dub Slide to Compare Interaction
+# App Sites 3693817377 · Dub Slide to Compare Interaction
 
 [<img src="../../../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/video.mp4)
 

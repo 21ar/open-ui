@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/video.mp4"><img src="../library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focuspomo-192937f0.md"><strong>FocusPomo</strong></a><br><a href="../browse/shots-53.md#entry-0558">FocusPomo Hold to Stop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0559-lake-scribble-selection-effect/video.mp4"><img src="../library/by-app/Lake/shots/0559-lake-scribble-selection-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-0559">Lake Scribble Selection Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/video.mp4"><img src="../library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-0560">Lake Ink Fill Selection Effect</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/video.mp4"><img src="../library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-0561">Lake Onboarding Illustration Paint Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0563-lake-journal-cover-picker/video.mp4"><img src="../library/by-app/Lake/shots/0563-lake-journal-cover-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-0563">Lake Journal Cover Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/video.mp4"><img src="../library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-0564">Lake Journal Card Revel Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0571-lake-mood-picker-interaction/video.mp4"><img src="../library/by-app/Lake/shots/0571-lake-mood-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-0571">Lake Mood Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/video.mp4"><img src="../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focuspomo-192937f0.md"><strong>FocusPomo</strong></a><br><a href="../browse/shots-53.md#entry-0570">FocusPomo Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/video.mp4"><img src="../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focuspomo-192937f0.md"><strong>FocusPomo</strong></a><br><a href="../browse/shots-53.md#entry-0565">FocusPomo Stopwatch Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/video.mp4"><img src="../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focuspomo-192937f0.md"><strong>FocusPomo</strong></a><br><a href="../browse/shots-53.md#entry-0566">FocusPomo Swipe Gestures Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0567-shuffles-splash/video.mp4"><img src="../library/by-app/Shuffles/shots/0567-shuffles-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-53.md#entry-0567">Shuffles Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4"><img src="../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superchat-9097dcd1.md"><strong>Superchat</strong></a><br><a href="../browse/shots-53.md#entry-0568">Superchat Message Text Size Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/video.mp4"><img src="../library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-53.md#entry-0572">Shuffles Left Right Swipe</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0573-family-creating-wallet-card-animation/video.mp4"><img src="../library/by-app/Family/shots/0573-family-creating-wallet-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-53.md#entry-0573">Family Creating Wallet Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0575-days-connect-calendar-top-modal/video.mp4"><img src="../library/by-app/Days/shots/0575-days-connect-calendar-top-modal/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-53.md#entry-0575">Days Connect Calendar Top Modal</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-53.md#entry-0577">Shuffles Feed Swipe Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0579-days-custom-app-icon-animation/video.mp4"><img src="../library/by-app/Days/shots/0579-days-custom-app-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-53.md#entry-0579">Days Custom App Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0588-cred-paid-check-animation/video.mp4"><img src="../library/by-app/CRED/shots/0588-cred-paid-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-53.md#entry-0588">CRED Paid Check Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0580-family-key-to-lock-animation/video.mp4"><img src="../library/by-app/Family/shots/0580-family-key-to-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-53.md#entry-0580">Family Key to Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/video.mp4"><img src="../library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-53.md#entry-0583">Family Bottom Modal to Card Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/video.mp4"><img src="../library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-53.md#entry-0584">Family Shield to Card Flip Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Stocks/shots/0589-apple-stocks-splash/video.mp4"><img src="../library/by-app/Stocks/shots/0589-apple-stocks-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stocks-a037c2c3.md"><strong>Stocks</strong></a><br><a href="../browse/shots-53.md#entry-0589">Apple Stocks Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0590-cred-scanning-loader/video.mp4"><img src="../library/by-app/CRED/shots/0590-cred-scanning-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-53.md#entry-0590">CRED Scanning Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0592-monopoly-go-invitation-open-interaction/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0592-monopoly-go-invitation-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-53.md#entry-0592">Monopoly Go Invitation Open Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/video.mp4"><img src="../library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focuspomo-192937f0.md"><strong>FocusPomo</strong></a><br><a href="../browse/shots-53.md#entry-1769857224">FocusPomo Hold to Stop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0559-lake-scribble-selection-effect/video.mp4"><img src="../library/by-app/Lake/shots/0559-lake-scribble-selection-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-1115587033">Lake Scribble Selection Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/video.mp4"><img src="../library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-1156751931">Lake Ink Fill Selection Effect</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/video.mp4"><img src="../library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-1881234942">Lake Onboarding Illustration Paint Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0563-lake-journal-cover-picker/video.mp4"><img src="../library/by-app/Lake/shots/0563-lake-journal-cover-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-1579565551">Lake Journal Cover Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/video.mp4"><img src="../library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-1653666622">Lake Journal Card Revel Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0571-lake-mood-picker-interaction/video.mp4"><img src="../library/by-app/Lake/shots/0571-lake-mood-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-53.md#entry-1628342775">Lake Mood Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/video.mp4"><img src="../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focuspomo-192937f0.md"><strong>FocusPomo</strong></a><br><a href="../browse/shots-53.md#entry-1988532316">FocusPomo Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/video.mp4"><img src="../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focuspomo-192937f0.md"><strong>FocusPomo</strong></a><br><a href="../browse/shots-53.md#entry-1256177599">FocusPomo Stopwatch Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/video.mp4"><img src="../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focuspomo-192937f0.md"><strong>FocusPomo</strong></a><br><a href="../browse/shots-53.md#entry-1102465772">FocusPomo Swipe Gestures Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0567-shuffles-splash/video.mp4"><img src="../library/by-app/Shuffles/shots/0567-shuffles-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-53.md#entry-1608176866">Shuffles Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4"><img src="../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superchat-9097dcd1.md"><strong>Superchat</strong></a><br><a href="../browse/shots-53.md#entry-1031163873">Superchat Message Text Size Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/video.mp4"><img src="../library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-53.md#entry-1489873740">Shuffles Left Right Swipe</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0573-family-creating-wallet-card-animation/video.mp4"><img src="../library/by-app/Family/shots/0573-family-creating-wallet-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-53.md#entry-1392622663">Family Creating Wallet Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0575-days-connect-calendar-top-modal/video.mp4"><img src="../library/by-app/Days/shots/0575-days-connect-calendar-top-modal/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-53.md#entry-1218207267">Days Connect Calendar Top Modal</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-53.md#entry-1579667649">Shuffles Feed Swipe Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0579-days-custom-app-icon-animation/video.mp4"><img src="../library/by-app/Days/shots/0579-days-custom-app-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-53.md#entry-1573999768">Days Custom App Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0588-cred-paid-check-animation/video.mp4"><img src="../library/by-app/CRED/shots/0588-cred-paid-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-53.md#entry-1621499982">CRED Paid Check Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0580-family-key-to-lock-animation/video.mp4"><img src="../library/by-app/Family/shots/0580-family-key-to-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-53.md#entry-1029203425">Family Key to Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/video.mp4"><img src="../library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-53.md#entry-1067250776">Family Bottom Modal to Card Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/video.mp4"><img src="../library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-53.md#entry-1810375262">Family Shield to Card Flip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Stocks/shots/0589-apple-stocks-splash/video.mp4"><img src="../library/by-app/Stocks/shots/0589-apple-stocks-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stocks-a037c2c3.md"><strong>Stocks</strong></a><br><a href="../browse/shots-53.md#entry-1587760721">Apple Stocks Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0590-cred-scanning-loader/video.mp4"><img src="../library/by-app/CRED/shots/0590-cred-scanning-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-53.md#entry-1371539789">CRED Scanning Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0592-monopoly-go-invitation-open-interaction/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0592-monopoly-go-invitation-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-53.md#entry-1640181442">Monopoly Go Invitation Open Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [50](shots-50.md)　 [51](shots-51.md)　 [52](shots-52.md)　 **53**　 [54](shots-54.md)　 [55](shots-55.md)　 [56](shots-56.md)　 [91](shots-91.md)
 
-## Entry 0558
+<a id="entry-0558"></a>
+## Entry 1769857224
 
 **FocusPomo Hold to Stop Interaction**　 ·　 [Play video](../library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.3 s
 
-[Design guide](../guides/shots/0558/DESIGN.md) · [App design](../guides/apps/focuspomo-192937f0/DESIGN.md)
+[Design guide](../guides/references/1769857224/DESIGN.md) · [App design](../guides/apps/focuspomo-192937f0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusPomo Hold to Stop Interaction” for my current project. Read Shots ID 0558 in library/index/shots.json and inspect library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/video.mp4. Review guides/shots/0558/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusPomo Hold to Stop Interaction” for my current project. Look up OpenUI reference 1769857224 in library/index/shots.json and inspect library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/video.mp4. Review guides/references/1769857224/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ In the FocusPomo app, stopping an active focus session requires a deliberate hol
 
 </details>
 
-## Entry 0559
+<a id="entry-0559"></a>
+## Entry 1115587033
 
 **Lake Scribble Selection Effect**　 ·　 [Play video](../library/by-app/Lake/shots/0559-lake-scribble-selection-effect/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/0559/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1115587033/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Scribble Selection Effect” for my current project. Read Shots ID 0559 in library/index/shots.json and inspect library/by-app/Lake/shots/0559-lake-scribble-selection-effect/video.mp4. Review guides/shots/0559/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Scribble Selection Effect” for my current project. Look up OpenUI reference 1115587033 in library/index/shots.json and inspect library/by-app/Lake/shots/0559-lake-scribble-selection-effect/video.mp4. Review guides/references/1115587033/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ On the onboarding screen of the Lake coloring app, tapping a selection button tr
 
 </details>
 
-## Entry 0560
+<a id="entry-0560"></a>
+## Entry 1156751931
 
 **Lake Ink Fill Selection Effect**　 ·　 [Play video](../library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/0560/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1156751931/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Ink Fill Selection Effect” for my current project. Read Shots ID 0560 in library/index/shots.json and inspect library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/video.mp4. Review guides/shots/0560/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Ink Fill Selection Effect” for my current project. Look up OpenUI reference 1156751931 in library/index/shots.json and inspect library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/video.mp4. Review guides/references/1156751931/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ When a user selects an option on the onboarding screen, the hand-drawn icon fill
 
 </details>
 
-## Entry 0561
+<a id="entry-0561"></a>
+## Entry 1881234942
 
 **Lake Onboarding Illustration Paint Effect**　 ·　 [Play video](../library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/video.mp4)　 ·　 2000 × 2000　 ·　 12.6 s
 
-[Design guide](../guides/shots/0561/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1881234942/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Onboarding Illustration Paint Effect” for my current project. Read Shots ID 0561 in library/index/shots.json and inspect library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/video.mp4. Review guides/shots/0561/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Onboarding Illustration Paint Effect” for my current project. Look up OpenUI reference 1881234942 in library/index/shots.json and inspect library/by-app/Lake/shots/0561-lake-onboarding-illustration-paint-effect/video.mp4. Review guides/references/1881234942/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ During the onboarding flow of the Lake coloring app, each step presents a beauti
 
 </details>
 
-## Entry 0563
+<a id="entry-0563"></a>
+## Entry 1579565551
 
 **Lake Journal Cover Picker**　 ·　 [Play video](../library/by-app/Lake/shots/0563-lake-journal-cover-picker/video.mp4)　 ·　 2000 × 2000　 ·　 10.7 s
 
-[Design guide](../guides/shots/0563/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1579565551/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Journal Cover Picker” for my current project. Read Shots ID 0563 in library/index/shots.json and inspect library/by-app/Lake/shots/0563-lake-journal-cover-picker/video.mp4. Review guides/shots/0563/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Journal Cover Picker” for my current project. Look up OpenUI reference 1579565551 in library/index/shots.json and inspect library/by-app/Lake/shots/0563-lake-journal-cover-picker/video.mp4. Review guides/references/1579565551/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Users customize their journal cover by tapping a horizontal color palette. Tappi
 
 </details>
 
-## Entry 0564
+<a id="entry-0564"></a>
+## Entry 1653666622
 
 **Lake Journal Card Revel Animation**　 ·　 [Play video](../library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0564/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1653666622/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Journal Card Revel Animation” for my current project. Read Shots ID 0564 in library/index/shots.json and inspect library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/video.mp4. Review guides/shots/0564/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Journal Card Revel Animation” for my current project. Look up OpenUI reference 1653666622 in library/index/shots.json and inspect library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/video.mp4. Review guides/references/1653666622/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction features an automatic, looping illustration transition within a
 
 </details>
 
-## Entry 0571
+<a id="entry-0571"></a>
+## Entry 1628342775
 
 **Lake Mood Picker Interaction**　 ·　 [Play video](../library/by-app/Lake/shots/0571-lake-mood-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.2 s
 
-[Design guide](../guides/shots/0571/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1628342775/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Mood Picker Interaction” for my current project. Read Shots ID 0571 in library/index/shots.json and inspect library/by-app/Lake/shots/0571-lake-mood-picker-interaction/video.mp4. Review guides/shots/0571/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Mood Picker Interaction” for my current project. Look up OpenUI reference 1628342775 in library/index/shots.json and inspect library/by-app/Lake/shots/0571-lake-mood-picker-interaction/video.mp4. Review guides/references/1628342775/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The user selects an emoji representing their mood, which scales up and centers a
 
 </details>
 
-## Entry 0570
+<a id="entry-0570"></a>
+## Entry 1988532316
 
 **FocusPomo Gyroscope**　 ·　 [Play video](../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0570/DESIGN.md) · [App design](../guides/apps/focuspomo-192937f0/DESIGN.md)
+[Design guide](../guides/references/1988532316/DESIGN.md) · [App design](../guides/apps/focuspomo-192937f0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusPomo Gyroscope” for my current project. Read Shots ID 0570 in library/index/shots.json and inspect library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/video.mp4. Review guides/shots/0570/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusPomo Gyroscope” for my current project. Look up OpenUI reference 1988532316 in library/index/shots.json and inspect library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/video.mp4. Review guides/references/1988532316/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ On the main focus timer screen, a pile of illustrated orange mascots rests at th
 
 </details>
 
-## Entry 0565
+<a id="entry-0565"></a>
+## Entry 1256177599
 
 **FocusPomo Stopwatch Slider**　 ·　 [Play video](../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/video.mp4)　 ·　 2000 × 2000　 ·　 19.6 s
 
-[Design guide](../guides/shots/0565/DESIGN.md) · [App design](../guides/apps/focuspomo-192937f0/DESIGN.md)
+[Design guide](../guides/references/1256177599/DESIGN.md) · [App design](../guides/apps/focuspomo-192937f0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusPomo Stopwatch Slider” for my current project. Read Shots ID 0565 in library/index/shots.json and inspect library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/video.mp4. Review guides/shots/0565/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusPomo Stopwatch Slider” for my current project. Look up OpenUI reference 1256177599 in library/index/shots.json and inspect library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/video.mp4. Review guides/references/1256177599/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ This interaction demonstrates a delightful horizontal timer picker. As the user 
 
 </details>
 
-## Entry 0566
+<a id="entry-0566"></a>
+## Entry 1102465772
 
 **FocusPomo Swipe Gestures Onboarding**　 ·　 [Play video](../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 25.4 s
 
-[Design guide](../guides/shots/0566/DESIGN.md) · [App design](../guides/apps/focuspomo-192937f0/DESIGN.md)
+[Design guide](../guides/references/1102465772/DESIGN.md) · [App design](../guides/apps/focuspomo-192937f0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusPomo Swipe Gestures Onboarding” for my current project. Read Shots ID 0566 in library/index/shots.json and inspect library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/video.mp4. Review guides/shots/0566/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusPomo Swipe Gestures Onboarding” for my current project. Look up OpenUI reference 1102465772 in library/index/shots.json and inspect library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/video.mp4. Review guides/references/1102465772/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ An onboarding flow guiding users through swipe gestures. A blurred overlay with 
 
 </details>
 
-## Entry 0567
+<a id="entry-0567"></a>
+## Entry 1608176866
 
 **Shuffles Splash**　 ·　 [Play video](../library/by-app/Shuffles/shots/0567-shuffles-splash/video.mp4)　 ·　 2000 × 2000　 ·　 21.1 s
 
-[Design guide](../guides/shots/0567/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
+[Design guide](../guides/references/1608176866/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Splash” for my current project. Read Shots ID 0567 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0567-shuffles-splash/video.mp4. Review guides/shots/0567/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Splash” for my current project. Look up OpenUI reference 1608176866 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0567-shuffles-splash/video.mp4. Review guides/references/1608176866/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ This intro sequence plays automatically upon launching the app, showcasing its c
 
 </details>
 
-## Entry 0568
+<a id="entry-0568"></a>
+## Entry 1031163873
 
 **Superchat Message Text Size Slider**　 ·　 [Play video](../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0568/DESIGN.md) · [App design](../guides/apps/superchat-9097dcd1/DESIGN.md)
+[Design guide](../guides/references/1031163873/DESIGN.md) · [App design](../guides/apps/superchat-9097dcd1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superchat Message Text Size Slider” for my current project. Read Shots ID 0568 in library/index/shots.json and inspect library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4. Review guides/shots/0568/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superchat Message Text Size Slider” for my current project. Look up OpenUI reference 1031163873 in library/index/shots.json and inspect library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4. Review guides/references/1031163873/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ This interaction demonstrates the appearance settings in Superchat. The user adj
 
 </details>
 
-## Entry 0572
+<a id="entry-0572"></a>
+## Entry 1489873740
 
 **Shuffles Left Right Swipe**　 ·　 [Play video](../library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0572/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
+[Design guide](../guides/references/1489873740/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Left Right Swipe” for my current project. Read Shots ID 0572 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/video.mp4. Review guides/shots/0572/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Left Right Swipe” for my current project. Look up OpenUI reference 1489873740 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/video.mp4. Review guides/references/1489873740/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ In this onboarding flow, users swipe collage cards left or right to tune their f
 
 </details>
 
-## Entry 0573
+<a id="entry-0573"></a>
+## Entry 1392622663
 
 **Family Creating Wallet Card Animation**　 ·　 [Play video](../library/by-app/Family/shots/0573-family-creating-wallet-card-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0573/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1392622663/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Creating Wallet Card Animation” for my current project. Read Shots ID 0573 in library/index/shots.json and inspect library/by-app/Family/shots/0573-family-creating-wallet-card-animation/video.mp4. Review guides/shots/0573/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Creating Wallet Card Animation” for my current project. Look up OpenUI reference 1392622663 in library/index/shots.json and inspect library/by-app/Family/shots/0573-family-creating-wallet-card-animation/video.mp4. Review guides/references/1392622663/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This onboarding animation begins with a loading state displaying &#x27;Creating 
 
 </details>
 
-## Entry 0575
+<a id="entry-0575"></a>
+## Entry 1218207267
 
 **Days Connect Calendar Top Modal**　 ·　 [Play video](../library/by-app/Days/shots/0575-days-connect-calendar-top-modal/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0575/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
+[Design guide](../guides/references/1218207267/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Connect Calendar Top Modal” for my current project. Read Shots ID 0575 in library/index/shots.json and inspect library/by-app/Days/shots/0575-days-connect-calendar-top-modal/video.mp4. Review guides/shots/0575/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Connect Calendar Top Modal” for my current project. Look up OpenUI reference 1218207267 in library/index/shots.json and inspect library/by-app/Days/shots/0575-days-connect-calendar-top-modal/video.mp4. Review guides/references/1218207267/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ When the user taps the calendar icon in the top right corner, a dark modal card 
 
 </details>
 
-## Entry 0577
+<a id="entry-0577"></a>
+## Entry 1579667649
 
 **Shuffles Feed Swipe Onboarding Animation**　 ·　 [Play video](../library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0577/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
+[Design guide](../guides/references/1579667649/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Feed Swipe Onboarding Animation” for my current project. Read Shots ID 0577 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/video.mp4. Review guides/shots/0577/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Feed Swipe Onboarding Animation” for my current project. Look up OpenUI reference 1579667649 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0577-shuffles-feed-swipe-onboarding-animation/video.mp4. Review guides/references/1579667649/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ A tutorial modal demonstrates feed curation mechanics. A simulated hand cursor s
 
 </details>
 
-## Entry 0579
+<a id="entry-0579"></a>
+## Entry 1573999768
 
 **Days Custom App Icon Animation**　 ·　 [Play video](../library/by-app/Days/shots/0579-days-custom-app-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.7 s
 
-[Design guide](../guides/shots/0579/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
+[Design guide](../guides/references/1573999768/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Custom App Icon Animation” for my current project. Read Shots ID 0579 in library/index/shots.json and inspect library/by-app/Days/shots/0579-days-custom-app-icon-animation/video.mp4. Review guides/shots/0579/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Custom App Icon Animation” for my current project. Look up OpenUI reference 1573999768 in library/index/shots.json and inspect library/by-app/Days/shots/0579-days-custom-app-icon-animation/video.mp4. Review guides/references/1573999768/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ Upon entering the premium features screen, a 3x3 grid of custom app icons animat
 
 </details>
 
-## Entry 0588
+<a id="entry-0588"></a>
+## Entry 1621499982
 
 **CRED Paid Check Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0588-cred-paid-check-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0588/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1621499982/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Paid Check Animation” for my current project. Read Shots ID 0588 in library/index/shots.json and inspect library/by-app/CRED/shots/0588-cred-paid-check-animation/video.mp4. Review guides/shots/0588/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Paid Check Animation” for my current project. Look up OpenUI reference 1621499982 in library/index/shots.json and inspect library/by-app/CRED/shots/0588-cred-paid-check-animation/video.mp4. Review guides/references/1621499982/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ Upon successful payment completion, the central target-like graphic transitions 
 
 </details>
 
-## Entry 0580
+<a id="entry-0580"></a>
+## Entry 1029203425
 
 **Family Key to Lock Animation**　 ·　 [Play video](../library/by-app/Family/shots/0580-family-key-to-lock-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0580/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1029203425/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Key to Lock Animation” for my current project. Read Shots ID 0580 in library/index/shots.json and inspect library/by-app/Family/shots/0580-family-key-to-lock-animation/video.mp4. Review guides/shots/0580/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Key to Lock Animation” for my current project. Look up OpenUI reference 1029203425 in library/index/shots.json and inspect library/by-app/Family/shots/0580-family-key-to-lock-animation/video.mp4. Review guides/references/1029203425/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ During an onboarding flow, tapping the continue button triggers a smooth transit
 
 </details>
 
-## Entry 0583
+<a id="entry-0583"></a>
+## Entry 1067250776
 
 **Family Bottom Modal to Card Morph**　 ·　 [Play video](../library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0583/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1067250776/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Bottom Modal to Card Morph” for my current project. Read Shots ID 0583 in library/index/shots.json and inspect library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/video.mp4. Review guides/shots/0583/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Bottom Modal to Card Morph” for my current project. Look up OpenUI reference 1067250776 in library/index/shots.json and inspect library/by-app/Family/shots/0583-family-bottom-modal-to-card-morph/video.mp4. Review guides/references/1067250776/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ Upon tapping the &#x27;Continue&#x27; button in an onboarding bottom sheet, the 
 
 </details>
 
-## Entry 0584
+<a id="entry-0584"></a>
+## Entry 1810375262
 
 **Family Shield to Card Flip Animation**　 ·　 [Play video](../library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/0584/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1810375262/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Shield to Card Flip Animation” for my current project. Read Shots ID 0584 in library/index/shots.json and inspect library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/video.mp4. Review guides/shots/0584/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Shield to Card Flip Animation” for my current project. Look up OpenUI reference 1810375262 in library/index/shots.json and inspect library/by-app/Family/shots/0584-family-shield-to-card-flip-animation/video.mp4. Review guides/references/1810375262/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ Upon triggering the transition, the blue shield illustration on the onboarding b
 
 </details>
 
-## Entry 0589
+<a id="entry-0589"></a>
+## Entry 1587760721
 
 **Apple Stocks Splash**　 ·　 [Play video](../library/by-app/Stocks/shots/0589-apple-stocks-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0589/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
+[Design guide](../guides/references/1587760721/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Stocks Splash” for my current project. Read Shots ID 0589 in library/index/shots.json and inspect library/by-app/Stocks/shots/0589-apple-stocks-splash/video.mp4. Review guides/shots/0589/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Stocks Splash” for my current project. Look up OpenUI reference 1587760721 in library/index/shots.json and inspect library/by-app/Stocks/shots/0589-apple-stocks-splash/video.mp4. Review guides/references/1587760721/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ Upon completing the initial load, the Stocks app transitions from its welcome sp
 
 </details>
 
-## Entry 0590
+<a id="entry-0590"></a>
+## Entry 1371539789
 
 **CRED Scanning Loader**　 ·　 [Play video](../library/by-app/CRED/shots/0590-cred-scanning-loader/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0590/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1371539789/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Scanning Loader” for my current project. Read Shots ID 0590 in library/index/shots.json and inspect library/by-app/CRED/shots/0590-cred-scanning-loader/video.mp4. Review guides/shots/0590/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Scanning Loader” for my current project. Look up OpenUI reference 1371539789 in library/index/shots.json and inspect library/by-app/CRED/shots/0590-cred-scanning-loader/video.mp4. Review guides/references/1371539789/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ The loading screen displays a sleek, dark-themed scanning animation. At the cent
 
 </details>
 
-## Entry 0592
+<a id="entry-0592"></a>
+## Entry 1640181442
 
 **Monopoly Go Invitation Open Interaction**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0592-monopoly-go-invitation-open-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0592/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1640181442/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Invitation Open Interaction” for my current project. Read Shots ID 0592 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0592-monopoly-go-invitation-open-interaction/video.mp4. Review guides/shots/0592/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Invitation Open Interaction” for my current project. Look up OpenUI reference 1640181442 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0592-monopoly-go-invitation-open-interaction/video.mp4. Review guides/references/1640181442/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

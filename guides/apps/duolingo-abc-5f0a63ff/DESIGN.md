@@ -8,6 +8,8 @@
 
 Duolingo ABC is an education app for children to learn reading skills through interactive stories and lessons. Its interactions rely on bouncy onboarding flows, horizontal map scrolling, and character reactions with scaling particles.
 
+**OpenUI reference:** 2351836281
+
 ## Interaction vocabulary
 
 7 distinct recordings · median clip length 10.20 s
@@ -16,26 +18,26 @@ Illustration (7) · Mascot (7) · Onboarding (5) · Slide (5) · Gamification (4
 
 ## Input and response
 
-- [Shots 0327](../../shots/0327/DESIGN.md) · Tapping &#x27;Continue&#x27; triggers a slide-left transition to a character selection grid, followed by a horizontal carousel of illustrated learning locations.
-- [Shots 0329](../../shots/0329/DESIGN.md) · In the Duolingo ABC level picker, users swipe horizontally to navigate between levels.
-- [Shots 0332](../../shots/0332/DESIGN.md) · When a user taps an emoji reaction from the bottom grid, the selected character instantly zooms to the center of the screen with a bouncy scale-up animation.
-- [Shots 0333](../../shots/0333/DESIGN.md) · Tapping the primary &#x27;Get Started&#x27; button triggers a tactile scale-down press state before sliding the next screen in from the right.
+- [Shots 1281765302](../../references/1281765302/DESIGN.md) · Tapping &#x27;Continue&#x27; triggers a slide-left transition to a character selection grid, followed by a horizontal carousel of illustrated learning locations.
+- [Shots 1594854661](../../references/1594854661/DESIGN.md) · In the Duolingo ABC level picker, users swipe horizontally to navigate between levels.
+- [Shots 1542722999](../../references/1542722999/DESIGN.md) · When a user taps an emoji reaction from the bottom grid, the selected character instantly zooms to the center of the screen with a bouncy scale-up animation.
+- [Shots 1384305483](../../references/1384305483/DESIGN.md) · Tapping the primary &#x27;Get Started&#x27; button triggers a tactile scale-down press state before sliding the next screen in from the right.
 
 ## Patterns to study
 
-### [Duolingo ABC Draw Letters](../../shots/0330/DESIGN.md)
+### [Duolingo ABC Draw Letters](../../references/1296802845/DESIGN.md)
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/image-0.png" width="184" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/video.mp4)
 
 This interaction guides children through tracing letters (&#x27;J&#x27; and &#x27;r&#x27;) using guided arrows and real-time stroke rendering. Upon completing each letter, a burst of diamond-shaped confetti celebrates the achievement. After finishing the word, Duo the mascot peeks from the side in celebration before the screen transitions to a map view. On the map, the completed level node fills with a circular progress wipe, displays a checkmark with a gold sparkle burst, and Duo hops along a dotted path to the next node with a playful, bouncy arc.
 
-### [Duolingo ABC Onboarding](../../shots/0327/DESIGN.md)
+### [Duolingo ABC Onboarding](../../references/1281765302/DESIGN.md)
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/video.mp4)
 
 The onboarding flow begins with an age input field that activates the primary action button upon entry. Tapping &#x27;Continue&#x27; triggers a slide-left transition to a character selection grid, followed by a horizontal carousel of illustrated learning locations. Swiping through the carousel updates the central building illustration, conversational tooltip text, and the primary button label in sync. Finally, selecting a starting point slides up a friendly permission modal featuring the brand mascot.
 
-### [Duolingo ABC Loading and Permission Popup](../../shots/0334/DESIGN.md)
+### [Duolingo ABC Loading and Permission Popup](../../references/1189090252/DESIGN.md)
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/image-0.png" width="184" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4)
 
@@ -53,10 +55,10 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#4A3833`
 
 ## All examples
 
-- [Shots 0531 · Duolingo Add Widget Animation](../../shots/0531/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/video.mp4)
-- [Shots 0334 · Duolingo ABC Loading and Permission Popup](../../shots/0334/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4)
-- [Shots 0333 · Duolingo ABC Get Started](../../shots/0333/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/video.mp4)
-- [Shots 0332 · Duolingo ABC Reaction](../../shots/0332/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/video.mp4)
-- [Shots 0330 · Duolingo ABC Draw Letters](../../shots/0330/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/video.mp4)
-- [Shots 0329 · Duolingo ABC Level Picker](../../shots/0329/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/video.mp4)
-- [Shots 0327 · Duolingo ABC Onboarding](../../shots/0327/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/video.mp4)
+- [Shots 1221406700 · Duolingo Add Widget Animation](../../references/1221406700/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/video.mp4)
+- [Shots 1189090252 · Duolingo ABC Loading and Permission Popup](../../references/1189090252/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4)
+- [Shots 1384305483 · Duolingo ABC Get Started](../../references/1384305483/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/video.mp4)
+- [Shots 1542722999 · Duolingo ABC Reaction](../../references/1542722999/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/video.mp4)
+- [Shots 1296802845 · Duolingo ABC Draw Letters](../../references/1296802845/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/video.mp4)
+- [Shots 1594854661 · Duolingo ABC Level Picker](../../references/1594854661/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/video.mp4)
+- [Shots 1281765302 · Duolingo ABC Onboarding](../../references/1281765302/DESIGN.md) · [Video](../../../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/video.mp4)

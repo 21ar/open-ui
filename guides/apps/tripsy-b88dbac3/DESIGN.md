@@ -8,6 +8,8 @@
 
 Tripsy is a travel planner and itinerary organizer for trips. The interactions feature full screen modal sheets that slide up with randomized background images.
 
+**OpenUI reference:** 2166392958
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.13 s
@@ -16,11 +18,11 @@ Bottom Sheet (1) · Button (1) · Card (1) · Fade (1) · Input (1) · New (1) �
 
 ## Input and response
 
-- [Shots 0488](../../shots/0488/DESIGN.md) · When the user taps &#x27;Create a Trip&#x27;, a full-screen modal slides up from the bottom of the screen, accompanied by the keyboard sliding up in sync.
+- [Shots 1427095758](../../references/1427095758/DESIGN.md) · When the user taps &#x27;Create a Trip&#x27;, a full-screen modal slides up from the bottom of the screen, accompanied by the keyboard sliding up in sync.
 
 ## Patterns to study
 
-### [Tripsy New Trip Background Change](../../shots/0488/DESIGN.md)
+### [Tripsy New Trip Background Change](../../references/1427095758/DESIGN.md)
 
 [<img src="../../../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#F5F3F7` `#4C5153` `#809BA0`
 
 ## All examples
 
-- [Shots 0488 · Tripsy New Trip Background Change](../../shots/0488/DESIGN.md) · [Video](../../../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4)
+- [Shots 1427095758 · Tripsy New Trip Background Change](../../references/1427095758/DESIGN.md) · [Video](../../../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 0810 · Airlearn Lessons Bar Fill and XP Text Animation · Poster
+# Shots 1214963423 · Airlearn Lessons Bar Fill and XP Text Animation · Poster
 
 <img src="../../../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0810 · Airlearn Lessons Bar Fill and XP Text Animation](../../shots/0810/DESIGN.md)
+- Poster · [Shots 1214963423 · Airlearn Lessons Bar Fill and XP Text Animation](../../references/1214963423/DESIGN.md)
 
 Upon entering the screen, the &#x27;Earned today&#x27; experience points (XP) text rapidly counts up from 300 to 500. Simultaneously, the lessons progress bar smoothly fills from 80% to 100%, and the progress text updates from &#x27;4/5 lessons done&#x27; to &#x27;5/5 lessons done&#x27; once the bar is fully filled.
 

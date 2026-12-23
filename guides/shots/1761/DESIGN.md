@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Qalta](../../apps/qalta-d739219a/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1761)
+[Open UI](../../../README.md) · [Qalta](../../apps/qalta-d739219a/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1642922393)
 
-# Shots 1761 · Qalta Intro Value Prop Sequence Animation
+# Shots 1642922393 · Qalta Intro Value Prop Sequence Animation
 
 [<img src="../../../library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Qalta/shots/1761-qalta-intro-value-prop-sequence-animation/video.mp4)
 

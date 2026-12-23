@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Reve](../../apps/reve-d530b51b/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2082)
+[Open UI](../../../README.md) · [Reve](../../apps/reve-d530b51b/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1581794475)
 
-# Shots 2082 · Reve Intro Swipe Camera Click Interaction
+# Shots 1581794475 · Reve Intro Swipe Camera Click Interaction
 
 [<img src="../../../library/by-app/Reve/shots/2082-reve-intro-swipe-camera-click-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Reve/shots/2082-reve-intro-swipe-camera-click-interaction/video.mp4)
 

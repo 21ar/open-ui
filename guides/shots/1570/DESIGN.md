@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Movies](../../apps/queue-movies-bf07bf4f/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1570)
+[Open UI](../../../README.md) · [Queue · Movies](../../apps/queue-movies-bf07bf4f/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1421888499)
 
-# Shots 1570 · Queue Swipe Up to Spin Interaction
+# Shots 1421888499 · Queue Swipe Up to Spin Interaction
 
 [<img src="../../../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/video.mp4)
 

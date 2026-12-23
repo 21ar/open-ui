@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Digs](../../apps/digs-ca304276/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-006)
+[Open UI](../../../README.md) · [Digs](../../apps/digs-ca304276/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4840683733)
 
-# Motion 006 · Digs by Saint Urbain
+# Motion 4840683733 · Digs by Saint Urbain
 
 [<img src="../../../library/by-app/Digs/motion/006-digs-by-saint-urbain/image-2.png" width="260" alt="Reference">](../../../library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4)
 

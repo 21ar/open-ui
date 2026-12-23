@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0563)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1579565551)
 
-# Shots 0563 · Lake Journal Cover Picker
+# Shots 1579565551 · Lake Journal Cover Picker
 
 [<img src="../../../library/by-app/Lake/shots/0563-lake-journal-cover-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/0563-lake-journal-cover-picker/video.mp4)
 

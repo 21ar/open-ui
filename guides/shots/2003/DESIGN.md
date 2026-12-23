@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Picky](../../apps/picky-d4444b55/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2003)
+[Open UI](../../../README.md) · [Picky](../../apps/picky-d4444b55/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1953047686)
 
-# Shots 2003 · Picky Card Scan Sort Interaction
+# Shots 1953047686 · Picky Card Scan Sort Interaction
 
 [<img src="../../../library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/video.mp4)
 

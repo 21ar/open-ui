@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FocusPomo](../../apps/focuspomo-192937f0/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0566)
+[Open UI](../../../README.md) · [FocusPomo](../../apps/focuspomo-192937f0/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1102465772)
 
-# Shots 0566 · FocusPomo Swipe Gestures Onboarding
+# Shots 1102465772 · FocusPomo Swipe Gestures Onboarding
 
 [<img src="../../../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/video.mp4)
 

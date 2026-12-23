@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0741)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1839072206)
 
-# Shots 0741 · Swiggy Diwali Theme Pull to Refresh Loader
+# Shots 1839072206 · Swiggy Diwali Theme Pull to Refresh Loader
 
 [<img src="../../../library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/video.mp4)
 

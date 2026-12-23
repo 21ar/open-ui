@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Terreno%20Barrio%20Hotel/motion/100-terreno-barrio-hotel-by-studio-roses/video.mp4"><img src="../library/by-app/Terreno%20Barrio%20Hotel/motion/100-terreno-barrio-hotel-by-studio-roses/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-terreno-barrio-hotel-7579086a.md"><strong>Terreno Barrio Hotel</strong></a><br><a href="../browse/motion-9.md#entry-100">Terreno Barrio Hotel by Studio Roses</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Terreno%20Barrio%20Hotel/motion/100-terreno-barrio-hotel-by-studio-roses/video.mp4"><img src="../library/by-app/Terreno%20Barrio%20Hotel/motion/100-terreno-barrio-hotel-by-studio-roses/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-terreno-barrio-hotel-7579086a.md"><strong>Terreno Barrio Hotel</strong></a><br><a href="../browse/motion-9.md#entry-4527105249">Terreno Barrio Hotel by Studio Roses</a></td></tr>
 </table>
 

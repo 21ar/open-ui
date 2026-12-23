@@ -1,4 +1,4 @@
-# Shots 0215 · CRED No Internet Snake Game · Poster
+# Shots 1613344432 · CRED No Internet Snake Game · Poster
 
 <img src="../../../library/by-app/CRED/shots/0215-cred-no-internet-snake-game/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0215 · CRED No Internet Snake Game](../../shots/0215/DESIGN.md)
+- Poster · [Shots 1613344432 · CRED No Internet Snake Game](../../references/1613344432/DESIGN.md)
 
 When the app detects no internet connection, it displays a retro offline screen featuring a pixelated snake. Tapping the play button transitions into a fully playable, minimalist snake game. The snake moves in a classic grid-based step motion, changing colors as it eats food, while the user controls direction using simple left and right arrow buttons at the bottom of the screen.
 

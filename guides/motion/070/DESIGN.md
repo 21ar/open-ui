@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brandmelder](../../apps/brandmelder-a18334b6/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-070)
+[Open UI](../../../README.md) · [Brandmelder](../../apps/brandmelder-a18334b6/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4755896443)
 
-# Motion 070 · Brandmelder by NEW STANDARD.S
+# Motion 4755896443 · Brandmelder by NEW STANDARD.S
 
 [<img src="../../../library/by-app/Brandmelder/motion/070-brandmelder-by-new-standard-s/image-2.png" width="260" alt="Reference">](../../../library/by-app/Brandmelder/motion/070-brandmelder-by-new-standard-s/video.mp4)
 

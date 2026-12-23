@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Notes](../../apps/notes-70440046/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1062)
+[Open UI](../../../README.md) · [Notes](../../apps/notes-70440046/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1847589049)
 
-# Shots 1062 · Apple Notes Image Wand Intro Sheet Animation
+# Shots 1847589049 · Apple Notes Image Wand Intro Sheet Animation
 
 [<img src="../../../library/by-app/Notes/shots/1062-apple-notes-image-wand-intro-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Notes/shots/1062-apple-notes-image-wand-intro-sheet-animation/video.mp4)
 

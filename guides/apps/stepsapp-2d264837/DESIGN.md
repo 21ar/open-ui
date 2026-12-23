@@ -8,6 +8,8 @@
 
 StepsApp is a step counter and activity tracker built to help users monitor daily movement and fitness goals. The app features a dynamic splash screen animation where a glowing heartbeat line transforms into the central logo element.
 
+**OpenUI reference:** 2453103307
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.38 s
@@ -16,7 +18,7 @@ Draw (1) · Fade (1) · Glow (1) · Intro (1) · Logo (1) · Morph (1) · Reveal
 
 ## Patterns to study
 
-### [StepsApp Splash](../../shots/0999/DESIGN.md)
+### [StepsApp Splash](../../references/1321893641/DESIGN.md)
 
 [<img src="../../../library/by-app/StepsApp/shots/0999-stepsapp-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#030104` `#010002`
 
 ## All examples
 
-- [Shots 0999 · StepsApp Splash](../../shots/0999/DESIGN.md) · [Video](../../../library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4)
+- [Shots 1321893641 · StepsApp Splash](../../references/1321893641/DESIGN.md) · [Video](../../../library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4)

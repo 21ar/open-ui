@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1411)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1766621907)
 
-# Shots 1411 · Duolingo Chess 5 in a Row Thunder Animation
+# Shots 1766621907 · Duolingo Chess 5 in a Row Thunder Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1411-duolingo-chess-5-in-a-row-thunder-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1411-duolingo-chess-5-in-a-row-thunder-animation/video.mp4)
 

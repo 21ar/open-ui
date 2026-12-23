@@ -1,4 +1,4 @@
-# Motion 120 · Masani Pizza by Saint-Urbain · Poster
+# Motion 4008506982 · Masani Pizza by Saint-Urbain · Poster
 
 <img src="../../../library/by-app/Masani%20Pizza/motion/120-masani-pizza-by-saint-urbain/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 120 · Masani Pizza by Saint-Urbain](../../motion/120/DESIGN.md)
+- Poster · [Motion 4008506982 · Masani Pizza by Saint-Urbain](../../references/4008506982/DESIGN.md)
 
 The identity centers on a nostalgic yet modern pizzeria aesthetic, utilizing a deep red color against cream backgrounds with checkered gingham patterns. Motion is characterized by rapid-fire scene changes that sync to an implied beat, featuring a &#x27;stamped&#x27; loyalty card animation, scrolling brand patterns on packaging, and a playful character illustration that flickers between line art and filled states to create a hand-drawn feel.
 

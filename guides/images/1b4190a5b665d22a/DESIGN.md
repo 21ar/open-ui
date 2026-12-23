@@ -1,4 +1,4 @@
-# Shots 2082 · Reve Intro Swipe Camera Click Interaction · Poster
+# Shots 1581794475 · Reve Intro Swipe Camera Click Interaction · Poster
 
 <img src="../../../library/by-app/Reve/shots/2082-reve-intro-swipe-camera-click-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2082 · Reve Intro Swipe Camera Click Interaction](../../shots/2082/DESIGN.md)
+- Poster · [Shots 1581794475 · Reve Intro Swipe Camera Click Interaction](../../references/1581794475/DESIGN.md)
 
 An onboarding showcase carousel automatically cycles through photo editing capabilities. Cards slide horizontally into focus, and a floating shutter button animates a tap action. Upon trigger, the photo transforms via a rapid blur and fade reveal to display the AI-styled output, before sliding to the next style demonstration.
 

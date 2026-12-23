@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1940)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1509071654)
 
-# Shots 1940 · Uber Dropoff Cab Animation
+# Shots 1509071654 · Uber Dropoff Cab Animation
 
 [<img src="../../../library/by-app/Uber/shots/1940-uber-dropoff-cab-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/1940-uber-dropoff-cab-animation/video.mp4)
 

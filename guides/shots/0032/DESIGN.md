@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0032)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1116436457)
 
-# Shots 0032 · Airbnb Setup Slider
+# Shots 1116436457 · Airbnb Setup Slider
 
 [<img src="../../../library/by-app/Airbnb/shots/0032-airbnb-setup-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/0032-airbnb-setup-slider/video.mp4)
 

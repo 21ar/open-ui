@@ -1,4 +1,4 @@
-# Shots 0988 · Brilliant Streak Charge Animation · Poster
+# Shots 1189629914 · Brilliant Streak Charge Animation · Poster
 
 <img src="../../../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0988 · Brilliant Streak Charge Animation](../../shots/0988/DESIGN.md)
+- Poster · [Shots 1189629914 · Brilliant Streak Charge Animation](../../references/1189629914/DESIGN.md)
 
 Upon entering the reward screen, a grayed-out battery illustration dynamically charges up. A vibrant green liquid level rises from the bottom of the battery container, accompanied by a subtle spring bounce as it reaches the top. Simultaneously, the central lightning bolt icon scales up and pulses, signaling a successful streak charge acquisition in a highly visual and satisfying manner.
 

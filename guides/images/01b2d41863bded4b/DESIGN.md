@@ -1,4 +1,4 @@
-# Shots 0059 · Atoms Splash · Poster
+# Shots 1779941604 · Atoms Splash · Poster
 
 <img src="../../../library/by-app/Atoms/shots/0059-atoms-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0059 · Atoms Splash](../../shots/0059/DESIGN.md)
+- Poster · [Shots 1779941604 · Atoms Splash](../../references/1779941604/DESIGN.md)
 
 The full-screen orange splash screen scales down and morphs into a circular &#x27;Get Started&#x27; button. Simultaneously, the initial logo text fades out as a white grid background and onboarding elements fade in.
 

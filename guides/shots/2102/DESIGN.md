@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2102)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1946922286)
 
-# Shots 2102 · District Weekend Pick Card Scroll Snap Selection Interaction
+# Shots 1946922286 · District Weekend Pick Card Scroll Snap Selection Interaction
 
 [<img src="../../../library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/video.mp4)
 

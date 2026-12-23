@@ -1,4 +1,4 @@
-# Shots 1473 · Slack Pinch to Summarize Interaction · Poster
+# Shots 1200646487 · Slack Pinch to Summarize Interaction · Poster
 
 <img src="../../../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1473 · Slack Pinch to Summarize Interaction](../../shots/1473/DESIGN.md)
+- Poster · [Shots 1200646487 · Slack Pinch to Summarize Interaction](../../references/1200646487/DESIGN.md)
 
 In Slack&#x27;s mobile Catch Up view, performing a two-finger pinch gesture on an unread conversation card blurs the background chat interface and reveals an AI summarization prompt in the center. Releasing the pinch enters a brief loading state (&#x27;Summarizing X Unreads&#x27;) before smoothly crossfading into a structured bulleted recap of the conversation topics. Completing the review via the bottom action bar clears the item.
 

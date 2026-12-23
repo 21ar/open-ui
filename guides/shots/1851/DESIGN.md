@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1851)
+[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1823367348)
 
-# Shots 1851 · Eimi Tooltip Pop Animation
+# Shots 1823367348 · Eimi Tooltip Pop Animation
 
 [<img src="../../../library/by-app/Eimi/shots/1851-eimi-tooltip-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Eimi/shots/1851-eimi-tooltip-pop-animation/video.mp4)
 

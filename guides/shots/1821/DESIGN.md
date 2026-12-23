@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1821)
+[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1903973058)
 
-# Shots 1821 · Quartr Suggestion Expand on Click Interaction
+# Shots 1903973058 · Quartr Suggestion Expand on Click Interaction
 
 [<img src="../../../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/video.mp4)
 

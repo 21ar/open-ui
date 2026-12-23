@@ -1,4 +1,4 @@
-# Motion 161 · LiveKit by The Collected Works · Poster
+# Motion 4733889717 · LiveKit by The Collected Works · Poster
 
 <img src="../../../library/by-app/LiveKit/motion/161-livekit-by-the-collected-works/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 161 · LiveKit by The Collected Works](../../motion/161/DESIGN.md)
+- Poster · [Motion 4733889717 · LiveKit by The Collected Works](../../references/4733889717/DESIGN.md)
 
 LiveKit&#x27;s brand identity translates real-time audio and data streams into a responsive pixel-matrix pattern that pulses, ripples, and disperses around the sharp sans-serif wordmark. The visual system transitions between high-contrast dark dashboard interfaces, digital subway billboard displays, color palette swatch grids, and a compact LK monogram featuring a highlighted coral pixel core.
 

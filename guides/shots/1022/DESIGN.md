@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1022)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1800117350)
 
-# Shots 1022 · Swiggy Search Indent Interaction
+# Shots 1800117350 · Swiggy Search Indent Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Camera helps you take photos and videos in any situation, from everyday moments to studio quality portraits. Its interactions rely on springy gesture physics and state transitions that morph interface controls.
 
+**OpenUI reference:** 2160789206
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.87 s
@@ -16,11 +18,11 @@ Apple (1) · Button (1) · Color (1) · Drag (1) · Grow (1) · Hold (1) · Icon
 
 ## Input and response
 
-- [Shots 0545](../../shots/0545/DESIGN.md) · When the user drags the red video shutter button to the right towards the lock icon, the button stretches horizontally with an elastic, liquid-like morph.
+- [Shots 1141332178](../../references/1141332178/DESIGN.md) · When the user drags the red video shutter button to the right towards the lock icon, the button stretches horizontally with an elastic, liquid-like morph.
 
 ## Patterns to study
 
-### [Apple Camera Video Slide to Lock Interaction](../../shots/0545/DESIGN.md)
+### [Apple Camera Video Slide to Lock Interaction](../../references/1141332178/DESIGN.md)
 
 [<img src="../../../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#0D0406` `#0E0404` `#0F0706`
 
 ## All examples
 
-- [Shots 0545 · Apple Camera Video Slide to Lock Interaction](../../shots/0545/DESIGN.md) · [Video](../../../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/video.mp4)
+- [Shots 1141332178 · Apple Camera Video Slide to Lock Interaction](../../references/1141332178/DESIGN.md) · [Video](../../../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/video.mp4)

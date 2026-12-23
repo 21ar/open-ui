@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0375)
+[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1279791869)
 
-# Shots 0375 · Push Setup to Pricing Sheet
+# Shots 1279791869 · Push Setup to Pricing Sheet
 
 [<img src="../../../library/by-app/Push/shots/0375-push-setup-to-pricing-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Push/shots/0375-push-setup-to-pricing-sheet/video.mp4)
 

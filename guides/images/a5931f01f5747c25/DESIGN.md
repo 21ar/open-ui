@@ -1,4 +1,4 @@
-# Shots 0506 · Breathwrk Loading Animation · Poster
+# Shots 1904342573 · Breathwrk Loading Animation · Poster
 
 <img src="../../../library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0506 · Breathwrk Loading Animation](../../shots/0506/DESIGN.md)
+- Poster · [Shots 1904342573 · Breathwrk Loading Animation](../../references/1904342573/DESIGN.md)
 
 This loading screen features an organic, fluid animation of four vertical green bars in the center of a dark, softly lit screen. The bars smoothly bend, curve, and rotate into various configurations (such as brackets and wave-like shapes) before returning to their default vertical state. This continuous loop is accompanied by a gentle crossfade transition of onboarding text tips, creating a calming and engaging waiting experience that aligns with the app&#x27;s focus on breathing and mindfulness.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0417)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1797121178)
 
-# Shots 0417 · CRED Loading Animation
+# Shots 1797121178 · CRED Loading Animation
 
 [<img src="../../../library/by-app/CRED/shots/0417-cred-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0417-cred-loading-animation/video.mp4)
 

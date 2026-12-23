@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4"><img src="../library/by-app/Silo/motion/048-silo-by-gold-front/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-silo-054e38ba.md"><strong>Silo</strong></a><br><a href="../browse/motion-3.md#entry-048">Silo by Gold Front</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4"><img src="../library/by-app/Silo/motion/048-silo-by-gold-front/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-silo-054e38ba.md"><strong>Silo</strong></a><br><a href="../browse/motion-3.md#entry-4213976471">Silo by Gold Front</a></td></tr>
 </table>
 

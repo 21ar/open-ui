@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Whoop](../../apps/whoop-b5725eab/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-0223)
+[Open UI](../../../README.md) · [Whoop](../../apps/whoop-b5725eab/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1974816740)
 
-# Shots 0223 · Whoop Splash
+# Shots 1974816740 · Whoop Splash
 
 [<img src="../../../library/by-app/Whoop/shots/0223-whoop-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4)
 

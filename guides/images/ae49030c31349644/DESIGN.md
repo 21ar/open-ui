@@ -1,4 +1,4 @@
-# Shots 0755 · Mist Loading Welcome Interaction · Poster
+# Shots 1015444005 · Mist Loading Welcome Interaction · Poster
 
 <img src="../../../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0755 · Mist Loading Welcome Interaction](../../shots/0755/DESIGN.md)
+- Poster · [Shots 1015444005 · Mist Loading Welcome Interaction](../../references/1015444005/DESIGN.md)
 
 The interaction begins with a simulated CRT monitor displaying a horizontal, multi-colored signal bar and a typewriter-style text reveal that simulates a connection process. After a brief pause, the signal bar smoothly morphs and expands into a glowing, pixelated smiling face mascot. Simultaneously, a new block of text is typed out letter-by-letter, introducing the character. The entire sequence is framed within a tactile, physical-toy-inspired UI with colorful buttons and a retro aesthetic.
 

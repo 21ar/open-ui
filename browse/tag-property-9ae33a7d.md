@@ -2,5 +2,5 @@
 
 # Property
 
-- Motion · [Eden by Clay](motion-9.md#entry-101)
-- Motion · [Shareman by Hymn](motion-5.md#entry-020)
+- Motion · [Eden by Clay](motion-9.md#entry-4087423494)
+- Motion · [Shareman by Hymn](motion-5.md#entry-4426515303)

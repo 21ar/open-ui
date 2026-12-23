@@ -1,4 +1,4 @@
-# Shots 0131 · Qatar Airways Home Cards Section · Poster
+# Shots 1076046791 · Qatar Airways Home Cards Section · Poster
 
 <img src="../../../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0131 · Qatar Airways Home Cards Section](../../shots/0131/DESIGN.md)
+- Poster · [Shots 1076046791 · Qatar Airways Home Cards Section](../../references/1076046791/DESIGN.md)
 
 The Qatar Airways home screen utilizes a vertical scroll layout containing distinct content sections. Many of these sections feature horizontal card carousels (such as &#x27;Travel from Bengaluru&#x27; and &#x27;Visit Qatar&#x27;). When swiped horizontally, the cards slide smoothly and snap cleanly into place, ensuring the active card is always fully framed. The vertical scroll remains fluid and responsive, creating a structured, multi-directional browsing experience.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0432)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1488210347)
 
-# Shots 0432 · Apple AirPods Pro Noise Control Slider Settings
+# Shots 1488210347 · Apple AirPods Pro Noise Control Slider Settings
 
 [<img src="../../../library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0432-apple-airpods-pro-noise-control-slider-settings/video.mp4)
 

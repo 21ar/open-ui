@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cathay Pacific](../../apps/cathay-pacific-f4398140/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1203)
+[Open UI](../../../README.md) · [Cathay Pacific](../../apps/cathay-pacific-f4398140/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1159151982)
 
-# Shots 1203 · Cathay Pacific Scan Passport Animation
+# Shots 1159151982 · Cathay Pacific Scan Passport Animation
 
 [<img src="../../../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/video.mp4)
 

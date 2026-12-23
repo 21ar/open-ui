@@ -1,4 +1,4 @@
-# Shots 1123 · Numo Task Complete Animation · Poster
+# Shots 1341175694 · Numo Task Complete Animation · Poster
 
 <img src="../../../library/by-app/Numo/shots/1123-numo-task-complete-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1123 · Numo Task Complete Animation](../../shots/1123/DESIGN.md)
+- Poster · [Shots 1341175694 · Numo Task Complete Animation](../../references/1341175694/DESIGN.md)
 
 When the user taps a task checkbox to complete it, a sequence of delightful feedback animations is triggered. A vibrant orange-red toast notification slides down from the top of the screen with a springy overshoot, displaying &#x27;+5 XP Task completed!&#x27;. Simultaneously, blue confetti particles burst and cascade down the screen, reinforcing the sense of accomplishment. Additionally, an orange tooltip pops up from the bottom with a bouncy scale-in animation, guiding the user to the next step.
 

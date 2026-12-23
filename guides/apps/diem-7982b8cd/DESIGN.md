@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Diem Header Input Elements Animation](../../appsites/065/DESIGN.md)
+### [Diem Header Input Elements Animation](../../references/3620163438/DESIGN.md)
 
 [<img src="../../../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#040404` `#111111` `#242524`
 
 ## All examples
 
-- [App Sites 065 · Diem Header Input Elements Animation](../../appsites/065/DESIGN.md) · [Video](../../../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/video.mp4)
+- [App Sites 3620163438 · Diem Header Input Elements Animation](../../references/3620163438/DESIGN.md) · [Video](../../../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/video.mp4)

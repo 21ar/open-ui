@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1831)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1060804075)
 
-# Shots 1831 · District Login Value Prop Carousel Spin Animation
+# Shots 1060804075 · District Login Value Prop Carousel Spin Animation
 
 [<img src="../../../library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/video.mp4)
 

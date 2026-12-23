@@ -1,4 +1,4 @@
-# Shots 0732 · Droplay Drag and Drop Album Interaction · Poster
+# Shots 1216973108 · Droplay Drag and Drop Album Interaction · Poster
 
 <img src="../../../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0732 · Droplay Drag and Drop Album Interaction](../../shots/0732/DESIGN.md)
+- Poster · [Shots 1216973108 · Droplay Drag and Drop Album Interaction](../../references/1216973108/DESIGN.md)
 
 This interaction showcases a highly tactile and skeuomorphic music player. Users scroll through a curved, dial-like horizontal carousel of CDs at the bottom of the screen. Tapping or dragging an album triggers a miniature CD to fly upwards into the empty player slot. Upon landing, the CD rapidly scales up, rotates, and begins spinning, while the album artwork, track title, and artist name smoothly fade and slide into view. The transition feels incredibly physical, combining springy scaling with realistic rotational inertia.
 

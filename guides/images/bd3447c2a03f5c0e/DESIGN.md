@@ -1,4 +1,4 @@
-# Shots 0247 · Halide Page Flip Onboarding · Poster
+# Shots 1233510147 · Halide Page Flip Onboarding · Poster
 
 <img src="../../../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0247 · Halide Page Flip Onboarding](../../shots/0247/DESIGN.md)
+- Poster · [Shots 1233510147 · Halide Page Flip Onboarding](../../references/1233510147/DESIGN.md)
 
 The onboarding flow uses a realistic 3D page-flip transition to move between steps. Upon launching, the blurred logo smoothly resolves into focus. When transitioning between onboarding screens, the active page curls and folds over to the left, simulating a physical book page with realistic shading, depth, and a backside shadow that reveals the next step underneath.
 

@@ -1,4 +1,4 @@
-# Shots 0021 · Oppie Translate Card Interaction · Poster
+# Shots 1824277118 · Oppie Translate Card Interaction · Poster
 
 <img src="../../../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0021 · Oppie Translate Card Interaction](../../shots/0021/DESIGN.md)
+- Poster · [Shots 1824277118 · Oppie Translate Card Interaction](../../references/1824277118/DESIGN.md)
 
 Tapping the card triggers a fluid morph transition. The dark card expands to fill the screen, shifting to a bright yellow gradient. Text elements scale and reposition smoothly while control buttons fade in.
 

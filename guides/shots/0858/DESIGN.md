@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Miles](../../apps/miles-5fa6c403/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0858)
+[Open UI](../../../README.md) · [Miles](../../apps/miles-5fa6c403/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1136704824)
 
-# Shots 0858 · Miles App Gestures Tooltip Animation in Sheets
+# Shots 1136704824 · Miles App Gestures Tooltip Animation in Sheets
 
 [<img src="../../../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/image-0.png" width="260" alt="Reference">](../../../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0669)
+[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1874920533)
 
-# Shots 0669 · Reddit Gestures Tooltip
+# Shots 1874920533 · Reddit Gestures Tooltip
 
 [<img src="../../../library/by-app/Reddit/shots/0669-reddit-gestures-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Reddit/shots/0669-reddit-gestures-tooltip/video.mp4)
 

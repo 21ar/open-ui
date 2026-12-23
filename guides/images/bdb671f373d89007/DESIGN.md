@@ -1,4 +1,4 @@
-# Shots 2198 · Baristro Grind Clicks Dial Adjustment Interaction · Poster
+# Shots 1502766613 · Baristro Grind Clicks Dial Adjustment Interaction · Poster
 
 <img src="../../../library/by-app/Baristro/shots/2198-baristro-grind-clicks-dial-adjustment-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2198 · Baristro Grind Clicks Dial Adjustment Interaction](../../shots/2198/DESIGN.md)
+- Poster · [Shots 1502766613 · Baristro Grind Clicks Dial Adjustment Interaction](../../references/1502766613/DESIGN.md)
 
 On Baristro&#x27;s grind adjustment screen, the user scrubs a realistic 3D metallic rotary dial horizontally. As the cylinder rotates, its tick marks and numbers smoothly slide across the screen, mimicking the tactile adjustment of a physical coffee hand grinder. Concurrently, the large digital counter above rolls upward using a vertical digit ticker effect with soft motion blur during high-speed adjustment, decelerating and snapping into crisp focus when stopping at 300 clicks.
 

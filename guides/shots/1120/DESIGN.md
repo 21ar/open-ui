@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Art of Fauna](../../apps/art-of-fauna-d557e41a/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1120)
+[Open UI](../../../README.md) · [Art of Fauna](../../apps/art-of-fauna-d557e41a/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1758680064)
 
-# Shots 1120 · Art of Fauna Image Puzzle Drag Drop Interaction
+# Shots 1758680064 · Art of Fauna Image Puzzle Drag Drop Interaction
 
 [<img src="../../../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/video.mp4)
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/video.mp4"><img src="../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-dub-a40af3a7.md"><strong>Dub</strong></a><br><a href="../browse/appsites-2.md#entry-018">Dub Slide to Compare Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/video.mp4"><img src="../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-dub-a40af3a7.md"><strong>Dub</strong></a><br><a href="../browse/appsites-2.md#entry-3693817377">Dub Slide to Compare Interaction</a></td></tr>
 </table>
 

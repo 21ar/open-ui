@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0790)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1871810625)
 
-# Shots 0790 · Swiggy Slide to Pay Interaction
+# Shots 1871810625 · Swiggy Slide to Pay Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/video.mp4)
 

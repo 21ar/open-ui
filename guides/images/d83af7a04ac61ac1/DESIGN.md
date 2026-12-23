@@ -1,4 +1,4 @@
-# App Sites 070 · Jace Thumbnail Hero Transition · Poster
+# App Sites 3404295549 · Jace Thumbnail Hero Transition · Poster
 
 <img src="../../../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 070 · Jace Thumbnail Hero Transition](../../appsites/070/DESIGN.md)
+- Poster · [App Sites 3404295549 · Jace Thumbnail Hero Transition](../../references/3404295549/DESIGN.md)
 
 On a minimal mobile portfolio layout, tapping any work item initiates a shared-element view transition. The thumbnail image within the list item smoothly interpolates in size, aspect ratio, and vertical position into the detail view&#x27;s top hero banner, while supporting metadata and editorial body text fade and slide in beneath it. Tapping the back chevron cleanly reverses the motion, contracting the hero image back to its exact list slot while restoring the parent index state with fluid spring dynamics.
 

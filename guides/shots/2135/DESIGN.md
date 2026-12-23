@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2135)
+[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1874368683)
 
-# Shots 2135 · Runmo Days Counter Interaction
+# Shots 1874368683 · Runmo Days Counter Interaction
 
 [<img src="../../../library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/video.mp4)
 

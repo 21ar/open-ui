@@ -1,4 +1,4 @@
-# Shots 1194 · Superlist Splash Tagline Animation · Poster
+# Shots 1984843996 · Superlist Splash Tagline Animation · Poster
 
 <img src="../../../library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1194 · Superlist Splash Tagline Animation](../../shots/1194/DESIGN.md)
+- Poster · [Shots 1984843996 · Superlist Splash Tagline Animation](../../references/1984843996/DESIGN.md)
 
 Upon launching the app, a typing animation spells out &#x27;Lists with&#x27; guided by a red cursor. Once completed, the word &#x27;SuperPowers&#x27; is dramatically revealed below in a larger, stylized font, capped off by a red target icon that scales up with a playful spring bounce. The animation sets a premium and energetic tone right from the start.
 

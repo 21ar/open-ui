@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1202)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1321843188)
 
-# Shots 1202 · CRED Collected Badges Animation
+# Shots 1321843188 · CRED Collected Badges Animation
 
 [<img src="../../../library/by-app/CRED/shots/1202-cred-collected-badges-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1202-cred-collected-badges-animation/video.mp4)
 

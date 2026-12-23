@@ -1,4 +1,4 @@
-# Shots 1237 · Abode Swipe Widgets Interaction · Poster
+# Shots 1028537421 · Abode Swipe Widgets Interaction · Poster
 
 <img src="../../../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1237 · Abode Swipe Widgets Interaction](../../shots/1237/DESIGN.md)
+- Poster · [Shots 1028537421 · Abode Swipe Widgets Interaction](../../references/1028537421/DESIGN.md)
 
 During the onboarding setup, users swipe through starting widget packs designed as postage stamps. As the user swipes, the cards slide horizontally with a subtle 3D tilt, scaling down as they exit the center and scaling up as they snap into focus. Simultaneously, the small category icons at the top spin, scale, and transition to reflect the currently selected card, providing a delightful and tactile feedback loop.
 

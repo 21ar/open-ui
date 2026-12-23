@@ -8,6 +8,8 @@
 
 Vakitler is a lifestyle app for tracking prayer times and qibla directions. Its interactions use staggered list fades and slide animations.
 
+**OpenUI reference:** 2695112727
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.03 s
@@ -16,11 +18,11 @@ Color (1) · Fade (1) · Grow (1) · Reveal (1) · Show/Hide (1) · Stagger (1) 
 
 ## Input and response
 
-- [Shots 1166](../../shots/1166/DESIGN.md) · The list items transition with a subtle staggered sequence, creating a smooth and calm entrance that guides the user&#x27;s eye from the main countdown timer down to the detailed schedule.
+- [Shots 1549975219](../../references/1549975219/DESIGN.md) · The list items transition with a subtle staggered sequence, creating a smooth and calm entrance that guides the user&#x27;s eye from the main countdown timer down to the detailed schedule.
 
 ## Patterns to study
 
-### [Vakitler List Fade In Interaction](../../shots/1166/DESIGN.md)
+### [Vakitler List Fade In Interaction](../../references/1549975219/DESIGN.md)
 
 [<img src="../../../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#E0E4FD` `#E2E2FD` `#DFE2FC`
 
 ## All examples
 
-- [Shots 1166 · Vakitler List Fade In Interaction](../../shots/1166/DESIGN.md) · [Video](../../../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4)
+- [Shots 1549975219 · Vakitler List Fade In Interaction](../../references/1549975219/DESIGN.md) · [Video](../../../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1070)
+[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1745890236)
 
-# Shots 1070 · Ultrahuman Consistent Sleeper Mascot Animation
+# Shots 1745890236 · Ultrahuman Consistent Sleeper Mascot Animation
 
 [<img src="../../../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/video.mp4)
 

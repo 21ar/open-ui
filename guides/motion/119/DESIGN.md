@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ojala](../../apps/ojala-8330673b/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-119)
+[Open UI](../../../README.md) · [Ojala](../../apps/ojala-8330673b/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4434307167)
 
-# Motion 119 · Ojala by Wedge
+# Motion 4434307167 · Ojala by Wedge
 
 [<img src="../../../library/by-app/Ojala/motion/119-ojala-by-wedge/image-1.png" width="260" alt="Reference">](../../../library/by-app/Ojala/motion/119-ojala-by-wedge/video.mp4)
 

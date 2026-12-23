@@ -1,4 +1,4 @@
-# Shots 1750 · Sixtep Game Complete Animation · Poster
+# Shots 1527116173 · Sixtep Game Complete Animation · Poster
 
 <img src="../../../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1750 · Sixtep Game Complete Animation](../../shots/1750/DESIGN.md)
+- Poster · [Shots 1527116173 · Sixtep Game Complete Animation](../../references/1527116173/DESIGN.md)
 
 Upon typing the final letter to complete the word puzzle, a burst of confetti shoots from the top right corner. Simultaneously, the game board and custom keyboard fade and blur into the background. A minimalist success screen smoothly fades in, presenting the final completion time in large, bold typography, along with a badge notification and prominent &#x27;Share&#x27; and &#x27;Stats&#x27; buttons. The transition cleanly shifts the user&#x27;s focus from gameplay to celebration and next steps.
 

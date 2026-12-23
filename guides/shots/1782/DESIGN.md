@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1782)
+[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1523316459)
 
-# Shots 1782 · Captions Pricing Tab Theme Change Interaction
+# Shots 1523316459 · Captions Pricing Tab Theme Change Interaction
 
 [<img src="../../../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Captions/shots/1782-captions-pricing-tab-theme-change-interaction/video.mp4)
 

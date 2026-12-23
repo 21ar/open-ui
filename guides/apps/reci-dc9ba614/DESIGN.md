@@ -14,7 +14,7 @@ Cream (1) · Digital (1) · Editorial (1) · Grey (1) · Handdrawn (1) · Health
 
 ## Patterns to study
 
-### [Reci by OB Studio](../../motion/088/DESIGN.md)
+### [Reci by OB Studio](../../references/4722148460/DESIGN.md)
 
 [<img src="../../../library/by-app/Reci/motion/088-reci-by-ob-studio/image-1.png" width="184" alt="Reference">](../../../library/by-app/Reci/motion/088-reci-by-ob-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#EAE7E2` `#EDE7E3` `#403532`
 
 ## All examples
 
-- [Motion 088 · Reci by OB Studio](../../motion/088/DESIGN.md) · [Video](../../../library/by-app/Reci/motion/088-reci-by-ob-studio/video.mp4)
+- [Motion 4722148460 · Reci by OB Studio](../../references/4722148460/DESIGN.md) · [Video](../../../library/by-app/Reci/motion/088-reci-by-ob-studio/video.mp4)

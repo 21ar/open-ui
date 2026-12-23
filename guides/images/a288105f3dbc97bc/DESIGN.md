@@ -1,4 +1,4 @@
-# App Sites 096 · Apple HomeView Zoom Scroll Interaction · Poster
+# App Sites 3083886282 · Apple HomeView Zoom Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 096 · Apple HomeView Zoom Scroll Interaction](../../appsites/096/DESIGN.md)
+- Poster · [App Sites 3083886282 · Apple HomeView Zoom Scroll Interaction](../../references/3083886282/DESIGN.md)
 
 On Apple&#x27;s feature showcase section, scrolling directly scrubs a dynamic scale-down animation. The interaction starts with a single high-impact watch face occupying the full mobile screen frame. As the page scrolls, the image zooms out while adjacent watch face cards appear and position themselves around it, completing a balanced grid presentation before copy content reveals from the bottom.
 

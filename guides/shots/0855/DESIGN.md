@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Currency Converter](../../apps/currency-converter-755ca5a4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-0855)
+[Open UI](../../../README.md) · [Currency Converter](../../apps/currency-converter-755ca5a4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1697092268)
 
-# Shots 0855 · Currency Converter App Intro Animation Sequence
+# Shots 1697092268 · Currency Converter App Intro Animation Sequence
 
 [<img src="../../../library/by-app/Currency%20Converter/shots/0855-currency-converter-app-intro-animation-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Currency%20Converter/shots/0855-currency-converter-app-intro-animation-sequence/video.mp4)
 

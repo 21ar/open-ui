@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0675)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1419415600)
 
-# Shots 0675 · Duolingo Family Plan Ad
+# Shots 1419415600 · Duolingo Family Plan Ad
 
 [<img src="../../../library/by-app/Duolingo/shots/0675-duolingo-family-plan-ad/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0675-duolingo-family-plan-ad/video.mp4)
 

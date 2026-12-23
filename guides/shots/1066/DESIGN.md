@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Five Cents](../../apps/five-cents-b08a19b4/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1066)
+[Open UI](../../../README.md) · [Five Cents](../../apps/five-cents-b08a19b4/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1106693964)
 
-# Shots 1066 · Five Cents Expense Swipe Interaction Pie Animation
+# Shots 1106693964 · Five Cents Expense Swipe Interaction Pie Animation
 
 [<img src="../../../library/by-app/Five%20Cents/shots/1066-five-cents-expense-swipe-interaction-pie-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Five%20Cents/shots/1066-five-cents-expense-swipe-interaction-pie-animation/video.mp4)
 

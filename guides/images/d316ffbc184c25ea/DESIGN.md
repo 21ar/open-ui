@@ -1,4 +1,4 @@
-# Shots 0953 · Monopoly Go Spin Wheel Interaction · Poster
+# Shots 1147176802 · Monopoly Go Spin Wheel Interaction · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0953-monopoly-go-spin-wheel-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0953 · Monopoly Go Spin Wheel Interaction](../../shots/0953/DESIGN.md)
+- Poster · [Shots 1147176802 · Monopoly Go Spin Wheel Interaction](../../references/1147176802/DESIGN.md)
 
 Upon tapping the central spin button, the wheel rotates rapidly before decelerating to land on a reward value. The selected reward then scales up and triggers a thematic gingerbread explosion. This explosion transitions into a progress bar update, where a liquid-like filling animation increments the progress meter on the left, complete with subtle bouncy physics.
 

@@ -1,4 +1,4 @@
-# Shots 1152 · Happn Daily Feature Intro Animation · Poster
+# Shots 1426835374 · Happn Daily Feature Intro Animation · Poster
 
 <img src="../../../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1152 · Happn Daily Feature Intro Animation](../../shots/1152/DESIGN.md)
+- Poster · [Shots 1426835374 · Happn Daily Feature Intro Animation](../../references/1426835374/DESIGN.md)
 
 An automated intro sequence transitions a hot air balloon into a bold &#x27;Daily&#x27; logo. Profile cards fade in with a staggered scale, entering a continuous floating orbit. A countdown timer and descriptive text fade in below to complete the empty state.
 

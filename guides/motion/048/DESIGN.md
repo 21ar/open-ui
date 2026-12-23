@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Silo](../../apps/silo-054e38ba/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-048)
+[Open UI](../../../README.md) · [Silo](../../apps/silo-054e38ba/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4213976471)
 
-# Motion 048 · Silo by Gold Front
+# Motion 4213976471 · Silo by Gold Front
 
 [<img src="../../../library/by-app/Silo/motion/048-silo-by-gold-front/image-2.png" width="260" alt="Reference">](../../../library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4)
 

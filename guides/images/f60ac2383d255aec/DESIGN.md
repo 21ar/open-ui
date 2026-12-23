@@ -1,4 +1,4 @@
-# Shots 1306 · Honk Rapid Tap Delightful Stickers Chaos Interaction · Poster
+# Shots 1704917228 · Honk Rapid Tap Delightful Stickers Chaos Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1306-honk-rapid-tap-delightful-stickers-chaos-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1306 · Honk Rapid Tap Delightful Stickers Chaos Interaction](../../shots/1306/DESIGN.md)
+- Poster · [Shots 1704917228 · Honk Rapid Tap Delightful Stickers Chaos Interaction](../../references/1704917228/DESIGN.md)
 
 Tapping the &#x27;HONK&#x27; button on the keyboard accessory bar unleashes an energetic explosion of custom stickers and emojis. The stickers erupt from the button&#x27;s location, shooting upwards into the chat bubble area. Each particle scales up rapidly, rotates, and drifts outward with simulated physics and wind resistance before gently fading away. This high-energy interaction turns a simple notification trigger into a playful, chaotic moment of delight.
 

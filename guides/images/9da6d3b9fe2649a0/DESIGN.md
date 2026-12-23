@@ -1,4 +1,4 @@
-# Motion 016 · Arrive by Bold Scandinavia · Poster
+# Motion 4042351408 · Arrive by Bold Scandinavia · Poster
 
 <img src="../../../library/by-app/Arrive/motion/016-arrive-by-bold-scandinavia/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 016 · Arrive by Bold Scandinavia](../../motion/016/DESIGN.md)
+- Poster · [Motion 4042351408 · Arrive by Bold Scandinavia](../../references/4042351408/DESIGN.md)
 
 The brand system pairs a clean geometric wordmark with an integrated four-point star accent, set against an electric palette of hot pink, deep violet, and pastel hues. Visual touchpoints cycle across street-level photography, digital editorial cards, animated outline iconography, and chunky custom display typefaces. Kinetic elements transition via snappy rhythmic cuts, horizontal slide carousels, and cycling value-proposition taglines.
 

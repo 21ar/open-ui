@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0876)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1737040752)
 
-# Shots 0876 · Duolingo Button Tactile Interaction
+# Shots 1737040752 · Duolingo Button Tactile Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/video.mp4)
 

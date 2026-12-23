@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Castle](../../apps/castle-e9d8ee92/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1285)
+[Open UI](../../../README.md) · [Castle](../../apps/castle-e9d8ee92/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1065885703)
 
-# Shots 1285 · Castle Interactive Cards Tap Interaction
+# Shots 1065885703 · Castle Interactive Cards Tap Interaction
 
 [<img src="../../../library/by-app/Castle/shots/1285-castle-interactive-cards-tap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Castle/shots/1285-castle-interactive-cards-tap-interaction/video.mp4)
 

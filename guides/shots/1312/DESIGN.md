@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1312)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1710662381)
 
-# Shots 1312 · Honk Four-in-a-Row Game Winning Move Crown Drop Animation
+# Shots 1710662381 · Honk Four-in-a-Row Game Winning Move Crown Drop Animation
 
 [<img src="../../../library/by-app/Honk/shots/1312-honk-four-in-a-row-game-winning-move-crown-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1312-honk-four-in-a-row-game-winning-move-crown-drop-animation/video.mp4)
 

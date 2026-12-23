@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-0827)
+[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1835603159)
 
-# Shots 0827 · Tiimo Splash Logo Animation
+# Shots 1835603159 · Tiimo Splash Logo Animation
 
 [<img src="../../../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4)
 

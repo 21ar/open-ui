@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Luma](../../apps/luma-c202f0fb/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-0117)
+[Open UI](../../../README.md) · [Luma](../../apps/luma-c202f0fb/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1432511689)
 
-# Shots 0117 · Luma Create Event Random Theme
+# Shots 1432511689 · Luma Create Event Random Theme
 
 [<img src="../../../library/by-app/Luma/shots/0117-luma-create-event-random-theme/image-0.png" width="260" alt="Reference">](../../../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4)
 

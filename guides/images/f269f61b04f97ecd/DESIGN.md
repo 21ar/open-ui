@@ -1,4 +1,4 @@
-# Shots 0104 · Netflix Rate Interaction · Poster
+# Shots 1149118253 · Netflix Rate Interaction · Poster
 
 <img src="../../../library/by-app/Netflix/shots/0104-netflix-rate-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0104 · Netflix Rate Interaction](../../shots/0104/DESIGN.md)
+- Poster · [Shots 1149118253 · Netflix Rate Interaction](../../references/1149118253/DESIGN.md)
 
 When the user taps the &#x27;Recommend&#x27; button, a dark popover menu scales up and fades in directly above the trigger. The three rating options (&#x27;Not for me&#x27;, &#x27;I like this&#x27;, and &#x27;Love this!&#x27;) animate in with a subtle stagger, scaling up with a springy overshoot. The background behind the popover dims slightly to focus the user&#x27;s attention on the rating choice.
 

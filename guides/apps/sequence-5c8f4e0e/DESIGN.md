@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 014](../../appsites/014/DESIGN.md) · As the user scrolls down the page, individual polaroid-style photos scattered vertically across the screen move and rotate to converge into a tightly grouped stack.
+- [App Sites 3141988644](../../references/3141988644/DESIGN.md) · As the user scrolls down the page, individual polaroid-style photos scattered vertically across the screen move and rotate to converge into a tightly grouped stack.
 
 ## Patterns to study
 
-### [Sequence Polaroid Photos Expand Interaction](../../appsites/014/DESIGN.md)
+### [Sequence Polaroid Photos Expand Interaction](../../references/3141988644/DESIGN.md)
 
 [<img src="../../../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F2F4F9` `#EEF1F6` `#DFE1E7`
 
 ## All examples
 
-- [App Sites 014 · Sequence Polaroid Photos Expand Interaction](../../appsites/014/DESIGN.md) · [Video](../../../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/video.mp4)
+- [App Sites 3141988644 · Sequence Polaroid Photos Expand Interaction](../../references/3141988644/DESIGN.md) · [Video](../../../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/video.mp4)

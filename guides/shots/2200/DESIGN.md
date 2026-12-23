@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-2200)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1182766116)
 
-# Shots 2200 · ChatGPT New Chat Drag Up Gesture Animation
+# Shots 1182766116 · ChatGPT New Chat Drag Up Gesture Animation
 
 [<img src="../../../library/by-app/ChatGPT/shots/2200-chatgpt-new-chat-drag-up-gesture-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/2200-chatgpt-new-chat-drag-up-gesture-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Liquid Cats](../../apps/liquid-cats-5db4bf91/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1677)
+[Open UI](../../../README.md) · [Liquid Cats](../../apps/liquid-cats-5db4bf91/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1158625010)
 
-# Shots 1677 · Liquid Cats Progress Reveal Close Button Interaction
+# Shots 1158625010 · Liquid Cats Progress Reveal Close Button Interaction
 
 [<img src="../../../library/by-app/Liquid%20Cats/shots/1677-liquid-cats-progress-reveal-close-button-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Liquid%20Cats/shots/1677-liquid-cats-progress-reveal-close-button-interaction/video.mp4)
 

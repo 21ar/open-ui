@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0836)
+[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1951438914)
 
-# Shots 0836 · Pokémon TCG Pocket Card Shuffle Interaction
+# Shots 1951438914 · Pokémon TCG Pocket Card Shuffle Interaction
 
 [<img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0836-poke-mon-tcg-pocket-card-shuffle-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0836-poke-mon-tcg-pocket-card-shuffle-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Thru](../../apps/thru-330818f1/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1656)
+[Open UI](../../../README.md) · [Thru](../../apps/thru-330818f1/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1303534044)
 
-# Shots 1656 · Thru Connect Apple Health Mascot Walk Animation
+# Shots 1303534044 · Thru Connect Apple Health Mascot Walk Animation
 
 [<img src="../../../library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/video.mp4)
 

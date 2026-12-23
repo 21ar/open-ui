@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1403)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1421843024)
 
-# Shots 1403 · Airbnb Continue Searching Card Scale Interaction
+# Shots 1421843024 · Airbnb Continue Searching Card Scale Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/1403-airbnb-continue-searching-card-scale-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1403-airbnb-continue-searching-card-scale-interaction/video.mp4)
 

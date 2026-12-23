@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brainly](../../apps/brainly-d5d012a7/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0185)
+[Open UI](../../../README.md) · [Brainly](../../apps/brainly-d5d012a7/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1536120404)
 
-# Shots 0185 · Brainly Splash Scan to Solve Story
+# Shots 1536120404 · Brainly Splash Scan to Solve Story
 
 [<img src="../../../library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/video.mp4)
 

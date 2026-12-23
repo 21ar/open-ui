@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1315)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1113560703)
 
-# Shots 1315 · Honk Double Tap Friends Chat Heart Emoji Pop Interaction
+# Shots 1113560703 · Honk Double Tap Friends Chat Heart Emoji Pop Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/video.mp4)
 

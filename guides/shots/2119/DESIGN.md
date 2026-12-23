@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2119)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1365871322)
 
-# Shots 2119 · Revolut Select Plan Tab Scroll Interaction
+# Shots 1365871322 · Revolut Select Plan Tab Scroll Interaction
 
 [<img src="../../../library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/2119-revolut-select-plan-tab-scroll-interaction/video.mp4)
 

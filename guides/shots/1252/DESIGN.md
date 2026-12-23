@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1252)
+[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1378347611)
 
-# Shots 1252 · Finma Account Numbers Flip Animation
+# Shots 1378347611 · Finma Account Numbers Flip Animation
 
 [<img src="../../../library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1757 · Qalta Intro Gradient Background Animation · Poster
+# Shots 1217758847 · Qalta Intro Gradient Background Animation · Poster
 
 <img src="../../../library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1757 · Qalta Intro Gradient Background Animation](../../shots/1757/DESIGN.md)
+- Poster · [Shots 1217758847 · Qalta Intro Gradient Background Animation](../../references/1217758847/DESIGN.md)
 
 An elegant onboarding screen featuring a continuous, slow-shifting gradient background. Soft pastel hues of light blue, mint green, and pale purple gently morph and slide diagonally behind a static central logo and a prominent &#x27;Continue with Apple&#x27; button. This ambient idle animation creates a premium, living feel while keeping the user&#x27;s focus on the primary call to action.
 

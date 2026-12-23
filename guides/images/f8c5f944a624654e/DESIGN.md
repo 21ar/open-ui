@@ -1,4 +1,4 @@
-# Shots 0862 · Blinkit Gift Box Pop Confetti Animation · Poster
+# Shots 1033908836 · Blinkit Gift Box Pop Confetti Animation · Poster
 
 <img src="../../../library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0862 · Blinkit Gift Box Pop Confetti Animation](../../shots/0862/DESIGN.md)
+- Poster · [Shots 1033908836 · Blinkit Gift Box Pop Confetti Animation](../../references/1033908836/DESIGN.md)
 
 This intro animation begins with a partially open 3D gift box. Upon loading, the lid pops open further as a gold-and-green gift card scales up and emerges from the box. Simultaneously, multiple circular brand logos explode outwards in a radial pattern, settling into floating positions around the card. A burst of gold confetti rains down behind and around the elements, creating a celebratory, premium feel that highlights the variety of available gift cards.
 

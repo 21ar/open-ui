@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1323)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1581313525)
 
-# Shots 1323 · Honk Clear Chat Tooltip Bubble Interaction
+# Shots 1581313525 · Honk Clear Chat Tooltip Bubble Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/video.mp4)
 

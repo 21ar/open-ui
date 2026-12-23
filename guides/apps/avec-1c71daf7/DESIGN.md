@@ -8,6 +8,8 @@
 
 Avec is an email client that presents messages one at a time for fast triage and voice replies. Its screens emphasize card gestures and responsive state changes. Swiping cards sideways sorts incoming mail with directional feedback, while circular buttons morph and expand to reveal full media views.
 
+**OpenUI reference:** 2382443043
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 12.13 s
@@ -16,26 +18,26 @@ Reveal (5) · Button (4) · Slide (4) · Card (3) · Spring Physics (3) · Color
 
 ## Input and response
 
-- [Shots 1945](../../shots/1945/DESIGN.md) · The interaction begins when the user long-presses the primary &#x27;Hold &amp; speak&#x27; button.
-- [Shots 1946](../../shots/1946/DESIGN.md) · The cards respond fluidly to drag gestures with realistic rotation and spring physics.
-- [Shots 1947](../../shots/1947/DESIGN.md) · Upon tapping the &quot;Be here now&quot; button, it immediately begins to expand, morphing from a pill-shaped button into a rounded card containing a video preview.
-- [Shots 1950](../../shots/1950/DESIGN.md) · This onboarding flow guides users on how to swipe cards.
+- [Shots 1469223142](../../references/1469223142/DESIGN.md) · The interaction begins when the user long-presses the primary &#x27;Hold &amp; speak&#x27; button.
+- [Shots 1303477407](../../references/1303477407/DESIGN.md) · The cards respond fluidly to drag gestures with realistic rotation and spring physics.
+- [Shots 1945692766](../../references/1945692766/DESIGN.md) · Upon tapping the &quot;Be here now&quot; button, it immediately begins to expand, morphing from a pill-shaped button into a rounded card containing a video preview.
+- [Shots 1369090170](../../references/1369090170/DESIGN.md) · This onboarding flow guides users on how to swipe cards.
 
 ## Patterns to study
 
-### [Avec Email Clean Stack Up Timeline Animation](../../shots/2009/DESIGN.md)
+### [Avec Email Clean Stack Up Timeline Animation](../../references/1196311687/DESIGN.md)
 
 [<img src="../../../library/by-app/Avec/shots/2009-avec-email-clean-stack-up-timeline-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Avec/shots/2009-avec-email-clean-stack-up-timeline-animation/video.mp4)
 
 Upon tapping the prompt card, the screen transitions into an auto-scrolling scale feature. At the top, a counter rapidly increments the number of emails cleared. The viewport moves vertically upwards past a series of humorous physical height comparisons (such as a hedgehog, corgi, Bigfoot, and inflatable tube man) aligned along a vertical ruler scale. A dashed red horizontal measurement line with an attached height callout badge dynamically tracks the current height during the scroll. Once the counter reaches its final number, the motion smoothly decelerates and a bottom sheet slides up with summary statistics and action buttons.
 
-### [Avec Hold and Speak Interaction](../../shots/1945/DESIGN.md)
+### [Avec Hold and Speak Interaction](../../references/1469223142/DESIGN.md)
 
 [<img src="../../../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4)
 
 The interaction begins when the user long-presses the primary &#x27;Hold &amp; speak&#x27; button. Upon the hold gesture, the button transitions from blue to red, and a horizontal waveform animation appears above it to indicate active voice recording. Releasing the button triggers a sequence where the instructional tooltip fades out, and the generated email content is revealed in the text field through a subtle fade-in and upward slide. The button then updates its label to &#x27;Describe tweaks or changes&#x27;, signaling the next phase of the AI assistant workflow.
 
-### [Avec How to Card Left Right Wrong Swipe Interaction](../../shots/1950/DESIGN.md)
+### [Avec How to Card Left Right Wrong Swipe Interaction](../../references/1369090170/DESIGN.md)
 
 [<img src="../../../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/video.mp4)
 
@@ -53,8 +55,8 @@ Frequently sampled colors across the clips include `#FDFDFD` `#DBD9D8` `#DADADA`
 
 ## All examples
 
-- [Shots 2009 · Avec Email Clean Stack Up Timeline Animation](../../shots/2009/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/2009-avec-email-clean-stack-up-timeline-animation/video.mp4)
-- [Shots 1950 · Avec How to Card Left Right Wrong Swipe Interaction](../../shots/1950/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/video.mp4)
-- [Shots 1947 · Avec Button Morph Scale to Video Interaction](../../shots/1947/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4)
-- [Shots 1946 · Avec How to Card Left Right Swipe Interaction](../../shots/1946/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/video.mp4)
-- [Shots 1945 · Avec Hold and Speak Interaction](../../shots/1945/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4)
+- [Shots 1196311687 · Avec Email Clean Stack Up Timeline Animation](../../references/1196311687/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/2009-avec-email-clean-stack-up-timeline-animation/video.mp4)
+- [Shots 1369090170 · Avec How to Card Left Right Wrong Swipe Interaction](../../references/1369090170/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/video.mp4)
+- [Shots 1945692766 · Avec Button Morph Scale to Video Interaction](../../references/1945692766/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4)
+- [Shots 1303477407 · Avec How to Card Left Right Swipe Interaction](../../references/1303477407/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/video.mp4)
+- [Shots 1469223142 · Avec Hold and Speak Interaction](../../references/1469223142/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4)

@@ -1,4 +1,4 @@
-# App Sites 002 · Superlocal Playful Footer Elements Flick Interaction · Poster
+# App Sites 3883806761 · Superlocal Playful Footer Elements Flick Interaction · Poster
 
 <img src="../../../library/by-app/Superlocal/appsites/002-superlocal-playful-footer-elements-flick-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 002 · Superlocal Playful Footer Elements Flick Interaction](../../appsites/002/DESIGN.md)
+- Poster · [App Sites 3883806761 · Superlocal Playful Footer Elements Flick Interaction](../../references/3883806761/DESIGN.md)
 
 In the footer of the Superlocal website, colorful graphic shapes (starbursts, rounded squircles, circles) and oversized event typography (&#x27;13-19&#x27;, &#x27;OCT. 2025&#x27;, &#x27;URUGUAY&#x27;) act as tangible physics objects. When dragged or flicked by the user, momentum and angular velocity cause the elements to roll, collide into one another, bounce off the screen boundaries, and settle into randomized visual arrangements.
 

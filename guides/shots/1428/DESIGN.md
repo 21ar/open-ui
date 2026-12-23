@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1428)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1317140399)
 
-# Shots 1428 · Duolingo 4 Day Streak Animation
+# Shots 1317140399 · Duolingo 4 Day Streak Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/video.mp4)
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/video.mp4"><img src="../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-ryuki-place-20dfd5ea.md"><strong>Ryuki Place</strong></a><br><a href="../browse/appsites-4.md#entry-068">Ryuki Place Cassette Play Tracks Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/video.mp4"><img src="../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-ryuki-place-20dfd5ea.md"><strong>Ryuki Place</strong></a><br><a href="../browse/appsites-4.md#entry-3054029935">Ryuki Place Cassette Play Tracks Interaction</a></td></tr>
 </table>
 

@@ -8,6 +8,8 @@
 
 Tide Guide is a weather app for watching tides, sunsets, and marine conditions on Apple devices. The interface features a pricing sheet carousel with synchronized background color changes and staggered element reveals.
 
+**OpenUI reference:** 2302168787
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.05 s
@@ -16,11 +18,11 @@ Apple (1) · Card (1) · Carousel (1) · Color (1) · Fade (1) · Graph (1) · I
 
 ## Input and response
 
-- [Shots 1531](../../shots/1531/DESIGN.md) · As the user swipes through different value propositions, the background color of the top card section morphs to match the feature&#x27;s theme (e.g., shifting from deep navy to vibrant purple for Live Activities).
+- [Shots 1822296839](../../references/1822296839/DESIGN.md) · As the user swipes through different value propositions, the background color of the top card section morphs to match the feature&#x27;s theme (e.g., shifting from deep navy to vibrant purple for Live Activities).
 
 ## Patterns to study
 
-### [Tide Guide Pricing Sheet Value Prop Slide Interaction](../../shots/1531/DESIGN.md)
+### [Tide Guide Pricing Sheet Value Prop Slide Interaction](../../references/1822296839/DESIGN.md)
 
 [<img src="../../../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#0F2241` `#253346` `#152237`
 
 ## All examples
 
-- [Shots 1531 · Tide Guide Pricing Sheet Value Prop Slide Interaction](../../shots/1531/DESIGN.md) · [Video](../../../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4)
+- [Shots 1822296839 · Tide Guide Pricing Sheet Value Prop Slide Interaction](../../references/1822296839/DESIGN.md) · [Video](../../../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4)

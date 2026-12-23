@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Artifact](../../apps/artifact-aa778b50/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0051)
+[Open UI](../../../README.md) · [Artifact](../../apps/artifact-aa778b50/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1732843645)
 
-# Shots 0051 · Artifact Splash
+# Shots 1732843645 · Artifact Splash
 
 [<img src="../../../library/by-app/Artifact/shots/0051-artifact-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4)
 

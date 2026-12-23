@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-2017)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1390420469)
 
-# Shots 2017 · Grok App Connected Pulse Animation
+# Shots 1390420469 · Grok App Connected Pulse Animation
 
 [<img src="../../../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/2017-grok-app-connected-pulse-animation/video.mp4)
 

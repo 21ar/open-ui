@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1920)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1154837633)
 
-# Shots 1920 · CRED Activate Face ID Animation
+# Shots 1154837633 · CRED Activate Face ID Animation
 
 [<img src="../../../library/by-app/CRED/shots/1920-cred-activate-face-id-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1920-cred-activate-face-id-animation/video.mp4)
 

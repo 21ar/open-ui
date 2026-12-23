@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Run%20Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/video.mp4"><img src="../library/by-app/Run%20Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-run-receipt-96d02f7f.md"><strong>Run Receipt</strong></a><br><a href="../browse/shots-83.md#entry-2000">Run Receipt Image Pixel Effect Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4"><img src="../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oura-08991236.md"><strong>Oura</strong></a><br><a href="../browse/shots-83.md#entry-1926">Oura Splash Text Sweep Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-83.md#entry-1872">Dtd Sounds Focus End Print Receipt Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/video.mp4"><img src="../library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aave-0df21ad0.md"><strong>Aave</strong></a><br><a href="../browse/shots-83.md#entry-2105">Aave Intro Value Prop 3D Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/video.mp4"><img src="../library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-83.md#entry-1925">Spotify Fragment Unlock Play Message Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/video.mp4"><img src="../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-app-store-c3e07342.md"><strong>App Store</strong></a><br><a href="../browse/shots-83.md#entry-2125">Apple App Store App Page Header Asset Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/video.mp4"><img src="../library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-83.md#entry-2088">X NFL Game Pull Down Text Logo Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/video.mp4"><img src="../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-binsoo-899fb172.md"><strong>Binsoo</strong></a><br><a href="../browse/shots-83.md#entry-2023">Binsoo 3D Camera Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4"><img src="../library/by-app/grug/shots/2016-grug-intro-text-type-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grug-a76435c0.md"><strong>grug</strong></a><br><a href="../browse/shots-83.md#entry-2016">grug Intro Text Type Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/video.mp4"><img src="../library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-83.md#entry-1934">Fold Spaces Empty State Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-83.md#entry-1857">Airbnb Photo Pop and Slide Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-83.md#entry-1956">Duolingo Chess Matches Mascot Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/video.mp4"><img src="../library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aave-0df21ad0.md"><strong>Aave</strong></a><br><a href="../browse/shots-83.md#entry-2106">Aave Intro Value Prop 3D Clock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-83.md#entry-2081">Revolut Coachmark Button Highlight Glow Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots-83.md#entry-2043">Monogram Pulse Sweep Chat Response Reveal Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2040-duolingo-voice-speak-button-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/2040-duolingo-voice-speak-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-83.md#entry-2040">Duolingo Voice Speak Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/video.mp4"><img src="../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-83.md#entry-0071">Perplexity AI Audio Player</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/video.mp4"><img src="../library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-83.md#entry-1937">Netflix Clips Feature Intro Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/video.mp4"><img src="../library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-83.md#entry-1831">District Login Value Prop Carousel Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mirror/shots/1824-mirror-value-prop-video-background-particle-animation/video.mp4"><img src="../library/by-app/Mirror/shots/1824-mirror-value-prop-video-background-particle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mirror-74adc578.md"><strong>Mirror</strong></a><br><a href="../browse/shots-83.md#entry-1824">Mirror Value Prop Video Background Particle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/video.mp4"><img src="../library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-83.md#entry-0109">Netflix New and Hot List View</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/video.mp4"><img src="../library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-83.md#entry-2110">X Campaign Hashtag Based Grok Bot Like Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/video.mp4"><img src="../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lego-db1439f4.md"><strong>LEGO</strong></a><br><a href="../browse/shots-83.md#entry-2071">LEGO Package Address Highlight Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4"><img src="../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-83.md#entry-2054">Okuri Page Flip Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Run%20Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/video.mp4"><img src="../library/by-app/Run%20Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-run-receipt-96d02f7f.md"><strong>Run Receipt</strong></a><br><a href="../browse/shots-83.md#entry-1462190254">Run Receipt Image Pixel Effect Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4"><img src="../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oura-08991236.md"><strong>Oura</strong></a><br><a href="../browse/shots-83.md#entry-1200034500">Oura Splash Text Sweep Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-83.md#entry-1324801993">Dtd Sounds Focus End Print Receipt Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/video.mp4"><img src="../library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aave-0df21ad0.md"><strong>Aave</strong></a><br><a href="../browse/shots-83.md#entry-1181405331">Aave Intro Value Prop 3D Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/video.mp4"><img src="../library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-83.md#entry-1155445636">Spotify Fragment Unlock Play Message Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/video.mp4"><img src="../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-app-store-c3e07342.md"><strong>App Store</strong></a><br><a href="../browse/shots-83.md#entry-1000380678">Apple App Store App Page Header Asset Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/video.mp4"><img src="../library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-83.md#entry-1421271453">X NFL Game Pull Down Text Logo Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/video.mp4"><img src="../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-binsoo-899fb172.md"><strong>Binsoo</strong></a><br><a href="../browse/shots-83.md#entry-1630156196">Binsoo 3D Camera Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4"><img src="../library/by-app/grug/shots/2016-grug-intro-text-type-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grug-a76435c0.md"><strong>grug</strong></a><br><a href="../browse/shots-83.md#entry-1311235812">grug Intro Text Type Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/video.mp4"><img src="../library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-83.md#entry-1228134877">Fold Spaces Empty State Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-83.md#entry-1219984828">Airbnb Photo Pop and Slide Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-83.md#entry-1338401506">Duolingo Chess Matches Mascot Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/video.mp4"><img src="../library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aave-0df21ad0.md"><strong>Aave</strong></a><br><a href="../browse/shots-83.md#entry-1857852981">Aave Intro Value Prop 3D Clock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-83.md#entry-1378262786">Revolut Coachmark Button Highlight Glow Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots-83.md#entry-1248673741">Monogram Pulse Sweep Chat Response Reveal Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2040-duolingo-voice-speak-button-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/2040-duolingo-voice-speak-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-83.md#entry-1126625936">Duolingo Voice Speak Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/video.mp4"><img src="../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-83.md#entry-1514408791">Perplexity AI Audio Player</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/video.mp4"><img src="../library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-83.md#entry-1739527520">Netflix Clips Feature Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/video.mp4"><img src="../library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-83.md#entry-1060804075">District Login Value Prop Carousel Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mirror/shots/1824-mirror-value-prop-video-background-particle-animation/video.mp4"><img src="../library/by-app/Mirror/shots/1824-mirror-value-prop-video-background-particle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mirror-74adc578.md"><strong>Mirror</strong></a><br><a href="../browse/shots-83.md#entry-1045436214">Mirror Value Prop Video Background Particle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/video.mp4"><img src="../library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-83.md#entry-1039538186">Netflix New and Hot List View</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/video.mp4"><img src="../library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-83.md#entry-1958657462">X Campaign Hashtag Based Grok Bot Like Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/video.mp4"><img src="../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lego-db1439f4.md"><strong>LEGO</strong></a><br><a href="../browse/shots-83.md#entry-1385603045">LEGO Package Address Highlight Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4"><img src="../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-83.md#entry-1525449073">Okuri Page Flip Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [80](shots-80.md)　 [81](shots-81.md)　 [82](shots-82.md)　 **83**　 [84](shots-84.md)　 [85](shots-85.md)　 [86](shots-86.md)　 [91](shots-91.md)
 
-## Entry 2000
+<a id="entry-2000"></a>
+## Entry 1462190254
 
 **Run Receipt Image Pixel Effect Interaction**　 ·　 [Play video](../library/by-app/Run%20Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/2000/DESIGN.md) · [App design](../guides/apps/run-receipt-96d02f7f/DESIGN.md)
+[Design guide](../guides/references/1462190254/DESIGN.md) · [App design](../guides/apps/run-receipt-96d02f7f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Run Receipt Image Pixel Effect Interaction” for my current project. Read Shots ID 2000 in library/index/shots.json and inspect library/by-app/Run Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/video.mp4. Review guides/shots/2000/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Run Receipt Image Pixel Effect Interaction” for my current project. Look up OpenUI reference 1462190254 in library/index/shots.json and inspect library/by-app/Run Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/video.mp4. Review guides/references/1462190254/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Tapping the mode badge on the receipt card cycles the central illustration throu
 
 </details>
 
-## Entry 1926
+<a id="entry-1926"></a>
+## Entry 1200034500
 
 **Oura Splash Text Sweep Reveal Animation**　 ·　 [Play video](../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.9 s
 
-[Design guide](../guides/shots/1926/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
+[Design guide](../guides/references/1200034500/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Oura Splash Text Sweep Reveal Animation” for my current project. Read Shots ID 1926 in library/index/shots.json and inspect library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4. Review guides/shots/1926/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Oura Splash Text Sweep Reveal Animation” for my current project. Look up OpenUI reference 1200034500 in library/index/shots.json and inspect library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4. Review guides/references/1200034500/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The onboarding sequence begins on a dark splash screen displaying only the Oura 
 
 </details>
 
-## Entry 1872
+<a id="entry-1872"></a>
+## Entry 1324801993
 
 **Dtd Sounds Focus End Print Receipt Animation**　 ·　 [Play video](../library/by-app/Dtd%20Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/video.mp4)　 ·　 2160 × 2160　 ·　 15.3 s
 
-[Design guide](../guides/shots/1872/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
+[Design guide](../guides/references/1324801993/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Focus End Print Receipt Animation” for my current project. Read Shots ID 1872 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/video.mp4. Review guides/shots/1872/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Focus End Print Receipt Animation” for my current project. Look up OpenUI reference 1324801993 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/video.mp4. Review guides/references/1324801993/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Upon timer completion, the card morphs into a success state. A blue receipt then
 
 </details>
 
-## Entry 2105
+<a id="entry-2105"></a>
+## Entry 1181405331
 
 **Aave Intro Value Prop 3D Lock Animation**　 ·　 [Play video](../library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/2105/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
+[Design guide](../guides/references/1181405331/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Aave Intro Value Prop 3D Lock Animation” for my current project. Read Shots ID 2105 in library/index/shots.json and inspect library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/video.mp4. Review guides/shots/2105/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Aave Intro Value Prop 3D Lock Animation” for my current project. Look up OpenUI reference 1181405331 in library/index/shots.json and inspect library/by-app/Aave/shots/2105-aave-intro-value-prop-3d-lock-animation/video.mp4. Review guides/references/1181405331/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This onboarding screen features a central 3D purple lock illustration that serve
 
 </details>
 
-## Entry 1925
+<a id="entry-1925"></a>
+## Entry 1155445636
 
 **Spotify Fragment Unlock Play Message Interaction**　 ·　 [Play video](../library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 67.9 s
 
-[Design guide](../guides/shots/1925/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1155445636/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Fragment Unlock Play Message Interaction” for my current project. Read Shots ID 1925 in library/index/shots.json and inspect library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/video.mp4. Review guides/shots/1925/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Fragment Unlock Play Message Interaction” for my current project. Look up OpenUI reference 1155445636 in library/index/shots.json and inspect library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/video.mp4. Review guides/references/1155445636/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon tapping the &#x27;Unlock recording&#x27; button, a 3D pink sphere spins rap
 
 </details>
 
-## Entry 2125
+<a id="entry-2125"></a>
+## Entry 1000380678
 
 **Apple App Store App Page Header Asset Animation**　 ·　 [Play video](../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/2125/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
+[Design guide](../guides/references/1000380678/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple App Store App Page Header Asset Animation” for my current project. Read Shots ID 2125 in library/index/shots.json and inspect library/by-app/App Store/shots/2125-apple-app-store-app-page-header-asset-animation/video.mp4. Review guides/shots/2125/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple App Store App Page Header Asset Animation” for my current project. Look up OpenUI reference 1000380678 in library/index/shots.json and inspect library/by-app/App Store/shots/2125-apple-app-store-app-page-header-asset-animation/video.mp4. Review guides/references/1000380678/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ In the App Store product page header, the custom 3D bubble typography artwork fo
 
 </details>
 
-## Entry 2088
+<a id="entry-2088"></a>
+## Entry 1421271453
 
 **X NFL Game Pull Down Text Logo Morph Interaction**　 ·　 [Play video](../library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/2088/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/references/1421271453/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X NFL Game Pull Down Text Logo Morph Interaction” for my current project. Read Shots ID 2088 in library/index/shots.json and inspect library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/video.mp4. Review guides/shots/2088/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X NFL Game Pull Down Text Logo Morph Interaction” for my current project. Look up OpenUI reference 1421271453 in library/index/shots.json and inspect library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/video.mp4. Review guides/references/1421271453/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ In the X mobile app, an expanded live sports header features detailed team score
 
 </details>
 
-## Entry 2023
+<a id="entry-2023"></a>
+## Entry 1630156196
 
 **Binsoo 3D Camera Spin Interaction**　 ·　 [Play video](../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 14.4 s
 
-[Design guide](../guides/shots/2023/DESIGN.md) · [App design](../guides/apps/binsoo-899fb172/DESIGN.md)
+[Design guide](../guides/references/1630156196/DESIGN.md) · [App design](../guides/apps/binsoo-899fb172/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Binsoo 3D Camera Spin Interaction” for my current project. Read Shots ID 2023 in library/index/shots.json and inspect library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/video.mp4. Review guides/shots/2023/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Binsoo 3D Camera Spin Interaction” for my current project. Look up OpenUI reference 1630156196 in library/index/shots.json and inspect library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/video.mp4. Review guides/references/1630156196/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ In the Binsoo camera app, selecting different camera presets from the bottom car
 
 </details>
 
-## Entry 2016
+<a id="entry-2016"></a>
+## Entry 1311235812
 
 **grug Intro Text Type Animation**　 ·　 [Play video](../library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.0 s
 
-[Design guide](../guides/shots/2016/DESIGN.md) · [App design](../guides/apps/grug-a76435c0/DESIGN.md)
+[Design guide](../guides/references/1311235812/DESIGN.md) · [App design](../guides/apps/grug-a76435c0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “grug Intro Text Type Animation” for my current project. Read Shots ID 2016 in library/index/shots.json and inspect library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4. Review guides/shots/2016/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “grug Intro Text Type Animation” for my current project. Look up OpenUI reference 1311235812 in library/index/shots.json and inspect library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4. Review guides/references/1311235812/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The interaction begins with a character-by-character typing animation on a beige
 
 </details>
 
-## Entry 1934
+<a id="entry-1934"></a>
+## Entry 1228134877
 
 **Fold Spaces Empty State Animation**　 ·　 [Play video](../library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.5 s
 
-[Design guide](../guides/shots/1934/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1228134877/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Spaces Empty State Animation” for my current project. Read Shots ID 1934 in library/index/shots.json and inspect library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/video.mp4. Review guides/shots/1934/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Spaces Empty State Animation” for my current project. Look up OpenUI reference 1228134877 in library/index/shots.json and inspect library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/video.mp4. Review guides/references/1228134877/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ The Spaces tab features a gentle idle animation where the central illustration b
 
 </details>
 
-## Entry 1857
+<a id="entry-1857"></a>
+## Entry 1219984828
 
 **Airbnb Photo Pop and Slide Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.0 s
 
-[Design guide](../guides/shots/1857/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1219984828/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Photo Pop and Slide Animation” for my current project. Read Shots ID 1857 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/video.mp4. Review guides/shots/1857/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Photo Pop and Slide Animation” for my current project. Look up OpenUI reference 1219984828 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1857-airbnb-photo-pop-and-slide-animation/video.mp4. Review guides/references/1219984828/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Interacting with the photo stack triggers the top image card to scale up, rotate
 
 </details>
 
-## Entry 1956
+<a id="entry-1956"></a>
+## Entry 1338401506
 
 **Duolingo Chess Matches Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.0 s
 
-[Design guide](../guides/shots/1956/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1338401506/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chess Matches Mascot Animation” for my current project. Read Shots ID 1956 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/video.mp4. Review guides/shots/1956/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chess Matches Mascot Animation” for my current project. Look up OpenUI reference 1338401506 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/video.mp4. Review guides/references/1338401506/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interface features two primary selection cards for chess matches. On the lef
 
 </details>
 
-## Entry 2106
+<a id="entry-2106"></a>
+## Entry 1857852981
 
 **Aave Intro Value Prop 3D Clock Animation**　 ·　 [Play video](../library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.9 s
 
-[Design guide](../guides/shots/2106/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
+[Design guide](../guides/references/1857852981/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Aave Intro Value Prop 3D Clock Animation” for my current project. Read Shots ID 2106 in library/index/shots.json and inspect library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/video.mp4. Review guides/shots/2106/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Aave Intro Value Prop 3D Clock Animation” for my current project. Look up OpenUI reference 1857852981 in library/index/shots.json and inspect library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/video.mp4. Review guides/references/1857852981/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This onboarding screen features a 3D clock illustration centered on a soft purpl
 
 </details>
 
-## Entry 2081
+<a id="entry-2081"></a>
+## Entry 1378262786
 
 **Revolut Coachmark Button Highlight Glow Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/2081/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1378262786/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Coachmark Button Highlight Glow Interaction” for my current project. Read Shots ID 2081 in library/index/shots.json and inspect library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/video.mp4. Review guides/shots/2081/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Coachmark Button Highlight Glow Interaction” for my current project. Look up OpenUI reference 1378262786 in library/index/shots.json and inspect library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/video.mp4. Review guides/references/1378262786/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This interaction serves as a non-intrusive coachmark to guide users toward the p
 
 </details>
 
-## Entry 2043
+<a id="entry-2043"></a>
+## Entry 1248673741
 
 **Monogram Pulse Sweep Chat Response Reveal Interaction**　 ·　 [Play video](../library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.6 s
 
-[Design guide](../guides/shots/2043/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
+[Design guide](../guides/references/1248673741/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Pulse Sweep Chat Response Reveal Interaction” for my current project. Read Shots ID 2043 in library/index/shots.json and inspect library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/video.mp4. Review guides/shots/2043/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Pulse Sweep Chat Response Reveal Interaction” for my current project. Look up OpenUI reference 1248673741 in library/index/shots.json and inspect library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/video.mp4. Review guides/references/1248673741/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ Upon tapping a suggested question card, the interface initiates a loading state 
 
 </details>
 
-## Entry 2040
+<a id="entry-2040"></a>
+## Entry 1126625936
 
 **Duolingo Voice Speak Button Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/2040-duolingo-voice-speak-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 24.7 s
 
-[Design guide](../guides/shots/2040/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1126625936/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Voice Speak Button Interaction” for my current project. Read Shots ID 2040 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2040-duolingo-voice-speak-button-interaction/video.mp4. Review guides/shots/2040/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Voice Speak Button Interaction” for my current project. Look up OpenUI reference 1126625936 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2040-duolingo-voice-speak-button-interaction/video.mp4. Review guides/references/1126625936/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ During a Duolingo speaking exercise, tapping the microphone activates a dynamic 
 
 </details>
 
-## Entry 0071
+<a id="entry-0071"></a>
+## Entry 1514408791
 
 **Perplexity AI Audio Player**　 ·　 [Play video](../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0071/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1514408791/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity AI Audio Player” for my current project. Read Shots ID 0071 in library/index/shots.json and inspect library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/video.mp4. Review guides/shots/0071/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity AI Audio Player” for my current project. Look up OpenUI reference 1514408791 in library/index/shots.json and inspect library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/video.mp4. Review guides/references/1514408791/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ The Perplexity AI audio player features a stylized audio visualizer represented 
 
 </details>
 
-## Entry 1937
+<a id="entry-1937"></a>
+## Entry 1739527520
 
 **Netflix Clips Feature Intro Animation**　 ·　 [Play video](../library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1937/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/references/1739527520/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix Clips Feature Intro Animation” for my current project. Read Shots ID 1937 in library/index/shots.json and inspect library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/video.mp4. Review guides/shots/1937/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix Clips Feature Intro Animation” for my current project. Look up OpenUI reference 1739527520 in library/index/shots.json and inspect library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/video.mp4. Review guides/references/1739527520/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ A feature introduction card for Netflix Clips showcases a 3D phone mockup that g
 
 </details>
 
-## Entry 1831
+<a id="entry-1831"></a>
+## Entry 1060804075
 
 **District Login Value Prop Carousel Spin Animation**　 ·　 [Play video](../library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1831/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1060804075/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Login Value Prop Carousel Spin Animation” for my current project. Read Shots ID 1831 in library/index/shots.json and inspect library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/video.mp4. Review guides/shots/1831/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Login Value Prop Carousel Spin Animation” for my current project. Look up OpenUI reference 1060804075 in library/index/shots.json and inspect library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/video.mp4. Review guides/references/1060804075/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ This onboarding screen features an auto-rotating 3D carousel showcasing the app&
 
 </details>
 
-## Entry 1824
+<a id="entry-1824"></a>
+## Entry 1045436214
 
 **Mirror Value Prop Video Background Particle Animation**　 ·　 [Play video](../library/by-app/Mirror/shots/1824-mirror-value-prop-video-background-particle-animation/video.mp4)　 ·　 2160 × 2160　 ·　 62.8 s
 
-[Design guide](../guides/shots/1824/DESIGN.md) · [App design](../guides/apps/mirror-74adc578/DESIGN.md)
+[Design guide](../guides/references/1045436214/DESIGN.md) · [App design](../guides/apps/mirror-74adc578/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mirror Value Prop Video Background Particle Animation” for my current project. Read Shots ID 1824 in library/index/shots.json and inspect library/by-app/Mirror/shots/1824-mirror-value-prop-video-background-particle-animation/video.mp4. Review guides/shots/1824/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mirror Value Prop Video Background Particle Animation” for my current project. Look up OpenUI reference 1045436214 in library/index/shots.json and inspect library/by-app/Mirror/shots/1824-mirror-value-prop-video-background-particle-animation/video.mp4. Review guides/references/1045436214/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ This onboarding screen introduces the app&#x27;s core value proposition using a 
 
 </details>
 
-## Entry 0109
+<a id="entry-0109"></a>
+## Entry 1039538186
 
 **Netflix New and Hot List View**　 ·　 [Play video](../library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0109/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/references/1039538186/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix New and Hot List View” for my current project. Read Shots ID 0109 in library/index/shots.json and inspect library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/video.mp4. Review guides/shots/0109/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix New and Hot List View” for my current project. Look up OpenUI reference 1039538186 in library/index/shots.json and inspect library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/video.mp4. Review guides/references/1039538186/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ When a user taps a tab in the horizontal &#x27;New &amp; Hot&#x27; navigation ba
 
 </details>
 
-## Entry 2110
+<a id="entry-2110"></a>
+## Entry 1958657462
 
 **X Campaign Hashtag Based Grok Bot Like Button Interaction**　 ·　 [Play video](../library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.4 s
 
-[Design guide](../guides/shots/2110/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/references/1958657462/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Campaign Hashtag Based Grok Bot Like Button Interaction” for my current project. Read Shots ID 2110 in library/index/shots.json and inspect library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/video.mp4. Review guides/shots/2110/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Campaign Hashtag Based Grok Bot Like Button Interaction” for my current project. Look up OpenUI reference 1958657462 in library/index/shots.json and inspect library/by-app/X/shots/2110-x-campaign-hashtag-based-grok-bot-like-button-interaction/video.mp4. Review guides/references/1958657462/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ When the user taps the heart icon, it scales up with a bouncy spring effect and 
 
 </details>
 
-## Entry 2071
+<a id="entry-2071"></a>
+## Entry 1385603045
 
 **LEGO Package Address Highlight Interaction**　 ·　 [Play video](../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/2071/DESIGN.md) · [App design](../guides/apps/lego-db1439f4/DESIGN.md)
+[Design guide](../guides/references/1385603045/DESIGN.md) · [App design](../guides/apps/lego-db1439f4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LEGO Package Address Highlight Interaction” for my current project. Read Shots ID 2071 in library/index/shots.json and inspect library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/video.mp4. Review guides/shots/2071/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LEGO Package Address Highlight Interaction” for my current project. Look up OpenUI reference 1385603045 in library/index/shots.json and inspect library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/video.mp4. Review guides/references/1385603045/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ As search input changes from text to set numbers, the address label highlight on
 
 </details>
 
-## Entry 2054
+<a id="entry-2054"></a>
+## Entry 1525449073
 
 **Okuri Page Flip Interaction**　 ·　 [Play video](../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.6 s
 
-[Design guide](../guides/shots/2054/DESIGN.md) · [App design](../guides/apps/okuri-a7441cb2/DESIGN.md)
+[Design guide](../guides/references/1525449073/DESIGN.md) · [App design](../guides/apps/okuri-a7441cb2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Okuri Page Flip Interaction” for my current project. Read Shots ID 2054 in library/index/shots.json and inspect library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4. Review guides/shots/2054/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Okuri Page Flip Interaction” for my current project. Look up OpenUI reference 1525449073 in library/index/shots.json and inspect library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4. Review guides/references/1525449073/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

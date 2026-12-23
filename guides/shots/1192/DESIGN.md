@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1192)
+[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1102778144)
 
-# Shots 1192 · Superlist Onboarding AI Making Animation
+# Shots 1102778144 · Superlist Onboarding AI Making Animation
 
 [<img src="../../../library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/video.mp4)
 

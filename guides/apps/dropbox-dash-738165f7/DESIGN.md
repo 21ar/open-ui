@@ -14,18 +14,18 @@
 
 ## Input and response
 
-- [App Sites 054](../../appsites/054/DESIGN.md) · As the user swipes across pagination points, cards fluidly slide, scale, and crossfade into position while locking indicators highlight key asset positions.
-- [App Sites 055](../../appsites/055/DESIGN.md) · On the Dropbox Dash landing page showcase, scrolling vertically translates stat cards and an F1 race car illustration across the viewport.
+- [App Sites 3402375733](../../references/3402375733/DESIGN.md) · As the user swipes across pagination points, cards fluidly slide, scale, and crossfade into position while locking indicators highlight key asset positions.
+- [App Sites 3395662415](../../references/3395662415/DESIGN.md) · On the Dropbox Dash landing page showcase, scrolling vertically translates stat cards and an F1 race car illustration across the viewport.
 
 ## Patterns to study
 
-### [Dropbox Dash Carousel Swipe Morph Interaction](../../appsites/054/DESIGN.md)
+### [Dropbox Dash Carousel Swipe Morph Interaction](../../references/3402375733/DESIGN.md)
 
 [<img src="../../../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4)
 
 On the Dropbox Dash mobile web landing page, a horizontal carousel presents document previews (such as PDFs and vector files) anchored above a McLaren F1 technical illustration. As the user swipes across pagination points, cards fluidly slide, scale, and crossfade into position while locking indicators highlight key asset positions.
 
-### [Dropbox Dash Scroll Animation](../../appsites/055/DESIGN.md)
+### [Dropbox Dash Scroll Animation](../../references/3395662415/DESIGN.md)
 
 [<img src="../../../library/by-app/Dropbox%20Dash/appsites/055-dropbox-dash-scroll-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Dropbox%20Dash/appsites/055-dropbox-dash-scroll-animation/video.mp4)
 
@@ -41,5 +41,5 @@ Frequently sampled colors across the clips include `#FDFDFD` `#414154` `#BFBEC0`
 
 ## All examples
 
-- [App Sites 055 · Dropbox Dash Scroll Animation](../../appsites/055/DESIGN.md) · [Video](../../../library/by-app/Dropbox%20Dash/appsites/055-dropbox-dash-scroll-animation/video.mp4)
-- [App Sites 054 · Dropbox Dash Carousel Swipe Morph Interaction](../../appsites/054/DESIGN.md) · [Video](../../../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4)
+- [App Sites 3395662415 · Dropbox Dash Scroll Animation](../../references/3395662415/DESIGN.md) · [Video](../../../library/by-app/Dropbox%20Dash/appsites/055-dropbox-dash-scroll-animation/video.mp4)
+- [App Sites 3402375733 · Dropbox Dash Carousel Swipe Morph Interaction](../../references/3402375733/DESIGN.md) · [Video](../../../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4)

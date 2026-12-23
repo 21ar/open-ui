@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-0130)
+[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1219920130)
 
-# Shots 0130 · YouTube Channel Tabs Interaction
+# Shots 1219920130 · YouTube Channel Tabs Interaction
 
 [<img src="../../../library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/video.mp4)
 

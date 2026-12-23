@@ -1,4 +1,4 @@
-# Shots 2132 · Whatnot Splash Animation · Poster
+# Shots 1009572936 · Whatnot Splash Animation · Poster
 
 <img src="../../../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2132 · Whatnot Splash Animation](../../shots/2132/DESIGN.md)
+- Poster · [Shots 1009572936 · Whatnot Splash Animation](../../references/1009572936/DESIGN.md)
 
 Upon launching the app, a vibrant yellow splash screen filled with cutout lifestyle products and a centered Whatnot &#x27;W&#x27; logo animates out. The background elements quickly fade and scale while the central brand logo scales down and moves smoothly to anchor at the top of the incoming sign-up screen, where authentication buttons slide and fade into view.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0848)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1198747888)
 
-# Shots 0848 · Revolut Welcome Money Protected Animation
+# Shots 1198747888 · Revolut Welcome Money Protected Animation
 
 [<img src="../../../library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/0848-revolut-welcome-money-protected-animation/video.mp4)
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Brex](../../apps/brex-568327b9/DESIGN.md)
-- Supporting image · [Motion 068 · Brex by Studio Freight](../../motion/068/DESIGN.md)
+- Supporting image · [Motion 4681734766 · Brex by Studio Freight](../../references/4681734766/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

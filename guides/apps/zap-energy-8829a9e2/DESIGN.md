@@ -14,7 +14,7 @@ Black (1) · Brand Identity (1) · Digital (1) · Gradient (1) · Identity (1) �
 
 ## Patterns to study
 
-### [Zap Energy by M A N U A L](../../motion/169/DESIGN.md)
+### [Zap Energy by M A N U A L](../../references/4141336420/DESIGN.md)
 
 [<img src="../../../library/by-app/Zap%20Energy/motion/169-zap-energy-by-m-a-n-u-a-l/image-2.png" width="184" alt="Reference">](../../../library/by-app/Zap%20Energy/motion/169-zap-energy-by-m-a-n-u-a-l/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#F9FEEF` `#2F2C31`
 
 ## All examples
 
-- [Motion 169 · Zap Energy by M A N U A L](../../motion/169/DESIGN.md) · [Video](../../../library/by-app/Zap%20Energy/motion/169-zap-energy-by-m-a-n-u-a-l/video.mp4)
+- [Motion 4141336420 · Zap Energy by M A N U A L](../../references/4141336420/DESIGN.md) · [Video](../../../library/by-app/Zap%20Energy/motion/169-zap-energy-by-m-a-n-u-a-l/video.mp4)

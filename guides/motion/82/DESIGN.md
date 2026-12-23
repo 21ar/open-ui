@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CHIMiRA](../../apps/chimira-99c39d5e/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-82)
+[Open UI](../../../README.md) · [CHIMiRA](../../apps/chimira-99c39d5e/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4939670596)
 
-# Motion 82 · CHIMiRA by Lovework Studio
+# Motion 4939670596 · CHIMiRA by Lovework Studio
 
 [<img src="../../../library/by-app/CHIMiRA/motion/82-chimira-by-lovework-studio/image-1.png" width="260" alt="Reference">](../../../library/by-app/CHIMiRA/motion/82-chimira-by-lovework-studio/video.mp4)
 

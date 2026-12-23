@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1694)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1363581504)
 
-# Shots 1694 · Brilliant Swipe Levels Interaction
+# Shots 1363581504 · Brilliant Swipe Levels Interaction
 
 [<img src="../../../library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/video.mp4)
 

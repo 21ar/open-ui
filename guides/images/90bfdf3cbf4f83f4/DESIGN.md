@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Powershop](../../apps/powershop-91252a07/DESIGN.md)
-- Supporting image · [Motion 175 · Powershop by Lovework Studio](../../motion/175/DESIGN.md)
+- Supporting image · [Motion 4769784678 · Powershop by Lovework Studio](../../references/4769784678/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-0320)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1207517234)
 
-# Shots 0320 · Amie Actions Morph
+# Shots 1207517234 · Amie Actions Morph
 
 [<img src="../../../library/by-app/Amie/shots/0320-amie-actions-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0320-amie-actions-morph/video.mp4)
 

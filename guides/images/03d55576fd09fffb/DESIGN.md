@@ -1,4 +1,4 @@
-# Shots 2016 · grug Intro Text Type Animation · Poster
+# Shots 1311235812 · grug Intro Text Type Animation · Poster
 
 <img src="../../../library/by-app/grug/shots/2016-grug-intro-text-type-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2016 · grug Intro Text Type Animation](../../shots/2016/DESIGN.md)
+- Poster · [Shots 1311235812 · grug Intro Text Type Animation](../../references/1311235812/DESIGN.md)
 
 The interaction begins with a character-by-character typing animation on a beige background. When the user taps a specific button in the bottom navigation bar, the interface immediately transitions: the background color shifts to orange, and the navigation bar icons and labels update to reflect a new state. This transition is followed by a second sequential typing animation that reveals a new block of text, creating a rhythmic, chapter-like progression through the app&#x27;s intro content.
 

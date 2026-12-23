@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-2188)
+[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1397614453)
 
-# Shots 2188 · App Store Pool Store Page Header Asset Animation
+# Shots 1397614453 · App Store Pool Store Page Header Asset Animation
 
 [<img src="../../../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/video.mp4)
 

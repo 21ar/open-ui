@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lugg](../../apps/lugg-6f74dbca/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1270)
+[Open UI](../../../README.md) · [Lugg](../../apps/lugg-6f74dbca/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1200822474)
 
-# Shots 1270 · Lugg Get Started Icons Slide Up Transition
+# Shots 1200822474 · Lugg Get Started Icons Slide Up Transition
 
 [<img src="../../../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4)
 

@@ -4,7 +4,7 @@
 
 # Gentle
 
-[Read DESIGN.md](../guides/apps/gentle-2700cc15/DESIGN.md)
+**Reference 2155054831** · [Read DESIGN.md](../guides/references/2155054831/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/video.mp4"><img src="../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentle-2700cc15.md"><strong>Gentle</strong></a><br><a href="../browse/shots-85.md#entry-2092">Gentle Breathwork Selection Illustration Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/video.mp4"><img src="../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentle-2700cc15.md"><strong>Gentle</strong></a><br><a href="../browse/shots-85.md#entry-1234364481">Gentle Breathwork Selection Illustration Animation</a></td></tr>
 </table>
 

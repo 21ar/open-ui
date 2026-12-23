@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1440)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1940928114)
 
-# Shots 1440 · Duolingo Set New Streak Goal Interaction
+# Shots 1940928114 · Duolingo Set New Streak Goal Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/video.mp4)
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/video.mp4"><img src="../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-thecookies-ec71ff0b.md"><strong>TheCookies</strong></a><br><a href="../browse/motion.md#entry-095">TheCookies by Reliquia Studio</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/video.mp4"><img src="../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-thecookies-ec71ff0b.md"><strong>TheCookies</strong></a><br><a href="../browse/motion.md#entry-4416080441">TheCookies by Reliquia Studio</a></td></tr>
 </table>
 

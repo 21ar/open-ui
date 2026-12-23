@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Biscuit Camera](../../apps/biscuit-camera-800c38a4/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1877)
+[Open UI](../../../README.md) · [Biscuit Camera](../../apps/biscuit-camera-800c38a4/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1816529011)
 
-# Shots 1877 · Biscuit Camera Intro Note from Creator Interaction
+# Shots 1816529011 · Biscuit Camera Intro Note from Creator Interaction
 
 [<img src="../../../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/video.mp4)
 

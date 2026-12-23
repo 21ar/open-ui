@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Kayak](../../apps/kayak-62df9fe4/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-0054)
+[Open UI](../../../README.md) · [Kayak](../../apps/kayak-62df9fe4/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1326873838)
 
-# Shots 0054 · Kayak Price Check Intro
+# Shots 1326873838 · Kayak Price Check Intro
 
 [<img src="../../../library/by-app/Kayak/shots/0054-kayak-price-check-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4)
 

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Globe-Trotter by Ragged Edge](../../motion/136/DESIGN.md)
+### [Globe-Trotter by Ragged Edge](../../references/4944581314/DESIGN.md)
 
 [<img src="../../../library/by-app/Globe-Trotter/motion/136-globe-trotter-by-ragged-edge/image-2.png" width="184" alt="Reference">](../../../library/by-app/Globe-Trotter/motion/136-globe-trotter-by-ragged-edge/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#0A1623` `#455C6D` `#A3A597`
 
 ## All examples
 
-- [Motion 136 · Globe-Trotter by Ragged Edge](../../motion/136/DESIGN.md) · [Video](../../../library/by-app/Globe-Trotter/motion/136-globe-trotter-by-ragged-edge/video.mp4)
+- [Motion 4944581314 · Globe-Trotter by Ragged Edge](../../references/4944581314/DESIGN.md) · [Video](../../../library/by-app/Globe-Trotter/motion/136-globe-trotter-by-ragged-edge/video.mp4)

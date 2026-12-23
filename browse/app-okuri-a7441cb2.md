@@ -4,7 +4,7 @@
 
 # Okuri
 
-[Read DESIGN.md](../guides/apps/okuri-a7441cb2/DESIGN.md)
+**Reference 2179963451** · [Read DESIGN.md](../guides/references/2179963451/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4"><img src="../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-75.md#entry-2179">Okuri How To Use Stickers Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4"><img src="../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-78.md#entry-2067">Okuri Share Selection Swipe Run Dots Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4"><img src="../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-83.md#entry-2054">Okuri Page Flip Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4"><img src="../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-75.md#entry-1088146377">Okuri How To Use Stickers Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4"><img src="../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-78.md#entry-1130605887">Okuri Share Selection Swipe Run Dots Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4"><img src="../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-83.md#entry-1525449073">Okuri Page Flip Interaction</a></td></tr>
 </table>
 

@@ -8,6 +8,8 @@
 
 Urban Company is a home services platform for booking professional cleaning, beauty treatments, and home repairs. The promotional banner uses cycling headlines, dropping 3D assets, and a continuous horizontal ticker.
 
+**OpenUI reference:** 2663990700
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 10.85 s
@@ -16,11 +18,11 @@ Urban Company is a home services platform for booking professional cleaning, bea
 
 ## Input and response
 
-- [Shots 1929](../../shots/1929/DESIGN.md) · Beneath the main headline, a ticker tape scrolls &#x27;UC APP EXCLUSIVE&#x27; horizontally, maintaining constant motion to capture user attention.
+- [Shots 1132914629](../../references/1132914629/DESIGN.md) · Beneath the main headline, a ticker tape scrolls &#x27;UC APP EXCLUSIVE&#x27; horizontally, maintaining constant motion to capture user attention.
 
 ## Patterns to study
 
-### [Urban Company Campaign Banner Text Animation](../../shots/1929/DESIGN.md)
+### [Urban Company Campaign Banner Text Animation](../../references/1132914629/DESIGN.md)
 
 [<img src="../../../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#F8F8F8` `#4C200E`
 
 ## All examples
 
-- [Shots 1929 · Urban Company Campaign Banner Text Animation](../../shots/1929/DESIGN.md) · [Video](../../../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/video.mp4)
+- [Shots 1132914629 · Urban Company Campaign Banner Text Animation](../../references/1132914629/DESIGN.md) · [Video](../../../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/video.mp4)

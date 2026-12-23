@@ -8,6 +8,8 @@
 
 LookUp is a reference app that helps users build their English vocabulary through an Oxford-powered dictionary and daily word collections. Its interactions center on a continuous wave curve handle that updates notification times.
 
+**OpenUI reference:** 2341843392
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.07 s
@@ -16,11 +18,11 @@ Apple (1) · Drag (1) · Graph (1) · Picker (1) · Scrub (1) · Slider (1) · T
 
 ## Input and response
 
-- [Shots 0336](../../shots/0336/DESIGN.md) · The user drags a circular handle along the curve.
+- [Shots 1414418684](../../references/1414418684/DESIGN.md) · The user drags a circular handle along the curve.
 
 ## Patterns to study
 
-### [LookUp Notification Time Curve Picker](../../shots/0336/DESIGN.md)
+### [LookUp Notification Time Curve Picker](../../references/1414418684/DESIGN.md)
 
 [<img src="../../../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4)
 
@@ -37,4 +39,4 @@ Frequently sampled colors across the clips include `#272528` `#1A181B` `#1E1B1E`
 
 ## All examples
 
-- [Shots 0336 · LookUp Notification Time Curve Picker](../../shots/0336/DESIGN.md) · [Video](../../../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4)
+- [Shots 1414418684 · LookUp Notification Time Curve Picker](../../references/1414418684/DESIGN.md) · [Video](../../../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4)

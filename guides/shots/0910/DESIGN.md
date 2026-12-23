@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [DJI Mimo](../../apps/dji-mimo-178e7358/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0910)
+[Open UI](../../../README.md) · [DJI Mimo](../../apps/dji-mimo-178e7358/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1416473494)
 
-# Shots 0910 · DJI Mimo Device Connection Sheet
+# Shots 1416473494 · DJI Mimo Device Connection Sheet
 
 [<img src="../../../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/video.mp4)
 

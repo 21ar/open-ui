@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0611)
+[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1491524702)
 
-# Shots 0611 · Captions AI Creators Intro Shuffle
+# Shots 1491524702 · Captions AI Creators Intro Shuffle
 
 [<img src="../../../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/image-0.png" width="260" alt="Reference">](../../../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/video.mp4)
 

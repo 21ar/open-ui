@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0245)
+[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1937624120)
 
-# Shots 0245 · Tilt Edge Scroll Zoom
+# Shots 1937624120 · Tilt Edge Scroll Zoom
 
 [<img src="../../../library/by-app/Tilt/shots/0245-tilt-edge-scroll-zoom/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tilt/shots/0245-tilt-edge-scroll-zoom/video.mp4)
 

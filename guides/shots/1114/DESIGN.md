@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1114)
+[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1384440144)
 
-# Shots 1114 · GO Club Steps Count Text Animation
+# Shots 1384440144 · GO Club Steps Count Text Animation
 
 [<img src="../../../library/by-app/GO%20Club/shots/1114-go-club-steps-count-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/GO%20Club/shots/1114-go-club-steps-count-text-animation/video.mp4)
 

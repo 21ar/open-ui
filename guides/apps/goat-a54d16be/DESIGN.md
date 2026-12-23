@@ -8,6 +8,8 @@
 
 GOAT is a shopping platform for sneakers, apparel, and accessories from global brands. The interactions feature a curved tab bar that rotates along a circular path as users swipe between pages.
 
+**OpenUI reference:** 2179545900
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 8.98 s
@@ -16,11 +18,11 @@ Carousel (1) · Featured (1) · Orbit (1) · Showcase (1) · Slide (1) · Swipe 
 
 ## Input and response
 
-- [Shots 1573](../../shots/1573/DESIGN.md) · As the user drags, the tab text rotates and slides along this curved path, mimicking a physical dial or wheel.
+- [Shots 1754656754](../../references/1754656754/DESIGN.md) · As the user drags, the tab text rotates and slides along this curved path, mimicking a physical dial or wheel.
 
 ## Patterns to study
 
-### [GOAT Top Tabs Swipe Interaction](../../shots/1573/DESIGN.md)
+### [GOAT Top Tabs Swipe Interaction](../../references/1754656754/DESIGN.md)
 
 [<img src="../../../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4)
 
@@ -37,4 +39,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#191817` `#F2EFF2`
 
 ## All examples
 
-- [Shots 1573 · GOAT Top Tabs Swipe Interaction](../../shots/1573/DESIGN.md) · [Video](../../../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4)
+- [Shots 1754656754 · GOAT Top Tabs Swipe Interaction](../../references/1754656754/DESIGN.md) · [Video](../../../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4)

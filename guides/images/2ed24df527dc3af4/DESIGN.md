@@ -1,4 +1,4 @@
-# Shots 0916 · Apple Messages Send With Effect Bubble Slider Interaction · Poster
+# Shots 1304665609 · Apple Messages Send With Effect Bubble Slider Interaction · Poster
 
 <img src="../../../library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0916 · Apple Messages Send With Effect Bubble Slider Interaction](../../shots/0916/DESIGN.md)
+- Poster · [Shots 1304665609 · Apple Messages Send With Effect Bubble Slider Interaction](../../references/1304665609/DESIGN.md)
 
 This interaction allows users to select a bubble effect (Invisible Ink, Gentle, Loud, Slam) before sending a message. As the user drags or scrubs along the vertical slider, the blue send button snaps to the nearest dot using spring physics. Simultaneously, the message bubble in the center dynamically previews the selected effect: Gentle floats softly, Loud expands dramatically, and Slam prepares to drop. The text labels smoothly crossfade and slide to match the active selection, providing instant, playful feedback.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FOLO](../../apps/folo-ba54d580/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1511)
+[Open UI](../../../README.md) · [FOLO](../../apps/folo-ba54d580/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1067185484)
 
-# Shots 1511 · FOLO Splash
+# Shots 1067185484 · FOLO Splash
 
 [<img src="../../../library/by-app/FOLO/shots/1511-folo-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/FOLO/shots/1511-folo-splash/video.mp4)
 

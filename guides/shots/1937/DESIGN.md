@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1937)
+[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1739527520)
 
-# Shots 1937 · Netflix Clips Feature Intro Animation
+# Shots 1739527520 · Netflix Clips Feature Intro Animation
 
 [<img src="../../../library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cobot](../../apps/cobot-10ec2a14/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1477)
+[Open UI](../../../README.md) · [Cobot](../../apps/cobot-10ec2a14/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1594899153)
 
-# Shots 1477 · Cobot Spinner Loader Animation
+# Shots 1594899153 · Cobot Spinner Loader Animation
 
 [<img src="../../../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/video.mp4)
 

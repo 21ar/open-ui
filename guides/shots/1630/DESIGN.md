@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1630)
+[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1358680700)
 
-# Shots 1630 · Alma Track Interaction
+# Shots 1358680700 · Alma Track Interaction
 
 [<img src="../../../library/by-app/Alma/shots/1630-alma-track-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alma/shots/1630-alma-track-interaction/video.mp4)
 

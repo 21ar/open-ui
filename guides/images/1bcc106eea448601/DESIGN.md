@@ -1,4 +1,4 @@
-# Shots 0699 · Luminar Small Medium Large Details Nobs · Poster
+# Shots 1150948938 · Luminar Small Medium Large Details Nobs · Poster
 
 <img src="../../../library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0699 · Luminar Small Medium Large Details Nobs](../../shots/0699/DESIGN.md)
+- Poster · [Shots 1150948938 · Luminar Small Medium Large Details Nobs](../../references/1150948938/DESIGN.md)
 
 A fluid rotary knob interface in the Luminar photo editor that allows users to adjust Small (S), Medium (M), and Large (L) details. Tapping a knob expands it into an active state with a prominent circular track and numeric value, while the other knobs scale down and recede. Dragging along the circular track scrubs the value smoothly, with the central number updating in real-time. The transition between active and inactive knobs uses a springy, organic scaling and sliding motion, making the physical-like dials feel tactile and responsive.
 

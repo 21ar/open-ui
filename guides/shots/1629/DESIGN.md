@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1629)
+[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1351854052)
 
-# Shots 1629 · Alma Intro Value Prop Carousel Swipe Animation
+# Shots 1351854052 · Alma Intro Value Prop Carousel Swipe Animation
 
 [<img src="../../../library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/video.mp4)
 

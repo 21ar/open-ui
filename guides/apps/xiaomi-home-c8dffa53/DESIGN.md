@@ -8,6 +8,8 @@
 
 Xiaomi Home helps you manage and control your smart devices from anywhere in real time. The interactions feature drag and drop gestures to demonstrate how to rearrange device cards.
 
+**OpenUI reference:** 2087836465
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.13 s
@@ -16,11 +18,11 @@ Card (1) · Drag (1) · Fade (1) · Get Started (1) · Grow (1) · Illustration 
 
 ## Input and response
 
-- [Shots 1249](../../shots/1249/DESIGN.md) · A large device card with a yellow lightbulb icon is highlighted, lifts up with a subtle scale and shadow effect, wiggles slightly to indicate it is active, and is dragged to the right.
+- [Shots 1357381731](../../references/1357381731/DESIGN.md) · A large device card with a yellow lightbulb icon is highlighted, lifts up with a subtle scale and shadow effect, wiggles slightly to indicate it is active, and is dragged to the right.
 
 ## Patterns to study
 
-### [Xiaomi Home Device Card Rearrange Tip Animation](../../shots/1249/DESIGN.md)
+### [Xiaomi Home Device Card Rearrange Tip Animation](../../references/1357381731/DESIGN.md)
 
 [<img src="../../../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#1E1F1C` `#1A261D` `#232E24`
 
 ## All examples
 
-- [Shots 1249 · Xiaomi Home Device Card Rearrange Tip Animation](../../shots/1249/DESIGN.md) · [Video](../../../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4)
+- [Shots 1357381731 · Xiaomi Home Device Card Rearrange Tip Animation](../../references/1357381731/DESIGN.md) · [Video](../../../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4)

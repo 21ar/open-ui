@@ -1,4 +1,4 @@
-# Shots 0825 · Apple Wallpapers Swipe Interaction · Poster
+# Shots 1533935253 · Apple Wallpapers Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0825 · Apple Wallpapers Swipe Interaction](../../shots/0825/DESIGN.md)
+- Poster · [Shots 1533935253 · Apple Wallpapers Swipe Interaction](../../references/1533935253/DESIGN.md)
 
 This interaction showcases the iOS lock screen customization carousel. Swiping horizontally transitions between different wallpaper cards. The active card snaps into the center with a subtle spring bounce, while the adjacent cards scale down slightly as they recede into the background. The background blur and page indicator dots update in sync with the swipe gesture, creating a tactile and premium multi-layered depth effect.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Avril Supermarché](../../apps/avril-supermarch-7a3e41b2/DESIGN.md)
-- Supporting image · [Motion 084 · Avril Supermarché by Caserne](../../motion/084/DESIGN.md)
+- Supporting image · [Motion 4848884022 · Avril Supermarché by Caserne](../../references/4848884022/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

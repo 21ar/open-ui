@@ -1,4 +1,4 @@
-# Shots 0085 · ClearPro Splash · Poster
+# Shots 1237294897 · ClearPro Splash · Poster
 
 <img src="../../../library/by-app/ClearPro/shots/0085-clearpro-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0085 · ClearPro Splash](../../shots/0085/DESIGN.md)
+- Poster · [Shots 1237294897 · ClearPro Splash](../../references/1237294897/DESIGN.md)
 
 Upon app launch, a faint shield outline and the &#x27;clear pro&#x27; wordmark are visible on a black background. A vibrant green checkmark dynamically draws itself inside the shield with a springy finish. As the checkmark settles, the shield outline transitions into a solid white stroke, and the wordmark below smoothly fades in and scales up, creating a polished and secure brand introduction.
 

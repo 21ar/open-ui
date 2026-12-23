@@ -1,4 +1,4 @@
-# Shots 1564 · Perplexity Model Selection Sheet Morph Interaction · Poster
+# Shots 1898572494 · Perplexity Model Selection Sheet Morph Interaction · Poster
 
 <img src="../../../library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1564 · Perplexity Model Selection Sheet Morph Interaction](../../shots/1564/DESIGN.md)
+- Poster · [Shots 1898572494 · Perplexity Model Selection Sheet Morph Interaction](../../references/1898572494/DESIGN.md)
 
 The interaction starts with a tap on the mode icon in the search bar, which slides up a bottom sheet. When the user taps the model name within the Search card, the sheet container morphs and expands vertically to reveal a comprehensive list of AI models. This transition uses spring physics to create a responsive, organic feel. Selecting a model triggers a checkmark animation and a morph back to the initial mode selection view. The sheet also includes a toggle for incognito mode and utilizes background blurring to maintain focus on the modal content.
 

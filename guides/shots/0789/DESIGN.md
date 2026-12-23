@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pure](../../apps/pure-b075a99f/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0789)
+[Open UI](../../../README.md) · [Pure](../../apps/pure-b075a99f/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1156422414)
 
-# Shots 0789 · Pure Value Prop Carousel Sheet
+# Shots 1156422414 · Pure Value Prop Carousel Sheet
 
 [<img src="../../../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4)
 

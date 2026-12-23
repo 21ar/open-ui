@@ -4,7 +4,7 @@
 
 # Meta AI
 
-[Read DESIGN.md](../guides/apps/meta-ai-a5a4e8e5/DESIGN.md)
+**Reference 2781337429** · [Read DESIGN.md](../guides/references/2781337429/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Meta%20AI/shots/1284-meta-ai-get-started-logo-animation/video.mp4"><img src="../library/by-app/Meta%20AI/shots/1284-meta-ai-get-started-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-meta-ai-a5a4e8e5.md"><strong>Meta AI</strong></a><br><a href="../browse/shots-37.md#entry-1284">Meta AI Get Started Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Meta%20AI/shots/1283-meta-ai-add-device-illustration-animation/video.mp4"><img src="../library/by-app/Meta%20AI/shots/1283-meta-ai-add-device-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-meta-ai-a5a4e8e5.md"><strong>Meta AI</strong></a><br><a href="../browse/shots-74.md#entry-1283">Meta AI Add Device Illustration Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Meta%20AI/shots/1284-meta-ai-get-started-logo-animation/video.mp4"><img src="../library/by-app/Meta%20AI/shots/1284-meta-ai-get-started-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-meta-ai-a5a4e8e5.md"><strong>Meta AI</strong></a><br><a href="../browse/shots-37.md#entry-1068589181">Meta AI Get Started Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Meta%20AI/shots/1283-meta-ai-add-device-illustration-animation/video.mp4"><img src="../library/by-app/Meta%20AI/shots/1283-meta-ai-add-device-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-meta-ai-a5a4e8e5.md"><strong>Meta AI</strong></a><br><a href="../browse/shots-74.md#entry-1215336719">Meta AI Add Device Illustration Animation</a></td></tr>
 </table>
 

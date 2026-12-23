@@ -9,8 +9,8 @@
 ## Context
 
 - App or product icon · [Atlas Card](../../apps/atlas-card-ad228213/DESIGN.md)
-- Supporting image · [App Sites 039 · Atlas Card Zoom Morph Text Animation](../../appsites/039/DESIGN.md)
-- Supporting image · [App Sites 026 · Atlas Card Header Video Zoom Transitions](../../appsites/026/DESIGN.md)
-- Supporting image · [App Sites 022 · Atlas Card 3D Reveal Globe Animation](../../appsites/022/DESIGN.md)
+- Supporting image · [App Sites 3936224135 · Atlas Card Zoom Morph Text Animation](../../references/3936224135/DESIGN.md)
+- Supporting image · [App Sites 3935819933 · Atlas Card Header Video Zoom Transitions](../../references/3935819933/DESIGN.md)
+- Supporting image · [App Sites 3186999531 · Atlas Card 3D Reveal Globe Animation](../../references/3186999531/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

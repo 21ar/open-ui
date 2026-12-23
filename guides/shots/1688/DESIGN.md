@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Suno](../../apps/suno-7b41c451/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1688)
+[Open UI](../../../README.md) · [Suno](../../apps/suno-7b41c451/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1549992735)
 
-# Shots 1688 · Suno Intro Background Video Animation
+# Shots 1549992735 · Suno Intro Background Video Animation
 
 [<img src="../../../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/video.mp4)
 

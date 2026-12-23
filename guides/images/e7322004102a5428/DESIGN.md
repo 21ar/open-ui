@@ -1,4 +1,4 @@
-# Shots 1631 · Airbnb Media Morph Preview Scale Interaction · Poster
+# Shots 1312027121 · Airbnb Media Morph Preview Scale Interaction · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1631 · Airbnb Media Morph Preview Scale Interaction](../../shots/1631/DESIGN.md)
+- Poster · [Shots 1312027121 · Airbnb Media Morph Preview Scale Interaction](../../references/1312027121/DESIGN.md)
 
 When a user taps an image in the photo gallery grid, the image seamlessly scales up and morphs into a centered full-screen preview. Simultaneously, the background grid blurs and dims, and navigation controls fade into view. Tapping the close button reverses the transition: the previewed image shrinks and morphs back into its exact grid slot, while the background unblurs and returns to its original state.
 

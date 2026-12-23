@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-2202)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1641945550)
 
-# Shots 2202 · Bevel Personality Picker Dark Mode Interaction
+# Shots 1641945550 · Bevel Personality Picker Dark Mode Interaction
 
 [<img src="../../../library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/video.mp4)
 

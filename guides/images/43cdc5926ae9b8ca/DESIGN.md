@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [QSAM](../../apps/qsam-4d4eb03a/DESIGN.md)
-- Supporting image · [Motion 186 · QSAM by M-N Associates](../../motion/186/DESIGN.md)
+- Supporting image · [Motion 4981306672 · QSAM by M-N Associates](../../references/4981306672/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duffle](../../apps/duffle-e15bd274/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-046)
+[Open UI](../../../README.md) · [Duffle](../../apps/duffle-e15bd274/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4322335026)
 
-# Motion 046 · Duffle by BR*Studio
+# Motion 4322335026 · Duffle by BR*Studio
 
 [<img src="../../../library/by-app/Duffle/motion/046-duffle-by-br-studio/image-1.png" width="260" alt="Reference">](../../../library/by-app/Duffle/motion/046-duffle-by-br-studio/video.mp4)
 

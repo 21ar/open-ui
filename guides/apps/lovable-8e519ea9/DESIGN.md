@@ -14,7 +14,7 @@ App (1) · Black (1) · Blue (1) · Bold (1) · Colourful (1) · Digital (1) · 
 
 ## Patterns to study
 
-### [Lovable by Primary](../../motion/049/DESIGN.md)
+### [Lovable by Primary](../../references/4522886356/DESIGN.md)
 
 [<img src="../../../library/by-app/Lovable/motion/049-lovable-by-primary/image-2.png" width="184" alt="Reference">](../../../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E5425C` `#161719` `#F6615C`
 
 ## All examples
 
-- [Motion 049 · Lovable by Primary](../../motion/049/DESIGN.md) · [Video](../../../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4)
+- [Motion 4522886356 · Lovable by Primary](../../references/4522886356/DESIGN.md) · [Video](../../../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4)

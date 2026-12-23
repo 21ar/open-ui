@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1709)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1824141685)
 
-# Shots 1709 · Wabi App Detail Top Sheet Swipe Down Morph Interaction
+# Shots 1824141685 · Wabi App Detail Top Sheet Swipe Down Morph Interaction
 
 [<img src="../../../library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/1709-wabi-app-detail-top-sheet-swipe-down-morph-interaction/video.mp4)
 

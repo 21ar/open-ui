@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [TikTok](../../apps/tiktok-fc49f156/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1662)
+[Open UI](../../../README.md) · [TikTok](../../apps/tiktok-fc49f156/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1946827354)
 
-# Shots 1662 · TikTok Streak Pet Animation
+# Shots 1946827354 · TikTok Streak Pet Animation
 
 [<img src="../../../library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/video.mp4)
 

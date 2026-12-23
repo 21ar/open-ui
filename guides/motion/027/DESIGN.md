@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brightfield](../../apps/brightfield-ba3280ed/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-027)
+[Open UI](../../../README.md) · [Brightfield](../../apps/brightfield-ba3280ed/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4106820197)
 
-# Motion 027 · Brightfield by Justified Studio
+# Motion 4106820197 · Brightfield by Justified Studio
 
 [<img src="../../../library/by-app/Brightfield/motion/027-brightfield-by-justified-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/Brightfield/motion/027-brightfield-by-justified-studio/video.mp4)
 

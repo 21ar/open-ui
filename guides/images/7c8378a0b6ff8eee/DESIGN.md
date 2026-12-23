@@ -1,4 +1,4 @@
-# Shots 1316 · Honk Trivia Game Category Picker Morph Interaction · Poster
+# Shots 1179789914 · Honk Trivia Game Category Picker Morph Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1316-honk-trivia-game-category-picker-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1316 · Honk Trivia Game Category Picker Morph Interaction](../../shots/1316/DESIGN.md)
+- Poster · [Shots 1179789914 · Honk Trivia Game Category Picker Morph Interaction](../../references/1179789914/DESIGN.md)
 
 When the user taps the Trivia game icon inside the bottom sheet, the container smoothly expands vertically while its grid of icons crossfades into a vertical list of categories. Selecting a category triggers a transition where the sheet collapses, and a pill-shaped &#x27;Trivia Requested&#x27; toast slides down from the top of the screen. This is followed by a vibrant game board transition with animated avatar scoreboards, springy button selections, and celebratory particle bursts upon answering.
 

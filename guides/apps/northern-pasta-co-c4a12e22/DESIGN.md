@@ -14,7 +14,7 @@ Bold (1) · Brand Identity (1) · Consumer Brands (1) · Food (1) · Identity (1
 
 ## Patterns to study
 
-### [Northern Pasta Co. by Roleplay](../../motion/190/DESIGN.md)
+### [Northern Pasta Co. by Roleplay](../../references/4903759280/DESIGN.md)
 
 [<img src="../../../library/by-app/Northern%20Pasta%20Co/motion/190-northern-pasta-co-by-roleplay/image-2.png" width="184" alt="Reference">](../../../library/by-app/Northern%20Pasta%20Co/motion/190-northern-pasta-co-by-roleplay/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#61A6D2` `#63A5D2` `#8E7C69`
 
 ## All examples
 
-- [Motion 190 · Northern Pasta Co. by Roleplay](../../motion/190/DESIGN.md) · [Video](../../../library/by-app/Northern%20Pasta%20Co/motion/190-northern-pasta-co-by-roleplay/video.mp4)
+- [Motion 4903759280 · Northern Pasta Co. by Roleplay](../../references/4903759280/DESIGN.md) · [Video](../../../library/by-app/Northern%20Pasta%20Co/motion/190-northern-pasta-co-by-roleplay/video.mp4)

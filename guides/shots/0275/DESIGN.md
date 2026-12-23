@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0275)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1693923315)
 
-# Shots 0275 · Duolingo Allow Notifications Sheet
+# Shots 1693923315 · Duolingo Allow Notifications Sheet
 
 [<img src="../../../library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/video.mp4)
 

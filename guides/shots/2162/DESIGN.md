@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2162)
+[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1601782438)
 
-# Shots 2162 · Aave Notification Permission Bell Ring Animation
+# Shots 1601782438 · Aave Notification Permission Bell Ring Animation
 
 [<img src="../../../library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/video.mp4)
 

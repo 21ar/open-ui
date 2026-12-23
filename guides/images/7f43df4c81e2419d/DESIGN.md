@@ -1,4 +1,4 @@
-# Shots 1732 · Apple Music Replay 2025 Album Art Transitions · Poster
+# Shots 1281934237 · Apple Music Replay 2025 Album Art Transitions · Poster
 
 <img src="../../../library/by-app/Music/shots/1732-apple-music-replay-2025-album-art-transitions/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1732 · Apple Music Replay 2025 Album Art Transitions](../../shots/1732/DESIGN.md)
+- Poster · [Shots 1281934237 · Apple Music Replay 2025 Album Art Transitions](../../references/1281934237/DESIGN.md)
 
 This interaction demonstrates the transition logic in Apple Music Replay. As the sequence progresses, the central circular album art scales down and fades away while the incoming art scales up from a slightly smaller size. This is paired with a blurred background that shifts colors and a multi-segmented progress bar at the top. The text elements use a simple fade and slight vertical translation to enter, maintaining focus on the visual data.
 

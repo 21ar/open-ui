@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1221)
+[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1765289078)
 
-# Shots 1221 · Sudoku Daily Reminder Time Picker Interaction
+# Shots 1765289078 · Sudoku Daily Reminder Time Picker Interaction
 
 [<img src="../../../library/by-app/Sudoku/shots/1221-sudoku-daily-reminder-time-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sudoku/shots/1221-sudoku-daily-reminder-time-picker-interaction/video.mp4)
 

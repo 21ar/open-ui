@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0363-pinterest-splash/video.mp4"><img src="../library/by-app/Pinterest/shots/0363-pinterest-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-47.md#entry-0363">Pinterest Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/video.mp4"><img src="../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-47.md#entry-0364">Shop Orders Animated Empty Screen</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/video.mp4"><img src="../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-47.md#entry-0366">Outlook Tab Icon Animation on Swipes</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4"><img src="../library/by-app/Balance/shots/0368-balance-creating-program-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-balance-90eef613.md"><strong>Balance</strong></a><br><a href="../browse/shots-47.md#entry-0368">Balance Creating Program Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/video.mp4"><img src="../library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-twodos-b96cca6e.md"><strong>Twodos</strong></a><br><a href="../browse/shots-47.md#entry-0369">Twodos Slide to Unlock Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/video.mp4"><img src="../library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-47.md#entry-0370">Push Start Workout Timer Countdown Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0375-push-setup-to-pricing-sheet/video.mp4"><img src="../library/by-app/Push/shots/0375-push-setup-to-pricing-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-47.md#entry-0375">Push Setup to Pricing Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4"><img src="../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-training-club-ee036a0a.md"><strong>Nike Training Club</strong></a><br><a href="../browse/shots-47.md#entry-0378">Nike Training Club Achievement Badge Showcase</a></td><td width="33%" valign="top"><a href="../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/video.mp4"><img src="../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-freeletics-289e60cb.md"><strong>Freeletics</strong></a><br><a href="../browse/shots-47.md#entry-0379">Freeletics Stats Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/video.mp4"><img src="../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-freeletics-289e60cb.md"><strong>Freeletics</strong></a><br><a href="../browse/shots-47.md#entry-0380">Freeletics Setup Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/video.mp4"><img src="../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots-47.md#entry-0383">Clear Pull Down to Add Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GrowPal/shots/0384-growpal-stats-animation/video.mp4"><img src="../library/by-app/GrowPal/shots/0384-growpal-stats-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-growpal-387cce32.md"><strong>GrowPal</strong></a><br><a href="../browse/shots-47.md#entry-0384">GrowPal Stats Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Seven/shots/0385-seven-workout-start-timer/video.mp4"><img src="../library/by-app/Seven/shots/0385-seven-workout-start-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-seven-63abb565.md"><strong>Seven</strong></a><br><a href="../browse/shots-47.md#entry-0385">Seven Workout Start Timer</a></td><td width="33%" valign="top"><a href="../library/by-app/Seven/shots/0386-seven-plan-creation-loader/video.mp4"><img src="../library/by-app/Seven/shots/0386-seven-plan-creation-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-seven-63abb565.md"><strong>Seven</strong></a><br><a href="../browse/shots-47.md#entry-0386">Seven Plan Creation Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4"><img src="../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-47.md#entry-0389">Endel Adjust Sound Pad Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0390-riveo-projects-empty-state/video.mp4"><img src="../library/by-app/Riveo/shots/0390-riveo-projects-empty-state/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-47.md#entry-0390">Riveo Projects Empty State</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/video.mp4"><img src="../library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-47.md#entry-0392">Riveo What&#x27;s New Swipe</a></td><td width="33%" valign="top"><a href="../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/video.mp4"><img src="../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-find-my-d0b5d1c1.md"><strong>Find My</strong></a><br><a href="../browse/shots-47.md#entry-0393">Apple Find My Finding Key Gyroscope</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4"><img src="../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-47.md#entry-0394">Creme Scroll Recipe Steps Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4"><img src="../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-47.md#entry-0395">Creme Recipe Preview Minimise</a></td><td width="33%" valign="top"><a href="../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4"><img src="../library/by-app/Talky/shots/0396-talky-onboarding-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-talky-757baf66.md"><strong>Talky</strong></a><br><a href="../browse/shots-47.md#entry-0396">Talky Onboarding Swipes</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4"><img src="../library/by-app/Talky/shots/0397-talky-swipes-tutorial/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-talky-757baf66.md"><strong>Talky</strong></a><br><a href="../browse/shots-47.md#entry-0397">Talky Swipes Tutorial</a></td><td width="33%" valign="top"><a href="../library/by-app/Carrot/shots/0398-carrot-intro/video.mp4"><img src="../library/by-app/Carrot/shots/0398-carrot-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-carrot-617fec0e.md"><strong>Carrot</strong></a><br><a href="../browse/shots-47.md#entry-0398">Carrot Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Carrot/shots/0399-carrot-pricing/video.mp4"><img src="../library/by-app/Carrot/shots/0399-carrot-pricing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-carrot-617fec0e.md"><strong>Carrot</strong></a><br><a href="../browse/shots-47.md#entry-0399">Carrot Pricing</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0363-pinterest-splash/video.mp4"><img src="../library/by-app/Pinterest/shots/0363-pinterest-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-47.md#entry-1538239338">Pinterest Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/video.mp4"><img src="../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-47.md#entry-1654998547">Shop Orders Animated Empty Screen</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/video.mp4"><img src="../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-47.md#entry-1245046330">Outlook Tab Icon Animation on Swipes</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4"><img src="../library/by-app/Balance/shots/0368-balance-creating-program-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-balance-90eef613.md"><strong>Balance</strong></a><br><a href="../browse/shots-47.md#entry-1316790325">Balance Creating Program Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/video.mp4"><img src="../library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-twodos-b96cca6e.md"><strong>Twodos</strong></a><br><a href="../browse/shots-47.md#entry-1807617089">Twodos Slide to Unlock Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/video.mp4"><img src="../library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-47.md#entry-1293477807">Push Start Workout Timer Countdown Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0375-push-setup-to-pricing-sheet/video.mp4"><img src="../library/by-app/Push/shots/0375-push-setup-to-pricing-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-47.md#entry-1279791869">Push Setup to Pricing Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4"><img src="../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-training-club-ee036a0a.md"><strong>Nike Training Club</strong></a><br><a href="../browse/shots-47.md#entry-1432064677">Nike Training Club Achievement Badge Showcase</a></td><td width="33%" valign="top"><a href="../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/video.mp4"><img src="../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-freeletics-289e60cb.md"><strong>Freeletics</strong></a><br><a href="../browse/shots-47.md#entry-1594197565">Freeletics Stats Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/video.mp4"><img src="../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-freeletics-289e60cb.md"><strong>Freeletics</strong></a><br><a href="../browse/shots-47.md#entry-1769344476">Freeletics Setup Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/video.mp4"><img src="../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots-47.md#entry-1243747108">Clear Pull Down to Add Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GrowPal/shots/0384-growpal-stats-animation/video.mp4"><img src="../library/by-app/GrowPal/shots/0384-growpal-stats-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-growpal-387cce32.md"><strong>GrowPal</strong></a><br><a href="../browse/shots-47.md#entry-1549678505">GrowPal Stats Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Seven/shots/0385-seven-workout-start-timer/video.mp4"><img src="../library/by-app/Seven/shots/0385-seven-workout-start-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-seven-63abb565.md"><strong>Seven</strong></a><br><a href="../browse/shots-47.md#entry-1616904668">Seven Workout Start Timer</a></td><td width="33%" valign="top"><a href="../library/by-app/Seven/shots/0386-seven-plan-creation-loader/video.mp4"><img src="../library/by-app/Seven/shots/0386-seven-plan-creation-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-seven-63abb565.md"><strong>Seven</strong></a><br><a href="../browse/shots-47.md#entry-1064146878">Seven Plan Creation Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4"><img src="../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-47.md#entry-1955223137">Endel Adjust Sound Pad Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0390-riveo-projects-empty-state/video.mp4"><img src="../library/by-app/Riveo/shots/0390-riveo-projects-empty-state/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-47.md#entry-1655845202">Riveo Projects Empty State</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/video.mp4"><img src="../library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-47.md#entry-1957303253">Riveo What&#x27;s New Swipe</a></td><td width="33%" valign="top"><a href="../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/video.mp4"><img src="../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-find-my-d0b5d1c1.md"><strong>Find My</strong></a><br><a href="../browse/shots-47.md#entry-1000477481">Apple Find My Finding Key Gyroscope</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4"><img src="../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-47.md#entry-1449846157">Creme Scroll Recipe Steps Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4"><img src="../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-47.md#entry-1242079948">Creme Recipe Preview Minimise</a></td><td width="33%" valign="top"><a href="../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4"><img src="../library/by-app/Talky/shots/0396-talky-onboarding-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-talky-757baf66.md"><strong>Talky</strong></a><br><a href="../browse/shots-47.md#entry-1191310570">Talky Onboarding Swipes</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4"><img src="../library/by-app/Talky/shots/0397-talky-swipes-tutorial/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-talky-757baf66.md"><strong>Talky</strong></a><br><a href="../browse/shots-47.md#entry-1935755279">Talky Swipes Tutorial</a></td><td width="33%" valign="top"><a href="../library/by-app/Carrot/shots/0398-carrot-intro/video.mp4"><img src="../library/by-app/Carrot/shots/0398-carrot-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-carrot-617fec0e.md"><strong>Carrot</strong></a><br><a href="../browse/shots-47.md#entry-1615534528">Carrot Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Carrot/shots/0399-carrot-pricing/video.mp4"><img src="../library/by-app/Carrot/shots/0399-carrot-pricing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-carrot-617fec0e.md"><strong>Carrot</strong></a><br><a href="../browse/shots-47.md#entry-1749279104">Carrot Pricing</a></td></tr>
 </table>
 
 [1](shots.md)　 [44](shots-44.md)　 [45](shots-45.md)　 [46](shots-46.md)　 **47**　 [48](shots-48.md)　 [49](shots-49.md)　 [50](shots-50.md)　 [91](shots-91.md)
 
-## Entry 0363
+<a id="entry-0363"></a>
+## Entry 1538239338
 
 **Pinterest Splash**　 ·　 [Play video](../library/by-app/Pinterest/shots/0363-pinterest-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/0363/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/references/1538239338/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Splash” for my current project. Read Shots ID 0363 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0363-pinterest-splash/video.mp4. Review guides/shots/0363/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Splash” for my current project. Look up OpenUI reference 1538239338 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0363-pinterest-splash/video.mp4. Review guides/references/1538239338/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon app launch, the Pinterest logo sits centered on a clean white background. I
 
 </details>
 
-## Entry 0364
+<a id="entry-0364"></a>
+## Entry 1654998547
 
 **Shop Orders Animated Empty Screen**　 ·　 [Play video](../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0364/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/references/1654998547/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Orders Animated Empty Screen” for my current project. Read Shots ID 0364 in library/index/shots.json and inspect library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/video.mp4. Review guides/shots/0364/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Orders Animated Empty Screen” for my current project. Look up OpenUI reference 1654998547 in library/index/shots.json and inspect library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/video.mp4. Review guides/references/1654998547/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This empty state screen features a central 3D illustration of a cardboard delive
 
 </details>
 
-## Entry 0366
+<a id="entry-0366"></a>
+## Entry 1245046330
 
 **Outlook Tab Icon Animation on Swipes**　 ·　 [Play video](../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0366/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
+[Design guide](../guides/references/1245046330/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Tab Icon Animation on Swipes” for my current project. Read Shots ID 0366 in library/index/shots.json and inspect library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/video.mp4. Review guides/shots/0366/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Tab Icon Animation on Swipes” for my current project. Look up OpenUI reference 1245046330 in library/index/shots.json and inspect library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/video.mp4. Review guides/references/1245046330/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ In Microsoft Outlook&#x27;s iOS app, scrolling through the calendar view trigger
 
 </details>
 
-## Entry 0368
+<a id="entry-0368"></a>
+## Entry 1316790325
 
 **Balance Creating Program Animation**　 ·　 [Play video](../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.6 s
 
-[Design guide](../guides/shots/0368/DESIGN.md) · [App design](../guides/apps/balance-90eef613/DESIGN.md)
+[Design guide](../guides/references/1316790325/DESIGN.md) · [App design](../guides/apps/balance-90eef613/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Balance Creating Program Animation” for my current project. Read Shots ID 0368 in library/index/shots.json and inspect library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4. Review guides/shots/0368/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Balance Creating Program Animation” for my current project. Look up OpenUI reference 1316790325 in library/index/shots.json and inspect library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4. Review guides/references/1316790325/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This onboarding animation guides the user through the final steps of program gen
 
 </details>
 
-## Entry 0369
+<a id="entry-0369"></a>
+## Entry 1807617089
 
 **Twodos Slide to Unlock Interaction**　 ·　 [Play video](../library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0369/DESIGN.md) · [App design](../guides/apps/twodos-b96cca6e/DESIGN.md)
+[Design guide](../guides/references/1807617089/DESIGN.md) · [App design](../guides/apps/twodos-b96cca6e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Twodos Slide to Unlock Interaction” for my current project. Read Shots ID 0369 in library/index/shots.json and inspect library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/video.mp4. Review guides/shots/0369/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Twodos Slide to Unlock Interaction” for my current project. Look up OpenUI reference 1807617089 in library/index/shots.json and inspect library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/video.mp4. Review guides/references/1807617089/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ The onboarding screen features a hand-drawn notepad logo and a &#x27;Slide to Un
 
 </details>
 
-## Entry 0370
+<a id="entry-0370"></a>
+## Entry 1293477807
 
 **Push Start Workout Timer Countdown Animation**　 ·　 [Play video](../library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/0370/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
+[Design guide](../guides/references/1293477807/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Start Workout Timer Countdown Animation” for my current project. Read Shots ID 0370 in library/index/shots.json and inspect library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/video.mp4. Review guides/shots/0370/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Start Workout Timer Countdown Animation” for my current project. Look up OpenUI reference 1293477807 in library/index/shots.json and inspect library/by-app/Push/shots/0370-push-start-workout-timer-countdown-animation/video.mp4. Review guides/references/1293477807/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ When the user taps the start workout button, the dashboard smoothly blurs into t
 
 </details>
 
-## Entry 0375
+<a id="entry-0375"></a>
+## Entry 1279791869
 
 **Push Setup to Pricing Sheet**　 ·　 [Play video](../library/by-app/Push/shots/0375-push-setup-to-pricing-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/0375/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
+[Design guide](../guides/references/1279791869/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Setup to Pricing Sheet” for my current project. Read Shots ID 0375 in library/index/shots.json and inspect library/by-app/Push/shots/0375-push-setup-to-pricing-sheet/video.mp4. Review guides/shots/0375/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Setup to Pricing Sheet” for my current project. Look up OpenUI reference 1279791869 in library/index/shots.json and inspect library/by-app/Push/shots/0375-push-setup-to-pricing-sheet/video.mp4. Review guides/references/1279791869/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction begins with a loading spinner in a bottom sheet indicating setup
 
 </details>
 
-## Entry 0378
+<a id="entry-0378"></a>
+## Entry 1432064677
 
 **Nike Training Club Achievement Badge Showcase**　 ·　 [Play video](../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0378/DESIGN.md) · [App design](../guides/apps/nike-training-club-ee036a0a/DESIGN.md)
+[Design guide](../guides/references/1432064677/DESIGN.md) · [App design](../guides/apps/nike-training-club-ee036a0a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Training Club Achievement Badge Showcase” for my current project. Read Shots ID 0378 in library/index/shots.json and inspect library/by-app/Nike Training Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4. Review guides/shots/0378/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Training Club Achievement Badge Showcase” for my current project. Look up OpenUI reference 1432064677 in library/index/shots.json and inspect library/by-app/Nike Training Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4. Review guides/references/1432064677/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ When the user taps an achievement badge card, it transitions into a full-screen 
 
 </details>
 
-## Entry 0379
+<a id="entry-0379"></a>
+## Entry 1594197565
 
 **Freeletics Stats Text Animation**　 ·　 [Play video](../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/0379/DESIGN.md) · [App design](../guides/apps/freeletics-289e60cb/DESIGN.md)
+[Design guide](../guides/references/1594197565/DESIGN.md) · [App design](../guides/apps/freeletics-289e60cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Freeletics Stats Text Animation” for my current project. Read Shots ID 0379 in library/index/shots.json and inspect library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/video.mp4. Review guides/shots/0379/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Freeletics Stats Text Animation” for my current project. Look up OpenUI reference 1594197565 in library/index/shots.json and inspect library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/video.mp4. Review guides/references/1594197565/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Upon loading the onboarding screen, the large statistic number dynamically count
 
 </details>
 
-## Entry 0380
+<a id="entry-0380"></a>
+## Entry 1769344476
 
 **Freeletics Setup Graph**　 ·　 [Play video](../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0380/DESIGN.md) · [App design](../guides/apps/freeletics-289e60cb/DESIGN.md)
+[Design guide](../guides/references/1769344476/DESIGN.md) · [App design](../guides/apps/freeletics-289e60cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Freeletics Setup Graph” for my current project. Read Shots ID 0380 in library/index/shots.json and inspect library/by-app/Freeletics/shots/0380-freeletics-setup-graph/video.mp4. Review guides/shots/0380/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Freeletics Setup Graph” for my current project. Look up OpenUI reference 1769344476 in library/index/shots.json and inspect library/by-app/Freeletics/shots/0380-freeletics-setup-graph/video.mp4. Review guides/references/1769344476/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ During the onboarding setup, the app displays a dynamic line graph representing 
 
 </details>
 
-## Entry 0383
+<a id="entry-0383"></a>
+## Entry 1243747108
 
 **Clear Pull Down to Add Interaction**　 ·　 [Play video](../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0383/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
+[Design guide](../guides/references/1243747108/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Pull Down to Add Interaction” for my current project. Read Shots ID 0383 in library/index/shots.json and inspect library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/video.mp4. Review guides/shots/0383/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Pull Down to Add Interaction” for my current project. Look up OpenUI reference 1243747108 in library/index/shots.json and inspect library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/video.mp4. Review guides/references/1243747108/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ This interaction showcases a highly tactile pull-to-add gesture. Dragging down o
 
 </details>
 
-## Entry 0384
+<a id="entry-0384"></a>
+## Entry 1549678505
 
 **GrowPal Stats Animation**　 ·　 [Play video](../library/by-app/GrowPal/shots/0384-growpal-stats-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0384/DESIGN.md) · [App design](../guides/apps/growpal-387cce32/DESIGN.md)
+[Design guide](../guides/references/1549678505/DESIGN.md) · [App design](../guides/apps/growpal-387cce32/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GrowPal Stats Animation” for my current project. Read Shots ID 0384 in library/index/shots.json and inspect library/by-app/GrowPal/shots/0384-growpal-stats-animation/video.mp4. Review guides/shots/0384/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GrowPal Stats Animation” for my current project. Look up OpenUI reference 1549678505 in library/index/shots.json and inspect library/by-app/GrowPal/shots/0384-growpal-stats-animation/video.mp4. Review guides/references/1549678505/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ When the user taps between the Week, Month, and Year tabs, the dashboard transit
 
 </details>
 
-## Entry 0385
+<a id="entry-0385"></a>
+## Entry 1616904668
 
 **Seven Workout Start Timer**　 ·　 [Play video](../library/by-app/Seven/shots/0385-seven-workout-start-timer/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0385/DESIGN.md) · [App design](../guides/apps/seven-63abb565/DESIGN.md)
+[Design guide](../guides/references/1616904668/DESIGN.md) · [App design](../guides/apps/seven-63abb565/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Seven Workout Start Timer” for my current project. Read Shots ID 0385 in library/index/shots.json and inspect library/by-app/Seven/shots/0385-seven-workout-start-timer/video.mp4. Review guides/shots/0385/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Seven Workout Start Timer” for my current project. Look up OpenUI reference 1616904668 in library/index/shots.json and inspect library/by-app/Seven/shots/0385-seven-workout-start-timer/video.mp4. Review guides/references/1616904668/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This interaction showcases a workout countdown sequence. On each second tick, th
 
 </details>
 
-## Entry 0386
+<a id="entry-0386"></a>
+## Entry 1064146878
 
 **Seven Plan Creation Loader**　 ·　 [Play video](../library/by-app/Seven/shots/0386-seven-plan-creation-loader/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0386/DESIGN.md) · [App design](../guides/apps/seven-63abb565/DESIGN.md)
+[Design guide](../guides/references/1064146878/DESIGN.md) · [App design](../guides/apps/seven-63abb565/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Seven Plan Creation Loader” for my current project. Read Shots ID 0386 in library/index/shots.json and inspect library/by-app/Seven/shots/0386-seven-plan-creation-loader/video.mp4. Review guides/shots/0386/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Seven Plan Creation Loader” for my current project. Look up OpenUI reference 1064146878 in library/index/shots.json and inspect library/by-app/Seven/shots/0386-seven-plan-creation-loader/video.mp4. Review guides/references/1064146878/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This onboarding loader visualizes the creation of a personalized workout plan. A
 
 </details>
 
-## Entry 0389
+<a id="entry-0389"></a>
+## Entry 1955223137
 
 **Endel Adjust Sound Pad Slider Interaction**　 ·　 [Play video](../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0389/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/references/1955223137/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Adjust Sound Pad Slider Interaction” for my current project. Read Shots ID 0389 in library/index/shots.json and inspect library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4. Review guides/shots/0389/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Adjust Sound Pad Slider Interaction” for my current project. Look up OpenUI reference 1955223137 in library/index/shots.json and inspect library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4. Review guides/references/1955223137/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ Tapping the &#x27;Tune Sound&#x27; option slides up a bottom sheet containing a 
 
 </details>
 
-## Entry 0390
+<a id="entry-0390"></a>
+## Entry 1655845202
 
 **Riveo Projects Empty State**　 ·　 [Play video](../library/by-app/Riveo/shots/0390-riveo-projects-empty-state/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0390/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/references/1655845202/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Projects Empty State” for my current project. Read Shots ID 0390 in library/index/shots.json and inspect library/by-app/Riveo/shots/0390-riveo-projects-empty-state/video.mp4. Review guides/shots/0390/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Projects Empty State” for my current project. Look up OpenUI reference 1655845202 in library/index/shots.json and inspect library/by-app/Riveo/shots/0390-riveo-projects-empty-state/video.mp4. Review guides/references/1655845202/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ Upon tapping the Projects tab, the empty state screen loads with a beautifully s
 
 </details>
 
-## Entry 0392
+<a id="entry-0392"></a>
+## Entry 1957303253
 
 **Riveo What&#x27;s New Swipe**　 ·　 [Play video](../library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/video.mp4)　 ·　 2000 × 2000　 ·　 32.9 s
 
-[Design guide](../guides/shots/0392/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/references/1957303253/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo What's New Swipe” for my current project. Read Shots ID 0392 in library/index/shots.json and inspect library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/video.mp4. Review guides/shots/0392/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo What's New Swipe” for my current project. Look up OpenUI reference 1957303253 in library/index/shots.json and inspect library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/video.mp4. Review guides/references/1957303253/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ In Riveo&#x27;s &#x27;What&#x27;s New&#x27; onboarding flow, users navigate slid
 
 </details>
 
-## Entry 0393
+<a id="entry-0393"></a>
+## Entry 1000477481
 
 **Apple Find My Finding Key Gyroscope**　 ·　 [Play video](../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 18.0 s
 
-[Design guide](../guides/shots/0393/DESIGN.md) · [App design](../guides/apps/find-my-d0b5d1c1/DESIGN.md)
+[Design guide](../guides/references/1000477481/DESIGN.md) · [App design](../guides/apps/find-my-d0b5d1c1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Find My Finding Key Gyroscope” for my current project. Read Shots ID 0393 in library/index/shots.json and inspect library/by-app/Find My/shots/0393-apple-find-my-finding-key-gyroscope/video.mp4. Review guides/shots/0393/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Find My Finding Key Gyroscope” for my current project. Look up OpenUI reference 1000477481 in library/index/shots.json and inspect library/by-app/Find My/shots/0393-apple-find-my-finding-key-gyroscope/video.mp4. Review guides/references/1000477481/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ This interaction demonstrates Apple&#x27;s Find My precision finding. It begins 
 
 </details>
 
-## Entry 0394
+<a id="entry-0394"></a>
+## Entry 1449846157
 
 **Creme Scroll Recipe Steps Morph**　 ·　 [Play video](../library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4)　 ·　 2000 × 2000　 ·　 17.0 s
 
-[Design guide](../guides/shots/0394/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md)
+[Design guide](../guides/references/1449846157/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Creme Scroll Recipe Steps Morph” for my current project. Read Shots ID 0394 in library/index/shots.json and inspect library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4. Review guides/shots/0394/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Creme Scroll Recipe Steps Morph” for my current project. Look up OpenUI reference 1449846157 in library/index/shots.json and inspect library/by-app/Creme/shots/0394-creme-scroll-recipe-steps-morph/video.mp4. Review guides/references/1449846157/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ This interaction showcases a highly polished scroll-driven transition in a recip
 
 </details>
 
-## Entry 0395
+<a id="entry-0395"></a>
+## Entry 1242079948
 
 **Creme Recipe Preview Minimise**　 ·　 [Play video](../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0395/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md)
+[Design guide](../guides/references/1242079948/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Creme Recipe Preview Minimise” for my current project. Read Shots ID 0395 in library/index/shots.json and inspect library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4. Review guides/shots/0395/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Creme Recipe Preview Minimise” for my current project. Look up OpenUI reference 1242079948 in library/index/shots.json and inspect library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4. Review guides/references/1242079948/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ In the Creme recipe app, tapping an inline step preview card triggers a smooth t
 
 </details>
 
-## Entry 0396
+<a id="entry-0396"></a>
+## Entry 1191310570
 
 **Talky Onboarding Swipes**　 ·　 [Play video](../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0396/DESIGN.md) · [App design](../guides/apps/talky-757baf66/DESIGN.md)
+[Design guide](../guides/references/1191310570/DESIGN.md) · [App design](../guides/apps/talky-757baf66/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Talky Onboarding Swipes” for my current project. Read Shots ID 0396 in library/index/shots.json and inspect library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4. Review guides/shots/0396/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Talky Onboarding Swipes” for my current project. Look up OpenUI reference 1191310570 in library/index/shots.json and inspect library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4. Review guides/references/1191310570/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ Visual Storytelling, Engagement, Quick and Easy
 
 </details>
 
-## Entry 0397
+<a id="entry-0397"></a>
+## Entry 1935755279
 
 **Talky Swipes Tutorial**　 ·　 [Play video](../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4)　 ·　 2000 × 2000　 ·　 17.5 s
 
-[Design guide](../guides/shots/0397/DESIGN.md) · [App design](../guides/apps/talky-757baf66/DESIGN.md)
+[Design guide](../guides/references/1935755279/DESIGN.md) · [App design](../guides/apps/talky-757baf66/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Talky Swipes Tutorial” for my current project. Read Shots ID 0397 in library/index/shots.json and inspect library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4. Review guides/shots/0397/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Talky Swipes Tutorial” for my current project. Look up OpenUI reference 1935755279 in library/index/shots.json and inspect library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4. Review guides/references/1935755279/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ This interaction demonstrates a card-deck tutorial where users learn to swipe le
 
 </details>
 
-## Entry 0398
+<a id="entry-0398"></a>
+## Entry 1615534528
 
 **Carrot Intro**　 ·　 [Play video](../library/by-app/Carrot/shots/0398-carrot-intro/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/0398/DESIGN.md) · [App design](../guides/apps/carrot-617fec0e/DESIGN.md)
+[Design guide](../guides/references/1615534528/DESIGN.md) · [App design](../guides/apps/carrot-617fec0e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Carrot Intro” for my current project. Read Shots ID 0398 in library/index/shots.json and inspect library/by-app/Carrot/shots/0398-carrot-intro/video.mp4. Review guides/shots/0398/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Carrot Intro” for my current project. Look up OpenUI reference 1615534528 in library/index/shots.json and inspect library/by-app/Carrot/shots/0398-carrot-intro/video.mp4. Review guides/references/1615534528/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ Upon launching the app, the central blue logo scales up with a springy overshoot
 
 </details>
 
-## Entry 0399
+<a id="entry-0399"></a>
+## Entry 1749279104
 
 **Carrot Pricing**　 ·　 [Play video](../library/by-app/Carrot/shots/0399-carrot-pricing/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0399/DESIGN.md) · [App design](../guides/apps/carrot-617fec0e/DESIGN.md)
+[Design guide](../guides/references/1749279104/DESIGN.md) · [App design](../guides/apps/carrot-617fec0e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Carrot Pricing” for my current project. Read Shots ID 0399 in library/index/shots.json and inspect library/by-app/Carrot/shots/0399-carrot-pricing/video.mp4. Review guides/shots/0399/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Carrot Pricing” for my current project. Look up OpenUI reference 1749279104 in library/index/shots.json and inspect library/by-app/Carrot/shots/0399-carrot-pricing/video.mp4. Review guides/references/1749279104/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

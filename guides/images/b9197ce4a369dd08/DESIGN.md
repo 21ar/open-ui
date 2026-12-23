@@ -1,4 +1,4 @@
-# Shots 1874 · Smallcase Fetching Investments Loading Animation · Poster
+# Shots 1283398976 · Smallcase Fetching Investments Loading Animation · Poster
 
 <img src="../../../library/by-app/Smallcase/shots/1874-smallcase-fetching-investments-loading-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1874 · Smallcase Fetching Investments Loading Animation](../../shots/1874/DESIGN.md)
+- Poster · [Shots 1283398976 · Smallcase Fetching Investments Loading Animation](../../references/1283398976/DESIGN.md)
 
 This loading sequence for smallcase uses a central isometric diamond platform to visualize data collection. Various 3D geometric shapes, a green pyramid, a blue sphere, and an orange ring, fall from above and land on the platform with a subtle bounce before being absorbed into a central glow. Simultaneously, a progress bar at the bottom fills steadily, and status text updates to provide context. The motion is smooth and rhythmic, turning a standard wait time into a premium brand moment.
 

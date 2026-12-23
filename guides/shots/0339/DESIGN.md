@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-0339)
+[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1156417595)
 
-# Shots 0339 · Must Get Started
+# Shots 1156417595 · Must Get Started
 
 [<img src="../../../library/by-app/Must/shots/0339-must-get-started/image-0.png" width="260" alt="Reference">](../../../library/by-app/Must/shots/0339-must-get-started/video.mp4)
 

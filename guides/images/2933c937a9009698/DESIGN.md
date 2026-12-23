@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Sanity](../../apps/sanity-753f8608/DESIGN.md)
-- Supporting image · [Motion 116 · Sanity by Bleed](../../motion/116/DESIGN.md)
+- Supporting image · [Motion 4717748589 · Sanity by Bleed](../../references/4717748589/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

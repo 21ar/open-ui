@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0163)
+[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1416921542)
 
-# Shots 0163 · Not Boring Vibes Menu Fab
+# Shots 1416921542 · Not Boring Vibes Menu Fab
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4)
 

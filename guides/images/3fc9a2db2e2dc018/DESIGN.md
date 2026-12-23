@@ -1,4 +1,4 @@
-# Shots 1107 · Queue Subscribe Button Animation · Poster
+# Shots 1162096301 · Queue Subscribe Button Animation · Poster
 
 <img src="../../../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1107 · Queue Subscribe Button Animation](../../shots/1107/DESIGN.md)
+- Poster · [Shots 1162096301 · Queue Subscribe Button Animation](../../references/1162096301/DESIGN.md)
 
 When tapped, the button shrinks slightly to acknowledge the press, then springs back to its full size with a bouncy scale effect. Simultaneously, the background color transitions smoothly between a neutral white and a vibrant yellow, while the label text swaps. This tactile feedback makes the subscription toggle feel highly responsive and satisfying.
 

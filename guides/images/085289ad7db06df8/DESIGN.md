@@ -1,4 +1,4 @@
-# Shots 2035 · WhatsApp Usernames Features Intro Illustration Animation · Poster
+# Shots 1522811099 · WhatsApp Usernames Features Intro Illustration Animation · Poster
 
 <img src="../../../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2035 · WhatsApp Usernames Features Intro Illustration Animation](../../shots/2035/DESIGN.md)
+- Poster · [Shots 1522811099 · WhatsApp Usernames Features Intro Illustration Animation](../../references/1522811099/DESIGN.md)
 
 On a feature announcement screen introducing username reservations, the header vector illustration plays a continuous, subtle idle animation. The central green &#x27;@&#x27; symbol badge, smiling avatar bubble, paper airplane, and surrounding graphic accents gently float, bob, and oscillate with smooth ease-in-out curves, providing subtle delight and keeping the page visually dynamic.
 

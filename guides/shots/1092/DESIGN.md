@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1092)
+[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1106832318)
 
-# Shots 1092 · Ultrahuman Movement Score Pulse Animation
+# Shots 1106832318 · Ultrahuman Movement Score Pulse Animation
 
 [<img src="../../../library/by-app/Ultrahuman/shots/1092-ultrahuman-movement-score-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1092-ultrahuman-movement-score-pulse-animation/video.mp4)
 

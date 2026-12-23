@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Super](../../apps/super-f6889fc9/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0301)
+[Open UI](../../../README.md) · [Super](../../apps/super-f6889fc9/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1871601956)
 
-# Shots 0301 · Super Create Character Swipes
+# Shots 1871601956 · Super Create Character Swipes
 
 [<img src="../../../library/by-app/Super/shots/0301-super-create-character-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/Super/shots/0301-super-create-character-swipes/video.mp4)
 

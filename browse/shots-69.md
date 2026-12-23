@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-69.md#entry-1106">Revolut Graph Glow Load Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-69.md#entry-1108">Revolut Graph Glow Drag Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-69.md#entry-1102">Revolut 3D Card Rotate Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1110-family-intro-splash-animation/video.mp4"><img src="../library/by-app/Family/shots/1110-family-intro-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-69.md#entry-1110">Family Intro Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1111-go-club-splash/video.mp4"><img src="../library/by-app/GO%20Club/shots/1111-go-club-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-69.md#entry-1111">GO Club Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/video.mp4"><img src="../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-arts-culture-05d46d4a.md"><strong>Google Arts &amp; Culture</strong></a><br><a href="../browse/shots-69.md#entry-1112">Google Arts &amp; Culture Logo Stroke Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Arts%20%26%20Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/video.mp4"><img src="../library/by-app/Google%20Arts%20%26%20Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-arts-culture-05d46d4a.md"><strong>Google Arts &amp; Culture</strong></a><br><a href="../browse/shots-69.md#entry-1113">Google Arts &amp; Culture Interests Drop Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1114-go-club-steps-count-text-animation/video.mp4"><img src="../library/by-app/GO%20Club/shots/1114-go-club-steps-count-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-69.md#entry-1114">GO Club Steps Count Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1115-go-club-steps-graph-switch-animation/video.mp4"><img src="../library/by-app/GO%20Club/shots/1115-go-club-steps-graph-switch-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-69.md#entry-1115">GO Club Steps Graph Switch Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/video.mp4"><img src="../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-art-of-fauna-d557e41a.md"><strong>Art of Fauna</strong></a><br><a href="../browse/shots-69.md#entry-1117">Art of Fauna Image Text Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/video.mp4"><img src="../library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-69.md#entry-1118">Blinkit Mode Switch Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1119-go-club-graph-tap-text-animation/video.mp4"><img src="../library/by-app/GO%20Club/shots/1119-go-club-graph-tap-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-69.md#entry-1119">GO Club Graph Tap Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/video.mp4"><img src="../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-art-of-fauna-d557e41a.md"><strong>Art of Fauna</strong></a><br><a href="../browse/shots-69.md#entry-1120">Art of Fauna Image Puzzle Drag Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/video.mp4"><img src="../library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stompers-3136fc2c.md"><strong>Stompers</strong></a><br><a href="../browse/shots-69.md#entry-1121">Stompers Pack Tear and Pick Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Numo/shots/1124-numo-confetti-animation/video.mp4"><img src="../library/by-app/Numo/shots/1124-numo-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-numo-21c064b0.md"><strong>Numo</strong></a><br><a href="../browse/shots-69.md#entry-1124">Numo Confetti Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4"><img src="../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vocabulary-bdc752c9.md"><strong>Vocabulary</strong></a><br><a href="../browse/shots-69.md#entry-1128">Vocabulary Streak Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/video.mp4"><img src="../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rive-94b0d1b1.md"><strong>Rive</strong></a><br><a href="../browse/shots-69.md#entry-1129">Rive WavePad Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-69.md#entry-1130">Swiggy One Blck Invitation Reveal Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-69.md#entry-1131">Instagram Long Press Reaction Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1133-family-continuity-interaction/video.mp4"><img src="../library/by-app/Family/shots/1133-family-continuity-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-69.md#entry-1133">Family Continuity Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-69.md#entry-1136">Unfold Plan Instagram Feed Intro Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1137-unfold-splash/video.mp4"><img src="../library/by-app/Unfold/shots/1137-unfold-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-69.md#entry-1137">Unfold Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-69.md#entry-1138">Unfold Schedule Posts Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-69.md#entry-1139">Unfold Write Captions Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-69.md#entry-1375534182">Revolut Graph Glow Load Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-69.md#entry-1667894422">Revolut Graph Glow Drag Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-69.md#entry-1140094502">Revolut 3D Card Rotate Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1110-family-intro-splash-animation/video.mp4"><img src="../library/by-app/Family/shots/1110-family-intro-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-69.md#entry-1900398463">Family Intro Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1111-go-club-splash/video.mp4"><img src="../library/by-app/GO%20Club/shots/1111-go-club-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-69.md#entry-1554372308">GO Club Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/video.mp4"><img src="../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-arts-culture-05d46d4a.md"><strong>Google Arts &amp; Culture</strong></a><br><a href="../browse/shots-69.md#entry-1436485413">Google Arts &amp; Culture Logo Stroke Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Arts%20%26%20Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/video.mp4"><img src="../library/by-app/Google%20Arts%20%26%20Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-arts-culture-05d46d4a.md"><strong>Google Arts &amp; Culture</strong></a><br><a href="../browse/shots-69.md#entry-1128022660">Google Arts &amp; Culture Interests Drop Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1114-go-club-steps-count-text-animation/video.mp4"><img src="../library/by-app/GO%20Club/shots/1114-go-club-steps-count-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-69.md#entry-1384440144">GO Club Steps Count Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1115-go-club-steps-graph-switch-animation/video.mp4"><img src="../library/by-app/GO%20Club/shots/1115-go-club-steps-graph-switch-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-69.md#entry-1147233961">GO Club Steps Graph Switch Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/video.mp4"><img src="../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-art-of-fauna-d557e41a.md"><strong>Art of Fauna</strong></a><br><a href="../browse/shots-69.md#entry-1735919567">Art of Fauna Image Text Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/video.mp4"><img src="../library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-69.md#entry-1970152439">Blinkit Mode Switch Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1119-go-club-graph-tap-text-animation/video.mp4"><img src="../library/by-app/GO%20Club/shots/1119-go-club-graph-tap-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-69.md#entry-1449113296">GO Club Graph Tap Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/video.mp4"><img src="../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-art-of-fauna-d557e41a.md"><strong>Art of Fauna</strong></a><br><a href="../browse/shots-69.md#entry-1758680064">Art of Fauna Image Puzzle Drag Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/video.mp4"><img src="../library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stompers-3136fc2c.md"><strong>Stompers</strong></a><br><a href="../browse/shots-69.md#entry-1170339370">Stompers Pack Tear and Pick Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Numo/shots/1124-numo-confetti-animation/video.mp4"><img src="../library/by-app/Numo/shots/1124-numo-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-numo-21c064b0.md"><strong>Numo</strong></a><br><a href="../browse/shots-69.md#entry-1327502499">Numo Confetti Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4"><img src="../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vocabulary-bdc752c9.md"><strong>Vocabulary</strong></a><br><a href="../browse/shots-69.md#entry-1696001888">Vocabulary Streak Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/video.mp4"><img src="../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rive-94b0d1b1.md"><strong>Rive</strong></a><br><a href="../browse/shots-69.md#entry-1052417325">Rive WavePad Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-69.md#entry-1141266508">Swiggy One Blck Invitation Reveal Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-69.md#entry-1117357274">Instagram Long Press Reaction Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1133-family-continuity-interaction/video.mp4"><img src="../library/by-app/Family/shots/1133-family-continuity-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-69.md#entry-1497970727">Family Continuity Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-69.md#entry-1467761276">Unfold Plan Instagram Feed Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1137-unfold-splash/video.mp4"><img src="../library/by-app/Unfold/shots/1137-unfold-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-69.md#entry-1848189585">Unfold Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-69.md#entry-1302525764">Unfold Schedule Posts Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-69.md#entry-1241866288">Unfold Write Captions Intro Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [66](shots-66.md)　 [67](shots-67.md)　 [68](shots-68.md)　 **69**　 [70](shots-70.md)　 [71](shots-71.md)　 [72](shots-72.md)　 [91](shots-91.md)
 
-## Entry 1106
+<a id="entry-1106"></a>
+## Entry 1375534182
 
 **Revolut Graph Glow Load Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/1106/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1375534182/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Graph Glow Load Animation” for my current project. Read Shots ID 1106 in library/index/shots.json and inspect library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/video.mp4. Review guides/shots/1106/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Graph Glow Load Animation” for my current project. Look up OpenUI reference 1375534182 in library/index/shots.json and inspect library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/video.mp4. Review guides/references/1375534182/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ When navigating to the Bitcoin details page in Revolut, the price chart loads wi
 
 </details>
 
-## Entry 1108
+<a id="entry-1108"></a>
+## Entry 1667894422
 
 **Revolut Graph Glow Drag Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/1108/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1667894422/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Graph Glow Drag Interaction” for my current project. Read Shots ID 1108 in library/index/shots.json and inspect library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/video.mp4. Review guides/shots/1108/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Graph Glow Drag Interaction” for my current project. Look up OpenUI reference 1667894422 in library/index/shots.json and inspect library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/video.mp4. Review guides/references/1667894422/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases a premium data-exploration experience on a financial 
 
 </details>
 
-## Entry 1102
+<a id="entry-1102"></a>
+## Entry 1140094502
 
 **Revolut 3D Card Rotate Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/1102/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1140094502/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut 3D Card Rotate Interaction” for my current project. Read Shots ID 1102 in library/index/shots.json and inspect library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/video.mp4. Review guides/shots/1102/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut 3D Card Rotate Interaction” for my current project. Look up OpenUI reference 1140094502 in library/index/shots.json and inspect library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/video.mp4. Review guides/references/1140094502/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction showcases Revolut&#x27;s premium card tiers. Users can swipe ho
 
 </details>
 
-## Entry 1110
+<a id="entry-1110"></a>
+## Entry 1900398463
 
 **Family Intro Splash Animation**　 ·　 [Play video](../library/by-app/Family/shots/1110-family-intro-splash-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/1110/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1900398463/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Intro Splash Animation” for my current project. Read Shots ID 1110 in library/index/shots.json and inspect library/by-app/Family/shots/1110-family-intro-splash-animation/video.mp4. Review guides/shots/1110/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Intro Splash Animation” for my current project. Look up OpenUI reference 1900398463 in library/index/shots.json and inspect library/by-app/Family/shots/1110-family-intro-splash-animation/video.mp4. Review guides/references/1900398463/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ Visual storytelling, Memorable
 
 </details>
 
-## Entry 1111
+<a id="entry-1111"></a>
+## Entry 1554372308
 
 **GO Club Splash**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1111-go-club-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/1111/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/references/1554372308/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Splash” for my current project. Read Shots ID 1111 in library/index/shots.json and inspect library/by-app/GO Club/shots/1111-go-club-splash/video.mp4. Review guides/shots/1111/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Splash” for my current project. Look up OpenUI reference 1554372308 in library/index/shots.json and inspect library/by-app/GO Club/shots/1111-go-club-splash/video.mp4. Review guides/references/1554372308/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ The splash screen begins with a minimalist white loading arc spinning on a solid
 
 </details>
 
-## Entry 1112
+<a id="entry-1112"></a>
+## Entry 1436485413
 
 **Google Arts &amp; Culture Logo Stroke Animation**　 ·　 [Play video](../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1112/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
+[Design guide](../guides/references/1436485413/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Arts & Culture Logo Stroke Animation” for my current project. Read Shots ID 1112 in library/index/shots.json and inspect library/by-app/Google Arts & Culture/shots/1112-google-arts-culture-logo-stroke-animation/video.mp4. Review guides/shots/1112/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Arts & Culture Logo Stroke Animation” for my current project. Look up OpenUI reference 1436485413 in library/index/shots.json and inspect library/by-app/Google Arts & Culture/shots/1112-google-arts-culture-logo-stroke-animation/video.mp4. Review guides/references/1436485413/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ Upon launching the onboarding flow, the Google Arts &amp; Culture ampersand logo
 
 </details>
 
-## Entry 1113
+<a id="entry-1113"></a>
+## Entry 1128022660
 
 **Google Arts &amp; Culture Interests Drop Pop Interaction**　 ·　 [Play video](../library/by-app/Google%20Arts%20%26%20Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/1113/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
+[Design guide](../guides/references/1128022660/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Arts & Culture Interests Drop Pop Interaction” for my current project. Read Shots ID 1113 in library/index/shots.json and inspect library/by-app/Google Arts & Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/video.mp4. Review guides/shots/1113/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Arts & Culture Interests Drop Pop Interaction” for my current project. Look up OpenUI reference 1128022660 in library/index/shots.json and inspect library/by-app/Google Arts & Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/video.mp4. Review guides/references/1128022660/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ Upon entering the onboarding step, circular interest cards drop from the top of 
 
 </details>
 
-## Entry 1114
+<a id="entry-1114"></a>
+## Entry 1384440144
 
 **GO Club Steps Count Text Animation**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1114-go-club-steps-count-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1114/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/references/1384440144/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Steps Count Text Animation” for my current project. Read Shots ID 1114 in library/index/shots.json and inspect library/by-app/GO Club/shots/1114-go-club-steps-count-text-animation/video.mp4. Review guides/shots/1114/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Steps Count Text Animation” for my current project. Look up OpenUI reference 1384440144 in library/index/shots.json and inspect library/by-app/GO Club/shots/1114-go-club-steps-count-text-animation/video.mp4. Review guides/references/1384440144/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ In this step goal setup screen, tapping the plus or minus buttons triggers a rol
 
 </details>
 
-## Entry 1115
+<a id="entry-1115"></a>
+## Entry 1147233961
 
 **GO Club Steps Graph Switch Animation**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1115-go-club-steps-graph-switch-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1115/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/references/1147233961/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Steps Graph Switch Animation” for my current project. Read Shots ID 1115 in library/index/shots.json and inspect library/by-app/GO Club/shots/1115-go-club-steps-graph-switch-animation/video.mp4. Review guides/shots/1115/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Steps Graph Switch Animation” for my current project. Look up OpenUI reference 1147233961 in library/index/shots.json and inspect library/by-app/GO Club/shots/1115-go-club-steps-graph-switch-animation/video.mp4. Review guides/references/1147233961/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ Upon tapping the segment control to switch from weekly (W) to monthly (M) views,
 
 </details>
 
-## Entry 1117
+<a id="entry-1117"></a>
+## Entry 1735919567
 
 **Art of Fauna Image Text Flip Animation**　 ·　 [Play video](../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1117/DESIGN.md) · [App design](../guides/apps/art-of-fauna-d557e41a/DESIGN.md)
+[Design guide](../guides/references/1735919567/DESIGN.md) · [App design](../guides/apps/art-of-fauna-d557e41a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Art of Fauna Image Text Flip Animation” for my current project. Read Shots ID 1117 in library/index/shots.json and inspect library/by-app/Art of Fauna/shots/1117-art-of-fauna-image-text-flip-animation/video.mp4. Review guides/shots/1117/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Art of Fauna Image Text Flip Animation” for my current project. Look up OpenUI reference 1735919567 in library/index/shots.json and inspect library/by-app/Art of Fauna/shots/1117-art-of-fauna-image-text-flip-animation/video.mp4. Review guides/references/1735919567/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ This interaction demonstrates a playful and skeuomorphic transition between an i
 
 </details>
 
-## Entry 1118
+<a id="entry-1118"></a>
+## Entry 1970152439
 
 **Blinkit Mode Switch Screen Transition**　 ·　 [Play video](../library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1118/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1970152439/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Mode Switch Screen Transition” for my current project. Read Shots ID 1118 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/video.mp4. Review guides/shots/1118/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Mode Switch Screen Transition” for my current project. Look up OpenUI reference 1970152439 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/video.mp4. Review guides/references/1970152439/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This interaction showcases a thematic toggle switcher in the Blinkit app. Tappin
 
 </details>
 
-## Entry 1119
+<a id="entry-1119"></a>
+## Entry 1449113296
 
 **GO Club Graph Tap Text Animation**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1119-go-club-graph-tap-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1119/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/references/1449113296/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Graph Tap Text Animation” for my current project. Read Shots ID 1119 in library/index/shots.json and inspect library/by-app/GO Club/shots/1119-go-club-graph-tap-text-animation/video.mp4. Review guides/shots/1119/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Graph Tap Text Animation” for my current project. Look up OpenUI reference 1449113296 in library/index/shots.json and inspect library/by-app/GO Club/shots/1119-go-club-graph-tap-text-animation/video.mp4. Review guides/references/1449113296/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ In this fitness tracking interface, tapping on different bars of a weekly steps 
 
 </details>
 
-## Entry 1120
+<a id="entry-1120"></a>
+## Entry 1758680064
 
 **Art of Fauna Image Puzzle Drag Drop Interaction**　 ·　 [Play video](../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.8 s
 
-[Design guide](../guides/shots/1120/DESIGN.md) · [App design](../guides/apps/art-of-fauna-d557e41a/DESIGN.md)
+[Design guide](../guides/references/1758680064/DESIGN.md) · [App design](../guides/apps/art-of-fauna-d557e41a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Art of Fauna Image Puzzle Drag Drop Interaction” for my current project. Read Shots ID 1120 in library/index/shots.json and inspect library/by-app/Art of Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/video.mp4. Review guides/shots/1120/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Art of Fauna Image Puzzle Drag Drop Interaction” for my current project. Look up OpenUI reference 1758680064 in library/index/shots.json and inspect library/by-app/Art of Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/video.mp4. Review guides/references/1758680064/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ This interaction showcases a gamified educational experience. It begins with an 
 
 </details>
 
-## Entry 1121
+<a id="entry-1121"></a>
+## Entry 1170339370
 
 **Stompers Pack Tear and Pick Interaction**　 ·　 [Play video](../library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 19.5 s
 
-[Design guide](../guides/shots/1121/DESIGN.md) · [App design](../guides/apps/stompers-3136fc2c/DESIGN.md)
+[Design guide](../guides/references/1170339370/DESIGN.md) · [App design](../guides/apps/stompers-3136fc2c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stompers Pack Tear and Pick Interaction” for my current project. Read Shots ID 1121 in library/index/shots.json and inspect library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/video.mp4. Review guides/shots/1121/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stompers Pack Tear and Pick Interaction” for my current project. Look up OpenUI reference 1170339370 in library/index/shots.json and inspect library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/video.mp4. Review guides/references/1170339370/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ The interaction begins with a tap on a card pack icon, triggering a full-screen 
 
 </details>
 
-## Entry 1124
+<a id="entry-1124"></a>
+## Entry 1327502499
 
 **Numo Confetti Animation**　 ·　 [Play video](../library/by-app/Numo/shots/1124-numo-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1124/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md)
+[Design guide](../guides/references/1327502499/DESIGN.md) · [App design](../guides/apps/numo-21c064b0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Numo Confetti Animation” for my current project. Read Shots ID 1124 in library/index/shots.json and inspect library/by-app/Numo/shots/1124-numo-confetti-animation/video.mp4. Review guides/shots/1124/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Numo Confetti Animation” for my current project. Look up OpenUI reference 1327502499 in library/index/shots.json and inspect library/by-app/Numo/shots/1124-numo-confetti-animation/video.mp4. Review guides/references/1327502499/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ Upon entering the streak screen, a gentle burst of blue confetti particles, comp
 
 </details>
 
-## Entry 1128
+<a id="entry-1128"></a>
+## Entry 1696001888
 
 **Vocabulary Streak Sheet Interaction**　 ·　 [Play video](../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1128/DESIGN.md) · [App design](../guides/apps/vocabulary-bdc752c9/DESIGN.md)
+[Design guide](../guides/references/1696001888/DESIGN.md) · [App design](../guides/apps/vocabulary-bdc752c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vocabulary Streak Sheet Interaction” for my current project. Read Shots ID 1128 in library/index/shots.json and inspect library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4. Review guides/shots/1128/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vocabulary Streak Sheet Interaction” for my current project. Look up OpenUI reference 1696001888 in library/index/shots.json and inspect library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4. Review guides/references/1696001888/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ Upon opening the commitment sheet, the central flame illustration comes to life 
 
 </details>
 
-## Entry 1129
+<a id="entry-1129"></a>
+## Entry 1052417325
 
 **Rive WavePad Slide Interaction**　 ·　 [Play video](../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.5 s
 
-[Design guide](../guides/shots/1129/DESIGN.md) · [App design](../guides/apps/rive-94b0d1b1/DESIGN.md)
+[Design guide](../guides/references/1052417325/DESIGN.md) · [App design](../guides/apps/rive-94b0d1b1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rive WavePad Slide Interaction” for my current project. Read Shots ID 1129 in library/index/shots.json and inspect library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/video.mp4. Review guides/shots/1129/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rive WavePad Slide Interaction” for my current project. Look up OpenUI reference 1052417325 in library/index/shots.json and inspect library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/video.mp4. Review guides/references/1052417325/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ This interaction features a custom 2D pad controller designed for tuning sound w
 
 </details>
 
-## Entry 1130
+<a id="entry-1130"></a>
+## Entry 1141266508
 
 **Swiggy One Blck Invitation Reveal Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1130/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1141266508/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy One Blck Invitation Reveal Animation” for my current project. Read Shots ID 1130 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/video.mp4. Review guides/shots/1130/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy One Blck Invitation Reveal Animation” for my current project. Look up OpenUI reference 1141266508 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1130-swiggy-one-blck-invitation-reveal-animation/video.mp4. Review guides/references/1141266508/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ This onboarding animation features a dark, metallic envelope that automatically 
 
 </details>
 
-## Entry 1131
+<a id="entry-1131"></a>
+## Entry 1117357274
 
 **Instagram Long Press Reaction Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/1131/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1117357274/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Long Press Reaction Interaction” for my current project. Read Shots ID 1131 in library/index/shots.json and inspect library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/video.mp4. Review guides/shots/1131/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Long Press Reaction Interaction” for my current project. Look up OpenUI reference 1117357274 in library/index/shots.json and inspect library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/video.mp4. Review guides/references/1117357274/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ Upon tapping the heart reaction in the long-press context menu, the menu quickly
 
 </details>
 
-## Entry 1133
+<a id="entry-1133"></a>
+## Entry 1497970727
 
 **Family Continuity Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1133-family-continuity-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1133/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1497970727/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Continuity Interaction” for my current project. Read Shots ID 1133 in library/index/shots.json and inspect library/by-app/Family/shots/1133-family-continuity-interaction/video.mp4. Review guides/shots/1133/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Continuity Interaction” for my current project. Look up OpenUI reference 1497970727 in library/index/shots.json and inspect library/by-app/Family/shots/1133-family-continuity-interaction/video.mp4. Review guides/references/1497970727/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This interaction showcases a highly polished onboarding flow in the Family walle
 
 </details>
 
-## Entry 1136
+<a id="entry-1136"></a>
+## Entry 1467761276
 
 **Unfold Plan Instagram Feed Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/1136/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/references/1467761276/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Plan Instagram Feed Intro Animation” for my current project. Read Shots ID 1136 in library/index/shots.json and inspect library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/video.mp4. Review guides/shots/1136/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Plan Instagram Feed Intro Animation” for my current project. Look up OpenUI reference 1467761276 in library/index/shots.json and inspect library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/video.mp4. Review guides/references/1467761276/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ Upon entering the Instagram planning screen, a chaotic, scattered pile of rotate
 
 </details>
 
-## Entry 1137
+<a id="entry-1137"></a>
+## Entry 1848189585
 
 **Unfold Splash**　 ·　 [Play video](../library/by-app/Unfold/shots/1137-unfold-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.8 s
 
-[Design guide](../guides/shots/1137/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/references/1848189585/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Splash” for my current project. Read Shots ID 1137 in library/index/shots.json and inspect library/by-app/Unfold/shots/1137-unfold-splash/video.mp4. Review guides/shots/1137/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Splash” for my current project. Look up OpenUI reference 1848189585 in library/index/shots.json and inspect library/by-app/Unfold/shots/1137-unfold-splash/video.mp4. Review guides/references/1848189585/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ Upon launching the app, the splash screen displays a minimalist white background
 
 </details>
 
-## Entry 1138
+<a id="entry-1138"></a>
+## Entry 1302525764
 
 **Unfold Schedule Posts Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/1138/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/references/1302525764/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Schedule Posts Intro Animation” for my current project. Read Shots ID 1138 in library/index/shots.json and inspect library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/video.mp4. Review guides/shots/1138/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Schedule Posts Intro Animation” for my current project. Look up OpenUI reference 1302525764 in library/index/shots.json and inspect library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/video.mp4. Review guides/references/1302525764/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ An automatic intro animation for a post scheduling feature. Upon entering the sc
 
 </details>
 
-## Entry 1139
+<a id="entry-1139"></a>
+## Entry 1241866288
 
 **Unfold Write Captions Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1139/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/references/1241866288/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Write Captions Intro Animation” for my current project. Read Shots ID 1139 in library/index/shots.json and inspect library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/video.mp4. Review guides/shots/1139/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Write Captions Intro Animation” for my current project. Look up OpenUI reference 1241866288 in library/index/shots.json and inspect library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/video.mp4. Review guides/references/1241866288/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

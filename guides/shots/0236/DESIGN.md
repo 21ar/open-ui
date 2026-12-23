@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0236)
+[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1374599206)
 
-# Shots 0236 · Tiimo Splash
+# Shots 1374599206 · Tiimo Splash
 
 [<img src="../../../library/by-app/Tiimo/shots/0236-tiimo-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4)
 

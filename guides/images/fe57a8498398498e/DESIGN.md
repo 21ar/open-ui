@@ -1,4 +1,4 @@
-# Shots 0752 · Mist Joy Switch Interaction · Poster
+# Shots 1396378584 · Mist Joy Switch Interaction · Poster
 
 <img src="../../../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0752 · Mist Joy Switch Interaction](../../shots/0752/DESIGN.md)
+- Poster · [Shots 1396378584 · Mist Joy Switch Interaction](../../references/1396378584/DESIGN.md)
 
 In this retro-inspired interface, tapping the blue toggle switch on the left triggers an energetic state change. The switch snaps upward with a subtle spring bounce. Instantly, the CRT screen above responds by rapidly typing out an enthusiastic text message character-by-character, while a waveform icon on the adjacent red panel pulses in sync. The interaction combines physical, skeuomorphic controls with digital feedback to create a playful and responsive user experience.
 

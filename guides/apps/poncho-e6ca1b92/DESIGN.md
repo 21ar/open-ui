@@ -14,7 +14,7 @@ Apparel (1) · Brand Identity (1) · Condensed (1) · Editorial (1) · Geometric
 
 ## Patterns to study
 
-### [Poncho by Helms Workshop](../../motion/155/DESIGN.md)
+### [Poncho by Helms Workshop](../../references/4877977718/DESIGN.md)
 
 [<img src="../../../library/by-app/Poncho/motion/155-poncho-by-helms-workshop/image-2.png" width="184" alt="Reference">](../../../library/by-app/Poncho/motion/155-poncho-by-helms-workshop/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#181F1D` `#19201F` `#181F1E`
 
 ## All examples
 
-- [Motion 155 · Poncho by Helms Workshop](../../motion/155/DESIGN.md) · [Video](../../../library/by-app/Poncho/motion/155-poncho-by-helms-workshop/video.mp4)
+- [Motion 4877977718 · Poncho by Helms Workshop](../../references/4877977718/DESIGN.md) · [Video](../../../library/by-app/Poncho/motion/155-poncho-by-helms-workshop/video.mp4)

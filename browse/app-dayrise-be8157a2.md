@@ -4,7 +4,7 @@
 
 # Dayrise
 
-[Read DESIGN.md](../guides/apps/dayrise-be8157a2/DESIGN.md)
+**Reference 2213685243** · [Read DESIGN.md](../guides/references/2213685243/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4"><img src="../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dayrise-be8157a2.md"><strong>Dayrise</strong></a><br><a href="../browse/shots.md#entry-2201">Dayrise Onboarding Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4"><img src="../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dayrise-be8157a2.md"><strong>Dayrise</strong></a><br><a href="../browse/shots.md#entry-1128074908">Dayrise Onboarding Animation</a></td></tr>
 </table>
 

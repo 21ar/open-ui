@@ -1,4 +1,4 @@
-# Shots 1905 · Airbnb New Card Thumbnails Scale Pop Animation · Poster
+# Shots 1297353004 · Airbnb New Card Thumbnails Scale Pop Animation · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1905 · Airbnb New Card Thumbnails Scale Pop Animation](../../shots/1905/DESIGN.md)
+- Poster · [Shots 1297353004 · Airbnb New Card Thumbnails Scale Pop Animation](../../references/1297353004/DESIGN.md)
 
 When the menu card loads, its placeholder state transitions to active content. The highlight of this transition is the three overlapping image thumbnails, which scale up from zero using a bouncy spring curve. The scaling is staggered, creating a lively, physical pop effect that draws the user&#x27;s eye to the onboarding card. The rest of the card content (text and button) fades in smoothly.
 

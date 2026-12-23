@@ -1,4 +1,4 @@
-# Shots 0030 · Headspace Splash · Poster
+# Shots 1152887922 · Headspace Splash · Poster
 
 <img src="../../../library/by-app/Headspace/shots/0030-headspace-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0030 · Headspace Splash](../../shots/0030/DESIGN.md)
+- Poster · [Shots 1152887922 · Headspace Splash](../../references/1152887922/DESIGN.md)
 
 Upon launching, the splash screen displays a large orange mascot that slowly expands and contracts to guide the user through a quick breathing exercise. Once completed, the mascot smoothly shrinks and transitions into a smaller circular illustration on the welcome screen. Playful background elements pop up around the mascot, while the onboarding card containing the welcome text and call-to-action buttons slides up from the bottom of the screen.
 

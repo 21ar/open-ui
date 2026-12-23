@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1839)
+[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1202096253)
 
-# Shots 1839 · Craft Cursor Seek Liquid Glass Magnify Interaction
+# Shots 1202096253 · Craft Cursor Seek Liquid Glass Magnify Interaction
 
 [<img src="../../../library/by-app/Craft/shots/1839-craft-cursor-seek-liquid-glass-magnify-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Craft/shots/1839-craft-cursor-seek-liquid-glass-magnify-interaction/video.mp4)
 

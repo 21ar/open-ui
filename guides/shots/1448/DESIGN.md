@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1448)
+[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1930003484)
 
-# Shots 1448 · Wise Share with 3 Friends Animation
+# Shots 1930003484 · Wise Share with 3 Friends Animation
 
 [<img src="../../../library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/video.mp4)
 

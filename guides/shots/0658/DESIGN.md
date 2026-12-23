@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0658)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1885676770)
 
-# Shots 0658 · Swiggy Location Unavailable Empty Animation
+# Shots 1885676770 · Swiggy Location Unavailable Empty Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/video.mp4)
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [MachineX](../../apps/machinex-bfe9d521/DESIGN.md)
-- Supporting image · [Motion 081 · MachineX by Koto](../../motion/081/DESIGN.md)
+- Supporting image · [Motion 4722159544 · MachineX by Koto](../../references/4722159544/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

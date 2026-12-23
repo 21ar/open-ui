@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0305)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1515818233)
 
-# Shots 0305 · Fold Accounts Discovered Check Animation
+# Shots 1515818233 · Fold Accounts Discovered Check Animation
 
 [<img src="../../../library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/video.mp4)
 

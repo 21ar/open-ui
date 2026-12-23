@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0755)
+[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1015444005)
 
-# Shots 0755 · Mist Loading Welcome Interaction
+# Shots 1015444005 · Mist Loading Welcome Interaction
 
 [<img src="../../../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0416)
+[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1883367528)
 
-# Shots 0416 · Dropset Onboarding Scroll Picker
+# Shots 1883367528 · Dropset Onboarding Scroll Picker
 
 [<img src="../../../library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/video.mp4)
 

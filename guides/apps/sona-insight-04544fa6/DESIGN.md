@@ -8,6 +8,8 @@
 
 Sona Insight is a productivity app that captures, transcribes, and summarizes spoken conversations. The interactions feature a slide-to-start recording gesture that expands into an active waveform timer.
 
+**OpenUI reference:** 2027730043
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 18.07 s
@@ -16,11 +18,11 @@ Button (1) · Drag (1) · Loading (1) · Morph (1) · Permissions (1) · Progres
 
 ## Input and response
 
-- [Shots 0739](../../shots/0739/DESIGN.md) · Upon tapping the stop button, the UI smoothly transitions to a transcription progress screen, featuring a step-by-step checklist with a rotating loading spinner for the current task.
+- [Shots 1179005213](../../references/1179005213/DESIGN.md) · Upon tapping the stop button, the UI smoothly transitions to a transcription progress screen, featuring a step-by-step checklist with a rotating loading spinner for the current task.
 
 ## Patterns to study
 
-### [Sona Insight Slide to Record Interaction](../../shots/0739/DESIGN.md)
+### [Sona Insight Slide to Record Interaction](../../references/1179005213/DESIGN.md)
 
 [<img src="../../../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#000001` `#C6C4C7`
 
 ## All examples
 
-- [Shots 0739 · Sona Insight Slide to Record Interaction](../../shots/0739/DESIGN.md) · [Video](../../../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4)
+- [Shots 1179005213 · Sona Insight Slide to Record Interaction](../../references/1179005213/DESIGN.md) · [Video](../../../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4)

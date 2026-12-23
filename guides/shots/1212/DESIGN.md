@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1212)
+[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1194361191)
 
-# Shots 1212 · Polaroid Manual Shutter Aperture Slider Interaction
+# Shots 1194361191 · Polaroid Manual Shutter Aperture Slider Interaction
 
 [<img src="../../../library/by-app/Polaroid/shots/1212-polaroid-manual-shutter-aperture-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Polaroid/shots/1212-polaroid-manual-shutter-aperture-slider-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-0201)
+[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1565335958)
 
-# Shots 0201 · Canopi New Collection Add Items
+# Shots 1565335958 · Canopi New Collection Add Items
 
 [<img src="../../../library/by-app/Canopi/shots/0201-canopi-new-collection-add-items/image-0.png" width="260" alt="Reference">](../../../library/by-app/Canopi/shots/0201-canopi-new-collection-add-items/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok Bot](../../apps/grok-bot-c2ced68f/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-2080)
+[Open UI](../../../README.md) · [Grok Bot](../../apps/grok-bot-c2ced68f/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1316700653)
 
-# Shots 2080 · Grok Bot Splash Mascot Expression Animation
+# Shots 1316700653 · Grok Bot Splash Mascot Expression Animation
 
 [<img src="../../../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4)
 

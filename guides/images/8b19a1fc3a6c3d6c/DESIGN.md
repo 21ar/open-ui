@@ -1,4 +1,4 @@
-# Shots 1578 · Lumy Pick Mode Sheet Interaction · Poster
+# Shots 1838202380 · Lumy Pick Mode Sheet Interaction · Poster
 
 <img src="../../../library/by-app/Lumy/shots/1578-lumy-pick-mode-sheet-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1578 · Lumy Pick Mode Sheet Interaction](../../shots/1578/DESIGN.md)
+- Poster · [Shots 1838202380 · Lumy Pick Mode Sheet Interaction](../../references/1838202380/DESIGN.md)
 
 Tapping the Modes icon in the floating bottom toolbar smoothly triggers an animated bottom sheet that slides up into view. The modal displays a selectable list of routine modes (such as Daily, Photography, and Mindfulness) with subtle checkmark selections. Upon selection or dismiss, the sheet slides back down, seamlessly transitioning to the next onboarding tooltip.
 

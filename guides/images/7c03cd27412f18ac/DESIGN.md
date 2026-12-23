@@ -1,4 +1,4 @@
-# Shots 0885 · Apple Calculator Switch Modes Menu Interaction · Poster
+# Shots 1462222377 · Apple Calculator Switch Modes Menu Interaction · Poster
 
 <img src="../../../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0885 · Apple Calculator Switch Modes Menu Interaction](../../shots/0885/DESIGN.md)
+- Poster · [Shots 1462222377 · Apple Calculator Switch Modes Menu Interaction](../../references/1462222377/DESIGN.md)
 
 When the mode switcher button in the bottom-left corner is tapped, a context menu expands outward from the button&#x27;s location. The menu scales up and fades in with a distinct spring-loaded bounce, while the rest of the calculator interface slightly dims to establish hierarchy. The menu items, including icons and text labels, settle into place with a subtle stagger, creating a polished, tactile feel.
 

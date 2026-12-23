@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/video.mp4"><img src="../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-calculator-b7d0123a.md"><strong>MD Calculator</strong></a><br><a href="../browse/shots-19.md#entry-0491">MD Calculator Pricing Theme Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Meshing/shots/0487-meshing-splash-animation/video.mp4"><img src="../library/by-app/Meshing/shots/0487-meshing-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-meshing-db29eafe.md"><strong>Meshing</strong></a><br><a href="../browse/shots-19.md#entry-0487">Meshing Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4"><img src="../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kraken-3515dc3d.md"><strong>Kraken</strong></a><br><a href="../browse/shots-19.md#entry-0486">Kraken Welcome Value Prop</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-19.md#entry-0450">Apple Watch Close Apps Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0440-family-splash/video.mp4"><img src="../library/by-app/Family/shots/0440-family-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-19.md#entry-0440">Family Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Medium/shots/0430-medium-splash/video.mp4"><img src="../library/by-app/Medium/shots/0430-medium-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-medium-d404968e.md"><strong>Medium</strong></a><br><a href="../browse/shots-19.md#entry-0430">Medium Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/video.mp4"><img src="../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-one-sec-9bc481c0.md"><strong>One Sec</strong></a><br><a href="../browse/shots-19.md#entry-0429">One Sec Screen Block Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/video.mp4"><img src="../library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-19.md#entry-0424">Instagram Story Music Mode Shuffle</a></td><td width="33%" valign="top"><a href="../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/video.mp4"><img src="../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peace-out-62bb4dd0.md"><strong>Peace Out</strong></a><br><a href="../browse/shots-19.md#entry-0412">Peace Out Timer Screen Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4"><img src="../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-19.md#entry-0410">Elevate Solved Tick Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4"><img src="../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-klima-4f8f1761.md"><strong>Klima</strong></a><br><a href="../browse/shots-19.md#entry-0405">Klima Splash Background Shuffle</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0391-riveo-pricing-sheet/video.mp4"><img src="../library/by-app/Riveo/shots/0391-riveo-pricing-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-19.md#entry-0391">Riveo Pricing Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4"><img src="../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-19.md#entry-0388">Endel Pricing Screen Pop</a></td><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0373-push-intro/video.mp4"><img src="../library/by-app/Push/shots/0373-push-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-19.md#entry-0373">Push Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0044-apple-music-lyrics-interaction/video.mp4"><img src="../library/by-app/Music/shots/0044-apple-music-lyrics-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-19.md#entry-0044">Apple Music Lyrics Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/0043-namma-yatri-splash/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/0043-namma-yatri-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-19.md#entry-0043">Namma Yatri Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/video.mp4"><img src="../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nowplaying-11f32d5c.md"><strong>NowPlaying</strong></a><br><a href="../browse/shots-19.md#entry-0371">NowPlaying Permission Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0352-ok-video-timer-action/video.mp4"><img src="../library/by-app/OK%20Video/shots/0352-ok-video-timer-action/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-19.md#entry-0352">OK Video Timer Action</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/video.mp4"><img src="../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-assistant-b5fd110e.md"><strong>Google Assistant</strong></a><br><a href="../browse/shots-19.md#entry-0344">Google Assistant Mic Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/0335-outlook-intro-story/video.mp4"><img src="../library/by-app/Outlook/shots/0335-outlook-intro-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-19.md#entry-0335">Outlook Intro Story</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-19.md#entry-0329">Duolingo ABC Level Picker</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-19.md#entry-0327">Duolingo ABC Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0321-amie-todo-actions/video.mp4"><img src="../library/by-app/Amie/shots/0321-amie-todo-actions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-19.md#entry-0321">Amie Todo Actions</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4"><img src="../library/by-app/Amie/shots/0318-amie-free-busy-toggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-19.md#entry-0318">Amie Free Busy Toggle</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/video.mp4"><img src="../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-calculator-b7d0123a.md"><strong>MD Calculator</strong></a><br><a href="../browse/shots-19.md#entry-1745069739">MD Calculator Pricing Theme Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Meshing/shots/0487-meshing-splash-animation/video.mp4"><img src="../library/by-app/Meshing/shots/0487-meshing-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-meshing-db29eafe.md"><strong>Meshing</strong></a><br><a href="../browse/shots-19.md#entry-1691481741">Meshing Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4"><img src="../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kraken-3515dc3d.md"><strong>Kraken</strong></a><br><a href="../browse/shots-19.md#entry-1188200184">Kraken Welcome Value Prop</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-19.md#entry-1117556766">Apple Watch Close Apps Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0440-family-splash/video.mp4"><img src="../library/by-app/Family/shots/0440-family-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-19.md#entry-1284323688">Family Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Medium/shots/0430-medium-splash/video.mp4"><img src="../library/by-app/Medium/shots/0430-medium-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-medium-d404968e.md"><strong>Medium</strong></a><br><a href="../browse/shots-19.md#entry-1033339314">Medium Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/video.mp4"><img src="../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-one-sec-9bc481c0.md"><strong>One Sec</strong></a><br><a href="../browse/shots-19.md#entry-1753432759">One Sec Screen Block Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/video.mp4"><img src="../library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-19.md#entry-1639356618">Instagram Story Music Mode Shuffle</a></td><td width="33%" valign="top"><a href="../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/video.mp4"><img src="../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peace-out-62bb4dd0.md"><strong>Peace Out</strong></a><br><a href="../browse/shots-19.md#entry-1676497328">Peace Out Timer Screen Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4"><img src="../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-19.md#entry-1367164204">Elevate Solved Tick Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4"><img src="../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-klima-4f8f1761.md"><strong>Klima</strong></a><br><a href="../browse/shots-19.md#entry-1872701209">Klima Splash Background Shuffle</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0391-riveo-pricing-sheet/video.mp4"><img src="../library/by-app/Riveo/shots/0391-riveo-pricing-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-19.md#entry-1046086833">Riveo Pricing Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4"><img src="../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-19.md#entry-1402544899">Endel Pricing Screen Pop</a></td><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0373-push-intro/video.mp4"><img src="../library/by-app/Push/shots/0373-push-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-19.md#entry-1242638401">Push Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0044-apple-music-lyrics-interaction/video.mp4"><img src="../library/by-app/Music/shots/0044-apple-music-lyrics-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-19.md#entry-1136715592">Apple Music Lyrics Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/0043-namma-yatri-splash/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/0043-namma-yatri-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-19.md#entry-1887563333">Namma Yatri Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/video.mp4"><img src="../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nowplaying-11f32d5c.md"><strong>NowPlaying</strong></a><br><a href="../browse/shots-19.md#entry-1443431295">NowPlaying Permission Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0352-ok-video-timer-action/video.mp4"><img src="../library/by-app/OK%20Video/shots/0352-ok-video-timer-action/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-19.md#entry-1312816386">OK Video Timer Action</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/video.mp4"><img src="../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-assistant-b5fd110e.md"><strong>Google Assistant</strong></a><br><a href="../browse/shots-19.md#entry-1180137445">Google Assistant Mic Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/0335-outlook-intro-story/video.mp4"><img src="../library/by-app/Outlook/shots/0335-outlook-intro-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-19.md#entry-1164360235">Outlook Intro Story</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-19.md#entry-1594854661">Duolingo ABC Level Picker</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-19.md#entry-1281765302">Duolingo ABC Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0321-amie-todo-actions/video.mp4"><img src="../library/by-app/Amie/shots/0321-amie-todo-actions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-19.md#entry-1266568882">Amie Todo Actions</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4"><img src="../library/by-app/Amie/shots/0318-amie-free-busy-toggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-19.md#entry-1165406904">Amie Free Busy Toggle</a></td></tr>
 </table>
 
 [1](shots.md)　 [16](shots-16.md)　 [17](shots-17.md)　 [18](shots-18.md)　 **19**　 [20](shots-20.md)　 [21](shots-21.md)　 [22](shots-22.md)　 [91](shots-91.md)
 
-## Entry 0491
+<a id="entry-0491"></a>
+## Entry 1745069739
 
 **MD Calculator Pricing Theme Picker**　 ·　 [Play video](../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0491/DESIGN.md) · [App design](../guides/apps/md-calculator-b7d0123a/DESIGN.md)
+[Design guide](../guides/references/1745069739/DESIGN.md) · [App design](../guides/apps/md-calculator-b7d0123a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Calculator Pricing Theme Picker” for my current project. Read Shots ID 0491 in library/index/shots.json and inspect library/by-app/MD Calculator/shots/0491-md-calculator-pricing-theme-picker/video.mp4. Review guides/shots/0491/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Calculator Pricing Theme Picker” for my current project. Look up OpenUI reference 1745069739 in library/index/shots.json and inspect library/by-app/MD Calculator/shots/0491-md-calculator-pricing-theme-picker/video.mp4. Review guides/references/1745069739/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ In this pricing screen for MD Calculator Pro, users can preview different themes
 
 </details>
 
-## Entry 0487
+<a id="entry-0487"></a>
+## Entry 1691481741
 
 **Meshing Splash Animation**　 ·　 [Play video](../library/by-app/Meshing/shots/0487-meshing-splash-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0487/DESIGN.md) · [App design](../guides/apps/meshing-db29eafe/DESIGN.md)
+[Design guide](../guides/references/1691481741/DESIGN.md) · [App design](../guides/apps/meshing-db29eafe/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Meshing Splash Animation” for my current project. Read Shots ID 0487 in library/index/shots.json and inspect library/by-app/Meshing/shots/0487-meshing-splash-animation/video.mp4. Review guides/shots/0487/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Meshing Splash Animation” for my current project. Look up OpenUI reference 1691481741 in library/index/shots.json and inspect library/by-app/Meshing/shots/0487-meshing-splash-animation/video.mp4. Review guides/references/1691481741/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The animation begins with a series of descriptive words (&#x27;Dramatic&#x27;, &
 
 </details>
 
-## Entry 0486
+<a id="entry-0486"></a>
+## Entry 1188200184
 
 **Kraken Welcome Value Prop**　 ·　 [Play video](../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4)　 ·　 2000 × 2000　 ·　 16.0 s
 
-[Design guide](../guides/shots/0486/DESIGN.md) · [App design](../guides/apps/kraken-3515dc3d/DESIGN.md)
+[Design guide](../guides/references/1188200184/DESIGN.md) · [App design](../guides/apps/kraken-3515dc3d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kraken Welcome Value Prop” for my current project. Read Shots ID 0486 in library/index/shots.json and inspect library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4. Review guides/shots/0486/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kraken Welcome Value Prop” for my current project. Look up OpenUI reference 1188200184 in library/index/shots.json and inspect library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4. Review guides/references/1188200184/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The onboarding flow begins with a splash screen where the central logo scales do
 
 </details>
 
-## Entry 0450
+<a id="entry-0450"></a>
+## Entry 1117556766
 
 **Apple Watch Close Apps Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/video.mp4)　 ·　 960 × 960　 ·　 3.5 s
 
-[Design guide](../guides/shots/0450/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1117556766/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Watch Close Apps Interaction” for my current project. Read Shots ID 0450 in library/index/shots.json and inspect library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/video.mp4. Review guides/shots/0450/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Watch Close Apps Interaction” for my current project. Look up OpenUI reference 1117556766 in library/index/shots.json and inspect library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/video.mp4. Review guides/references/1117556766/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ In the watchOS app switcher, swiping left on an app card reveals a red delete bu
 
 </details>
 
-## Entry 0440
+<a id="entry-0440"></a>
+## Entry 1284323688
 
 **Family Splash**　 ·　 [Play video](../library/by-app/Family/shots/0440-family-splash/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0440/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1284323688/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Splash” for my current project. Read Shots ID 0440 in library/index/shots.json and inspect library/by-app/Family/shots/0440-family-splash/video.mp4. Review guides/shots/0440/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Splash” for my current project. Look up OpenUI reference 1284323688 in library/index/shots.json and inspect library/by-app/Family/shots/0440-family-splash/video.mp4. Review guides/references/1284323688/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon launching the app, a sparse white canvas quickly erupts as a vibrant collec
 
 </details>
 
-## Entry 0430
+<a id="entry-0430"></a>
+## Entry 1033339314
 
 **Medium Splash**　 ·　 [Play video](../library/by-app/Medium/shots/0430-medium-splash/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0430/DESIGN.md) · [App design](../guides/apps/medium-d404968e/DESIGN.md)
+[Design guide](../guides/references/1033339314/DESIGN.md) · [App design](../guides/apps/medium-d404968e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Medium Splash” for my current project. Read Shots ID 0430 in library/index/shots.json and inspect library/by-app/Medium/shots/0430-medium-splash/video.mp4. Review guides/shots/0430/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Medium Splash” for my current project. Look up OpenUI reference 1033339314 in library/index/shots.json and inspect library/by-app/Medium/shots/0430-medium-splash/video.mp4. Review guides/references/1033339314/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The interaction begins with a minimalist black splash screen featuring the white
 
 </details>
 
-## Entry 0429
+<a id="entry-0429"></a>
+## Entry 1753432759
 
 **One Sec Screen Block Interaction**　 ·　 [Play video](../library/by-app/One%20Sec/shots/0429-one-sec-screen-block-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.5 s
 
-[Design guide](../guides/shots/0429/DESIGN.md) · [App design](../guides/apps/one-sec-9bc481c0/DESIGN.md)
+[Design guide](../guides/references/1753432759/DESIGN.md) · [App design](../guides/apps/one-sec-9bc481c0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “One Sec Screen Block Interaction” for my current project. Read Shots ID 0429 in library/index/shots.json and inspect library/by-app/One Sec/shots/0429-one-sec-screen-block-interaction/video.mp4. Review guides/shots/0429/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “One Sec Screen Block Interaction” for my current project. Look up OpenUI reference 1753432759 in library/index/shots.json and inspect library/by-app/One Sec/shots/0429-one-sec-screen-block-interaction/video.mp4. Review guides/references/1753432759/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When a blocked app is opened, a calm interstitial screen appears. It begins with
 
 </details>
 
-## Entry 0424
+<a id="entry-0424"></a>
+## Entry 1639356618
 
 **Instagram Story Music Mode Shuffle**　 ·　 [Play video](../library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/video.mp4)　 ·　 2000 × 2000　 ·　 29.4 s
 
-[Design guide](../guides/shots/0424/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1639356618/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Music Mode Shuffle” for my current project. Read Shots ID 0424 in library/index/shots.json and inspect library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/video.mp4. Review guides/shots/0424/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Music Mode Shuffle” for my current project. Look up OpenUI reference 1639356618 in library/index/shots.json and inspect library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/video.mp4. Review guides/references/1639356618/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Users customize music stickers by tapping style options. The interface transitio
 
 </details>
 
-## Entry 0412
+<a id="entry-0412"></a>
+## Entry 1676497328
 
 **Peace Out Timer Screen Animation**　 ·　 [Play video](../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/0412/DESIGN.md) · [App design](../guides/apps/peace-out-62bb4dd0/DESIGN.md)
+[Design guide](../guides/references/1676497328/DESIGN.md) · [App design](../guides/apps/peace-out-62bb4dd0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Peace Out Timer Screen Animation” for my current project. Read Shots ID 0412 in library/index/shots.json and inspect library/by-app/Peace Out/shots/0412-peace-out-timer-screen-animation/video.mp4. Review guides/shots/0412/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Peace Out Timer Screen Animation” for my current project. Look up OpenUI reference 1676497328 in library/index/shots.json and inspect library/by-app/Peace Out/shots/0412-peace-out-timer-screen-animation/video.mp4. Review guides/references/1676497328/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The interaction begins on a vibrant red radial gradient screen with the text &#x
 
 </details>
 
-## Entry 0410
+<a id="entry-0410"></a>
+## Entry 1367164204
 
 **Elevate Solved Tick Animation**　 ·　 [Play video](../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.2 s
 
-[Design guide](../guides/shots/0410/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1367164204/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Solved Tick Animation” for my current project. Read Shots ID 0410 in library/index/shots.json and inspect library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4. Review guides/shots/0410/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Solved Tick Animation” for my current project. Look up OpenUI reference 1367164204 in library/index/shots.json and inspect library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4. Review guides/references/1367164204/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ Engagement, Encourages Goal Setting
 
 </details>
 
-## Entry 0405
+<a id="entry-0405"></a>
+## Entry 1872701209
 
 **Klima Splash Background Shuffle**　 ·　 [Play video](../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0405/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md)
+[Design guide](../guides/references/1872701209/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Klima Splash Background Shuffle” for my current project. Read Shots ID 0405 in library/index/shots.json and inspect library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4. Review guides/shots/0405/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Klima Splash Background Shuffle” for my current project. Look up OpenUI reference 1872701209 in library/index/shots.json and inspect library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4. Review guides/references/1872701209/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ Upon launching, the app displays a lush, looping nature video as a background wi
 
 </details>
 
-## Entry 0391
+<a id="entry-0391"></a>
+## Entry 1046086833
 
 **Riveo Pricing Sheet**　 ·　 [Play video](../library/by-app/Riveo/shots/0391-riveo-pricing-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0391/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/references/1046086833/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Pricing Sheet” for my current project. Read Shots ID 0391 in library/index/shots.json and inspect library/by-app/Riveo/shots/0391-riveo-pricing-sheet/video.mp4. Review guides/shots/0391/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Pricing Sheet” for my current project. Look up OpenUI reference 1046086833 in library/index/shots.json and inspect library/by-app/Riveo/shots/0391-riveo-pricing-sheet/video.mp4. Review guides/references/1046086833/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ The pricing sheet displays subscription options over a dynamic, cinematic backgr
 
 </details>
 
-## Entry 0388
+<a id="entry-0388"></a>
+## Entry 1402544899
 
 **Endel Pricing Screen Pop**　 ·　 [Play video](../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0388/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/references/1402544899/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Pricing Screen Pop” for my current project. Read Shots ID 0388 in library/index/shots.json and inspect library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4. Review guides/shots/0388/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Pricing Screen Pop” for my current project. Look up OpenUI reference 1402544899 in library/index/shots.json and inspect library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4. Review guides/references/1402544899/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ This interaction showcases a calming, ambient idle animation on a dark-themed su
 
 </details>
 
-## Entry 0373
+<a id="entry-0373"></a>
+## Entry 1242638401
 
 **Push Intro**　 ·　 [Play video](../library/by-app/Push/shots/0373-push-intro/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0373/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
+[Design guide](../guides/references/1242638401/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Intro” for my current project. Read Shots ID 0373 in library/index/shots.json and inspect library/by-app/Push/shots/0373-push-intro/video.mp4. Review guides/shots/0373/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Intro” for my current project. Look up OpenUI reference 1242638401 in library/index/shots.json and inspect library/by-app/Push/shots/0373-push-intro/video.mp4. Review guides/references/1242638401/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ The intro sequence begins with a simple &#x27;hi&#x27; greeting on a dark backgr
 
 </details>
 
-## Entry 0044
+<a id="entry-0044"></a>
+## Entry 1136715592
 
 **Apple Music Lyrics Interaction**　 ·　 [Play video](../library/by-app/Music/shots/0044-apple-music-lyrics-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0044/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1136715592/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Lyrics Interaction” for my current project. Read Shots ID 0044 in library/index/shots.json and inspect library/by-app/Music/shots/0044-apple-music-lyrics-interaction/video.mp4. Review guides/shots/0044/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Lyrics Interaction” for my current project. Look up OpenUI reference 1136715592 in library/index/shots.json and inspect library/by-app/Music/shots/0044-apple-music-lyrics-interaction/video.mp4. Review guides/references/1136715592/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ Tapping the lyrics button smoothly transitions the player interface. The album a
 
 </details>
 
-## Entry 0043
+<a id="entry-0043"></a>
+## Entry 1887563333
 
 **Namma Yatri Splash**　 ·　 [Play video](../library/by-app/Namma%20Yatri/shots/0043-namma-yatri-splash/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0043/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
+[Design guide](../guides/references/1887563333/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Splash” for my current project. Read Shots ID 0043 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/0043-namma-yatri-splash/video.mp4. Review guides/shots/0043/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Splash” for my current project. Look up OpenUI reference 1887563333 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/0043-namma-yatri-splash/video.mp4. Review guides/references/1887563333/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ The animation begins with a stylized circular logo spinning in the center of a d
 
 </details>
 
-## Entry 0371
+<a id="entry-0371"></a>
+## Entry 1443431295
 
 **NowPlaying Permission Sheet**　 ·　 [Play video](../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0371/DESIGN.md) · [App design](../guides/apps/nowplaying-11f32d5c/DESIGN.md)
+[Design guide](../guides/references/1443431295/DESIGN.md) · [App design](../guides/apps/nowplaying-11f32d5c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “NowPlaying Permission Sheet” for my current project. Read Shots ID 0371 in library/index/shots.json and inspect library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/video.mp4. Review guides/shots/0371/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “NowPlaying Permission Sheet” for my current project. Look up OpenUI reference 1443431295 in library/index/shots.json and inspect library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/video.mp4. Review guides/references/1443431295/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ The user is presented with an onboarding screen requesting microphone access. Ta
 
 </details>
 
-## Entry 0352
+<a id="entry-0352"></a>
+## Entry 1312816386
 
 **OK Video Timer Action**　 ·　 [Play video](../library/by-app/OK%20Video/shots/0352-ok-video-timer-action/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0352/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
+[Design guide](../guides/references/1312816386/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Timer Action” for my current project. Read Shots ID 0352 in library/index/shots.json and inspect library/by-app/OK Video/shots/0352-ok-video-timer-action/video.mp4. Review guides/shots/0352/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Timer Action” for my current project. Look up OpenUI reference 1312816386 in library/index/shots.json and inspect library/by-app/OK Video/shots/0352-ok-video-timer-action/video.mp4. Review guides/references/1312816386/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ When the timer is activated, the camera UI transitions into a countdown state. L
 
 </details>
 
-## Entry 0344
+<a id="entry-0344"></a>
+## Entry 1180137445
 
 **Google Assistant Mic Animation**　 ·　 [Play video](../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0344/DESIGN.md) · [App design](../guides/apps/google-assistant-b5fd110e/DESIGN.md)
+[Design guide](../guides/references/1180137445/DESIGN.md) · [App design](../guides/apps/google-assistant-b5fd110e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Assistant Mic Animation” for my current project. Read Shots ID 0344 in library/index/shots.json and inspect library/by-app/Google Assistant/shots/0344-google-assistant-mic-animation/video.mp4. Review guides/shots/0344/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Assistant Mic Animation” for my current project. Look up OpenUI reference 1180137445 in library/index/shots.json and inspect library/by-app/Google Assistant/shots/0344-google-assistant-mic-animation/video.mp4. Review guides/references/1180137445/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ The interaction begins with the iconic Google Assistant four-color dots resting 
 
 </details>
 
-## Entry 0335
+<a id="entry-0335"></a>
+## Entry 1164360235
 
 **Outlook Intro Story**　 ·　 [Play video](../library/by-app/Outlook/shots/0335-outlook-intro-story/video.mp4)　 ·　 2000 × 2000　 ·　 19.3 s
 
-[Design guide](../guides/shots/0335/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
+[Design guide](../guides/references/1164360235/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Intro Story” for my current project. Read Shots ID 0335 in library/index/shots.json and inspect library/by-app/Outlook/shots/0335-outlook-intro-story/video.mp4. Review guides/shots/0335/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Intro Story” for my current project. Look up OpenUI reference 1164360235 in library/index/shots.json and inspect library/by-app/Outlook/shots/0335-outlook-intro-story/video.mp4. Review guides/references/1164360235/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This onboarding flow uses a story-style format with a segmented progress bar at 
 
 </details>
 
-## Entry 0329
+<a id="entry-0329"></a>
+## Entry 1594854661
 
 **Duolingo ABC Level Picker**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0329/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/references/1594854661/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Level Picker” for my current project. Read Shots ID 0329 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0329-duolingo-abc-level-picker/video.mp4. Review guides/shots/0329/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Level Picker” for my current project. Look up OpenUI reference 1594854661 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0329-duolingo-abc-level-picker/video.mp4. Review guides/references/1594854661/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ In the Duolingo ABC level picker, users swipe horizontally to navigate between l
 
 </details>
 
-## Entry 0327
+<a id="entry-0327"></a>
+## Entry 1281765302
 
 **Duolingo ABC Onboarding**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 16.4 s
 
-[Design guide](../guides/shots/0327/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/references/1281765302/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Onboarding” for my current project. Read Shots ID 0327 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0327-duolingo-abc-onboarding/video.mp4. Review guides/shots/0327/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Onboarding” for my current project. Look up OpenUI reference 1281765302 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0327-duolingo-abc-onboarding/video.mp4. Review guides/references/1281765302/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ The onboarding flow begins with an age input field that activates the primary ac
 
 </details>
 
-## Entry 0321
+<a id="entry-0321"></a>
+## Entry 1266568882
 
 **Amie Todo Actions**　 ·　 [Play video](../library/by-app/Amie/shots/0321-amie-todo-actions/video.mp4)　 ·　 2000 × 2000　 ·　 24.3 s
 
-[Design guide](../guides/shots/0321/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1266568882/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Todo Actions” for my current project. Read Shots ID 0321 in library/index/shots.json and inspect library/by-app/Amie/shots/0321-amie-todo-actions/video.mp4. Review guides/shots/0321/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Todo Actions” for my current project. Look up OpenUI reference 1266568882 in library/index/shots.json and inspect library/by-app/Amie/shots/0321-amie-todo-actions/video.mp4. Review guides/references/1266568882/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ The interaction showcases a task creation flow in the Amie app. Tapping the &#x2
 
 </details>
 
-## Entry 0318
+<a id="entry-0318"></a>
+## Entry 1165406904
 
 **Amie Free Busy Toggle**　 ·　 [Play video](../library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0318/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1165406904/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Free Busy Toggle” for my current project. Read Shots ID 0318 in library/index/shots.json and inspect library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4. Review guides/shots/0318/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Free Busy Toggle” for my current project. Look up OpenUI reference 1165406904 in library/index/shots.json and inspect library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4. Review guides/references/1165406904/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

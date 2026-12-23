@@ -4,7 +4,7 @@
 
 # AgBr
 
-[Read DESIGN.md](../guides/apps/agbr-774d828b/DESIGN.md)
+**Reference 2258607226** · [Read DESIGN.md](../guides/references/2258607226/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4"><img src="../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agbr-774d828b.md"><strong>AgBr</strong></a><br><a href="../browse/shots-21.md#entry-1878">AgBr Film Emulation Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4"><img src="../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agbr-774d828b.md"><strong>AgBr</strong></a><br><a href="../browse/shots-21.md#entry-1850132901">AgBr Film Emulation Slider Interaction</a></td></tr>
 </table>
 

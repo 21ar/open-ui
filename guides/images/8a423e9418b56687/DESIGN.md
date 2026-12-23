@@ -1,4 +1,4 @@
-# App Sites 015 · Super Random Studio Venn Diagram Swipe to Generate Interaction · Poster
+# App Sites 3409462009 · Super Random Studio Venn Diagram Swipe to Generate Interaction · Poster
 
 <img src="../../../library/by-app/Super%20Random%20Studio/appsites/015-super-random-studio-venn-diagram-swipe-to-generate-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 015 · Super Random Studio Venn Diagram Swipe to Generate Interaction](../../appsites/015/DESIGN.md)
+- Poster · [App Sites 3409462009 · Super Random Studio Venn Diagram Swipe to Generate Interaction](../../references/3409462009/DESIGN.md)
 
 Super Random Studio&#x27;s mobile interface features two overlapping circular selector wheels resembling a Venn diagram. Dragging or scrolling vertically through each circle spins through stylistic modifier keywords (e.g., &#x27;Legend&#x27;, &#x27;Glow&#x27;, &#x27;Alien&#x27;, &#x27;Castle&#x27;). As the selected words settle into alignment horizontally across the intersection, an active loading spinner appears within the overlapping lens (vesica piscis). Once generated, a new thumbnail image smoothly crossfades in, visually merging the selected concept prompts.
 

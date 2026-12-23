@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-098)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3864642428)
 
-# App Sites 098 · Apple iPad Mini Pencil Color Reveal Animation
+# App Sites 3864642428 · Apple iPad Mini Pencil Color Reveal Animation
 
 [<img src="../../../library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/video.mp4)
 

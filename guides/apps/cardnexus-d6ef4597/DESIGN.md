@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [CardNexus by Call Me Lord](../../motion/159/DESIGN.md)
+### [CardNexus by Call Me Lord](../../references/4665060611/DESIGN.md)
 
 [<img src="../../../library/by-app/CardNexus/motion/159-cardnexus-by-call-me-lord/image-2.png" width="184" alt="Reference">](../../../library/by-app/CardNexus/motion/159-cardnexus-by-call-me-lord/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#0A0726` `#0D0A28` `#0A0725`
 
 ## All examples
 
-- [Motion 159 · CardNexus by Call Me Lord](../../motion/159/DESIGN.md) · [Video](../../../library/by-app/CardNexus/motion/159-cardnexus-by-call-me-lord/video.mp4)
+- [Motion 4665060611 · CardNexus by Call Me Lord](../../references/4665060611/DESIGN.md) · [Video](../../../library/by-app/CardNexus/motion/159-cardnexus-by-call-me-lord/video.mp4)

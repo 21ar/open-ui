@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Omnui](../../apps/omnui-5f2197b8/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-108)
+[Open UI](../../../README.md) · [Omnui](../../apps/omnui-5f2197b8/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4002852962)
 
-# Motion 108 · Omnui by Velvele
+# Motion 4002852962 · Omnui by Velvele
 
 [<img src="../../../library/by-app/Omnui/motion/108-omnui-by-velvele/image-2.png" width="260" alt="Reference">](../../../library/by-app/Omnui/motion/108-omnui-by-velvele/video.mp4)
 

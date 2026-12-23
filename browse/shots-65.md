@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4"><img src="../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aby-ae61fb02.md"><strong>ABY</strong></a><br><a href="../browse/shots-65.md#entry-0969">ABY New Thought Add Items Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0971-swiggy-order-loader/video.mp4"><img src="../library/by-app/Swiggy/shots/0971-swiggy-order-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-65.md#entry-0971">Swiggy Order Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/video.mp4"><img src="../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-portal-b55223c7.md"><strong>Portal</strong></a><br><a href="../browse/shots-65.md#entry-0973">Portal White Noise Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-65.md#entry-0974">Swiggy Christmas Theme Footer Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0975-monopoly-go-tooltip-spotlight-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0975-monopoly-go-tooltip-spotlight-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-0975">Monopoly Go Tooltip Spotlight Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/0976-district-2025-theme-banner-animation/video.mp4"><img src="../library/by-app/District/shots/0976-district-2025-theme-banner-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-65.md#entry-0976">District 2025 Theme Banner Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/video.mp4"><img src="../library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-65.md#entry-0978">CRED 3D Card Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0979-monopoly-go-token-reveal-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0979-monopoly-go-token-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-0979">Monopoly Go Token Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-0980">Monopoly Go Roll Dice Tooltip Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0981-monopoly-go-cloud-fade-out-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0981-monopoly-go-cloud-fade-out-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-0981">Monopoly Go Cloud Fade Out Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0982-monopoly-go-shelf-unlock-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0982-monopoly-go-shelf-unlock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-0982">Monopoly Go Shelf Unlock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-65.md#entry-0986">Brilliant Lesson Complete Stats to XP Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/video.mp4"><img src="../library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-65.md#entry-0989">Perplexity Hold Mic Tooltip Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-65.md#entry-0990">Brilliant Koji Review Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/video.mp4"><img src="../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-65.md#entry-0991">Slack Emoji Reaction Intro Sheet Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0996-gentler-streak-activity-recap-climbed-up/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0996-gentler-streak-activity-recap-climbed-up/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-65.md#entry-0996">Gentler Streak Activity Recap Climbed Up</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0992-gentler-streak-activity-recap-time-spent/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0992-gentler-streak-activity-recap-time-spent/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-65.md#entry-0992">Gentler Streak Activity Recap Time Spent</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-65.md#entry-1003">Gentler Streak Pause Wellbeing Sad Reaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/video.mp4"><img src="../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lampa-914b3063.md"><strong>Lampa</strong></a><br><a href="../browse/shots-65.md#entry-1004">Lampa Onboarding Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/video.mp4"><img src="../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-65.md#entry-1005">UNO Drag and Drop Card Interaction Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/video.mp4"><img src="../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lampa-914b3063.md"><strong>Lampa</strong></a><br><a href="../browse/shots-65.md#entry-1006">Lampa Onboarding Film Profiles Carousel</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4"><img src="../library/by-app/Bluesky/shots/1007-bluesky-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluesky-daf16c03.md"><strong>Bluesky</strong></a><br><a href="../browse/shots-65.md#entry-1007">Bluesky Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/video.mp4"><img src="../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lampa-914b3063.md"><strong>Lampa</strong></a><br><a href="../browse/shots-65.md#entry-1008">Lampa Onboarding Image Toggle</a></td><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/video.mp4"><img src="../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-65.md#entry-1009">UNO Shuffle Cards Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4"><img src="../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aby-ae61fb02.md"><strong>ABY</strong></a><br><a href="../browse/shots-65.md#entry-1657395766">ABY New Thought Add Items Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0971-swiggy-order-loader/video.mp4"><img src="../library/by-app/Swiggy/shots/0971-swiggy-order-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-65.md#entry-1908561807">Swiggy Order Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/video.mp4"><img src="../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-portal-b55223c7.md"><strong>Portal</strong></a><br><a href="../browse/shots-65.md#entry-1163484050">Portal White Noise Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-65.md#entry-1511704138">Swiggy Christmas Theme Footer Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0975-monopoly-go-tooltip-spotlight-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0975-monopoly-go-tooltip-spotlight-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-1964119478">Monopoly Go Tooltip Spotlight Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/0976-district-2025-theme-banner-animation/video.mp4"><img src="../library/by-app/District/shots/0976-district-2025-theme-banner-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-65.md#entry-1502722102">District 2025 Theme Banner Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/video.mp4"><img src="../library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-65.md#entry-1804998150">CRED 3D Card Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0979-monopoly-go-token-reveal-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0979-monopoly-go-token-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-1188596828">Monopoly Go Token Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-1240249280">Monopoly Go Roll Dice Tooltip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0981-monopoly-go-cloud-fade-out-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0981-monopoly-go-cloud-fade-out-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-1110269482">Monopoly Go Cloud Fade Out Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0982-monopoly-go-shelf-unlock-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0982-monopoly-go-shelf-unlock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-65.md#entry-1158371687">Monopoly Go Shelf Unlock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-65.md#entry-1877330335">Brilliant Lesson Complete Stats to XP Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/video.mp4"><img src="../library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-65.md#entry-1877890708">Perplexity Hold Mic Tooltip Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-65.md#entry-1633999048">Brilliant Koji Review Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/video.mp4"><img src="../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-65.md#entry-1844831699">Slack Emoji Reaction Intro Sheet Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0996-gentler-streak-activity-recap-climbed-up/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0996-gentler-streak-activity-recap-climbed-up/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-65.md#entry-1937115222">Gentler Streak Activity Recap Climbed Up</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0992-gentler-streak-activity-recap-time-spent/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0992-gentler-streak-activity-recap-time-spent/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-65.md#entry-1367648048">Gentler Streak Activity Recap Time Spent</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-65.md#entry-1959978224">Gentler Streak Pause Wellbeing Sad Reaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/video.mp4"><img src="../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lampa-914b3063.md"><strong>Lampa</strong></a><br><a href="../browse/shots-65.md#entry-1720440134">Lampa Onboarding Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/video.mp4"><img src="../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-65.md#entry-1847741452">UNO Drag and Drop Card Interaction Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/video.mp4"><img src="../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lampa-914b3063.md"><strong>Lampa</strong></a><br><a href="../browse/shots-65.md#entry-1570682363">Lampa Onboarding Film Profiles Carousel</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4"><img src="../library/by-app/Bluesky/shots/1007-bluesky-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluesky-daf16c03.md"><strong>Bluesky</strong></a><br><a href="../browse/shots-65.md#entry-1749119085">Bluesky Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/video.mp4"><img src="../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lampa-914b3063.md"><strong>Lampa</strong></a><br><a href="../browse/shots-65.md#entry-1441847359">Lampa Onboarding Image Toggle</a></td><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/video.mp4"><img src="../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-65.md#entry-1002800680">UNO Shuffle Cards Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [62](shots-62.md)　 [63](shots-63.md)　 [64](shots-64.md)　 **65**　 [66](shots-66.md)　 [67](shots-67.md)　 [68](shots-68.md)　 [91](shots-91.md)
 
-## Entry 0969
+<a id="entry-0969"></a>
+## Entry 1657395766
 
 **ABY New Thought Add Items Pop Interaction**　 ·　 [Play video](../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0969/DESIGN.md) · [App design](../guides/apps/aby-ae61fb02/DESIGN.md)
+[Design guide](../guides/references/1657395766/DESIGN.md) · [App design](../guides/apps/aby-ae61fb02/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ABY New Thought Add Items Pop Interaction” for my current project. Read Shots ID 0969 in library/index/shots.json and inspect library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4. Review guides/shots/0969/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ABY New Thought Add Items Pop Interaction” for my current project. Look up OpenUI reference 1657395766 in library/index/shots.json and inspect library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4. Review guides/references/1657395766/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon entering the new entry screen, the keyboard slides up, bringing the Add Med
 
 </details>
 
-## Entry 0971
+<a id="entry-0971"></a>
+## Entry 1908561807
 
 **Swiggy Order Loader**　 ·　 [Play video](../library/by-app/Swiggy/shots/0971-swiggy-order-loader/video.mp4)　 ·　 2000 × 2000　 ·　 1.1 s
 
-[Design guide](../guides/shots/0971/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1908561807/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Order Loader” for my current project. Read Shots ID 0971 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0971-swiggy-order-loader/video.mp4. Review guides/shots/0971/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Order Loader” for my current project. Look up OpenUI reference 1908561807 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0971-swiggy-order-loader/video.mp4. Review guides/references/1908561807/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This loading screen features a central circular frame containing an illustrated 
 
 </details>
 
-## Entry 0973
+<a id="entry-0973"></a>
+## Entry 1163484050
 
 **Portal White Noise Swipe Interaction**　 ·　 [Play video](../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.6 s
 
-[Design guide](../guides/shots/0973/DESIGN.md) · [App design](../guides/apps/portal-b55223c7/DESIGN.md)
+[Design guide](../guides/references/1163484050/DESIGN.md) · [App design](../guides/apps/portal-b55223c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Portal White Noise Swipe Interaction” for my current project. Read Shots ID 0973 in library/index/shots.json and inspect library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/video.mp4. Review guides/shots/0973/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Portal White Noise Swipe Interaction” for my current project. Look up OpenUI reference 1163484050 in library/index/shots.json and inspect library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/video.mp4. Review guides/references/1163484050/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Users swipe horizontally to cycle through ambient soundscapes. The active portal
 
 </details>
 
-## Entry 0974
+<a id="entry-0974"></a>
+## Entry 1511704138
 
 **Swiggy Christmas Theme Footer Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0974/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1511704138/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Christmas Theme Footer Interaction” for my current project. Read Shots ID 0974 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/video.mp4. Review guides/shots/0974/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Christmas Theme Footer Interaction” for my current project. Look up OpenUI reference 1511704138 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/video.mp4. Review guides/references/1511704138/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This holiday-themed interaction showcases Swiggy&#x27;s festive branding. At the
 
 </details>
 
-## Entry 0975
+<a id="entry-0975"></a>
+## Entry 1964119478
 
 **Monopoly Go Tooltip Spotlight Animation**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0975-monopoly-go-tooltip-spotlight-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/0975/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1964119478/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Tooltip Spotlight Animation” for my current project. Read Shots ID 0975 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0975-monopoly-go-tooltip-spotlight-animation/video.mp4. Review guides/shots/0975/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Tooltip Spotlight Animation” for my current project. Look up OpenUI reference 1964119478 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0975-monopoly-go-tooltip-spotlight-animation/video.mp4. Review guides/references/1964119478/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon collecting a reward, the game board dims with a dark overlay, leaving only 
 
 </details>
 
-## Entry 0976
+<a id="entry-0976"></a>
+## Entry 1502722102
 
 **District 2025 Theme Banner Animation**　 ·　 [Play video](../library/by-app/District/shots/0976-district-2025-theme-banner-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0976/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1502722102/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District 2025 Theme Banner Animation” for my current project. Read Shots ID 0976 in library/index/shots.json and inspect library/by-app/District/shots/0976-district-2025-theme-banner-animation/video.mp4. Review guides/shots/0976/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District 2025 Theme Banner Animation” for my current project. Look up OpenUI reference 1502722102 in library/index/shots.json and inspect library/by-app/District/shots/0976-district-2025-theme-banner-animation/video.mp4. Review guides/references/1502722102/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This promotional banner uses a continuous idle loop to capture user attention on
 
 </details>
 
-## Entry 0978
+<a id="entry-0978"></a>
+## Entry 1804998150
 
 **CRED 3D Card Swipe Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0978/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1804998150/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED 3D Card Swipe Interaction” for my current project. Read Shots ID 0978 in library/index/shots.json and inspect library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/video.mp4. Review guides/shots/0978/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED 3D Card Swipe Interaction” for my current project. Look up OpenUI reference 1804998150 in library/index/shots.json and inspect library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/video.mp4. Review guides/references/1804998150/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ A horizontal swipe gesture navigates through a stack of promotional cards. As th
 
 </details>
 
-## Entry 0979
+<a id="entry-0979"></a>
+## Entry 1188596828
 
 **Monopoly Go Token Reveal Animation**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0979-monopoly-go-token-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/0979/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1188596828/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Token Reveal Animation” for my current project. Read Shots ID 0979 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0979-monopoly-go-token-reveal-animation/video.mp4. Review guides/shots/0979/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Token Reveal Animation” for my current project. Look up OpenUI reference 1188596828 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0979-monopoly-go-token-reveal-animation/video.mp4. Review guides/references/1188596828/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This reward sequence reveals a new 3D token. First, the glass dome lifts up and 
 
 </details>
 
-## Entry 0980
+<a id="entry-0980"></a>
+## Entry 1240249280
 
 **Monopoly Go Roll Dice Tooltip Animation**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0980/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1240249280/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Roll Dice Tooltip Animation” for my current project. Read Shots ID 0980 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/video.mp4. Review guides/shots/0980/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Roll Dice Tooltip Animation” for my current project. Look up OpenUI reference 1240249280 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/video.mp4. Review guides/references/1240249280/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Upon tapping the &#x27;Roll Free&#x27; button, the button itself squishes slight
 
 </details>
 
-## Entry 0981
+<a id="entry-0981"></a>
+## Entry 1110269482
 
 **Monopoly Go Cloud Fade Out Animation**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0981-monopoly-go-cloud-fade-out-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0981/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1110269482/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Cloud Fade Out Animation” for my current project. Read Shots ID 0981 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0981-monopoly-go-cloud-fade-out-animation/video.mp4. Review guides/shots/0981/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Cloud Fade Out Animation” for my current project. Look up OpenUI reference 1110269482 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0981-monopoly-go-cloud-fade-out-animation/video.mp4. Review guides/references/1110269482/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ The interaction begins with a transition where dark clouds fade out to reveal a 
 
 </details>
 
-## Entry 0982
+<a id="entry-0982"></a>
+## Entry 1158371687
 
 **Monopoly Go Shelf Unlock Animation**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0982-monopoly-go-shelf-unlock-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/0982/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1158371687/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Shelf Unlock Animation” for my current project. Read Shots ID 0982 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0982-monopoly-go-shelf-unlock-animation/video.mp4. Review guides/shots/0982/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Shelf Unlock Animation” for my current project. Look up OpenUI reference 1158371687 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0982-monopoly-go-shelf-unlock-animation/video.mp4. Review guides/references/1158371687/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The animation begins on a &#x27;Shelf Completed&#x27; screen where a locked gift
 
 </details>
 
-## Entry 0986
+<a id="entry-0986"></a>
+## Entry 1877330335
 
 **Brilliant Lesson Complete Stats to XP Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/0986/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1877330335/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Lesson Complete Stats to XP Animation” for my current project. Read Shots ID 0986 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/video.mp4. Review guides/shots/0986/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Lesson Complete Stats to XP Animation” for my current project. Look up OpenUI reference 1877330335 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0986-brilliant-lesson-complete-stats-to-xp-animation/video.mp4. Review guides/references/1877330335/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ Upon lesson completion, a structured sequence reveals individual XP rewards. Eac
 
 </details>
 
-## Entry 0989
+<a id="entry-0989"></a>
+## Entry 1877890708
 
 **Perplexity Hold Mic Tooltip Pulse Animation**　 ·　 [Play video](../library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0989/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1877890708/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Hold Mic Tooltip Pulse Animation” for my current project. Read Shots ID 0989 in library/index/shots.json and inspect library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/video.mp4. Review guides/shots/0989/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Hold Mic Tooltip Pulse Animation” for my current project. Look up OpenUI reference 1877890708 in library/index/shots.json and inspect library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/video.mp4. Review guides/references/1877890708/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ Upon entering the voice search interface, a soft, semi-transparent teal circle e
 
 </details>
 
-## Entry 0990
+<a id="entry-0990"></a>
+## Entry 1633999048
 
 **Brilliant Koji Review Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0990/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1633999048/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Review Animation” for my current project. Read Shots ID 0990 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/video.mp4. Review guides/shots/0990/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Review Animation” for my current project. Look up OpenUI reference 1633999048 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0990-brilliant-koji-review-animation/video.mp4. Review guides/references/1633999048/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ On an onboarding testimonial screen, the green mascot Koji sits atop a layered i
 
 </details>
 
-## Entry 0991
+<a id="entry-0991"></a>
+## Entry 1844831699
 
 **Slack Emoji Reaction Intro Sheet Animation**　 ·　 [Play video](../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0991/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/references/1844831699/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Emoji Reaction Intro Sheet Animation” for my current project. Read Shots ID 0991 in library/index/shots.json and inspect library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/video.mp4. Review guides/shots/0991/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Emoji Reaction Intro Sheet Animation” for my current project. Look up OpenUI reference 1844831699 in library/index/shots.json and inspect library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/video.mp4. Review guides/references/1844831699/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ This onboarding bottom sheet features an animated vector illustration that visua
 
 </details>
 
-## Entry 0996
+<a id="entry-0996"></a>
+## Entry 1937115222
 
 **Gentler Streak Activity Recap Climbed Up**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0996-gentler-streak-activity-recap-climbed-up/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0996/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1937115222/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Climbed Up” for my current project. Read Shots ID 0996 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0996-gentler-streak-activity-recap-climbed-up/video.mp4. Review guides/shots/0996/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Climbed Up” for my current project. Look up OpenUI reference 1937115222 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0996-gentler-streak-activity-recap-climbed-up/video.mp4. Review guides/references/1937115222/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ The interaction begins with a red wave rising from the bottom to establish the s
 
 </details>
 
-## Entry 0992
+<a id="entry-0992"></a>
+## Entry 1367648048
 
 **Gentler Streak Activity Recap Time Spent**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0992-gentler-streak-activity-recap-time-spent/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0992/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1367648048/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Time Spent” for my current project. Read Shots ID 0992 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0992-gentler-streak-activity-recap-time-spent/video.mp4. Review guides/shots/0992/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Time Spent” for my current project. Look up OpenUI reference 1367648048 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0992-gentler-streak-activity-recap-time-spent/video.mp4. Review guides/references/1367648048/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This interaction demonstrates a story-style yearly activity recap. Upon tapping 
 
 </details>
 
-## Entry 1003
+<a id="entry-1003"></a>
+## Entry 1959978224
 
 **Gentler Streak Pause Wellbeing Sad Reaction**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1003/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1959978224/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Pause Wellbeing Sad Reaction” for my current project. Read Shots ID 1003 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/video.mp4. Review guides/shots/1003/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Pause Wellbeing Sad Reaction” for my current project. Look up OpenUI reference 1959978224 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/video.mp4. Review guides/references/1959978224/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ When the user interacts with the small, sad mascot at the top of the screen, it 
 
 </details>
 
-## Entry 1004
+<a id="entry-1004"></a>
+## Entry 1720440134
 
 **Lampa Onboarding Feature Intro Animation**　 ·　 [Play video](../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/1004/DESIGN.md) · [App design](../guides/apps/lampa-914b3063/DESIGN.md)
+[Design guide](../guides/references/1720440134/DESIGN.md) · [App design](../guides/apps/lampa-914b3063/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lampa Onboarding Feature Intro Animation” for my current project. Read Shots ID 1004 in library/index/shots.json and inspect library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/video.mp4. Review guides/shots/1004/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lampa Onboarding Feature Intro Animation” for my current project. Look up OpenUI reference 1720440134 in library/index/shots.json and inspect library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/video.mp4. Review guides/references/1720440134/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ The onboarding flow uses an animated sequence to demonstrate quick camera access
 
 </details>
 
-## Entry 1005
+<a id="entry-1005"></a>
+## Entry 1847741452
 
 **UNO Drag and Drop Card Interaction Tooltip**　 ·　 [Play video](../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/1005/DESIGN.md) · [App design](../guides/apps/uno-e85bdb62/DESIGN.md)
+[Design guide](../guides/references/1847741452/DESIGN.md) · [App design](../guides/apps/uno-e85bdb62/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “UNO Drag and Drop Card Interaction Tooltip” for my current project. Read Shots ID 1005 in library/index/shots.json and inspect library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/video.mp4. Review guides/shots/1005/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “UNO Drag and Drop Card Interaction Tooltip” for my current project. Look up OpenUI reference 1847741452 in library/index/shots.json and inspect library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/video.mp4. Review guides/references/1847741452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ This interaction demonstrates an onboarding tutorial in the UNO mobile game. A h
 
 </details>
 
-## Entry 1006
+<a id="entry-1006"></a>
+## Entry 1570682363
 
 **Lampa Onboarding Film Profiles Carousel**　 ·　 [Play video](../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/video.mp4)　 ·　 2000 × 2000　 ·　 28.0 s
 
-[Design guide](../guides/shots/1006/DESIGN.md) · [App design](../guides/apps/lampa-914b3063/DESIGN.md)
+[Design guide](../guides/references/1570682363/DESIGN.md) · [App design](../guides/apps/lampa-914b3063/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lampa Onboarding Film Profiles Carousel” for my current project. Read Shots ID 1006 in library/index/shots.json and inspect library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/video.mp4. Review guides/shots/1006/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lampa Onboarding Film Profiles Carousel” for my current project. Look up OpenUI reference 1570682363 in library/index/shots.json and inspect library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/video.mp4. Review guides/references/1570682363/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ During onboarding, users swipe through a horizontal carousel of film profile car
 
 </details>
 
-## Entry 1007
+<a id="entry-1007"></a>
+## Entry 1749119085
 
 **Bluesky Splash**　 ·　 [Play video](../library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1007/DESIGN.md) · [App design](../guides/apps/bluesky-daf16c03/DESIGN.md)
+[Design guide](../guides/references/1749119085/DESIGN.md) · [App design](../guides/apps/bluesky-daf16c03/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bluesky Splash” for my current project. Read Shots ID 1007 in library/index/shots.json and inspect library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4. Review guides/shots/1007/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bluesky Splash” for my current project. Look up OpenUI reference 1749119085 in library/index/shots.json and inspect library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4. Review guides/references/1749119085/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ Upon app launch, the screen displays a solid, full-bleed blue background. This b
 
 </details>
 
-## Entry 1008
+<a id="entry-1008"></a>
+## Entry 1441847359
 
 **Lampa Onboarding Image Toggle**　 ·　 [Play video](../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/1008/DESIGN.md) · [App design](../guides/apps/lampa-914b3063/DESIGN.md)
+[Design guide](../guides/references/1441847359/DESIGN.md) · [App design](../guides/apps/lampa-914b3063/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lampa Onboarding Image Toggle” for my current project. Read Shots ID 1008 in library/index/shots.json and inspect library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/video.mp4. Review guides/shots/1008/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lampa Onboarding Image Toggle” for my current project. Look up OpenUI reference 1441847359 in library/index/shots.json and inspect library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/video.mp4. Review guides/references/1441847359/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ An onboarding screen featuring a segmented control to toggle between a standard 
 
 </details>
 
-## Entry 1009
+<a id="entry-1009"></a>
+## Entry 1002800680
 
 **UNO Shuffle Cards Animation**　 ·　 [Play video](../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1009/DESIGN.md) · [App design](../guides/apps/uno-e85bdb62/DESIGN.md)
+[Design guide](../guides/references/1002800680/DESIGN.md) · [App design](../guides/apps/uno-e85bdb62/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “UNO Shuffle Cards Animation” for my current project. Read Shots ID 1009 in library/index/shots.json and inspect library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/video.mp4. Review guides/shots/1009/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “UNO Shuffle Cards Animation” for my current project. Look up OpenUI reference 1002800680 in library/index/shots.json and inspect library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/video.mp4. Review guides/references/1002800680/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

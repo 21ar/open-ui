@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Paper](../../apps/paper-22d507f2/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-097)
+[Open UI](../../../README.md) · [Paper](../../apps/paper-22d507f2/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3879972764)
 
-# App Sites 097 · Paper Mono Specimen Book Page Flip Animation
+# App Sites 3879972764 · Paper Mono Specimen Book Page Flip Animation
 
 [<img src="../../../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/video.mp4)
 

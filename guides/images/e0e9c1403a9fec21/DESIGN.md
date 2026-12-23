@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [GridScout](../../apps/gridscout-d8bbc1c7/DESIGN.md)
-- Supporting image · [Motion 109 · GridScout by Skogen](../../motion/109/DESIGN.md)
+- Supporting image · [Motion 4316063596 · GridScout by Skogen](../../references/4316063596/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

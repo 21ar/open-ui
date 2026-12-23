@@ -1,4 +1,4 @@
-# Shots 2117 · Revolut Feature Buttons Coachmark Border Pulse Interaction · Poster
+# Shots 1966373018 · Revolut Feature Buttons Coachmark Border Pulse Interaction · Poster
 
 <img src="../../../library/by-app/Revolut/shots/2117-revolut-feature-buttons-coachmark-border-pulse-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2117 · Revolut Feature Buttons Coachmark Border Pulse Interaction](../../shots/2117/DESIGN.md)
+- Poster · [Shots 1966373018 · Revolut Feature Buttons Coachmark Border Pulse Interaction](../../references/1966373018/DESIGN.md)
 
 This onboarding sequence introduces the app&#x27;s core features by cycling through a set of quick-action buttons. Each button is emphasized by a pulsing white border that draws the eye, while the hero text above updates with a smooth crossfade and subtle vertical slide. The interaction concludes with a significant visual transition where the top background gradient morphs from a dark navy blue to a vibrant green, signaling the transition from the intro state to the active dashboard.
 

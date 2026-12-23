@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1734)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1221795117)
 
-# Shots 1734 · Spotify 2025 Wrapped Artist Race Animation
+# Shots 1221795117 · Spotify 2025 Wrapped Artist Race Animation
 
 [<img src="../../../library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1734-spotify-2025-wrapped-artist-race-animation/video.mp4)
 

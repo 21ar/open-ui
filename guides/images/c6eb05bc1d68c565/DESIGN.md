@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Bolulu Hasan Usta](../../apps/bolulu-hasan-usta-f9a00cfe/DESIGN.md)
-- Supporting image · [Motion 184 · Bolulu Hasan Usta by Velvele](../../motion/184/DESIGN.md)
+- Supporting image · [Motion 4993369773 · Bolulu Hasan Usta by Velvele](../../references/4993369773/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

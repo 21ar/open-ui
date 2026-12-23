@@ -1,4 +1,4 @@
-# Shots 1230 · Starbucks Kenya Theme Splash · Poster
+# Shots 1196617290 · Starbucks Kenya Theme Splash · Poster
 
 <img src="../../../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1230 · Starbucks Kenya Theme Splash](../../shots/1230/DESIGN.md)
+- Poster · [Shots 1196617290 · Starbucks Kenya Theme Splash](../../references/1196617290/DESIGN.md)
 
 The interaction begins with a full-screen illustration of an elephant in a jungle setting. As the transition triggers, the background illustration elements slide downwards and fade out, while a large circular Starbucks logo scales down and moves into a central position. Simultaneously, the background transitions to a solid warm brown color. Once the logo settles, the brand name and product details (&#x27;Kenya Whole Bean Coffee&#x27;) fade in and slide up from the bottom in a staggered sequence, completing the branded splash experience.
 

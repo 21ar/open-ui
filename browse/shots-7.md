@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-7.md#entry-0861">Miles Permission Sheet Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/video.mp4"><img src="../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-navi-491ceb7d.md"><strong>Navi</strong></a><br><a href="../browse/shots-7.md#entry-0820">Navi Mutual Funds Title Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-7.md#entry-0817">Airlearn Streak Fire Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-7.md#entry-0810">Airlearn Lessons Bar Fill and XP Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-7.md#entry-0809">Airlearn League Badge Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0791-mist-knob-and-d-pad-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0791-mist-knob-and-d-pad-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-7.md#entry-0791">Mist Knob and D-Pad Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/video.mp4"><img src="../library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-7.md#entry-0773">Family QR Logo Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0754-mist-void-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0754-mist-void-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-7.md#entry-0754">Mist Void Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-7.md#entry-0751">Mist Angry Switch Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-7.md#entry-0749">Mist Rage Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/video.mp4"><img src="../library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luminar-ff949288.md"><strong>Luminar</strong></a><br><a href="../browse/shots-7.md#entry-0699">Luminar Small Medium Large Details Nobs</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-7.md#entry-0648">Telegram Storage Pie Chart Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/video.mp4"><img src="../library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-7.md#entry-0647">Telegram Clear Cache Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0595-monopoly-go-menu-tooltip-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0595-monopoly-go-menu-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-7.md#entry-0595">Monopoly Go Menu Tooltip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0578-days-intro/video.mp4"><img src="../library/by-app/Days/shots/0578-days-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-7.md#entry-0578">Days Intro</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0576-days-event-card-morph/video.mp4"><img src="../library/by-app/Days/shots/0576-days-event-card-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-7.md#entry-0576">Days Event Card Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-7.md#entry-0555">Airbnb Host Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4"><img src="../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phantom-023f16c0.md"><strong>Phantom</strong></a><br><a href="../browse/shots-7.md#entry-0550">Phantom Bottom Tabs Icon Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0516-untitled-link-sharing-sheet/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0516-untitled-link-sharing-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-7.md#entry-0516">[untitled] Link Sharing Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0079-gentler-streak-activities-graph/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0079-gentler-streak-activities-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-7.md#entry-0079">Gentler Streak Activities Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0061-amie-actions/video.mp4"><img src="../library/by-app/Amie/shots/0061-amie-actions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-7.md#entry-0061">Amie Actions</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Must/shots/0046-must-movie-detail-sheet/video.mp4"><img src="../library/by-app/Must/shots/0046-must-movie-detail-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-7.md#entry-0046">Must Movie Detail Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/video.mp4"><img src="../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-universe-3ea47af5.md"><strong>Universe</strong></a><br><a href="../browse/shots-7.md#entry-0423">Universe Add Blocks Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0376-push-permission-sheet/video.mp4"><img src="../library/by-app/Push/shots/0376-push-permission-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-7.md#entry-0376">Push Permission Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-7.md#entry-1763986030">Miles Permission Sheet Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/video.mp4"><img src="../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-navi-491ceb7d.md"><strong>Navi</strong></a><br><a href="../browse/shots-7.md#entry-1975702173">Navi Mutual Funds Title Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-7.md#entry-1161649420">Airlearn Streak Fire Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-7.md#entry-1214963423">Airlearn Lessons Bar Fill and XP Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-7.md#entry-1199793492">Airlearn League Badge Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0791-mist-knob-and-d-pad-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0791-mist-knob-and-d-pad-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-7.md#entry-1724458687">Mist Knob and D-Pad Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/video.mp4"><img src="../library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-7.md#entry-1963416930">Family QR Logo Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0754-mist-void-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0754-mist-void-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-7.md#entry-1483671594">Mist Void Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-7.md#entry-1773018115">Mist Angry Switch Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-7.md#entry-1971383590">Mist Rage Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/video.mp4"><img src="../library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luminar-ff949288.md"><strong>Luminar</strong></a><br><a href="../browse/shots-7.md#entry-1150948938">Luminar Small Medium Large Details Nobs</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-7.md#entry-1048445775">Telegram Storage Pie Chart Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/video.mp4"><img src="../library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-7.md#entry-1729790067">Telegram Clear Cache Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0595-monopoly-go-menu-tooltip-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0595-monopoly-go-menu-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-7.md#entry-1341239846">Monopoly Go Menu Tooltip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0578-days-intro/video.mp4"><img src="../library/by-app/Days/shots/0578-days-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-7.md#entry-1833107598">Days Intro</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0576-days-event-card-morph/video.mp4"><img src="../library/by-app/Days/shots/0576-days-event-card-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-7.md#entry-1695851188">Days Event Card Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-7.md#entry-1156432232">Airbnb Host Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4"><img src="../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phantom-023f16c0.md"><strong>Phantom</strong></a><br><a href="../browse/shots-7.md#entry-1090025629">Phantom Bottom Tabs Icon Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0516-untitled-link-sharing-sheet/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0516-untitled-link-sharing-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-7.md#entry-1590352975">[untitled] Link Sharing Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0079-gentler-streak-activities-graph/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0079-gentler-streak-activities-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-7.md#entry-1598466335">Gentler Streak Activities Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0061-amie-actions/video.mp4"><img src="../library/by-app/Amie/shots/0061-amie-actions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-7.md#entry-1999661265">Amie Actions</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Must/shots/0046-must-movie-detail-sheet/video.mp4"><img src="../library/by-app/Must/shots/0046-must-movie-detail-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-7.md#entry-1182104007">Must Movie Detail Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/video.mp4"><img src="../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-universe-3ea47af5.md"><strong>Universe</strong></a><br><a href="../browse/shots-7.md#entry-1594607722">Universe Add Blocks Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Push/shots/0376-push-permission-sheet/video.mp4"><img src="../library/by-app/Push/shots/0376-push-permission-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-push-8f7f57b5.md"><strong>Push</strong></a><br><a href="../browse/shots-7.md#entry-1847336164">Push Permission Sheet</a></td></tr>
 </table>
 
 [1](shots.md)　 [4](shots-4.md)　 [5](shots-5.md)　 [6](shots-6.md)　 **7**　 [8](shots-8.md)　 [9](shots-9.md)　 [10](shots-10.md)　 [91](shots-91.md)
 
-## Entry 0861
+<a id="entry-0861"></a>
+## Entry 1763986030
 
 **Miles Permission Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0861/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
+[Design guide](../guides/references/1763986030/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles Permission Sheet Morph Interaction” for my current project. Read Shots ID 0861 in library/index/shots.json and inspect library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4. Review guides/shots/0861/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles Permission Sheet Morph Interaction” for my current project. Look up OpenUI reference 1763986030 in library/index/shots.json and inspect library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4. Review guides/references/1763986030/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -44,15 +45,16 @@ Feature Usage, Attention &amp; Interest, Complexity &amp; Understanding
 
 </details>
 
-## Entry 0820
+<a id="entry-0820"></a>
+## Entry 1975702173
 
 **Navi Mutual Funds Title Text Animation**　 ·　 [Play video](../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0820/DESIGN.md) · [App design](../guides/apps/navi-491ceb7d/DESIGN.md)
+[Design guide](../guides/references/1975702173/DESIGN.md) · [App design](../guides/apps/navi-491ceb7d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Navi Mutual Funds Title Text Animation” for my current project. Read Shots ID 0820 in library/index/shots.json and inspect library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/video.mp4. Review guides/shots/0820/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Navi Mutual Funds Title Text Animation” for my current project. Look up OpenUI reference 1975702173 in library/index/shots.json and inspect library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/video.mp4. Review guides/references/1975702173/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -63,15 +65,16 @@ The header text dynamically cycles through key benefits by transitioning the sec
 
 </details>
 
-## Entry 0817
+<a id="entry-0817"></a>
+## Entry 1161649420
 
 **Airlearn Streak Fire Animation**　 ·　 [Play video](../library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0817/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
+[Design guide](../guides/references/1161649420/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Streak Fire Animation” for my current project. Read Shots ID 0817 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/video.mp4. Review guides/shots/0817/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Streak Fire Animation” for my current project. Look up OpenUI reference 1161649420 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/video.mp4. Review guides/references/1161649420/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -82,15 +85,16 @@ Upon entering the streak screen, the central orange flame icon representing a 1-
 
 </details>
 
-## Entry 0810
+<a id="entry-0810"></a>
+## Entry 1214963423
 
 **Airlearn Lessons Bar Fill and XP Text Animation**　 ·　 [Play video](../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0810/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
+[Design guide](../guides/references/1214963423/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Lessons Bar Fill and XP Text Animation” for my current project. Read Shots ID 0810 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/video.mp4. Review guides/shots/0810/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Lessons Bar Fill and XP Text Animation” for my current project. Look up OpenUI reference 1214963423 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/video.mp4. Review guides/references/1214963423/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ Upon entering the screen, the &#x27;Earned today&#x27; experience points (XP) te
 
 </details>
 
-## Entry 0809
+<a id="entry-0809"></a>
+## Entry 1199793492
 
 **Airlearn League Badge Reveal Animation**　 ·　 [Play video](../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0809/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
+[Design guide](../guides/references/1199793492/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn League Badge Reveal Animation” for my current project. Read Shots ID 0809 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/video.mp4. Review guides/shots/0809/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn League Badge Reveal Animation” for my current project. Look up OpenUI reference 1199793492 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/video.mp4. Review guides/references/1199793492/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ Upon entering the league screen, the central Rookie League badge executes a smoo
 
 </details>
 
-## Entry 0791
+<a id="entry-0791"></a>
+## Entry 1724458687
 
 **Mist Knob and D-Pad Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0791-mist-knob-and-d-pad-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 18.0 s
 
-[Design guide](../guides/shots/0791/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1724458687/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Knob and D-Pad Interaction” for my current project. Read Shots ID 0791 in library/index/shots.json and inspect library/by-app/Mist/shots/0791-mist-knob-and-d-pad-interaction/video.mp4. Review guides/shots/0791/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Knob and D-Pad Interaction” for my current project. Look up OpenUI reference 1724458687 in library/index/shots.json and inspect library/by-app/Mist/shots/0791-mist-knob-and-d-pad-interaction/video.mp4. Review guides/references/1724458687/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ This interaction simulates a physical handheld toy. The screen features a CRT-st
 
 </details>
 
-## Entry 0773
+<a id="entry-0773"></a>
+## Entry 1963416930
 
 **Family QR Logo Pulse Animation**　 ·　 [Play video](../library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/video.mp4)　 ·　 1280 × 1280　 ·　 10.7 s
 
-[Design guide](../guides/shots/0773/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1963416930/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Logo Pulse Animation” for my current project. Read Shots ID 0773 in library/index/shots.json and inspect library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/video.mp4. Review guides/shots/0773/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Logo Pulse Animation” for my current project. Look up OpenUI reference 1963416930 in library/index/shots.json and inspect library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/video.mp4. Review guides/references/1963416930/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ When customizing a QR code in the Family app, selecting a center logo or changin
 
 </details>
 
-## Entry 0754
+<a id="entry-0754"></a>
+## Entry 1483671594
 
 **Mist Void Switch Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0754-mist-void-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0754/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1483671594/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Void Switch Interaction” for my current project. Read Shots ID 0754 in library/index/shots.json and inspect library/by-app/Mist/shots/0754-mist-void-switch-interaction/video.mp4. Review guides/shots/0754/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Void Switch Interaction” for my current project. Look up OpenUI reference 1483671594 in library/index/shots.json and inspect library/by-app/Mist/shots/0754-mist-void-switch-interaction/video.mp4. Review guides/references/1483671594/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ An interactive interface featuring a retro CRT monitor style display. Text types
 
 </details>
 
-## Entry 0751
+<a id="entry-0751"></a>
+## Entry 1773018115
 
 **Mist Angry Switch Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0751/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1773018115/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Angry Switch Interaction” for my current project. Read Shots ID 0751 in library/index/shots.json and inspect library/by-app/Mist/shots/0751-mist-angry-switch-interaction/video.mp4. Review guides/shots/0751/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Angry Switch Interaction” for my current project. Look up OpenUI reference 1773018115 in library/index/shots.json and inspect library/by-app/Mist/shots/0751-mist-angry-switch-interaction/video.mp4. Review guides/references/1773018115/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ This playful interaction features a retro CRT-style display that reacts to rando
 
 </details>
 
-## Entry 0749
+<a id="entry-0749"></a>
+## Entry 1971383590
 
 **Mist Rage Tap Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.2 s
 
-[Design guide](../guides/shots/0749/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1971383590/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Rage Tap Interaction” for my current project. Read Shots ID 0749 in library/index/shots.json and inspect library/by-app/Mist/shots/0749-mist-rage-tap-interaction/video.mp4. Review guides/shots/0749/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Rage Tap Interaction” for my current project. Look up OpenUI reference 1971383590 in library/index/shots.json and inspect library/by-app/Mist/shots/0749-mist-rage-tap-interaction/video.mp4. Review guides/references/1971383590/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ This interaction showcases a retro-themed interface where tapping colorful grid 
 
 </details>
 
-## Entry 0699
+<a id="entry-0699"></a>
+## Entry 1150948938
 
 **Luminar Small Medium Large Details Nobs**　 ·　 [Play video](../library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/video.mp4)　 ·　 2000 × 2000　 ·　 12.7 s
 
-[Design guide](../guides/shots/0699/DESIGN.md) · [App design](../guides/apps/luminar-ff949288/DESIGN.md)
+[Design guide](../guides/references/1150948938/DESIGN.md) · [App design](../guides/apps/luminar-ff949288/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luminar Small Medium Large Details Nobs” for my current project. Read Shots ID 0699 in library/index/shots.json and inspect library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/video.mp4. Review guides/shots/0699/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luminar Small Medium Large Details Nobs” for my current project. Look up OpenUI reference 1150948938 in library/index/shots.json and inspect library/by-app/Luminar/shots/0699-luminar-small-medium-large-details-nobs/video.mp4. Review guides/references/1150948938/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ A fluid rotary knob interface in the Luminar photo editor that allows users to a
 
 </details>
 
-## Entry 0648
+<a id="entry-0648"></a>
+## Entry 1048445775
 
 **Telegram Storage Pie Chart Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0648/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1048445775/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Storage Pie Chart Interaction” for my current project. Read Shots ID 0648 in library/index/shots.json and inspect library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/video.mp4. Review guides/shots/0648/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Storage Pie Chart Interaction” for my current project. Look up OpenUI reference 1048445775 in library/index/shots.json and inspect library/by-app/Telegram/shots/0648-telegram-storage-pie-chart-interaction/video.mp4. Review guides/references/1048445775/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ In Telegram&#x27;s storage settings, tapping any segment of the colorful pie cha
 
 </details>
 
-## Entry 0647
+<a id="entry-0647"></a>
+## Entry 1729790067
 
 **Telegram Clear Cache Animation**　 ·　 [Play video](../library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0647/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1729790067/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Clear Cache Animation” for my current project. Read Shots ID 0647 in library/index/shots.json and inspect library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/video.mp4. Review guides/shots/0647/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Clear Cache Animation” for my current project. Look up OpenUI reference 1729790067 in library/index/shots.json and inspect library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/video.mp4. Review guides/references/1729790067/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ This interaction showcases Telegram&#x27;s cache-clearing process. It begins wit
 
 </details>
 
-## Entry 0595
+<a id="entry-0595"></a>
+## Entry 1341239846
 
 **Monopoly Go Menu Tooltip Animation**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0595-monopoly-go-menu-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0595/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1341239846/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Menu Tooltip Animation” for my current project. Read Shots ID 0595 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0595-monopoly-go-menu-tooltip-animation/video.mp4. Review guides/shots/0595/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Menu Tooltip Animation” for my current project. Look up OpenUI reference 1341239846 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0595-monopoly-go-menu-tooltip-animation/video.mp4. Review guides/references/1341239846/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ When the menu is opened, a contextual tooltip slides up from the bottom of the s
 
 </details>
 
-## Entry 0578
+<a id="entry-0578"></a>
+## Entry 1833107598
 
 **Days Intro**　 ·　 [Play video](../library/by-app/Days/shots/0578-days-intro/video.mp4)　 ·　 2000 × 2000　 ·　 10.6 s
 
-[Design guide](../guides/shots/0578/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
+[Design guide](../guides/references/1833107598/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Intro” for my current project. Read Shots ID 0578 in library/index/shots.json and inspect library/by-app/Days/shots/0578-days-intro/video.mp4. Review guides/shots/0578/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Intro” for my current project. Look up OpenUI reference 1833107598 in library/index/shots.json and inspect library/by-app/Days/shots/0578-days-intro/video.mp4. Review guides/references/1833107598/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The intro sequence begins with a minimalist logo in the center of a white screen
 
 </details>
 
-## Entry 0576
+<a id="entry-0576"></a>
+## Entry 1695851188
 
 **Days Event Card Morph**　 ·　 [Play video](../library/by-app/Days/shots/0576-days-event-card-morph/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0576/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
+[Design guide](../guides/references/1695851188/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Event Card Morph” for my current project. Read Shots ID 0576 in library/index/shots.json and inspect library/by-app/Days/shots/0576-days-event-card-morph/video.mp4. Review guides/shots/0576/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Event Card Morph” for my current project. Look up OpenUI reference 1695851188 in library/index/shots.json and inspect library/by-app/Days/shots/0576-days-event-card-morph/video.mp4. Review guides/references/1695851188/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ Upon tapping the Thanksgiving event card, it expands to fill the screen. The car
 
 </details>
 
-## Entry 0555
+<a id="entry-0555"></a>
+## Entry 1156432232
 
 **Airbnb Host Reveal Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0555/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1156432232/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Host Reveal Animation” for my current project. Read Shots ID 0555 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/video.mp4. Review guides/shots/0555/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Host Reveal Animation” for my current project. Look up OpenUI reference 1156432232 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/video.mp4. Review guides/references/1156432232/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -352,15 +369,16 @@ Attention, Emotional Connection, Memorable
 
 </details>
 
-## Entry 0550
+<a id="entry-0550"></a>
+## Entry 1090025629
 
 **Phantom Bottom Tabs Icon Animation**　 ·　 [Play video](../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 16.0 s
 
-[Design guide](../guides/shots/0550/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md)
+[Design guide](../guides/references/1090025629/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Phantom Bottom Tabs Icon Animation” for my current project. Read Shots ID 0550 in library/index/shots.json and inspect library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4. Review guides/shots/0550/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Phantom Bottom Tabs Icon Animation” for my current project. Look up OpenUI reference 1090025629 in library/index/shots.json and inspect library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4. Review guides/references/1090025629/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -371,15 +389,16 @@ When navigating between tabs, a purple indicator line slides horizontally to the
 
 </details>
 
-## Entry 0516
+<a id="entry-0516"></a>
+## Entry 1590352975
 
 **[untitled] Link Sharing Sheet**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0516-untitled-link-sharing-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0516/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1590352975/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Link Sharing Sheet” for my current project. Read Shots ID 0516 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0516-untitled-link-sharing-sheet/video.mp4. Review guides/shots/0516/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Link Sharing Sheet” for my current project. Look up OpenUI reference 1590352975 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0516-untitled-link-sharing-sheet/video.mp4. Review guides/references/1590352975/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -390,15 +409,16 @@ When the user taps the &#x27;Enable link sharing&#x27; button, it morphs into a 
 
 </details>
 
-## Entry 0079
+<a id="entry-0079"></a>
+## Entry 1598466335
 
 **Gentler Streak Activities Graph**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0079-gentler-streak-activities-graph/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0079/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1598466335/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activities Graph” for my current project. Read Shots ID 0079 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0079-gentler-streak-activities-graph/video.mp4. Review guides/shots/0079/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activities Graph” for my current project. Look up OpenUI reference 1598466335 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0079-gentler-streak-activities-graph/video.mp4. Review guides/references/1598466335/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -409,15 +429,16 @@ When transitioning between different activity metrics, the graph line smoothly g
 
 </details>
 
-## Entry 0061
+<a id="entry-0061"></a>
+## Entry 1999661265
 
 **Amie Actions**　 ·　 [Play video](../library/by-app/Amie/shots/0061-amie-actions/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0061/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1999661265/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Actions” for my current project. Read Shots ID 0061 in library/index/shots.json and inspect library/by-app/Amie/shots/0061-amie-actions/video.mp4. Review guides/shots/0061/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Actions” for my current project. Look up OpenUI reference 1999661265 in library/index/shots.json and inspect library/by-app/Amie/shots/0061-amie-actions/video.mp4. Review guides/references/1999661265/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -428,15 +449,16 @@ Upon tapping the add button on the bottom navigation bar, the pill-shaped contai
 
 </details>
 
-## Entry 0046
+<a id="entry-0046"></a>
+## Entry 1182104007
 
 **Must Movie Detail Sheet**　 ·　 [Play video](../library/by-app/Must/shots/0046-must-movie-detail-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 12.4 s
 
-[Design guide](../guides/shots/0046/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
+[Design guide](../guides/references/1182104007/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Movie Detail Sheet” for my current project. Read Shots ID 0046 in library/index/shots.json and inspect library/by-app/Must/shots/0046-must-movie-detail-sheet/video.mp4. Review guides/shots/0046/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Movie Detail Sheet” for my current project. Look up OpenUI reference 1182104007 in library/index/shots.json and inspect library/by-app/Must/shots/0046-must-movie-detail-sheet/video.mp4. Review guides/references/1182104007/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ The interaction begins with a grid of movie posters. Tapping a poster triggers a
 
 </details>
 
-## Entry 0423
+<a id="entry-0423"></a>
+## Entry 1594607722
 
 **Universe Add Blocks Sheet**　 ·　 [Play video](../library/by-app/Universe/shots/0423-universe-add-blocks-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0423/DESIGN.md) · [App design](../guides/apps/universe-3ea47af5/DESIGN.md)
+[Design guide](../guides/references/1594607722/DESIGN.md) · [App design](../guides/apps/universe-3ea47af5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Universe Add Blocks Sheet” for my current project. Read Shots ID 0423 in library/index/shots.json and inspect library/by-app/Universe/shots/0423-universe-add-blocks-sheet/video.mp4. Review guides/shots/0423/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Universe Add Blocks Sheet” for my current project. Look up OpenUI reference 1594607722 in library/index/shots.json and inspect library/by-app/Universe/shots/0423-universe-add-blocks-sheet/video.mp4. Review guides/references/1594607722/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ This interaction demonstrates a highly responsive bottom sheet system. Tapping t
 
 </details>
 
-## Entry 0376
+<a id="entry-0376"></a>
+## Entry 1847336164
 
 **Push Permission Sheet**　 ·　 [Play video](../library/by-app/Push/shots/0376-push-permission-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 14.6 s
 
-[Design guide](../guides/shots/0376/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
+[Design guide](../guides/references/1847336164/DESIGN.md) · [App design](../guides/apps/push-8f7f57b5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Permission Sheet” for my current project. Read Shots ID 0376 in library/index/shots.json and inspect library/by-app/Push/shots/0376-push-permission-sheet/video.mp4. Review guides/shots/0376/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Push Permission Sheet” for my current project. Look up OpenUI reference 1847336164 in library/index/shots.json and inspect library/by-app/Push/shots/0376-push-permission-sheet/video.mp4. Review guides/references/1847336164/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

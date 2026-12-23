@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Microsoft Copilot](../../apps/microsoft-copilot-54fc858f/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0101)
+[Open UI](../../../README.md) · [Microsoft Copilot](../../apps/microsoft-copilot-54fc858f/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1951539890)
 
-# Shots 0101 · Microsoft Copilot Splash
+# Shots 1951539890 · Microsoft Copilot Splash
 
 [<img src="../../../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4)
 

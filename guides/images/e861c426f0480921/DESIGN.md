@@ -1,4 +1,4 @@
-# Shots 0741 · Swiggy Diwali Theme Pull to Refresh Loader · Poster
+# Shots 1839072206 · Swiggy Diwali Theme Pull to Refresh Loader · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0741 · Swiggy Diwali Theme Pull to Refresh Loader](../../shots/0741/DESIGN.md)
+- Poster · [Shots 1839072206 · Swiggy Diwali Theme Pull to Refresh Loader](../../references/1839072206/DESIGN.md)
 
 When the user pulls down to refresh the feed, a custom Diwali Diya icon appears, spinning and scaling up in response to the drag gesture. Once released, the loader spins rapidly during the loading state, then shrinks and fades away. This triggers a smooth, staggered slide-up and fade-in animation of the main content cards and promotional banners, creating a delightful and festive loading experience.
 

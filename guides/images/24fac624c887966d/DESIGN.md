@@ -1,4 +1,4 @@
-# Shots 0250 · Gowalla Splash · Poster
+# Shots 1432854068 · Gowalla Splash · Poster
 
 <img src="../../../library/by-app/Gowalla/shots/0250-gowalla-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0250 · Gowalla Splash](../../shots/0250/DESIGN.md)
+- Poster · [Shots 1432854068 · Gowalla Splash](../../references/1432854068/DESIGN.md)
 
 The splash screen starts with a solid red background and a white &#x27;Go&#x27; logo. The logo performs a brief scale-down anticipation before scaling up and fading out. Simultaneously, the full-screen red background shrinks down with a springy, elastic bounce into a circular map marker, revealing the map interface underneath. This clever transition establishes spatial continuity by turning the splash background directly into a core UI element on the map.
 

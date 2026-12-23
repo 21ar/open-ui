@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Claude](../../apps/claude-f60dab43/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2055)
+[Open UI](../../../README.md) · [Claude](../../apps/claude-f60dab43/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1337818283)
 
-# Shots 2055 · Claude Voice Selection Border Pulse Interaction
+# Shots 1337818283 · Claude Voice Selection Border Pulse Interaction
 
 [<img src="../../../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/video.mp4)
 

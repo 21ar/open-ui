@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bears Gratitude](../../apps/bears-gratitude-99806864/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0134)
+[Open UI](../../../README.md) · [Bears Gratitude](../../apps/bears-gratitude-99806864/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1892988982)
 
-# Shots 0134 · Bears Gratitude Tap Left Right Tips
+# Shots 1892988982 · Bears Gratitude Tap Left Right Tips
 
 [<img src="../../../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4)
 

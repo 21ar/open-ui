@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-0920)
+[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1832268249)
 
-# Shots 0920 · Apple Messages Send With Fireworks Animation
+# Shots 1832268249 · Apple Messages Send With Fireworks Animation
 
 [<img src="../../../library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/video.mp4)
 

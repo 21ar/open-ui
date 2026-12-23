@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1048)
+[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1748393338)
 
-# Shots 1048 · Stompers Live Text Flip Animation
+# Shots 1748393338 · Stompers Live Text Flip Animation
 
 [<img src="../../../library/by-app/Stompers/shots/1048-stompers-live-text-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stompers/shots/1048-stompers-live-text-flip-animation/video.mp4)
 

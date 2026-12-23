@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [UNO](../../apps/uno-e85bdb62/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1005)
+[Open UI](../../../README.md) · [UNO](../../apps/uno-e85bdb62/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1847741452)
 
-# Shots 1005 · UNO Drag and Drop Card Interaction Tooltip
+# Shots 1847741452 · UNO Drag and Drop Card Interaction Tooltip
 
 [<img src="../../../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/video.mp4)
 

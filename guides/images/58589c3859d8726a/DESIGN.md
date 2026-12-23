@@ -1,4 +1,4 @@
-# Shots 0130 · YouTube Channel Tabs Interaction · Poster
+# Shots 1219920130 · YouTube Channel Tabs Interaction · Poster
 
 <img src="../../../library/by-app/YouTube/shots/0130-youtube-channel-tabs-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0130 · YouTube Channel Tabs Interaction](../../shots/0130/DESIGN.md)
+- Poster · [Shots 1219920130 · YouTube Channel Tabs Interaction](../../references/1219920130/DESIGN.md)
 
 This interaction demonstrates navigating through a creator&#x27;s channel tabs (Home, Videos, Shorts, Live, Podcasts, Playlists, Community) using both horizontal swipe gestures on the page content and direct taps on the top tab bar. The content slides horizontally with a 1:1 gesture-tracked transition that snaps into place. Simultaneously, the top tab bar auto-scrolls to keep the active tab centered. Additionally, sub-filters like &#x27;Latest&#x27;, &#x27;Popular&#x27;, and &#x27;Oldest&#x27; are presented as pill buttons that instantly update the list view when tapped, maintaining a highly responsive and fluid browsing experience.
 

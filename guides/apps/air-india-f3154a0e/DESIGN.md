@@ -8,6 +8,8 @@
 
 Air India is a travel app for booking flights and managing trips. The interface relies on horizontal card carousels with image scaling and parallax scrolling effects.
 
+**OpenUI reference:** 2767311628
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 12.60 s
@@ -16,11 +18,11 @@ Card (1) · Carousel (1) · Color (1) · Drag (1) · Gallery (1) · Grow (1) · 
 
 ## Input and response
 
-- [Shots 0743](../../shots/0743/DESIGN.md) · This interaction showcases a premium horizontal card scroll within the Air India mobile app.
+- [Shots 1929686511](../../references/1929686511/DESIGN.md) · This interaction showcases a premium horizontal card scroll within the Air India mobile app.
 
 ## Patterns to study
 
-### [Air India Parallax Card Scroll](../../shots/0743/DESIGN.md)
+### [Air India Parallax Card Scroll](../../references/1929686511/DESIGN.md)
 
 [<img src="../../../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/image-0.png" width="184" alt="Reference">](../../../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#F6F6F9` `#9B2B2F` `#93828B`
 
 ## All examples
 
-- [Shots 0743 · Air India Parallax Card Scroll](../../shots/0743/DESIGN.md) · [Video](../../../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/video.mp4)
+- [Shots 1929686511 · Air India Parallax Card Scroll](../../references/1929686511/DESIGN.md) · [Video](../../../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/video.mp4)

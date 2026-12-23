@@ -8,6 +8,8 @@
 
 IntoWallet provides simple tools to create and customize Apple wallet passes using QR codes, barcodes, and brand logos. The interactions use spotlight mask effects in an onboarding carousel to highlight different parts of a digital card.
 
+**OpenUI reference:** 2708925120
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.90 s
@@ -16,11 +18,11 @@ Card (1) · Carousel (1) · Fade (1) · Gallery (1) · Get Started (1) · Onboar
 
 ## Input and response
 
-- [Shots 1243](../../shots/1243/DESIGN.md) · During this onboarding sequence, a digital wallet pass remains centered on the screen while the user navigates through feature slides.
+- [Shots 1949204855](../../references/1949204855/DESIGN.md) · During this onboarding sequence, a digital wallet pass remains centered on the screen while the user navigates through feature slides.
 
 ## Patterns to study
 
-### [IntoWallet Onboarding Torch Focus Effect](../../shots/1243/DESIGN.md)
+### [IntoWallet Onboarding Torch Focus Effect](../../references/1949204855/DESIGN.md)
 
 [<img src="../../../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/image-0.png" width="184" alt="Reference">](../../../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FD4B20` `#FCFAFD`
 
 ## All examples
 
-- [Shots 1243 · IntoWallet Onboarding Torch Focus Effect](../../shots/1243/DESIGN.md) · [Video](../../../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4)
+- [Shots 1949204855 · IntoWallet Onboarding Torch Focus Effect](../../references/1949204855/DESIGN.md) · [Video](../../../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4)

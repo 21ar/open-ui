@@ -2,6 +2,6 @@
 
 # Community
 
-- Motion · [Wiwa by Luna Lunares](motion-4.md#entry-192)
-- Motion · [Threads by Studio NARI](motion-4.md#entry-030)
-- Motion · [Talq by Area Studio](motion-6.md#entry-018)
+- Motion · [Wiwa by Luna Lunares](motion-4.md#entry-4476935562)
+- Motion · [Threads by Studio NARI](motion-4.md#entry-4419835632)
+- Motion · [Talq by Area Studio](motion-6.md#entry-4184192848)

@@ -8,6 +8,8 @@
 
 Fi Money is a digital personal finance app designed for tracking and managing money on mobile devices. The visual presentation stays focused and minimal. On launch, the dark splash screen features a rhythmic pulsing animation that ripples outward through the brand logo before loading into the account view.
 
+**OpenUI reference:** 2912529117
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.78 s
@@ -16,11 +18,11 @@ Glow (1) · Idle Animation (1) · Illustration (1) · Intro (1) · Loading (1) �
 
 ## Input and response
 
-- [Shots 1497](../../shots/1497/DESIGN.md) · This idle animation occurs during the app&#x27;s initial loading phase, providing a sense of activity and brand personality while the user waits for the main interface to appear.
+- [Shots 1487012690](../../references/1487012690/DESIGN.md) · This idle animation occurs during the app&#x27;s initial loading phase, providing a sense of activity and brand personality while the user waits for the main interface to appear.
 
 ## Patterns to study
 
-### [Fi Money Splash](../../shots/1497/DESIGN.md)
+### [Fi Money Splash](../../references/1487012690/DESIGN.md)
 
 [<img src="../../../library/by-app/Fi%20Money/shots/1497-fi-money-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fi%20Money/shots/1497-fi-money-splash/video.mp4)
 
@@ -37,4 +39,4 @@ Frequently sampled colors across the clips include `#161618` `#131618` `#18181A`
 
 ## All examples
 
-- [Shots 1497 · Fi Money Splash](../../shots/1497/DESIGN.md) · [Video](../../../library/by-app/Fi%20Money/shots/1497-fi-money-splash/video.mp4)
+- [Shots 1487012690 · Fi Money Splash](../../references/1487012690/DESIGN.md) · [Video](../../../library/by-app/Fi%20Money/shots/1497-fi-money-splash/video.mp4)

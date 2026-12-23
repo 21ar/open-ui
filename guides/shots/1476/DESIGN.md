@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1476)
+[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1851038948)
 
-# Shots 1476 · Google AI Mode Search Morph Interaction
+# Shots 1851038948 · Google AI Mode Search Morph Interaction
 
 [<img src="../../../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/video.mp4)
 

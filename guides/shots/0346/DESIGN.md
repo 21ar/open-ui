@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tayasui Sketches](../../apps/tayasui-sketches-1f5e37a6/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0346)
+[Open UI](../../../README.md) · [Tayasui Sketches](../../apps/tayasui-sketches-1f5e37a6/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1125934912)
 
-# Shots 0346 · Tayasui Sketches Tools Color Picker
+# Shots 1125934912 · Tayasui Sketches Tools Color Picker
 
 [<img src="../../../library/by-app/Tayasui%20Sketches/shots/0346-tayasui-sketches-tools-color-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tayasui%20Sketches/shots/0346-tayasui-sketches-tools-color-picker/video.mp4)
 

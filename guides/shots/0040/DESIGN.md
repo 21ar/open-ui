@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-0040)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1993678510)
 
-# Shots 0040 · Apple Music Share Onboarding
+# Shots 1993678510 · Apple Music Share Onboarding
 
 [<img src="../../../library/by-app/Music/shots/0040-apple-music-share-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/0040-apple-music-share-onboarding/video.mp4)
 

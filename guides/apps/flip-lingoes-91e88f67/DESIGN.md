@@ -14,7 +14,7 @@ Black (1) · Brown (1) · Colourful (1) · Digital (1) · Green (1) · Identity 
 
 ## Patterns to study
 
-### [Flip Lingoes by Ozon Studio](../../motion/055/DESIGN.md)
+### [Flip Lingoes by Ozon Studio](../../references/4188186444/DESIGN.md)
 
 [<img src="../../../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#00331F` `#C5C8A6` `#875E28`
 
 ## All examples
 
-- [Motion 055 · Flip Lingoes by Ozon Studio](../../motion/055/DESIGN.md) · [Video](../../../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/video.mp4)
+- [Motion 4188186444 · Flip Lingoes by Ozon Studio](../../references/4188186444/DESIGN.md) · [Video](../../../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/video.mp4)

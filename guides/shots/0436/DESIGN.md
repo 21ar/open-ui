@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Weather](../../apps/weather-284af3e8/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0436)
+[Open UI](../../../README.md) · [Weather](../../apps/weather-284af3e8/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1109437125)
 
-# Shots 0436 · Apple Weather Watch Scroll
+# Shots 1109437125 · Apple Weather Watch Scroll
 
 [<img src="../../../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/image-0.png" width="260" alt="Reference">](../../../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4)
 

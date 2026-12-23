@@ -4,7 +4,7 @@
 
 # Nike Training Club
 
-[Read DESIGN.md](../guides/apps/nike-training-club-ee036a0a/DESIGN.md)
+**Reference 2032155085** · [Read DESIGN.md](../guides/references/2032155085/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4"><img src="../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-training-club-ee036a0a.md"><strong>Nike Training Club</strong></a><br><a href="../browse/shots-47.md#entry-0378">Nike Training Club Achievement Badge Showcase</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4"><img src="../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-training-club-ee036a0a.md"><strong>Nike Training Club</strong></a><br><a href="../browse/shots-47.md#entry-1432064677">Nike Training Club Achievement Badge Showcase</a></td></tr>
 </table>
 

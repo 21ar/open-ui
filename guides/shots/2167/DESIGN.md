@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2167)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1788546003)
 
-# Shots 2167 · Plasma Deposit Received Balance Count Up Animation
+# Shots 1788546003 · Plasma Deposit Received Balance Count Up Animation
 
 [<img src="../../../library/by-app/Plasma/shots/2167-plasma-deposit-received-balance-count-up-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2167-plasma-deposit-received-balance-count-up-animation/video.mp4)
 

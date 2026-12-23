@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0943)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1273060172)
 
-# Shots 0943 · ShutEye Health Risks Analysis Animation
+# Shots 1273060172 · ShutEye Health Risks Analysis Animation
 
 [<img src="../../../library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Schema](../../apps/schema-b5230ecd/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1265)
+[Open UI](../../../README.md) · [Schema](../../apps/schema-b5230ecd/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1831885285)
 
-# Shots 1265 · Schema Splash Continue Icon Drop Animation
+# Shots 1831885285 · Schema Splash Continue Icon Drop Animation
 
 [<img src="../../../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/video.mp4)
 

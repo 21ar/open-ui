@@ -1,4 +1,4 @@
-# Shots 1124 · Numo Confetti Animation · Poster
+# Shots 1327502499 · Numo Confetti Animation · Poster
 
 <img src="../../../library/by-app/Numo/shots/1124-numo-confetti-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1124 · Numo Confetti Animation](../../shots/1124/DESIGN.md)
+- Poster · [Shots 1327502499 · Numo Confetti Animation](../../references/1327502499/DESIGN.md)
 
 Upon entering the streak screen, a gentle burst of blue confetti particles, comprising circles, squares, and squiggly lines, erupts from the top-left streak icon. The particles drift downwards and outwards across the screen, rotating and fading out naturally to celebrate the user&#x27;s progress without overwhelming the interface.
 

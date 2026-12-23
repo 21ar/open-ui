@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dot](../../apps/dot-46856bf7/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1591)
+[Open UI](../../../README.md) · [Dot](../../apps/dot-46856bf7/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1521281083)
 
-# Shots 1591 · Dot Pinch to Shrink Interaction
+# Shots 1521281083 · Dot Pinch to Shrink Interaction
 
 [<img src="../../../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1537 · Edits Share Video Progress Animation · Poster
+# Shots 1631015963 · Edits Share Video Progress Animation · Poster
 
 <img src="../../../library/by-app/Edits/shots/1537-edits-share-video-progress-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1537 · Edits Share Video Progress Animation](../../shots/1537/DESIGN.md)
+- Poster · [Shots 1631015963 · Edits Share Video Progress Animation](../../references/1631015963/DESIGN.md)
 
 During video export, a vivid gradient stroke progressively draws clockwise around the perimeter of the centered preview card, matching the real-time decimal percentage counter above. Upon hitting 100%, the export completes and smoothly transitions into a sharing screen: a bottom row of social export and download options slides up into view. Tapping download triggers the iOS system photo library permission modal, followed by a pill-shaped toast notification confirming that downloading is finished.
 

@@ -8,6 +8,8 @@
 
 Microsoft Excel is a productivity app for reviewing files, running data analysis, and organizing custom spreadsheets. The interface features a looping bell swing animation on a notification empty state screen.
 
+**OpenUI reference:** 2195599721
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.70 s
@@ -16,11 +18,11 @@ Empty State (1) · Icon (1) · Idle Animation (1) · Illustration (1) · Onboard
 
 ## Input and response
 
-- [Shots 0776](../../shots/0776/DESIGN.md) · This micro-interaction draws the user&#x27;s eye to the center of the screen, reinforcing the prompt to turn on push notifications for shared workbooks and collaboration.
+- [Shots 1136436165](../../references/1136436165/DESIGN.md) · This micro-interaction draws the user&#x27;s eye to the center of the screen, reinforcing the prompt to turn on push notifications for shared workbooks and collaboration.
 
 ## Patterns to study
 
-### [Microsoft Excel Notification Empty State Bell Animation](../../shots/0776/DESIGN.md)
+### [Microsoft Excel Notification Empty State Bell Animation](../../references/1136436165/DESIGN.md)
 
 [<img src="../../../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/video.mp4)
 
@@ -37,4 +39,4 @@ Frequently sampled colors across the clips include `#FCFCFE` `#FDFBFE` `#A4B8AD`
 
 ## All examples
 
-- [Shots 0776 · Microsoft Excel Notification Empty State Bell Animation](../../shots/0776/DESIGN.md) · [Video](../../../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/video.mp4)
+- [Shots 1136436165 · Microsoft Excel Notification Empty State Bell Animation](../../references/1136436165/DESIGN.md) · [Video](../../../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/video.mp4)

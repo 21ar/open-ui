@@ -8,6 +8,8 @@
 
 Slack is a workplace communication app for messaging coworkers and organizing team projects. Card stacks frequently organize content, fanning out on focus or swiping away to triage unread channels. Morphing components also define the layout, expanding headers into detailed option panels and collapsing AI summary blocks into compact floating buttons.
 
+**OpenUI reference:** 2829375922
+
 ## Interaction vocabulary
 
 9 distinct recordings · median clip length 5.27 s
@@ -16,26 +18,26 @@ Fade (9) · Button (7) · Spring Physics (7) · Card (6) · Chat (6) · Grow (5)
 
 ## Input and response
 
-- [Shots 0313](../../shots/0313/DESIGN.md) · As the explanatory copy changes, the mockup smoothly pans, scrolls, and zooms to highlight specific features like channels and direct messages.
-- [Shots 0553](../../shots/0553/DESIGN.md) · When pulling down on the main channel list, the entire interface offsets downward to reveal a hidden area behind the status bar.
-- [Shots 1091](../../shots/1091/DESIGN.md) · Users can swipe right or tap &#x27;Mark as Read&#x27; to dismiss a card with a green checkmark overlay, or swipe left/tap &#x27;Keep Unread&#x27; to dismiss it with a blue arrow overlay.
-- [Shots 1469](../../shots/1469/DESIGN.md) · The pill scales down horizontally with spring physics, tucking away the text and badge to settle into a compact &#x27;Summarize&#x27; button alongside user avatars.
+- [Shots 1544608713](../../references/1544608713/DESIGN.md) · As the explanatory copy changes, the mockup smoothly pans, scrolls, and zooms to highlight specific features like channels and direct messages.
+- [Shots 1390802964](../../references/1390802964/DESIGN.md) · When pulling down on the main channel list, the entire interface offsets downward to reveal a hidden area behind the status bar.
+- [Shots 1281036628](../../references/1281036628/DESIGN.md) · Users can swipe right or tap &#x27;Mark as Read&#x27; to dismiss a card with a green checkmark overlay, or swipe left/tap &#x27;Keep Unread&#x27; to dismiss it with a blue arrow overlay.
+- [Shots 1439201877](../../references/1439201877/DESIGN.md) · The pill scales down horizontally with spring physics, tucking away the text and badge to settle into a compact &#x27;Summarize&#x27; button alongside user avatars.
 
 ## Patterns to study
 
-### [Slack Swipe Cards to Read Unread Interaction](../../shots/1091/DESIGN.md)
+### [Slack Swipe Cards to Read Unread Interaction](../../references/1281036628/DESIGN.md)
 
 [<img src="../../../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4)
 
 This interaction allows users to quickly clear their unread messages using a card stack. Users can swipe right or tap &#x27;Mark as Read&#x27; to dismiss a card with a green checkmark overlay, or swipe left/tap &#x27;Keep Unread&#x27; to dismiss it with a blue arrow overlay. The cards rotate and slide off-screen elastically based on the drag distance, while the next card in the stack scales up slightly to take its place. A counter at the top tracks the remaining cards, and an &#x27;Undo&#x27; button appears in the header for quick recovery.
 
-### [Slack Summarize Pill Pop Avatar Unread Count Morph Interaction](../../shots/1469/DESIGN.md)
+### [Slack Summarize Pill Pop Avatar Unread Count Morph Interaction](../../references/1439201877/DESIGN.md)
 
 [<img src="../../../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4)
 
 When viewing unread messages in Slack, an expanded AI summary pill displaying &#x27;Summarize 40 Unreads&#x27; and a highlighted &#x27;NEW&#x27; badge automatically collapses. The pill scales down horizontally with spring physics, tucking away the text and badge to settle into a compact &#x27;Summarize&#x27; button alongside user avatars.
 
-### [Slack Intro Splash](../../shots/0314/DESIGN.md)
+### [Slack Intro Splash](../../references/1741086154/DESIGN.md)
 
 [<img src="../../../library/by-app/Slack/shots/0314-slack-intro-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4)
 
@@ -53,12 +55,12 @@ Frequently sampled colors across the clips include `#FDFDFD` `#3F1342` `#F2E9E1`
 
 ## All examples
 
-- [Shots 1967 · Slash Input Unfocus Cards Stack Animation](../../shots/1967/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4)
-- [Shots 1618 · Slack Channel Options Morph Interaction](../../shots/1618/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/video.mp4)
-- [Shots 1473 · Slack Pinch to Summarize Interaction](../../shots/1473/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/video.mp4)
-- [Shots 1469 · Slack Summarize Pill Pop Avatar Unread Count Morph Interaction](../../shots/1469/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4)
-- [Shots 1091 · Slack Swipe Cards to Read Unread Interaction](../../shots/1091/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4)
-- [Shots 0991 · Slack Emoji Reaction Intro Sheet Animation](../../shots/0991/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/video.mp4)
-- [Shots 0553 · Slack Pull Down Funny Quotes Interaction](../../shots/0553/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4)
-- [Shots 0314 · Slack Intro Splash](../../shots/0314/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4)
-- [Shots 0313 · Slack Intro Onboarding](../../shots/0313/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4)
+- [Shots 1275166736 · Slash Input Unfocus Cards Stack Animation](../../references/1275166736/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4)
+- [Shots 1622896589 · Slack Channel Options Morph Interaction](../../references/1622896589/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/video.mp4)
+- [Shots 1200646487 · Slack Pinch to Summarize Interaction](../../references/1200646487/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/video.mp4)
+- [Shots 1439201877 · Slack Summarize Pill Pop Avatar Unread Count Morph Interaction](../../references/1439201877/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4)
+- [Shots 1281036628 · Slack Swipe Cards to Read Unread Interaction](../../references/1281036628/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4)
+- [Shots 1844831699 · Slack Emoji Reaction Intro Sheet Animation](../../references/1844831699/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/video.mp4)
+- [Shots 1390802964 · Slack Pull Down Funny Quotes Interaction](../../references/1390802964/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4)
+- [Shots 1741086154 · Slack Intro Splash](../../references/1741086154/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4)
+- [Shots 1544608713 · Slack Intro Onboarding](../../references/1544608713/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4)

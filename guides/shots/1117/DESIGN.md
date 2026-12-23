@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Art of Fauna](../../apps/art-of-fauna-d557e41a/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1117)
+[Open UI](../../../README.md) · [Art of Fauna](../../apps/art-of-fauna-d557e41a/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1735919567)
 
-# Shots 1117 · Art of Fauna Image Text Flip Animation
+# Shots 1735919567 · Art of Fauna Image Text Flip Animation
 
 [<img src="../../../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0088 · Globetrotter Search Interaction · Poster
+# Shots 1130451690 · Globetrotter Search Interaction · Poster
 
 <img src="../../../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0088 · Globetrotter Search Interaction](../../shots/0088/DESIGN.md)
+- Poster · [Shots 1130451690 · Globetrotter Search Interaction](../../references/1130451690/DESIGN.md)
 
 When the user taps the search icon in the top-left corner, it smoothly expands horizontally into a rounded search input bar. Simultaneously, the iOS system keyboard slides up from the bottom of the screen. Tapping the close button reverses this animation, collapsing the input bar back into the circular search icon and sliding the keyboard down.
 

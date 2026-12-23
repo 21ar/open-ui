@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0872)
+[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1835860293)
 
-# Shots 0872 · Bump Contacts Permission Switch Interaction
+# Shots 1835860293 · Bump Contacts Permission Switch Interaction
 
 [<img src="../../../library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/video.mp4)
 

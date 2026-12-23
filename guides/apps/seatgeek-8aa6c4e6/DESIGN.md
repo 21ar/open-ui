@@ -8,6 +8,8 @@
 
 SeatGeek lets fans buy, sell, and transfer event tickets for concerts and sports. The interactions rely on bold screen transitions and springy map badges to help users pick seats.
 
+**OpenUI reference:** 2558276629
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.15 s
@@ -16,17 +18,17 @@ Button (2) · Fade (2) · Grow (2) · Reveal (2) · Badge (1) · Bottom Sheet (1
 
 ## Input and response
 
-- [Shots 0310](../../shots/0310/DESIGN.md) · Tapping a ticket quantity updates the map with green availability indicators.
+- [Shots 1782833425](../../references/1782833425/DESIGN.md) · Tapping a ticket quantity updates the map with green availability indicators.
 
 ## Patterns to study
 
-### [SeatGeek Splash](../../shots/0311/DESIGN.md)
+### [SeatGeek Splash](../../references/1679535808/DESIGN.md)
 
 [<img src="../../../library/by-app/SeatGeek/shots/0311-seatgeek-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4)
 
 Upon app launch, the full-screen red splash screen with the SeatGeek logo smoothly scales down and morphs into a stadium scoreboard. Simultaneously, a dark, detailed stadium illustration scales up and fades in around it, creating a seamless sense of depth. Below the illustration, the onboarding text and action buttons (&quot;Sign up&quot; and &quot;Log in&quot;) slide up from the bottom with a subtle stagger, completing the transition from splash to onboarding.
 
-### [SeatGeek Ticket and Section Picker](../../shots/0310/DESIGN.md)
+### [SeatGeek Ticket and Section Picker](../../references/1782833425/DESIGN.md)
 
 [<img src="../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#E5E5E7` `#292420`
 
 ## All examples
 
-- [Shots 0311 · SeatGeek Splash](../../shots/0311/DESIGN.md) · [Video](../../../library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4)
-- [Shots 0310 · SeatGeek Ticket and Section Picker](../../shots/0310/DESIGN.md) · [Video](../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4)
+- [Shots 1679535808 · SeatGeek Splash](../../references/1679535808/DESIGN.md) · [Video](../../../library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4)
+- [Shots 1782833425 · SeatGeek Ticket and Section Picker](../../references/1782833425/DESIGN.md) · [Video](../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4)

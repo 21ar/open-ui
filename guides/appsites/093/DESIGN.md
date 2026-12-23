@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Graphical](../../apps/graphical-f6ec1d00/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-093)
+[Open UI](../../../README.md) · [Graphical](../../apps/graphical-f6ec1d00/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3974087381)
 
-# App Sites 093 · Graphical Header Pill Tap Interaction
+# App Sites 3974087381 · Graphical Header Pill Tap Interaction
 
 [<img src="../../../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4)
 

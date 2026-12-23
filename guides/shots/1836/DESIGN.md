@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1836)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1818151741)
 
-# Shots 1836 · ChatGPT Your Year Outro Cards Swipe Interaction
+# Shots 1818151741 · ChatGPT Your Year Outro Cards Swipe Interaction
 
 [<img src="../../../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/video.mp4)
 

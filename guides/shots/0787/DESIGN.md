@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0787)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1948806943)
 
-# Shots 0787 · Zomato Delivery Bike Icon Animation
+# Shots 1948806943 · Zomato Delivery Bike Icon Animation
 
 [<img src="../../../library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/video.mp4)
 

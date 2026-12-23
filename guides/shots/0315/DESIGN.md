@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Asana](../../apps/asana-409f3527/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0315)
+[Open UI](../../../README.md) · [Asana](../../apps/asana-409f3527/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1872003996)
 
-# Shots 0315 · Asana Get Started Checkpoints
+# Shots 1872003996 · Asana Get Started Checkpoints
 
 [<img src="../../../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/image-0.png" width="260" alt="Reference">](../../../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4)
 

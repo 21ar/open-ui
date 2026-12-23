@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Summ](../../apps/summ-ca8731ff/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-025)
+[Open UI](../../../README.md) · [Summ](../../apps/summ-ca8731ff/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4257789340)
 
-# Motion 025 · Summ by Accompany
+# Motion 4257789340 · Summ by Accompany
 
 [<img src="../../../library/by-app/Summ/motion/025-summ-by-accompany/image-2.png" width="260" alt="Reference">](../../../library/by-app/Summ/motion/025-summ-by-accompany/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Snapseed](../../apps/snapseed-3cad0e0d/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1334)
+[Open UI](../../../README.md) · [Snapseed](../../apps/snapseed-3cad0e0d/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1238496253)
 
-# Shots 1334 · Snapseed Photos Pop Shuffle Effect
+# Shots 1238496253 · Snapseed Photos Pop Shuffle Effect
 
 [<img src="../../../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/image-0.png" width="260" alt="Reference">](../../../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/video.mp4)
 

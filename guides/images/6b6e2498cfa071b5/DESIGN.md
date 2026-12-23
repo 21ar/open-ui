@@ -1,4 +1,4 @@
-# Shots 1759 · Qalta Splash Icons Vacuum Pull Animation · Poster
+# Shots 1852589406 · Qalta Splash Icons Vacuum Pull Animation · Poster
 
 <img src="../../../library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1759 · Qalta Splash Icons Vacuum Pull Animation](../../shots/1759/DESIGN.md)
+- Poster · [Shots 1852589406 · Qalta Splash Icons Vacuum Pull Animation](../../references/1852589406/DESIGN.md)
 
 On the onboarding splash screen of the Qalta app, colorful category icons representing various expenses float down from the top of the screen. As they approach the pocket-shaped logo at the bottom center, they experience a vacuum-like pull effect: they rapidly shrink, accelerate downwards, and disappear into the pocket. This playful, looping motion sequence visually represents tracking and organizing expenses effortlessly.
 

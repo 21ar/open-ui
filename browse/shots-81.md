@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trip-way-d7887dc4.md"><strong>Trip Way</strong></a><br><a href="../browse/shots-81.md#entry-1610">Trip Way Pricing Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Arts%20%26%20Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/video.mp4"><img src="../library/by-app/Google%20Arts%20%26%20Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-arts-culture-05d46d4a.md"><strong>Google Arts &amp; Culture</strong></a><br><a href="../browse/shots-81.md#entry-1603">Google Arts &amp; Culture Cards Slide and Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1583-the-outsiders-allow-notifications-animation/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1583-the-outsiders-allow-notifications-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-81.md#entry-1583">The Outsiders Allow Notifications Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/FirstClub/shots/1575-firstclub-splash/video.mp4"><img src="../library/by-app/FirstClub/shots/1575-firstclub-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-firstclub-6f450057.md"><strong>FirstClub</strong></a><br><a href="../browse/shots-81.md#entry-1575">FirstClub Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-81.md#entry-0015">Instagram Post Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/video.mp4"><img src="../library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vercel-4a7b27e9.md"><strong>Vercel</strong></a><br><a href="../browse/shots-81.md#entry-0013">Vercel Preview Feature Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Monday/shots/0113-monday-splash/video.mp4"><img src="../library/by-app/Monday/shots/0113-monday-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monday-932eeb10.md"><strong>Monday</strong></a><br><a href="../browse/shots-81.md#entry-0113">Monday Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/0100-honk-feeling-lucky-match-interaction/video.mp4"><img src="../library/by-app/Honk/shots/0100-honk-feeling-lucky-match-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-81.md#entry-0100">Honk Feeling Lucky Match Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Peaks/shots/2143-peaks-card-scale-morph-interaction/video.mp4"><img src="../library/by-app/Peaks/shots/2143-peaks-card-scale-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peaks-d11a8856.md"><strong>Peaks</strong></a><br><a href="../browse/shots-81.md#entry-2143">Peaks Card Scale Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/video.mp4"><img src="../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-find-my-d0b5d1c1.md"><strong>Find My</strong></a><br><a href="../browse/shots-81.md#entry-1893">Apple Find My Finding AirPods Case Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/video.mp4"><img src="../library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-81.md#entry-1862">CRED 3D Gold Vault Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Particle%20News/shots/1608-particle-news-cards-swipe-interaction/video.mp4"><img src="../library/by-app/Particle%20News/shots/1608-particle-news-cards-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-particle-news-7810f6e5.md"><strong>Particle News</strong></a><br><a href="../browse/shots-81.md#entry-1608">Particle News Cards Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/0094-honk-finding-someone-interaction/video.mp4"><img src="../library/by-app/Honk/shots/0094-honk-finding-someone-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-81.md#entry-0094">Honk Finding Someone Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/video.mp4"><img src="../library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-circle-1cc7820a.md"><strong>Circle</strong></a><br><a href="../browse/shots-81.md#entry-2123">Circle New Wallet Claim Balance Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/video.mp4"><img src="../library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-81.md#entry-2077">Bevel Health Personality Avatar Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/video.mp4"><img src="../library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-81.md#entry-1975">Bevel Biological Age Dot Pattern Locked Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/video.mp4"><img src="../library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mirror-74adc578.md"><strong>Mirror</strong></a><br><a href="../browse/shots-81.md#entry-1744">Mirror Invite Friends Button Gradient Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-81.md#entry-1693">Brilliant Koji Mascot Welcome Back Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1676-liquid-cats-onboarding-story-interaction/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1676-liquid-cats-onboarding-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-81.md#entry-1676">Liquid Cats Onboarding Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-81.md#entry-2159">Duolingo Year in Review Grand Finale Swipe Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-81.md#entry-2157">Duolingo Year in Review Streak Card Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-81.md#entry-2156">Duolingo Year in Review Learning Minutes Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4"><img src="../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gulpo-77a0cd3a.md"><strong>Gulpo</strong></a><br><a href="../browse/shots-81.md#entry-2190">Gulpo Apple Health Badge Water Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2168-plasma-platinum-card-stack-reveal-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2168-plasma-platinum-card-stack-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-81.md#entry-2168">Plasma Platinum Card Stack Reveal Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trip-way-d7887dc4.md"><strong>Trip Way</strong></a><br><a href="../browse/shots-81.md#entry-1104088009">Trip Way Pricing Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Arts%20%26%20Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/video.mp4"><img src="../library/by-app/Google%20Arts%20%26%20Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-arts-culture-05d46d4a.md"><strong>Google Arts &amp; Culture</strong></a><br><a href="../browse/shots-81.md#entry-1564170355">Google Arts &amp; Culture Cards Slide and Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1583-the-outsiders-allow-notifications-animation/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1583-the-outsiders-allow-notifications-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-81.md#entry-1088087271">The Outsiders Allow Notifications Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/FirstClub/shots/1575-firstclub-splash/video.mp4"><img src="../library/by-app/FirstClub/shots/1575-firstclub-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-firstclub-6f450057.md"><strong>FirstClub</strong></a><br><a href="../browse/shots-81.md#entry-1405107526">FirstClub Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-81.md#entry-1324942783">Instagram Post Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/video.mp4"><img src="../library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vercel-4a7b27e9.md"><strong>Vercel</strong></a><br><a href="../browse/shots-81.md#entry-1785371863">Vercel Preview Feature Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Monday/shots/0113-monday-splash/video.mp4"><img src="../library/by-app/Monday/shots/0113-monday-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monday-932eeb10.md"><strong>Monday</strong></a><br><a href="../browse/shots-81.md#entry-1914830385">Monday Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/0100-honk-feeling-lucky-match-interaction/video.mp4"><img src="../library/by-app/Honk/shots/0100-honk-feeling-lucky-match-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-81.md#entry-1759067963">Honk Feeling Lucky Match Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Peaks/shots/2143-peaks-card-scale-morph-interaction/video.mp4"><img src="../library/by-app/Peaks/shots/2143-peaks-card-scale-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peaks-d11a8856.md"><strong>Peaks</strong></a><br><a href="../browse/shots-81.md#entry-1918155452">Peaks Card Scale Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/video.mp4"><img src="../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-find-my-d0b5d1c1.md"><strong>Find My</strong></a><br><a href="../browse/shots-81.md#entry-1200150588">Apple Find My Finding AirPods Case Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/video.mp4"><img src="../library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-81.md#entry-1285168486">CRED 3D Gold Vault Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Particle%20News/shots/1608-particle-news-cards-swipe-interaction/video.mp4"><img src="../library/by-app/Particle%20News/shots/1608-particle-news-cards-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-particle-news-7810f6e5.md"><strong>Particle News</strong></a><br><a href="../browse/shots-81.md#entry-1877424750">Particle News Cards Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/0094-honk-finding-someone-interaction/video.mp4"><img src="../library/by-app/Honk/shots/0094-honk-finding-someone-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-81.md#entry-1098468286">Honk Finding Someone Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/video.mp4"><img src="../library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-circle-1cc7820a.md"><strong>Circle</strong></a><br><a href="../browse/shots-81.md#entry-1681446578">Circle New Wallet Claim Balance Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/video.mp4"><img src="../library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-81.md#entry-1199711133">Bevel Health Personality Avatar Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/video.mp4"><img src="../library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-81.md#entry-1444729309">Bevel Biological Age Dot Pattern Locked Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/video.mp4"><img src="../library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mirror-74adc578.md"><strong>Mirror</strong></a><br><a href="../browse/shots-81.md#entry-1584056787">Mirror Invite Friends Button Gradient Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-81.md#entry-1988063869">Brilliant Koji Mascot Welcome Back Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1676-liquid-cats-onboarding-story-interaction/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1676-liquid-cats-onboarding-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-81.md#entry-1787678392">Liquid Cats Onboarding Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-81.md#entry-1877664247">Duolingo Year in Review Grand Finale Swipe Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-81.md#entry-1731209968">Duolingo Year in Review Streak Card Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-81.md#entry-1331000747">Duolingo Year in Review Learning Minutes Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4"><img src="../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gulpo-77a0cd3a.md"><strong>Gulpo</strong></a><br><a href="../browse/shots-81.md#entry-1956202376">Gulpo Apple Health Badge Water Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2168-plasma-platinum-card-stack-reveal-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2168-plasma-platinum-card-stack-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-81.md#entry-1442569173">Plasma Platinum Card Stack Reveal Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [78](shots-78.md)　 [79](shots-79.md)　 [80](shots-80.md)　 **81**　 [82](shots-82.md)　 [83](shots-83.md)　 [84](shots-84.md)　 [91](shots-91.md)
 
-## Entry 1610
+<a id="entry-1610"></a>
+## Entry 1104088009
 
 **Trip Way Pricing Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/1610/DESIGN.md) · [App design](../guides/apps/trip-way-d7887dc4/DESIGN.md)
+[Design guide](../guides/references/1104088009/DESIGN.md) · [App design](../guides/apps/trip-way-d7887dc4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trip Way Pricing Carousel Swipe Interaction” for my current project. Read Shots ID 1610 in library/index/shots.json and inspect library/by-app/Trip Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4. Review guides/shots/1610/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trip Way Pricing Carousel Swipe Interaction” for my current project. Look up OpenUI reference 1104088009 in library/index/shots.json and inspect library/by-app/Trip Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4. Review guides/references/1104088009/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This interaction showcases a multi-step pricing carousel on a subscription paywa
 
 </details>
 
-## Entry 1603
+<a id="entry-1603"></a>
+## Entry 1564170355
 
 **Google Arts &amp; Culture Cards Slide and Pop Animation**　 ·　 [Play video](../library/by-app/Google%20Arts%20%26%20Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/1603/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
+[Design guide](../guides/references/1564170355/DESIGN.md) · [App design](../guides/apps/google-arts-culture-05d46d4a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Arts & Culture Cards Slide and Pop Animation” for my current project. Read Shots ID 1603 in library/index/shots.json and inspect library/by-app/Google Arts & Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/video.mp4. Review guides/shots/1603/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Arts & Culture Cards Slide and Pop Animation” for my current project. Look up OpenUI reference 1564170355 in library/index/shots.json and inspect library/by-app/Google Arts & Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/video.mp4. Review guides/references/1564170355/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ During an onboarding sequence, a central placeholder card with a soft gray gradi
 
 </details>
 
-## Entry 1583
+<a id="entry-1583"></a>
+## Entry 1088087271
 
 **The Outsiders Allow Notifications Animation**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1583-the-outsiders-allow-notifications-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.0 s
 
-[Design guide](../guides/shots/1583/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1088087271/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Allow Notifications Animation” for my current project. Read Shots ID 1583 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1583-the-outsiders-allow-notifications-animation/video.mp4. Review guides/shots/1583/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Allow Notifications Animation” for my current project. Look up OpenUI reference 1088087271 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1583-the-outsiders-allow-notifications-animation/video.mp4. Review guides/references/1088087271/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This onboarding flow introduces notification permissions with a sequenced animat
 
 </details>
 
-## Entry 1575
+<a id="entry-1575"></a>
+## Entry 1405107526
 
 **FirstClub Splash**　 ·　 [Play video](../library/by-app/FirstClub/shots/1575-firstclub-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1575/DESIGN.md) · [App design](../guides/apps/firstclub-6f450057/DESIGN.md)
+[Design guide](../guides/references/1405107526/DESIGN.md) · [App design](../guides/apps/firstclub-6f450057/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FirstClub Splash” for my current project. Read Shots ID 1575 in library/index/shots.json and inspect library/by-app/FirstClub/shots/1575-firstclub-splash/video.mp4. Review guides/shots/1575/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FirstClub Splash” for my current project. Look up OpenUI reference 1405107526 in library/index/shots.json and inspect library/by-app/FirstClub/shots/1575-firstclub-splash/video.mp4. Review guides/references/1405107526/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon app launch, a small red diamond sits in the center of a deep green screen. 
 
 </details>
 
-## Entry 0015
+<a id="entry-0015"></a>
+## Entry 1324942783
 
 **Instagram Post Slide Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0015/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1324942783/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Post Slide Interaction” for my current project. Read Shots ID 0015 in library/index/shots.json and inspect library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/video.mp4. Review guides/shots/0015/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Post Slide Interaction” for my current project. Look up OpenUI reference 1324942783 in library/index/shots.json and inspect library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/video.mp4. Review guides/references/1324942783/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In Instagram&#x27;s post gallery, users can hold and slide directly on the pagin
 
 </details>
 
-## Entry 0013
+<a id="entry-0013"></a>
+## Entry 1785371863
 
 **Vercel Preview Feature Interaction**　 ·　 [Play video](../library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.3 s
 
-[Design guide](../guides/shots/0013/DESIGN.md) · [App design](../guides/apps/vercel-4a7b27e9/DESIGN.md)
+[Design guide](../guides/references/1785371863/DESIGN.md) · [App design](../guides/apps/vercel-4a7b27e9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vercel Preview Feature Interaction” for my current project. Read Shots ID 0013 in library/index/shots.json and inspect library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/video.mp4. Review guides/shots/0013/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vercel Preview Feature Interaction” for my current project. Look up OpenUI reference 1785371863 in library/index/shots.json and inspect library/by-app/Vercel/shots/0013-vercel-preview-feature-interaction/video.mp4. Review guides/references/1785371863/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction demonstrates a feature showcase where multiple colorful badges 
 
 </details>
 
-## Entry 0113
+<a id="entry-0113"></a>
+## Entry 1914830385
 
 **Monday Splash**　 ·　 [Play video](../library/by-app/Monday/shots/0113-monday-splash/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0113/DESIGN.md) · [App design](../guides/apps/monday-932eeb10/DESIGN.md)
+[Design guide](../guides/references/1914830385/DESIGN.md) · [App design](../guides/apps/monday-932eeb10/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monday Splash” for my current project. Read Shots ID 0113 in library/index/shots.json and inspect library/by-app/Monday/shots/0113-monday-splash/video.mp4. Review guides/shots/0113/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monday Splash” for my current project. Look up OpenUI reference 1914830385 in library/index/shots.json and inspect library/by-app/Monday/shots/0113-monday-splash/video.mp4. Review guides/references/1914830385/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The splash screen starts with colorful abstract shapes morphing into the monday.
 
 </details>
 
-## Entry 0100
+<a id="entry-0100"></a>
+## Entry 1759067963
 
 **Honk Feeling Lucky Match Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/0100-honk-feeling-lucky-match-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0100/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1759067963/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Feeling Lucky Match Interaction” for my current project. Read Shots ID 0100 in library/index/shots.json and inspect library/by-app/Honk/shots/0100-honk-feeling-lucky-match-interaction/video.mp4. Review guides/shots/0100/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Feeling Lucky Match Interaction” for my current project. Look up OpenUI reference 1759067963 in library/index/shots.json and inspect library/by-app/Honk/shots/0100-honk-feeling-lucky-match-interaction/video.mp4. Review guides/references/1759067963/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The interaction begins with a swipe on a bottom slider button. This action trigg
 
 </details>
 
-## Entry 2143
+<a id="entry-2143"></a>
+## Entry 1918155452
 
 **Peaks Card Scale Morph Interaction**　 ·　 [Play video](../library/by-app/Peaks/shots/2143-peaks-card-scale-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/shots/2143/DESIGN.md) · [App design](../guides/apps/peaks-d11a8856/DESIGN.md)
+[Design guide](../guides/references/1918155452/DESIGN.md) · [App design](../guides/apps/peaks-d11a8856/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Peaks Card Scale Morph Interaction” for my current project. Read Shots ID 2143 in library/index/shots.json and inspect library/by-app/Peaks/shots/2143-peaks-card-scale-morph-interaction/video.mp4. Review guides/shots/2143/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Peaks Card Scale Morph Interaction” for my current project. Look up OpenUI reference 1918155452 in library/index/shots.json and inspect library/by-app/Peaks/shots/2143-peaks-card-scale-morph-interaction/video.mp4. Review guides/references/1918155452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Upon tapping the close button on the full-screen Sleep detail view, the dark mod
 
 </details>
 
-## Entry 1893
+<a id="entry-1893"></a>
+## Entry 1200150588
 
 **Apple Find My Finding AirPods Case Gyroscope**　 ·　 [Play video](../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/video.mp4)　 ·　 2160 × 2160　 ·　 14.4 s
 
-[Design guide](../guides/shots/1893/DESIGN.md) · [App design](../guides/apps/find-my-d0b5d1c1/DESIGN.md)
+[Design guide](../guides/references/1200150588/DESIGN.md) · [App design](../guides/apps/find-my-d0b5d1c1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Find My Finding AirPods Case Gyroscope” for my current project. Read Shots ID 1893 in library/index/shots.json and inspect library/by-app/Find My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/video.mp4. Review guides/shots/1893/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Find My Finding AirPods Case Gyroscope” for my current project. Look up OpenUI reference 1200150588 in library/index/shots.json and inspect library/by-app/Find My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/video.mp4. Review guides/references/1200150588/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ Direction, Proximity, Confidence, Clarity, Reassurance.
 
 </details>
 
-## Entry 1862
+<a id="entry-1862"></a>
+## Entry 1285168486
 
 **CRED 3D Gold Vault Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.9 s
 
-[Design guide](../guides/shots/1862/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1285168486/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED 3D Gold Vault Animation” for my current project. Read Shots ID 1862 in library/index/shots.json and inspect library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/video.mp4. Review guides/shots/1862/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED 3D Gold Vault Animation” for my current project. Look up OpenUI reference 1285168486 in library/index/shots.json and inspect library/by-app/CRED/shots/1862-cred-3d-gold-vault-animation/video.mp4. Review guides/references/1285168486/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ Upon entering the view, a highly detailed 3D gold vault tilts from a reclined, b
 
 </details>
 
-## Entry 1608
+<a id="entry-1608"></a>
+## Entry 1877424750
 
 **Particle News Cards Swipe Interaction**　 ·　 [Play video](../library/by-app/Particle%20News/shots/1608-particle-news-cards-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.7 s
 
-[Design guide](../guides/shots/1608/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md)
+[Design guide](../guides/references/1877424750/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Particle News Cards Swipe Interaction” for my current project. Read Shots ID 1608 in library/index/shots.json and inspect library/by-app/Particle News/shots/1608-particle-news-cards-swipe-interaction/video.mp4. Review guides/shots/1608/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Particle News Cards Swipe Interaction” for my current project. Look up OpenUI reference 1877424750 in library/index/shots.json and inspect library/by-app/Particle News/shots/1608-particle-news-cards-swipe-interaction/video.mp4. Review guides/references/1877424750/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This onboarding interaction allows users to swipe through news cards to calibrat
 
 </details>
 
-## Entry 0094
+<a id="entry-0094"></a>
+## Entry 1098468286
 
 **Honk Finding Someone Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/0094-honk-finding-someone-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0094/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1098468286/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Finding Someone Interaction” for my current project. Read Shots ID 0094 in library/index/shots.json and inspect library/by-app/Honk/shots/0094-honk-finding-someone-interaction/video.mp4. Review guides/shots/0094/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Finding Someone Interaction” for my current project. Look up OpenUI reference 1098468286 in library/index/shots.json and inspect library/by-app/Honk/shots/0094-honk-finding-someone-interaction/video.mp4. Review guides/references/1098468286/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ Upon tapping the prominent circular &#x27;Find&#x27; button, its multi-colored g
 
 </details>
 
-## Entry 2123
+<a id="entry-2123"></a>
+## Entry 1681446578
 
 **Circle New Wallet Claim Balance Interaction**　 ·　 [Play video](../library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.6 s
 
-[Design guide](../guides/shots/2123/DESIGN.md) · [App design](../guides/apps/circle-1cc7820a/DESIGN.md)
+[Design guide](../guides/references/1681446578/DESIGN.md) · [App design](../guides/apps/circle-1cc7820a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Circle New Wallet Claim Balance Interaction” for my current project. Read Shots ID 2123 in library/index/shots.json and inspect library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/video.mp4. Review guides/shots/2123/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Circle New Wallet Claim Balance Interaction” for my current project. Look up OpenUI reference 1681446578 in library/index/shots.json and inspect library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/video.mp4. Review guides/references/1681446578/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ On an onboarding screen for Circle wallet, the user taps the &#x27;Claim welcome
 
 </details>
 
-## Entry 2077
+<a id="entry-2077"></a>
+## Entry 1199711133
 
 **Bevel Health Personality Avatar Animation**　 ·　 [Play video](../library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/video.mp4)　 ·　 2160 × 2160　 ·　 18.5 s
 
-[Design guide](../guides/shots/2077/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/references/1199711133/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Health Personality Avatar Animation” for my current project. Read Shots ID 2077 in library/index/shots.json and inspect library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/video.mp4. Review guides/shots/2077/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Health Personality Avatar Animation” for my current project. Look up OpenUI reference 1199711133 in library/index/shots.json and inspect library/by-app/Bevel/shots/2077-bevel-health-personality-avatar-animation/video.mp4. Review guides/references/1199711133/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ In the Bevel app, selecting an AI intelligence personality presents a modal caro
 
 </details>
 
-## Entry 1975
+<a id="entry-1975"></a>
+## Entry 1444729309
 
 **Bevel Biological Age Dot Pattern Locked Animation**　 ·　 [Play video](../library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1975/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/references/1444729309/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Biological Age Dot Pattern Locked Animation” for my current project. Read Shots ID 1975 in library/index/shots.json and inspect library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/video.mp4. Review guides/shots/1975/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Biological Age Dot Pattern Locked Animation” for my current project. Look up OpenUI reference 1444729309 in library/index/shots.json and inspect library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/video.mp4. Review guides/references/1444729309/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ A premium locked state is represented by a dynamic dot-matrix illustration that 
 
 </details>
 
-## Entry 1744
+<a id="entry-1744"></a>
+## Entry 1584056787
 
 **Mirror Invite Friends Button Gradient Background Animation**　 ·　 [Play video](../library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.6 s
 
-[Design guide](../guides/shots/1744/DESIGN.md) · [App design](../guides/apps/mirror-74adc578/DESIGN.md)
+[Design guide](../guides/references/1584056787/DESIGN.md) · [App design](../guides/apps/mirror-74adc578/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mirror Invite Friends Button Gradient Background Animation” for my current project. Read Shots ID 1744 in library/index/shots.json and inspect library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/video.mp4. Review guides/shots/1744/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mirror Invite Friends Button Gradient Background Animation” for my current project. Look up OpenUI reference 1584056787 in library/index/shots.json and inspect library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/video.mp4. Review guides/references/1584056787/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ An idle animation applied to the background of an &#x27;Invite Friends&#x27; but
 
 </details>
 
-## Entry 1693
+<a id="entry-1693"></a>
+## Entry 1988063869
 
 **Brilliant Koji Mascot Welcome Back Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.6 s
 
-[Design guide](../guides/shots/1693/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1988063869/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Mascot Welcome Back Animation” for my current project. Read Shots ID 1693 in library/index/shots.json and inspect library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/video.mp4. Review guides/shots/1693/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Mascot Welcome Back Animation” for my current project. Look up OpenUI reference 1988063869 in library/index/shots.json and inspect library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/video.mp4. Review guides/references/1988063869/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ On the welcome back screen, a 3D suitcase illustration sits in the center. A pla
 
 </details>
 
-## Entry 1676
+<a id="entry-1676"></a>
+## Entry 1787678392
 
 **Liquid Cats Onboarding Story Interaction**　 ·　 [Play video](../library/by-app/Liquid%20Cats/shots/1676-liquid-cats-onboarding-story-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 20.9 s
 
-[Design guide](../guides/shots/1676/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
+[Design guide](../guides/references/1787678392/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Onboarding Story Interaction” for my current project. Read Shots ID 1676 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1676-liquid-cats-onboarding-story-interaction/video.mp4. Review guides/shots/1676/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Onboarding Story Interaction” for my current project. Look up OpenUI reference 1787678392 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1676-liquid-cats-onboarding-story-interaction/video.mp4. Review guides/references/1787678392/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ This onboarding sequence uses a story-style progress bar at the top, advancing a
 
 </details>
 
-## Entry 2159
+<a id="entry-2159"></a>
+## Entry 1877664247
 
 **Duolingo Year in Review Grand Finale Swipe Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/video.mp4)　 ·　 720 × 720　 ·　 6.2 s
 
-[Design guide](../guides/shots/2159/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1877664247/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Year in Review Grand Finale Swipe Reveal Animation” for my current project. Read Shots ID 2159 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/video.mp4. Review guides/shots/2159/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Year in Review Grand Finale Swipe Reveal Animation” for my current project. Look up OpenUI reference 1877664247 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/video.mp4. Review guides/references/1877664247/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ In Duolingo&#x27;s Year in Review story sequence, a teaser screen displays &#x27
 
 </details>
 
-## Entry 2157
+<a id="entry-2157"></a>
+## Entry 1731209968
 
 **Duolingo Year in Review Streak Card Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/video.mp4)　 ·　 720 × 720　 ·　 1.9 s
 
-[Design guide](../guides/shots/2157/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1731209968/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Year in Review Streak Card Animation” for my current project. Read Shots ID 2157 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/video.mp4. Review guides/shots/2157/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Year in Review Streak Card Animation” for my current project. Look up OpenUI reference 1731209968 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/video.mp4. Review guides/references/1731209968/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ A delightful ambient UI state from Duolingo&#x27;s Year in Review card sequence 
 
 </details>
 
-## Entry 2156
+<a id="entry-2156"></a>
+## Entry 1331000747
 
 **Duolingo Year in Review Learning Minutes Card Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/video.mp4)　 ·　 720 × 720　 ·　 1.8 s
 
-[Design guide](../guides/shots/2156/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1331000747/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Year in Review Learning Minutes Card Animation” for my current project. Read Shots ID 2156 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/video.mp4. Review guides/shots/2156/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Year in Review Learning Minutes Card Animation” for my current project. Look up OpenUI reference 1331000747 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/video.mp4. Review guides/references/1331000747/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ A screen from Duolingo&#x27;s annual Year in Review presentation displays total 
 
 </details>
 
-## Entry 2190
+<a id="entry-2190"></a>
+## Entry 1956202376
 
 **Gulpo Apple Health Badge Water Drop Animation**　 ·　 [Play video](../library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 15.0 s
 
-[Design guide](../guides/shots/2190/DESIGN.md) · [App design](../guides/apps/gulpo-77a0cd3a/DESIGN.md)
+[Design guide](../guides/references/1956202376/DESIGN.md) · [App design](../guides/apps/gulpo-77a0cd3a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gulpo Apple Health Badge Water Drop Animation” for my current project. Read Shots ID 2190 in library/index/shots.json and inspect library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4. Review guides/shots/2190/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gulpo Apple Health Badge Water Drop Animation” for my current project. Look up OpenUI reference 1956202376 in library/index/shots.json and inspect library/by-app/Gulpo/shots/2190-gulpo-apple-health-badge-water-drop-animation/video.mp4. Review guides/references/1956202376/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ This interaction features a central Apple Health badge that realistically bobble
 
 </details>
 
-## Entry 2168
+<a id="entry-2168"></a>
+## Entry 1442569173
 
 **Plasma Platinum Card Stack Reveal Animation**　 ·　 [Play video](../library/by-app/Plasma/shots/2168-plasma-platinum-card-stack-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.2 s
 
-[Design guide](../guides/shots/2168/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1442569173/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Platinum Card Stack Reveal Animation” for my current project. Read Shots ID 2168 in library/index/shots.json and inspect library/by-app/Plasma/shots/2168-plasma-platinum-card-stack-reveal-animation/video.mp4. Review guides/shots/2168/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Platinum Card Stack Reveal Animation” for my current project. Look up OpenUI reference 1442569173 in library/index/shots.json and inspect library/by-app/Plasma/shots/2168-plasma-platinum-card-stack-reveal-animation/video.mp4. Review guides/references/1442569173/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

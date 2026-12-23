@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Kinetik](../../apps/kinetik-28282131/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-093)
+[Open UI](../../../README.md) · [Kinetik](../../apps/kinetik-28282131/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4678920310)
 
-# Motion 093 · Kinetik by Afternow
+# Motion 4678920310 · Kinetik by Afternow
 
 [<img src="../../../library/by-app/Kinetik/motion/093-kinetik-by-afternow/image-2.png" width="260" alt="Reference">](../../../library/by-app/Kinetik/motion/093-kinetik-by-afternow/video.mp4)
 

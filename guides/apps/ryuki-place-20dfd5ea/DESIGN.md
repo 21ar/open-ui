@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 068](../../appsites/068/DESIGN.md) · This web interaction showcases a retro-themed audio track showcase styled like vintage cassette tapes.
+- [App Sites 3054029935](../../references/3054029935/DESIGN.md) · This web interaction showcases a retro-themed audio track showcase styled like vintage cassette tapes.
 
 ## Patterns to study
 
-### [Ryuki Place Cassette Play Tracks Interaction](../../appsites/068/DESIGN.md)
+### [Ryuki Place Cassette Play Tracks Interaction](../../references/3054029935/DESIGN.md)
 
 [<img src="../../../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#263662` `#F6F2E5` `#6A728C`
 
 ## All examples
 
-- [App Sites 068 · Ryuki Place Cassette Play Tracks Interaction](../../appsites/068/DESIGN.md) · [Video](../../../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/video.mp4)
+- [App Sites 3054029935 · Ryuki Place Cassette Play Tracks Interaction](../../references/3054029935/DESIGN.md) · [Video](../../../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/video.mp4)

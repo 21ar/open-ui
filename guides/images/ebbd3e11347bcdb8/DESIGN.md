@@ -1,4 +1,4 @@
-# Motion 074 · Google I/O by Little Troop · Poster
+# Motion 4446505399 · Google I/O by Little Troop · Poster
 
 <img src="../../../library/by-app/Google%20I-O/motion/074-google-i-o-by-little-troop/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 074 · Google I/O by Little Troop](../../motion/074/DESIGN.md)
+- Poster · [Motion 4446505399 · Google I/O by Little Troop](../../references/4446505399/DESIGN.md)
 
 The visual identity transforms minimalist &#x27;I/O&#x27; line shapes through primary color fills, 3D extrusions, and kinetic typographic cards. Motion cycles between sliding capsule patterns, animated text chips, and spatial rotations of cylinders and slabs.
 

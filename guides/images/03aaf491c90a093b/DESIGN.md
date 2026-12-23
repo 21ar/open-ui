@@ -1,4 +1,4 @@
-# Shots 2081 · Revolut Coachmark Button Highlight Glow Interaction · Poster
+# Shots 1378262786 · Revolut Coachmark Button Highlight Glow Interaction · Poster
 
 <img src="../../../library/by-app/Revolut/shots/2081-revolut-coachmark-button-highlight-glow-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2081 · Revolut Coachmark Button Highlight Glow Interaction](../../shots/2081/DESIGN.md)
+- Poster · [Shots 1378262786 · Revolut Coachmark Button Highlight Glow Interaction](../../references/1378262786/DESIGN.md)
 
 This interaction serves as a non-intrusive coachmark to guide users toward the primary call-to-action. A soft, glowing light beam originates at the left side of the button&#x27;s border, follows the bottom curved edge of the pill shape, and dissipates as it reaches the right side. The motion is smooth and rhythmic, providing a gentle visual cue that highlights the button without the need for disruptive popups or overlays.
 

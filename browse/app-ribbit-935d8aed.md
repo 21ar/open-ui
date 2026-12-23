@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/video.mp4"><img src="../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-ribbit-935d8aed.md"><strong>Ribbit</strong></a><br><a href="../browse/appsites-2.md#entry-003">Ribbit Book Flip on Swipe Down Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/video.mp4"><img src="../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-ribbit-935d8aed.md"><strong>Ribbit</strong></a><br><a href="../browse/appsites-2.md#entry-3810510405">Ribbit Book Flip on Swipe Down Interaction</a></td></tr>
 </table>
 

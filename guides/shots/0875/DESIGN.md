@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0875)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1849957398)
 
-# Shots 0875 · Duolingo Perfect Lesson Slow Clap
+# Shots 1849957398 · Duolingo Perfect Lesson Slow Clap
 
 [<img src="../../../library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/video.mp4)
 

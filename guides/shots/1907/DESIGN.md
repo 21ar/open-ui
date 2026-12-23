@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1907)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1742255479)
 
-# Shots 1907 · CRED Gold 3D Illustration Carousel Scroll Animation
+# Shots 1742255479 · CRED Gold 3D Illustration Carousel Scroll Animation
 
 [<img src="../../../library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/video.mp4)
 

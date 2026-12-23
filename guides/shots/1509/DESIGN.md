@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Photos](../../apps/photos-c8b2e864/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1509)
+[Open UI](../../../README.md) · [Photos](../../apps/photos-c8b2e864/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1157047073)
 
-# Shots 1509 · Apple Photos Pinch to Zoom Interaction
+# Shots 1157047073 · Apple Photos Pinch to Zoom Interaction
 
 [<img src="../../../library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Photos/shots/1509-apple-photos-pinch-to-zoom-interaction/video.mp4)
 

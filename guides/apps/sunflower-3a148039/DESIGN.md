@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Sunflower 3D Footer Animation](../../appsites/024/DESIGN.md)
+### [Sunflower 3D Footer Animation](../../references/3049619419/DESIGN.md)
 
 [<img src="../../../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#060709` `#1B1C1B`
 
 ## All examples
 
-- [App Sites 024 · Sunflower 3D Footer Animation](../../appsites/024/DESIGN.md) · [Video](../../../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/video.mp4)
+- [App Sites 3049619419 · Sunflower 3D Footer Animation](../../references/3049619419/DESIGN.md) · [Video](../../../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/video.mp4)

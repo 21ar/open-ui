@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1954)
+[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1568317041)
 
-# Shots 1954 · Google Gemini Response Gradient Animation
+# Shots 1568317041 · Google Gemini Response Gradient Animation
 
 [<img src="../../../library/by-app/Google%20Gemini/shots/1954-google-gemini-response-gradient-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Gemini/shots/1954-google-gemini-response-gradient-animation/video.mp4)
 

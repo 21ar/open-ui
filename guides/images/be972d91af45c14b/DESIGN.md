@@ -1,4 +1,4 @@
-# Shots 1576 · Walk the World Steps Count Up Text Animation · Poster
+# Shots 1441320184 · Walk the World Steps Count Up Text Animation · Poster
 
 <img src="../../../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1576 · Walk the World Steps Count Up Text Animation](../../shots/1576/DESIGN.md)
+- Poster · [Shots 1441320184 · Walk the World Steps Count Up Text Animation](../../references/1441320184/DESIGN.md)
 
 Upon loading the screen, a floating dark badge at the bottom of the viewport displays the user&#x27;s step count. The numbers rapidly count up to the final total using a ticker-like transition. Accompanying the numbers, a pair of yellow footprint icons wiggles and bounces energetically, creating a sense of progress and celebration. The entire badge enters with a springy scale animation, drawing immediate attention to the user&#x27;s daily achievement.
 

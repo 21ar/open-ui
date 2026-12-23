@@ -8,6 +8,8 @@
 
 Veed Lite is a video editing app for creators and businesses to quickly make short form content on mobile devices. The app uses an animated launch screen where the initial letter morphs into the full wordmark with spring physics.
 
+**OpenUI reference:** 2414412966
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.17 s
@@ -16,7 +18,7 @@ Bounce (1) · Grow (1) · Icon (1) · Intro (1) · Loading (1) · Logo (1) · Mo
 
 ## Patterns to study
 
-### [VEED Splash](../../shots/1451/DESIGN.md)
+### [VEED Splash](../../references/1643064986/DESIGN.md)
 
 [<img src="../../../library/by-app/VEED/shots/1451-veed-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/VEED/shots/1451-veed-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#745EF7` `#5457F6` `#685BF5`
 
 ## All examples
 
-- [Shots 1451 · VEED Splash](../../shots/1451/DESIGN.md) · [Video](../../../library/by-app/VEED/shots/1451-veed-splash/video.mp4)
+- [Shots 1643064986 · VEED Splash](../../references/1643064986/DESIGN.md) · [Video](../../../library/by-app/VEED/shots/1451-veed-splash/video.mp4)

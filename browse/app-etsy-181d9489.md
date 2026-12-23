@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Etsy/motion/003-etsy-by-sylvain/video.mp4"><img src="../library/by-app/Etsy/motion/003-etsy-by-sylvain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-etsy-181d9489.md"><strong>Etsy</strong></a><br><a href="../browse/motion-5.md#entry-003">Etsy by SYLVAIN</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Etsy/motion/003-etsy-by-sylvain/video.mp4"><img src="../library/by-app/Etsy/motion/003-etsy-by-sylvain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-etsy-181d9489.md"><strong>Etsy</strong></a><br><a href="../browse/motion-5.md#entry-4722604293">Etsy by SYLVAIN</a></td></tr>
 </table>
 

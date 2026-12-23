@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Net Contextual Elements Text Animation](../../appsites/032/DESIGN.md)
+### [Net Contextual Elements Text Animation](../../references/3862826177/DESIGN.md)
 
 [<img src="../../../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#DDD9CA` `#DAD9CA` `#D6D2C5`
 
 ## All examples
 
-- [App Sites 032 · Net Contextual Elements Text Animation](../../appsites/032/DESIGN.md) · [Video](../../../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4)
+- [App Sites 3862826177 · Net Contextual Elements Text Animation](../../references/3862826177/DESIGN.md) · [Video](../../../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4)

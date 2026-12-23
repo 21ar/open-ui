@@ -1,4 +1,4 @@
-# Motion 022 · Sunday by Standard Projects · Supporting image
+# Motion 4787613350 · Sunday by Standard Projects · Supporting image
 
 <img src="../../../library/by-app/Sunday/motion/022-sunday-by-standard-projects/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 022 · Sunday by Standard Projects](../../motion/022/DESIGN.md)
+- Supporting image · [Motion 4787613350 · Sunday by Standard Projects](../../references/4787613350/DESIGN.md)
 
 The identity balances personal robotics with approachable domestic charm through rounded typography, warm pastel color systems, and tactile collateral. Motion applications demonstrate modular accordion color swatches expanding vertically, kinetic wordmark typing, and 3D character renders dressed in playful accessories.
 

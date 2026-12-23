@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0343)
+[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1539240680)
 
-# Shots 0343 · OK Video Delete Clips Sheet
+# Shots 1539240680 · OK Video Delete Clips Sheet
 
 [<img src="../../../library/by-app/OK%20Video/shots/0343-ok-video-delete-clips-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/OK%20Video/shots/0343-ok-video-delete-clips-sheet/video.mp4)
 

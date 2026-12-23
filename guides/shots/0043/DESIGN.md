@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0043)
+[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1887563333)
 
-# Shots 0043 · Namma Yatri Splash
+# Shots 1887563333 · Namma Yatri Splash
 
 [<img src="../../../library/by-app/Namma%20Yatri/shots/0043-namma-yatri-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Namma%20Yatri/shots/0043-namma-yatri-splash/video.mp4)
 

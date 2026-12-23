@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1925)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1155445636)
 
-# Shots 1925 · Spotify Fragment Unlock Play Message Interaction
+# Shots 1155445636 · Spotify Fragment Unlock Play Message Interaction
 
 [<img src="../../../library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/video.mp4)
 

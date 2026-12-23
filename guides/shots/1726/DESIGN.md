@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1726)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1472695056)
 
-# Shots 1726 · Apple Music Replay 2025 Top Album Circular Path Animation
+# Shots 1472695056 · Apple Music Replay 2025 Top Album Circular Path Animation
 
 [<img src="../../../library/by-app/Music/shots/1726-apple-music-replay-2025-top-album-circular-path-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/1726-apple-music-replay-2025-top-album-circular-path-animation/video.mp4)
 

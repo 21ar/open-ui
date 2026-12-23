@@ -8,6 +8,8 @@
 
 Countly is a productivity tool for users to track their Twitter follower count directly on the home screen. The app features widget interactions where swiping cards triggers a dynamic background color change.
 
+**OpenUI reference:** 2428738528
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 8.67 s
@@ -16,11 +18,11 @@ Card (1) · Card Stack (1) · Color (1) · Get Started (1) · Grow (1) · Intro 
 
 ## Input and response
 
-- [Shots 0846](../../shots/0846/DESIGN.md) · In this onboarding intro screen, a stack of widget cards representing different integrations (Stripe, GitHub, YouTube, Apple, X) can be swiped away.
+- [Shots 1997968627](../../references/1997968627/DESIGN.md) · In this onboarding intro screen, a stack of widget cards representing different integrations (Stripe, GitHub, YouTube, Apple, X) can be swiped away.
 
 ## Patterns to study
 
-### [Countly Intro Widget Card Stack Swipe Interaction](../../shots/0846/DESIGN.md)
+### [Countly Intro Widget Card Stack Swipe Interaction](../../references/1997968627/DESIGN.md)
 
 [<img src="../../../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#1885ED` `#C7DBEF` `#1E81DF`
 
 ## All examples
 
-- [Shots 0846 · Countly Intro Widget Card Stack Swipe Interaction](../../shots/0846/DESIGN.md) · [Video](../../../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4)
+- [Shots 1997968627 · Countly Intro Widget Card Stack Swipe Interaction](../../references/1997968627/DESIGN.md) · [Video](../../../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4)

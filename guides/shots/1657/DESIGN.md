@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1657)
+[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1710101251)
 
-# Shots 1657 · Apple Fitness Sharing Feature Intro Animation Sequence
+# Shots 1710101251 · Apple Fitness Sharing Feature Intro Animation Sequence
 
 [<img src="../../../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fitness/shots/1657-apple-fitness-sharing-feature-intro-animation-sequence/video.mp4)
 

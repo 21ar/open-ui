@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [DOOD](../../apps/dood-8267c8d1/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2136)
+[Open UI](../../../README.md) · [DOOD](../../apps/dood-8267c8d1/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1655785867)
 
-# Shots 2136 · DOOD Splash Animation
+# Shots 1655785867 · DOOD Splash Animation
 
 [<img src="../../../library/by-app/DOOD/shots/2136-dood-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/DOOD/shots/2136-dood-splash-animation/video.mp4)
 

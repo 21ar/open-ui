@@ -14,7 +14,7 @@ Apparel (1) · Bold (1) · Brown (1) · Cream (1) · Fashion (1) · Identity (1)
 
 ## Patterns to study
 
-### [Peaches by Bandit Design Group](../../motion/104/DESIGN.md)
+### [Peaches by Bandit Design Group](../../references/4571137449/DESIGN.md)
 
 [<img src="../../../library/by-app/Peaches/motion/104-peaches-by-bandit-design-group/image-2.png" width="184" alt="Reference">](../../../library/by-app/Peaches/motion/104-peaches-by-bandit-design-group/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#411B14` `#725A44` `#C4B7A7`
 
 ## All examples
 
-- [Motion 104 · Peaches by Bandit Design Group](../../motion/104/DESIGN.md) · [Video](../../../library/by-app/Peaches/motion/104-peaches-by-bandit-design-group/video.mp4)
+- [Motion 4571137449 · Peaches by Bandit Design Group](../../references/4571137449/DESIGN.md) · [Video](../../../library/by-app/Peaches/motion/104-peaches-by-bandit-design-group/video.mp4)

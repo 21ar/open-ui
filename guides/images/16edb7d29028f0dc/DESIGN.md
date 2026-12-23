@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Twitch](../../apps/twitch-e8ea5fe2/DESIGN.md)
-- Supporting image · [Motion 076 · Twitch by Porto Rocha](../../motion/076/DESIGN.md)
+- Supporting image · [Motion 4397302894 · Twitch by Porto Rocha](../../references/4397302894/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

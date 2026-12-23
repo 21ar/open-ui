@@ -8,6 +8,8 @@
 
 Slice is a digital banking app that offers savings accounts, automated bills, UPI payments, and instant personal loans. The interactions feature 3D isometric illustrations that slide vertically with parallax effects during onboarding.
 
+**OpenUI reference:** 2089902745
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 10.37 s
@@ -16,7 +18,7 @@ Slice is a digital banking app that offers savings accounts, automated bills, UP
 
 ## Patterns to study
 
-### [Slice Splash Intro](../../shots/1239/DESIGN.md)
+### [Slice Splash Intro](../../references/1397623368/DESIGN.md)
 
 [<img src="../../../library/by-app/Slice/shots/1239-slice-splash-intro/image-0.png" width="184" alt="Reference">](../../../library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#C00FD4` `#BB10CC` `#BE10D0`
 
 ## All examples
 
-- [Shots 1239 · Slice Splash Intro](../../shots/1239/DESIGN.md) · [Video](../../../library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4)
+- [Shots 1397623368 · Slice Splash Intro](../../references/1397623368/DESIGN.md) · [Video](../../../library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4)

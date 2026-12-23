@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0599)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1785298382)
 
-# Shots 0599 · Monopoly Go Race Event Splash Animation
+# Shots 1785298382 · Monopoly Go Race Event Splash Animation
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0599-monopoly-go-race-event-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0599-monopoly-go-race-event-splash-animation/video.mp4)
 

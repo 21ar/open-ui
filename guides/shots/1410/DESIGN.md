@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1410)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1182241089)
 
-# Shots 1410 · Duolingo League Leaderboard Jump to Second Position Animation
+# Shots 1182241089 · Duolingo League Leaderboard Jump to Second Position Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1410-duolingo-league-leaderboard-jump-to-second-position-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1410-duolingo-league-leaderboard-jump-to-second-position-animation/video.mp4)
 

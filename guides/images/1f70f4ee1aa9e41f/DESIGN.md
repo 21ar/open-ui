@@ -1,4 +1,4 @@
-# Motion 058 · BIXI by Principal · Poster
+# Motion 4717227383 · BIXI by Principal · Poster
 
 <img src="../../../library/by-app/BIXI/motion/058-bixi-by-principal/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 058 · BIXI by Principal](../../motion/058/DESIGN.md)
+- Poster · [Motion 4717227383 · BIXI by Principal](../../references/4717227383/DESIGN.md)
 
 Principal&#x27;s identity system for BIXI centers around a vibrant red italic wordmark, playful custom illustrations, and high-impact typographic layouts. Across various media touchpoints, including social stories, street signage, and promotional cards, the motion features synchronized horizontal carousels, continuous vertical marquee scrolls, and rhythmic frame-by-frame cuts. Sub-brand variations cycle rapidly on the left, while animated cycling characters navigate across oversized typographic backdrops.
 

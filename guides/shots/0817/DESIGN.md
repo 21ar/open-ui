@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0817)
+[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1161649420)
 
-# Shots 0817 · Airlearn Streak Fire Animation
+# Shots 1161649420 · Airlearn Streak Fire Animation
 
 [<img src="../../../library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/video.mp4)
 

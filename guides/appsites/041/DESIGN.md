@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shopify Winter 26](../../apps/shopify-winter-26-5d5efc15/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-041)
+[Open UI](../../../README.md) · [Shopify Winter 26](../../apps/shopify-winter-26-5d5efc15/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3799672752)
 
-# App Sites 041 · Shopify Winter 26 Text Animation
+# App Sites 3799672752 · Shopify Winter 26 Text Animation
 
 [<img src="../../../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/video.mp4)
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Fauna Robotics](../../apps/fauna-robotics-a3c50b5c/DESIGN.md)
-- Supporting image · [Motion 044 · Fauna Robotics by O0](../../motion/044/DESIGN.md)
+- Supporting image · [Motion 4349230295 · Fauna Robotics by O0](../../references/4349230295/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

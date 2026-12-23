@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Creme](../../apps/creme-130e3481/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0395)
+[Open UI](../../../README.md) · [Creme](../../apps/creme-130e3481/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1242079948)
 
-# Shots 0395 · Creme Recipe Preview Minimise
+# Shots 1242079948 · Creme Recipe Preview Minimise
 
 [<img src="../../../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/image-0.png" width="260" alt="Reference">](../../../library/by-app/Creme/shots/0395-creme-recipe-preview-minimise/video.mp4)
 

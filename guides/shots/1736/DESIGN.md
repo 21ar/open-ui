@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1736)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1786520585)
 
-# Shots 1736 · Spotify 2025 Wrapped Top Album Podcast Transition
+# Shots 1786520585 · Spotify 2025 Wrapped Top Album Podcast Transition
 
 [<img src="../../../library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1736-spotify-2025-wrapped-top-album-podcast-transition/video.mp4)
 

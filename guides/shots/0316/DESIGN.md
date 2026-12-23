@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-0316)
+[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1741398777)
 
-# Shots 0316 · Apple Messages Plus Menu
+# Shots 1741398777 · Apple Messages Plus Menu
 
 [<img src="../../../library/by-app/Messages/shots/0316-apple-messages-plus-menu/image-0.png" width="260" alt="Reference">](../../../library/by-app/Messages/shots/0316-apple-messages-plus-menu/video.mp4)
 

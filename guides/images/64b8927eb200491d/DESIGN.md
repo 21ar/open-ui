@@ -1,4 +1,4 @@
-# Shots 1936 · X Stock Graph Interaction · Poster
+# Shots 1931259042 · X Stock Graph Interaction · Poster
 
 <img src="../../../library/by-app/X/shots/1936-x-stock-graph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1936 · X Stock Graph Interaction](../../shots/1936/DESIGN.md)
+- Poster · [Shots 1931259042 · X Stock Graph Interaction](../../references/1931259042/DESIGN.md)
 
 The stock detail interface allows users to scrub horizontally across a line chart to inspect historical price points and timestamps in real time. Tapping the configuration icon opens a popover menu, allowing users to switch intervals or morph the representation from a smooth continuous line chart to a detailed candlestick chart.
 

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [MachineX by Koto](../../motion/081/DESIGN.md)
+### [MachineX by Koto](../../references/4722159544/DESIGN.md)
 
 [<img src="../../../library/by-app/MachineX/motion/081-machinex-by-koto/image-2.png" width="184" alt="Reference">](../../../library/by-app/MachineX/motion/081-machinex-by-koto/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#2E4162` `#D5687E` `#F9F9F6`
 
 ## All examples
 
-- [Motion 081 · MachineX by Koto](../../motion/081/DESIGN.md) · [Video](../../../library/by-app/MachineX/motion/081-machinex-by-koto/video.mp4)
+- [Motion 4722159544 · MachineX by Koto](../../references/4722159544/DESIGN.md) · [Video](../../../library/by-app/MachineX/motion/081-machinex-by-koto/video.mp4)

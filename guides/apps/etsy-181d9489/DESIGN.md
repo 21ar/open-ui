@@ -14,11 +14,11 @@ Advertising (1) · Art & Design (1) · Colourful (1) · Digital (1) · Editorial
 
 ## Input and response
 
-- [Motion 003](../../motion/003/DESIGN.md) · SYLVAIN&#x27;s visual identity for Etsy pairs the core orange badge with dynamic cutout frames, pinched squares, scallops, and starbursts, that house maker photography and artisan objects.
+- [Motion 4722604293](../../references/4722604293/DESIGN.md) · SYLVAIN&#x27;s visual identity for Etsy pairs the core orange badge with dynamic cutout frames, pinched squares, scallops, and starbursts, that house maker photography and artisan objects.
 
 ## Patterns to study
 
-### [Etsy by SYLVAIN](../../motion/003/DESIGN.md)
+### [Etsy by SYLVAIN](../../references/4722604293/DESIGN.md)
 
 [<img src="../../../library/by-app/Etsy/motion/003-etsy-by-sylvain/image-2.png" width="184" alt="Reference">](../../../library/by-app/Etsy/motion/003-etsy-by-sylvain/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F5F3F2` `#B0967A` `#FBFAFA`
 
 ## All examples
 
-- [Motion 003 · Etsy by SYLVAIN](../../motion/003/DESIGN.md) · [Video](../../../library/by-app/Etsy/motion/003-etsy-by-sylvain/video.mp4)
+- [Motion 4722604293 · Etsy by SYLVAIN](../../references/4722604293/DESIGN.md) · [Video](../../../library/by-app/Etsy/motion/003-etsy-by-sylvain/video.mp4)

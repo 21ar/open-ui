@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-0010)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1286017638)
 
-# Shots 0010 · Instagram Reels Long Press Quick Actions
+# Shots 1286017638 · Instagram Reels Long Press Quick Actions
 
 [<img src="../../../library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/video.mp4)
 

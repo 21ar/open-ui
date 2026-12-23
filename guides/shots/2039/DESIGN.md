@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-2039)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1334528278)
 
-# Shots 2039 · ChatGPT Voice Blob Gradient Interaction
+# Shots 1334528278 · ChatGPT Voice Blob Gradient Interaction
 
 [<img src="../../../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/2039-chatgpt-voice-blob-gradient-interaction/video.mp4)
 

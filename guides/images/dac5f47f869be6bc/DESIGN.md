@@ -1,4 +1,4 @@
-# Shots 0065 · Arc Search Summarize Interaction · Poster
+# Shots 1690952624 · Arc Search Summarize Interaction · Poster
 
 <img src="../../../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0065 · Arc Search Summarize Interaction](../../shots/0065/DESIGN.md)
+- Poster · [Shots 1690952624 · Arc Search Summarize Interaction](../../references/1690952624/DESIGN.md)
 
 When the user taps the &#x27;Summarize&#x27; button in Arc Search, the active webpage smoothly shrinks and scales down into a floating card, set against a rich, dark magenta gradient background. To indicate the AI is processing, the card performs a playful, organic wiggle animation alongside a &#x27;Summarizing for you...&#x27; loading message. Once the summary is ready, the card slides up to the top of the screen, and the AI-generated structured summary slides up from the bottom, revealing beautifully formatted text blocks and icons with a subtle springy settle.
 

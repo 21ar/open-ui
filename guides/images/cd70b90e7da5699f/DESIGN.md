@@ -1,4 +1,4 @@
-# Shots 1802 · YouTube 2025 Recap Explored Interests Channels Badge Animation · Poster
+# Shots 1952385397 · YouTube 2025 Recap Explored Interests Channels Badge Animation · Poster
 
 <img src="../../../library/by-app/YouTube/shots/1802-youtube-2025-recap-explored-interests-channels-badge-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1802 · YouTube 2025 Recap Explored Interests Channels Badge Animation](../../shots/1802/DESIGN.md)
+- Poster · [Shots 1952385397 · YouTube 2025 Recap Explored Interests Channels Badge Animation](../../references/1952385397/DESIGN.md)
 
 A multi-screen year-in-review story experience for YouTube. The sequence opens with a central play button scaling up to burst into floating video thumbnails before morphing into text slides. An automated vertical ticker continuously scrolls through explored topics, transitioning to a top interests screen where horizontal slider handles animate from left to right in sequence. Next, creator avatars float and orbit into a ranked list and zoomed spotlight card. The recap concludes with personality breakdown cards enclosed by animated, pulsing gradient borders.
 

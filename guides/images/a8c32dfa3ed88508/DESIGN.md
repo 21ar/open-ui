@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Tony Robbins](../../apps/tony-robbins-1c60399c/DESIGN.md)
-- Supporting image · [Motion 130 · Tony Robbins by TinyWins](../../motion/130/DESIGN.md)
+- Supporting image · [Motion 4898784912 · Tony Robbins by TinyWins](../../references/4898784912/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

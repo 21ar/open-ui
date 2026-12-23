@@ -1,4 +1,4 @@
-# Shots 2116 · Revolut Create Delete Pocket Interaction · Poster
+# Shots 1569377563 · Revolut Create Delete Pocket Interaction · Poster
 
 <img src="../../../library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2116 · Revolut Create Delete Pocket Interaction](../../shots/2116/DESIGN.md)
+- Poster · [Shots 1569377563 · Revolut Create Delete Pocket Interaction](../../references/1569377563/DESIGN.md)
 
 Upon confirming the pocket creation, the pocket details view scales up smoothly into place. When the user taps the contextual menu and selects &#x27;Close pocket&#x27;, a bottom sheet modal requests confirmation. Tapping &#x27;Confirm&#x27; dismisses the sheet, shrinks the card view slightly, and disintegrates the entire pocket surface into a dense cloud of fine glowing particles that drift and fade into the background.
 

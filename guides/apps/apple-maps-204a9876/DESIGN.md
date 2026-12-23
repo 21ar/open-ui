@@ -8,6 +8,8 @@
 
 Apple Maps is a navigation app that helps users explore the world and find local places. The interface uses a top sheet that expands from a single navigation instruction into a full list of turn by turn directions.
 
+**OpenUI reference:** 2771494592
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 18.60 s
@@ -16,11 +18,11 @@ Apple (1) · Bottom Sheet (1) · Drag (1) · Map (1) · Pull (1) · Reveal (1) �
 
 ## Input and response
 
-- [Shots 0474](../../shots/0474/DESIGN.md) · When a user taps the top navigation banner, it smoothly expands downwards to reveal a comprehensive list of turn-by-turn directions.
+- [Shots 1552325629](../../references/1552325629/DESIGN.md) · When a user taps the top navigation banner, it smoothly expands downwards to reveal a comprehensive list of turn-by-turn directions.
 
 ## Patterns to study
 
-### [Apple Maps Route Direction Top Sheet Interaction](../../shots/0474/DESIGN.md)
+### [Apple Maps Route Direction Top Sheet Interaction](../../references/1552325629/DESIGN.md)
 
 [<img src="../../../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#E0F2C7` `#EEF0E9` `#EEF1E9`
 
 ## All examples
 
-- [Shots 0474 · Apple Maps Route Direction Top Sheet Interaction](../../shots/0474/DESIGN.md) · [Video](../../../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4)
+- [Shots 1552325629 · Apple Maps Route Direction Top Sheet Interaction](../../references/1552325629/DESIGN.md) · [Video](../../../library/by-app/Apple%20Maps/shots/0474-apple-maps-route-direction-top-sheet-interaction/video.mp4)

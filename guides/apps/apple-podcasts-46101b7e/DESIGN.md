@@ -8,6 +8,8 @@
 
 Apple Podcasts is an entertainment app for listeners to find, download, and follow audio shows. The interface features continuous slider controls that expand from discrete buttons upon drag gestures.
 
+**OpenUI reference:** 2706809764
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 11.70 s
@@ -16,11 +18,11 @@ Apple (1) · Button (1) · Drag (1) · Morph (1) · Picker (1) · Player (1) · 
 
 ## Input and response
 
-- [Shots 1652](../../shots/1652/DESIGN.md) · In Apple Podcasts, dragging the speed selector morphs a row of discrete speed buttons into a high-precision scrollable dial.
+- [Shots 1594240226](../../references/1594240226/DESIGN.md) · In Apple Podcasts, dragging the speed selector morphs a row of discrete speed buttons into a high-precision scrollable dial.
 
 ## Patterns to study
 
-### [Apple Podcasts Playback Speed Slider Interaction](../../shots/1652/DESIGN.md)
+### [Apple Podcasts Playback Speed Slider Interaction](../../references/1594240226/DESIGN.md)
 
 [<img src="../../../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#384887` `#161927` `#243264`
 
 ## All examples
 
-- [Shots 1652 · Apple Podcasts Playback Speed Slider Interaction](../../shots/1652/DESIGN.md) · [Video](../../../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4)
+- [Shots 1594240226 · Apple Podcasts Playback Speed Slider Interaction](../../references/1594240226/DESIGN.md) · [Video](../../../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4)

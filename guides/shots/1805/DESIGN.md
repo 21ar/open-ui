@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1805)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1831915838)
 
-# Shots 1805 · Swiggy One Blck Expiration Calendar Tear Animation
+# Shots 1831915838 · Swiggy One Blck Expiration Calendar Tear Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1805-swiggy-one-blck-expiration-calendar-tear-animation/video.mp4)
 

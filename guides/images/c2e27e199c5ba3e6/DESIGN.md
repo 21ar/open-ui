@@ -1,4 +1,4 @@
-# App Sites 090 · Apple Mac Mini Hero Intro Logo Text Animation · Poster
+# App Sites 3523010820 · Apple Mac Mini Hero Intro Logo Text Animation · Poster
 
 <img src="../../../library/by-app/Apple/appsites/090-apple-mac-mini-hero-intro-logo-text-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 090 · Apple Mac Mini Hero Intro Logo Text Animation](../../appsites/090/DESIGN.md)
+- Poster · [App Sites 3523010820 · Apple Mac Mini Hero Intro Logo Text Animation](../../references/3523010820/DESIGN.md)
 
 On page load, animated code symbols and graphic glyphs dynamically cycle and morph into the text &#x27;mini&#x27;. Concurrently, a hand holding the Mac Mini slides downward out of frame, leaving the product render aligned with the logo text. Secondary text, a blue &#x27;Pre-order&#x27; pill button, and pricing details fade and slide up in a staggered sequence before seamlessly cycling into a text carousel.
 

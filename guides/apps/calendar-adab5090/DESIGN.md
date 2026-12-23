@@ -8,6 +8,8 @@
 
 Calendar is a productivity app for planning schedules, coordinating events, and managing multiple accounts. The navigation transition fades out utility buttons while the event detail view slides into focus.
 
+**OpenUI reference:** 2183538250
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.23 s
@@ -16,11 +18,11 @@ Apple (1) · Blur (1) · Button (1) · Calendar (1) · Fade (1) · Morph (1) · 
 
 ## Input and response
 
-- [Shots 1589](../../shots/1589/DESIGN.md) · Upon tapping a calendar event, the interface transitions seamlessly to the detail view.
+- [Shots 1637014975](../../references/1637014975/DESIGN.md) · Upon tapping a calendar event, the interface transitions seamlessly to the detail view.
 
 ## Patterns to study
 
-### [Apple Calendar Buttons Morph Interaction](../../shots/1589/DESIGN.md)
+### [Apple Calendar Buttons Morph Interaction](../../references/1637014975/DESIGN.md)
 
 [<img src="../../../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#EDEDF3` `#F8F8F8`
 
 ## All examples
 
-- [Shots 1589 · Apple Calendar Buttons Morph Interaction](../../shots/1589/DESIGN.md) · [Video](../../../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/video.mp4)
+- [Shots 1637014975 · Apple Calendar Buttons Morph Interaction](../../references/1637014975/DESIGN.md) · [Video](../../../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/video.mp4)

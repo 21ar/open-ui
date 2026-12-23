@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Riya](../../apps/riya-854dc4aa/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-178)
+[Open UI](../../../README.md) · [Riya](../../apps/riya-854dc4aa/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-4333199570)
 
-# Motion 178 · Riya by Bandit® Branding &amp; Design Project
+# Motion 4333199570 · Riya by Bandit® Branding &amp; Design Project
 
 [<img src="../../../library/by-app/Riya/motion/178-riya-by-bandit-branding-design-project/image-2.png" width="260" alt="Reference">](../../../library/by-app/Riya/motion/178-riya-by-bandit-branding-design-project/video.mp4)
 

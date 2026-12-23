@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wana](../../apps/wana-4b34455f/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-085)
+[Open UI](../../../README.md) · [Wana](../../apps/wana-4b34455f/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4896550057)
 
-# Motion 085 · Wana by Stout Design, Inc.
+# Motion 4896550057 · Wana by Stout Design, Inc.
 
 [<img src="../../../library/by-app/Wana/motion/085-wana-by-stout-design-inc/image-2.png" width="260" alt="Reference">](../../../library/by-app/Wana/motion/085-wana-by-stout-design-inc/video.mp4)
 

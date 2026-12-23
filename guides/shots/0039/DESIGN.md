@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pi](../../apps/pi-a1343885/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-0039)
+[Open UI](../../../README.md) · [Pi](../../apps/pi-a1343885/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1130035496)
 
-# Shots 0039 · Pi Splash
+# Shots 1130035496 · Pi Splash
 
 [<img src="../../../library/by-app/Pi/shots/0039-pi-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pi/shots/0039-pi-splash/video.mp4)
 

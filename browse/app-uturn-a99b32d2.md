@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/UTURN/motion/189-uturn-by-nick-zoutendijk/video.mp4"><img src="../library/by-app/UTURN/motion/189-uturn-by-nick-zoutendijk/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-uturn-a99b32d2.md"><strong>UTURN</strong></a><br><a href="../browse/motion-5.md#entry-189">UTURN by Nick Zoutendijk</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/UTURN/motion/189-uturn-by-nick-zoutendijk/video.mp4"><img src="../library/by-app/UTURN/motion/189-uturn-by-nick-zoutendijk/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-uturn-a99b32d2.md"><strong>UTURN</strong></a><br><a href="../browse/motion-5.md#entry-4761709059">UTURN by Nick Zoutendijk</a></td></tr>
 </table>
 

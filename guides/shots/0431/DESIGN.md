@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0431)
+[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1344618804)
 
-# Shots 0431 · Nike Run Club Watch End Workout
+# Shots 1344618804 · Nike Run Club Watch End Workout
 
 [<img src="../../../library/by-app/Nike%20Run%20Club/shots/0431-nike-run-club-watch-end-workout/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nike%20Run%20Club/shots/0431-nike-run-club-watch-end-workout/video.mp4)
 

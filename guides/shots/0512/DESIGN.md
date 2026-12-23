@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Calculator](../../apps/md-calculator-b7d0123a/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0512)
+[Open UI](../../../README.md) · [MD Calculator](../../apps/md-calculator-b7d0123a/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1721186042)
 
-# Shots 0512 · MD Calculator Customize Slider Picker
+# Shots 1721186042 · MD Calculator Customize Slider Picker
 
 [<img src="../../../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/video.mp4)
 

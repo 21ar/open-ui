@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fuse](../../apps/fuse-cdc25e51/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1474)
+[Open UI](../../../README.md) · [Fuse](../../apps/fuse-cdc25e51/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1333758931)
 
-# Shots 1474 · Fuse Intro Value Prop Cycle Animation
+# Shots 1333758931 · Fuse Intro Value Prop Cycle Animation
 
 [<img src="../../../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4)
 

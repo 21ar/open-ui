@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1282)
+[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1745888987)
 
-# Shots 1282 · Not Boring Camera Get Started Background Animation
+# Shots 1745888987 · Not Boring Camera Get Started Background Animation
 
 [<img src="../../../library/by-app/Not%20Boring%20Camera/shots/1282-not-boring-camera-get-started-background-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Camera/shots/1282-not-boring-camera-get-started-background-animation/video.mp4)
 

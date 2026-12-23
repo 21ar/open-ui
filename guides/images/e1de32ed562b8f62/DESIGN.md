@@ -1,4 +1,4 @@
-# Shots 0322 · Amie Drag to Calendar Morph · Poster
+# Shots 1847992053 · Amie Drag to Calendar Morph · Poster
 
 <img src="../../../library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0322 · Amie Drag to Calendar Morph](../../shots/0322/DESIGN.md)
+- Poster · [Shots 1847992053 · Amie Drag to Calendar Morph](../../references/1847992053/DESIGN.md)
 
 In the Amie app, dragging the task bottom sheet down past a certain threshold smoothly morphs it into a compact, floating &#x27;Todos&#x27; dock. The list items inside the sheet fade and scale out, while the dock&#x27;s icons and label scale in with a springy, elastic transition. Dragging the floating dock upwards reverses the interaction, stretching the pill shape before it snaps back into the full-height bottom sheet. This fluid transition maintains context while maximizing screen space for the calendar grid.
 

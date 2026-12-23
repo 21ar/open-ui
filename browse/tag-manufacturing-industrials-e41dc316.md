@@ -2,5 +2,5 @@
 
 # Manufacturing &amp; Industrials
 
-- Motion · [GridScout by Skogen](motion-8.md#entry-109)
-- Motion · [Rivian by Pentagram](motion-2.md#entry-077)
+- Motion · [GridScout by Skogen](motion-8.md#entry-4316063596)
+- Motion · [Rivian by Pentagram](motion-2.md#entry-4889383569)

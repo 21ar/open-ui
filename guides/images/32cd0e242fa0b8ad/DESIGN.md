@@ -1,4 +1,4 @@
-# Shots 1245 · Edits Timer Slider Sheet Interaction · Poster
+# Shots 1902100962 · Edits Timer Slider Sheet Interaction · Poster
 
 <img src="../../../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1245 · Edits Timer Slider Sheet Interaction](../../shots/1245/DESIGN.md)
+- Poster · [Shots 1902100962 · Edits Timer Slider Sheet Interaction](../../references/1902100962/DESIGN.md)
 
 This interaction showcases a camera timer setup inside a bottom sheet. Users can drag a custom ruler-style slider to adjust the clip length, with the numeric readout updating in real-time. Tapping the countdown options (None, 3s, 5s, 10s) triggers a smooth, springy sliding pill transition that highlights the selected state. Confirming the selection dismisses the sheet and initiates a bold, fullscreen countdown.
 

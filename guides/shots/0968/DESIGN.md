@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0968)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1279711866)
 
-# Shots 0968 · Arc Search Pinch to Summarize Interaction Tip Animation
+# Shots 1279711866 · Arc Search Pinch to Summarize Interaction Tip Animation
 
 [<img src="../../../library/by-app/Arc%20Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/video.mp4)
 

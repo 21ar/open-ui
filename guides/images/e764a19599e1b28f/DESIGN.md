@@ -1,4 +1,4 @@
-# Shots 1569 · FocusFlight Get Started Map Zoom In Animation · Poster
+# Shots 1343577782 · FocusFlight Get Started Map Zoom In Animation · Poster
 
 <img src="../../../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1569 · FocusFlight Get Started Map Zoom In Animation](../../shots/1569/DESIGN.md)
+- Poster · [Shots 1343577782 · FocusFlight Get Started Map Zoom In Animation](../../references/1343577782/DESIGN.md)
 
 During the onboarding sequence, the initial blurred view clears to reveal a dark map showing airport badges (LHR and CDG). A connected flight path line draws dynamically between the two badges, followed by onboarding copy and a primary action button fading and sliding up into view from the bottom.
 

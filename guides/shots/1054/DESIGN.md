@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1054)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1160751324)
 
-# Shots 1054 · Airbnb Gift Cards Intro Animation
+# Shots 1160751324 · Airbnb Gift Cards Intro Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/1054-airbnb-gift-cards-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1054-airbnb-gift-cards-intro-animation/video.mp4)
 

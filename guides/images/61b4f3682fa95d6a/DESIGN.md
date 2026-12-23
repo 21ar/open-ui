@@ -1,4 +1,4 @@
-# Shots 1488 · OpenCam Allow Permissions Interaction · Poster
+# Shots 1053825272 · OpenCam Allow Permissions Interaction · Poster
 
 <img src="../../../library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1488 · OpenCam Allow Permissions Interaction](../../shots/1488/DESIGN.md)
+- Poster · [Shots 1053825272 · OpenCam Allow Permissions Interaction](../../references/1053825272/DESIGN.md)
 
 This interaction demonstrates a clean onboarding flow for system permissions. When the user taps &#x27;Continue&#x27; on a specific permission card, the standard iOS system modal is triggered. Upon granting permission, the card&#x27;s background color smoothly transitions from a dark grey to a vibrant green. Simultaneously, the &#x27;Continue&#x27; text is replaced by a checkmark icon, providing immediate and satisfying visual confirmation of the successful action.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Freeletics](../../apps/freeletics-289e60cb/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0380)
+[Open UI](../../../README.md) · [Freeletics](../../apps/freeletics-289e60cb/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1769344476)
 
-# Shots 0380 · Freeletics Setup Graph
+# Shots 1769344476 · Freeletics Setup Graph
 
 [<img src="../../../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Freeletics/shots/0380-freeletics-setup-graph/video.mp4)
 

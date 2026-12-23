@@ -14,7 +14,7 @@ Bag (1) · Billboard (1) · Black (1) · Blue (1) · Cotton (1) · Edgy (1) · E
 
 ## Patterns to study
 
-### [Skyline by Mude](../../motion/024/DESIGN.md)
+### [Skyline by Mude](../../references/4384827615/DESIGN.md)
 
 [<img src="../../../library/by-app/Skyline/motion/024-skyline-by-mude/image-1.png" width="184" alt="Reference">](../../../library/by-app/Skyline/motion/024-skyline-by-mude/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F1F0EF` `#090B0B` `#808582`
 
 ## All examples
 
-- [Motion 024 · Skyline by Mude](../../motion/024/DESIGN.md) · [Video](../../../library/by-app/Skyline/motion/024-skyline-by-mude/video.mp4)
+- [Motion 4384827615 · Skyline by Mude](../../references/4384827615/DESIGN.md) · [Video](../../../library/by-app/Skyline/motion/024-skyline-by-mude/video.mp4)

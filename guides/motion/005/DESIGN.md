@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gemini 3](../../apps/gemini-3-836f50dd/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-005)
+[Open UI](../../../README.md) · [Gemini 3](../../apps/gemini-3-836f50dd/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4793157958)
 
-# Motion 005 · Gemini 3 by Art&amp;Graft
+# Motion 4793157958 · Gemini 3 by Art&amp;Graft
 
 [<img src="../../../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/image-2.png" width="260" alt="Reference">](../../../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/video.mp4)
 

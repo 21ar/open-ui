@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2125)
+[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1000380678)
 
-# Shots 2125 · Apple App Store App Page Header Asset Animation
+# Shots 1000380678 · Apple App Store App Page Header Asset Animation
 
 [<img src="../../../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/video.mp4)
 

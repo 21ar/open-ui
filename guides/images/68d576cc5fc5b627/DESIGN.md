@@ -1,4 +1,4 @@
-# Shots 0678 · Duolingo Earned Gems Animation · Poster
+# Shots 1397718829 · Duolingo Earned Gems Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0678-duolingo-earned-gems-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0678 · Duolingo Earned Gems Animation](../../shots/0678/DESIGN.md)
+- Poster · [Shots 1397718829 · Duolingo Earned Gems Animation](../../references/1397718829/DESIGN.md)
 
 Upon earning gems, a treasure chest filled with blue diamonds wiggles and bounces dynamically. Simultaneously, a &#x27;+8 gems&#x27; text indicator pops up from behind the chest, scaling up and sliding upward with a springy overshoot. Small diamond-shaped particles float around the chest, adding a sense of celebration to the reward screen.
 

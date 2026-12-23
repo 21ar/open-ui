@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/video.mp4"><img src="../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-indicium-ai-bae9153c.md"><strong>Indicium AI</strong></a><br><a href="../browse/motion-9.md#entry-010">Indicium AI by Justified Studio</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/video.mp4"><img src="../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-indicium-ai-bae9153c.md"><strong>Indicium AI</strong></a><br><a href="../browse/motion-9.md#entry-4464665723">Indicium AI by Justified Studio</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Play](../../apps/play-5d12bd53/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0593)
+[Open UI](../../../README.md) · [Play](../../apps/play-5d12bd53/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1805503993)
 
-# Shots 0593 · Play Spatial Card Gyroscope
+# Shots 1805503993 · Play Spatial Card Gyroscope
 
 [<img src="../../../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4)
 

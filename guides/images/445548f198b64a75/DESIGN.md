@@ -1,4 +1,4 @@
-# Shots 1640 · Perplexity Conversation Word Sentence Audio Interaction · Poster
+# Shots 1401417897 · Perplexity Conversation Word Sentence Audio Interaction · Poster
 
 <img src="../../../library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1640 · Perplexity Conversation Word Sentence Audio Interaction](../../shots/1640/DESIGN.md)
+- Poster · [Shots 1401417897 · Perplexity Conversation Word Sentence Audio Interaction](../../references/1401417897/DESIGN.md)
 
 This interaction showcases a language learning interface where text is read aloud. As the audio plays, individual words or segments highlight in a vibrant teal color, synchronized perfectly with the spoken voice. When transitioning between conversational phrases, the previous text fades out, and the next phrase slides up slightly while fading in. The translation and pronunciation guides also fade in with a subtle delay. The top progress bar updates dynamically, filling up segment by segment to represent the user&#x27;s progress through the conversation.
 

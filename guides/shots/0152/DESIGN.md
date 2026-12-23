@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [How We Feel](../../apps/how-we-feel-770f4fc5/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0152)
+[Open UI](../../../README.md) · [How We Feel](../../apps/how-we-feel-770f4fc5/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1423619683)
 
-# Shots 0152 · How We Feel Emotion Picker
+# Shots 1423619683 · How We Feel Emotion Picker
 
 [<img src="../../../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/video.mp4)
 

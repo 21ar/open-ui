@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Raycash](../../apps/raycash-34b5aa5e/DESIGN.md)
-- Supporting image · [Motion 029 · Raycash by Ashfall Studio](../../motion/029/DESIGN.md)
+- Supporting image · [Motion 4083930930 · Raycash by Ashfall Studio](../../references/4083930930/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

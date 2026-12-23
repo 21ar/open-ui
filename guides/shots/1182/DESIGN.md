@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1182)
+[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1398693026)
 
-# Shots 1182 · Polaroid Light Painting Flash On Off Interaction
+# Shots 1398693026 · Polaroid Light Painting Flash On Off Interaction
 
 [<img src="../../../library/by-app/Polaroid/shots/1182-polaroid-light-painting-flash-on-off-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Polaroid/shots/1182-polaroid-light-painting-flash-on-off-interaction/video.mp4)
 

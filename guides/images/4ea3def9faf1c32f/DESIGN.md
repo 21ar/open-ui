@@ -1,4 +1,4 @@
-# Shots 0252 · Gowalla Pointers Map Sheet · Poster
+# Shots 1251073157 · Gowalla Pointers Map Sheet · Poster
 
 <img src="../../../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0252 · Gowalla Pointers Map Sheet](../../shots/0252/DESIGN.md)
+- Poster · [Shots 1251073157 · Gowalla Pointers Map Sheet](../../references/1251073157/DESIGN.md)
 
 When a user taps a map pin, a detailed bottom sheet slides up from the bottom of the screen with a responsive spring animation. The sheet displays location information, categories, and action buttons. Dragging or scrolling the sheet upwards expands it to full screen, smoothly revealing additional details like address, social handles, and website links with a subtle parallax-like reveal of the content.
 

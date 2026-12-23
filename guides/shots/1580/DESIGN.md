@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1580)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1892277718)
 
-# Shots 1580 · Instagram Reels on Maps Interaction
+# Shots 1892277718 · Instagram Reels on Maps Interaction
 
 [<img src="../../../library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/video.mp4)
 

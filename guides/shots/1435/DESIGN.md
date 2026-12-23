@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1435)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1052382399)
 
-# Shots 1435 · Duolingo Move up the Leaderboard to Sliver Animation
+# Shots 1052382399 · Duolingo Move up the Leaderboard to Sliver Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/video.mp4)
 

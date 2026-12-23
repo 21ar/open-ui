@@ -1,4 +1,4 @@
-# Shots 0309 · Asana Task Done Unicorn · Poster
+# Shots 1799135501 · Asana Task Done Unicorn · Poster
 
 <img src="../../../library/by-app/Asana/shots/0309-asana-task-done-unicorn/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0309 · Asana Task Done Unicorn](../../shots/0309/DESIGN.md)
+- Poster · [Shots 1799135501 · Asana Task Done Unicorn](../../references/1799135501/DESIGN.md)
 
 Upon tapping the checkbox to complete a milestone task, a colorful unicorn mascot with a rainbow trail emerges from the bottom of the screen. It flies upward in a graceful arc, scaling slightly to create depth, before disappearing off-screen. This delightful easter egg provides immediate positive reinforcement and a moment of celebration for completing a task.
 

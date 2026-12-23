@@ -1,4 +1,4 @@
-# Shots 0841 · Google Chrome Drag Tab to Pin Interaction · Poster
+# Shots 1876583241 · Google Chrome Drag Tab to Pin Interaction · Poster
 
 <img src="../../../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0841 · Google Chrome Drag Tab to Pin Interaction](../../shots/0841/DESIGN.md)
+- Poster · [Shots 1876583241 · Google Chrome Drag Tab to Pin Interaction](../../references/1876583241/DESIGN.md)
 
 In Google Chrome&#x27;s tab switcher, users can drag any regular tab card down toward a dedicated &#x27;Drag tab here to pin it&#x27; target area at the bottom of the screen. As the card is dragged, it scales down. Upon entering the target area, the zone morphs into a blue active state containing the tab preview. When released, the tab smoothly animates and scales up to join the pinned tabs row at the top of the grid, while the remaining regular tabs fluidly slide to rearrange and fill the vacant space.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [L’Artista](../../apps/l-artista-5a2507cf/DESIGN.md)
-- Supporting image · [Motion 122 · L’Artista by Hochburg](../../motion/122/DESIGN.md)
+- Supporting image · [Motion 4949303846 · L’Artista by Hochburg](../../references/4949303846/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

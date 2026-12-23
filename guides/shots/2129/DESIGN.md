@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2129)
+[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1985403918)
 
-# Shots 2129 · Runmo Intro Value Prop Carousel Interaction
+# Shots 1985403918 · Runmo Intro Value Prop Carousel Interaction
 
 [<img src="../../../library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runmo/shots/2129-runmo-intro-value-prop-carousel-interaction/video.mp4)
 

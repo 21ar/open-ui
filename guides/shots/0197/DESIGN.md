@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waze](../../apps/waze-e8fdcb08/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0197)
+[Open UI](../../../README.md) · [Waze](../../apps/waze-e8fdcb08/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1812461573)
 
-# Shots 0197 · Waze Hazard Sheet
+# Shots 1812461573 · Waze Hazard Sheet
 
 [<img src="../../../library/by-app/Waze/shots/0197-waze-hazard-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4)
 

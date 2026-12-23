@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0895)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1067221931)
 
-# Shots 0895 · Instagram Story Menu Expand Collapse Interaction
+# Shots 1067221931 · Instagram Story Menu Expand Collapse Interaction
 
 [<img src="../../../library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/video.mp4)
 

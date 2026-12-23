@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lovi](../../apps/lovi-b3f343f5/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1882)
+[Open UI](../../../README.md) · [Lovi](../../apps/lovi-b3f343f5/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1925903246)
 
-# Shots 1882 · Lovi Splash Logo Animation
+# Shots 1925903246 · Lovi Splash Logo Animation
 
 [<img src="../../../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4)
 

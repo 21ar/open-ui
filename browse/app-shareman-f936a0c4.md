@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shareman/motion/020-shareman-by-hymn/video.mp4"><img src="../library/by-app/Shareman/motion/020-shareman-by-hymn/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-shareman-f936a0c4.md"><strong>Shareman</strong></a><br><a href="../browse/motion-5.md#entry-020">Shareman by Hymn</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shareman/motion/020-shareman-by-hymn/video.mp4"><img src="../library/by-app/Shareman/motion/020-shareman-by-hymn/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-shareman-f936a0c4.md"><strong>Shareman</strong></a><br><a href="../browse/motion-5.md#entry-4426515303">Shareman by Hymn</a></td></tr>
 </table>
 

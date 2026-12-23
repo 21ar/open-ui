@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Klima](../../apps/klima-4f8f1761/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0406)
+[Open UI](../../../README.md) · [Klima](../../apps/klima-4f8f1761/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1166041358)
 
-# Shots 0406 · Klima Onboarding Chat Interaction
+# Shots 1166041358 · Klima Onboarding Chat Interaction
 
 [<img src="../../../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4)
 

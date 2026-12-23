@@ -4,7 +4,7 @@
 
 # Zara
 
-[Read DESIGN.md](../guides/apps/zara-3e08adeb/DESIGN.md)
+**Reference 2667838381** · [Read DESIGN.md](../guides/references/2667838381/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4"><img src="../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zara-3e08adeb.md"><strong>Zara</strong></a><br><a href="../browse/shots-79.md#entry-1901">Zara Menu Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4"><img src="../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zara-3e08adeb.md"><strong>Zara</strong></a><br><a href="../browse/shots-14.md#entry-1899">Zara Logo Splash to Permissions Story Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4"><img src="../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zara-3e08adeb.md"><strong>Zara</strong></a><br><a href="../browse/shots-79.md#entry-1344559938">Zara Menu Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4"><img src="../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zara-3e08adeb.md"><strong>Zara</strong></a><br><a href="../browse/shots-14.md#entry-1470933757">Zara Logo Splash to Permissions Story Interaction</a></td></tr>
 </table>
 

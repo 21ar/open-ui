@@ -1,4 +1,4 @@
-# Shots 0554 · Family Backup Confetti Animation · Poster
+# Shots 1628931021 · Family Backup Confetti Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/0554-family-backup-confetti-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0554 · Family Backup Confetti Animation](../../shots/0554/DESIGN.md)
+- Poster · [Shots 1628931021 · Family Backup Confetti Animation](../../references/1628931021/DESIGN.md)
 
 Upon completing the final step of the backup confirmation, a vibrant burst of multi-colored confetti explodes across the screen. The setup UI elements fade and scale away as the screen seamlessly transitions into a sleek blue wallet card that scales up with a subtle spring bounce, complete with a &#x27;Backed Up&#x27; badge and a &#x27;View Wallet&#x27; button.
 

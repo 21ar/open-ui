@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LottieFiles](../../apps/lottiefiles-f92933ac/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0696)
+[Open UI](../../../README.md) · [LottieFiles](../../apps/lottiefiles-f92933ac/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1109855559)
 
-# Shots 0696 · LottieFiles Value Prop Swipes
+# Shots 1109855559 · LottieFiles Value Prop Swipes
 
 [<img src="../../../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/video.mp4)
 

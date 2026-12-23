@@ -1,4 +1,4 @@
-# Shots 0411 · Elevate Workout Pull String Interaction · Poster
+# Shots 1669787052 · Elevate Workout Pull String Interaction · Poster
 
 <img src="../../../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0411 · Elevate Workout Pull String Interaction](../../shots/0411/DESIGN.md)
+- Poster · [Shots 1669787052 · Elevate Workout Pull String Interaction](../../references/1669787052/DESIGN.md)
 
 In this vocabulary workout, players select answers by pulling down on elastic strings connected to three choices: wait, assign, and abandon. Dragging a string stretches the line with realistic physical resistance. Upon release, the selected option snaps back, triggering a subtle pulse and morphing the central word to the next challenge. When the round ends, a summary screen fades in, followed by a dynamic transition where a single vertical line draws down, expanding into the three-pronged string structure with a bouncy scale-in animation of the central node.
 

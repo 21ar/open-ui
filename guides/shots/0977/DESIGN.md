@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-0977)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1149327957)
 
-# Shots 0977 · Monopoly Go City Progress Path Animation
+# Shots 1149327957 · Monopoly Go City Progress Path Animation
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0977-monopoly-go-city-progress-path-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0977-monopoly-go-city-progress-path-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Prisma](../../apps/prisma-b8b9e012/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-0365)
+[Open UI](../../../README.md) · [Prisma](../../apps/prisma-b8b9e012/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1834839935)
 
-# Shots 0365 · Prisma Magic Avatars Intro Sheet
+# Shots 1834839935 · Prisma Magic Avatars Intro Sheet
 
 [<img src="../../../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/video.mp4)
 

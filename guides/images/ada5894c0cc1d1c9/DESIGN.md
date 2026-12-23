@@ -1,4 +1,4 @@
-# Shots 1439 · CRED Jackpot Spin Interaction · Poster
+# Shots 1203570100 · CRED Jackpot Spin Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1439 · CRED Jackpot Spin Interaction](../../shots/1439/DESIGN.md)
+- Poster · [Shots 1203570100 · CRED Jackpot Spin Interaction](../../references/1203570100/DESIGN.md)
 
 Tapping the Spin button triggers a 3D skeuomorphic slot machine reel animation. The vertical reels spin rapidly and snap to a stop in sequence. Once the reels align, a modal card scales up over the slot machine with a spring bounce to reveal the win reward, accompanied by dynamic counter updates in the top app bar.
 

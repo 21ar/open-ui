@@ -1,4 +1,4 @@
-# Shots 0941 · ShutEye Smart Alarm Graph Animation · Poster
+# Shots 1705620890 · ShutEye Smart Alarm Graph Animation · Poster
 
 <img src="../../../library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0941 · ShutEye Smart Alarm Graph Animation](../../shots/0941/DESIGN.md)
+- Poster · [Shots 1705620890 · ShutEye Smart Alarm Graph Animation](../../references/1705620890/DESIGN.md)
 
 Upon entering the screen, an automated sequence visualizes how a smart alarm works compared to an ordinary alarm. First, a &#x27;Deep sleep&#x27; tooltip pops up with a springy overshoot alongside a vertical line indicator and an &#x27;Ordinary Alarm&#x27; label. Shortly after, a &#x27;Smart Alarm&#x27; label slides up, followed by a &#x27;Light Sleep&#x27; tooltip popping up at the optimal wake-up point on the graph. The sequence uses staggered timing and spring physics to make the educational graph feel dynamic and easy to digest.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1931)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1458388601)
 
-# Shots 1931 · Duolingo Streak Freeze Interaction
+# Shots 1458388601 · Duolingo Streak Freeze Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1931-duolingo-streak-freeze-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1931-duolingo-streak-freeze-interaction/video.mp4)
 

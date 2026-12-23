@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Bolulu Hasan Usta by Velvele](../../motion/184/DESIGN.md)
+### [Bolulu Hasan Usta by Velvele](../../references/4993369773/DESIGN.md)
 
 [<img src="../../../library/by-app/Bolulu%20Hasan%20Usta/motion/184-bolulu-hasan-usta-by-velvele/image-2.png" width="184" alt="Reference">](../../../library/by-app/Bolulu%20Hasan%20Usta/motion/184-bolulu-hasan-usta-by-velvele/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#552804` `#582608` `#5B2B0B`
 
 ## All examples
 
-- [Motion 184 · Bolulu Hasan Usta by Velvele](../../motion/184/DESIGN.md) · [Video](../../../library/by-app/Bolulu%20Hasan%20Usta/motion/184-bolulu-hasan-usta-by-velvele/video.mp4)
+- [Motion 4993369773 · Bolulu Hasan Usta by Velvele](../../references/4993369773/DESIGN.md) · [Video](../../../library/by-app/Bolulu%20Hasan%20Usta/motion/184-bolulu-hasan-usta-by-velvele/video.mp4)

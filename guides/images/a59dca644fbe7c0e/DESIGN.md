@@ -1,4 +1,4 @@
-# Shots 0882 · Blinkit Shared Activity Interaction · Poster
+# Shots 1968847408 · Blinkit Shared Activity Interaction · Poster
 
 <img src="../../../library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0882 · Blinkit Shared Activity Interaction](../../shots/0882/DESIGN.md)
+- Poster · [Shots 1968847408 · Blinkit Shared Activity Interaction](../../references/1968847408/DESIGN.md)
 
 Upon tapping the back button, the product listing page collapses. The festive header image morphs and scales down to fit the &#x27;Christmas Trees&#x27; category card on the home screen, while the product grid fades out, establishing a clear spatial connection.
 

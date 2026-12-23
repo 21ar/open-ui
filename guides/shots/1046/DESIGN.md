@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1046)
+[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1020049997)
 
-# Shots 1046 · Stompers Intro
+# Shots 1020049997 · Stompers Intro
 
 [<img src="../../../library/by-app/Stompers/shots/1046-stompers-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stompers/shots/1046-stompers-intro/video.mp4)
 

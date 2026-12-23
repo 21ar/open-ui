@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0963)
+[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1608547876)
 
-# Shots 0963 · Remy AI Energy Graph Animation
+# Shots 1608547876 · Remy AI Energy Graph Animation
 
 [<img src="../../../library/by-app/Remy%20AI/shots/0963-remy-ai-energy-graph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Remy%20AI/shots/0963-remy-ai-energy-graph-animation/video.mp4)
 

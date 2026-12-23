@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2049)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1138196736)
 
-# Shots 2049 · Opal Code Copied Text Pop Interaction
+# Shots 1138196736 · Opal Code Copied Text Pop Interaction
 
 [<img src="../../../library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/video.mp4)
 

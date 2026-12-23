@@ -1,4 +1,4 @@
-# Shots 0829 · Pokémon TCG Pocket Choose Booster Pack Interaction · Poster
+# Shots 1937786264 · Pokémon TCG Pocket Choose Booster Pack Interaction · Poster
 
 <img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0829-poke-mon-tcg-pocket-choose-booster-pack-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0829 · Pokémon TCG Pocket Choose Booster Pack Interaction](../../shots/0829/DESIGN.md)
+- Poster · [Shots 1937786264 · Pokémon TCG Pocket Choose Booster Pack Interaction](../../references/1937786264/DESIGN.md)
 
 Tapping the rotate button triggers a 3D Y-axis flip of the booster pack. The animation features realistic inertia, a subtle springy bounce upon settling, and a dynamic holographic light reflection that shifts across the pack&#x27;s metallic surface during the rotation.
 

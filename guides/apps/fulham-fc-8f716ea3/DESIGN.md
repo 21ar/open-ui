@@ -14,7 +14,7 @@ Black (1) · Bold (1) · Digital (1) · Identity (1) · Logo (1) · Motion (1) �
 
 ## Patterns to study
 
-### [Fulham FC by Music](../../motion/117/DESIGN.md)
+### [Fulham FC by Music](../../references/4964540437/DESIGN.md)
 
 [<img src="../../../library/by-app/Fulham%20FC/motion/117-fulham-fc-by-music/image-2.png" width="184" alt="Reference">](../../../library/by-app/Fulham%20FC/motion/117-fulham-fc-by-music/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#040202` `#332523`
 
 ## All examples
 
-- [Motion 117 · Fulham FC by Music](../../motion/117/DESIGN.md) · [Video](../../../library/by-app/Fulham%20FC/motion/117-fulham-fc-by-music/video.mp4)
+- [Motion 4964540437 · Fulham FC by Music](../../references/4964540437/DESIGN.md) · [Video](../../../library/by-app/Fulham%20FC/motion/117-fulham-fc-by-music/video.mp4)

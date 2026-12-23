@@ -1,4 +1,4 @@
-# Shots 0360 · Elevate Correct Animation · Poster
+# Shots 1075281309 · Elevate Correct Animation · Poster
 
 <img src="../../../library/by-app/Elevate/shots/0360-elevate-correct-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0360 · Elevate Correct Animation](../../shots/0360/DESIGN.md)
+- Poster · [Shots 1075281309 · Elevate Correct Animation](../../references/1075281309/DESIGN.md)
 
 Upon tapping submit on a correct answer, the input field flashes green before expanding into a full-screen green success state featuring a pulsing checkmark. This state then transitions to a dark results screen where a purple hexagon scales up with a springy bounce. Inside the hexagon, the user&#x27;s score rapidly counts up to its final value, accompanied by staggered text fades for the remaining game statistics.
 

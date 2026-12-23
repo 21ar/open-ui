@@ -14,11 +14,11 @@ Cream (1) · Food (1) · Handdrawn (1) · Identity (1) · Illustration (1) · Lo
 
 ## Input and response
 
-- [Motion 120](../../motion/120/DESIGN.md) · Motion is characterized by rapid-fire scene changes that sync to an implied beat, featuring a &#x27;stamped&#x27; loyalty card animation, scrolling brand patterns on packaging, and a playful character illustration that flickers between line art and filled states to create a hand-drawn feel.
+- [Motion 4008506982](../../references/4008506982/DESIGN.md) · Motion is characterized by rapid-fire scene changes that sync to an implied beat, featuring a &#x27;stamped&#x27; loyalty card animation, scrolling brand patterns on packaging, and a playful character illustration that flickers between line art and filled states to create a hand-drawn feel.
 
 ## Patterns to study
 
-### [Masani Pizza by Saint-Urbain](../../motion/120/DESIGN.md)
+### [Masani Pizza by Saint-Urbain](../../references/4008506982/DESIGN.md)
 
 [<img src="../../../library/by-app/Masani%20Pizza/motion/120-masani-pizza-by-saint-urbain/image-1.png" width="184" alt="Reference">](../../../library/by-app/Masani%20Pizza/motion/120-masani-pizza-by-saint-urbain/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#791619` `#FCFCFC` `#AB8974`
 
 ## All examples
 
-- [Motion 120 · Masani Pizza by Saint-Urbain](../../motion/120/DESIGN.md) · [Video](../../../library/by-app/Masani%20Pizza/motion/120-masani-pizza-by-saint-urbain/video.mp4)
+- [Motion 4008506982 · Masani Pizza by Saint-Urbain](../../references/4008506982/DESIGN.md) · [Video](../../../library/by-app/Masani%20Pizza/motion/120-masani-pizza-by-saint-urbain/video.mp4)

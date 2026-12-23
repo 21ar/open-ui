@@ -1,4 +1,4 @@
-# Shots 0103 · Black Splash · Poster
+# Shots 1667525811 · Black Splash · Poster
 
 <img src="../../../library/by-app/Black/shots/0103-black-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0103 · Black Splash](../../shots/0103/DESIGN.md)
+- Poster · [Shots 1667525811 · Black Splash](../../references/1667525811/DESIGN.md)
 
 This splash screen animation begins with a minimal, three-segmented rotating loader on a solid black background. As the app finishes loading, the loader segments dynamically expand and morph into a stylized, geometric text logo reading &#x27;BLACK&#x27;. The transition is sharp and precise, utilizing fine lines that draw themselves and snap into place, creating a premium and futuristic aesthetic.
 

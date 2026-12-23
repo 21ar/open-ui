@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-2060)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1962185361)
 
-# Shots 2060 · District No Internet Connection Empty State Animation
+# Shots 1962185361 · District No Internet Connection Empty State Animation
 
 [<img src="../../../library/by-app/District/shots/2060-district-no-internet-connection-empty-state-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/2060-district-no-internet-connection-empty-state-animation/video.mp4)
 

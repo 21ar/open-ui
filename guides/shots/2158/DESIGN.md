@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-2158)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1781632465)
 
-# Shots 2158 · Duolingo Year in Review League Trophy Carousel Animation
+# Shots 1781632465 · Duolingo Year in Review League Trophy Carousel Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2158-duolingo-year-in-review-league-trophy-carousel-animation/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Plays is a motion design tool for creators, marketers, and designers to build animations and edit visual content. The interface features a lively splash screen with spinning geometric shapes that transition into a centered brand logo reveal.
 
+**OpenUI reference:** 2146488424
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.92 s
@@ -16,7 +18,7 @@ Fade (1) · Icon (1) · Idle Animation (1) · Illustration (1) · Intro (1) · L
 
 ## Patterns to study
 
-### [Plays Splash](../../shots/0132/DESIGN.md)
+### [Plays Splash](../../references/1024173820/DESIGN.md)
 
 [<img src="../../../library/by-app/Plays/shots/0132-plays-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Plays/shots/0132-plays-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#010002` `#343135` `#000001`
 
 ## All examples
 
-- [Shots 0132 · Plays Splash](../../shots/0132/DESIGN.md) · [Video](../../../library/by-app/Plays/shots/0132-plays-splash/video.mp4)
+- [Shots 1024173820 · Plays Splash](../../references/1024173820/DESIGN.md) · [Video](../../../library/by-app/Plays/shots/0132-plays-splash/video.mp4)

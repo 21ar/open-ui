@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1614)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1039069603)
 
-# Shots 1614 · The Outsiders Sleep Consistency Graph Slide Interaction
+# Shots 1039069603 · The Outsiders Sleep Consistency Graph Slide Interaction
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/video.mp4)
 

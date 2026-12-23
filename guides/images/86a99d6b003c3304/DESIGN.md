@@ -1,4 +1,4 @@
-# Shots 0139 · Ahead Stats to Commit to Pricing · Poster
+# Shots 1317234982 · Ahead Stats to Commit to Pricing · Poster
 
 <img src="../../../library/by-app/Ahead/shots/0139-ahead-stats-to-commit-to-pricing/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0139 · Ahead Stats to Commit to Pricing](../../shots/0139/DESIGN.md)
+- Poster · [Shots 1317234982 · Ahead Stats to Commit to Pricing](../../references/1317234982/DESIGN.md)
 
 This onboarding flow in the Ahead app guides users through stats, testimonials, a unique commitment step, and pricing. The screens transition with smooth horizontal slides. On the stats screen, testimonial cards can be swiped horizontally with a springy, snapping carousel behavior. To build commitment, users are asked to draw a happy face on a canvas, which dynamically tracks their finger strokes before unlocking the primary button. The final pricing screen features a grid of animated mascot illustrations that blink and wiggle, creating a delightful and engaging experience.
 

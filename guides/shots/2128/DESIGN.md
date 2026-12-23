@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-2128)
+[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1295500284)
 
-# Shots 2128 · Runmo Drag to Adjust Distance Wheel Interaction
+# Shots 1295500284 · Runmo Drag to Adjust Distance Wheel Interaction
 
 [<img src="../../../library/by-app/Runmo/shots/2128-runmo-drag-to-adjust-distance-wheel-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runmo/shots/2128-runmo-drag-to-adjust-distance-wheel-interaction/video.mp4)
 

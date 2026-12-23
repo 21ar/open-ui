@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0042)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1492232941)
 
-# Shots 0042 · Airbnb Icons Countdown
+# Shots 1492232941 · Airbnb Icons Countdown
 
 [<img src="../../../library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/video.mp4)
 

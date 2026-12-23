@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Likeweiß](../../apps/likewei-52815883/DESIGN.md)
-- Supporting image · [Motion 160 · Likeweiß by Olssøn Barbieri](../../motion/160/DESIGN.md)
+- Supporting image · [Motion 4606717684 · Likeweiß by Olssøn Barbieri](../../references/4606717684/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

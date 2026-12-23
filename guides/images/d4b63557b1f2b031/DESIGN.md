@@ -1,4 +1,4 @@
-# Shots 0965 · Apple Stocks Ticker Tape Scroll Interaction · Poster
+# Shots 1900297151 · Apple Stocks Ticker Tape Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0965 · Apple Stocks Ticker Tape Scroll Interaction](../../shots/0965/DESIGN.md)
+- Poster · [Shots 1900297151 · Apple Stocks Ticker Tape Scroll Interaction](../../references/1900297151/DESIGN.md)
 
 A horizontal scrolling ticker tape at the top of the screen displays stock symbols, prices, and daily changes. Users can swipe or drag horizontally to manually explore the list. The movement features smooth momentum deceleration, allowing users to flick through multiple stocks quickly and naturally, maintaining a high-performance feel.
 

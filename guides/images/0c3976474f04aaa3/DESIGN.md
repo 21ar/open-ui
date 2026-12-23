@@ -1,4 +1,4 @@
-# Shots 1033 · Currency Converter Keyboard Morph Interaction · Poster
+# Shots 1990049617 · Currency Converter Keyboard Morph Interaction · Poster
 
 <img src="../../../library/by-app/Currency%20Converter/shots/1033-currency-converter-keyboard-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1033 · Currency Converter Keyboard Morph Interaction](../../shots/1033/DESIGN.md)
+- Poster · [Shots 1990049617 · Currency Converter Keyboard Morph Interaction](../../references/1990049617/DESIGN.md)
 
 This interaction showcases a highly polished transition in a currency converter app. Tapping the checkmark icon slides the red numeric keyboard down, smoothly expanding the main content area to reveal a &#x27;Favorites&#x27; list with an additional currency card (AED) and a call-to-action banner. Tapping on a currency card in the list slides the keyboard back up, morphing the layout back into a focused two-currency converter view. The motion uses subtle spring physics and staggered entry for the list items, maintaining spatial consistency and context throughout the transition.
 

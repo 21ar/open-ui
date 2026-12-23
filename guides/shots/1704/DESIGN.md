@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1704)
+[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1860547486)
 
-# Shots 1704 · Quartr Preferences Checkbox Pulse Interaction
+# Shots 1860547486 · Quartr Preferences Checkbox Pulse Interaction
 
 [<img src="../../../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/video.mp4)
 

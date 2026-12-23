@@ -8,6 +8,8 @@
 
 Pika is a social networking app for turning selfies into AI videos and memes. The onboarding screen places a static login sheet over a background video showcase.
 
+**OpenUI reference:** 2851458014
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 10.55 s
@@ -16,7 +18,7 @@ AI (1) · Bottom Sheet (1) · Button (1) · Fade (1) · Onboarding (1) · Sequen
 
 ## Patterns to study
 
-### [Pika Video Onboarding](../../shots/1644/DESIGN.md)
+### [Pika Video Onboarding](../../references/1382985478/DESIGN.md)
 
 [<img src="../../../library/by-app/Pika/shots/1644-pika-video-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#C9CABF` `#6C6C69` `#2C3555`
 
 ## All examples
 
-- [Shots 1644 · Pika Video Onboarding](../../shots/1644/DESIGN.md) · [Video](../../../library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4)
+- [Shots 1382985478 · Pika Video Onboarding](../../references/1382985478/DESIGN.md) · [Video](../../../library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4)

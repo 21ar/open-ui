@@ -1,4 +1,4 @@
-# Shots 1620 · Duolingo Anime Lesson Complete Animation · Poster
+# Shots 1188759515 · Duolingo Anime Lesson Complete Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1620-duolingo-anime-lesson-complete-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1620 · Duolingo Anime Lesson Complete Animation](../../shots/1620/DESIGN.md)
+- Poster · [Shots 1188759515 · Duolingo Anime Lesson Complete Animation](../../references/1188759515/DESIGN.md)
 
 Upon lesson completion, the background stripes fade as the anime mascot shrinks into a floating idle state with sparkling stars. A card and action button slide up from the bottom, and the card then expands horizontally to reveal additional performance stats that stagger in with bouncy scale animations and counting numbers.
 

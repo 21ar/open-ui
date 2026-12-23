@@ -1,4 +1,4 @@
-# App Sites 093 · Graphical Header Pill Tap Interaction · Poster
+# App Sites 3974087381 · Graphical Header Pill Tap Interaction · Poster
 
 <img src="../../../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 093 · Graphical Header Pill Tap Interaction](../../appsites/093/DESIGN.md)
+- Poster · [App Sites 3974087381 · Graphical Header Pill Tap Interaction](../../references/3974087381/DESIGN.md)
 
 In this dynamic hero text section, key words within the statement are enclosed inside pill-shaped inline buttons. Tapping any pill cycles through alternative options (e.g., switching from &#x27;components&#x27; to &#x27;colors&#x27;, or &#x27;Cursor&#x27; to &#x27;ChatGPT&#x27;). As the content updates, the pill background smoothly resizes and crossfades its text and icon, cleanly reflowing the surrounding sentence structure.
 

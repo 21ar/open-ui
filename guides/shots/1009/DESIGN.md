@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [UNO](../../apps/uno-e85bdb62/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1009)
+[Open UI](../../../README.md) · [UNO](../../apps/uno-e85bdb62/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1002800680)
 
-# Shots 1009 · UNO Shuffle Cards Animation
+# Shots 1002800680 · UNO Shuffle Cards Animation
 
 [<img src="../../../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/video.mp4)
 

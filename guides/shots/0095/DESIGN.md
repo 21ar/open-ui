@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0095)
+[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1523750695)
 
-# Shots 0095 · Timepage Theme Selection Interaction
+# Shots 1523750695 · Timepage Theme Selection Interaction
 
 [<img src="../../../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4)
 

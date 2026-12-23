@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Qalta](../../apps/qalta-d739219a/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1757)
+[Open UI](../../../README.md) · [Qalta](../../apps/qalta-d739219a/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1217758847)
 
-# Shots 1757 · Qalta Intro Gradient Background Animation
+# Shots 1217758847 · Qalta Intro Gradient Background Animation
 
 [<img src="../../../library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/video.mp4)
 

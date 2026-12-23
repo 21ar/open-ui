@@ -1,4 +1,4 @@
-# Shots 1711 · Wabi Invite Code Interaction · Poster
+# Shots 1904554157 · Wabi Invite Code Interaction · Poster
 
 <img src="../../../library/by-app/Wabi/shots/1711-wabi-invite-code-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1711 · Wabi Invite Code Interaction](../../shots/1711/DESIGN.md)
+- Poster · [Shots 1904554157 · Wabi Invite Code Interaction](../../references/1904554157/DESIGN.md)
 
 On the invite code screen, once the six-digit code is filled, a dark &#x27;Next&#x27; button slides up into the bottom-right corner. Tapping this button triggers a smooth morphing transition: the wide pill-shaped button shrinks horizontally into a small, rounded square, while its text and arrow icon fade out to reveal a minimalist loading dot animation. This transition uses spring physics to give the button a tactile, elastic feel as it compresses into its loading state.
 

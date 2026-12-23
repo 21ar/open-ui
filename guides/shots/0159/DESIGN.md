@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0159)
+[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1934361177)
 
-# Shots 0159 · Not Boring Vibes Permissions
+# Shots 1934361177 · Not Boring Vibes Permissions
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/video.mp4)
 

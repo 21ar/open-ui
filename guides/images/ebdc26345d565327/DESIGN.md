@@ -1,4 +1,4 @@
-# Shots 0435 · Nike Run Club Watch Start Workout Timer · Poster
+# Shots 1990486320 · Nike Run Club Watch Start Workout Timer · Poster
 
 <img src="../../../library/by-app/Nike%20Run%20Club/shots/0435-nike-run-club-watch-start-workout-timer/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0435 · Nike Run Club Watch Start Workout Timer](../../shots/0435/DESIGN.md)
+- Poster · [Shots 1990486320 · Nike Run Club Watch Start Workout Timer](../../references/1990486320/DESIGN.md)
 
 Upon tapping the prominent green &quot;START&quot; button, the circular button rapidly scales up to fill the screen, transitioning into a bold, full-screen countdown. The numbers &quot;3&quot;, &quot;2&quot;, and &quot;1&quot; scale up and fade out in a snappy, rhythmic sequence, creating a high-energy transition. Once the countdown completes, the active workout dashboard fades into view, immediately starting the timer and displaying live metrics like distance and heart rate.
 

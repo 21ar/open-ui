@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Marriott Bonvoy](../../apps/marriott-bonvoy-dbbf8c3a/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0737)
+[Open UI](../../../README.md) · [Marriott Bonvoy](../../apps/marriott-bonvoy-dbbf8c3a/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1436237587)
 
-# Shots 0737 · Marriott Bonvoy Splash
+# Shots 1436237587 · Marriott Bonvoy Splash
 
 [<img src="../../../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4)
 

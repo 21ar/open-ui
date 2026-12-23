@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1928)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1212462517)
 
-# Shots 1928 · Spotify BTS ARMY Campaign 3D Intro Play Message Interaction
+# Shots 1212462517 · Spotify BTS ARMY Campaign 3D Intro Play Message Interaction
 
 [<img src="../../../library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/video.mp4)
 

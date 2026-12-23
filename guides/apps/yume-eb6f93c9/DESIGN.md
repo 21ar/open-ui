@@ -8,6 +8,8 @@
 
 Yume is a dream journal app for recording nighttime thoughts through text, voice notes, and quick sketches. The interface treats entries like physical notebooks with skeuomorphic three-dimensional book covers. Tapping a cover rotates the book open, while list transitions scale and tilt the book objects with spring physics as panels open.
 
+**OpenUI reference:** 2441918721
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 3.17 s
@@ -16,24 +18,24 @@ Yume is a dream journal app for recording nighttime thoughts through text, voice
 
 ## Input and response
 
-- [Shots 1491](../../shots/1491/DESIGN.md) · When the user transitions from an input state to a viewing state, the keyboard slides down while the card simultaneously scales up and rotates slightly along its Y-axis.
-- [Shots 1492](../../shots/1492/DESIGN.md) · Upon tapping, the book&#x27;s front cover rotates 180 degrees along its spine, transitioning the view from a closed cover to an open page layout.
+- [Shots 1809100156](../../references/1809100156/DESIGN.md) · When the user transitions from an input state to a viewing state, the keyboard slides down while the card simultaneously scales up and rotates slightly along its Y-axis.
+- [Shots 1613790313](../../references/1613790313/DESIGN.md) · Upon tapping, the book&#x27;s front cover rotates 180 degrees along its spine, transitioning the view from a closed cover to an open page layout.
 
 ## Patterns to study
 
-### [Yume 3D Book Scale In Slide Out Interaction](../../shots/1508/DESIGN.md)
+### [Yume 3D Book Scale In Slide Out Interaction](../../references/1502617222/DESIGN.md)
 
 [<img src="../../../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4)
 
 When transitioning out of the single journal entry view, the open 3D book card smoothly scales down and recedes with spatial depth. Simultaneously, the header title slides down into view while a calendar widget animates up from the bottom edge. The 3D book element retains realistic paper textures, subtle center spine shading, and page curvature throughout the scale transition.
 
-### [Yume Intro 3D Book Open Interaction](../../shots/1492/DESIGN.md)
+### [Yume Intro 3D Book Open Interaction](../../references/1613790313/DESIGN.md)
 
 [<img src="../../../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4)
 
 In this onboarding sequence, a closed 3D book sits against a starry backdrop. Upon tapping, the book&#x27;s front cover rotates 180 degrees along its spine, transitioning the view from a closed cover to an open page layout. The animation uses 3D perspective to create depth, accompanied by a subtle scale-up of the entire book element. As the book opens, the internal text content fades in, and the instructional header text updates to reflect the new state.
 
-### [Yume 3D Book Scale Interaction](../../shots/1491/DESIGN.md)
+### [Yume 3D Book Scale Interaction](../../references/1809100156/DESIGN.md)
 
 [<img src="../../../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#A5A2A6` `#1B191D` `#2F2D30`
 
 ## All examples
 
-- [Shots 1508 · Yume 3D Book Scale In Slide Out Interaction](../../shots/1508/DESIGN.md) · [Video](../../../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4)
-- [Shots 1492 · Yume Intro 3D Book Open Interaction](../../shots/1492/DESIGN.md) · [Video](../../../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4)
-- [Shots 1491 · Yume 3D Book Scale Interaction](../../shots/1491/DESIGN.md) · [Video](../../../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4)
+- [Shots 1502617222 · Yume 3D Book Scale In Slide Out Interaction](../../references/1502617222/DESIGN.md) · [Video](../../../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4)
+- [Shots 1613790313 · Yume Intro 3D Book Open Interaction](../../references/1613790313/DESIGN.md) · [Video](../../../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4)
+- [Shots 1809100156 · Yume 3D Book Scale Interaction](../../references/1809100156/DESIGN.md) · [Video](../../../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4)

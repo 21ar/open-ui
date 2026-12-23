@@ -8,6 +8,8 @@
 
 Unsplash is a photo and video app that gives users access to free high resolution images. The app uses long press gestures to open quick action menus and celebratory confetti overlays for photo submissions.
 
+**OpenUI reference:** 2053223228
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 5.89 s
@@ -16,25 +18,25 @@ Button (3) · Fade (3) · Gallery (3) · Scroll (3) · Card (2) · Drag (2) · G
 
 ## Input and response
 
-- [Shots 0799](../../shots/0799/DESIGN.md) · An introductory screen featuring a three-column masonry photo grid that automatically scrolls at staggered speeds.
-- [Shots 0802](../../shots/0802/DESIGN.md) · When a user long-presses an image to reveal quick actions and then drags their finger towards the bottom-left corner to cancel, a dark circular quadrant expands dynamically from the corner.
-- [Shots 0805](../../shots/0805/DESIGN.md) · When a user performs a long-press (hold) gesture on an image card within the Unsplash gallery, the card itself shrinks slightly to create depth while three circular action buttons (download, add, and like) scale up and fade in.
+- [Shots 1857614114](../../references/1857614114/DESIGN.md) · An introductory screen featuring a three-column masonry photo grid that automatically scrolls at staggered speeds.
+- [Shots 1928029188](../../references/1928029188/DESIGN.md) · When a user long-presses an image to reveal quick actions and then drags their finger towards the bottom-left corner to cancel, a dark circular quadrant expands dynamically from the corner.
+- [Shots 1687563344](../../references/1687563344/DESIGN.md) · When a user performs a long-press (hold) gesture on an image card within the Unsplash gallery, the card itself shrinks slightly to create depth while three circular action buttons (download, add, and like) scale up and fade in.
 
 ## Patterns to study
 
-### [Unsplash Long Press Download Interaction](../../shots/0802/DESIGN.md)
+### [Unsplash Long Press Download Interaction](../../references/1928029188/DESIGN.md)
 
 [<img src="../../../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/video.mp4)
 
 When a user long-presses an image to reveal quick actions and then drags their finger towards the bottom-left corner to cancel, a dark circular quadrant expands dynamically from the corner. As the drag approaches the target, a white progress arc draws along the edge of the circular zone, providing clear visual feedback that the cancel action is being primed. Releasing the drag collapses the cancel zone smoothly back into the corner, dismissing the quick actions.
 
-### [Unsplash Intro Animated Carousel](../../shots/0799/DESIGN.md)
+### [Unsplash Intro Animated Carousel](../../references/1857614114/DESIGN.md)
 
 [<img src="../../../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/image-0.png" width="184" alt="Reference">](../../../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4)
 
 An introductory screen featuring a three-column masonry photo grid that automatically scrolls at staggered speeds. The columns move vertically in opposing directions, creating a dynamic, parallax-like depth that showcases a diverse range of photography. Below the animated gallery, static onboarding text and a prominent &#x27;Start browsing&#x27; button guide the user into the app.
 
-### [Unsplash Submit Confetti](../../shots/0894/DESIGN.md)
+### [Unsplash Submit Confetti](../../references/1983142825/DESIGN.md)
 
 [<img src="../../../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/image-0.png" width="184" alt="Reference">](../../../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4)
 
@@ -52,7 +54,7 @@ Frequently sampled colors across the clips include `#140F11` `#131114` `#470603`
 
 ## All examples
 
-- [Shots 0894 · Unsplash Submit Confetti](../../shots/0894/DESIGN.md) · [Video](../../../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4)
-- [Shots 0805 · Unsplash Long Press Actions Interaction](../../shots/0805/DESIGN.md) · [Video](../../../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/video.mp4)
-- [Shots 0802 · Unsplash Long Press Download Interaction](../../shots/0802/DESIGN.md) · [Video](../../../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/video.mp4)
-- [Shots 0799 · Unsplash Intro Animated Carousel](../../shots/0799/DESIGN.md) · [Video](../../../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4)
+- [Shots 1983142825 · Unsplash Submit Confetti](../../references/1983142825/DESIGN.md) · [Video](../../../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4)
+- [Shots 1687563344 · Unsplash Long Press Actions Interaction](../../references/1687563344/DESIGN.md) · [Video](../../../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/video.mp4)
+- [Shots 1928029188 · Unsplash Long Press Download Interaction](../../references/1928029188/DESIGN.md) · [Video](../../../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/video.mp4)
+- [Shots 1857614114 · Unsplash Intro Animated Carousel](../../references/1857614114/DESIGN.md) · [Video](../../../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4)

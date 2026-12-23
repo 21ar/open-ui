@@ -1,4 +1,4 @@
-# Shots 0492 · Dtd Sounds Pomodoro Timer Slider Interaction · Poster
+# Shots 1934932376 · Dtd Sounds Pomodoro Timer Slider Interaction · Poster
 
 <img src="../../../library/by-app/Dtd%20Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0492 · Dtd Sounds Pomodoro Timer Slider Interaction](../../shots/0492/DESIGN.md)
+- Poster · [Shots 1934932376 · Dtd Sounds Pomodoro Timer Slider Interaction](../../references/1934932376/DESIGN.md)
 
 This interaction showcases a highly tactile Pomodoro timer setup. When adjusting the duration, dragging the horizontal slider thumb triggers a smooth, blurred crossfade animation of the timer digits. Tapping &#x27;Start&#x27; transitions the interface into a focused state with a countdown widget. To prevent accidental cancellation, stopping the timer requires a long-press gesture on the &#x27;Hold to Stop Focus&#x27; button, which visually fills a red progress ring around its icon before resetting the screen.
 

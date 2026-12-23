@@ -14,7 +14,7 @@ Brown (1) · Food (1) · Geometric (1) · Identity (1) · Logo (1) · Motion (1)
 
 ## Patterns to study
 
-### [Gaidelis by Sons &amp; Daughters ID](../../motion/102/DESIGN.md)
+### [Gaidelis by Sons &amp; Daughters ID](../../references/4474634344/DESIGN.md)
 
 [<img src="../../../library/by-app/Gaidelis/motion/102-gaidelis-by-sons-daughters-id/image-2.png" width="184" alt="Reference">](../../../library/by-app/Gaidelis/motion/102-gaidelis-by-sons-daughters-id/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDF8CF` `#FC800A` `#FC800B`
 
 ## All examples
 
-- [Motion 102 · Gaidelis by Sons &amp; Daughters ID](../../motion/102/DESIGN.md) · [Video](../../../library/by-app/Gaidelis/motion/102-gaidelis-by-sons-daughters-id/video.mp4)
+- [Motion 4474634344 · Gaidelis by Sons &amp; Daughters ID](../../references/4474634344/DESIGN.md) · [Video](../../../library/by-app/Gaidelis/motion/102-gaidelis-by-sons-daughters-id/video.mp4)

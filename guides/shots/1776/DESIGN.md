@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1776)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1610330428)
 
-# Shots 1776 · Swiggy How India Swiggy&#x27;d 2025 Intro Animation
+# Shots 1610330428 · Swiggy How India Swiggy&#x27;d 2025 Intro Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1776-swiggy-how-india-swiggy-d-2025-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1776-swiggy-how-india-swiggy-d-2025-intro-animation/video.mp4)
 

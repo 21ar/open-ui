@@ -1,4 +1,4 @@
-# Motion 052 · PayPal by Pentagram · Poster
+# Motion 4740421785 · PayPal by Pentagram · Poster
 
 <img src="../../../library/by-app/PayPal/motion/052-paypal-by-pentagram/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 052 · PayPal by Pentagram](../../motion/052/DESIGN.md)
+- Poster · [Motion 4740421785 · PayPal by Pentagram](../../references/4740421785/DESIGN.md)
 
 Pentagram&#x27;s PayPal brand refresh centers on high-contrast condensed sans typography, a simplified interlocking &#x27;P&#x27; monogram, and a vibrant multi-blue palette. Motion across the identity relies on crisp vertical slides, modular typographic stacking, rhythmic billboard shifts, and clean app confirmation transitions.
 

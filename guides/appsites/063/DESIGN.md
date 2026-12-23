@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Steve Jobs Archive](../../apps/the-steve-jobs-archive-b1dbf1a7/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-063)
+[Open UI](../../../README.md) · [The Steve Jobs Archive](../../apps/the-steve-jobs-archive-b1dbf1a7/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3356728670)
 
-# App Sites 063 · The Steve Jobs Archive Chapter Scroll Zoom Interaction
+# App Sites 3356728670 · The Steve Jobs Archive Chapter Scroll Zoom Interaction
 
 [<img src="../../../library/by-app/The%20Steve%20Jobs%20Archive/appsites/063-the-steve-jobs-archive-chapter-scroll-zoom-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/The%20Steve%20Jobs%20Archive/appsites/063-the-steve-jobs-archive-chapter-scroll-zoom-interaction/video.mp4)
 

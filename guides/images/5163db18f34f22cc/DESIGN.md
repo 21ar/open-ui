@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [QT Hotels](../../apps/qt-hotels-157d73e3/DESIGN.md)
-- Supporting image · [Motion 013 · QT Hotels by Houston Group](../../motion/013/DESIGN.md)
+- Supporting image · [Motion 4658381189 · QT Hotels by Houston Group](../../references/4658381189/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

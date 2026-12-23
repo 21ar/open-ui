@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0595)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1341239846)
 
-# Shots 0595 · Monopoly Go Menu Tooltip Animation
+# Shots 1341239846 · Monopoly Go Menu Tooltip Animation
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0595-monopoly-go-menu-tooltip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0595-monopoly-go-menu-tooltip-animation/video.mp4)
 

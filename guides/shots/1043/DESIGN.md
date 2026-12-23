@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sortd](../../apps/sortd-671110f1/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1043)
+[Open UI](../../../README.md) · [Sortd](../../apps/sortd-671110f1/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1988651226)
 
-# Shots 1043 · Sortd Intro Text Typewriter Animation
+# Shots 1988651226 · Sortd Intro Text Typewriter Animation
 
 [<img src="../../../library/by-app/Sortd/shots/1043-sortd-intro-text-typewriter-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sortd/shots/1043-sortd-intro-text-typewriter-animation/video.mp4)
 

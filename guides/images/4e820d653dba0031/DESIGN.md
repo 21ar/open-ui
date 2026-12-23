@@ -1,4 +1,4 @@
-# Shots 0189 · Supersonic Set Reminder Sheet · Poster
+# Shots 1011466225 · Supersonic Set Reminder Sheet · Poster
 
 <img src="../../../library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0189 · Supersonic Set Reminder Sheet](../../shots/0189/DESIGN.md)
+- Poster · [Shots 1011466225 · Supersonic Set Reminder Sheet](../../references/1011466225/DESIGN.md)
 
 A bottom sheet prompt features a 3D bell illustration and text. After a brief delay, the action buttons (&#x27;Skip&#x27; and &#x27;Yes, Remind Me&#x27;) slide up from the bottom of the screen with a springy overshoot, settling into place. This staggered entry focuses user attention on the message before presenting the choices.
 

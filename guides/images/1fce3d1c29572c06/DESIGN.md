@@ -1,4 +1,4 @@
-# Shots 2003 · Picky Card Scan Sort Interaction · Poster
+# Shots 1953047686 · Picky Card Scan Sort Interaction · Poster
 
 <img src="../../../library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2003 · Picky Card Scan Sort Interaction](../../shots/2003/DESIGN.md)
+- Poster · [Shots 1953047686 · Picky Card Scan Sort Interaction](../../references/1953047686/DESIGN.md)
 
 The interaction begins with two polaroid-style cards sliding in from the left and right edges of the screen to meet in the center. Once centered, the cards enter a continuous shuffling loop where the front card slides out to the side and tucks behind the back card, creating a sorting or scanning effect. Below the cards, the text Reading vibes... features a subtle pulsing animation on the trailing ellipsis. The overall motion uses spring physics to create a tactile, physical feel against a soft cloud background.
 

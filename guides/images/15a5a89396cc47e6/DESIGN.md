@@ -1,4 +1,4 @@
-# App Sites 009 · Nothing to Watch Voronoi Diagram Swipe Interaction · Poster
+# App Sites 3796786302 · Nothing to Watch Voronoi Diagram Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Nothing%20to%20Watch/appsites/009-nothing-to-watch-voronoi-diagram-swipe-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 009 · Nothing to Watch Voronoi Diagram Swipe Interaction](../../appsites/009/DESIGN.md)
+- Poster · [App Sites 3796786302 · Nothing to Watch Voronoi Diagram Swipe Interaction](../../references/3796786302/DESIGN.md)
 
 An interactive movie visualizer for discovering movies. A full-screen grid of poster thumbnails warps dynamically under touch or cursor drag using a spherical fisheye lens distortion effect. As the center item magnifies, title and genre tags dynamically update at the top of the viewport. Tapping a focused item smoothly opens a dark modal overlay displaying plot summaries and external links.
 

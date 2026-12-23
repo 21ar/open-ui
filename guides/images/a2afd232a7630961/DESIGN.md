@@ -1,4 +1,4 @@
-# Shots 2186 · Plasma Referral Code Input Box Animation · Poster
+# Shots 1988990744 · Plasma Referral Code Input Box Animation · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2186 · Plasma Referral Code Input Box Animation](../../shots/2186/DESIGN.md)
+- Poster · [Shots 1988990744 · Plasma Referral Code Input Box Animation](../../references/1988990744/DESIGN.md)
 
 During onboarding, tapping the keyboard populates a 6-character referral code input field. Each character enters its designated slot smoothly while a floating suggestion pill below updates dynamically to match the current input string.
 

@@ -8,6 +8,8 @@
 
 Cassette is a photo and video app for viewing home videos organized by year and album. The interface uses a skeuomorphic interaction where a VHS tape card slides into a virtual player when tapped.
 
+**OpenUI reference:** 2843207220
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.50 s
@@ -16,11 +18,11 @@ Button (1) · Card (1) · Easter Egg (1) · Gallery (1) · Morph (1) · Player (
 
 ## Input and response
 
-- [Shots 1529](../../shots/1529/DESIGN.md) · When a user taps a VHS tape card from the grid, the card animates upwards, rotating and scaling to align perfectly with the slot of a skeuomorphic VHS player.
+- [Shots 1936996608](../../references/1936996608/DESIGN.md) · When a user taps a VHS tape card from the grid, the card animates upwards, rotating and scaling to align perfectly with the slot of a skeuomorphic VHS player.
 
 ## Patterns to study
 
-### [Cassette Pick VHS Slide Interaction](../../shots/1529/DESIGN.md)
+### [Cassette Pick VHS Slide Interaction](../../references/1936996608/DESIGN.md)
 
 [<img src="../../../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#371F2B` `#D5D1D2`
 
 ## All examples
 
-- [Shots 1529 · Cassette Pick VHS Slide Interaction](../../shots/1529/DESIGN.md) · [Video](../../../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4)
+- [Shots 1936996608 · Cassette Pick VHS Slide Interaction](../../references/1936996608/DESIGN.md) · [Video](../../../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4)

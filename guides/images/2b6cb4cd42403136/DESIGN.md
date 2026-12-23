@@ -1,4 +1,4 @@
-# Shots 0805 · Unsplash Long Press Actions Interaction · Poster
+# Shots 1687563344 · Unsplash Long Press Actions Interaction · Poster
 
 <img src="../../../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0805 · Unsplash Long Press Actions Interaction](../../shots/0805/DESIGN.md)
+- Poster · [Shots 1687563344 · Unsplash Long Press Actions Interaction](../../references/1687563344/DESIGN.md)
 
 When a user performs a long-press (hold) gesture on an image card within the Unsplash gallery, the card itself shrinks slightly to create depth while three circular action buttons (download, add, and like) scale up and fade in. The buttons animate with a delightful springy overshoot and a subtle staggered delay, drawing immediate focus to the available interactions. Upon releasing the hold, the buttons quickly scale down and disappear, and the card returns to its original size.
 

@@ -8,6 +8,8 @@
 
 Vantage is a calendar app that uses visual cues like colors and stacks to help users organize their schedules. The app features tactile 3D perspective calendar scrolls and edge swipe transitions to move between different schedule and task views.
 
+**OpenUI reference:** 2991634189
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 9.19 s
@@ -16,18 +18,18 @@ Calendar (2) · Reveal (2) · Tap (2) · 3D (1) · Card (1) · Card Stack (1) ·
 
 ## Input and response
 
-- [Shots 0284](../../shots/0284/DESIGN.md) · Scrolling vertically scrubs through the dates, scaling and fading cards as they recede into the distance or advance forward.
-- [Shots 0285](../../shots/0285/DESIGN.md) · Shortly after, a secondary, smaller &#x27;Tap anywhere&#x27; call-to-action text fades in at the bottom, guiding the user to proceed.
+- [Shots 1137626008](../../references/1137626008/DESIGN.md) · Scrolling vertically scrubs through the dates, scaling and fading cards as they recede into the distance or advance forward.
+- [Shots 1500809521](../../references/1500809521/DESIGN.md) · Shortly after, a secondary, smaller &#x27;Tap anywhere&#x27; call-to-action text fades in at the bottom, guiding the user to proceed.
 
 ## Patterns to study
 
-### [Vantage Calendar Swipes](../../shots/0284/DESIGN.md)
+### [Vantage Calendar Swipes](../../references/1137626008/DESIGN.md)
 
 [<img src="../../../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/image-0.png" width="184" alt="Reference">](../../../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/video.mp4)
 
 This interaction showcases a unique 3D calendar interface where days are stacked as perspective cards. Scrolling vertically scrubs through the dates, scaling and fading cards as they recede into the distance or advance forward. Swiping horizontally from the screen edges reveals adjacent panels: a vertical schedule timeline on the right, and a task/to-do setup screen on the left. The transitions are snappy and responsive, utilizing 3D depth and clean masking to separate views.
 
-### [Vantage Splash](../../shots/0285/DESIGN.md)
+### [Vantage Splash](../../references/1500809521/DESIGN.md)
 
 [<img src="../../../library/by-app/Vantage/shots/0285-vantage-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Vantage/shots/0285-vantage-splash/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#010002` `#000001` `#0C0609`
 
 ## All examples
 
-- [Shots 0285 · Vantage Splash](../../shots/0285/DESIGN.md) · [Video](../../../library/by-app/Vantage/shots/0285-vantage-splash/video.mp4)
-- [Shots 0284 · Vantage Calendar Swipes](../../shots/0284/DESIGN.md) · [Video](../../../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/video.mp4)
+- [Shots 1500809521 · Vantage Splash](../../references/1500809521/DESIGN.md) · [Video](../../../library/by-app/Vantage/shots/0285-vantage-splash/video.mp4)
+- [Shots 1137626008 · Vantage Calendar Swipes](../../references/1137626008/DESIGN.md) · [Video](../../../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/video.mp4)

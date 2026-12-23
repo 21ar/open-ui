@@ -1,4 +1,4 @@
-# App Sites 042 · Shopify Winter 26 3D Records Pop In Out Interaction · Poster
+# App Sites 3880990910 · Shopify Winter 26 3D Records Pop In Out Interaction · Poster
 
 <img src="../../../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 042 · Shopify Winter 26 3D Records Pop In Out Interaction](../../appsites/042/DESIGN.md)
+- Poster · [App Sites 3880990910 · Shopify Winter 26 3D Records Pop In Out Interaction](../../references/3880990910/DESIGN.md)
 
 A 3D stacked album card deck for Shopify Editions where individual edition cards pop out in three-dimensional space when selected or navigated. Selecting a card elevates and rotates it forward along the Z-axis while compressing the remaining deck downward with spring physics. Toggling between editions cleanly translates cards in and out of focus while adjusting layout action controls.
 

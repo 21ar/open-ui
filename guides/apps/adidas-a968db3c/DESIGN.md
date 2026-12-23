@@ -8,6 +8,8 @@
 
 Adidas is a shopping app that provides access to sneakers, sportswear, and exclusive apparel releases. The interactions use autoplaying story sequences with segmented progress bars, crossfading video backgrounds, and timed text message reveals.
 
+**OpenUI reference:** 2251126088
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 21.98 s
@@ -16,23 +18,23 @@ Fade (3) · Onboarding (3) · Button (2) · Intro (2) · Progress (2) · Sequenc
 
 ## Input and response
 
-- [Shots 1897](../../shots/1897/DESIGN.md) · When a user taps the primary action button, the current screen&#x27;s content fades out completely before the next screen&#x27;s elements fade in.
+- [Shots 1333912452](../../references/1333912452/DESIGN.md) · When a user taps the primary action button, the current screen&#x27;s content fades out completely before the next screen&#x27;s elements fade in.
 
 ## Patterns to study
 
-### [Adidas Onboarding Story Stepper Interaction](../../shots/1897/DESIGN.md)
+### [Adidas Onboarding Story Stepper Interaction](../../references/1333912452/DESIGN.md)
 
 [<img src="../../../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4)
 
 The onboarding flow uses a segmented progress bar at the top, reminiscent of social media stories, to guide users through permissions and preferences. When a user taps the primary action button, the current screen&#x27;s content fades out completely before the next screen&#x27;s elements fade in. This sequential fade-out and fade-in transition keeps the interface clean and focused, preventing visual overlap. System permission dialogs are triggered seamlessly between these transitions, and the final step presents a clean list of shopping preferences that instantly advances the user upon selection.
 
-### [Adidas Logo Splash to Intro Message Swipe Animation](../../shots/1895/DESIGN.md)
+### [Adidas Logo Splash to Intro Message Swipe Animation](../../references/1938604008/DESIGN.md)
 
 [<img src="../../../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4)
 
 The interaction begins with the iconic Adidas logo and a &#x27;Loading...&#x27; label centered on a black background. The logo and label fade out, leaving a blank black canvas. Shortly after, the first introductory message fades in with clean, all-caps typography. After a brief pause, this message fades out and is seamlessly replaced by a second onboarding prompt fading in. The sequence concludes with a final fade out to black, setting a premium, atmospheric tone for the onboarding flow.
 
-### [Adidas Intro Story Video Interaction](../../shots/1900/DESIGN.md)
+### [Adidas Intro Story Video Interaction](../../references/1292658349/DESIGN.md)
 
 [<img src="../../../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4)
 
@@ -50,6 +52,6 @@ Frequently sampled colors across the clips include `#000000` `#252525` `#040202`
 
 ## All examples
 
-- [Shots 1900 · Adidas Intro Story Video Interaction](../../shots/1900/DESIGN.md) · [Video](../../../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4)
-- [Shots 1897 · Adidas Onboarding Story Stepper Interaction](../../shots/1897/DESIGN.md) · [Video](../../../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4)
-- [Shots 1895 · Adidas Logo Splash to Intro Message Swipe Animation](../../shots/1895/DESIGN.md) · [Video](../../../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4)
+- [Shots 1292658349 · Adidas Intro Story Video Interaction](../../references/1292658349/DESIGN.md) · [Video](../../../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4)
+- [Shots 1333912452 · Adidas Onboarding Story Stepper Interaction](../../references/1333912452/DESIGN.md) · [Video](../../../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4)
+- [Shots 1938604008 · Adidas Logo Splash to Intro Message Swipe Animation](../../references/1938604008/DESIGN.md) · [Video](../../../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4)

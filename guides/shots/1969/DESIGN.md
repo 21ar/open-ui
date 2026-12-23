@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1969)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1036706732)
 
-# Shots 1969 · Duolingo Mega Chest Unlock Interaction
+# Shots 1036706732 · Duolingo Mega Chest Unlock Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/video.mp4)
 

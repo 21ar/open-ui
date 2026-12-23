@@ -1,4 +1,4 @@
-# Shots 0127 · Monopoly Go Free Cash · Poster
+# Shots 1712959032 · Monopoly Go Free Cash · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0127-monopoly-go-free-cash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0127 · Monopoly Go Free Cash](../../shots/0127/DESIGN.md)
+- Poster · [Shots 1712959032 · Monopoly Go Free Cash](../../references/1712959032/DESIGN.md)
 
 Upon tapping a free reward pack, the background dims as a massive burst of colorful, stylized Monopoly cash bills explodes from the center of the screen. The bills scale up, rotate, and scatter outwards in a dynamic 3D-like confetti shower. Simultaneously, &#x27;LET&#x27;S GO!&#x27; and the reward amount &#x27;44,000,000&#x27; scale up with a bouncy spring effect. As the confetti clears and the overlay fades, the main screen&#x27;s cash counter rapidly ticks up to reflect the newly claimed balance.
 

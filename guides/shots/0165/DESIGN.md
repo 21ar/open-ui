@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0165)
+[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1783996583)
 
-# Shots 0165 · Not Boring Vibes Presence Meter Interaction
+# Shots 1783996583 · Not Boring Vibes Presence Meter Interaction
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/video.mp4)
 

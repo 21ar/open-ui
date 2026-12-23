@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BIXI](../../apps/bixi-431f6e1d/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-058)
+[Open UI](../../../README.md) · [BIXI](../../apps/bixi-431f6e1d/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4717227383)
 
-# Motion 058 · BIXI by Principal
+# Motion 4717227383 · BIXI by Principal
 
 [<img src="../../../library/by-app/BIXI/motion/058-bixi-by-principal/image-2.png" width="260" alt="Reference">](../../../library/by-app/BIXI/motion/058-bixi-by-principal/video.mp4)
 

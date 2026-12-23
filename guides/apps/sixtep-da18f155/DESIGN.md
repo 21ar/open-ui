@@ -8,6 +8,8 @@
 
 Sixtep is a daily word puzzle game for players who want a simple challenge without ads. The app features playful logo animations and celebratory completion screens with confetti bursts.
 
+**OpenUI reference:** 2040981722
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 9.81 s
@@ -16,17 +18,17 @@ Button (2) · Slide (2) · Spring Physics (2) · Tap (2) · Text (2) · Badge (1
 
 ## Input and response
 
-- [Shots 1750](../../shots/1750/DESIGN.md) · The transition cleanly shifts the user&#x27;s focus from gameplay to celebration and next steps.
+- [Shots 1527116173](../../references/1527116173/DESIGN.md) · The transition cleanly shifts the user&#x27;s focus from gameplay to celebration and next steps.
 
 ## Patterns to study
 
-### [Sixtep Game Complete Animation](../../shots/1750/DESIGN.md)
+### [Sixtep Game Complete Animation](../../references/1527116173/DESIGN.md)
 
 [<img src="../../../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/video.mp4)
 
 Upon typing the final letter to complete the word puzzle, a burst of confetti shoots from the top right corner. Simultaneously, the game board and custom keyboard fade and blur into the background. A minimalist success screen smoothly fades in, presenting the final completion time in large, bold typography, along with a badge notification and prominent &#x27;Share&#x27; and &#x27;Stats&#x27; buttons. The transition cleanly shifts the user&#x27;s focus from gameplay to celebration and next steps.
 
-### [Sixtep Logo Splash Animation](../../shots/1985/DESIGN.md)
+### [Sixtep Logo Splash Animation](../../references/1624819440/DESIGN.md)
 
 [<img src="../../../library/by-app/Sixtep/shots/1985-sixtep-logo-splash-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sixtep/shots/1985-sixtep-logo-splash-animation/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FCC533` `#D2A836` `#7F6319`
 
 ## All examples
 
-- [Shots 1985 · Sixtep Logo Splash Animation](../../shots/1985/DESIGN.md) · [Video](../../../library/by-app/Sixtep/shots/1985-sixtep-logo-splash-animation/video.mp4)
-- [Shots 1750 · Sixtep Game Complete Animation](../../shots/1750/DESIGN.md) · [Video](../../../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/video.mp4)
+- [Shots 1624819440 · Sixtep Logo Splash Animation](../../references/1624819440/DESIGN.md) · [Video](../../../library/by-app/Sixtep/shots/1985-sixtep-logo-splash-animation/video.mp4)
+- [Shots 1527116173 · Sixtep Game Complete Animation](../../references/1527116173/DESIGN.md) · [Video](../../../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/video.mp4)

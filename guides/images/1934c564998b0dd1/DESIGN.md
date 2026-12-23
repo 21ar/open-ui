@@ -1,4 +1,4 @@
-# Shots 0923 · Apple Messages Send With Spotlight Animation · Poster
+# Shots 1958381528 · Apple Messages Send With Spotlight Animation · Poster
 
 <img src="../../../library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0923 · Apple Messages Send With Spotlight Animation](../../shots/0923/DESIGN.md)
+- Poster · [Shots 1958381528 · Apple Messages Send With Spotlight Animation](../../references/1958381528/DESIGN.md)
 
 This interaction demonstrates the &#x27;Send with Spotlight&#x27; screen effect in Apple Messages. Upon activation, the entire screen dims into deep shadow, and a circular spotlight beam sweeps smoothly from right to left across the interface. The spotlight features a soft, feathered edge, mimicking a physical stage light. It tracks and settles directly over the message bubble, creating a highly focused and dramatic presentation that guides the user&#x27;s eye to the sent content.
 

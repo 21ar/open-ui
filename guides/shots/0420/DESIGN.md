@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0420)
+[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1195437320)
 
-# Shots 0420 · Mymind Share Sheet Interstitial Nudge
+# Shots 1195437320 · Mymind Share Sheet Interstitial Nudge
 
 [<img src="../../../library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alter](../../apps/alter-f9e6b865/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-017)
+[Open UI](../../../README.md) · [Alter](../../apps/alter-f9e6b865/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3186723102)
 
-# App Sites 017 · Alter 3D Book Interaction
+# App Sites 3186723102 · Alter 3D Book Interaction
 
 [<img src="../../../library/by-app/Alter/appsites/017-alter-3d-book-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Alter/appsites/017-alter-3d-book-interaction/video.mp4)
 

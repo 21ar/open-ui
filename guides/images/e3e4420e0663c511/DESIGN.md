@@ -1,4 +1,4 @@
-# Shots 1138 · Unfold Schedule Posts Intro Animation · Poster
+# Shots 1302525764 · Unfold Schedule Posts Intro Animation · Poster
 
 <img src="../../../library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1138 · Unfold Schedule Posts Intro Animation](../../shots/1138/DESIGN.md)
+- Poster · [Shots 1302525764 · Unfold Schedule Posts Intro Animation](../../references/1302525764/DESIGN.md)
 
 An automatic intro animation for a post scheduling feature. Upon entering the screen, a calendar grid starts with a single scheduled post thumbnail. Then, additional image thumbnails scale up and fade in sequentially across different dates, creating a staggered, lively preview of a populated social media content calendar.
 

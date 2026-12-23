@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1261)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1855533807)
 
-# Shots 1261 · Airbnb Search Tab Interaction
+# Shots 1855533807 · Airbnb Search Tab Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/video.mp4)
 

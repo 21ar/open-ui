@@ -1,4 +1,4 @@
-# Shots 1037 · BLKJCK Busted Sequence Animation · Poster
+# Shots 1967027743 · BLKJCK Busted Sequence Animation · Poster
 
 <img src="../../../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1037 · BLKJCK Busted Sequence Animation](../../shots/1037/DESIGN.md)
+- Poster · [Shots 1967027743 · BLKJCK Busted Sequence Animation](../../references/1967027743/DESIGN.md)
 
 Upon busting, the dealer&#x27;s face-down card flips to reveal its value. A bold BUSTED alert scales up and wiggles, accompanied by a floating score deduction. The action buttons smoothly transition from gameplay options to a Done state, and finally back to the betting layout.
 

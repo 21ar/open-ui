@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1813)
+[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1634729193)
 
-# Shots 1813 · Ben Journal Splash Elements Pop Interaction
+# Shots 1634729193 · Ben Journal Splash Elements Pop Interaction
 
 [<img src="../../../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/video.mp4)
 

@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 001](../../appsites/001/DESIGN.md) · On the Lando Norris official site, tapping the bottom-right &#x27;TAP TO LOCK&#x27; button engages an interactive canvas overlay mode.
+- [App Sites 3495615181](../../references/3495615181/DESIGN.md) · On the Lando Norris official site, tapping the bottom-right &#x27;TAP TO LOCK&#x27; button engages an interactive canvas overlay mode.
 
 ## Patterns to study
 
-### [Lando Norris Helmet Reveal Swipe Interaction](../../appsites/001/DESIGN.md)
+### [Lando Norris Helmet Reveal Swipe Interaction](../../references/3495615181/DESIGN.md)
 
 [<img src="../../../library/by-app/Lando%20Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Lando%20Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FAFAF7` `#28211C` `#AC846F`
 
 ## All examples
 
-- [App Sites 001 · Lando Norris Helmet Reveal Swipe Interaction](../../appsites/001/DESIGN.md) · [Video](../../../library/by-app/Lando%20Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/video.mp4)
+- [App Sites 3495615181 · Lando Norris Helmet Reveal Swipe Interaction](../../references/3495615181/DESIGN.md) · [Video](../../../library/by-app/Lando%20Norris/appsites/001-lando-norris-helmet-reveal-swipe-interaction/video.mp4)

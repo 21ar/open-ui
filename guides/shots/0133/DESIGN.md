@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Rise](../../apps/rise-563339f8/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-0133)
+[Open UI](../../../README.md) · [Rise](../../apps/rise-563339f8/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1105802916)
 
-# Shots 0133 · Rise Splash
+# Shots 1105802916 · Rise Splash
 
 [<img src="../../../library/by-app/Rise/shots/0133-rise-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Rise/shots/0133-rise-splash/video.mp4)
 

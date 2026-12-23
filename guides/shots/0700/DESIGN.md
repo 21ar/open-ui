@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Luminar](../../apps/luminar-ff949288/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0700)
+[Open UI](../../../README.md) · [Luminar](../../apps/luminar-ff949288/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1435726604)
 
-# Shots 0700 · Luminar Contrast Wiggly Slider
+# Shots 1435726604 · Luminar Contrast Wiggly Slider
 
 [<img src="../../../library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/video.mp4)
 

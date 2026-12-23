@@ -4,7 +4,7 @@
 
 # Brick
 
-[Read DESIGN.md](../guides/apps/brick-26abf7a4/DESIGN.md)
+**Reference 2422930534** · [Read DESIGN.md](../guides/references/2422930534/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4"><img src="../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brick-26abf7a4.md"><strong>Brick</strong></a><br><a href="../browse/shots-84.md#entry-2130">Brick Intro Value Prop Text Flip Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4"><img src="../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brick-26abf7a4.md"><strong>Brick</strong></a><br><a href="../browse/shots-84.md#entry-1682315104">Brick Intro Value Prop Text Flip Interaction</a></td></tr>
 </table>
 

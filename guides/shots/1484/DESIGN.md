@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cobot](../../apps/cobot-10ec2a14/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1484)
+[Open UI](../../../README.md) · [Cobot](../../apps/cobot-10ec2a14/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1714813952)
 
-# Shots 1484 · Cobot Toast Expand Shrink Interaction
+# Shots 1714813952 · Cobot Toast Expand Shrink Interaction
 
 [<img src="../../../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/video.mp4)
 

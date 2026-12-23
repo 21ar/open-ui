@@ -1,4 +1,4 @@
-# Shots 0932 · Duolingo Friend Streaks Animation · Poster
+# Shots 1256275053 · Duolingo Friend Streaks Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0932 · Duolingo Friend Streaks Animation](../../shots/0932/DESIGN.md)
+- Poster · [Shots 1256275053 · Duolingo Friend Streaks Animation](../../references/1256275053/DESIGN.md)
 
 The animation begins with two stylized flame icons on a dark background. These flames morph and merge into a central explosion that reveals three circular friend avatars stacked vertically. Simultaneously, the title &#x27;Your Friend Streaks&#x27; slides down from the top. The stacked avatars then smoothly slide and expand horizontally into full list rows, revealing names, rankings, and streak numbers in a staggered, springy sequence.
 

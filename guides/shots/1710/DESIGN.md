@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1710)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1747140354)
 
-# Shots 1710 · Wabi Chat Suggestion Swipe Cards Carousel Interaction
+# Shots 1747140354 · Wabi Chat Suggestion Swipe Cards Carousel Interaction
 
 [<img src="../../../library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/video.mp4)
 

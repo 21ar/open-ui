@@ -4,7 +4,7 @@
 
 # Plays
 
-[Read DESIGN.md](../guides/apps/plays-a6bc73a2/DESIGN.md)
+**Reference 2146488424** · [Read DESIGN.md](../guides/references/2146488424/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Plays/shots/0132-plays-splash/video.mp4"><img src="../library/by-app/Plays/shots/0132-plays-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plays-a6bc73a2.md"><strong>Plays</strong></a><br><a href="../browse/shots-40.md#entry-0132">Plays Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Plays/shots/0132-plays-splash/video.mp4"><img src="../library/by-app/Plays/shots/0132-plays-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plays-a6bc73a2.md"><strong>Plays</strong></a><br><a href="../browse/shots-40.md#entry-1024173820">Plays Splash</a></td></tr>
 </table>
 

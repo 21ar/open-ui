@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Docs](../../apps/google-docs-f87b0e16/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0788)
+[Open UI](../../../README.md) · [Google Docs](../../apps/google-docs-f87b0e16/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1144936041)
 
-# Shots 0788 · Google Docs Value Prop Full Screen Color Transition
+# Shots 1144936041 · Google Docs Value Prop Full Screen Color Transition
 
 [<img src="../../../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/video.mp4)
 

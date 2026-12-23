@@ -8,6 +8,8 @@
 
 Prisma is a photo editor that uses artificial intelligence to convert pictures into digital art. The interactions feature automated bottom sheet sequences demonstrating photo selection, AI progress, and final avatar results.
 
+**OpenUI reference:** 2583289276
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.42 s
@@ -16,7 +18,7 @@ AI (1) · Bottom Sheet (1) · Checkmark (1) · Fade (1) · Gallery (1) · Intro 
 
 ## Patterns to study
 
-### [Prisma Magic Avatars Intro Sheet](../../shots/0365/DESIGN.md)
+### [Prisma Magic Avatars Intro Sheet](../../references/1834839935/DESIGN.md)
 
 [<img src="../../../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FBF9FC` `#E7E5E9`
 
 ## All examples
 
-- [Shots 0365 · Prisma Magic Avatars Intro Sheet](../../shots/0365/DESIGN.md) · [Video](../../../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/video.mp4)
+- [Shots 1834839935 · Prisma Magic Avatars Intro Sheet](../../references/1834839935/DESIGN.md) · [Video](../../../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/video.mp4)

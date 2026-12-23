@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1768)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1214415606)
 
-# Shots 1768 · Swiggy Saved in One Blck Animation
+# Shots 1214415606 · Swiggy Saved in One Blck Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0718)
+[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1687966263)
 
-# Shots 0718 · Queue Chapter Switch Interaction
+# Shots 1687966263 · Queue Chapter Switch Interaction
 
 [<img src="../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4)
 

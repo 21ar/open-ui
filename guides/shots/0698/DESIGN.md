@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0698)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1382963364)
 
-# Shots 0698 · Apple iPhone MagSafe Animation
+# Shots 1382963364 · Apple iPhone MagSafe Animation
 
 [<img src="../../../library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/video.mp4)
 

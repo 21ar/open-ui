@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0971)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1908561807)
 
-# Shots 0971 · Swiggy Order Loader
+# Shots 1908561807 · Swiggy Order Loader
 
 [<img src="../../../library/by-app/Swiggy/shots/0971-swiggy-order-loader/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0971-swiggy-order-loader/video.mp4)
 

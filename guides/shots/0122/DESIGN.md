@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0122)
+[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1432497754)
 
-# Shots 0122 · Sunlitt Gyroscope Sun Position Onboarding
+# Shots 1432497754 · Sunlitt Gyroscope Sun Position Onboarding
 
 [<img src="../../../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/video.mp4)
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Dropbox Brand Guidelines](../../apps/dropbox-brand-guidelines-17cf77d8/DESIGN.md)
-- Supporting image · [App Sites 008 · Dropbox Brand Guidelines Menu Interaction](../../appsites/008/DESIGN.md)
+- Supporting image · [App Sites 3008428869 · Dropbox Brand Guidelines Menu Interaction](../../references/3008428869/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1215)
+[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1067419187)
 
-# Shots 1215 · CapWords Swipe Cards Gesture Tip Interaction
+# Shots 1067419187 · CapWords Swipe Cards Gesture Tip Interaction
 
 [<img src="../../../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/video.mp4)
 

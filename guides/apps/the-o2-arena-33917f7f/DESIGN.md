@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [THE O2 ARENA by Art&amp;Graft](../../motion/172/DESIGN.md)
+### [THE O2 ARENA by Art&amp;Graft](../../references/4758517988/DESIGN.md)
 
 [<img src="../../../library/by-app/THE%20O2%20ARENA/motion/172-the-o2-arena-by-art-graft/image-1.png" width="184" alt="Reference">](../../../library/by-app/THE%20O2%20ARENA/motion/172-the-o2-arena-by-art-graft/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FEFEFE` `#0B55E8` `#1970E9`
 
 ## All examples
 
-- [Motion 172 · THE O2 ARENA by Art&amp;Graft](../../motion/172/DESIGN.md) · [Video](../../../library/by-app/THE%20O2%20ARENA/motion/172-the-o2-arena-by-art-graft/video.mp4)
+- [Motion 4758517988 · THE O2 ARENA by Art&amp;Graft](../../references/4758517988/DESIGN.md) · [Video](../../../library/by-app/THE%20O2%20ARENA/motion/172-the-o2-arena-by-art-graft/video.mp4)

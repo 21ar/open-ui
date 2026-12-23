@@ -1,4 +1,4 @@
-# Shots 1985 · Sixtep Logo Splash Animation · Poster
+# Shots 1624819440 · Sixtep Logo Splash Animation · Poster
 
 <img src="../../../library/by-app/Sixtep/shots/1985-sixtep-logo-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1985 · Sixtep Logo Splash Animation](../../shots/1985/DESIGN.md)
+- Poster · [Shots 1624819440 · Sixtep Logo Splash Animation](../../references/1624819440/DESIGN.md)
 
 On the initial splash screen of the Sixtep app, abstract white blocks expand into six letter tiles spelling out &#x27;sixtep&#x27;. The tiles then tilt and drop down in a staggered cascade, settling into a diagonal staircase arrangement that echoes the product name before navigating into the onboarding tutorial carousel.
 

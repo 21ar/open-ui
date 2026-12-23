@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1858)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1901104045)
 
-# Shots 1858 · District Play Intro Header Animation
+# Shots 1901104045 · District Play Intro Header Animation
 
 [<img src="../../../library/by-app/District/shots/1858-district-play-intro-header-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/1858-district-play-intro-header-animation/video.mp4)
 

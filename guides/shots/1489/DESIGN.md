@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Foodllama](../../apps/foodllama-3252411c/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1489)
+[Open UI](../../../README.md) · [Foodllama](../../apps/foodllama-3252411c/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1278777178)
 
-# Shots 1489 · Foodllama Intro Icons Hover Animation
+# Shots 1278777178 · Foodllama Intro Icons Hover Animation
 
 [<img src="../../../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/video.mp4)
 

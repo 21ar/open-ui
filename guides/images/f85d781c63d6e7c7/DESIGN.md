@@ -1,4 +1,4 @@
-# Shots 2002 · Picky 3D Button Spin Interaction · Poster
+# Shots 1888917455 · Picky 3D Button Spin Interaction · Poster
 
 <img src="../../../library/by-app/Picky/shots/2002-picky-3d-button-spin-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2002 · Picky 3D Button Spin Interaction](../../shots/2002/DESIGN.md)
+- Poster · [Shots 1888917455 · Picky 3D Button Spin Interaction](../../references/1888917455/DESIGN.md)
 
 In this skeuomorphic navigation interaction, the bottom tab bar features three-dimensional metallic icons. When a user taps a tab, the corresponding icon performs a snappy 360-degree spin on its vertical axis. Simultaneously, the main content area transitions by fading into a skeleton screen masked by a soft cloud texture before revealing the new view. The combination of tactile 3D motion and smooth content transitions creates a playful yet premium feel.
 

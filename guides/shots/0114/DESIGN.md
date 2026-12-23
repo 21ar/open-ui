@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Klook](../../apps/klook-f9655981/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0114)
+[Open UI](../../../README.md) · [Klook](../../apps/klook-f9655981/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1596382742)
 
-# Shots 0114 · Klook Splash
+# Shots 1596382742 · Klook Splash
 
 [<img src="../../../library/by-app/Klook/shots/0114-klook-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Klook/shots/0114-klook-splash/video.mp4)
 

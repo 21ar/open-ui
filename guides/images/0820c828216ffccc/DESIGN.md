@@ -1,4 +1,4 @@
-# Shots 0234 · Babbel Find Level Quiz · Poster
+# Shots 1155399520 · Babbel Find Level Quiz · Poster
 
 <img src="../../../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0234 · Babbel Find Level Quiz](../../shots/0234/DESIGN.md)
+- Poster · [Shots 1155399520 · Babbel Find Level Quiz](../../references/1155399520/DESIGN.md)
 
 The interaction begins with a tap on the &#x27;Find level&#x27; card, triggering a playful loading screen where a blocky mascot bounces and cycles through vibrant colors. This transition leads into a placement quiz with various question formats, including fill-in-the-blank and word sorting. Each step updates the progress bar at the top. Upon completing the quiz, a bouncing three-dot loading indicator appears before revealing the final level placement screen, complete with a celebratory confetti icon.
 

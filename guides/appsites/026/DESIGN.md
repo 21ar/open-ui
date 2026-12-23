@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atlas Card](../../apps/atlas-card-ad228213/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-026)
+[Open UI](../../../README.md) · [Atlas Card](../../apps/atlas-card-ad228213/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3935819933)
 
-# App Sites 026 · Atlas Card Header Video Zoom Transitions
+# App Sites 3935819933 · Atlas Card Header Video Zoom Transitions
 
 [<img src="../../../library/by-app/Atlas%20Card/appsites/026-atlas-card-header-video-zoom-transitions/image-1.png" width="260" alt="Reference">](../../../library/by-app/Atlas%20Card/appsites/026-atlas-card-header-video-zoom-transitions/video.mp4)
 

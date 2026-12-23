@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0841)
+[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1876583241)
 
-# Shots 0841 · Google Chrome Drag Tab to Pin Interaction
+# Shots 1876583241 · Google Chrome Drag Tab to Pin Interaction
 
 [<img src="../../../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chrome/shots/0841-google-chrome-drag-tab-to-pin-interaction/video.mp4)
 

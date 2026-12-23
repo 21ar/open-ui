@@ -4,7 +4,7 @@
 
 # Hoppy
 
-[Read DESIGN.md](../guides/apps/hoppy-fa904a1a/DESIGN.md)
+**Reference 2966753804** · [Read DESIGN.md](../guides/references/2966753804/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4"><img src="../library/by-app/Hoppy/shots/1547-hoppy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hoppy-fa904a1a.md"><strong>Hoppy</strong></a><br><a href="../browse/shots-23.md#entry-1547">Hoppy Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4"><img src="../library/by-app/Hoppy/shots/1547-hoppy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hoppy-fa904a1a.md"><strong>Hoppy</strong></a><br><a href="../browse/shots-23.md#entry-1104241201">Hoppy Splash</a></td></tr>
 </table>
 

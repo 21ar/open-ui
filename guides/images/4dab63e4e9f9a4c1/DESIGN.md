@@ -1,4 +1,4 @@
-# Motion 172 · THE O2 ARENA by Art&amp;Graft · Poster
+# Motion 4758517988 · THE O2 ARENA by Art&amp;Graft · Poster
 
 <img src="../../../library/by-app/THE%20O2%20ARENA/motion/172-the-o2-arena-by-art-graft/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 172 · THE O2 ARENA by Art&amp;Graft](../../motion/172/DESIGN.md)
+- Poster · [Motion 4758517988 · THE O2 ARENA by Art&amp;Graft](../../references/4758517988/DESIGN.md)
 
 Art&amp;Graft&#x27;s identity system for The O2 Arena animates a suite of glossy, inflatable 3D assets, including disco balls, headphones, peace signs, and music notes, set against bold electric blue and vivid yellow accents. The O2 logotype dynamically morphs, collapses, and stretches into playful geometric shapes and event icons using high-energy elastic motion. Applied across digital screens, event signage, and venue graphics, the motion system delivers a fun, tactile, and rhythmic experience tailored for entertainment environments.
 

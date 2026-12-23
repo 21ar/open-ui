@@ -1,4 +1,4 @@
-# Shots 1953 · Cosmos Share Shots Carousel Swipe Interaction · Poster
+# Shots 1691100190 · Cosmos Share Shots Carousel Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1953 · Cosmos Share Shots Carousel Swipe Interaction](../../shots/1953/DESIGN.md)
+- Poster · [Shots 1691100190 · Cosmos Share Shots Carousel Swipe Interaction](../../references/1691100190/DESIGN.md)
 
 The interaction begins with a bottom sheet modal offering a &#x27;Share&#x27; action. Tapping &#x27;Share&#x27; transitions to a full-screen template customizer. Here, users can swipe horizontally to choose from various ready-made sharing templates. The swipe gesture features a highly responsive, springy carousel where the background grid of screenshots moves with a subtle parallax effect relative to the foreground phone mockups, creating depth. The cards snap satisfyingly into place upon release.
 

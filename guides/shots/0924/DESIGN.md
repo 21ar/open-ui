@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0924)
+[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1525214690)
 
-# Shots 0924 · Apple Messages Send With Echo Animation
+# Shots 1525214690 · Apple Messages Send With Echo Animation
 
 [<img src="../../../library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/video.mp4)
 

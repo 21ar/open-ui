@@ -1,4 +1,4 @@
-# Shots 1467 · Fold Question Mark Icon Morph to Logo in Sheet Animation · Poster
+# Shots 1358172635 · Fold Question Mark Icon Morph to Logo in Sheet Animation · Poster
 
 <img src="../../../library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1467 · Fold Question Mark Icon Morph to Logo in Sheet Animation](../../shots/1467/DESIGN.md)
+- Poster · [Shots 1358172635 · Fold Question Mark Icon Morph to Logo in Sheet Animation](../../references/1358172635/DESIGN.md)
 
 Upon presenting an informational bottom sheet about mutual fund reconnection cooldowns, a white circular badge attached to the sheet&#x27;s top-left edge smoothly transitions its icon. The initial question mark rotates and morphs into a clock/timer logo icon with spring physics, drawing visual focus to the status explanation.
 

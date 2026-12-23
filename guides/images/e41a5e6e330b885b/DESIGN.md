@@ -1,4 +1,4 @@
-# Shots 1413 · Peaks Onboarding Wave Animation · Poster
+# Shots 1527195316 · Peaks Onboarding Wave Animation · Poster
 
 <img src="../../../library/by-app/Peaks/shots/1413-peaks-onboarding-wave-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1413 · Peaks Onboarding Wave Animation](../../shots/1413/DESIGN.md)
+- Poster · [Shots 1527195316 · Peaks Onboarding Wave Animation](../../references/1527195316/DESIGN.md)
 
 This onboarding interaction uses a dynamic wave graph to visualize energy levels throughout the day. Upon tapping the continue button, the text content slides and fades out while new text slides in from the bottom. Simultaneously, the wave path morphs its curvature and shifts its gradient colors. New icons representing daily activities spring into view along the path in a staggered sequence, creating a cohesive narrative about circadian rhythms.
 

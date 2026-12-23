@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 066](../../appsites/066/DESIGN.md) · On WebHaptics&#x27; interactive demo screen, tapping any of the four haptic style buttons (&#x27;Success&#x27;, &#x27;Nudge&#x27;, &#x27;Buzz&#x27;, &#x27;Error&#x27;) triggers a dynamic particle explosion of contextually matched emojis.
+- [App Sites 3984465446](../../references/3984465446/DESIGN.md) · On WebHaptics&#x27; interactive demo screen, tapping any of the four haptic style buttons (&#x27;Success&#x27;, &#x27;Nudge&#x27;, &#x27;Buzz&#x27;, &#x27;Error&#x27;) triggers a dynamic particle explosion of contextually matched emojis.
 
 ## Patterns to study
 
-### [WebHaptics Emoji Burst Interaction](../../appsites/066/DESIGN.md)
+### [WebHaptics Emoji Burst Interaction](../../references/3984465446/DESIGN.md)
 
 [<img src="../../../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#C9C3C9` `#E4EEDD`
 
 ## All examples
 
-- [App Sites 066 · WebHaptics Emoji Burst Interaction](../../appsites/066/DESIGN.md) · [Video](../../../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/video.mp4)
+- [App Sites 3984465446 · WebHaptics Emoji Burst Interaction](../../references/3984465446/DESIGN.md) · [Video](../../../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/video.mp4)

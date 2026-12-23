@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stoic](../../apps/stoic-bf8a5cb5/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0023)
+[Open UI](../../../README.md) · [Stoic](../../apps/stoic-bf8a5cb5/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1564101302)
 
-# Shots 0023 · Stoic Feeling Slider
+# Shots 1564101302 · Stoic Feeling Slider
 
 [<img src="../../../library/by-app/Stoic/shots/0023-stoic-feeling-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4)
 

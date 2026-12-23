@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sona Insight](../../apps/sona-insight-04544fa6/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0739)
+[Open UI](../../../README.md) · [Sona Insight](../../apps/sona-insight-04544fa6/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1179005213)
 
-# Shots 0739 · Sona Insight Slide to Record Interaction
+# Shots 1179005213 · Sona Insight Slide to Record Interaction
 
 [<img src="../../../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4)
 

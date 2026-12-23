@@ -1,4 +1,4 @@
-# Shots 0364 · Shop Orders Animated Empty Screen · Poster
+# Shots 1654998547 · Shop Orders Animated Empty Screen · Poster
 
 <img src="../../../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0364 · Shop Orders Animated Empty Screen](../../shots/0364/DESIGN.md)
+- Poster · [Shots 1654998547 · Shop Orders Animated Empty Screen](../../references/1654998547/DESIGN.md)
 
 This empty state screen features a central 3D illustration of a cardboard delivery box topped with a purple map pin. The map pin continuously rotates on its vertical axis, creating a playful and engaging visual anchor. The subtle rotation of the 3D element adds life to an otherwise static empty state, encouraging users to connect accounts or add packages manually.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MasterClass](../../apps/masterclass-97e43ad5/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-0526)
+[Open UI](../../../README.md) · [MasterClass](../../apps/masterclass-97e43ad5/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1892558489)
 
-# Shots 0526 · MasterClass Value Prop Story Swipe
+# Shots 1892558489 · MasterClass Value Prop Story Swipe
 
 [<img src="../../../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/image-0.png" width="260" alt="Reference">](../../../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4)
 

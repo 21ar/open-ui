@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1396)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1680845157)
 
-# Shots 1396 · Family Spinner Move to Bottom Navigation on Confirm Transaction
+# Shots 1680845157 · Family Spinner Move to Bottom Navigation on Confirm Transaction
 
 [<img src="../../../library/by-app/Family/shots/1396-family-spinner-move-to-bottom-navigation-on-confirm-transaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1396-family-spinner-move-to-bottom-navigation-on-confirm-transaction/video.mp4)
 

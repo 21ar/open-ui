@@ -1,4 +1,4 @@
-# Shots 0214 · Swiggy Splash · Poster
+# Shots 1031833567 · Swiggy Splash · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/0214-swiggy-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0214 · Swiggy Splash](../../shots/0214/DESIGN.md)
+- Poster · [Shots 1031833567 · Swiggy Splash](../../references/1031833567/DESIGN.md)
 
 The interaction begins with a full-screen map centering on a pulsing location pin. A delivery address card fades in at the bottom. Automatically, the map smoothly slides upwards and collapses into a compact header bar, while the main home screen content, including search bar, promotional banners, and service cards, slides up from the bottom with a subtle staggered fade-in, creating a fluid onboarding flow.
 

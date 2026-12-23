@@ -1,4 +1,4 @@
-# Shots 1339 · Duolingo Gems Chest Pop Animation · Poster
+# Shots 1912584418 · Duolingo Gems Chest Pop Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1339 · Duolingo Gems Chest Pop Animation](../../shots/1339/DESIGN.md)
+- Poster · [Shots 1912584418 · Duolingo Gems Chest Pop Animation](../../references/1912584418/DESIGN.md)
 
 Upon entering the reward screen, the treasure chest containing blue gems performs a squash-and-stretch bounce. Simultaneously, a bright blue &#x27;+60 gems&#x27; text label pops out from the chest, scaling up and translating upwards with a springy overshoot before settling into place. The animation uses playful physics to celebrate the user&#x27;s achievement.
 

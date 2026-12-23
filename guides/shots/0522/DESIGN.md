@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0522)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1022591751)
 
-# Shots 0522 · [untitled] Cancel Recording Interaction
+# Shots 1022591751 · [untitled] Cancel Recording Interaction
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0522-untitled-cancel-recording-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0522-untitled-cancel-recording-interaction/video.mp4)
 

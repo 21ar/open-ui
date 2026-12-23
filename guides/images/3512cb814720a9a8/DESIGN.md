@@ -1,4 +1,4 @@
-# Shots 2136 · DOOD Splash Animation · Poster
+# Shots 1655785867 · DOOD Splash Animation · Poster
 
 <img src="../../../library/by-app/DOOD/shots/2136-dood-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2136 · DOOD Splash Animation](../../shots/2136/DESIGN.md)
+- Poster · [Shots 1655785867 · DOOD Splash Animation](../../references/1655785867/DESIGN.md)
 
 On launch, the splash screen displays a vibrant collage of hand-drawn character illustrations gathered around the central &#x27;dood&#x27; logo and a &#x27;Get started&#x27; button. The illustrated elements feature subtle, continuous idle animations such as spinning pinwheels and gentle micro-movements, adding liveliness and warmth to the welcome experience without overwhelming the primary call to action.
 

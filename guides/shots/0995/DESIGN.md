@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0995)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1728613595)
 
-# Shots 0995 · Gentler Streak Activity Recap Days Showed Up
+# Shots 1728613595 · Gentler Streak Activity Recap Days Showed Up
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/video.mp4)
 

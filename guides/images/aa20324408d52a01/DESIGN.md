@@ -1,4 +1,4 @@
-# Shots 1809 · Hostelworld Notification Arrow Pop Animation · Poster
+# Shots 1802647242 · Hostelworld Notification Arrow Pop Animation · Poster
 
 <img src="../../../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1809 · Hostelworld Notification Arrow Pop Animation](../../shots/1809/DESIGN.md)
+- Poster · [Shots 1802647242 · Hostelworld Notification Arrow Pop Animation](../../references/1802647242/DESIGN.md)
 
 On the notification permission onboarding screen, a playful hand-drawn white arrow animates into view. The arrow&#x27;s path is drawn from the bottom tail upwards in a curved motion, culminating in the arrowhead pointing directly at the &#x27;YES!&#x27; button. This subtle, custom-drawn animation serves as a visual nudge, guiding the user&#x27;s eye to the primary action in a friendly and informal manner.
 

@@ -1,4 +1,4 @@
-# Shots 1460 · Fold Widget Size in Sheet Animation · Poster
+# Shots 1367429543 · Fold Widget Size in Sheet Animation · Poster
 
 <img src="../../../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1460 · Fold Widget Size in Sheet Animation](../../shots/1460/DESIGN.md)
+- Poster · [Shots 1367429543 · Fold Widget Size in Sheet Animation](../../references/1367429543/DESIGN.md)
 
 In an onboarding modal sheet, a widget representation smoothly morphs and resizes between expanded and collapsed states. The motion combines fluid card size transitions with interactive line drawing vectors that visually indicate how the widget collapses and expands in size.
 

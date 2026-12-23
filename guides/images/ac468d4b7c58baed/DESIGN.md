@@ -1,4 +1,4 @@
-# Shots 0334 · Duolingo ABC Loading and Permission Popup · Poster
+# Shots 1189090252 · Duolingo ABC Loading and Permission Popup · Poster
 
 <img src="../../../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0334 · Duolingo ABC Loading and Permission Popup](../../shots/0334/DESIGN.md)
+- Poster · [Shots 1189090252 · Duolingo ABC Loading and Permission Popup](../../references/1189090252/DESIGN.md)
 
 The interaction begins with a loading screen where the Duolingo mascot gently wiggles and nods off under floating sleep notes. A system notification permission dialog then appears over a dimmed background. After the permission prompt, the screen transitions to a purple book icon that bounces with subtle spring physics while small purple sparkles pop out and fade around it.
 

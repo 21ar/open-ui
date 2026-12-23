@@ -1,4 +1,4 @@
-# Shots 1516 · MD Vinyl Splash · Poster
+# Shots 1582512395 · MD Vinyl Splash · Poster
 
 <img src="../../../library/by-app/MD%20Vinyl/shots/1516-md-vinyl-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1516 · MD Vinyl Splash](../../shots/1516/DESIGN.md)
+- Poster · [Shots 1582512395 · MD Vinyl Splash](../../references/1582512395/DESIGN.md)
 
 Upon opening the app, a dark splash screen displays a minimal white vector logo outlining the letters MD. The inner disc of the letter D, stylized as a vinyl record with a subtle smiley face, rotates continuously to indicate loading and reinforce app branding.
 

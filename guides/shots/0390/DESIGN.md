@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0390)
+[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1655845202)
 
-# Shots 0390 · Riveo Projects Empty State
+# Shots 1655845202 · Riveo Projects Empty State
 
 [<img src="../../../library/by-app/Riveo/shots/0390-riveo-projects-empty-state/image-0.png" width="260" alt="Reference">](../../../library/by-app/Riveo/shots/0390-riveo-projects-empty-state/video.mp4)
 

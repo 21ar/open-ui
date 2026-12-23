@@ -14,7 +14,7 @@ Bold (1) · Cartoon (1) · Colourful (1) · Handdrawn (1) · Identity (1) · Ill
 
 ## Patterns to study
 
-### [Bellevue Noël by MADE Identity](../../motion/112/DESIGN.md)
+### [Bellevue Noël by MADE Identity](../../references/4591633932/DESIGN.md)
 
 [<img src="../../../library/by-app/Bellevue%20No%C3%ABl/motion/112-bellevue-noel-by-made-identity/image-2.png" width="184" alt="Reference">](../../../library/by-app/Bellevue%20No%C3%ABl/motion/112-bellevue-noel-by-made-identity/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#736A69` `#191D33` `#F6F1EC`
 
 ## All examples
 
-- [Motion 112 · Bellevue Noël by MADE Identity](../../motion/112/DESIGN.md) · [Video](../../../library/by-app/Bellevue%20No%C3%ABl/motion/112-bellevue-noel-by-made-identity/video.mp4)
+- [Motion 4591633932 · Bellevue Noël by MADE Identity](../../references/4591633932/DESIGN.md) · [Video](../../../library/by-app/Bellevue%20No%C3%ABl/motion/112-bellevue-noel-by-made-identity/video.mp4)

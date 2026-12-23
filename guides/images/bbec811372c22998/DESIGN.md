@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Univers](../../apps/univers-08771266/DESIGN.md)
-- Supporting image · [Motion 072 · Univers by Pentagram](../../motion/072/DESIGN.md)
+- Supporting image · [Motion 4762110677 · Univers by Pentagram](../../references/4762110677/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

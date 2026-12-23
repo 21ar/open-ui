@@ -1,4 +1,4 @@
-# Shots 2148 · Plasma Flags Circle Shuffle Spin Interaction · Poster
+# Shots 1152978417 · Plasma Flags Circle Shuffle Spin Interaction · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2148 · Plasma Flags Circle Shuffle Spin Interaction](../../shots/2148/DESIGN.md)
+- Poster · [Shots 1152978417 · Plasma Flags Circle Shuffle Spin Interaction](../../references/1152978417/DESIGN.md)
 
 This idle animation occurs within a small circular badge in the top-right corner of the interface. The badge contains a static bank icon and a dynamic flag element. The flags transition through a continuous horizontal rotation around a central vertical axis, creating a 3D-like spinning effect. As one flag rotates out of view to the left, the next flag in the sequence rotates in from the right, looping through various countries to represent multi-currency or international banking capabilities.
 

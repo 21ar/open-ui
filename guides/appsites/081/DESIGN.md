@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dia](../../apps/dia-8fb2bb1a/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-081)
+[Open UI](../../../README.md) · [Dia](../../apps/dia-8fb2bb1a/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3637010134)
 
-# App Sites 081 · Dia Footer Gradient on Scroll Interaction
+# App Sites 3637010134 · Dia Footer Gradient on Scroll Interaction
 
 [<img src="../../../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/video.mp4)
 

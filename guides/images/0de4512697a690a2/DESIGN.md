@@ -1,4 +1,4 @@
-# Shots 1925 · Spotify Fragment Unlock Play Message Interaction · Poster
+# Shots 1155445636 · Spotify Fragment Unlock Play Message Interaction · Poster
 
 <img src="../../../library/by-app/Spotify/shots/1925-spotify-fragment-unlock-play-message-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1925 · Spotify Fragment Unlock Play Message Interaction](../../shots/1925/DESIGN.md)
+- Poster · [Shots 1155445636 · Spotify Fragment Unlock Play Message Interaction](../../references/1155445636/DESIGN.md)
 
 Upon tapping the &#x27;Unlock recording&#x27; button, a 3D pink sphere spins rapidly and scales down, transitioning smoothly into a skeuomorphic cassette player interface. The sphere slots into the cassette mechanism, which then activates with spinning reels and moving level meters as the voice recording plays. A list of recordings below updates, highlighting the newly unlocked message with a sliding green share button.
 

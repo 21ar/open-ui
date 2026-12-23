@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0585)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1080398388)
 
-# Shots 0585 · Opal Gem Wiggle Interaction
+# Shots 1080398388 · Opal Gem Wiggle Interaction
 
 [<img src="../../../library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/video.mp4)
 

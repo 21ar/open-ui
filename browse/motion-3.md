@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/video.mp4"><img src="../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-flip-lingoes-91e88f67.md"><strong>Flip Lingoes</strong></a><br><a href="../browse/motion-3.md#entry-055">Flip Lingoes by Ozon Studio</a></td><td width="33%" valign="top"><a href="../library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4"><img src="../library/by-app/Grafana/motion/007-grafana-by-hex/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-grafana-2fe5da1f.md"><strong>Grafana</strong></a><br><a href="../browse/motion-3.md#entry-007">Grafana by HEX</a></td><td width="33%" valign="top"><a href="../library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4"><img src="../library/by-app/Digs/motion/006-digs-by-saint-urbain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-digs-ca304276.md"><strong>Digs</strong></a><br><a href="../browse/motion-3.md#entry-006">Digs by Saint Urbain</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/OpenAI/motion/054-openai-by-studiodumbar/video.mp4"><img src="../library/by-app/OpenAI/motion/054-openai-by-studiodumbar/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-openai-a19ee5a9.md"><strong>OpenAI</strong></a><br><a href="../browse/motion-3.md#entry-054">OpenAI by Studio Dumbar</a></td><td width="33%" valign="top"><a href="../library/by-app/Anthropic/motion/053-anthropic-by-geist/video.mp4"><img src="../library/by-app/Anthropic/motion/053-anthropic-by-geist/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-anthropic-b780a23b.md"><strong>Anthropic</strong></a><br><a href="../browse/motion-3.md#entry-053">Anthropic by Geist</a></td><td width="33%" valign="top"><a href="../library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4"><img src="../library/by-app/PayPal/motion/052-paypal-by-pentagram/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-paypal-559ef554.md"><strong>PayPal</strong></a><br><a href="../browse/motion-3.md#entry-052">PayPal by Pentagram</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/video.mp4"><img src="../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-twelvelabs-9d67c0b0.md"><strong>TwelveLabs</strong></a><br><a href="../browse/motion-3.md#entry-051">TwelveLabs by Pentagram</a></td><td width="33%" valign="top"><a href="../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4"><img src="../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-superhuman-0fb885d7.md"><strong>Superhuman</strong></a><br><a href="../browse/motion-3.md#entry-050">Superhuman by Smith &amp; Diction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4"><img src="../library/by-app/Lovable/motion/049-lovable-by-primary/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-lovable-8e519ea9.md"><strong>Lovable</strong></a><br><a href="../browse/motion-3.md#entry-049">Lovable by Primary</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4"><img src="../library/by-app/Silo/motion/048-silo-by-gold-front/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-silo-054e38ba.md"><strong>Silo</strong></a><br><a href="../browse/motion-3.md#entry-048">Silo by Gold Front</a></td><td width="33%" valign="top"><a href="../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4"><img src="../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-expensify-33b2d6e0.md"><strong>Expensify</strong></a><br><a href="../browse/motion-3.md#entry-047">Expensify by The Collected Works</a></td><td width="33%" valign="top"><a href="../library/by-app/Duffle/motion/046-duffle-by-br-studio/video.mp4"><img src="../library/by-app/Duffle/motion/046-duffle-by-br-studio/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-duffle-e15bd274.md"><strong>Duffle</strong></a><br><a href="../browse/motion-3.md#entry-046">Duffle by BR*Studio</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4"><img src="../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-cofounder-99d3de58.md"><strong>Cofounder</strong></a><br><a href="../browse/motion-3.md#entry-045">Cofounder by Altalogy</a></td><td width="33%" valign="top"><a href="../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/video.mp4"><img src="../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-fauna-robotics-a3c50b5c.md"><strong>Fauna Robotics</strong></a><br><a href="../browse/motion-3.md#entry-044">Fauna Robotics by O0</a></td><td width="33%" valign="top"><a href="../library/by-app/Cob/motion/043-cob-by-saint-urbain/video.mp4"><img src="../library/by-app/Cob/motion/043-cob-by-saint-urbain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-cob-d8990ee1.md"><strong>Cob</strong></a><br><a href="../browse/motion-3.md#entry-043">Cob by Saint-Urbain</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/video.mp4"><img src="../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-reactor-30fccb31.md"><strong>Reactor</strong></a><br><a href="../browse/motion-3.md#entry-042">Reactor by Lovework Studio</a></td><td width="33%" valign="top"><a href="../library/by-app/Calendly/motion/041-calendly-by-smith-diction/video.mp4"><img src="../library/by-app/Calendly/motion/041-calendly-by-smith-diction/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-calendly-0d7a676c.md"><strong>Calendly</strong></a><br><a href="../browse/motion-3.md#entry-041">Calendly by Smith &amp; Diction</a></td><td width="33%" valign="top"><a href="../library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4"><img src="../library/by-app/Replit/motion/040-replit-by-oddfellows/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-replit-8f5d7a29.md"><strong>Replit</strong></a><br><a href="../browse/motion-3.md#entry-040">Replit by Oddfellows</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4"><img src="../library/by-app/Yazio/motion/039-yazio-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-yazio-ff6e02ae.md"><strong>Yazio</strong></a><br><a href="../browse/motion-3.md#entry-039">Yazio by Koto</a></td><td width="33%" valign="top"><a href="../library/by-app/Coda/motion/038-coda-by-koto/video.mp4"><img src="../library/by-app/Coda/motion/038-coda-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-coda-9a476090.md"><strong>Coda</strong></a><br><a href="../browse/motion-3.md#entry-038">Coda by Koto</a></td><td width="33%" valign="top"><a href="../library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4"><img src="../library/by-app/Salesforce/motion/037-salesforce-by-athletics/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-salesforce-5f4b3e9b.md"><strong>Salesforce</strong></a><br><a href="../browse/motion-3.md#entry-037">Salesforce by Athletics</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Alipay%2B/motion/036-alipay-by-further/video.mp4"><img src="../library/by-app/Alipay%2B/motion/036-alipay-by-further/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-alipay-57ff554a.md"><strong>Alipay+</strong></a><br><a href="../browse/motion-3.md#entry-036">Alipay+ by Further</a></td><td width="33%" valign="top"><a href="../library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4"><img src="../library/by-app/Amazon/motion/035-amazon-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-amazon-74c0fda1.md"><strong>Amazon</strong></a><br><a href="../browse/motion-3.md#entry-035">Amazon by Koto</a></td><td width="33%" valign="top"><a href="../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/video.mp4"><img src="../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-gemini-3-836f50dd.md"><strong>Gemini 3</strong></a><br><a href="../browse/motion-3.md#entry-005">Gemini 3 by Art&amp;Graft</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/video.mp4"><img src="../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-flip-lingoes-91e88f67.md"><strong>Flip Lingoes</strong></a><br><a href="../browse/motion-3.md#entry-4188186444">Flip Lingoes by Ozon Studio</a></td><td width="33%" valign="top"><a href="../library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4"><img src="../library/by-app/Grafana/motion/007-grafana-by-hex/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-grafana-2fe5da1f.md"><strong>Grafana</strong></a><br><a href="../browse/motion-3.md#entry-4515687631">Grafana by HEX</a></td><td width="33%" valign="top"><a href="../library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4"><img src="../library/by-app/Digs/motion/006-digs-by-saint-urbain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-digs-ca304276.md"><strong>Digs</strong></a><br><a href="../browse/motion-3.md#entry-4840683733">Digs by Saint Urbain</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/OpenAI/motion/054-openai-by-studiodumbar/video.mp4"><img src="../library/by-app/OpenAI/motion/054-openai-by-studiodumbar/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-openai-a19ee5a9.md"><strong>OpenAI</strong></a><br><a href="../browse/motion-3.md#entry-4890946454">OpenAI by Studio Dumbar</a></td><td width="33%" valign="top"><a href="../library/by-app/Anthropic/motion/053-anthropic-by-geist/video.mp4"><img src="../library/by-app/Anthropic/motion/053-anthropic-by-geist/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-anthropic-b780a23b.md"><strong>Anthropic</strong></a><br><a href="../browse/motion-3.md#entry-4850881372">Anthropic by Geist</a></td><td width="33%" valign="top"><a href="../library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4"><img src="../library/by-app/PayPal/motion/052-paypal-by-pentagram/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-paypal-559ef554.md"><strong>PayPal</strong></a><br><a href="../browse/motion-3.md#entry-4740421785">PayPal by Pentagram</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/video.mp4"><img src="../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-twelvelabs-9d67c0b0.md"><strong>TwelveLabs</strong></a><br><a href="../browse/motion-3.md#entry-4856368463">TwelveLabs by Pentagram</a></td><td width="33%" valign="top"><a href="../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4"><img src="../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-superhuman-0fb885d7.md"><strong>Superhuman</strong></a><br><a href="../browse/motion-3.md#entry-4570727402">Superhuman by Smith &amp; Diction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4"><img src="../library/by-app/Lovable/motion/049-lovable-by-primary/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-lovable-8e519ea9.md"><strong>Lovable</strong></a><br><a href="../browse/motion-3.md#entry-4522886356">Lovable by Primary</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4"><img src="../library/by-app/Silo/motion/048-silo-by-gold-front/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-silo-054e38ba.md"><strong>Silo</strong></a><br><a href="../browse/motion-3.md#entry-4213976471">Silo by Gold Front</a></td><td width="33%" valign="top"><a href="../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4"><img src="../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-expensify-33b2d6e0.md"><strong>Expensify</strong></a><br><a href="../browse/motion-3.md#entry-4770034091">Expensify by The Collected Works</a></td><td width="33%" valign="top"><a href="../library/by-app/Duffle/motion/046-duffle-by-br-studio/video.mp4"><img src="../library/by-app/Duffle/motion/046-duffle-by-br-studio/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-duffle-e15bd274.md"><strong>Duffle</strong></a><br><a href="../browse/motion-3.md#entry-4322335026">Duffle by BR*Studio</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4"><img src="../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-cofounder-99d3de58.md"><strong>Cofounder</strong></a><br><a href="../browse/motion-3.md#entry-4613500951">Cofounder by Altalogy</a></td><td width="33%" valign="top"><a href="../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/video.mp4"><img src="../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-fauna-robotics-a3c50b5c.md"><strong>Fauna Robotics</strong></a><br><a href="../browse/motion-3.md#entry-4349230295">Fauna Robotics by O0</a></td><td width="33%" valign="top"><a href="../library/by-app/Cob/motion/043-cob-by-saint-urbain/video.mp4"><img src="../library/by-app/Cob/motion/043-cob-by-saint-urbain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-cob-d8990ee1.md"><strong>Cob</strong></a><br><a href="../browse/motion-3.md#entry-4523751555">Cob by Saint-Urbain</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/video.mp4"><img src="../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-reactor-30fccb31.md"><strong>Reactor</strong></a><br><a href="../browse/motion-3.md#entry-4898517958">Reactor by Lovework Studio</a></td><td width="33%" valign="top"><a href="../library/by-app/Calendly/motion/041-calendly-by-smith-diction/video.mp4"><img src="../library/by-app/Calendly/motion/041-calendly-by-smith-diction/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-calendly-0d7a676c.md"><strong>Calendly</strong></a><br><a href="../browse/motion-3.md#entry-4959504450">Calendly by Smith &amp; Diction</a></td><td width="33%" valign="top"><a href="../library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4"><img src="../library/by-app/Replit/motion/040-replit-by-oddfellows/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-replit-8f5d7a29.md"><strong>Replit</strong></a><br><a href="../browse/motion-3.md#entry-4740856235">Replit by Oddfellows</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4"><img src="../library/by-app/Yazio/motion/039-yazio-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-yazio-ff6e02ae.md"><strong>Yazio</strong></a><br><a href="../browse/motion-3.md#entry-4237786072">Yazio by Koto</a></td><td width="33%" valign="top"><a href="../library/by-app/Coda/motion/038-coda-by-koto/video.mp4"><img src="../library/by-app/Coda/motion/038-coda-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-coda-9a476090.md"><strong>Coda</strong></a><br><a href="../browse/motion-3.md#entry-4460941963">Coda by Koto</a></td><td width="33%" valign="top"><a href="../library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4"><img src="../library/by-app/Salesforce/motion/037-salesforce-by-athletics/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-salesforce-5f4b3e9b.md"><strong>Salesforce</strong></a><br><a href="../browse/motion-3.md#entry-4629180048">Salesforce by Athletics</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Alipay%2B/motion/036-alipay-by-further/video.mp4"><img src="../library/by-app/Alipay%2B/motion/036-alipay-by-further/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-alipay-57ff554a.md"><strong>Alipay+</strong></a><br><a href="../browse/motion-3.md#entry-4767646934">Alipay+ by Further</a></td><td width="33%" valign="top"><a href="../library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4"><img src="../library/by-app/Amazon/motion/035-amazon-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-amazon-74c0fda1.md"><strong>Amazon</strong></a><br><a href="../browse/motion-3.md#entry-4598318240">Amazon by Koto</a></td><td width="33%" valign="top"><a href="../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/video.mp4"><img src="../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-gemini-3-836f50dd.md"><strong>Gemini 3</strong></a><br><a href="../browse/motion-3.md#entry-4793157958">Gemini 3 by Art&amp;Graft</a></td></tr>
 </table>
 
 [1](motion.md)　 [2](motion-2.md)　 **3**　 [4](motion-4.md)　 [5](motion-5.md)　 [6](motion-6.md)　 [9](motion-9.md)
 
-## Entry 055
+<a id="entry-055"></a>
+## Entry 4188186444
 
 **Flip Lingoes by Ozon Studio**　 ·　 [Play video](../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/video.mp4)　 ·　 1920 × 1920　 ·　 16.1 s
 
-[Design guide](../guides/motion/055/DESIGN.md) · [App design](../guides/apps/flip-lingoes-91e88f67/DESIGN.md)
+[Design guide](../guides/references/4188186444/DESIGN.md) · [App design](../guides/apps/flip-lingoes-91e88f67/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flip Lingoes by Ozon Studio” for my current project. Read Motion ID 055 in library/index/motion.json and inspect library/by-app/Flip Lingoes/motion/055-flip-lingoes-by-ozon-studio/video.mp4. Review guides/motion/055/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flip Lingoes by Ozon Studio” for my current project. Look up OpenUI reference 4188186444 in library/index/motion.json and inspect library/by-app/Flip Lingoes/motion/055-flip-lingoes-by-ozon-studio/video.mp4. Review guides/references/4188186444/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The brand system centers on a dynamic mark formed by three card-like rounded blo
 
 </details>
 
-## Entry 007
+<a id="entry-007"></a>
+## Entry 4515687631
 
 **Grafana by HEX**　 ·　 [Play video](../library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4)　 ·　 1920 × 1920　 ·　 9.1 s
 
-[Design guide](../guides/motion/007/DESIGN.md) · [App design](../guides/apps/grafana-2fe5da1f/DESIGN.md)
+[Design guide](../guides/references/4515687631/DESIGN.md) · [App design](../guides/apps/grafana-2fe5da1f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grafana by HEX” for my current project. Read Motion ID 007 in library/index/motion.json and inspect library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4. Review guides/motion/007/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grafana by HEX” for my current project. Look up OpenUI reference 4515687631 in library/index/motion.json and inspect library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4. Review guides/references/4515687631/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ HEX translates observability infrastructure into a kinetic system of bright geom
 
 </details>
 
-## Entry 006
+<a id="entry-006"></a>
+## Entry 4840683733
 
 **Digs by Saint Urbain**　 ·　 [Play video](../library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4)　 ·　 1920 × 1920　 ·　 5.0 s
 
-[Design guide](../guides/motion/006/DESIGN.md) · [App design](../guides/apps/digs-ca304276/DESIGN.md)
+[Design guide](../guides/references/4840683733/DESIGN.md) · [App design](../guides/apps/digs-ca304276/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Digs by Saint Urbain” for my current project. Read Motion ID 006 in library/index/motion.json and inspect library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4. Review guides/motion/006/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Digs by Saint Urbain” for my current project. Look up OpenUI reference 4840683733 in library/index/motion.json and inspect library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4. Review guides/references/4840683733/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The identity centers around a custom wordmark that morphs fluidly between geomet
 
 </details>
 
-## Entry 054
+<a id="entry-054"></a>
+## Entry 4890946454
 
 **OpenAI by Studio Dumbar**　 ·　 [Play video](../library/by-app/OpenAI/motion/054-openai-by-studiodumbar/video.mp4)　 ·　 1920 × 1920　 ·　 53.1 s
 
-[Design guide](../guides/motion/054/DESIGN.md) · [App design](../guides/apps/openai-a19ee5a9/DESIGN.md)
+[Design guide](../guides/references/4890946454/DESIGN.md) · [App design](../guides/apps/openai-a19ee5a9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenAI by Studio Dumbar” for my current project. Read Motion ID 054 in library/index/motion.json and inspect library/by-app/OpenAI/motion/054-openai-by-studiodumbar/video.mp4. Review guides/motion/054/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenAI by Studio Dumbar” for my current project. Look up OpenUI reference 4890946454 in library/index/motion.json and inspect library/by-app/OpenAI/motion/054-openai-by-studiodumbar/video.mp4. Review guides/references/4890946454/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Studio Dumbar frames OpenAI&#x27;s intelligence through fluid color field raster
 
 </details>
 
-## Entry 053
+<a id="entry-053"></a>
+## Entry 4850881372
 
 **Anthropic by Geist**　 ·　 [Play video](../library/by-app/Anthropic/motion/053-anthropic-by-geist/video.mp4)　 ·　 1920 × 1920　 ·　 17.9 s
 
-[Design guide](../guides/motion/053/DESIGN.md) · [App design](../guides/apps/anthropic-b780a23b/DESIGN.md)
+[Design guide](../guides/references/4850881372/DESIGN.md) · [App design](../guides/apps/anthropic-b780a23b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Anthropic by Geist” for my current project. Read Motion ID 053 in library/index/motion.json and inspect library/by-app/Anthropic/motion/053-anthropic-by-geist/video.mp4. Review guides/motion/053/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Anthropic by Geist” for my current project. Look up OpenUI reference 4850881372 in library/index/motion.json and inspect library/by-app/Anthropic/motion/053-anthropic-by-geist/video.mp4. Review guides/references/4850881372/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Geist&#x27;s identity system for Anthropic pairs high-contrast humanist hand-dra
 
 </details>
 
-## Entry 052
+<a id="entry-052"></a>
+## Entry 4740421785
 
 **PayPal by Pentagram**　 ·　 [Play video](../library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4)　 ·　 1920 × 1920　 ·　 11.1 s
 
-[Design guide](../guides/motion/052/DESIGN.md) · [App design](../guides/apps/paypal-559ef554/DESIGN.md)
+[Design guide](../guides/references/4740421785/DESIGN.md) · [App design](../guides/apps/paypal-559ef554/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “PayPal by Pentagram” for my current project. Read Motion ID 052 in library/index/motion.json and inspect library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4. Review guides/motion/052/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “PayPal by Pentagram” for my current project. Look up OpenUI reference 4740421785 in library/index/motion.json and inspect library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4. Review guides/references/4740421785/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Pentagram&#x27;s PayPal brand refresh centers on high-contrast condensed sans ty
 
 </details>
 
-## Entry 051
+<a id="entry-051"></a>
+## Entry 4856368463
 
 **TwelveLabs by Pentagram**　 ·　 [Play video](../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/video.mp4)　 ·　 1920 × 1920　 ·　 45.5 s
 
-[Design guide](../guides/motion/051/DESIGN.md) · [App design](../guides/apps/twelvelabs-9d67c0b0/DESIGN.md)
+[Design guide](../guides/references/4856368463/DESIGN.md) · [App design](../guides/apps/twelvelabs-9d67c0b0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TwelveLabs by Pentagram” for my current project. Read Motion ID 051 in library/index/motion.json and inspect library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/video.mp4. Review guides/motion/051/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TwelveLabs by Pentagram” for my current project. Look up OpenUI reference 4856368463 in library/index/motion.json and inspect library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/video.mp4. Review guides/references/4856368463/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ Pentagram&#x27;s visual identity for TwelveLabs centers on a digital horse mark 
 
 </details>
 
-## Entry 050
+<a id="entry-050"></a>
+## Entry 4570727402
 
 **Superhuman by Smith &amp; Diction**　 ·　 [Play video](../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4)　 ·　 1920 × 1920　 ·　 18.0 s
 
-[Design guide](../guides/motion/050/DESIGN.md) · [App design](../guides/apps/superhuman-0fb885d7/DESIGN.md)
+[Design guide](../guides/references/4570727402/DESIGN.md) · [App design](../guides/apps/superhuman-0fb885d7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superhuman by Smith & Diction” for my current project. Read Motion ID 050 in library/index/motion.json and inspect library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4. Review guides/motion/050/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superhuman by Smith & Diction” for my current project. Look up OpenUI reference 4570727402 in library/index/motion.json and inspect library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4. Review guides/references/4570727402/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Superhuman&#x27;s visual system centers around an iconic chevron-and-sphere moti
 
 </details>
 
-## Entry 049
+<a id="entry-049"></a>
+## Entry 4522886356
 
 **Lovable by Primary**　 ·　 [Play video](../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4)　 ·　 1920 × 1920　 ·　 16.1 s
 
-[Design guide](../guides/motion/049/DESIGN.md) · [App design](../guides/apps/lovable-8e519ea9/DESIGN.md)
+[Design guide](../guides/references/4522886356/DESIGN.md) · [App design](../guides/apps/lovable-8e519ea9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lovable by Primary” for my current project. Read Motion ID 049 in library/index/motion.json and inspect library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4. Review guides/motion/049/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lovable by Primary” for my current project. Look up OpenUI reference 4522886356 in library/index/motion.json and inspect library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4. Review guides/references/4522886356/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Lovable pairs a soft multi-lobed heart emblem with vibrant red, violet, and ambe
 
 </details>
 
-## Entry 048
+<a id="entry-048"></a>
+## Entry 4213976471
 
 **Silo by Gold Front**　 ·　 [Play video](../library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4)　 ·　 1920 × 1920　 ·　 34.5 s
 
-[Design guide](../guides/motion/048/DESIGN.md) · [App design](../guides/apps/silo-054e38ba/DESIGN.md)
+[Design guide](../guides/references/4213976471/DESIGN.md) · [App design](../guides/apps/silo-054e38ba/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Silo by Gold Front” for my current project. Read Motion ID 048 in library/index/motion.json and inspect library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4. Review guides/motion/048/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Silo by Gold Front” for my current project. Look up OpenUI reference 4213976471 in library/index/motion.json and inspect library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4. Review guides/references/4213976471/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Built around a deep forest green and cream palette accented with vibrant neon to
 
 </details>
 
-## Entry 047
+<a id="entry-047"></a>
+## Entry 4770034091
 
 **Expensify by The Collected Works**　 ·　 [Play video](../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4)　 ·　 1920 × 1920　 ·　 20.0 s
 
-[Design guide](../guides/motion/047/DESIGN.md) · [App design](../guides/apps/expensify-33b2d6e0/DESIGN.md)
+[Design guide](../guides/references/4770034091/DESIGN.md) · [App design](../guides/apps/expensify-33b2d6e0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Expensify by The Collected Works” for my current project. Read Motion ID 047 in library/index/motion.json and inspect library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4. Review guides/motion/047/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Expensify by The Collected Works” for my current project. Look up OpenUI reference 4770034091 in library/index/motion.json and inspect library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4. Review guides/references/4770034091/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The Collected Works reimagines Expensify&#x27;s visual identity around high-cont
 
 </details>
 
-## Entry 046
+<a id="entry-046"></a>
+## Entry 4322335026
 
 **Duffle by BR*Studio**　 ·　 [Play video](../library/by-app/Duffle/motion/046-duffle-by-br-studio/video.mp4)　 ·　 1920 × 1920　 ·　 18.0 s
 
-[Design guide](../guides/motion/046/DESIGN.md) · [App design](../guides/apps/duffle-e15bd274/DESIGN.md)
+[Design guide](../guides/references/4322335026/DESIGN.md) · [App design](../guides/apps/duffle-e15bd274/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duffle by BR*Studio” for my current project. Read Motion ID 046 in library/index/motion.json and inspect library/by-app/Duffle/motion/046-duffle-by-br-studio/video.mp4. Review guides/motion/046/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duffle by BR*Studio” for my current project. Look up OpenUI reference 4322335026 in library/index/motion.json and inspect library/by-app/Duffle/motion/046-duffle-by-br-studio/video.mp4. Review guides/references/4322335026/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ Duffle relies on vibrant saturated purple and stark black-and-white typography t
 
 </details>
 
-## Entry 045
+<a id="entry-045"></a>
+## Entry 4613500951
 
 **Cofounder by Altalogy**　 ·　 [Play video](../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4)　 ·　 1920 × 1920　 ·　 13.2 s
 
-[Design guide](../guides/motion/045/DESIGN.md) · [App design](../guides/apps/cofounder-99d3de58/DESIGN.md)
+[Design guide](../guides/references/4613500951/DESIGN.md) · [App design](../guides/apps/cofounder-99d3de58/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cofounder by Altalogy” for my current project. Read Motion ID 045 in library/index/motion.json and inspect library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4. Review guides/motion/045/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cofounder by Altalogy” for my current project. Look up OpenUI reference 4613500951 in library/index/motion.json and inspect library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4. Review guides/references/4613500951/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ Cofounder pairs hand-painted, storybook sunflower motifs with sharp editorial ty
 
 </details>
 
-## Entry 044
+<a id="entry-044"></a>
+## Entry 4349230295
 
 **Fauna Robotics by O0**　 ·　 [Play video](../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/video.mp4)　 ·　 1920 × 1920　 ·　 15.2 s
 
-[Design guide](../guides/motion/044/DESIGN.md) · [App design](../guides/apps/fauna-robotics-a3c50b5c/DESIGN.md)
+[Design guide](../guides/references/4349230295/DESIGN.md) · [App design](../guides/apps/fauna-robotics-a3c50b5c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fauna Robotics by O0” for my current project. Read Motion ID 044 in library/index/motion.json and inspect library/by-app/Fauna Robotics/motion/044-fauna-robotics-by-o0/video.mp4. Review guides/motion/044/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fauna Robotics by O0” for my current project. Look up OpenUI reference 4349230295 in library/index/motion.json and inspect library/by-app/Fauna Robotics/motion/044-fauna-robotics-by-o0/video.mp4. Review guides/references/4349230295/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ Fauna Robotics balances friendly 3D hardware design with modular geometric illus
 
 </details>
 
-## Entry 043
+<a id="entry-043"></a>
+## Entry 4523751555
 
 **Cob by Saint-Urbain**　 ·　 [Play video](../library/by-app/Cob/motion/043-cob-by-saint-urbain/video.mp4)　 ·　 1920 × 1920　 ·　 7.5 s
 
-[Design guide](../guides/motion/043/DESIGN.md) · [App design](../guides/apps/cob-d8990ee1/DESIGN.md)
+[Design guide](../guides/references/4523751555/DESIGN.md) · [App design](../guides/apps/cob-d8990ee1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cob by Saint-Urbain” for my current project. Read Motion ID 043 in library/index/motion.json and inspect library/by-app/Cob/motion/043-cob-by-saint-urbain/video.mp4. Review guides/motion/043/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cob by Saint-Urbain” for my current project. Look up OpenUI reference 4523751555 in library/index/motion.json and inspect library/by-app/Cob/motion/043-cob-by-saint-urbain/video.mp4. Review guides/references/4523751555/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ Saint-Urbain&#x27;s identity for Cob centers on rounded, bulbous display typogra
 
 </details>
 
-## Entry 042
+<a id="entry-042"></a>
+## Entry 4898517958
 
 **Reactor by Lovework Studio**　 ·　 [Play video](../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/video.mp4)　 ·　 1920 × 1920　 ·　 10.0 s
 
-[Design guide](../guides/motion/042/DESIGN.md) · [App design](../guides/apps/reactor-30fccb31/DESIGN.md)
+[Design guide](../guides/references/4898517958/DESIGN.md) · [App design](../guides/apps/reactor-30fccb31/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reactor by Lovework Studio” for my current project. Read Motion ID 042 in library/index/motion.json and inspect library/by-app/Reactor/motion/042-reactor-by-lovework-studio/video.mp4. Review guides/motion/042/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reactor by Lovework Studio” for my current project. Look up OpenUI reference 4898517958 in library/index/motion.json and inspect library/by-app/Reactor/motion/042-reactor-by-lovework-studio/video.mp4. Review guides/references/4898517958/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ Reactor is built around a heavy squared archway monogram that oscillates between
 
 </details>
 
-## Entry 041
+<a id="entry-041"></a>
+## Entry 4959504450
 
 **Calendly by Smith &amp; Diction**　 ·　 [Play video](../library/by-app/Calendly/motion/041-calendly-by-smith-diction/video.mp4)　 ·　 1920 × 1920　 ·　 10.1 s
 
-[Design guide](../guides/motion/041/DESIGN.md) · [App design](../guides/apps/calendly-0d7a676c/DESIGN.md)
+[Design guide](../guides/references/4959504450/DESIGN.md) · [App design](../guides/apps/calendly-0d7a676c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Calendly by Smith & Diction” for my current project. Read Motion ID 041 in library/index/motion.json and inspect library/by-app/Calendly/motion/041-calendly-by-smith-diction/video.mp4. Review guides/motion/041/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Calendly by Smith & Diction” for my current project. Look up OpenUI reference 4959504450 in library/index/motion.json and inspect library/by-app/Calendly/motion/041-calendly-by-smith-diction/video.mp4. Review guides/references/4959504450/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ Calendly&#x27;s identity builds around a nested circular &#x27;C&#x27; mark, sof
 
 </details>
 
-## Entry 040
+<a id="entry-040"></a>
+## Entry 4740856235
 
 **Replit by Oddfellows**　 ·　 [Play video](../library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4)　 ·　 1920 × 1920　 ·　 60.0 s
 
-[Design guide](../guides/motion/040/DESIGN.md) · [App design](../guides/apps/replit-8f5d7a29/DESIGN.md)
+[Design guide](../guides/references/4740856235/DESIGN.md) · [App design](../guides/apps/replit-8f5d7a29/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Replit by Oddfellows” for my current project. Read Motion ID 040 in library/index/motion.json and inspect library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4. Review guides/motion/040/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Replit by Oddfellows” for my current project. Look up OpenUI reference 4740856235 in library/index/motion.json and inspect library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4. Review guides/references/4740856235/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ Built around a connected node-and-block motif, the identity combines a bold sans
 
 </details>
 
-## Entry 039
+<a id="entry-039"></a>
+## Entry 4237786072
 
 **Yazio by Koto**　 ·　 [Play video](../library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 12.8 s
 
-[Design guide](../guides/motion/039/DESIGN.md) · [App design](../guides/apps/yazio-ff6e02ae/DESIGN.md)
+[Design guide](../guides/references/4237786072/DESIGN.md) · [App design](../guides/apps/yazio-ff6e02ae/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yazio by Koto” for my current project. Read Motion ID 039 in library/index/motion.json and inspect library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4. Review guides/motion/039/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Yazio by Koto” for my current project. Look up OpenUI reference 4237786072 in library/index/motion.json and inspect library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4. Review guides/references/4237786072/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Koto rebrands nutrition app Yazio around an energetic monster mascot that bounce
 
 </details>
 
-## Entry 038
+<a id="entry-038"></a>
+## Entry 4460941963
 
 **Coda by Koto**　 ·　 [Play video](../library/by-app/Coda/motion/038-coda-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 14.6 s
 
-[Design guide](../guides/motion/038/DESIGN.md) · [App design](../guides/apps/coda-9a476090/DESIGN.md)
+[Design guide](../guides/references/4460941963/DESIGN.md) · [App design](../guides/apps/coda-9a476090/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Coda by Koto” for my current project. Read Motion ID 038 in library/index/motion.json and inspect library/by-app/Coda/motion/038-coda-by-koto/video.mp4. Review guides/motion/038/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Coda by Koto” for my current project. Look up OpenUI reference 4460941963 in library/index/motion.json and inspect library/by-app/Coda/motion/038-coda-by-koto/video.mp4. Review guides/references/4460941963/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ Coda&#x27;s identity system centers around soft, pillowy squircle geometry that 
 
 </details>
 
-## Entry 037
+<a id="entry-037"></a>
+## Entry 4629180048
 
 **Salesforce by Athletics**　 ·　 [Play video](../library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4)　 ·　 1920 × 1920　 ·　 15.1 s
 
-[Design guide](../guides/motion/037/DESIGN.md) · [App design](../guides/apps/salesforce-5f4b3e9b/DESIGN.md)
+[Design guide](../guides/references/4629180048/DESIGN.md) · [App design](../guides/apps/salesforce-5f4b3e9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Salesforce by Athletics” for my current project. Read Motion ID 037 in library/index/motion.json and inspect library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4. Review guides/motion/037/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Salesforce by Athletics” for my current project. Look up OpenUI reference 4629180048 in library/index/motion.json and inspect library/by-app/Salesforce/motion/037-salesforce-by-athletics/video.mp4. Review guides/references/4629180048/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ Athletics animates Salesforce&#x27;s brand identity across multiple touchpoints,
 
 </details>
 
-## Entry 036
+<a id="entry-036"></a>
+## Entry 4767646934
 
 **Alipay+ by Further**　 ·　 [Play video](../library/by-app/Alipay%2B/motion/036-alipay-by-further/video.mp4)　 ·　 1920 × 1920　 ·　 10.0 s
 
-[Design guide](../guides/motion/036/DESIGN.md) · [App design](../guides/apps/alipay-57ff554a/DESIGN.md)
+[Design guide](../guides/references/4767646934/DESIGN.md) · [App design](../guides/apps/alipay-57ff554a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alipay+ by Further” for my current project. Read Motion ID 036 in library/index/motion.json and inspect library/by-app/Alipay+/motion/036-alipay-by-further/video.mp4. Review guides/motion/036/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alipay+ by Further” for my current project. Look up OpenUI reference 4767646934 in library/index/motion.json and inspect library/by-app/Alipay+/motion/036-alipay-by-further/video.mp4. Review guides/references/4767646934/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ The visual identity centers on translucent rounded rectangles, iridescent glass 
 
 </details>
 
-## Entry 035
+<a id="entry-035"></a>
+## Entry 4598318240
 
 **Amazon by Koto**　 ·　 [Play video](../library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4)　 ·　 1920 × 1920　 ·　 12.6 s
 
-[Design guide](../guides/motion/035/DESIGN.md) · [App design](../guides/apps/amazon-74c0fda1/DESIGN.md)
+[Design guide](../guides/references/4598318240/DESIGN.md) · [App design](../guides/apps/amazon-74c0fda1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amazon by Koto” for my current project. Read Motion ID 035 in library/index/motion.json and inspect library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4. Review guides/motion/035/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amazon by Koto” for my current project. Look up OpenUI reference 4598318240 in library/index/motion.json and inspect library/by-app/Amazon/motion/035-amazon-by-koto/video.mp4. Review guides/references/4598318240/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ Amazon&#x27;s identity system centers on the iconic orange smile arrow, deconstr
 
 </details>
 
-## Entry 005
+<a id="entry-005"></a>
+## Entry 4793157958
 
 **Gemini 3 by Art&amp;Graft**　 ·　 [Play video](../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/video.mp4)　 ·　 1920 × 1920　 ·　 43.5 s
 
-[Design guide](../guides/motion/005/DESIGN.md) · [App design](../guides/apps/gemini-3-836f50dd/DESIGN.md)
+[Design guide](../guides/references/4793157958/DESIGN.md) · [App design](../guides/apps/gemini-3-836f50dd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gemini 3 by Art&Graft” for my current project. Read Motion ID 005 in library/index/motion.json and inspect library/by-app/Gemini 3/motion/005-gemini-3-by-art-graft/video.mp4. Review guides/motion/005/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gemini 3 by Art&Graft” for my current project. Look up OpenUI reference 4793157958 in library/index/motion.json and inspect library/by-app/Gemini 3/motion/005-gemini-3-by-art-graft/video.mp4. Review guides/references/4793157958/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

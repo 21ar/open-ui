@@ -1,4 +1,4 @@
-# Shots 1663 · Runbuds Splash with Onboarding Animation · Poster
+# Shots 1789200185 · Runbuds Splash with Onboarding Animation · Poster
 
 <img src="../../../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1663 · Runbuds Splash with Onboarding Animation](../../shots/1663/DESIGN.md)
+- Poster · [Shots 1789200185 · Runbuds Splash with Onboarding Animation](../../references/1789200185/DESIGN.md)
 
 Upon launch, a minimalist track icon expands into a full running track. Feature descriptions cycle in the center while user avatars orbit the lanes. Playful emoji reactions pop up, and a &#x27;Start&#x27; button slides up from the bottom.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nothing X](../../apps/nothing-x-a1b53132/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-0115)
+[Open UI](../../../README.md) · [Nothing X](../../apps/nothing-x-a1b53132/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1785809512)
 
-# Shots 0115 · Nothing Theme Picker Interaction
+# Shots 1785809512 · Nothing Theme Picker Interaction
 
 [<img src="../../../library/by-app/Nothing%20X/shots/0115-nothing-theme-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nothing%20X/shots/0115-nothing-theme-picker-interaction/video.mp4)
 

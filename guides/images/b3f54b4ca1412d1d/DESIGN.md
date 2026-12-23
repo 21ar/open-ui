@@ -1,4 +1,4 @@
-# Shots 1553 · Opal Streak 1 Day to 0 Day Text Animation · Poster
+# Shots 1706262041 · Opal Streak 1 Day to 0 Day Text Animation · Poster
 
 <img src="../../../library/by-app/Opal/shots/1553-opal-streak-1-day-to-0-day-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1553 · Opal Streak 1 Day to 0 Day Text Animation](../../shots/1553/DESIGN.md)
+- Poster · [Shots 1706262041 · Opal Streak 1 Day to 0 Day Text Animation](../../references/1706262041/DESIGN.md)
 
 This interaction demonstrates a negative state change in a gamification streak. When the streak is lost or reset, the numeric value 1 shrinks and fades out while the 0 scales up and fades in. Simultaneously, the vibrant flame icon loses its golden glow and saturated color, transitioning to a flat, dimmed state to visually represent the loss of progress. The animation is snappy and uses scaling to emphasize the change in value.
 

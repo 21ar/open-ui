@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1461)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1126898972)
 
-# Shots 1461 · Duolingo Chess Hard Puzzle Cloud Burst Animation
+# Shots 1126898972 · Duolingo Chess Hard Puzzle Cloud Burst Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0194 · Not Boring Vibes Sleep Zoom · Poster
+# Shots 1364507553 · Not Boring Vibes Sleep Zoom · Poster
 
 <img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0194 · Not Boring Vibes Sleep Zoom](../../shots/0194/DESIGN.md)
+- Poster · [Shots 1364507553 · Not Boring Vibes Sleep Zoom](../../references/1364507553/DESIGN.md)
 
 Upon triggering the sleep mode, the central textured orb rapidly scales up and expands, revealing itself to be a stylized illustration of layered clouds. Simultaneously, a small white dot floats upward and morphs into a glowing crescent moon, while the title &#x27;SLEEP&#x27; and its subtitle fade into view. The clouds settle with a subtle parallax depth, and stars gently twinkle in the background, creating a deeply immersive and calming transition into the sleep state.
 

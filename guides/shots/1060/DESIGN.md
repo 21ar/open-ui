@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Flipboard](../../apps/flipboard-3b713b2b/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1060)
+[Open UI](../../../README.md) · [Flipboard](../../apps/flipboard-3b713b2b/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1705084623)
 
-# Shots 1060 · Flipboard Page Flip Interaction
+# Shots 1705084623 · Flipboard Page Flip Interaction
 
 [<img src="../../../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Flipboard/shots/1060-flipboard-page-flip-interaction/video.mp4)
 

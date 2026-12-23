@@ -14,7 +14,7 @@ Apparel (1) · Billboard (1) · Black (1) · Bottle (1) · Colourful (1) · Cott
 
 ## Patterns to study
 
-### [Summ by Accompany](../../motion/025/DESIGN.md)
+### [Summ by Accompany](../../references/4257789340/DESIGN.md)
 
 [<img src="../../../library/by-app/Summ/motion/025-summ-by-accompany/image-2.png" width="184" alt="Reference">](../../../library/by-app/Summ/motion/025-summ-by-accompany/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#1C1A17` `#1C1919` `#A35FF9`
 
 ## All examples
 
-- [Motion 025 · Summ by Accompany](../../motion/025/DESIGN.md) · [Video](../../../library/by-app/Summ/motion/025-summ-by-accompany/video.mp4)
+- [Motion 4257789340 · Summ by Accompany](../../references/4257789340/DESIGN.md) · [Video](../../../library/by-app/Summ/motion/025-summ-by-accompany/video.mp4)

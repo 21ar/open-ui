@@ -1,4 +1,4 @@
-# Shots 0830 · Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction · Poster
+# Shots 1070892307 · Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction · Poster
 
 <img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0830 · Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction](../../shots/0830/DESIGN.md)
+- Poster · [Shots 1070892307 · Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction](../../references/1070892307/DESIGN.md)
 
 The interaction begins with a card that the user swipes upward to register. Upon swiping, the card slides rapidly off the top of the screen. The interface then transitions to a grid-based card dex. The dex automatically scrolls, and as it reaches the slots for the newly registered cards, the cards fly in from the bottom, scaling down and snapping into their respective slots with a bouncy spring effect. Concurrently, the registration counter at the top pulses and increments, providing clear visual feedback of the collection progress.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Persist](../../apps/persist-e481064d/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0774)
+[Open UI](../../../README.md) · [Persist](../../apps/persist-e481064d/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1947417929)
 
-# Shots 0774 · Persist All Done High Five Animation
+# Shots 1947417929 · Persist All Done High Five Animation
 
 [<img src="../../../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/video.mp4)
 

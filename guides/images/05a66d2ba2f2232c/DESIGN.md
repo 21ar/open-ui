@@ -1,4 +1,4 @@
-# Shots 1901 · Zara Menu Swipe Interaction · Poster
+# Shots 1344559938 · Zara Menu Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1901 · Zara Menu Swipe Interaction](../../shots/1901/DESIGN.md)
+- Poster · [Shots 1344559938 · Zara Menu Swipe Interaction](../../references/1344559938/DESIGN.md)
 
 The Zara app features a highly tactile menu navigation system where users can swipe horizontally anywhere on the screen to switch between major categories like Woman, Man, Kids, and Perfumes. The top header text slides horizontally, scaling and shifting focus to the active category. Simultaneously, the sub-menu content below, comprising text links, image grids, and promotional banners, slides and fades in from the side, tracking the user&#x27;s drag gesture before snapping cleanly into place upon release.
 

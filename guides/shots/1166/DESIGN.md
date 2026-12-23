@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Vakitler](../../apps/vakitler-e33eb9cb/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1166)
+[Open UI](../../../README.md) · [Vakitler](../../apps/vakitler-e33eb9cb/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1549975219)
 
-# Shots 1166 · Vakitler List Fade In Interaction
+# Shots 1549975219 · Vakitler List Fade In Interaction
 
 [<img src="../../../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4)
 

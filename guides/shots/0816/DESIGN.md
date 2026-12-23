@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0816)
+[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1931474758)
 
-# Shots 0816 · Apple Messages Text Effects Animation Grid
+# Shots 1931474758 · Apple Messages Text Effects Animation Grid
 
 [<img src="../../../library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/image-0.png" width="260" alt="Reference">](../../../library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shopify Winter 26](../../apps/shopify-winter-26-5d5efc15/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-028)
+[Open UI](../../../README.md) · [Shopify Winter 26](../../apps/shopify-winter-26-5d5efc15/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3222658872)
 
-# App Sites 028 · Shopify Winter 26 Scroll Sparkle Morph Interaction
+# App Sites 3222658872 · Shopify Winter 26 Scroll Sparkle Morph Interaction
 
 [<img src="../../../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/video.mp4)
 

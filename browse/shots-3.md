@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/video.mp4"><img src="../library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-baristro-220c5bcf.md"><strong>Baristro</strong></a><br><a href="../browse/shots-3.md#entry-2194">Baristro Grind Dial Rotation Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-3.md#entry-0278">Duolingo Lesson Complete Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0279-duolingo-math-slider-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0279-duolingo-math-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-3.md#entry-0279">Duolingo Math Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2127-runmo-splash-animation/video.mp4"><img src="../library/by-app/Runmo/shots/2127-runmo-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-3.md#entry-2127">Runmo Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/video.mp4"><img src="../library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-3.md#entry-2111">Revolut Splash Intro Video Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Circle/shots/2093-circle-intro-feature-animation/video.mp4"><img src="../library/by-app/Circle/shots/2093-circle-intro-feature-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-circle-1cc7820a.md"><strong>Circle</strong></a><br><a href="../browse/shots-3.md#entry-2093">Circle Intro Feature Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spark/shots/1998-spark-silver-medal-animation/video.mp4"><img src="../library/by-app/Spark/shots/1998-spark-silver-medal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spark-85f5955f.md"><strong>Spark</strong></a><br><a href="../browse/shots-3.md#entry-1998">Spark Silver Medal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/video.mp4"><img src="../library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-3.md#entry-1978">Apple Music Album Art Illustration Pattern Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1920-cred-activate-face-id-animation/video.mp4"><img src="../library/by-app/CRED/shots/1920-cred-activate-face-id-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-3.md#entry-1920">CRED Activate Face ID Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1906-cred-card-in-hand-slide-in-animation/video.mp4"><img src="../library/by-app/CRED/shots/1906-cred-card-in-hand-slide-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-3.md#entry-1906">CRED Card in Hand Slide in Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-3.md#entry-1898">CRED Credit Card Full Page Offers Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4"><img src="../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-adidas-a968db3c.md"><strong>Adidas</strong></a><br><a href="../browse/shots-3.md#entry-1895">Adidas Logo Splash to Intro Message Swipe Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/District/shots/1859-district-play-card-icon-animation/video.mp4"><img src="../library/by-app/District/shots/1859-district-play-card-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-3.md#entry-1859">District Play Card Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/video.mp4"><img src="../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallet-b60862f4.md"><strong>Wallet</strong></a><br><a href="../browse/shots-3.md#entry-1835">Apple Wallet Autofill Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/video.mp4"><img src="../library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-3.md#entry-1830">Instagram Story Multiple Captions Spin Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4"><img src="../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-quartr-c6ae5f53.md"><strong>Quartr</strong></a><br><a href="../browse/shots-3.md#entry-1820">Quartr Selection Liquid Glass Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/video.mp4"><img src="../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-usage-0bb18642.md"><strong>Usage</strong></a><br><a href="../browse/shots-3.md#entry-1806">Usage Value Prop Pop Carousel Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/video.mp4"><img src="../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dreams-000184c1.md"><strong>Dreams</strong></a><br><a href="../browse/shots-3.md#entry-1801">Dreams Intro Video Background Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4"><img src="../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots-3.md#entry-0827">Tiimo Splash Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/0770-district-logo-animation-splash/video.mp4"><img src="../library/by-app/District/shots/0770-district-logo-animation-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-3.md#entry-0770">District Logo Animation Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Solos/shots/0758-solos-tactic-player-controls/video.mp4"><img src="../library/by-app/Solos/shots/0758-solos-tactic-player-controls/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-solos-29f14a94.md"><strong>Solos</strong></a><br><a href="../browse/shots-3.md#entry-0758">Solos Tactic Player Controls</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Must/shots/0339-must-get-started/video.mp4"><img src="../library/by-app/Must/shots/0339-must-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-3.md#entry-0339">Must Get Started</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0086-nike-run-club-splash/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0086-nike-run-club-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-3.md#entry-0086">Nike Run Club Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-3.md#entry-1787">Duolingo Quest Point Trail Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/video.mp4"><img src="../library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-baristro-220c5bcf.md"><strong>Baristro</strong></a><br><a href="../browse/shots-3.md#entry-1090674730">Baristro Grind Dial Rotation Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-3.md#entry-1927470201">Duolingo Lesson Complete Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0279-duolingo-math-slider-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0279-duolingo-math-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-3.md#entry-1019228820">Duolingo Math Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2127-runmo-splash-animation/video.mp4"><img src="../library/by-app/Runmo/shots/2127-runmo-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-3.md#entry-1008150349">Runmo Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/video.mp4"><img src="../library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-3.md#entry-1668542910">Revolut Splash Intro Video Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Circle/shots/2093-circle-intro-feature-animation/video.mp4"><img src="../library/by-app/Circle/shots/2093-circle-intro-feature-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-circle-1cc7820a.md"><strong>Circle</strong></a><br><a href="../browse/shots-3.md#entry-1422545019">Circle Intro Feature Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spark/shots/1998-spark-silver-medal-animation/video.mp4"><img src="../library/by-app/Spark/shots/1998-spark-silver-medal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spark-85f5955f.md"><strong>Spark</strong></a><br><a href="../browse/shots-3.md#entry-1933873502">Spark Silver Medal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/video.mp4"><img src="../library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-3.md#entry-1897577299">Apple Music Album Art Illustration Pattern Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1920-cred-activate-face-id-animation/video.mp4"><img src="../library/by-app/CRED/shots/1920-cred-activate-face-id-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-3.md#entry-1154837633">CRED Activate Face ID Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1906-cred-card-in-hand-slide-in-animation/video.mp4"><img src="../library/by-app/CRED/shots/1906-cred-card-in-hand-slide-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-3.md#entry-1991014514">CRED Card in Hand Slide in Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-3.md#entry-1305178004">CRED Credit Card Full Page Offers Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4"><img src="../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-adidas-a968db3c.md"><strong>Adidas</strong></a><br><a href="../browse/shots-3.md#entry-1938604008">Adidas Logo Splash to Intro Message Swipe Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/District/shots/1859-district-play-card-icon-animation/video.mp4"><img src="../library/by-app/District/shots/1859-district-play-card-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-3.md#entry-1159969159">District Play Card Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/video.mp4"><img src="../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallet-b60862f4.md"><strong>Wallet</strong></a><br><a href="../browse/shots-3.md#entry-1888712259">Apple Wallet Autofill Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/video.mp4"><img src="../library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-3.md#entry-1935681941">Instagram Story Multiple Captions Spin Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4"><img src="../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-quartr-c6ae5f53.md"><strong>Quartr</strong></a><br><a href="../browse/shots-3.md#entry-1455614462">Quartr Selection Liquid Glass Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/video.mp4"><img src="../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-usage-0bb18642.md"><strong>Usage</strong></a><br><a href="../browse/shots-3.md#entry-1657627534">Usage Value Prop Pop Carousel Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/video.mp4"><img src="../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dreams-000184c1.md"><strong>Dreams</strong></a><br><a href="../browse/shots-3.md#entry-1614122909">Dreams Intro Video Background Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4"><img src="../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots-3.md#entry-1835603159">Tiimo Splash Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/0770-district-logo-animation-splash/video.mp4"><img src="../library/by-app/District/shots/0770-district-logo-animation-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-3.md#entry-1439594492">District Logo Animation Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Solos/shots/0758-solos-tactic-player-controls/video.mp4"><img src="../library/by-app/Solos/shots/0758-solos-tactic-player-controls/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-solos-29f14a94.md"><strong>Solos</strong></a><br><a href="../browse/shots-3.md#entry-1260626167">Solos Tactic Player Controls</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Must/shots/0339-must-get-started/video.mp4"><img src="../library/by-app/Must/shots/0339-must-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-3.md#entry-1156417595">Must Get Started</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0086-nike-run-club-splash/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0086-nike-run-club-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-3.md#entry-1039478406">Nike Run Club Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-3.md#entry-1599292056">Duolingo Quest Point Trail Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [2](shots-2.md)　 **3**　 [4](shots-4.md)　 [5](shots-5.md)　 [6](shots-6.md)　 [91](shots-91.md)
 
-## Entry 2194
+<a id="entry-2194"></a>
+## Entry 1090674730
 
 **Baristro Grind Dial Rotation Interaction**　 ·　 [Play video](../library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.5 s
 
-[Design guide](../guides/shots/2194/DESIGN.md) · [App design](../guides/apps/baristro-220c5bcf/DESIGN.md)
+[Design guide](../guides/references/1090674730/DESIGN.md) · [App design](../guides/apps/baristro-220c5bcf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Baristro Grind Dial Rotation Interaction” for my current project. Read Shots ID 2194 in library/index/shots.json and inspect library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/video.mp4. Review guides/shots/2194/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Baristro Grind Dial Rotation Interaction” for my current project. Look up OpenUI reference 1090674730 in library/index/shots.json and inspect library/by-app/Baristro/shots/2194-baristro-grind-dial-rotation-interaction/video.mp4. Review guides/references/1090674730/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Users adjust coffee grind settings by horizontally dragging or scrubbing a reali
 
 </details>
 
-## Entry 0278
+<a id="entry-0278"></a>
+## Entry 1927470201
 
 **Duolingo Lesson Complete Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0278/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1927470201/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Lesson Complete Interaction” for my current project. Read Shots ID 0278 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/video.mp4. Review guides/shots/0278/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Lesson Complete Interaction” for my current project. Look up OpenUI reference 1927470201 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/video.mp4. Review guides/references/1927470201/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Upon completing a lesson, the screen triggers a highly energetic celebration seq
 
 </details>
 
-## Entry 0279
+<a id="entry-0279"></a>
+## Entry 1019228820
 
 **Duolingo Math Slider Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0279-duolingo-math-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.1 s
 
-[Design guide](../guides/shots/0279/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1019228820/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Math Slider Interaction” for my current project. Read Shots ID 0279 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0279-duolingo-math-slider-interaction/video.mp4. Review guides/shots/0279/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Math Slider Interaction” for my current project. Look up OpenUI reference 1019228820 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0279-duolingo-math-slider-interaction/video.mp4. Review guides/references/1019228820/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction showcases a horizontal slider used for a math puzzle. The user 
 
 </details>
 
-## Entry 2127
+<a id="entry-2127"></a>
+## Entry 1008150349
 
 **Runmo Splash Animation**　 ·　 [Play video](../library/by-app/Runmo/shots/2127-runmo-splash-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/2127/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
+[Design guide](../guides/references/1008150349/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Splash Animation” for my current project. Read Shots ID 2127 in library/index/shots.json and inspect library/by-app/Runmo/shots/2127-runmo-splash-animation/video.mp4. Review guides/shots/2127/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Splash Animation” for my current project. Look up OpenUI reference 1008150349 in library/index/shots.json and inspect library/by-app/Runmo/shots/2127-runmo-splash-animation/video.mp4. Review guides/references/1008150349/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ The splash animation opens with a glowing, neon gradient GPS running route displ
 
 </details>
 
-## Entry 2111
+<a id="entry-2111"></a>
+## Entry 1668542910
 
 **Revolut Splash Intro Video Sequence**　 ·　 [Play video](../library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/video.mp4)　 ·　 2160 × 2160　 ·　 19.4 s
 
-[Design guide](../guides/shots/2111/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1668542910/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Splash Intro Video Sequence” for my current project. Read Shots ID 2111 in library/index/shots.json and inspect library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/video.mp4. Review guides/shots/2111/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Splash Intro Video Sequence” for my current project. Look up OpenUI reference 1668542910 in library/index/shots.json and inspect library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/video.mp4. Review guides/references/1668542910/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ The Revolut onboarding splash screen features an ambient background video sequen
 
 </details>
 
-## Entry 2093
+<a id="entry-2093"></a>
+## Entry 1422545019
 
 **Circle Intro Feature Animation**　 ·　 [Play video](../library/by-app/Circle/shots/2093-circle-intro-feature-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/2093/DESIGN.md) · [App design](../guides/apps/circle-1cc7820a/DESIGN.md)
+[Design guide](../guides/references/1422545019/DESIGN.md) · [App design](../guides/apps/circle-1cc7820a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Circle Intro Feature Animation” for my current project. Read Shots ID 2093 in library/index/shots.json and inspect library/by-app/Circle/shots/2093-circle-intro-feature-animation/video.mp4. Review guides/shots/2093/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Circle Intro Feature Animation” for my current project. Look up OpenUI reference 1422545019 in library/index/shots.json and inspect library/by-app/Circle/shots/2093-circle-intro-feature-animation/video.mp4. Review guides/references/1422545019/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ vertical chat feedback cards scroll and shift, followed by a radial expansion ma
 
 </details>
 
-## Entry 1998
+<a id="entry-1998"></a>
+## Entry 1933873502
 
 **Spark Silver Medal Animation**　 ·　 [Play video](../library/by-app/Spark/shots/1998-spark-silver-medal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.3 s
 
-[Design guide](../guides/shots/1998/DESIGN.md) · [App design](../guides/apps/spark-85f5955f/DESIGN.md)
+[Design guide](../guides/references/1933873502/DESIGN.md) · [App design](../guides/apps/spark-85f5955f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spark Silver Medal Animation” for my current project. Read Shots ID 1998 in library/index/shots.json and inspect library/by-app/Spark/shots/1998-spark-silver-medal-animation/video.mp4. Review guides/shots/1998/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spark Silver Medal Animation” for my current project. Look up OpenUI reference 1933873502 in library/index/shots.json and inspect library/by-app/Spark/shots/1998-spark-silver-medal-animation/video.mp4. Review guides/references/1933873502/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ Upon tapping &#x27;See results&#x27;, the view transitions to a recap screen whe
 
 </details>
 
-## Entry 1978
+<a id="entry-1978"></a>
+## Entry 1897577299
 
 **Apple Music Album Art Illustration Pattern Animation**　 ·　 [Play video](../library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.0 s
 
-[Design guide](../guides/shots/1978/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1897577299/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Album Art Illustration Pattern Animation” for my current project. Read Shots ID 1978 in library/index/shots.json and inspect library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/video.mp4. Review guides/shots/1978/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Album Art Illustration Pattern Animation” for my current project. Look up OpenUI reference 1897577299 in library/index/shots.json and inspect library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/video.mp4. Review guides/references/1897577299/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ An animated album artwork illustration for a workout playlist on Apple Music. Th
 
 </details>
 
-## Entry 1920
+<a id="entry-1920"></a>
+## Entry 1154837633
 
 **CRED Activate Face ID Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1920-cred-activate-face-id-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1920/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1154837633/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Activate Face ID Animation” for my current project. Read Shots ID 1920 in library/index/shots.json and inspect library/by-app/CRED/shots/1920-cred-activate-face-id-animation/video.mp4. Review guides/shots/1920/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Activate Face ID Animation” for my current project. Look up OpenUI reference 1154837633 in library/index/shots.json and inspect library/by-app/CRED/shots/1920-cred-activate-face-id-animation/video.mp4. Review guides/references/1154837633/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The central Face ID icon, composed of brackets and a face outline, morphs into a
 
 </details>
 
-## Entry 1906
+<a id="entry-1906"></a>
+## Entry 1991014514
 
 **CRED Card in Hand Slide in Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1906-cred-card-in-hand-slide-in-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.1 s
 
-[Design guide](../guides/shots/1906/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1991014514/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Card in Hand Slide in Animation” for my current project. Read Shots ID 1906 in library/index/shots.json and inspect library/by-app/CRED/shots/1906-cred-card-in-hand-slide-in-animation/video.mp4. Review guides/shots/1906/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Card in Hand Slide in Animation” for my current project. Look up OpenUI reference 1991014514 in library/index/shots.json and inspect library/by-app/CRED/shots/1906-cred-card-in-hand-slide-in-animation/video.mp4. Review guides/references/1991014514/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Upon entering the screen, a high-quality cutout of a hand holding a credit card 
 
 </details>
 
-## Entry 1898
+<a id="entry-1898"></a>
+## Entry 1305178004
 
 **CRED Credit Card Full Page Offers Swipe Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/1898/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1305178004/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Credit Card Full Page Offers Swipe Interaction” for my current project. Read Shots ID 1898 in library/index/shots.json and inspect library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/video.mp4. Review guides/shots/1898/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Credit Card Full Page Offers Swipe Interaction” for my current project. Look up OpenUI reference 1305178004 in library/index/shots.json and inspect library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/video.mp4. Review guides/references/1305178004/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ As the user scrolls down the page, the prominent credit card illustration smooth
 
 </details>
 
-## Entry 1895
+<a id="entry-1895"></a>
+## Entry 1938604008
 
 **Adidas Logo Splash to Intro Message Swipe Animation**　 ·　 [Play video](../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/1895/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md)
+[Design guide](../guides/references/1938604008/DESIGN.md) · [App design](../guides/apps/adidas-a968db3c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Adidas Logo Splash to Intro Message Swipe Animation” for my current project. Read Shots ID 1895 in library/index/shots.json and inspect library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4. Review guides/shots/1895/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Adidas Logo Splash to Intro Message Swipe Animation” for my current project. Look up OpenUI reference 1938604008 in library/index/shots.json and inspect library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4. Review guides/references/1938604008/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interaction begins with the iconic Adidas logo and a &#x27;Loading...&#x27; 
 
 </details>
 
-## Entry 1859
+<a id="entry-1859"></a>
+## Entry 1159969159
 
 **District Play Card Icon Animation**　 ·　 [Play video](../library/by-app/District/shots/1859-district-play-card-icon-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.3 s
 
-[Design guide](../guides/shots/1859/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1159969159/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Play Card Icon Animation” for my current project. Read Shots ID 1859 in library/index/shots.json and inspect library/by-app/District/shots/1859-district-play-card-icon-animation/video.mp4. Review guides/shots/1859/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Play Card Icon Animation” for my current project. Look up OpenUI reference 1159969159 in library/index/shots.json and inspect library/by-app/District/shots/1859-district-play-card-icon-animation/video.mp4. Review guides/references/1159969159/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ The Play category card features a 3D-style illustration of a table tennis paddle
 
 </details>
 
-## Entry 1835
+<a id="entry-1835"></a>
+## Entry 1888712259
 
 **Apple Wallet Autofill Intro Animation**　 ·　 [Play video](../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/shots/1835/DESIGN.md) · [App design](../guides/apps/wallet-b60862f4/DESIGN.md)
+[Design guide](../guides/references/1888712259/DESIGN.md) · [App design](../guides/apps/wallet-b60862f4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Wallet Autofill Intro Animation” for my current project. Read Shots ID 1835 in library/index/shots.json and inspect library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/video.mp4. Review guides/shots/1835/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Wallet Autofill Intro Animation” for my current project. Look up OpenUI reference 1888712259 in library/index/shots.json and inspect library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/video.mp4. Review guides/references/1888712259/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ The animation begins with three individual card representations, dark rectangles
 
 </details>
 
-## Entry 1830
+<a id="entry-1830"></a>
+## Entry 1935681941
 
 **Instagram Story Multiple Captions Spin Animation**　 ·　 [Play video](../library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1830/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1935681941/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Multiple Captions Spin Animation” for my current project. Read Shots ID 1830 in library/index/shots.json and inspect library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/video.mp4. Review guides/shots/1830/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Multiple Captions Spin Animation” for my current project. Look up OpenUI reference 1935681941 in library/index/shots.json and inspect library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/video.mp4. Review guides/references/1935681941/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ In an Instagram story, a reaction bubble containing an avatar and text cycles th
 
 </details>
 
-## Entry 1820
+<a id="entry-1820"></a>
+## Entry 1455614462
 
 **Quartr Selection Liquid Glass Pulse Interaction**　 ·　 [Play video](../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/1820/DESIGN.md) · [App design](../guides/apps/quartr-c6ae5f53/DESIGN.md)
+[Design guide](../guides/references/1455614462/DESIGN.md) · [App design](../guides/apps/quartr-c6ae5f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Quartr Selection Liquid Glass Pulse Interaction” for my current project. Read Shots ID 1820 in library/index/shots.json and inspect library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4. Review guides/shots/1820/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Quartr Selection Liquid Glass Pulse Interaction” for my current project. Look up OpenUI reference 1455614462 in library/index/shots.json and inspect library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4. Review guides/references/1455614462/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ When a user taps a list item to select it, the checkbox icon performs a quick pu
 
 </details>
 
-## Entry 1806
+<a id="entry-1806"></a>
+## Entry 1657627534
 
 **Usage Value Prop Pop Carousel Scroll Interaction**　 ·　 [Play video](../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.8 s
 
-[Design guide](../guides/shots/1806/DESIGN.md) · [App design](../guides/apps/usage-0bb18642/DESIGN.md)
+[Design guide](../guides/references/1657627534/DESIGN.md) · [App design](../guides/apps/usage-0bb18642/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Usage Value Prop Pop Carousel Scroll Interaction” for my current project. Read Shots ID 1806 in library/index/shots.json and inspect library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/video.mp4. Review guides/shots/1806/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Usage Value Prop Pop Carousel Scroll Interaction” for my current project. Look up OpenUI reference 1657627534 in library/index/shots.json and inspect library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/video.mp4. Review guides/references/1657627534/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ The interaction begins on a splash screen where tapping the primary button shift
 
 </details>
 
-## Entry 1801
+<a id="entry-1801"></a>
+## Entry 1614122909
 
 **Dreams Intro Video Background Text Animation**　 ·　 [Play video](../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 20.4 s
 
-[Design guide](../guides/shots/1801/DESIGN.md) · [App design](../guides/apps/dreams-000184c1/DESIGN.md)
+[Design guide](../guides/references/1614122909/DESIGN.md) · [App design](../guides/apps/dreams-000184c1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dreams Intro Video Background Text Animation” for my current project. Read Shots ID 1801 in library/index/shots.json and inspect library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/video.mp4. Review guides/shots/1801/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dreams Intro Video Background Text Animation” for my current project. Look up OpenUI reference 1614122909 in library/index/shots.json and inspect library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/video.mp4. Review guides/references/1614122909/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ The interaction begins with a full-screen video background. A central cloud icon
 
 </details>
 
-## Entry 0827
+<a id="entry-0827"></a>
+## Entry 1835603159
 
 **Tiimo Splash Logo Animation**　 ·　 [Play video](../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0827/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/references/1835603159/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Splash Logo Animation” for my current project. Read Shots ID 0827 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4. Review guides/shots/0827/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Splash Logo Animation” for my current project. Look up OpenUI reference 1835603159 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4. Review guides/references/1835603159/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Upon launching the app, a small central dot dynamically draws and morphs into a 
 
 </details>
 
-## Entry 0770
+<a id="entry-0770"></a>
+## Entry 1439594492
 
 **District Logo Animation Splash**　 ·　 [Play video](../library/by-app/District/shots/0770-district-logo-animation-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/0770/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1439594492/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Logo Animation Splash” for my current project. Read Shots ID 0770 in library/index/shots.json and inspect library/by-app/District/shots/0770-district-logo-animation-splash/video.mp4. Review guides/shots/0770/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Logo Animation Splash” for my current project. Look up OpenUI reference 1439594492 in library/index/shots.json and inspect library/by-app/District/shots/0770-district-logo-animation-splash/video.mp4. Review guides/references/1439594492/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ Brand Recognition, Attention, Memorable
 
 </details>
 
-## Entry 0758
+<a id="entry-0758"></a>
+## Entry 1260626167
 
 **Solos Tactic Player Controls**　 ·　 [Play video](../library/by-app/Solos/shots/0758-solos-tactic-player-controls/video.mp4)　 ·　 2000 × 2000　 ·　 17.2 s
 
-[Design guide](../guides/shots/0758/DESIGN.md) · [App design](../guides/apps/solos-29f14a94/DESIGN.md)
+[Design guide](../guides/references/1260626167/DESIGN.md) · [App design](../guides/apps/solos-29f14a94/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Solos Tactic Player Controls” for my current project. Read Shots ID 0758 in library/index/shots.json and inspect library/by-app/Solos/shots/0758-solos-tactic-player-controls/video.mp4. Review guides/shots/0758/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Solos Tactic Player Controls” for my current project. Look up OpenUI reference 1260626167 in library/index/shots.json and inspect library/by-app/Solos/shots/0758-solos-tactic-player-controls/video.mp4. Review guides/references/1260626167/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This interaction showcases a retro-inspired cassette player interface where digi
 
 </details>
 
-## Entry 0339
+<a id="entry-0339"></a>
+## Entry 1156417595
 
 **Must Get Started**　 ·　 [Play video](../library/by-app/Must/shots/0339-must-get-started/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0339/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
+[Design guide](../guides/references/1156417595/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Get Started” for my current project. Read Shots ID 0339 in library/index/shots.json and inspect library/by-app/Must/shots/0339-must-get-started/video.mp4. Review guides/shots/0339/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Get Started” for my current project. Look up OpenUI reference 1156417595 in library/index/shots.json and inspect library/by-app/Must/shots/0339-must-get-started/video.mp4. Review guides/references/1156417595/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ The onboarding screen features a looping montage of cinematic movie clips playin
 
 </details>
 
-## Entry 0086
+<a id="entry-0086"></a>
+## Entry 1039478406
 
 **Nike Run Club Splash**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0086-nike-run-club-splash/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0086/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/references/1039478406/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Splash” for my current project. Read Shots ID 0086 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0086-nike-run-club-splash/video.mp4. Review guides/shots/0086/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Splash” for my current project. Look up OpenUI reference 1039478406 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0086-nike-run-club-splash/video.mp4. Review guides/references/1039478406/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ Upon launching the app, a dark screen fades in a high-energy video montage of ru
 
 </details>
 
-## Entry 1787
+<a id="entry-1787"></a>
+## Entry 1599292056
 
 **Duolingo Quest Point Trail Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1787/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1599292056/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Quest Point Trail Animation” for my current project. Read Shots ID 1787 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/video.mp4. Review guides/shots/1787/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Quest Point Trail Animation” for my current project. Look up OpenUI reference 1599292056 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/video.mp4. Review guides/references/1599292056/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

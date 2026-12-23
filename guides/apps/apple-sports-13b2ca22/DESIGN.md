@@ -8,6 +8,8 @@
 
 Apple Sports provides real time scores, stats, and updates for teams and leagues. Tabs and layouts transition to switch between group standings and bracket views.
 
+**OpenUI reference:** 2408553312
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 13.82 s
@@ -16,11 +18,11 @@ Apple (1) · Button (1) · Card (1) · Fade (1) · Icon (1) · Morph (1) · Slid
 
 ## Input and response
 
-- [Shots 1979](../../shots/1979/DESIGN.md) · In the Apple Sports app, tapping between the tournament stage tabs (GS, R32, R16, QF, SF, F) and layout toggle buttons triggers a seamless transition.
+- [Shots 1924056220](../../references/1924056220/DESIGN.md) · In the Apple Sports app, tapping between the tournament stage tabs (GS, R32, R16, QF, SF, F) and layout toggle buttons triggers a seamless transition.
 
 ## Patterns to study
 
-### [Apple Sports Fifa Group Stage Timeline Interaction](../../shots/1979/DESIGN.md)
+### [Apple Sports Fifa Group Stage Timeline Interaction](../../references/1924056220/DESIGN.md)
 
 [<img src="../../../library/by-app/Apple%20Sports/shots/1979-apple-sports-fifa-group-stage-timeline-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Apple%20Sports/shots/1979-apple-sports-fifa-group-stage-timeline-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#171E41` `#13172E` `#1D275F`
 
 ## All examples
 
-- [Shots 1979 · Apple Sports Fifa Group Stage Timeline Interaction](../../shots/1979/DESIGN.md) · [Video](../../../library/by-app/Apple%20Sports/shots/1979-apple-sports-fifa-group-stage-timeline-interaction/video.mp4)
+- [Shots 1924056220 · Apple Sports Fifa Group Stage Timeline Interaction](../../references/1924056220/DESIGN.md) · [Video](../../../library/by-app/Apple%20Sports/shots/1979-apple-sports-fifa-group-stage-timeline-interaction/video.mp4)

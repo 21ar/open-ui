@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1331)
+[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1197240917)
 
-# Shots 1331 · Sunlit Arrow Gyroscope Interaction
+# Shots 1197240917 · Sunlit Arrow Gyroscope Interaction
 
 [<img src="../../../library/by-app/Sunlitt/shots/1331-sunlit-arrow-gyroscope-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sunlitt/shots/1331-sunlit-arrow-gyroscope-interaction/video.mp4)
 

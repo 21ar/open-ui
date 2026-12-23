@@ -1,4 +1,4 @@
-# Shots 0884 · All Year In Review Story Swipes Animation · Poster
+# Shots 1882315221 · All Year In Review Story Swipes Animation · Poster
 
 <img src="../../../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0884 · All Year In Review Story Swipes Animation](../../shots/0884/DESIGN.md)
+- Poster · [Shots 1882315221 · All Year In Review Story Swipes Animation](../../references/1882315221/DESIGN.md)
 
 This interaction showcases a personalized year-in-review story format. Users navigate by swiping up through various slides. Each slide features unique motion design: a rotating particle sphere for destinations, falling star confetti for hotel nights, a layered card stack for hotel properties, a rolling mechanical digit counter for reward points, a rising wave graph for savings, and a beautifully rendered 3D coin that spins to reveal a traveler persona illustration.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1144)
+[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1777476693)
 
-# Shots 1144 · Unfold Accept Payments Bio Sites Intro Animation
+# Shots 1777476693 · Unfold Accept Payments Bio Sites Intro Animation
 
 [<img src="../../../library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/video.mp4)
 

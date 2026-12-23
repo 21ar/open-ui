@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Navi](../../apps/navi-491ceb7d/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0820)
+[Open UI](../../../README.md) · [Navi](../../apps/navi-491ceb7d/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1975702173)
 
-# Shots 0820 · Navi Mutual Funds Title Text Animation
+# Shots 1975702173 · Navi Mutual Funds Title Text Animation
 
 [<img src="../../../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1374)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1957144768)
 
-# Shots 1374 · Duolingo Daily Quest Chest Progress Fill Animation
+# Shots 1957144768 · Duolingo Daily Quest Chest Progress Fill Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1374-duolingo-daily-quest-chest-progress-fill-animation/video.mp4)
 

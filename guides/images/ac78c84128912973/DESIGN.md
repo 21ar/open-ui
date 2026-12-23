@@ -1,4 +1,4 @@
-# Shots 1895 · Adidas Logo Splash to Intro Message Swipe Animation · Poster
+# Shots 1938604008 · Adidas Logo Splash to Intro Message Swipe Animation · Poster
 
 <img src="../../../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1895 · Adidas Logo Splash to Intro Message Swipe Animation](../../shots/1895/DESIGN.md)
+- Poster · [Shots 1938604008 · Adidas Logo Splash to Intro Message Swipe Animation](../../references/1938604008/DESIGN.md)
 
 The interaction begins with the iconic Adidas logo and a &#x27;Loading...&#x27; label centered on a black background. The logo and label fade out, leaving a blank black canvas. Shortly after, the first introductory message fades in with clean, all-caps typography. After a brief pause, this message fades out and is seamlessly replaced by a second onboarding prompt fading in. The sequence concludes with a final fade out to black, setting a premium, atmospheric tone for the onboarding flow.
 

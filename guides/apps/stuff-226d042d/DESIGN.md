@@ -8,6 +8,8 @@
 
 Stuff is a productivity app that helps users organize lists, deadlines, and tasks. The onboarding experience features animated grids of checkboxes and springy text reveals.
 
+**OpenUI reference:** 2513447820
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.58 s
@@ -16,11 +18,11 @@ Checkmark (1) · Fade (1) · Get Started (1) · Grow (1) · Icon (1) · Intro (1
 
 ## Input and response
 
-- [Shots 0800](../../shots/0800/DESIGN.md) · A springy, bold text element reading &#x27;Welcome to Stuff&#x27; scales up and fades in at the center, followed by a staggered fade-in of the subtitle &#x27;Tap anywhere to begin!&#x27; at the bottom.
+- [Shots 1571425841](../../references/1571425841/DESIGN.md) · A springy, bold text element reading &#x27;Welcome to Stuff&#x27; scales up and fades in at the center, followed by a staggered fade-in of the subtitle &#x27;Tap anywhere to begin!&#x27; at the bottom.
 
 ## Patterns to study
 
-### [Stuff Intro Animated Checkbox](../../shots/0800/DESIGN.md)
+### [Stuff Intro Animated Checkbox](../../references/1571425841/DESIGN.md)
 
 [<img src="../../../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/image-0.png" width="184" alt="Reference">](../../../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#0162FD` `#0F68FE` `#1069FE`
 
 ## All examples
 
-- [Shots 0800 · Stuff Intro Animated Checkbox](../../shots/0800/DESIGN.md) · [Video](../../../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/video.mp4)
+- [Shots 1571425841 · Stuff Intro Animated Checkbox](../../references/1571425841/DESIGN.md) · [Video](../../../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/video.mp4)

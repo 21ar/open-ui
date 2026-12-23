@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Expensify](../../apps/expensify-33b2d6e0/DESIGN.md)
-- Supporting image · [Motion 047 · Expensify by The Collected Works](../../motion/047/DESIGN.md)
+- Supporting image · [Motion 4770034091 · Expensify by The Collected Works](../../references/4770034091/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

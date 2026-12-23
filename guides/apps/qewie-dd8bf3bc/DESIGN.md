@@ -8,6 +8,8 @@
 
 Qewie helps people generate custom QR codes for marketing materials and personal sharing. The interface uses springy button taps and dynamic color palette generators.
 
+**OpenUI reference:** 2180150187
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 14.97 s
@@ -16,11 +18,11 @@ Bottom Sheet (1) · Button (1) · Color (1) · Grow (1) · Icon (1) · Input (1)
 
 ## Input and response
 
-- [Shots 0551](../../shots/0551/DESIGN.md) · Tapping the shuffle button at the bottom triggers an instantaneous, fluid color palette swap across the entire interface.
+- [Shots 1414003760](../../references/1414003760/DESIGN.md) · Tapping the shuffle button at the bottom triggers an instantaneous, fluid color palette swap across the entire interface.
 
 ## Patterns to study
 
-### [Qewie Swap Colors Interaction](../../shots/0551/DESIGN.md)
+### [Qewie Swap Colors Interaction](../../references/1414003760/DESIGN.md)
 
 [<img src="../../../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#2A9BF2` `#C8CCD6` `#97C9EC`
 
 ## All examples
 
-- [Shots 0551 · Qewie Swap Colors Interaction](../../shots/0551/DESIGN.md) · [Video](../../../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4)
+- [Shots 1414003760 · Qewie Swap Colors Interaction](../../references/1414003760/DESIGN.md) · [Video](../../../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4)

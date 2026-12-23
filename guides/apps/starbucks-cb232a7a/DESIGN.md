@@ -8,6 +8,8 @@
 
 Starbucks lets users order coffee ahead, customize drinks, and earn rewards through a mobile loyalty program. The interactions feature illustrative splash screens with sliding botanical elements, spinning mandalas, and fading logos.
 
+**OpenUI reference:** 2812401063
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 2.93 s
@@ -16,19 +18,19 @@ Fade (5) · Illustration (5) · Logo (5) · Sequence (5) · Splash (5) · Text (
 
 ## Patterns to study
 
-### [Starbucks Kenya Theme Splash](../../shots/1230/DESIGN.md)
+### [Starbucks Kenya Theme Splash](../../references/1196617290/DESIGN.md)
 
 [<img src="../../../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4)
 
 The interaction begins with a full-screen illustration of an elephant in a jungle setting. As the transition triggers, the background illustration elements slide downwards and fade out, while a large circular Starbucks logo scales down and moves into a central position. Simultaneously, the background transitions to a solid warm brown color. Once the logo settles, the brand name and product details (&#x27;Kenya Whole Bean Coffee&#x27;) fade in and slide up from the bottom in a staggered sequence, completing the branded splash experience.
 
-### [Starbucks India Estates Theme Splash](../../shots/1241/DESIGN.md)
+### [Starbucks India Estates Theme Splash](../../references/1099390711/DESIGN.md)
 
 [<img src="../../../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4)
 
 Upon launching the app, a vibrant splash screen displays Indian-themed mandalas and tropical leaves. The mandalas spin and scale down while the leaves slide off-screen, seamlessly transitioning into a clean gray background. The Starbucks logo then fades and scales into the center, accompanied by the staggered fade-in of promotional product text below it.
 
-### [Starbucks Splash](../../shots/1229/DESIGN.md)
+### [Starbucks Splash](../../references/1578464168/DESIGN.md)
 
 [<img src="../../../library/by-app/Starbucks/shots/1229-starbucks-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4)
 
@@ -46,8 +48,8 @@ Frequently sampled colors across the clips include `#000001` `#020002` `#060407`
 
 ## All examples
 
-- [Shots 1241 · Starbucks India Estates Theme Splash](../../shots/1241/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4)
-- [Shots 1232 · Starbucks Sumatra Theme Splash](../../shots/1232/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/video.mp4)
-- [Shots 1231 · Starbucks Italian Theme Splash](../../shots/1231/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/video.mp4)
-- [Shots 1230 · Starbucks Kenya Theme Splash](../../shots/1230/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4)
-- [Shots 1229 · Starbucks Splash](../../shots/1229/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4)
+- [Shots 1099390711 · Starbucks India Estates Theme Splash](../../references/1099390711/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4)
+- [Shots 1786433659 · Starbucks Sumatra Theme Splash](../../references/1786433659/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/video.mp4)
+- [Shots 1208751768 · Starbucks Italian Theme Splash](../../references/1208751768/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/video.mp4)
+- [Shots 1196617290 · Starbucks Kenya Theme Splash](../../references/1196617290/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4)
+- [Shots 1578464168 · Starbucks Splash](../../references/1578464168/DESIGN.md) · [Video](../../../library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4)

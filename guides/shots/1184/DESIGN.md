@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1184)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1911592020)
 
-# Shots 1184 · Telegram Appearance Picker Illustration Animation
+# Shots 1911592020 · Telegram Appearance Picker Illustration Animation
 
 [<img src="../../../library/by-app/Telegram/shots/1184-telegram-appearance-picker-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/1184-telegram-appearance-picker-illustration-animation/video.mp4)
 

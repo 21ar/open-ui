@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Paul Smith](../../apps/paul-smith-f8662c31/DESIGN.md)
-- Supporting image · [Motion 008 · Paul Smith by Limesharp](../../motion/008/DESIGN.md)
+- Supporting image · [Motion 4097551162 · Paul Smith by Limesharp](../../references/4097551162/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

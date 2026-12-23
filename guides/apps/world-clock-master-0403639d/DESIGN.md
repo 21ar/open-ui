@@ -8,6 +8,8 @@
 
 World Clock Master helps users manage time zones and schedule international meetings without confusion. The interactions feature interactive time scrubbing that updates world clock cards and map solar illumination.
 
+**OpenUI reference:** 2224324451
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 13.82 s
@@ -16,17 +18,17 @@ Color (2) · Drag (2) · Scrub (2) · Slide (2) · Timer (2) · Bounce (1) · Bu
 
 ## Input and response
 
-- [Shots 1422](../../shots/1422/DESIGN.md) · As the user drags, the central 24-hour world clock dial rotates smoothly in real-time, cycling day and night visual states while tracking time offset at the bottom.
+- [Shots 1336657483](../../references/1336657483/DESIGN.md) · As the user drags, the central 24-hour world clock dial rotates smoothly in real-time, cycling day and night visual states while tracking time offset at the bottom.
 
 ## Patterns to study
 
-### [World Clock Master Slide Coachmark Interaction](../../shots/1422/DESIGN.md)
+### [World Clock Master Slide Coachmark Interaction](../../references/1336657483/DESIGN.md)
 
 [<img src="../../../library/by-app/World%20Clock%20Master/shots/1422-world-clock-master-slide-coachmark-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/World%20Clock%20Master/shots/1422-world-clock-master-slide-coachmark-interaction/video.mp4)
 
 In this onboarding tutorial, users are prompted by an animated hand gesture to slide horizontally across the screen. As the user drags, the central 24-hour world clock dial rotates smoothly in real-time, cycling day and night visual states while tracking time offset at the bottom. Upon completing the required scrubbing action, the prompt pill morphs into a circular checkmark with a springy bounce, followed by staggered text reveal and a primary Continue button.
 
-### [World Clock Master Time Change on Swipe Interaction](../../shots/1352/DESIGN.md)
+### [World Clock Master Time Change on Swipe Interaction](../../references/1301766547/DESIGN.md)
 
 [<img src="../../../library/by-app/World%20Clock%20Master/shots/1352-world-clock-master-time-change-on-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/World%20Clock%20Master/shots/1352-world-clock-master-time-change-on-swipe-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#000001` `#020103` `#0E1721`
 
 ## All examples
 
-- [Shots 1422 · World Clock Master Slide Coachmark Interaction](../../shots/1422/DESIGN.md) · [Video](../../../library/by-app/World%20Clock%20Master/shots/1422-world-clock-master-slide-coachmark-interaction/video.mp4)
-- [Shots 1352 · World Clock Master Time Change on Swipe Interaction](../../shots/1352/DESIGN.md) · [Video](../../../library/by-app/World%20Clock%20Master/shots/1352-world-clock-master-time-change-on-swipe-interaction/video.mp4)
+- [Shots 1336657483 · World Clock Master Slide Coachmark Interaction](../../references/1336657483/DESIGN.md) · [Video](../../../library/by-app/World%20Clock%20Master/shots/1422-world-clock-master-slide-coachmark-interaction/video.mp4)
+- [Shots 1301766547 · World Clock Master Time Change on Swipe Interaction](../../references/1301766547/DESIGN.md) · [Video](../../../library/by-app/World%20Clock%20Master/shots/1352-world-clock-master-time-change-on-swipe-interaction/video.mp4)

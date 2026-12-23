@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2133)
+[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1743643988)
 
-# Shots 2133 · Runmo Fresh Start Loader Interaction
+# Shots 1743643988 · Runmo Fresh Start Loader Interaction
 
 [<img src="../../../library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runmo/shots/2133-runmo-fresh-start-loader-interaction/video.mp4)
 

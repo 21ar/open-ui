@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0080)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1158524176)
 
-# Shots 0080 · Gentler Streak Activity Detail
+# Shots 1158524176 · Gentler Streak Activity Detail
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0080-gentler-streak-activity-detail/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0080-gentler-streak-activity-detail/video.mp4)
 

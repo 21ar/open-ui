@@ -1,4 +1,4 @@
-# Shots 0531 · Duolingo Add Widget Animation · Poster
+# Shots 1221406700 · Duolingo Add Widget Animation · Poster
 
 <img src="../../../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0531 · Duolingo Add Widget Animation](../../shots/0531/DESIGN.md)
+- Poster · [Shots 1221406700 · Duolingo Add Widget Animation](../../references/1221406700/DESIGN.md)
 
 This onboarding screen promotes the Duolingo widget by displaying a mock iOS home screen. The widget preview automatically cycles through various mascot expressions and streak counts. Each state transition uses a snappy vertical slide-up motion, where the outgoing widget slides up and out of view while the incoming widget slides up from the bottom, settling with a subtle springy bounce to emphasize the dynamic nature of the widget.
 

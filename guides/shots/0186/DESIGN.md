@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brainly](../../apps/brainly-d5d012a7/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0186)
+[Open UI](../../../README.md) · [Brainly](../../apps/brainly-d5d012a7/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1372731275)
 
-# Shots 0186 · Brainly Splash Community Help Story
+# Shots 1372731275 · Brainly Splash Community Help Story
 
 [<img src="../../../library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/video.mp4)
 

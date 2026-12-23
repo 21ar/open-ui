@@ -1,4 +1,4 @@
-# Shots 1461 · Duolingo Chess Hard Puzzle Cloud Burst Animation · Poster
+# Shots 1126898972 · Duolingo Chess Hard Puzzle Cloud Burst Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1461-duolingo-chess-hard-puzzle-cloud-burst-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1461 · Duolingo Chess Hard Puzzle Cloud Burst Animation](../../shots/1461/DESIGN.md)
+- Poster · [Shots 1126898972 · Duolingo Chess Hard Puzzle Cloud Burst Animation](../../references/1126898972/DESIGN.md)
 
 Upon completing a correct chess puzzle move, a subtle cloud particle burst explodes at the captured piece location while the mascot character animates with a cheerful reaction. Concurrently, a vibrant green success banner slides upward from the bottom edge using spring dynamics, accompanied by an advancing top progress bar and streak counter.
 

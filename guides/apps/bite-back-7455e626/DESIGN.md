@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Bite Back by Wolff Olins](../../motion/191/DESIGN.md)
+### [Bite Back by Wolff Olins](../../references/4106130202/DESIGN.md)
 
 [<img src="../../../library/by-app/Bite%20Back/motion/191-bite-back-by-brand-strategy-and-more/image-1.png" width="184" alt="Reference">](../../../library/by-app/Bite%20Back/motion/191-bite-back-by-brand-strategy-and-more/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#F6F9C3` `#F7F5BC`
 
 ## All examples
 
-- [Motion 191 · Bite Back by Wolff Olins](../../motion/191/DESIGN.md) · [Video](../../../library/by-app/Bite%20Back/motion/191-bite-back-by-brand-strategy-and-more/video.mp4)
+- [Motion 4106130202 · Bite Back by Wolff Olins](../../references/4106130202/DESIGN.md) · [Video](../../../library/by-app/Bite%20Back/motion/191-bite-back-by-brand-strategy-and-more/video.mp4)

@@ -14,7 +14,7 @@ Apparel (1) · Black (1) · Bold (1) · Brand Identity (1) · Custom Typeface (1
 
 ## Patterns to study
 
-### [Ignitr by Bandit® Branding &amp; Design Project](../../motion/181/DESIGN.md)
+### [Ignitr by Bandit® Branding &amp; Design Project](../../references/4716679151/DESIGN.md)
 
 [<img src="../../../library/by-app/Ignitr/motion/181-ignitr-by-bandit-branding-design-project/image-1.png" width="184" alt="Reference">](../../../library/by-app/Ignitr/motion/181-ignitr-by-bandit-branding-design-project/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#CAC2AC` `#F8F911`
 
 ## All examples
 
-- [Motion 181 · Ignitr by Bandit® Branding &amp; Design Project](../../motion/181/DESIGN.md) · [Video](../../../library/by-app/Ignitr/motion/181-ignitr-by-bandit-branding-design-project/video.mp4)
+- [Motion 4716679151 · Ignitr by Bandit® Branding &amp; Design Project](../../references/4716679151/DESIGN.md) · [Video](../../../library/by-app/Ignitr/motion/181-ignitr-by-bandit-branding-design-project/video.mp4)

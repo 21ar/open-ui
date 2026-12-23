@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1031)
+[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1233998760)
 
-# Shots 1031 · Jupiter Jewels Redeemed Check Animation
+# Shots 1233998760 · Jupiter Jewels Redeemed Check Animation
 
 [<img src="../../../library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/video.mp4)
 

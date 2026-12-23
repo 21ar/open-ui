@@ -14,7 +14,7 @@ Black (1) · Identity (1) · Logo (1) · Motion (1) · Playful (1) · Poster (1)
 
 ## Patterns to study
 
-### [Wyllow by Feely Studio](../../motion/097/DESIGN.md)
+### [Wyllow by Feely Studio](../../references/4987229892/DESIGN.md)
 
 [<img src="../../../library/by-app/Wyllow/motion/097-wyllow-by-feely-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Wyllow/motion/097-wyllow-by-feely-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FFFFFF` `#FEFEFE` `#FCED98`
 
 ## All examples
 
-- [Motion 097 · Wyllow by Feely Studio](../../motion/097/DESIGN.md) · [Video](../../../library/by-app/Wyllow/motion/097-wyllow-by-feely-studio/video.mp4)
+- [Motion 4987229892 · Wyllow by Feely Studio](../../references/4987229892/DESIGN.md) · [Video](../../../library/by-app/Wyllow/motion/097-wyllow-by-feely-studio/video.mp4)

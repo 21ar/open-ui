@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0062)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1423473300)
 
-# Shots 0062 · Airbnb Switching Splash
+# Shots 1423473300 · Airbnb Switching Splash
 
 [<img src="../../../library/by-app/Airbnb/shots/0062-airbnb-switching-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/0062-airbnb-switching-splash/video.mp4)
 

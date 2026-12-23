@@ -1,4 +1,4 @@
-# Shots 1838 · Eimi Intro Cards Morph Sequence Animation · Poster
+# Shots 1813026212 · Eimi Intro Cards Morph Sequence Animation · Poster
 
 <img src="../../../library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1838 · Eimi Intro Cards Morph Sequence Animation](../../shots/1838/DESIGN.md)
+- Poster · [Shots 1813026212 · Eimi Intro Cards Morph Sequence Animation](../../references/1813026212/DESIGN.md)
 
 The animation begins with kinetic text phrases cycling through user goals (&#x27;I WANT TO...&#x27;) before morphing into a single card. This card then expands to reveal detailed content while surrounding cards stagger into view, populating a horizontal deck. Simultaneously, a &#x27;Start Exploring&#x27; button slides up from the bottom. Once settled, the user can swipe to scroll through the cards, which move with organic spring physics and subtle depth scaling.
 

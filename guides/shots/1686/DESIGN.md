@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Joi](../../apps/joi-41f37e7a/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1686)
+[Open UI](../../../README.md) · [Joi](../../apps/joi-41f37e7a/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1191553532)
 
-# Shots 1686 · Joi Pricing Plan Accordion Scale Interaction
+# Shots 1191553532 · Joi Pricing Plan Accordion Scale Interaction
 
 [<img src="../../../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/video.mp4)
 

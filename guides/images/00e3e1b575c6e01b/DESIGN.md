@@ -1,4 +1,4 @@
-# Shots 0373 · Push Intro · Poster
+# Shots 1242638401 · Push Intro · Poster
 
 <img src="../../../library/by-app/Push/shots/0373-push-intro/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0373 · Push Intro](../../shots/0373/DESIGN.md)
+- Poster · [Shots 1242638401 · Push Intro](../../references/1242638401/DESIGN.md)
 
 The intro sequence begins with a simple &#x27;hi&#x27; greeting on a dark background. It then transitions to &#x27;welcome to push&#x27; in a bold, clean typeface. Following this, the body description smoothly fades and slides up from below, followed by a high-contrast &#x27;let&#x27;s go&#x27; button that slides up into place. The entire sequence uses a staggered, timed entry to guide the user&#x27;s eye naturally down the screen.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Xiaomi Home](../../apps/xiaomi-home-c8dffa53/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1249)
+[Open UI](../../../README.md) · [Xiaomi Home](../../apps/xiaomi-home-c8dffa53/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1357381731)
 
-# Shots 1249 · Xiaomi Home Device Card Rearrange Tip Animation
+# Shots 1357381731 · Xiaomi Home Device Card Rearrange Tip Animation
 
 [<img src="../../../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0573)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1392622663)
 
-# Shots 0573 · Family Creating Wallet Card Animation
+# Shots 1392622663 · Family Creating Wallet Card Animation
 
 [<img src="../../../library/by-app/Family/shots/0573-family-creating-wallet-card-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0573-family-creating-wallet-card-animation/video.mp4)
 

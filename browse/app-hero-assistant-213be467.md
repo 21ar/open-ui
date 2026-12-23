@@ -4,7 +4,7 @@
 
 # Hero Assistant
 
-[Read DESIGN.md](../guides/apps/hero-assistant-213be467/DESIGN.md)
+**Reference 2055484090** · [Read DESIGN.md](../guides/references/2055484090/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/video.mp4"><img src="../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hero-assistant-213be467.md"><strong>Hero Assistant</strong></a><br><a href="../browse/shots-70.md#entry-1155">Hero Assistant Intro Sequence</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/video.mp4"><img src="../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hero-assistant-213be467.md"><strong>Hero Assistant</strong></a><br><a href="../browse/shots-70.md#entry-1676288841">Hero Assistant Intro Sequence</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [SoundCloud](../../apps/soundcloud-8720319e/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0482)
+[Open UI](../../../README.md) · [SoundCloud](../../apps/soundcloud-8720319e/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1949637325)
 
-# Shots 0482 · SoundCloud Splash to Login Screen
+# Shots 1949637325 · SoundCloud Splash to Login Screen
 
 [<img src="../../../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/image-0.png" width="260" alt="Reference">](../../../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4)
 

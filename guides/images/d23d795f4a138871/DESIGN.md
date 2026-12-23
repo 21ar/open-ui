@@ -1,4 +1,4 @@
-# Shots 0031 · ElevenLabs Reader Splash · Poster
+# Shots 1475049737 · ElevenLabs Reader Splash · Poster
 
 <img src="../../../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0031 · ElevenLabs Reader Splash](../../shots/0031/DESIGN.md)
+- Poster · [Shots 1475049737 · ElevenLabs Reader Splash](../../references/1475049737/DESIGN.md)
 
 The splash screen features a central, high-fidelity 3D sphere with an iridescent, pearlescent texture. The sphere continuously morphs and rotates in a fluid, organic loop, shifting through vibrant pink, orange, blue, and purple gradients. This ambient animation runs automatically upon app launch, serving as a captivating visual anchor above the static &#x27;Sign in&#x27; and &#x27;Create an account&#x27; buttons.
 

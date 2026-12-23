@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Liquid Cats](../../apps/liquid-cats-5db4bf91/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1678)
+[Open UI](../../../README.md) · [Liquid Cats](../../apps/liquid-cats-5db4bf91/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1291113551)
 
-# Shots 1678 · Liquid Cats Daily Goal Fill Up Interaction
+# Shots 1291113551 · Liquid Cats Daily Goal Fill Up Interaction
 
 [<img src="../../../library/by-app/Liquid%20Cats/shots/1678-liquid-cats-daily-goal-fill-up-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Liquid%20Cats/shots/1678-liquid-cats-daily-goal-fill-up-interaction/video.mp4)
 

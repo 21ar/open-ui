@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Benifex/motion/115-benifex-by-for-different/video.mp4"><img src="../library/by-app/Benifex/motion/115-benifex-by-for-different/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-benifex-25dc8a96.md"><strong>Benifex</strong></a><br><a href="../browse/motion-8.md#entry-115">Benifex by For Different</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Benifex/motion/115-benifex-by-for-different/video.mp4"><img src="../library/by-app/Benifex/motion/115-benifex-by-for-different/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-benifex-25dc8a96.md"><strong>Benifex</strong></a><br><a href="../browse/motion-8.md#entry-4425068859">Benifex by For Different</a></td></tr>
 </table>
 

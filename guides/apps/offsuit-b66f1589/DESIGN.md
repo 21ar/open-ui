@@ -8,6 +8,8 @@
 
 Offsuit is a poker app for players to host private games, track progress, and learn new skills. The interface relies on dynamic horizontal sliders to adjust game stakes and buy-in amounts.
 
+**OpenUI reference:** 2201605102
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.72 s
@@ -16,11 +18,11 @@ Color (1) · Counter (1) · Drag (1) · Scrub (1) · Slider (1) · Swipe (1) · 
 
 ## Input and response
 
-- [Shots 0058](../../shots/0058/DESIGN.md) · This interaction features a horizontal slider with minimalist tick marks that the user scrubs to adjust game stakes and buy-in limits.
+- [Shots 1196949270](../../references/1196949270/DESIGN.md) · This interaction features a horizontal slider with minimalist tick marks that the user scrubs to adjust game stakes and buy-in limits.
 
 ## Patterns to study
 
-### [Offsuit Stake Buy In Slider](../../shots/0058/DESIGN.md)
+### [Offsuit Stake Buy In Slider](../../references/1196949270/DESIGN.md)
 
 [<img src="../../../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#1F1F22` `#010002` `#7A797D`
 
 ## All examples
 
-- [Shots 0058 · Offsuit Stake Buy In Slider](../../shots/0058/DESIGN.md) · [Video](../../../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/video.mp4)
+- [Shots 1196949270 · Offsuit Stake Buy In Slider](../../references/1196949270/DESIGN.md) · [Video](../../../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/video.mp4)

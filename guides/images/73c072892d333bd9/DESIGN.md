@@ -1,4 +1,4 @@
-# Shots 1738 · Spotify 2025 Wrapped Listened to Numbers Animation · Poster
+# Shots 1309186892 · Spotify 2025 Wrapped Listened to Numbers Animation · Poster
 
 <img src="../../../library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1738 · Spotify 2025 Wrapped Listened to Numbers Animation](../../shots/1738/DESIGN.md)
+- Poster · [Shots 1309186892 · Spotify 2025 Wrapped Listened to Numbers Animation](../../references/1309186892/DESIGN.md)
 
 This interaction showcases a series of &#x27;Wrapped&#x27; story cards. The first card features a large static number with a &#x27;Share this story&#x27; button that fades and slides upward. The second card transitions into a playful polka-dot background where dots drift and change color. The final sequence reveals a top-five genre list where each item slides in from the right with a pronounced stagger, creating a rhythmic and celebratory feel for the user&#x27;s personal data.
 

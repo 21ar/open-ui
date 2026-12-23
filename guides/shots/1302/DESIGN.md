@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1302)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1544077502)
 
-# Shots 1302 · Honk Emoji Battle Rage Tap Interaction
+# Shots 1544077502 · Honk Emoji Battle Rage Tap Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1302-honk-emoji-battle-rage-tap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1302-honk-emoji-battle-rage-tap-interaction/video.mp4)
 

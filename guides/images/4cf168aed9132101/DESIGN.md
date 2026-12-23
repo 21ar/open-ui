@@ -1,4 +1,4 @@
-# App Sites 081 · Dia Footer Gradient on Scroll Interaction · Poster
+# App Sites 3637010134 · Dia Footer Gradient on Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 081 · Dia Footer Gradient on Scroll Interaction](../../appsites/081/DESIGN.md)
+- Poster · [App Sites 3637010134 · Dia Footer Gradient on Scroll Interaction](../../references/3637010134/DESIGN.md)
 
 In the footer section of the Dia browser website, a stark monochromatic typographic layout is paired with a vibrant, pixelated multi-color mesh gradient along the bottom edge. As the page scrolls, the fluid gradient visual morphs, swells, and responds smoothly, acting as an expressive visual signature at the conclusion of the page.
 

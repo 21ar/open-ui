@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0544)
+[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1176541743)
 
-# Shots 0544 · Pinterest Align Markers Interaction
+# Shots 1176541743 · Pinterest Align Markers Interaction
 
 [<img src="../../../library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/video.mp4)
 

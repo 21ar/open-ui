@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sage%20Space/motion/188-sage-space-by-bandit-branding-design-project/video.mp4"><img src="../library/by-app/Sage%20Space/motion/188-sage-space-by-bandit-branding-design-project/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-sage-space-cd174a41.md"><strong>Sage Space</strong></a><br><a href="../browse/motion-5.md#entry-188">Sage Space by Bandit® Branding &amp; Design Project</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sage%20Space/motion/188-sage-space-by-bandit-branding-design-project/video.mp4"><img src="../library/by-app/Sage%20Space/motion/188-sage-space-by-bandit-branding-design-project/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-sage-space-cd174a41.md"><strong>Sage Space</strong></a><br><a href="../browse/motion-5.md#entry-4880563207">Sage Space by Bandit® Branding &amp; Design Project</a></td></tr>
 </table>
 

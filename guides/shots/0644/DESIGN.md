@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LinkedIn](../../apps/linkedin-6b6390a4/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0644)
+[Open UI](../../../README.md) · [LinkedIn](../../apps/linkedin-6b6390a4/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1263413017)
 
-# Shots 0644 · LinkedIn Videos Swipe Tooltip
+# Shots 1263413017 · LinkedIn Videos Swipe Tooltip
 
 [<img src="../../../library/by-app/LinkedIn/shots/0644-linkedin-videos-swipe-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/LinkedIn/shots/0644-linkedin-videos-swipe-tooltip/video.mp4)
 

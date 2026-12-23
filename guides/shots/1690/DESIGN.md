@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1690)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1749517155)
 
-# Shots 1690 · Brilliant Koji Mascot Bounce Premium Upsell Animation
+# Shots 1749517155 · Brilliant Koji Mascot Bounce Premium Upsell Animation
 
 [<img src="../../../library/by-app/Brilliant/shots/1690-brilliant-koji-mascot-bounce-premium-upsell-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/1690-brilliant-koji-mascot-bounce-premium-upsell-animation/video.mp4)
 

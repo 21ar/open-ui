@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1593)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1142992725)
 
-# Shots 1593 · The Outsiders Name Text Path Animation
+# Shots 1142992725 · The Outsiders Name Text Path Animation
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1593-the-outsiders-name-text-path-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1593-the-outsiders-name-text-path-animation/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Harvee is a health app that tracks daily stress, heart rate patterns, sleep, and lifestyle habits using data from your Apple Watch. It uses graph morphs and bottom sheets to display data changes and log new habits.
 
+**OpenUI reference:** 2582674622
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 3.97 s
@@ -16,17 +18,17 @@ Fade (2) · Slide (2) · Spring Physics (2) · Tap (2) · Badge (1) · Bottom Sh
 
 ## Input and response
 
-- [Shots 1668](../../shots/1668/DESIGN.md) · When the user taps the caffeine card, a bottom sheet slides up from the bottom of the screen with a subtle spring bounce, accompanied by a background dimming effect.
+- [Shots 1122654838](../../references/1122654838/DESIGN.md) · When the user taps the caffeine card, a bottom sheet slides up from the bottom of the screen with a subtle spring bounce, accompanied by a background dimming effect.
 
 ## Patterns to study
 
-### [Harvee Add Caffeine Sheet Interaction](../../shots/1668/DESIGN.md)
+### [Harvee Add Caffeine Sheet Interaction](../../references/1122654838/DESIGN.md)
 
 [<img src="../../../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/video.mp4)
 
 When the user taps the caffeine card, a bottom sheet slides up from the bottom of the screen with a subtle spring bounce, accompanied by a background dimming effect. After logging caffeine, the sheet slides back down, and the dashboard card dynamically updates its numerical value from 0 mg to 125 mg. Simultaneously, the status badge morphs from a green &#x27;Excellent&#x27; state to a blue &#x27;Ok&#x27; state, utilizing a smooth color transition.
 
-### [Harvee Tab Switch Graph Morph Interaction](../../shots/1681/DESIGN.md)
+### [Harvee Tab Switch Graph Morph Interaction](../../references/1410946995/DESIGN.md)
 
 [<img src="../../../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#030203` `#110F0F` `#171719`
 
 ## All examples
 
-- [Shots 1681 · Harvee Tab Switch Graph Morph Interaction](../../shots/1681/DESIGN.md) · [Video](../../../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4)
-- [Shots 1668 · Harvee Add Caffeine Sheet Interaction](../../shots/1668/DESIGN.md) · [Video](../../../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/video.mp4)
+- [Shots 1410946995 · Harvee Tab Switch Graph Morph Interaction](../../references/1410946995/DESIGN.md) · [Video](../../../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4)
+- [Shots 1122654838 · Harvee Add Caffeine Sheet Interaction](../../references/1122654838/DESIGN.md) · [Video](../../../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/video.mp4)

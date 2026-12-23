@@ -1,4 +1,4 @@
-# Shots 1161 · CRED Recharge Fastag Animation · Poster
+# Shots 1370013444 · CRED Recharge Fastag Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/1161-cred-recharge-fastag-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1161 · CRED Recharge Fastag Animation](../../shots/1161/DESIGN.md)
+- Poster · [Shots 1370013444 · CRED Recharge Fastag Animation](../../references/1370013444/DESIGN.md)
 
 An auto-playing, looping line-art illustration inside a promotional card for Fastag recharge. A minimalist car slides forward toward a toll booth barrier. As the car approaches, the barrier arm rotates upward to let the car pass, creating a smooth, continuous loop that visually communicates the seamless transit benefit of Fastag.
 

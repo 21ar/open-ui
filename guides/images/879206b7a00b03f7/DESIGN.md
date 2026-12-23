@@ -1,4 +1,4 @@
-# Motion 044 · Fauna Robotics by O0 · Poster
+# Motion 4349230295 · Fauna Robotics by O0 · Poster
 
 <img src="../../../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 044 · Fauna Robotics by O0](../../motion/044/DESIGN.md)
+- Poster · [Motion 4349230295 · Fauna Robotics by O0](../../references/4349230295/DESIGN.md)
 
 Fauna Robotics balances friendly 3D hardware design with modular geometric illustrations and responsive kinetic typography. Individual letterforms morph into playful geometric tokens, mirrored by modular character animations and revolving product feature cards in a retro palette of sage, cream, terracotta, and olive.
 

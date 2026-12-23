@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Skyline](../../apps/skyline-cc533875/DESIGN.md)
-- Supporting image · [Motion 024 · Skyline by Mude](../../motion/024/DESIGN.md)
+- Supporting image · [Motion 4384827615 · Skyline by Mude](../../references/4384827615/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

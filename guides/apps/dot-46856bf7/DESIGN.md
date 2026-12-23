@@ -8,6 +8,8 @@
 
 Dot is a lifestyle app designed for daily conversations and personal organization. The interactions use pinch gestures to zoom into stacked card timelines and dark-mode loading screens with rotating logo elements.
 
+**OpenUI reference:** 2487294135
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.66 s
@@ -16,18 +18,18 @@ AI (2) · Card (2) · Fade (2) · Morph (2) · Shrink (2) · Tap (2) · Zoom (2)
 
 ## Input and response
 
-- [Shots 0038](../../shots/0038/DESIGN.md) · Upon tapping the &#x27;Start your journey&#x27; button, the light gradient onboarding screen fades to black.
-- [Shots 1591](../../shots/1591/DESIGN.md) · In the Dot AI companion app, a pinch gesture collapses the full-screen chat into an overview of past conversation days represented as rounded cards in a vertical stack.
+- [Shots 1336985942](../../references/1336985942/DESIGN.md) · Upon tapping the &#x27;Start your journey&#x27; button, the light gradient onboarding screen fades to black.
+- [Shots 1521281083](../../references/1521281083/DESIGN.md) · In the Dot AI companion app, a pinch gesture collapses the full-screen chat into an overview of past conversation days represented as rounded cards in a vertical stack.
 
 ## Patterns to study
 
-### [Dot Onboarding](../../shots/0038/DESIGN.md)
+### [Dot Onboarding](../../references/1336985942/DESIGN.md)
 
 [<img src="../../../library/by-app/Dot/shots/0038-dot-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Dot/shots/0038-dot-onboarding/video.mp4)
 
 Upon tapping the &#x27;Start your journey&#x27; button, the light gradient onboarding screen fades to black. Simultaneously, the central white letter card rotates slightly, shrinks, and moves to the center of the screen before completely disappearing. This transitions into a dark loading state featuring the text &#x27;Dot is reflecting on your letter...&#x27; and two organic, soft-pink blobs (the Dot logo) that spin gracefully around one another in a continuous, fluid loop.
 
-### [Dot Pinch to Shrink Interaction](../../shots/1591/DESIGN.md)
+### [Dot Pinch to Shrink Interaction](../../references/1521281083/DESIGN.md)
 
 [<img src="../../../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#E1E1E1` `#FDFBFE` `#DCBFBF`
 
 ## All examples
 
-- [Shots 1591 · Dot Pinch to Shrink Interaction](../../shots/1591/DESIGN.md) · [Video](../../../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4)
-- [Shots 0038 · Dot Onboarding](../../shots/0038/DESIGN.md) · [Video](../../../library/by-app/Dot/shots/0038-dot-onboarding/video.mp4)
+- [Shots 1521281083 · Dot Pinch to Shrink Interaction](../../references/1521281083/DESIGN.md) · [Video](../../../library/by-app/Dot/shots/1591-dot-pinch-to-shrink-interaction/video.mp4)
+- [Shots 1336985942 · Dot Onboarding](../../references/1336985942/DESIGN.md) · [Video](../../../library/by-app/Dot/shots/0038-dot-onboarding/video.mp4)

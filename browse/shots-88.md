@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/video.mp4"><img src="../library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-88.md#entry-1669">Alma Onboarding Cards Circular Carousel Illustration Scale Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/video.mp4"><img src="../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-harvee-48124bcc.md"><strong>Harvee</strong></a><br><a href="../browse/shots-88.md#entry-1668">Harvee Add Caffeine Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-habitastic-d0d8c2f7.md"><strong>Habitastic</strong></a><br><a href="../browse/shots-88.md#entry-1667">Habitastic Auto Carousel Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/video.mp4"><img src="../library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiktok-fc49f156.md"><strong>TikTok</strong></a><br><a href="../browse/shots-88.md#entry-1661">TikTok Background Color Pulse Change on Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/video.mp4"><img src="../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vinyls-31e3863d.md"><strong>Vinyls</strong></a><br><a href="../browse/shots-88.md#entry-1660">Vinyls Record Slide Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/video.mp4"><img src="../library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-thru-330818f1.md"><strong>Thru</strong></a><br><a href="../browse/shots-88.md#entry-1656">Thru Connect Apple Health Mascot Walk Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4"><img src="../library/by-app/Sora/shots/1635-sora-feature-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sora-6a553ae7.md"><strong>Sora</strong></a><br><a href="../browse/shots-88.md#entry-1635">Sora Feature Intro Video</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-88.md#entry-1600">Duolingo Chest Open Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-88.md#entry-1590">Swiggy One Blck Upgrade Header Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1588-duolingo-100-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1588-duolingo-100-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-88.md#entry-1588">Duolingo 100 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-88.md#entry-1585">Duolingo Match Complete Duo Sparkle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-88.md#entry-1581">Walk the World Steps on Map Path Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4"><img src="../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-goat-a54d16be.md"><strong>GOAT</strong></a><br><a href="../browse/shots-88.md#entry-1573">GOAT Top Tabs Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Klook/shots/0114-klook-splash/video.mp4"><img src="../library/by-app/Klook/shots/0114-klook-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-klook-f9655981.md"><strong>Klook</strong></a><br><a href="../browse/shots-88.md#entry-0114">Klook Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4"><img src="../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-microsoft-copilot-54fc858f.md"><strong>Microsoft Copilot</strong></a><br><a href="../browse/shots-88.md#entry-0101">Microsoft Copilot Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0096-riveo-splash/video.mp4"><img src="../library/by-app/Riveo/shots/0096-riveo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-88.md#entry-0096">Riveo Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4"><img src="../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-88.md#entry-0095">Timepage Theme Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4"><img src="../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-88.md#entry-0090">Timepage Slide to Calendar View</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4"><img src="../library/by-app/Timepage/shots/0089-timepage-day-view-expand/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-88.md#entry-0089">Timepage Day View Expand</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-88.md#entry-0582">Duolingo Combo Mascot Thunder Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/video.mp4"><img src="../library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-88.md#entry-0055">Mymind Create New Note Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mileways/shots/0049-mileways-passbook/video.mp4"><img src="../library/by-app/Mileways/shots/0049-mileways-passbook/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mileways-6d59ff78.md"><strong>Mileways</strong></a><br><a href="../browse/shots-88.md#entry-0049">Mileways Passbook</a></td><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/video.mp4"><img src="../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-88.md#entry-0037">Perplexity Getting Started Options</a></td><td width="33%" valign="top"><a href="../library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4"><img src="../library/by-app/Stoic/shots/0023-stoic-feeling-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stoic-bf8a5cb5.md"><strong>Stoic</strong></a><br><a href="../browse/shots-88.md#entry-0023">Stoic Feeling Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/video.mp4"><img src="../library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-88.md#entry-1956664147">Alma Onboarding Cards Circular Carousel Illustration Scale Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/video.mp4"><img src="../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-harvee-48124bcc.md"><strong>Harvee</strong></a><br><a href="../browse/shots-88.md#entry-1122654838">Harvee Add Caffeine Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-habitastic-d0d8c2f7.md"><strong>Habitastic</strong></a><br><a href="../browse/shots-88.md#entry-1038346365">Habitastic Auto Carousel Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/video.mp4"><img src="../library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiktok-fc49f156.md"><strong>TikTok</strong></a><br><a href="../browse/shots-88.md#entry-1124640381">TikTok Background Color Pulse Change on Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/video.mp4"><img src="../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vinyls-31e3863d.md"><strong>Vinyls</strong></a><br><a href="../browse/shots-88.md#entry-1193966913">Vinyls Record Slide Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/video.mp4"><img src="../library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-thru-330818f1.md"><strong>Thru</strong></a><br><a href="../browse/shots-88.md#entry-1303534044">Thru Connect Apple Health Mascot Walk Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4"><img src="../library/by-app/Sora/shots/1635-sora-feature-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sora-6a553ae7.md"><strong>Sora</strong></a><br><a href="../browse/shots-88.md#entry-1073280165">Sora Feature Intro Video</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-88.md#entry-1376352273">Duolingo Chest Open Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-88.md#entry-1970897918">Swiggy One Blck Upgrade Header Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1588-duolingo-100-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1588-duolingo-100-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-88.md#entry-1867704791">Duolingo 100 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-88.md#entry-1778697632">Duolingo Match Complete Duo Sparkle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-88.md#entry-1393881219">Walk the World Steps on Map Path Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4"><img src="../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-goat-a54d16be.md"><strong>GOAT</strong></a><br><a href="../browse/shots-88.md#entry-1754656754">GOAT Top Tabs Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Klook/shots/0114-klook-splash/video.mp4"><img src="../library/by-app/Klook/shots/0114-klook-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-klook-f9655981.md"><strong>Klook</strong></a><br><a href="../browse/shots-88.md#entry-1596382742">Klook Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4"><img src="../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-microsoft-copilot-54fc858f.md"><strong>Microsoft Copilot</strong></a><br><a href="../browse/shots-88.md#entry-1951539890">Microsoft Copilot Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0096-riveo-splash/video.mp4"><img src="../library/by-app/Riveo/shots/0096-riveo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-88.md#entry-1077993199">Riveo Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4"><img src="../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-88.md#entry-1523750695">Timepage Theme Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4"><img src="../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-88.md#entry-1728016180">Timepage Slide to Calendar View</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4"><img src="../library/by-app/Timepage/shots/0089-timepage-day-view-expand/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-88.md#entry-1815092257">Timepage Day View Expand</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-88.md#entry-1368010412">Duolingo Combo Mascot Thunder Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/video.mp4"><img src="../library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-88.md#entry-1934721407">Mymind Create New Note Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mileways/shots/0049-mileways-passbook/video.mp4"><img src="../library/by-app/Mileways/shots/0049-mileways-passbook/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mileways-6d59ff78.md"><strong>Mileways</strong></a><br><a href="../browse/shots-88.md#entry-1991526257">Mileways Passbook</a></td><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/video.mp4"><img src="../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-88.md#entry-1448344645">Perplexity Getting Started Options</a></td><td width="33%" valign="top"><a href="../library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4"><img src="../library/by-app/Stoic/shots/0023-stoic-feeling-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stoic-bf8a5cb5.md"><strong>Stoic</strong></a><br><a href="../browse/shots-88.md#entry-1564101302">Stoic Feeling Slider</a></td></tr>
 </table>
 
 [1](shots.md)　 [85](shots-85.md)　 [86](shots-86.md)　 [87](shots-87.md)　 **88**　 [89](shots-89.md)　 [90](shots-90.md)　 [91](shots-91.md)
 
-## Entry 1669
+<a id="entry-1669"></a>
+## Entry 1956664147
 
 **Alma Onboarding Cards Circular Carousel Illustration Scale Animation**　 ·　 [Play video](../library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.6 s
 
-[Design guide](../guides/shots/1669/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/references/1956664147/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Onboarding Cards Circular Carousel Illustration Scale Animation” for my current project. Read Shots ID 1669 in library/index/shots.json and inspect library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/video.mp4. Review guides/shots/1669/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Onboarding Cards Circular Carousel Illustration Scale Animation” for my current project. Look up OpenUI reference 1956664147 in library/index/shots.json and inspect library/by-app/Alma/shots/1669-alma-onboarding-cards-circular-carousel-illustration-scale-animation/video.mp4. Review guides/references/1956664147/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ During onboarding, the app showcases different tracking goals using a central ca
 
 </details>
 
-## Entry 1668
+<a id="entry-1668"></a>
+## Entry 1122654838
 
 **Harvee Add Caffeine Sheet Interaction**　 ·　 [Play video](../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.6 s
 
-[Design guide](../guides/shots/1668/DESIGN.md) · [App design](../guides/apps/harvee-48124bcc/DESIGN.md)
+[Design guide](../guides/references/1122654838/DESIGN.md) · [App design](../guides/apps/harvee-48124bcc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Harvee Add Caffeine Sheet Interaction” for my current project. Read Shots ID 1668 in library/index/shots.json and inspect library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/video.mp4. Review guides/shots/1668/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Harvee Add Caffeine Sheet Interaction” for my current project. Look up OpenUI reference 1122654838 in library/index/shots.json and inspect library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/video.mp4. Review guides/references/1122654838/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ When the user taps the caffeine card, a bottom sheet slides up from the bottom o
 
 </details>
 
-## Entry 1667
+<a id="entry-1667"></a>
+## Entry 1038346365
 
 **Habitastic Auto Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.7 s
 
-[Design guide](../guides/shots/1667/DESIGN.md) · [App design](../guides/apps/habitastic-d0d8c2f7/DESIGN.md)
+[Design guide](../guides/references/1038346365/DESIGN.md) · [App design](../guides/apps/habitastic-d0d8c2f7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Habitastic Auto Carousel Swipe Interaction” for my current project. Read Shots ID 1667 in library/index/shots.json and inspect library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4. Review guides/shots/1667/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Habitastic Auto Carousel Swipe Interaction” for my current project. Look up OpenUI reference 1038346365 in library/index/shots.json and inspect library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4. Review guides/references/1038346365/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Upon opening the Add Habits screen, a grid of habit tags fades and slides up int
 
 </details>
 
-## Entry 1661
+<a id="entry-1661"></a>
+## Entry 1124640381
 
 **TikTok Background Color Pulse Change on Tap Interaction**　 ·　 [Play video](../library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1661/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md)
+[Design guide](../guides/references/1124640381/DESIGN.md) · [App design](../guides/apps/tiktok-fc49f156/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TikTok Background Color Pulse Change on Tap Interaction” for my current project. Read Shots ID 1661 in library/index/shots.json and inspect library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/video.mp4. Review guides/shots/1661/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TikTok Background Color Pulse Change on Tap Interaction” for my current project. Look up OpenUI reference 1124640381 in library/index/shots.json and inspect library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/video.mp4. Review guides/references/1124640381/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Tapping the background of the QR code screen triggers a smooth, radial color tra
 
 </details>
 
-## Entry 1660
+<a id="entry-1660"></a>
+## Entry 1193966913
 
 **Vinyls Record Slide Out Interaction**　 ·　 [Play video](../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.3 s
 
-[Design guide](../guides/shots/1660/DESIGN.md) · [App design](../guides/apps/vinyls-31e3863d/DESIGN.md)
+[Design guide](../guides/references/1193966913/DESIGN.md) · [App design](../guides/apps/vinyls-31e3863d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vinyls Record Slide Out Interaction” for my current project. Read Shots ID 1660 in library/index/shots.json and inspect library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/video.mp4. Review guides/shots/1660/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vinyls Record Slide Out Interaction” for my current project. Look up OpenUI reference 1193966913 in library/index/shots.json and inspect library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/video.mp4. Review guides/references/1193966913/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In this horizontal carousel, scrolling through recent vinyl records triggers a d
 
 </details>
 
-## Entry 1656
+<a id="entry-1656"></a>
+## Entry 1303534044
 
 **Thru Connect Apple Health Mascot Walk Animation**　 ·　 [Play video](../library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.3 s
 
-[Design guide](../guides/shots/1656/DESIGN.md) · [App design](../guides/apps/thru-330818f1/DESIGN.md)
+[Design guide](../guides/references/1303534044/DESIGN.md) · [App design](../guides/apps/thru-330818f1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Thru Connect Apple Health Mascot Walk Animation” for my current project. Read Shots ID 1656 in library/index/shots.json and inspect library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/video.mp4. Review guides/shots/1656/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Thru Connect Apple Health Mascot Walk Animation” for my current project. Look up OpenUI reference 1303534044 in library/index/shots.json and inspect library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/video.mp4. Review guides/references/1303534044/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ On this onboarding screen for the &#x27;thru&#x27; app, a circular frame contain
 
 </details>
 
-## Entry 1635
+<a id="entry-1635"></a>
+## Entry 1073280165
 
 **Sora Feature Intro Video**　 ·　 [Play video](../library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4)　 ·　 2160 × 2160　 ·　 9.3 s
 
-[Design guide](../guides/shots/1635/DESIGN.md) · [App design](../guides/apps/sora-6a553ae7/DESIGN.md)
+[Design guide](../guides/references/1073280165/DESIGN.md) · [App design](../guides/apps/sora-6a553ae7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sora Feature Intro Video” for my current project. Read Shots ID 1635 in library/index/shots.json and inspect library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4. Review guides/shots/1635/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sora Feature Intro Video” for my current project. Look up OpenUI reference 1073280165 in library/index/shots.json and inspect library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4. Review guides/references/1073280165/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ An onboarding screen featuring an automated carousel of video cards. The cards t
 
 </details>
 
-## Entry 1600
+<a id="entry-1600"></a>
+## Entry 1376352273
 
 **Duolingo Chest Open Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 22.3 s
 
-[Design guide](../guides/shots/1600/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1376352273/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chest Open Interaction” for my current project. Read Shots ID 1600 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/video.mp4. Review guides/shots/1600/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chest Open Interaction” for my current project. Look up OpenUI reference 1376352273 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/video.mp4. Review guides/references/1376352273/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This gamified reward sequence guides the user through upgrading a chest from Com
 
 </details>
 
-## Entry 1590
+<a id="entry-1590"></a>
+## Entry 1970897918
 
 **Swiggy One Blck Upgrade Header Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.3 s
 
-[Design guide](../guides/shots/1590/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1970897918/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy One Blck Upgrade Header Animation” for my current project. Read Shots ID 1590 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/video.mp4. Review guides/shots/1590/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy One Blck Upgrade Header Animation” for my current project. Look up OpenUI reference 1970897918 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1590-swiggy-one-blck-upgrade-header-animation/video.mp4. Review guides/references/1970897918/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Upon loading the upgrade screen, the standard Swiggy One logo morphs into &#x27;
 
 </details>
 
-## Entry 1588
+<a id="entry-1588"></a>
+## Entry 1867704791
 
 **Duolingo 100 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1588-duolingo-100-day-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.8 s
 
-[Design guide](../guides/shots/1588/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1867704791/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 100 Day Streak Animation” for my current project. Read Shots ID 1588 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1588-duolingo-100-day-streak-animation/video.mp4. Review guides/shots/1588/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 100 Day Streak Animation” for my current project. Look up OpenUI reference 1867704791 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1588-duolingo-100-day-streak-animation/video.mp4. Review guides/references/1867704791/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ The animation begins with a grey flame-shaped placeholder that morphs into a yel
 
 </details>
 
-## Entry 1585
+<a id="entry-1585"></a>
+## Entry 1778697632
 
 **Duolingo Match Complete Duo Sparkle Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.7 s
 
-[Design guide](../guides/shots/1585/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1778697632/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Match Complete Duo Sparkle Animation” for my current project. Read Shots ID 1585 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/video.mp4. Review guides/shots/1585/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Match Complete Duo Sparkle Animation” for my current project. Look up OpenUI reference 1778697632 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1585-duolingo-match-complete-duo-sparkle-animation/video.mp4. Review guides/references/1778697632/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The transition begins with a full-screen celebration where the mascot Duo sheds 
 
 </details>
 
-## Entry 1581
+<a id="entry-1581"></a>
+## Entry 1393881219
 
 **Walk the World Steps on Map Path Animation**　 ·　 [Play video](../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.1 s
 
-[Design guide](../guides/shots/1581/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
+[Design guide](../guides/references/1393881219/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Steps on Map Path Animation” for my current project. Read Shots ID 1581 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1581-walk-the-world-steps-on-map-path-animation/video.mp4. Review guides/shots/1581/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Steps on Map Path Animation” for my current project. Look up OpenUI reference 1393881219 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1581-walk-the-world-steps-on-map-path-animation/video.mp4. Review guides/references/1393881219/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ Upon tapping a city walk card, a shared-element transition expands the card into
 
 </details>
 
-## Entry 1573
+<a id="entry-1573"></a>
+## Entry 1754656754
 
 **GOAT Top Tabs Swipe Interaction**　 ·　 [Play video](../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/1573/DESIGN.md) · [App design](../guides/apps/goat-a54d16be/DESIGN.md)
+[Design guide](../guides/references/1754656754/DESIGN.md) · [App design](../guides/apps/goat-a54d16be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GOAT Top Tabs Swipe Interaction” for my current project. Read Shots ID 1573 in library/index/shots.json and inspect library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4. Review guides/shots/1573/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GOAT Top Tabs Swipe Interaction” for my current project. Look up OpenUI reference 1754656754 in library/index/shots.json and inspect library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4. Review guides/references/1754656754/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ In the GOAT app, the top navigation tabs are arranged along a circular arc. Swip
 
 </details>
 
-## Entry 0114
+<a id="entry-0114"></a>
+## Entry 1596382742
 
 **Klook Splash**　 ·　 [Play video](../library/by-app/Klook/shots/0114-klook-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/0114/DESIGN.md) · [App design](../guides/apps/klook-f9655981/DESIGN.md)
+[Design guide](../guides/references/1596382742/DESIGN.md) · [App design](../guides/apps/klook-f9655981/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Klook Splash” for my current project. Read Shots ID 0114 in library/index/shots.json and inspect library/by-app/Klook/shots/0114-klook-splash/video.mp4. Review guides/shots/0114/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Klook Splash” for my current project. Look up OpenUI reference 1596382742 in library/index/shots.json and inspect library/by-app/Klook/shots/0114-klook-splash/video.mp4. Review guides/references/1596382742/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ Upon launching the app, the Klook splash screen displays a white background with
 
 </details>
 
-## Entry 0101
+<a id="entry-0101"></a>
+## Entry 1951539890
 
 **Microsoft Copilot Splash**　 ·　 [Play video](../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/0101/DESIGN.md) · [App design](../guides/apps/microsoft-copilot-54fc858f/DESIGN.md)
+[Design guide](../guides/references/1951539890/DESIGN.md) · [App design](../guides/apps/microsoft-copilot-54fc858f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Microsoft Copilot Splash” for my current project. Read Shots ID 0101 in library/index/shots.json and inspect library/by-app/Microsoft Copilot/shots/0101-microsoft-copilot-splash/video.mp4. Review guides/shots/0101/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Microsoft Copilot Splash” for my current project. Look up OpenUI reference 1951539890 in library/index/shots.json and inspect library/by-app/Microsoft Copilot/shots/0101-microsoft-copilot-splash/video.mp4. Review guides/references/1951539890/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The Microsoft Copilot splash screen begins with two separate, colorful ribbon el
 
 </details>
 
-## Entry 0096
+<a id="entry-0096"></a>
+## Entry 1077993199
 
 **Riveo Splash**　 ·　 [Play video](../library/by-app/Riveo/shots/0096-riveo-splash/video.mp4)　 ·　 2000 × 2000　 ·　 16.9 s
 
-[Design guide](../guides/shots/0096/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/references/1077993199/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Splash” for my current project. Read Shots ID 0096 in library/index/shots.json and inspect library/by-app/Riveo/shots/0096-riveo-splash/video.mp4. Review guides/shots/0096/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Splash” for my current project. Look up OpenUI reference 1077993199 in library/index/shots.json and inspect library/by-app/Riveo/shots/0096-riveo-splash/video.mp4. Review guides/references/1077993199/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ The app opens with a high-energy, glitchy video intro that resolves into the bra
 
 </details>
 
-## Entry 0095
+<a id="entry-0095"></a>
+## Entry 1523750695
 
 **Timepage Theme Selection Interaction**　 ·　 [Play video](../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0095/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/references/1523750695/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Theme Selection Interaction” for my current project. Read Shots ID 0095 in library/index/shots.json and inspect library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4. Review guides/shots/0095/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Theme Selection Interaction” for my current project. Look up OpenUI reference 1523750695 in library/index/shots.json and inspect library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4. Review guides/references/1523750695/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ In Timepage, scrolling the bottom category slider scatters the color swatches ac
 
 </details>
 
-## Entry 0090
+<a id="entry-0090"></a>
+## Entry 1728016180
 
 **Timepage Slide to Calendar View**　 ·　 [Play video](../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0090/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/references/1728016180/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Slide to Calendar View” for my current project. Read Shots ID 0090 in library/index/shots.json and inspect library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4. Review guides/shots/0090/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Slide to Calendar View” for my current project. Look up OpenUI reference 1728016180 in library/index/shots.json and inspect library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4. Review guides/references/1728016180/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ This interaction demonstrates a seamless transition between two primary calendar
 
 </details>
 
-## Entry 0089
+<a id="entry-0089"></a>
+## Entry 1815092257
 
 **Timepage Day View Expand**　 ·　 [Play video](../library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/0089/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/references/1815092257/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Day View Expand” for my current project. Read Shots ID 0089 in library/index/shots.json and inspect library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4. Review guides/shots/0089/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Day View Expand” for my current project. Look up OpenUI reference 1815092257 in library/index/shots.json and inspect library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4. Review guides/references/1815092257/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ When a user taps a day block in the calendar view, the block smoothly expands ho
 
 </details>
 
-## Entry 0582
+<a id="entry-0582"></a>
+## Entry 1368010412
 
 **Duolingo Combo Mascot Thunder Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/0582/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1368010412/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Combo Mascot Thunder Animation” for my current project. Read Shots ID 0582 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/video.mp4. Review guides/shots/0582/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Combo Mascot Thunder Animation” for my current project. Look up OpenUI reference 1368010412 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/video.mp4. Review guides/references/1368010412/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ Upon completing a lesson, the owl mascot flies into view with lightning effects 
 
 </details>
 
-## Entry 0055
+<a id="entry-0055"></a>
+## Entry 1934721407
 
 **Mymind Create New Note Sheet**　 ·　 [Play video](../library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0055/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/references/1934721407/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Create New Note Sheet” for my current project. Read Shots ID 0055 in library/index/shots.json and inspect library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/video.mp4. Review guides/shots/0055/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Create New Note Sheet” for my current project. Look up OpenUI reference 1934721407 in library/index/shots.json and inspect library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/video.mp4. Review guides/references/1934721407/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ Tapping the &#x27;Start typing here...&#x27; input field at the bottom of the sc
 
 </details>
 
-## Entry 0049
+<a id="entry-0049"></a>
+## Entry 1991526257
 
 **Mileways Passbook**　 ·　 [Play video](../library/by-app/Mileways/shots/0049-mileways-passbook/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0049/DESIGN.md) · [App design](../guides/apps/mileways-6d59ff78/DESIGN.md)
+[Design guide](../guides/references/1991526257/DESIGN.md) · [App design](../guides/apps/mileways-6d59ff78/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mileways Passbook” for my current project. Read Shots ID 0049 in library/index/shots.json and inspect library/by-app/Mileways/shots/0049-mileways-passbook/video.mp4. Review guides/shots/0049/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mileways Passbook” for my current project. Look up OpenUI reference 1991526257 in library/index/shots.json and inspect library/by-app/Mileways/shots/0049-mileways-passbook/video.mp4. Review guides/references/1991526257/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This interaction showcases a digital flight pass card that flips horizontally wi
 
 </details>
 
-## Entry 0037
+<a id="entry-0037"></a>
+## Entry 1448344645
 
 **Perplexity Getting Started Options**　 ·　 [Play video](../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0037/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1448344645/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Getting Started Options” for my current project. Read Shots ID 0037 in library/index/shots.json and inspect library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/video.mp4. Review guides/shots/0037/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Getting Started Options” for my current project. Look up OpenUI reference 1448344645 in library/index/shots.json and inspect library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/video.mp4. Review guides/references/1448344645/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ On the home screen of the Perplexity app, beneath the central logo and tagline, 
 
 </details>
 
-## Entry 0023
+<a id="entry-0023"></a>
+## Entry 1564101302
 
 **Stoic Feeling Slider**　 ·　 [Play video](../library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0023/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md)
+[Design guide](../guides/references/1564101302/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stoic Feeling Slider” for my current project. Read Shots ID 0023 in library/index/shots.json and inspect library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4. Review guides/shots/0023/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stoic Feeling Slider” for my current project. Look up OpenUI reference 1564101302 in library/index/shots.json and inspect library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4. Review guides/references/1564101302/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

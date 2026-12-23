@@ -1,4 +1,4 @@
-# Shots 2102 · District Weekend Pick Card Scroll Snap Selection Interaction · Poster
+# Shots 1946922286 · District Weekend Pick Card Scroll Snap Selection Interaction · Poster
 
 <img src="../../../library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2102 · District Weekend Pick Card Scroll Snap Selection Interaction](../../shots/2102/DESIGN.md)
+- Poster · [Shots 1946922286 · District Weekend Pick Card Scroll Snap Selection Interaction](../../references/1946922286/DESIGN.md)
 
 In this destination selector, items are arranged in a vertical list where only the centered item is fully expanded with vibrant cover imagery. As the user scrolls vertically, cards dynamically interpolate their height, opacity, and image visibility based on their distance from the focal center. Centered cards expand vertically to showcase full background photography and detailed captions, while unfocused cards collapse into compact, darkened rows with dimmed typography, providing a tactile, accordion-style scrolling experience.
 

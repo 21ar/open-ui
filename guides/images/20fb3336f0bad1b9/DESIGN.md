@@ -1,4 +1,4 @@
-# Shots 1587 · Duolingo Match Complete Duo Skate Animation · Poster
+# Shots 1008765459 · Duolingo Match Complete Duo Skate Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1587-duolingo-match-complete-duo-skate-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1587 · Duolingo Match Complete Duo Skate Animation](../../shots/1587/DESIGN.md)
+- Poster · [Shots 1008765459 · Duolingo Match Complete Duo Skate Animation](../../references/1008765459/DESIGN.md)
 
 Upon completing a lesson, the screen transitions to a results page where Duo the mascot performs a playful roller-skating idle animation. A single yellow XP badge springs up from the bottom, which then dynamically expands and splits into three distinct stat cards (Total XP, Accuracy, and Time) using a staggered spring animation accompanied by playful sound effects.
 

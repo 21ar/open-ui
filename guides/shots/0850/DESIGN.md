@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0850)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1755986575)
 
-# Shots 0850 · Revolut Welcome Plane Globe Orbit Animation
+# Shots 1755986575 · Revolut Welcome Plane Globe Orbit Animation
 
 [<img src="../../../library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/0850-revolut-welcome-plane-globe-orbit-animation/video.mp4)
 

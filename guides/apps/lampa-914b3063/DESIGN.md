@@ -8,6 +8,8 @@
 
 Lampa is a camera app for people who want honest, film style photos without heavy digital effects. The interface features staged splash screens, responsive tab toggles, and springy carousels for browsing photo profiles during onboarding.
 
+**OpenUI reference:** 2320239893
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 8.74 s
@@ -16,25 +18,25 @@ Gallery (4) · Slide (4) · Spring Physics (4) · Card (3) · Fade (3) · Onboar
 
 ## Input and response
 
-- [Shots 1006](../../shots/1006/DESIGN.md) · During onboarding, users swipe through a horizontal carousel of film profile cards.
-- [Shots 1008](../../shots/1008/DESIGN.md) · Tapping a tab slides the selection pill with a springy transition while crossfading the corresponding comparison images.
-- [Shots 1014](../../shots/1014/DESIGN.md) · The card showcases a rapid sequence of three warm, analog-style photographs, crossfading between them, before the entire screen fades out to black, preparing the user for the main interface.
+- [Shots 1570682363](../../references/1570682363/DESIGN.md) · During onboarding, users swipe through a horizontal carousel of film profile cards.
+- [Shots 1441847359](../../references/1441847359/DESIGN.md) · Tapping a tab slides the selection pill with a springy transition while crossfading the corresponding comparison images.
+- [Shots 1871035483](../../references/1871035483/DESIGN.md) · The card showcases a rapid sequence of three warm, analog-style photographs, crossfading between them, before the entire screen fades out to black, preparing the user for the main interface.
 
 ## Patterns to study
 
-### [Lampa Onboarding Feature Intro Animation](../../shots/1004/DESIGN.md)
+### [Lampa Onboarding Feature Intro Animation](../../references/1720440134/DESIGN.md)
 
 [<img src="../../../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/video.mp4)
 
 The onboarding flow uses an animated sequence to demonstrate quick camera access. Swiping reveals a simulated iOS lock screen card that expands. A pulsing green circle highlights the camera shortcut, triggering a blur transition that reveals the camera interface. A simulated photo capture triggers a flash and animates the thumbnail into the gallery slot.
 
-### [Lampa Onboarding Image Toggle](../../shots/1008/DESIGN.md)
+### [Lampa Onboarding Image Toggle](../../references/1441847359/DESIGN.md)
 
 [<img src="../../../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/image-0.png" width="184" alt="Reference">](../../../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/video.mp4)
 
 An onboarding screen featuring a segmented control to toggle between a standard phone camera and the Lampa camera. Tapping a tab slides the selection pill with a springy transition while crossfading the corresponding comparison images.
 
-### [Lampa Splash](../../shots/1014/DESIGN.md)
+### [Lampa Splash](../../references/1871035483/DESIGN.md)
 
 [<img src="../../../library/by-app/Lampa/shots/1014-lampa-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Lampa/shots/1014-lampa-splash/video.mp4)
 
@@ -52,7 +54,7 @@ Frequently sampled colors across the clips include `#010002` `#BFBB96` `#524E41`
 
 ## All examples
 
-- [Shots 1014 · Lampa Splash](../../shots/1014/DESIGN.md) · [Video](../../../library/by-app/Lampa/shots/1014-lampa-splash/video.mp4)
-- [Shots 1008 · Lampa Onboarding Image Toggle](../../shots/1008/DESIGN.md) · [Video](../../../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/video.mp4)
-- [Shots 1006 · Lampa Onboarding Film Profiles Carousel](../../shots/1006/DESIGN.md) · [Video](../../../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/video.mp4)
-- [Shots 1004 · Lampa Onboarding Feature Intro Animation](../../shots/1004/DESIGN.md) · [Video](../../../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/video.mp4)
+- [Shots 1871035483 · Lampa Splash](../../references/1871035483/DESIGN.md) · [Video](../../../library/by-app/Lampa/shots/1014-lampa-splash/video.mp4)
+- [Shots 1441847359 · Lampa Onboarding Image Toggle](../../references/1441847359/DESIGN.md) · [Video](../../../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/video.mp4)
+- [Shots 1570682363 · Lampa Onboarding Film Profiles Carousel](../../references/1570682363/DESIGN.md) · [Video](../../../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/video.mp4)
+- [Shots 1720440134 · Lampa Onboarding Feature Intro Animation](../../references/1720440134/DESIGN.md) · [Video](../../../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/video.mp4)

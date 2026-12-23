@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0542)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1100277946)
 
-# Shots 0542 · Blinkit Add Remove Cart Animation
+# Shots 1100277946 · Blinkit Add Remove Cart Animation
 
 [<img src="../../../library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/video.mp4)
 

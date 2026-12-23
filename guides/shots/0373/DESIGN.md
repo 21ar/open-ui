@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0373)
+[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1242638401)
 
-# Shots 0373 · Push Intro
+# Shots 1242638401 · Push Intro
 
 [<img src="../../../library/by-app/Push/shots/0373-push-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Push/shots/0373-push-intro/video.mp4)
 

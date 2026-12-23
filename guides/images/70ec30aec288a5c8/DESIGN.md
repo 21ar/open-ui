@@ -1,4 +1,4 @@
-# Shots 0680 · YouTube Shots Like Animation · Poster
+# Shots 1224534587 · YouTube Shots Like Animation · Poster
 
 <img src="../../../library/by-app/YouTube/shots/0680-youtube-shots-like-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0680 · YouTube Shots Like Animation](../../shots/0680/DESIGN.md)
+- Poster · [Shots 1224534587 · YouTube Shots Like Animation](../../references/1224534587/DESIGN.md)
 
 When the user taps the Like button on a YouTube Short, the thumbs-up icon undergoes a playful micro-interaction. It instantly scales up and rotates slightly counter-clockwise, transitioning from its outline state to a filled blue state. It then bounces back down to its original scale with a subtle spring-back settling effect, providing clear, delightful tactile feedback.
 

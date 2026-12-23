@@ -1,4 +1,4 @@
-# Shots 1989 · X Boost Post Feature Intro in Sheet Animation · Poster
+# Shots 1614609234 · X Boost Post Feature Intro in Sheet Animation · Poster
 
 <img src="../../../library/by-app/X/shots/1989-x-boost-post-feature-intro-in-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1989 · X Boost Post Feature Intro in Sheet Animation](../../shots/1989/DESIGN.md)
+- Poster · [Shots 1614609234 · X Boost Post Feature Intro in Sheet Animation](../../references/1614609234/DESIGN.md)
 
 The interaction begins with a scrollable pricing tier picker inside a bottom sheet. Once a tier is selected, the picker collapses into a single row, revealing a &#x27;Boost Post&#x27; button. Tapping this button triggers a transition where the picker elements fade out, and a preview of the user&#x27;s post animates in with staggered scaling. A &#x27;Boosted&#x27; badge slides into view, and the post&#x27;s engagement metrics (likes, reposts, views) rapidly count up, simulating the real-time effect of the boost.
 

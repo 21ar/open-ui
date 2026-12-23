@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0786)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1153371387)
 
-# Shots 0786 · Family QR Swipe Color Morph Interaction
+# Shots 1153371387 · Family QR Swipe Color Morph Interaction
 
 [<img src="../../../library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/video.mp4)
 

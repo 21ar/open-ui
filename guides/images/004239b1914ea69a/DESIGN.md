@@ -1,4 +1,4 @@
-# Shots 0910 · DJI Mimo Device Connection Sheet · Poster
+# Shots 1416473494 · DJI Mimo Device Connection Sheet · Poster
 
 <img src="../../../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0910 · DJI Mimo Device Connection Sheet](../../shots/0910/DESIGN.md)
+- Poster · [Shots 1416473494 · DJI Mimo Device Connection Sheet](../../references/1416473494/DESIGN.md)
 
 The interaction begins with a bottom sheet modal appearing on screen to search for nearby devices. It features a continuous, soft pulsing radar animation around a central circle. Once the DJI Pocket 3 is detected, the radar smoothly crossfades into a high-quality product image that scales up slightly into place, while a spinning loading icon appears at the bottom to indicate the connection progress.
 

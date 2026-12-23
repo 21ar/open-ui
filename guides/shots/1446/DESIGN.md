@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Play](../../apps/play-5d12bd53/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1446)
+[Open UI](../../../README.md) · [Play](../../apps/play-5d12bd53/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1285734569)
 
-# Shots 1446 · Play Editor Welcome Gesture Animation
+# Shots 1285734569 · Play Editor Welcome Gesture Animation
 
 [<img src="../../../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4)
 

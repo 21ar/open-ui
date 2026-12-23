@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1242)
+[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1794444263)
 
-# Shots 1242 · Abode Tap to Create Interaction
+# Shots 1794444263 · Abode Tap to Create Interaction
 
 [<img src="../../../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/video.mp4)
 

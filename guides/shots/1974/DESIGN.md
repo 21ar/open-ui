@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1974)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1893272550)
 
-# Shots 1974 · Duolingo Send Gift Gem Drop Animation
+# Shots 1893272550 · Duolingo Send Gift Gem Drop Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1974-duolingo-send-gift-gem-drop-animation/video.mp4)
 

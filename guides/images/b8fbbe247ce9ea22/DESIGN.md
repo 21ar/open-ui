@@ -1,4 +1,4 @@
-# Motion 133 · Modern Chemistry by SOCIO · Poster
+# Motion 4687223035 · Modern Chemistry by SOCIO · Poster
 
 <img src="../../../library/by-app/Modern%20Chemistry/motion/133-modern-chemistry-by-socio/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 133 · Modern Chemistry by SOCIO](../../motion/133/DESIGN.md)
+- Poster · [Motion 4687223035 · Modern Chemistry by SOCIO](../../references/4687223035/DESIGN.md)
 
 Modern Chemistry by SOCIO uses a typographic layout system centered on clear step-by-step skincare routines and an hourglass geometric MC emblem. The reel cuts rapidly between extreme macro close-ups of balm textures, clean portrait photography, and vertical typography sliding across warm amber backdrops.
 

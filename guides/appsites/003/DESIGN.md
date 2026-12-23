@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ribbit](../../apps/ribbit-935d8aed/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-003)
+[Open UI](../../../README.md) · [Ribbit](../../apps/ribbit-935d8aed/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3810510405)
 
-# App Sites 003 · Ribbit Book Flip on Swipe Down Interaction
+# App Sites 3810510405 · Ribbit Book Flip on Swipe Down Interaction
 
 [<img src="../../../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-099)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3763711617)
 
-# App Sites 099 · Apple iCloud+ Cloud To App Icons Morph Animation
+# App Sites 3763711617 · Apple iCloud+ Cloud To App Icons Morph Animation
 
 [<img src="../../../library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/video.mp4)
 

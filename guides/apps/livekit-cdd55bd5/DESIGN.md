@@ -14,7 +14,7 @@ Billboard (1) · Black (1) · Brand Identity (1) · Colourful (1) · Digital (1)
 
 ## Patterns to study
 
-### [LiveKit by The Collected Works](../../motion/161/DESIGN.md)
+### [LiveKit by The Collected Works](../../references/4733889717/DESIGN.md)
 
 [<img src="../../../library/by-app/LiveKit/motion/161-livekit-by-the-collected-works/image-2.png" width="184" alt="Reference">](../../../library/by-app/LiveKit/motion/161-livekit-by-the-collected-works/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#141414` `#111110` `#090B09`
 
 ## All examples
 
-- [Motion 161 · LiveKit by The Collected Works](../../motion/161/DESIGN.md) · [Video](../../../library/by-app/LiveKit/motion/161-livekit-by-the-collected-works/video.mp4)
+- [Motion 4733889717 · LiveKit by The Collected Works](../../references/4733889717/DESIGN.md) · [Video](../../../library/by-app/LiveKit/motion/161-livekit-by-the-collected-works/video.mp4)

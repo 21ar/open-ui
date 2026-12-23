@@ -1,4 +1,4 @@
-# Shots 1168 · PhonePe Intro Onboarding Animation · Poster
+# Shots 1396779279 · PhonePe Intro Onboarding Animation · Poster
 
 <img src="../../../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1168 · PhonePe Intro Onboarding Animation](../../shots/1168/DESIGN.md)
+- Poster · [Shots 1396779279 · PhonePe Intro Onboarding Animation](../../references/1396779279/DESIGN.md)
 
 The onboarding flow starts with a welcoming screen where text and a mockup device scale up. Tapping &#x27;Let&#x27;s Begin&#x27; initiates a series of animated steps. Step 1 features UI components (like credit cards and phones) flying in from off-screen to assemble a composite dashboard card. Step 2 uses a staggered spring animation to reveal financial product cards. Step 3 transitions central feature icons (QR, History, Alerts, Search) through a colorful burst effect before they settle into a bottom navigation bar. Step 4 showcases a mockup phone cycling through app screens before expanding into the live home screen.
 

@@ -1,4 +1,4 @@
-# Shots 1219 · CapWords Onboarding Capture Interaction · Poster
+# Shots 1330714692 · CapWords Onboarding Capture Interaction · Poster
 
 <img src="../../../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1219 · CapWords Onboarding Capture Interaction](../../shots/1219/DESIGN.md)
+- Poster · [Shots 1330714692 · CapWords Onboarding Capture Interaction](../../references/1330714692/DESIGN.md)
 
 This onboarding flow guides users through the app&#x27;s core value proposition. Tapping the button triggers smooth transitions where polaroid cards shed their backgrounds to isolate clean cutouts, text labels fade in beneath them, and the top icon morphs to represent each step.
 

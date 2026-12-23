@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1086)
+[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1660902615)
 
-# Shots 1086 · Ultrahuman Nap Detected Pulse Animation
+# Shots 1660902615 · Ultrahuman Nap Detected Pulse Animation
 
 [<img src="../../../library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1086-ultrahuman-nap-detected-pulse-animation/video.mp4)
 

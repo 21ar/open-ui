@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0531)
+[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1221406700)
 
-# Shots 0531 · Duolingo Add Widget Animation
+# Shots 1221406700 · Duolingo Add Widget Animation
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/video.mp4)
 

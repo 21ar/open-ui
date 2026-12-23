@@ -14,11 +14,11 @@ Black (1) · Bold (1) · Brown (1) · Digital (1) · Editorial (1) · Geometric 
 
 ## Input and response
 
-- [Motion 105](../../motion/105/DESIGN.md) · Mechanical split-flap transitions rapidly rotate key brand messaging from POWER THE WRITER to POWER THE SONG and POWER THE MOMENT, while credit lists scroll smoothly inside rich brown and red containers alongside halftone global map visuals.
+- [Motion 4806426045](../../references/4806426045/DESIGN.md) · Mechanical split-flap transitions rapidly rotate key brand messaging from POWER THE WRITER to POWER THE SONG and POWER THE MOMENT, while credit lists scroll smoothly inside rich brown and red containers alongside halftone global map visuals.
 
 ## Patterns to study
 
-### [Universal Music Publishing Group by GrandArmy](../../motion/105/DESIGN.md)
+### [Universal Music Publishing Group by GrandArmy](../../references/4806426045/DESIGN.md)
 
 [<img src="../../../library/by-app/Universal%20Music%20Publishing%20Group/motion/105-universal-music-publishing-group-by-grandarmy/image-2.png" width="184" alt="Reference">](../../../library/by-app/Universal%20Music%20Publishing%20Group/motion/105-universal-music-publishing-group-by-grandarmy/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F6F97B` `#FDF97A` `#FEFBF8`
 
 ## All examples
 
-- [Motion 105 · Universal Music Publishing Group by GrandArmy](../../motion/105/DESIGN.md) · [Video](../../../library/by-app/Universal%20Music%20Publishing%20Group/motion/105-universal-music-publishing-group-by-grandarmy/video.mp4)
+- [Motion 4806426045 · Universal Music Publishing Group by GrandArmy](../../references/4806426045/DESIGN.md) · [Video](../../../library/by-app/Universal%20Music%20Publishing%20Group/motion/105-universal-music-publishing-group-by-grandarmy/video.mp4)

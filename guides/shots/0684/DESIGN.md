@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0684)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1121118913)
 
-# Shots 0684 · CRED You Won Notes Animation
+# Shots 1121118913 · CRED You Won Notes Animation
 
 [<img src="../../../library/by-app/CRED/shots/0684-cred-you-won-notes-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0684-cred-you-won-notes-animation/video.mp4)
 

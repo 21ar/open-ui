@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4"><img src="../library/by-app/StepsApp/shots/0999-stepsapp-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stepsapp-2d264837.md"><strong>StepsApp</strong></a><br><a href="../browse/shots-17.md#entry-0999">StepsApp Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0997-gentler-streak-activity-recap-heart-beat/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0997-gentler-streak-activity-recap-heart-beat/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-17.md#entry-0997">Gentler Streak Activity Recap Heart Beat</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-17.md#entry-0988">Brilliant Streak Charge Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4"><img src="../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kann-c7f24db7.md"><strong>Kann</strong></a><br><a href="../browse/shots-17.md#entry-0987">Kann Track Progress Sparkle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/video.mp4"><img src="../library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-17.md#entry-0966">Apple Change Wallpaper Tip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0959-remy-ai-analysis-checklist-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0959-remy-ai-analysis-checklist-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-17.md#entry-0959">Remy AI Analysis Checklist Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0951-shuteye-patent-award-graph-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0951-shuteye-patent-award-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-17.md#entry-0951">ShutEye Patent Award Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0945-shuteye-sleep-quality-graph-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0945-shuteye-sleep-quality-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-17.md#entry-0945">ShutEye Sleep Quality Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-17.md#entry-0941">ShutEye Smart Alarm Graph Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0937-swiggy-how-india-swiggy-d-correct-answer-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0937-swiggy-how-india-swiggy-d-correct-answer-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-17.md#entry-0937">Swiggy How India Swiggy&#x27;d Correct Answer Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/video.mp4"><img src="../library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-17.md#entry-0913">Riveo Video Effects Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/video.mp4"><img src="../library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-17.md#entry-0912">Riveo Audio Generation Sheet Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0093-unwind-rain-drops-effect/video.mp4"><img src="../library/by-app/Unwind/shots/0093-unwind-rain-drops-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-17.md#entry-0093">Unwind Rain Drops Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-17.md#entry-0908">ChatGPT Export Button Fill Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0891-apple-playground-generation-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0891-apple-playground-generation-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-17.md#entry-0891">Apple Playground Generation Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/video.mp4"><img src="../library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-17.md#entry-0890">CRED Wallet Card to Notes Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/video.mp4"><img src="../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-makemytrip-d79e40ba.md"><strong>MakeMyTrip</strong></a><br><a href="../browse/shots-17.md#entry-0889">MakeMyTrip App Logo Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/video.mp4"><img src="../library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-17.md#entry-0883">Jupiter Track All Cards Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-17.md#entry-0864">Unwind Dot Mandala Breathing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-17.md#entry-0862">Blinkit Gift Box Pop Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/video.mp4"><img src="../library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-17.md#entry-0837">Pinterest Add Widget Tooltip Animation in Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-17.md#entry-0832">Pokémon TCG Pocket Booster Pack Floating</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-17.md#entry-0828">Pokémon TCG Pocket Cards Acquired Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-17.md#entry-0819">Airlearn How to Add Widgets Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4"><img src="../library/by-app/StepsApp/shots/0999-stepsapp-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stepsapp-2d264837.md"><strong>StepsApp</strong></a><br><a href="../browse/shots-17.md#entry-1321893641">StepsApp Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0997-gentler-streak-activity-recap-heart-beat/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0997-gentler-streak-activity-recap-heart-beat/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-17.md#entry-1776041012">Gentler Streak Activity Recap Heart Beat</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-17.md#entry-1189629914">Brilliant Streak Charge Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4"><img src="../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-kann-c7f24db7.md"><strong>Kann</strong></a><br><a href="../browse/shots-17.md#entry-1572990635">Kann Track Progress Sparkle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/video.mp4"><img src="../library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-17.md#entry-1875836642">Apple Change Wallpaper Tip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0959-remy-ai-analysis-checklist-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0959-remy-ai-analysis-checklist-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-17.md#entry-1959035330">Remy AI Analysis Checklist Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0951-shuteye-patent-award-graph-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0951-shuteye-patent-award-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-17.md#entry-1563468654">ShutEye Patent Award Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0945-shuteye-sleep-quality-graph-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0945-shuteye-sleep-quality-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-17.md#entry-1503879819">ShutEye Sleep Quality Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-17.md#entry-1705620890">ShutEye Smart Alarm Graph Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0937-swiggy-how-india-swiggy-d-correct-answer-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0937-swiggy-how-india-swiggy-d-correct-answer-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-17.md#entry-1087496861">Swiggy How India Swiggy&#x27;d Correct Answer Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/video.mp4"><img src="../library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-17.md#entry-1506552137">Riveo Video Effects Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/video.mp4"><img src="../library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-17.md#entry-1144627717">Riveo Audio Generation Sheet Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0093-unwind-rain-drops-effect/video.mp4"><img src="../library/by-app/Unwind/shots/0093-unwind-rain-drops-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-17.md#entry-1591911642">Unwind Rain Drops Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-17.md#entry-1406669000">ChatGPT Export Button Fill Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0891-apple-playground-generation-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0891-apple-playground-generation-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-17.md#entry-1594022341">Apple Playground Generation Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/video.mp4"><img src="../library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-17.md#entry-1358291567">CRED Wallet Card to Notes Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/video.mp4"><img src="../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-makemytrip-d79e40ba.md"><strong>MakeMyTrip</strong></a><br><a href="../browse/shots-17.md#entry-1738121114">MakeMyTrip App Logo Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/video.mp4"><img src="../library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-17.md#entry-1162870942">Jupiter Track All Cards Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-17.md#entry-1850922091">Unwind Dot Mandala Breathing Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-17.md#entry-1033908836">Blinkit Gift Box Pop Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/video.mp4"><img src="../library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-17.md#entry-1077198376">Pinterest Add Widget Tooltip Animation in Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-17.md#entry-1625202146">Pokémon TCG Pocket Booster Pack Floating</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-17.md#entry-1181087494">Pokémon TCG Pocket Cards Acquired Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-17.md#entry-1294929518">Airlearn How to Add Widgets Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [14](shots-14.md)　 [15](shots-15.md)　 [16](shots-16.md)　 **17**　 [18](shots-18.md)　 [19](shots-19.md)　 [20](shots-20.md)　 [91](shots-91.md)
 
-## Entry 0999
+<a id="entry-0999"></a>
+## Entry 1321893641
 
 **StepsApp Splash**　 ·　 [Play video](../library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0999/DESIGN.md) · [App design](../guides/apps/stepsapp-2d264837/DESIGN.md)
+[Design guide](../guides/references/1321893641/DESIGN.md) · [App design](../guides/apps/stepsapp-2d264837/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “StepsApp Splash” for my current project. Read Shots ID 0999 in library/index/shots.json and inspect library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4. Review guides/shots/0999/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “StepsApp Splash” for my current project. Look up OpenUI reference 1321893641 in library/index/shots.json and inspect library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4. Review guides/references/1321893641/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon launching the app, a dark screen is illuminated by a neon blue glowing line
 
 </details>
 
-## Entry 0997
+<a id="entry-0997"></a>
+## Entry 1776041012
 
 **Gentler Streak Activity Recap Heart Beat**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0997-gentler-streak-activity-recap-heart-beat/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0997/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1776041012/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Heart Beat” for my current project. Read Shots ID 0997 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0997-gentler-streak-activity-recap-heart-beat/video.mp4. Review guides/shots/0997/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Heart Beat” for my current project. Look up OpenUI reference 1776041012 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0997-gentler-streak-activity-recap-heart-beat/video.mp4. Review guides/references/1776041012/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases a year-in-review recap story. It begins with a blue w
 
 </details>
 
-## Entry 0988
+<a id="entry-0988"></a>
+## Entry 1189629914
 
 **Brilliant Streak Charge Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0988/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1189629914/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Streak Charge Animation” for my current project. Read Shots ID 0988 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/video.mp4. Review guides/shots/0988/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Streak Charge Animation” for my current project. Look up OpenUI reference 1189629914 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/video.mp4. Review guides/references/1189629914/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -82,15 +85,16 @@ Motivation, Retention, Sense of Progress
 
 </details>
 
-## Entry 0987
+<a id="entry-0987"></a>
+## Entry 1572990635
 
 **Kann Track Progress Sparkle Animation**　 ·　 [Play video](../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/0987/DESIGN.md) · [App design](../guides/apps/kann-c7f24db7/DESIGN.md)
+[Design guide](../guides/references/1572990635/DESIGN.md) · [App design](../guides/apps/kann-c7f24db7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kann Track Progress Sparkle Animation” for my current project. Read Shots ID 0987 in library/index/shots.json and inspect library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4. Review guides/shots/0987/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Kann Track Progress Sparkle Animation” for my current project. Look up OpenUI reference 1572990635 in library/index/shots.json and inspect library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4. Review guides/references/1572990635/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ On this onboarding screen, the character card for &#x27;ne&#x27; (ね) features 
 
 </details>
 
-## Entry 0966
+<a id="entry-0966"></a>
+## Entry 1875836642
 
 **Apple Change Wallpaper Tip Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/0966/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1875836642/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Change Wallpaper Tip Animation” for my current project. Read Shots ID 0966 in library/index/shots.json and inspect library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/video.mp4. Review guides/shots/0966/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Change Wallpaper Tip Animation” for my current project. Look up OpenUI reference 1875836642 in library/index/shots.json and inspect library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/video.mp4. Review guides/references/1875836642/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ Within an onboarding tip card, a miniature vector representation of an iPhone sc
 
 </details>
 
-## Entry 0959
+<a id="entry-0959"></a>
+## Entry 1959035330
 
 **Remy AI Analysis Checklist Animation**　 ·　 [Play video](../library/by-app/Remy%20AI/shots/0959-remy-ai-analysis-checklist-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.0 s
 
-[Design guide](../guides/shots/0959/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
+[Design guide](../guides/references/1959035330/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Analysis Checklist Animation” for my current project. Read Shots ID 0959 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0959-remy-ai-analysis-checklist-animation/video.mp4. Review guides/shots/0959/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Analysis Checklist Animation” for my current project. Look up OpenUI reference 1959035330 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0959-remy-ai-analysis-checklist-animation/video.mp4. Review guides/references/1959035330/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ The interaction begins with two glowing white circular eyes representing an AI m
 
 </details>
 
-## Entry 0951
+<a id="entry-0951"></a>
+## Entry 1563468654
 
 **ShutEye Patent Award Graph Animation**　 ·　 [Play video](../library/by-app/ShutEye/shots/0951-shuteye-patent-award-graph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0951/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1563468654/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Patent Award Graph Animation” for my current project. Read Shots ID 0951 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0951-shuteye-patent-award-graph-animation/video.mp4. Review guides/shots/0951/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Patent Award Graph Animation” for my current project. Look up OpenUI reference 1563468654 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0951-shuteye-patent-award-graph-animation/video.mp4. Review guides/references/1563468654/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ Upon loading the onboarding screen, four sleep analysis cards animate into view 
 
 </details>
 
-## Entry 0945
+<a id="entry-0945"></a>
+## Entry 1503879819
 
 **ShutEye Sleep Quality Graph Animation**　 ·　 [Play video](../library/by-app/ShutEye/shots/0945-shuteye-sleep-quality-graph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0945/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1503879819/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Sleep Quality Graph Animation” for my current project. Read Shots ID 0945 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0945-shuteye-sleep-quality-graph-animation/video.mp4. Review guides/shots/0945/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Sleep Quality Graph Animation” for my current project. Look up OpenUI reference 1503879819 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0945-shuteye-sleep-quality-graph-animation/video.mp4. Review guides/references/1503879819/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ Upon loading the onboarding screen, a line graph dynamically draws itself from l
 
 </details>
 
-## Entry 0941
+<a id="entry-0941"></a>
+## Entry 1705620890
 
 **ShutEye Smart Alarm Graph Animation**　 ·　 [Play video](../library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0941/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1705620890/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Smart Alarm Graph Animation” for my current project. Read Shots ID 0941 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/video.mp4. Review guides/shots/0941/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Smart Alarm Graph Animation” for my current project. Look up OpenUI reference 1705620890 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/video.mp4. Review guides/references/1705620890/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ Upon entering the screen, an automated sequence visualizes how a smart alarm wor
 
 </details>
 
-## Entry 0937
+<a id="entry-0937"></a>
+## Entry 1087496861
 
 **Swiggy How India Swiggy&#x27;d Correct Answer Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0937-swiggy-how-india-swiggy-d-correct-answer-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0937/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1087496861/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy How India Swiggy'd Correct Answer Interaction” for my current project. Read Shots ID 0937 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0937-swiggy-how-india-swiggy-d-correct-answer-interaction/video.mp4. Review guides/shots/0937/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy How India Swiggy'd Correct Answer Interaction” for my current project. Look up OpenUI reference 1087496861 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0937-swiggy-how-india-swiggy-d-correct-answer-interaction/video.mp4. Review guides/references/1087496861/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ Upon tapping the correct answer button, the selected option seamlessly morphs an
 
 </details>
 
-## Entry 0913
+<a id="entry-0913"></a>
+## Entry 1506552137
 
 **Riveo Video Effects Slider Interaction**　 ·　 [Play video](../library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.6 s
 
-[Design guide](../guides/shots/0913/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/references/1506552137/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Video Effects Slider Interaction” for my current project. Read Shots ID 0913 in library/index/shots.json and inspect library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/video.mp4. Review guides/shots/0913/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Video Effects Slider Interaction” for my current project. Look up OpenUI reference 1506552137 in library/index/shots.json and inspect library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/video.mp4. Review guides/references/1506552137/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This interaction demonstrates a highly tactile adjustment interface designed for
 
 </details>
 
-## Entry 0912
+<a id="entry-0912"></a>
+## Entry 1144627717
 
 **Riveo Audio Generation Sheet Interaction**　 ·　 [Play video](../library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.6 s
 
-[Design guide](../guides/shots/0912/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/references/1144627717/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Audio Generation Sheet Interaction” for my current project. Read Shots ID 0912 in library/index/shots.json and inspect library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/video.mp4. Review guides/shots/0912/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Audio Generation Sheet Interaction” for my current project. Look up OpenUI reference 1144627717 in library/index/shots.json and inspect library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/video.mp4. Review guides/references/1144627717/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This interaction showcases a voice selection bottom sheet in a video editing app
 
 </details>
 
-## Entry 0093
+<a id="entry-0093"></a>
+## Entry 1591911642
 
 **Unwind Rain Drops Effect**　 ·　 [Play video](../library/by-app/Unwind/shots/0093-unwind-rain-drops-effect/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0093/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
+[Design guide](../guides/references/1591911642/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Rain Drops Effect” for my current project. Read Shots ID 0093 in library/index/shots.json and inspect library/by-app/Unwind/shots/0093-unwind-rain-drops-effect/video.mp4. Review guides/shots/0093/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Rain Drops Effect” for my current project. Look up OpenUI reference 1591911642 in library/index/shots.json and inspect library/by-app/Unwind/shots/0093-unwind-rain-drops-effect/video.mp4. Review guides/references/1591911642/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ A continuous, ambient background animation featuring soft rain drops that create
 
 </details>
 
-## Entry 0908
+<a id="entry-0908"></a>
+## Entry 1406669000
 
 **ChatGPT Export Button Fill Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0908/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1406669000/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Export Button Fill Animation” for my current project. Read Shots ID 0908 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/video.mp4. Review guides/shots/0908/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Export Button Fill Animation” for my current project. Look up OpenUI reference 1406669000 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/video.mp4. Review guides/references/1406669000/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ Upon tapping the &#x27;Share&#x27; button, the button transitions into an active
 
 </details>
 
-## Entry 0891
+<a id="entry-0891"></a>
+## Entry 1594022341
 
 **Apple Playground Generation Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0891-apple-playground-generation-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0891/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1594022341/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Playground Generation Interaction” for my current project. Read Shots ID 0891 in library/index/shots.json and inspect library/by-app/Apple/shots/0891-apple-playground-generation-interaction/video.mp4. Review guides/shots/0891/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Playground Generation Interaction” for my current project. Look up OpenUI reference 1594022341 in library/index/shots.json and inspect library/by-app/Apple/shots/0891-apple-playground-generation-interaction/video.mp4. Review guides/references/1594022341/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The interaction begins with three themed bubbles orbiting a central glowing, liq
 
 </details>
 
-## Entry 0890
+<a id="entry-0890"></a>
+## Entry 1358291567
 
 **CRED Wallet Card to Notes Spin Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0890/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1358291567/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Wallet Card to Notes Spin Animation” for my current project. Read Shots ID 0890 in library/index/shots.json and inspect library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/video.mp4. Review guides/shots/0890/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Wallet Card to Notes Spin Animation” for my current project. Look up OpenUI reference 1358291567 in library/index/shots.json and inspect library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/video.mp4. Review guides/references/1358291567/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ Upon loading the intro screen, a skeuomorphic leather wallet pocket opens to rev
 
 </details>
 
-## Entry 0889
+<a id="entry-0889"></a>
+## Entry 1738121114
 
 **MakeMyTrip App Logo Splash Animation**　 ·　 [Play video](../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0889/DESIGN.md) · [App design](../guides/apps/makemytrip-d79e40ba/DESIGN.md)
+[Design guide](../guides/references/1738121114/DESIGN.md) · [App design](../guides/apps/makemytrip-d79e40ba/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MakeMyTrip App Logo Splash Animation” for my current project. Read Shots ID 0889 in library/index/shots.json and inspect library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/video.mp4. Review guides/shots/0889/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MakeMyTrip App Logo Splash Animation” for my current project. Look up OpenUI reference 1738121114 in library/index/shots.json and inspect library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/video.mp4. Review guides/references/1738121114/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ The splash screen starts with a solid red background and a centered white handwr
 
 </details>
 
-## Entry 0883
+<a id="entry-0883"></a>
+## Entry 1162870942
 
 **Jupiter Track All Cards Animation**　 ·　 [Play video](../library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.0 s
 
-[Design guide](../guides/shots/0883/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
+[Design guide](../guides/references/1162870942/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Track All Cards Animation” for my current project. Read Shots ID 0883 in library/index/shots.json and inspect library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/video.mp4. Review guides/shots/0883/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Track All Cards Animation” for my current project. Look up OpenUI reference 1162870942 in library/index/shots.json and inspect library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/video.mp4. Review guides/references/1162870942/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ An auto-playing onboarding loop showcasing card tracking. It starts with a credi
 
 </details>
 
-## Entry 0864
+<a id="entry-0864"></a>
+## Entry 1850922091
 
 **Unwind Dot Mandala Breathing Animation**　 ·　 [Play video](../library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0864/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
+[Design guide](../guides/references/1850922091/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Dot Mandala Breathing Animation” for my current project. Read Shots ID 0864 in library/index/shots.json and inspect library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/video.mp4. Review guides/shots/0864/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Dot Mandala Breathing Animation” for my current project. Look up OpenUI reference 1850922091 in library/index/shots.json and inspect library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/video.mp4. Review guides/references/1850922091/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ This breathing animation uses a dot mandala spiral that slowly expands and contr
 
 </details>
 
-## Entry 0862
+<a id="entry-0862"></a>
+## Entry 1033908836
 
 **Blinkit Gift Box Pop Confetti Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0862/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1033908836/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Gift Box Pop Confetti Animation” for my current project. Read Shots ID 0862 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/video.mp4. Review guides/shots/0862/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Gift Box Pop Confetti Animation” for my current project. Look up OpenUI reference 1033908836 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/video.mp4. Review guides/references/1033908836/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This intro animation begins with a partially open 3D gift box. Upon loading, the
 
 </details>
 
-## Entry 0837
+<a id="entry-0837"></a>
+## Entry 1077198376
 
 **Pinterest Add Widget Tooltip Animation in Sheet**　 ·　 [Play video](../library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 20.5 s
 
-[Design guide](../guides/shots/0837/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/references/1077198376/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Add Widget Tooltip Animation in Sheet” for my current project. Read Shots ID 0837 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/video.mp4. Review guides/shots/0837/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Add Widget Tooltip Animation in Sheet” for my current project. Look up OpenUI reference 1077198376 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0837-pinterest-add-widget-tooltip-animation-in-sheet/video.mp4. Review guides/references/1077198376/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This onboarding flow uses an animated slideshow inside a bottom sheet to guide u
 
 </details>
 
-## Entry 0832
+<a id="entry-0832"></a>
+## Entry 1625202146
 
 **Pokémon TCG Pocket Booster Pack Floating**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0832/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1625202146/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Booster Pack Floating” for my current project. Read Shots ID 0832 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/video.mp4. Review guides/shots/0832/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Booster Pack Floating” for my current project. Look up OpenUI reference 1625202146 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0832-poke-mon-tcg-pocket-booster-pack-floating/video.mp4. Review guides/references/1625202146/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ In the booster pack selection screen of Pokémon TCG Pocket, three packs are dis
 
 </details>
 
-## Entry 0828
+<a id="entry-0828"></a>
+## Entry 1181087494
 
 **Pokémon TCG Pocket Cards Acquired Drop Animation**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0828/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1181087494/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Cards Acquired Drop Animation” for my current project. Read Shots ID 0828 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/video.mp4. Review guides/shots/0828/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Cards Acquired Drop Animation” for my current project. Look up OpenUI reference 1181087494 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/video.mp4. Review guides/references/1181087494/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ In this animation, two miniature card backs drop from the center of the screen d
 
 </details>
 
-## Entry 0819
+<a id="entry-0819"></a>
+## Entry 1294929518
 
 **Airlearn How to Add Widgets Animation**　 ·　 [Play video](../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.4 s
 
-[Design guide](../guides/shots/0819/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
+[Design guide](../guides/references/1294929518/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn How to Add Widgets Animation” for my current project. Read Shots ID 0819 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/video.mp4. Review guides/shots/0819/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn How to Add Widgets Animation” for my current project. Look up OpenUI reference 1294929518 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/video.mp4. Review guides/references/1294929518/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

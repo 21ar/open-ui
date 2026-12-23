@@ -1,4 +1,4 @@
-# Shots 1357 · Family Button to Sheet Blend Interaction · Poster
+# Shots 1663932420 · Family Button to Sheet Blend Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1357-family-button-to-sheet-blend-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1357 · Family Button to Sheet Blend Interaction](../../shots/1357/DESIGN.md)
+- Poster · [Shots 1663932420 · Family Button to Sheet Blend Interaction](../../references/1663932420/DESIGN.md)
 
 On a crypto token approval sheet, tapping the &#x27;Confirm&#x27; button triggers gas estimate fee calculation and toggles the permission lock graphic with a checkmark. The bottom sheet then smoothly dismisses downward with spring-based velocity and subtle fade, revealing the underlying token swap screen with a numeric keypad and primary action button.
 

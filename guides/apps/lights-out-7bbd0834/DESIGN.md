@@ -8,6 +8,8 @@
 
 Lights Out is a race statistics app for motorsports fans. The map interaction uses a rotating and zooming globe carousel triggered by swipe gestures.
 
+**OpenUI reference:** 2404453032
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 19.40 s
@@ -16,11 +18,11 @@ Lights Out is a race statistics app for motorsports fans. The map interaction us
 
 ## Input and response
 
-- [Shots 1572](../../shots/1572/DESIGN.md) · This interaction uses a horizontal swipe gesture to navigate between Formula 1 race locations on a 3D satellite globe.
+- [Shots 1820973818](../../references/1820973818/DESIGN.md) · This interaction uses a horizontal swipe gesture to navigate between Formula 1 race locations on a 3D satellite globe.
 
 ## Patterns to study
 
-### [Lights Out Swipe to Switch Race Map Interaction](../../shots/1572/DESIGN.md)
+### [Lights Out Swipe to Switch Race Map Interaction](../../references/1820973818/DESIGN.md)
 
 [<img src="../../../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#181A21` `#4F5643` `#1D2329`
 
 ## All examples
 
-- [Shots 1572 · Lights Out Swipe to Switch Race Map Interaction](../../shots/1572/DESIGN.md) · [Video](../../../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4)
+- [Shots 1820973818 · Lights Out Swipe to Switch Race Map Interaction](../../references/1820973818/DESIGN.md) · [Video](../../../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/video.mp4)

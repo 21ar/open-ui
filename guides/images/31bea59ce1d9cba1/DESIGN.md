@@ -1,4 +1,4 @@
-# Shots 0610 · Y-Pod Life Areas Flower Graph Animation · Poster
+# Shots 1395343776 · Y-Pod Life Areas Flower Graph Animation · Poster
 
 <img src="../../../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0610 · Y-Pod Life Areas Flower Graph Animation](../../shots/0610/DESIGN.md)
+- Poster · [Shots 1395343776 · Y-Pod Life Areas Flower Graph Animation](../../references/1395343776/DESIGN.md)
 
 Upon tapping the life areas icon in the navigation bar, the screen transitions to reveal a vibrant, multi-colored flower graph. The flower petals scale up from the center, rotating and expanding outward with a springy, organic bounce. Simultaneously, a thin circular guide with text labels rotates into position around the flower, while the corresponding list of life categories fades and slides up from the bottom. The combination of rotation, scaling, and spring physics creates a delightful, blooming effect that feels alive and premium.
 

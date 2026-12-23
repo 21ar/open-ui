@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Movies](../../apps/queue-movies-bf07bf4f/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1566)
+[Open UI](../../../README.md) · [Queue · Movies](../../apps/queue-movies-bf07bf4f/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1003793425)
 
-# Shots 1566 · Queue Seen Haven&#x27;t Seen Swipe Interaction
+# Shots 1003793425 · Queue Seen Haven&#x27;t Seen Swipe Interaction
 
 [<img src="../../../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/video.mp4)
 

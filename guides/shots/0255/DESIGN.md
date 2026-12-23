@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Product Hunt](../../apps/product-hunt-5e991566/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0255)
+[Open UI](../../../README.md) · [Product Hunt](../../apps/product-hunt-5e991566/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1308847363)
 
-# Shots 0255 · Product Hunt Pulse Story
+# Shots 1308847363 · Product Hunt Pulse Story
 
 [<img src="../../../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/image-0.png" width="260" alt="Reference">](../../../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/video.mp4)
 

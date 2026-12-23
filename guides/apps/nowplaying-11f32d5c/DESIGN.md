@@ -8,6 +8,8 @@
 
 NowPlaying is a music discovery tool that helps users find new records and learn detailed credits about their favorite tracks. The interface features a rotating logo loader with color gradients and native permission sheets.
 
+**OpenUI reference:** 2587392288
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 4.31 s
@@ -16,17 +18,17 @@ Bottom Sheet (1) · Button (1) · Color (1) · Fade (1) · Icon (1) · Idle Anim
 
 ## Input and response
 
-- [Shots 0371](../../shots/0371/DESIGN.md) · The user is presented with an onboarding screen requesting microphone access.
+- [Shots 1443431295](../../references/1443431295/DESIGN.md) · The user is presented with an onboarding screen requesting microphone access.
 
 ## Patterns to study
 
-### [NowPlaying Loader Animation](../../shots/0374/DESIGN.md)
+### [NowPlaying Loader Animation](../../references/1437603915/DESIGN.md)
 
 [<img src="../../../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/video.mp4)
 
 This loading animation features the NowPlaying app logo rotating continuously in a dark mode interface. The logo has a metallic, glass-like gradient texture that catches light as it spins. As the listening process continues, the gradient smoothly shifts from a warm golden-yellow to a vibrant magenta-red. Below the logo, a pulsing text indicator reads &#x27;Looking for Songs &amp; Information...&#x27;, accompanied by a subtle &#x27;Stop Listening&#x27; button at the bottom of the screen. The motion is fluid, seamless, and serves as an engaging waiting state.
 
-### [NowPlaying Permission Sheet](../../shots/0371/DESIGN.md)
+### [NowPlaying Permission Sheet](../../references/1443431295/DESIGN.md)
 
 [<img src="../../../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#100D0B` `#12100F` `#0C0908`
 
 ## All examples
 
-- [Shots 0374 · NowPlaying Loader Animation](../../shots/0374/DESIGN.md) · [Video](../../../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/video.mp4)
-- [Shots 0371 · NowPlaying Permission Sheet](../../shots/0371/DESIGN.md) · [Video](../../../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/video.mp4)
+- [Shots 1437603915 · NowPlaying Loader Animation](../../references/1437603915/DESIGN.md) · [Video](../../../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/video.mp4)
+- [Shots 1443431295 · NowPlaying Permission Sheet](../../references/1443431295/DESIGN.md) · [Video](../../../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/video.mp4)

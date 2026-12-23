@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1050)
+[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1237576901)
 
-# Shots 1050 · Stompers Finding Friends Loading Animation
+# Shots 1237576901 · Stompers Finding Friends Loading Animation
 
 [<img src="../../../library/by-app/Stompers/shots/1050-stompers-finding-friends-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stompers/shots/1050-stompers-finding-friends-loading-animation/video.mp4)
 

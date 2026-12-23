@@ -1,4 +1,4 @@
-# Motion 152 · Autopilot by Microsoft Design · Poster
+# Motion 4252103133 · Autopilot by Microsoft Design · Poster
 
 <img src="../../../library/by-app/Autopilot/motion/152-the-art-of-playing-a-supporting-role-by-microsoft-design/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 152 · Autopilot by Microsoft Design](../../motion/152/DESIGN.md)
+- Poster · [Motion 4252103133 · Autopilot by Microsoft Design](../../references/4252103133/DESIGN.md)
 
 The identity uses a playful, character-driven approach where a purple &#x27;Autopilot&#x27; face acts as a constant guide, morphing into various abstract shapes like flowers, stars, and diamonds. These shapes then resolve into UI elements such as message bubbles, avatars, and progress indicators, emphasizing the agent&#x27;s supporting role through fluid, organic transitions and a soft pastel palette.
 

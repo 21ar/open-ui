@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1138)
+[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1302525764)
 
-# Shots 1138 · Unfold Schedule Posts Intro Animation
+# Shots 1302525764 · Unfold Schedule Posts Intro Animation
 
 [<img src="../../../library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unfold/shots/1138-unfold-schedule-posts-intro-animation/video.mp4)
 

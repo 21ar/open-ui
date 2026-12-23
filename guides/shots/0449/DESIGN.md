@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GrowPal](../../apps/growpal-387cce32/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0449)
+[Open UI](../../../README.md) · [GrowPal](../../apps/growpal-387cce32/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1810721124)
 
-# Shots 0449 · GrowPal Watch Scroll
+# Shots 1810721124 · GrowPal Watch Scroll
 
 [<img src="../../../library/by-app/GrowPal/shots/0449-growpal-watch-scroll/image-0.png" width="260" alt="Reference">](../../../library/by-app/GrowPal/shots/0449-growpal-watch-scroll/video.mp4)
 

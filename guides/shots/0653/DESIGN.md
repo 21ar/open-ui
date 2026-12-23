@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0653)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1909625658)
 
-# Shots 0653 · Zomato AR Intro Sheet
+# Shots 1909625658 · Zomato AR Intro Sheet
 
 [<img src="../../../library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 2087 · Swatch This 3D Camera Flip Interaction · Poster
+# Shots 1040156326 · Swatch This 3D Camera Flip Interaction · Poster
 
 <img src="../../../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2087 · Swatch This 3D Camera Flip Interaction](../../shots/2087/DESIGN.md)
+- Poster · [Shots 1040156326 · Swatch This 3D Camera Flip Interaction](../../references/1040156326/DESIGN.md)
 
 Upon tapping the camera icon, it rotates 180 degrees with a 3D flip effect to reveal a functional camera interface. The camera captures a color, triggering a stylized &#x27;FLASH!&#x27; text overlay. Immediately after, a physical swatch card representing the captured color ejects from the upper right corner of the camera interface. Finally, the camera flips back to its original state, and the UI transitions to a success screen with the new swatch and a progress message.
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/video.mp4"><img src="../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-wildy-riftian-5cc66b6b.md"><strong>Wildy Riftian</strong></a><br><a href="../browse/appsites-2.md#entry-010">Wildy Riftian Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/video.mp4"><img src="../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-wildy-riftian-5cc66b6b.md"><strong>Wildy Riftian</strong></a><br><a href="../browse/appsites-2.md#entry-3613687469">Wildy Riftian Text Animation</a></td></tr>
 </table>
 

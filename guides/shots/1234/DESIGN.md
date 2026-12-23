@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1234)
+[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1831620286)
 
-# Shots 1234 · Abode Theme Picker Interaction
+# Shots 1831620286 · Abode Theme Picker Interaction
 
 [<img src="../../../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4)
 

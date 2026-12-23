@@ -1,4 +1,4 @@
-# App Sites 068 · Ryuki Place Cassette Play Tracks Interaction · Poster
+# App Sites 3054029935 · Ryuki Place Cassette Play Tracks Interaction · Poster
 
 <img src="../../../library/by-app/Ryuki%20Place/appsites/068-ryuki-place-cassette-play-tracks-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 068 · Ryuki Place Cassette Play Tracks Interaction](../../appsites/068/DESIGN.md)
+- Poster · [App Sites 3054029935 · Ryuki Place Cassette Play Tracks Interaction](../../references/3054029935/DESIGN.md)
 
 This web interaction showcases a retro-themed audio track showcase styled like vintage cassette tapes. Users can horizontally swipe or scroll through cassette cards with snap alignment. Selecting and playing a track via the bottom audio bar animates the cassette tape spools with a continuous rotation loop, creating a tactile and nostalgic physical-digital media experience.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Anthropic](../../apps/anthropic-b780a23b/DESIGN.md)
-- Supporting image · [Motion 053 · Anthropic by Geist](../../motion/053/DESIGN.md)
+- Supporting image · [Motion 4850881372 · Anthropic by Geist](../../references/4850881372/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

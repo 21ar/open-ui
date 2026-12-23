@@ -1,4 +1,4 @@
-# Shots 2074 · Moods Faster Pills Morph Expand Interaction · Poster
+# Shots 1372240287 · Moods Faster Pills Morph Expand Interaction · Poster
 
 <img src="../../../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2074 · Moods Faster Pills Morph Expand Interaction](../../shots/2074/DESIGN.md)
+- Poster · [Shots 1372240287 · Moods Faster Pills Morph Expand Interaction](../../references/1372240287/DESIGN.md)
 
 In a mood logging interface, five colored capsule pills sit horizontally across the center of a dark canvas. Tapping any pill initiates a fluid spring-driven morph: the pill vertically stretches and expands into a large card revealing contextual sub-options (&#x27;Emotions&#x27;, &#x27;Context&#x27;, and a submit arrow), while unselected pills dim into the background. Simultaneously, the ambient screen lighting smoothly transitions to match the hue of the selected mood. Collapsing returns the card back to its compact pill state with bouncy spring physics.
 

@@ -14,7 +14,7 @@ Art & Design (1) · Cream (1) · Editorial (1) · Exhibition (1) · Identity (1)
 
 ## Patterns to study
 
-### [QSAM by M-N Associates](../../motion/186/DESIGN.md)
+### [QSAM by M-N Associates](../../references/4981306672/DESIGN.md)
 
 [<img src="../../../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/image-2.png" width="184" alt="Reference">](../../../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#EFEAE4` `#380704`
 
 ## All examples
 
-- [Motion 186 · QSAM by M-N Associates](../../motion/186/DESIGN.md) · [Video](../../../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/video.mp4)
+- [Motion 4981306672 · QSAM by M-N Associates](../../references/4981306672/DESIGN.md) · [Video](../../../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/video.mp4)

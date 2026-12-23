@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [StressWatch](../../apps/stresswatch-5ddade3a/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0470)
+[Open UI](../../../README.md) · [StressWatch](../../apps/stresswatch-5ddade3a/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1277955982)
 
-# Shots 0470 · StressWatch Splash to Get Started
+# Shots 1277955982 · StressWatch Splash to Get Started
 
 [<img src="../../../library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/image-0.png" width="260" alt="Reference">](../../../library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/video.mp4)
 

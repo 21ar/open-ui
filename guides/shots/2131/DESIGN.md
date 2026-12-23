@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Circle](../../apps/circle-1cc7820a/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2131)
+[Open UI](../../../README.md) · [Circle](../../apps/circle-1cc7820a/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1791067742)
 
-# Shots 2131 · Circle Splash Bubbles Pop Interaction
+# Shots 1791067742 · Circle Splash Bubbles Pop Interaction
 
 [<img src="../../../library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/video.mp4)
 

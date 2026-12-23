@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1310)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1410932497)
 
-# Shots 1310 · Honk Icebreaker Questions Hold and Swipe Interaction
+# Shots 1410932497 · Honk Icebreaker Questions Hold and Swipe Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1310-honk-icebreaker-questions-hold-and-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1310-honk-icebreaker-questions-hold-and-swipe-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swypn](../../apps/swypn-955f8637/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1959)
+[Open UI](../../../README.md) · [Swypn](../../apps/swypn-955f8637/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1783809856)
 
-# Shots 1959 · Swypn Left Right Card Swipe Interaction
+# Shots 1783809856 · Swypn Left Right Card Swipe Interaction
 
 [<img src="../../../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/video.mp4)
 

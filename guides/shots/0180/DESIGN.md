@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brainly](../../apps/brainly-d5d012a7/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-0180)
+[Open UI](../../../README.md) · [Brainly](../../apps/brainly-d5d012a7/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1748228428)
 
-# Shots 0180 · Brainly Splash Animation Story
+# Shots 1748228428 · Brainly Splash Animation Story
 
 [<img src="../../../library/by-app/Brainly/shots/0180-brainly-splash-animation-story/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brainly/shots/0180-brainly-splash-animation-story/video.mp4)
 

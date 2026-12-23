@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0450)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1117556766)
 
-# Shots 0450 · Apple Watch Close Apps Interaction
+# Shots 1117556766 · Apple Watch Close Apps Interaction
 
 [<img src="../../../library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/video.mp4)
 

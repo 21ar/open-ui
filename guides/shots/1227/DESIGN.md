@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1227)
+[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1984411091)
 
-# Shots 1227 · CapWords Streak Confetti Animation
+# Shots 1984411091 · CapWords Streak Confetti Animation
 
 [<img src="../../../library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1118)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1970152439)
 
-# Shots 1118 · Blinkit Mode Switch Screen Transition
+# Shots 1970152439 · Blinkit Mode Switch Screen Transition
 
 [<img src="../../../library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/1118-blinkit-mode-switch-screen-transition/video.mp4)
 

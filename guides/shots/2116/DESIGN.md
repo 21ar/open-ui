@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-2116)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1569377563)
 
-# Shots 2116 · Revolut Create Delete Pocket Interaction
+# Shots 1569377563 · Revolut Create Delete Pocket Interaction
 
 [<img src="../../../library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/2116-revolut-create-delete-pocket-interaction/video.mp4)
 

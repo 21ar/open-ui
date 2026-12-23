@@ -1,4 +1,4 @@
-# Shots 0575 · Days Connect Calendar Top Modal · Poster
+# Shots 1218207267 · Days Connect Calendar Top Modal · Poster
 
 <img src="../../../library/by-app/Days/shots/0575-days-connect-calendar-top-modal/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0575 · Days Connect Calendar Top Modal](../../shots/0575/DESIGN.md)
+- Poster · [Shots 1218207267 · Days Connect Calendar Top Modal](../../references/1218207267/DESIGN.md)
 
 When the user taps the calendar icon in the top right corner, a dark modal card scales and springs down directly from the icon&#x27;s position. Once the modal settles, three illustrative mini-cards within the modal fan out, one sliding to the left and another to the right, with a playful springy overshoot, drawing attention to the &#x27;Connect your calendar&#x27; onboarding prompt.
 

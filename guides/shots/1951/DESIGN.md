@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1951)
+[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1149389086)
 
-# Shots 1951 · Google Chrome Customize Homepage Background Interaction
+# Shots 1149389086 · Google Chrome Customize Homepage Background Interaction
 
 [<img src="../../../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/video.mp4)
 

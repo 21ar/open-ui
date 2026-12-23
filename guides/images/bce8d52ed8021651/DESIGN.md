@@ -1,4 +1,4 @@
-# Shots 0213 · Supersonic Achievements Gyroscope · Poster
+# Shots 1594871292 · Supersonic Achievements Gyroscope · Poster
 
 <img src="../../../library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0213 · Supersonic Achievements Gyroscope](../../shots/0213/DESIGN.md)
+- Poster · [Shots 1594871292 · Supersonic Achievements Gyroscope](../../references/1594871292/DESIGN.md)
 
 Upon tapping an achievement card from the grid, it scales up dynamically into a centered modal with a springy bounce, while the background dims to focus attention. Once open, the card responds to the device&#x27;s physical movement using the gyroscope, tilting in 3D space. This tilt shifts the internal layers of the artwork and the external glow, creating a holographic, tactile depth. Tapping &#x27;Close&#x27; or the background smoothly shrinks the card back into its original grid position.
 

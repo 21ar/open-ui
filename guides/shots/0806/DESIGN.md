@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0806)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1962623306)
 
-# Shots 0806 · CRED Pop Challenge Object Pop Tooltip
+# Shots 1962623306 · CRED Pop Challenge Object Pop Tooltip
 
 [<img src="../../../library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/video.mp4)
 

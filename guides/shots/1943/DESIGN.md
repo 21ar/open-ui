@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1943)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1348721741)
 
-# Shots 1943 · Duolingo League Results Leaderboard Animation Sequence
+# Shots 1348721741 · Duolingo League Results Leaderboard Animation Sequence
 
 [<img src="../../../library/by-app/Duolingo/shots/1943-duolingo-league-results-leaderboard-animation-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1943-duolingo-league-results-leaderboard-animation-sequence/video.mp4)
 

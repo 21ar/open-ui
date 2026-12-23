@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1214)
+[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1898659903)
 
-# Shots 1214 · Sudoku Learn to Play Onboarding Interaction
+# Shots 1898659903 · Sudoku Learn to Play Onboarding Interaction
 
 [<img src="../../../library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/video.mp4)
 

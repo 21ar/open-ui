@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0942)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1950878170)
 
-# Shots 0942 · ShutEye Program Value Prop Cards Animation
+# Shots 1950878170 · ShutEye Program Value Prop Cards Animation
 
 [<img src="../../../library/by-app/ShutEye/shots/0942-shuteye-program-value-prop-cards-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0942-shuteye-program-value-prop-cards-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OpenCam](../../apps/opencam-cc653703/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1398)
+[Open UI](../../../README.md) · [OpenCam](../../apps/opencam-cc653703/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1421854770)
 
-# Shots 1398 · OpenCam Onboarding and Permissions
+# Shots 1421854770 · OpenCam Onboarding and Permissions
 
 [<img src="../../../library/by-app/OpenCam/shots/1398-opencam-onboarding-and-permissions/image-0.png" width="260" alt="Reference">](../../../library/by-app/OpenCam/shots/1398-opencam-onboarding-and-permissions/video.mp4)
 

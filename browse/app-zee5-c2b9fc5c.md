@@ -4,7 +4,7 @@
 
 # ZEE5
 
-[Read DESIGN.md](../guides/apps/zee5-c2b9fc5c/DESIGN.md)
+**Reference 2273924314** · [Read DESIGN.md](../guides/references/2273924314/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/video.mp4"><img src="../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zee5-c2b9fc5c.md"><strong>ZEE5</strong></a><br><a href="../browse/shots-82.md#entry-2046">ZEE5 Splash FIFA Logo Morph Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/video.mp4"><img src="../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zee5-c2b9fc5c.md"><strong>ZEE5</strong></a><br><a href="../browse/shots-82.md#entry-1437135911">ZEE5 Splash FIFA Logo Morph Animation</a></td></tr>
 </table>
 

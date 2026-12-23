@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Measure](../../apps/measure-d4fd0a23/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1683)
+[Open UI](../../../README.md) · [Measure](../../apps/measure-d4fd0a23/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1290337858)
 
-# Shots 1683 · Apple Measure Liquid Glass Level Interaction
+# Shots 1290337858 · Apple Measure Liquid Glass Level Interaction
 
 [<img src="../../../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Measure/shots/1683-apple-measure-liquid-glass-level-interaction/video.mp4)
 

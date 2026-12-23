@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Good Air](../../apps/good-air-7cdb958e/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2013)
+[Open UI](../../../README.md) · [Good Air](../../apps/good-air-7cdb958e/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1022997687)
 
-# Shots 2013 · Good Air Splash
+# Shots 1022997687 · Good Air Splash
 
 [<img src="../../../library/by-app/Good%20Air/shots/2013-good-air-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Good%20Air/shots/2013-good-air-splash/video.mp4)
 

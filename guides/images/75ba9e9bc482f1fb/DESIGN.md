@@ -1,4 +1,4 @@
-# Shots 0911 · Riveo Video Style Delete Interaction · Poster
+# Shots 1362999963 · Riveo Video Style Delete Interaction · Poster
 
 <img src="../../../library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0911 · Riveo Video Style Delete Interaction](../../shots/0911/DESIGN.md)
+- Poster · [Shots 1362999963 · Riveo Video Style Delete Interaction](../../references/1362999963/DESIGN.md)
 
 In the Riveo video editor, deleting an effect track is initiated by dragging the track block downwards. As the user drags, the bottom menu bar slides down out of the frame to reveal a contextual delete zone. Upon release, the track block shrinks and fades away, the remaining timeline tracks smoothly collapse vertically to close the gap, and the bottom menu bar springs back up into its original position with a subtle bounce.
 

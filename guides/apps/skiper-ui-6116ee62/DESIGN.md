@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 004](../../appsites/004/DESIGN.md) · A clean mobile UI accordion list where tapping or selecting an item expands its content area vertically while collapsing any previously open item.
+- [App Sites 3474951791](../../references/3474951791/DESIGN.md) · A clean mobile UI accordion list where tapping or selecting an item expands its content area vertically while collapsing any previously open item.
 
 ## Patterns to study
 
-### [Skiper UI Accordion Interaction](../../appsites/004/DESIGN.md)
+### [Skiper UI Accordion Interaction](../../references/3474951791/DESIGN.md)
 
 [<img src="../../../library/by-app/Skiper%20UI/appsites/004-skiper-ui-accordion-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Skiper%20UI/appsites/004-skiper-ui-accordion-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#EEECEB` `#FCFCFC` `#F8F7F7`
 
 ## All examples
 
-- [App Sites 004 · Skiper UI Accordion Interaction](../../appsites/004/DESIGN.md) · [Video](../../../library/by-app/Skiper%20UI/appsites/004-skiper-ui-accordion-interaction/video.mp4)
+- [App Sites 3474951791 · Skiper UI Accordion Interaction](../../references/3474951791/DESIGN.md) · [Video](../../../library/by-app/Skiper%20UI/appsites/004-skiper-ui-accordion-interaction/video.mp4)

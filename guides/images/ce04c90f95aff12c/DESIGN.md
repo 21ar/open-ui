@@ -1,4 +1,4 @@
-# Shots 0718 · Queue Chapter Switch Interaction · Poster
+# Shots 1687966263 · Queue Chapter Switch Interaction · Poster
 
 <img src="../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0718 · Queue Chapter Switch Interaction](../../shots/0718/DESIGN.md)
+- Poster · [Shots 1687966263 · Queue Chapter Switch Interaction](../../references/1687966263/DESIGN.md)
 
 This interaction showcases a refined podcast player interface. Users can skip chapters inline using forward/backward arrows, which triggers a smooth horizontal slide-and-fade transition of the chapter title while updating the segmented progress bar. Tapping the chapter title opens a bottom-sheet style menu listing all chapters. The menu slides up with a subtle spring, allowing users to scroll and select a chapter, which instantly updates the player state and progress indicator.
 

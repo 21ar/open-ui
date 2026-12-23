@@ -1,4 +1,4 @@
-# Shots 0726 · Queue Bottom Mini Player Morph · Poster
+# Shots 1436629275 · Queue Bottom Mini Player Morph · Poster
 
 <img src="../../../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0726 · Queue Bottom Mini Player Morph](../../shots/0726/DESIGN.md)
+- Poster · [Shots 1436629275 · Queue Bottom Mini Player Morph](../../references/1436629275/DESIGN.md)
 
 When the green queue button on the floating bottom mini-player is tapped, it performs a springy scale-down and scale-up animation. Simultaneously, a small queue icon with a plus sign floats upwards from the button, gently fading out as it rises. This micro-interaction provides delightful, tactile feedback confirming the action without disrupting the user&#x27;s context.
 

@@ -1,4 +1,4 @@
-# Shots 1996 · Spark Streak Flame Animation · Poster
+# Shots 1461291792 · Spark Streak Flame Animation · Poster
 
 <img src="../../../library/by-app/Spark/shots/1996-spark-streak-flame-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1996 · Spark Streak Flame Animation](../../shots/1996/DESIGN.md)
+- Poster · [Shots 1461291792 · Spark Streak Flame Animation](../../references/1461291792/DESIGN.md)
 
 Upon completing a activity or loading the modal, a monochrome placeholder transforms into a colorful flame graphic. The flame scales up quickly with a pronounced spring overshoot before settling. As the central graphic expands, the internal counter increments from 0 to 1, and the current day icon in the weekly tracker row fills with a highlighted flame state.
 

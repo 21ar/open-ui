@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alfread](../../apps/alfread-44f9e176/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0155)
+[Open UI](../../../README.md) · [Alfread](../../apps/alfread-44f9e176/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1726016271)
 
-# Shots 0155 · Alfread Articles Per Week Slider
+# Shots 1726016271 · Alfread Articles Per Week Slider
 
 [<img src="../../../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4)
 

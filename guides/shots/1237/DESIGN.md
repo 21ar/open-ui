@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1237)
+[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1028537421)
 
-# Shots 1237 · Abode Swipe Widgets Interaction
+# Shots 1028537421 · Abode Swipe Widgets Interaction
 
 [<img src="../../../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4)
 

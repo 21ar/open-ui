@@ -1,4 +1,4 @@
-# Shots 0116 · Gist Onboarding · Poster
+# Shots 1043615038 · Gist Onboarding · Poster
 
 <img src="../../../library/by-app/Gist/shots/0116-gist-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0116 · Gist Onboarding](../../shots/0116/DESIGN.md)
+- Poster · [Shots 1043615038 · Gist Onboarding](../../references/1043615038/DESIGN.md)
 
 The onboarding flow begins with scattered letters flying in and assembling to form an introductory headline over a vibrant blue gradient. Once the text is fully formed, the screen smoothly transitions to a Safari browser mockup displaying an article. Finally, a contextual tooltip gently springs up from the bottom navigation bar, pointing directly to the Safari Share button to guide the user on how to activate the extension.
 

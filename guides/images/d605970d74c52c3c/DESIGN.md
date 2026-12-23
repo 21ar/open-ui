@@ -1,4 +1,4 @@
-# App Sites 029 · Charmin Kumar Vemula 3D Card Stack Swipe Interaction · Poster
+# App Sites 3699268235 · Charmin Kumar Vemula 3D Card Stack Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Charmin%20Kumar%20Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 029 · Charmin Kumar Vemula 3D Card Stack Swipe Interaction](../../appsites/029/DESIGN.md)
+- Poster · [App Sites 3699268235 · Charmin Kumar Vemula 3D Card Stack Swipe Interaction](../../references/3699268235/DESIGN.md)
 
 A tactile card stack interaction featured on a mobile portfolio interface. Users swipe or trigger top cards off the stack, causing them to rotate slightly and slide away in 3D space. As the top card exits, the stack beneath shifts forward and the header text above crossfades smoothly to display project-specific context.
 

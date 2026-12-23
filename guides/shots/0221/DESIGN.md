@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0221)
+[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1541533203)
 
-# Shots 0221 · Craft Insert Sheet
+# Shots 1541533203 · Craft Insert Sheet
 
 [<img src="../../../library/by-app/Craft/shots/0221-craft-insert-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Craft/shots/0221-craft-insert-sheet/video.mp4)
 

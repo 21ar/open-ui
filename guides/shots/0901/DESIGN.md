@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0901)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1205092168)
 
-# Shots 0901 · Blinkit Secret Santa Intro Animation
+# Shots 1205092168 · Blinkit Secret Santa Intro Animation
 
 [<img src="../../../library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/video.mp4)
 

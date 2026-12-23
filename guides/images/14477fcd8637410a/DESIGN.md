@@ -1,4 +1,4 @@
-# Shots 1486 · Reddit Pull to Refresh Mascot Run Animation · Poster
+# Shots 1870886437 · Reddit Pull to Refresh Mascot Run Animation · Poster
 
 <img src="../../../library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1486 · Reddit Pull to Refresh Mascot Run Animation](../../shots/1486/DESIGN.md)
+- Poster · [Shots 1870886437 · Reddit Pull to Refresh Mascot Run Animation](../../references/1870886437/DESIGN.md)
 
 When the user pulls down on the main feed, the Reddit mascot is revealed behind the navigation bar. As the scroll depth increases, the mascot performs a running animation cycle. The animation is reactive to the user&#x27;s drag distance, creating a scrub-like effect before transitioning into a continuous loop once the refresh threshold is reached. Upon release, the feed header bounces slightly before snapping back to its original position as the content updates.
 

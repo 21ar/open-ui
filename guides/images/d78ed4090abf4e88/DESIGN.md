@@ -1,4 +1,4 @@
-# Shots 1623 · Cosmos Cluster Drag and Drop Interaction · Poster
+# Shots 1827049989 · Cosmos Cluster Drag and Drop Interaction · Poster
 
 <img src="../../../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1623 · Cosmos Cluster Drag and Drop Interaction](../../shots/1623/DESIGN.md)
+- Poster · [Shots 1827049989 · Cosmos Cluster Drag and Drop Interaction](../../references/1827049989/DESIGN.md)
 
 In the Cosmos app, long-pressing and dragging a cluster card activates a dynamic floating status pill at the top of the viewport. As the user drags the card over other elements or top edge drop zones, the pill text dynamically updates to reflect the pending action (such as &#x27;Drag to pin&#x27; or &#x27;Move into cluster&#x27;). Releasing the card onto another cluster smoothly animates into the updated collection detail view, displaying a floating subcluster badge alongside a success confirmation toast at the bottom.
 

@@ -1,4 +1,4 @@
-# Shots 1145 · CRED Compass Target Score Slider Interaction · Poster
+# Shots 1697257844 · CRED Compass Target Score Slider Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1145 · CRED Compass Target Score Slider Interaction](../../shots/1145/DESIGN.md)
+- Poster · [Shots 1697257844 · CRED Compass Target Score Slider Interaction](../../references/1697257844/DESIGN.md)
 
 This interaction showcases a premium arc slider used to set a target credit score. As the user scrubs along the circular path, the central 3D-styled counter dynamically updates with a springy, elastic wiggle. Small floating badges (e.g., &#x27;+22&#x27;) bubble up and fade away to indicate the relative change. The arc itself fills with a vibrant green glow, and a contextual tip toast slides up from the bottom when the user selects a realistic target, providing real-time feedback.
 

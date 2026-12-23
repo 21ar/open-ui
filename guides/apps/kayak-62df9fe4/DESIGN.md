@@ -8,6 +8,8 @@
 
 Kayak helps travelers compare flight prices, hotel rates, and car rentals. Its pages use animated illustration sequences and celebration effects.
 
+**OpenUI reference:** 2073266302
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.52 s
@@ -16,11 +18,11 @@ Button (1) · Card (1) · Confetti (1) · Get Started (1) · Illustration (1) ·
 
 ## Input and response
 
-- [Shots 0054](../../shots/0054/DESIGN.md) · Upon tapping the PriceCheck tool from the home screen, an onboarding screen opens featuring an animated device mockup.
+- [Shots 1326873838](../../references/1326873838/DESIGN.md) · Upon tapping the PriceCheck tool from the home screen, an onboarding screen opens featuring an animated device mockup.
 
 ## Patterns to study
 
-### [Kayak Price Check Intro](../../shots/0054/DESIGN.md)
+### [Kayak Price Check Intro](../../references/1326873838/DESIGN.md)
 
 [<img src="../../../library/by-app/Kayak/shots/0054-kayak-price-check-intro/image-0.png" width="184" alt="Reference">](../../../library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#EFEEF1` `#9E9D9F`
 
 ## All examples
 
-- [Shots 0054 · Kayak Price Check Intro](../../shots/0054/DESIGN.md) · [Video](../../../library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4)
+- [Shots 1326873838 · Kayak Price Check Intro](../../references/1326873838/DESIGN.md) · [Video](../../../library/by-app/Kayak/shots/0054-kayak-price-check-intro/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 1068 · Revolut Feature Hero Animation · Poster
+# Shots 1391007156 · Revolut Feature Hero Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1068 · Revolut Feature Hero Animation](../../shots/1068/DESIGN.md)
+- Poster · [Shots 1391007156 · Revolut Feature Hero Animation](../../references/1391007156/DESIGN.md)
 
 This hero animation features a glossy, transparent 3D sphere that continuously spins. As it rotates, light refracts through the glass, periodically revealing a metallic Revolut &#x27;R&#x27; logo suspended inside. The smooth loop serves as a premium visual anchor for the onboarding setup screen.
 

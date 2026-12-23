@@ -1,4 +1,4 @@
-# Shots 2099 · Netflix Poster Reflection on Bottom Tabs Interaction · Poster
+# Shots 1648729689 · Netflix Poster Reflection on Bottom Tabs Interaction · Poster
 
 <img src="../../../library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2099 · Netflix Poster Reflection on Bottom Tabs Interaction](../../shots/2099/DESIGN.md)
+- Poster · [Shots 1648729689 · Netflix Poster Reflection on Bottom Tabs Interaction](../../references/1648729689/DESIGN.md)
 
 A horizontal row of movie and television show posters is scrolled horizontally with smooth momentum and snapping. While the media cards scrub smoothly across the viewport, a floating pill-style bottom tab bar remains anchored above the scrollable canvas with a frosted glass blur backdrop.
 

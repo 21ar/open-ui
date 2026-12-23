@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lampa](../../apps/lampa-914b3063/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1004)
+[Open UI](../../../README.md) · [Lampa](../../apps/lampa-914b3063/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1720440134)
 
-# Shots 1004 · Lampa Onboarding Feature Intro Animation
+# Shots 1720440134 · Lampa Onboarding Feature Intro Animation
 
 [<img src="../../../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Freeletics](../../apps/freeletics-289e60cb/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0377)
+[Open UI](../../../README.md) · [Freeletics](../../apps/freeletics-289e60cb/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1358038699)
 
-# Shots 0377 · Freeletics Coach Setup Loader
+# Shots 1358038699 · Freeletics Coach Setup Loader
 
 [<img src="../../../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/image-0.png" width="260" alt="Reference">](../../../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/video.mp4)
 

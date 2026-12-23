@@ -1,4 +1,4 @@
-# Shots 2034 · Opal Hold to Leave Button Interaction · Poster
+# Shots 1171175552 · Opal Hold to Leave Button Interaction · Poster
 
 <img src="../../../library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2034 · Opal Hold to Leave Button Interaction](../../shots/2034/DESIGN.md)
+- Poster · [Shots 1171175552 · Opal Hold to Leave Button Interaction](../../references/1171175552/DESIGN.md)
 
 When quitting a focus session in Opal, a confirmation sheet asks the user if they want to leave early. Pressing and holding the &#x27;Hold to Leave&#x27; button initiates a horizontal gradient progress fill across the pill button while updating the label to &#x27;Keep Holding...&#x27;. Upon completion, the button morphs to a solid white state with a checkmark and &#x27;Done&#x27; text, followed by dismissing the sheet to return to the home screen.
 

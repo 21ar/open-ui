@@ -1,4 +1,4 @@
-# Shots 1453 · Revolut Coin Roll Animation · Poster
+# Shots 1340250098 · Revolut Coin Roll Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1453 · Revolut Coin Roll Animation](../../shots/1453/DESIGN.md)
+- Poster · [Shots 1340250098 · Revolut Coin Roll Animation](../../references/1340250098/DESIGN.md)
 
 Upon viewing the promotion card, an automated 3D animation plays within the hero visual header. A metallic silver coin enters the scene, spinning and rolling along an abstract curved track before exiting the frame. The smooth rotation and 3D depth draw immediate attention to the cashback and money-earning context of the promotion.
 

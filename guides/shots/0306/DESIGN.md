@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0306)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1059463866)
 
-# Shots 0306 · Fold Onboarding Cards
+# Shots 1059463866 · Fold Onboarding Cards
 
 [<img src="../../../library/by-app/Fold/shots/0306-fold-onboarding-cards/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0306-fold-onboarding-cards/video.mp4)
 

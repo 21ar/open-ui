@@ -8,6 +8,8 @@
 
 Miles is a running tracker for fitness enthusiasts. The app features bottom sheet expansions, vertical sliding countdown timers, and hold to confirm buttons.
 
+**OpenUI reference:** 2105165188
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 5.22 s
@@ -16,26 +18,26 @@ Workout (5) · Button (4) · Fade (4) · Tap (4) · Morph (3) · Slide (3) · St
 
 ## Input and response
 
-- [Shots 0510](../../shots/0510/DESIGN.md) · Tapping individual bars in the weekly graph highlights them in red and updates the daily metrics above using a combination of vertical slide and directional blur.
-- [Shots 0856](../../shots/0856/DESIGN.md) · Tapping the &#x27;stop&#x27; button smoothly splits it into two secondary actions: &#x27;resume&#x27; and &#x27;finish&#x27;.
-- [Shots 0858](../../shots/0858/DESIGN.md) · Upon tapping the &#x27;Done&#x27; button, the onboarding bottom sheet slides downwards off-screen, revealing the main activity tracking dashboard underneath.
-- [Shots 0861](../../shots/0861/DESIGN.md) · Upon tapping the &#x27;Get started&#x27; button, the bottom sheet dynamically expands its height to accommodate new content.
+- [Shots 1175500111](../../references/1175500111/DESIGN.md) · Tapping individual bars in the weekly graph highlights them in red and updates the daily metrics above using a combination of vertical slide and directional blur.
+- [Shots 1325274470](../../references/1325274470/DESIGN.md) · Tapping the &#x27;stop&#x27; button smoothly splits it into two secondary actions: &#x27;resume&#x27; and &#x27;finish&#x27;.
+- [Shots 1136704824](../../references/1136704824/DESIGN.md) · Upon tapping the &#x27;Done&#x27; button, the onboarding bottom sheet slides downwards off-screen, revealing the main activity tracking dashboard underneath.
+- [Shots 1763986030](../../references/1763986030/DESIGN.md) · Upon tapping the &#x27;Get started&#x27; button, the bottom sheet dynamically expands its height to accommodate new content.
 
 ## Patterns to study
 
-### [Miles Permission Sheet Morph Interaction](../../shots/0861/DESIGN.md)
+### [Miles Permission Sheet Morph Interaction](../../references/1763986030/DESIGN.md)
 
 [<img src="../../../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4)
 
 Upon tapping the &#x27;Get started&#x27; button, the bottom sheet dynamically expands its height to accommodate new content. The initial running icon slides to the left as a heart icon fades in next to it. The header and body copy crossfade seamlessly, while the new list items slide up from the bottom with a subtle staggered delay. The primary button at the bottom remains in place but smoothly transitions its label to &#x27;Continue&#x27;. The entire container morphs with a highly responsive, fluid spring animation that maintains visual continuity.
 
-### [Miles Hold to Finish Interaction](../../shots/0856/DESIGN.md)
+### [Miles Hold to Finish Interaction](../../references/1325274470/DESIGN.md)
 
 [<img src="../../../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/video.mp4)
 
 The interaction begins with a dark-mode active workout screen. Tapping the &#x27;stop&#x27; button smoothly splits it into two secondary actions: &#x27;resume&#x27; and &#x27;finish&#x27;. Pressing and holding the red &#x27;finish&#x27; button displays a &#x27;hold to finish&#x27; tooltip. Once the hold gesture is completed, the screen fluidly transitions from dark to light mode, revealing the workout summary screen where statistics and weekly progress elements fade and slide into place with a subtle stagger.
 
-### [Miles Graph Scroll Interaction](../../shots/0510/DESIGN.md)
+### [Miles Graph Scroll Interaction](../../references/1175500111/DESIGN.md)
 
 [<img src="../../../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4)
 
@@ -53,8 +55,8 @@ Frequently sampled colors across the clips include `#FBF9FD` `#A7A5AC` `#FBF8FD`
 
 ## All examples
 
-- [Shots 0861 · Miles Permission Sheet Morph Interaction](../../shots/0861/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4)
-- [Shots 0858 · Miles App Gestures Tooltip Animation in Sheets](../../shots/0858/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/video.mp4)
-- [Shots 0857 · Miles Numbers Countdown Flip Animation](../../shots/0857/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/video.mp4)
-- [Shots 0856 · Miles Hold to Finish Interaction](../../shots/0856/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/video.mp4)
-- [Shots 0510 · Miles Graph Scroll Interaction](../../shots/0510/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4)
+- [Shots 1763986030 · Miles Permission Sheet Morph Interaction](../../references/1763986030/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4)
+- [Shots 1136704824 · Miles App Gestures Tooltip Animation in Sheets](../../references/1136704824/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/video.mp4)
+- [Shots 1527480514 · Miles Numbers Countdown Flip Animation](../../references/1527480514/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/video.mp4)
+- [Shots 1325274470 · Miles Hold to Finish Interaction](../../references/1325274470/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/video.mp4)
+- [Shots 1175500111 · Miles Graph Scroll Interaction](../../references/1175500111/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4)

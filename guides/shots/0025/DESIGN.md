@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0025)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1188604555)
 
-# Shots 0025 · Amie Custom Time Circular Slider
+# Shots 1188604555 · Amie Custom Time Circular Slider
 
 [<img src="../../../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4)
 

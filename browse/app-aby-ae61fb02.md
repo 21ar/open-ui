@@ -4,7 +4,7 @@
 
 # ABY
 
-[Read DESIGN.md](../guides/apps/aby-ae61fb02/DESIGN.md)
+**Reference 2618813275** · [Read DESIGN.md](../guides/references/2618813275/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4"><img src="../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aby-ae61fb02.md"><strong>ABY</strong></a><br><a href="../browse/shots-65.md#entry-0969">ABY New Thought Add Items Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4"><img src="../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aby-ae61fb02.md"><strong>ABY</strong></a><br><a href="../browse/shots-64.md#entry-0964">ABY Scratch Interaction Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4"><img src="../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aby-ae61fb02.md"><strong>ABY</strong></a><br><a href="../browse/shots-65.md#entry-1657395766">ABY New Thought Add Items Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4"><img src="../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aby-ae61fb02.md"><strong>ABY</strong></a><br><a href="../browse/shots-64.md#entry-1427616630">ABY Scratch Interaction Splash</a></td></tr>
 </table>
 

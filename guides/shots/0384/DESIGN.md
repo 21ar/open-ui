@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GrowPal](../../apps/growpal-387cce32/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0384)
+[Open UI](../../../README.md) · [GrowPal](../../apps/growpal-387cce32/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1549678505)
 
-# Shots 0384 · GrowPal Stats Animation
+# Shots 1549678505 · GrowPal Stats Animation
 
 [<img src="../../../library/by-app/GrowPal/shots/0384-growpal-stats-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/GrowPal/shots/0384-growpal-stats-animation/video.mp4)
 

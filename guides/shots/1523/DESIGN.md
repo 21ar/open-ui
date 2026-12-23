@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Easlo Experiments](../../apps/easlo-experiments-5d1ebf8b/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1523)
+[Open UI](../../../README.md) · [Easlo Experiments](../../apps/easlo-experiments-5d1ebf8b/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1687038366)
 
-# Shots 1523 · Easlo Experiments Completed Progress Animation
+# Shots 1687038366 · Easlo Experiments Completed Progress Animation
 
 [<img src="../../../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/video.mp4)
 

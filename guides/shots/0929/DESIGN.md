@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0929)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1220533565)
 
-# Shots 0929 · Arc Search App Icon Dock Picker
+# Shots 1220533565 · Arc Search App Icon Dock Picker
 
 [<img src="../../../library/by-app/Arc%20Search/shots/0929-arc-search-app-icon-dock-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/0929-arc-search-app-icon-dock-picker/video.mp4)
 

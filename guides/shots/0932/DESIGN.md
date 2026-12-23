@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0932)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1256275053)
 
-# Shots 0932 · Duolingo Friend Streaks Animation
+# Shots 1256275053 · Duolingo Friend Streaks Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/video.mp4)
 

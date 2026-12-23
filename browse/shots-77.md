@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4"><img src="../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-avec-1c71daf7.md"><strong>Avec</strong></a><br><a href="../browse/shots-77.md#entry-1947">Avec Button Morph Scale to Video Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/video.mp4"><img src="../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-77.md#entry-1917">Cosmos Theme Switcher Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/video.mp4"><img src="../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-77.md#entry-1914">CRED Deal Unlocked Card Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/video.mp4"><img src="../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jiohotstar-60a2e001.md"><strong>JioHotstar</strong></a><br><a href="../browse/shots-77.md#entry-1910">JioHotstar Top Carousel Cards Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/video.mp4"><img src="../library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-77.md#entry-1907">CRED Gold 3D Illustration Carousel Scroll Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/video.mp4"><img src="../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-biscuit-camera-800c38a4.md"><strong>Biscuit Camera</strong></a><br><a href="../browse/shots-77.md#entry-1891">Biscuit Camera Tap Pinch Drag Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-77.md#entry-1887">CRED Order Purchased Cashback Unlocked Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-77.md#entry-1886">CRED Order Purchased Offer Card Expand Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/video.mp4"><img src="../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flashback-34434a4a.md"><strong>Flashback</strong></a><br><a href="../browse/shots-77.md#entry-1875">Flashback Swipe to Tear Image Delete Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-77.md#entry-1871">Dtd Sounds Sun Morph Screensaver Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Superlist/shots/1855-superlist-line-path-animation/video.mp4"><img src="../library/by-app/Superlist/shots/1855-superlist-line-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superlist-f244c4df.md"><strong>Superlist</strong></a><br><a href="../browse/shots-77.md#entry-1855">Superlist Loading Line Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/video.mp4"><img src="../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallet-b60862f4.md"><strong>Wallet</strong></a><br><a href="../browse/shots-77.md#entry-1846">Apple Wallet Autofill Apple Pay Intro Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-77.md#entry-1829">Duolingo Chess Play with Player Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/video.mp4"><img src="../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-quartr-c6ae5f53.md"><strong>Quartr</strong></a><br><a href="../browse/shots-77.md#entry-1821">Quartr Suggestion Expand on Click Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/video.mp4"><img src="../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-quartr-c6ae5f53.md"><strong>Quartr</strong></a><br><a href="../browse/shots-77.md#entry-1819">Quartr Logo Auto Carousel in Sheet Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4"><img src="../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-77.md#entry-1799">FocusFlight Boarding Pass Check in Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/video.mp4"><img src="../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flip-phone-2589f262.md"><strong>Flip Phone</strong></a><br><a href="../browse/shots-77.md#entry-1764">Flip Phone Flipped State Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/video.mp4"><img src="../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlys-d469310d.md"><strong>Atlys</strong></a><br><a href="../browse/shots-77.md#entry-1746">Atlys Roadmap Path Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/video.mp4"><img src="../library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-77.md#entry-1710">Wabi Chat Suggestion Swipe Cards Carousel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4"><img src="../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-77.md#entry-1689">FocusFlight Animated Text and Video Background Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/video.mp4"><img src="../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitwoody-9d6ddba0.md"><strong>FitWoody</strong></a><br><a href="../browse/shots-77.md#entry-1673">FitWoody Onboarding Progress Text Slide In Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-77.md#entry-1614">The Outsiders Sleep Consistency Graph Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trip-way-d7887dc4.md"><strong>Trip Way</strong></a><br><a href="../browse/shots-77.md#entry-1604">Trip Way Intro Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1602-go-club-onboarding-interaction/video.mp4"><img src="../library/by-app/GO%20Club/shots/1602-go-club-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-77.md#entry-1602">GO Club Onboarding Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4"><img src="../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-avec-1c71daf7.md"><strong>Avec</strong></a><br><a href="../browse/shots-77.md#entry-1945692766">Avec Button Morph Scale to Video Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/video.mp4"><img src="../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-77.md#entry-1463945321">Cosmos Theme Switcher Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/video.mp4"><img src="../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-77.md#entry-1161899625">CRED Deal Unlocked Card Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/video.mp4"><img src="../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jiohotstar-60a2e001.md"><strong>JioHotstar</strong></a><br><a href="../browse/shots-77.md#entry-1664650584">JioHotstar Top Carousel Cards Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/video.mp4"><img src="../library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-77.md#entry-1742255479">CRED Gold 3D Illustration Carousel Scroll Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/video.mp4"><img src="../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-biscuit-camera-800c38a4.md"><strong>Biscuit Camera</strong></a><br><a href="../browse/shots-77.md#entry-1376051007">Biscuit Camera Tap Pinch Drag Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-77.md#entry-1129278044">CRED Order Purchased Cashback Unlocked Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-77.md#entry-1385991072">CRED Order Purchased Offer Card Expand Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/video.mp4"><img src="../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flashback-34434a4a.md"><strong>Flashback</strong></a><br><a href="../browse/shots-77.md#entry-1983327733">Flashback Swipe to Tear Image Delete Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-77.md#entry-1208847230">Dtd Sounds Sun Morph Screensaver Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Superlist/shots/1855-superlist-line-path-animation/video.mp4"><img src="../library/by-app/Superlist/shots/1855-superlist-line-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superlist-f244c4df.md"><strong>Superlist</strong></a><br><a href="../browse/shots-77.md#entry-1206979010">Superlist Loading Line Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/video.mp4"><img src="../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallet-b60862f4.md"><strong>Wallet</strong></a><br><a href="../browse/shots-77.md#entry-1251567362">Apple Wallet Autofill Apple Pay Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-77.md#entry-1626009217">Duolingo Chess Play with Player Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/video.mp4"><img src="../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-quartr-c6ae5f53.md"><strong>Quartr</strong></a><br><a href="../browse/shots-77.md#entry-1903973058">Quartr Suggestion Expand on Click Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/video.mp4"><img src="../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-quartr-c6ae5f53.md"><strong>Quartr</strong></a><br><a href="../browse/shots-77.md#entry-1258437977">Quartr Logo Auto Carousel in Sheet Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4"><img src="../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-77.md#entry-1311582383">FocusFlight Boarding Pass Check in Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/video.mp4"><img src="../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flip-phone-2589f262.md"><strong>Flip Phone</strong></a><br><a href="../browse/shots-77.md#entry-1136045909">Flip Phone Flipped State Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/video.mp4"><img src="../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlys-d469310d.md"><strong>Atlys</strong></a><br><a href="../browse/shots-77.md#entry-1487478210">Atlys Roadmap Path Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/video.mp4"><img src="../library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-77.md#entry-1747140354">Wabi Chat Suggestion Swipe Cards Carousel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4"><img src="../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-77.md#entry-1598591177">FocusFlight Animated Text and Video Background Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/video.mp4"><img src="../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitwoody-9d6ddba0.md"><strong>FitWoody</strong></a><br><a href="../browse/shots-77.md#entry-1502536767">FitWoody Onboarding Progress Text Slide In Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-77.md#entry-1039069603">The Outsiders Sleep Consistency Graph Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trip-way-d7887dc4.md"><strong>Trip Way</strong></a><br><a href="../browse/shots-77.md#entry-1702434913">Trip Way Intro Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GO%20Club/shots/1602-go-club-onboarding-interaction/video.mp4"><img src="../library/by-app/GO%20Club/shots/1602-go-club-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-go-club-e1720e84.md"><strong>GO Club</strong></a><br><a href="../browse/shots-77.md#entry-1644300685">GO Club Onboarding Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [74](shots-74.md)　 [75](shots-75.md)　 [76](shots-76.md)　 **77**　 [78](shots-78.md)　 [79](shots-79.md)　 [80](shots-80.md)　 [91](shots-91.md)
 
-## Entry 1947
+<a id="entry-1947"></a>
+## Entry 1945692766
 
 **Avec Button Morph Scale to Video Interaction**　 ·　 [Play video](../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.6 s
 
-[Design guide](../guides/shots/1947/DESIGN.md) · [App design](../guides/apps/avec-1c71daf7/DESIGN.md)
+[Design guide](../guides/references/1945692766/DESIGN.md) · [App design](../guides/apps/avec-1c71daf7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Avec Button Morph Scale to Video Interaction” for my current project. Read Shots ID 1947 in library/index/shots.json and inspect library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4. Review guides/shots/1947/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Avec Button Morph Scale to Video Interaction” for my current project. Look up OpenUI reference 1945692766 in library/index/shots.json and inspect library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4. Review guides/references/1945692766/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -44,15 +45,16 @@ Curiosity, Recognition, Trust, Engagement, Delight.
 
 </details>
 
-## Entry 1917
+<a id="entry-1917"></a>
+## Entry 1463945321
 
 **Cosmos Theme Switcher Interaction**　 ·　 [Play video](../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1917/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/references/1463945321/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos Theme Switcher Interaction” for my current project. Read Shots ID 1917 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/video.mp4. Review guides/shots/1917/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos Theme Switcher Interaction” for my current project. Look up OpenUI reference 1463945321 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/video.mp4. Review guides/references/1463945321/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -63,15 +65,16 @@ This interaction showcases a theme switcher during onboarding. Tapping between &
 
 </details>
 
-## Entry 1914
+<a id="entry-1914"></a>
+## Entry 1161899625
 
 **CRED Deal Unlocked Card Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1914/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1161899625/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Deal Unlocked Card Animation” for my current project. Read Shots ID 1914 in library/index/shots.json and inspect library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/video.mp4. Review guides/shots/1914/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Deal Unlocked Card Animation” for my current project. Look up OpenUI reference 1161899625 in library/index/shots.json and inspect library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/video.mp4. Review guides/references/1161899625/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -86,15 +89,16 @@ Anticipation, Motivation, Reward, Urgency, Delight.
 
 </details>
 
-## Entry 1910
+<a id="entry-1910"></a>
+## Entry 1664650584
 
 **JioHotstar Top Carousel Cards Scroll Interaction**　 ·　 [Play video](../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.5 s
 
-[Design guide](../guides/shots/1910/DESIGN.md) · [App design](../guides/apps/jiohotstar-60a2e001/DESIGN.md)
+[Design guide](../guides/references/1664650584/DESIGN.md) · [App design](../guides/apps/jiohotstar-60a2e001/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “JioHotstar Top Carousel Cards Scroll Interaction” for my current project. Read Shots ID 1910 in library/index/shots.json and inspect library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/video.mp4. Review guides/shots/1910/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “JioHotstar Top Carousel Cards Scroll Interaction” for my current project. Look up OpenUI reference 1664650584 in library/index/shots.json and inspect library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/video.mp4. Review guides/references/1664650584/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -105,15 +109,16 @@ This interaction showcases a top featured carousel on a media streaming app. Swi
 
 </details>
 
-## Entry 1907
+<a id="entry-1907"></a>
+## Entry 1742255479
 
 **CRED Gold 3D Illustration Carousel Scroll Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.3 s
 
-[Design guide](../guides/shots/1907/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1742255479/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Gold 3D Illustration Carousel Scroll Animation” for my current project. Read Shots ID 1907 in library/index/shots.json and inspect library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/video.mp4. Review guides/shots/1907/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Gold 3D Illustration Carousel Scroll Animation” for my current project. Look up OpenUI reference 1742255479 in library/index/shots.json and inspect library/by-app/CRED/shots/1907-cred-gold-3d-illustration-carousel-scroll-animation/video.mp4. Review guides/references/1742255479/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -124,15 +129,16 @@ This onboarding flow introduces CRED Gold using a clean horizontal carousel. Tap
 
 </details>
 
-## Entry 1891
+<a id="entry-1891"></a>
+## Entry 1376051007
 
 **Biscuit Camera Tap Pinch Drag Interaction**　 ·　 [Play video](../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 44.6 s
 
-[Design guide](../guides/shots/1891/DESIGN.md) · [App design](../guides/apps/biscuit-camera-800c38a4/DESIGN.md)
+[Design guide](../guides/references/1376051007/DESIGN.md) · [App design](../guides/apps/biscuit-camera-800c38a4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Biscuit Camera Tap Pinch Drag Interaction” for my current project. Read Shots ID 1891 in library/index/shots.json and inspect library/by-app/Biscuit Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/video.mp4. Review guides/shots/1891/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Biscuit Camera Tap Pinch Drag Interaction” for my current project. Look up OpenUI reference 1376051007 in library/index/shots.json and inspect library/by-app/Biscuit Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/video.mp4. Review guides/references/1376051007/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -143,15 +149,16 @@ This interaction showcases a highly playful camera interface where users can cus
 
 </details>
 
-## Entry 1887
+<a id="entry-1887"></a>
+## Entry 1129278044
 
 **CRED Order Purchased Cashback Unlocked Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1887/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1129278044/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Order Purchased Cashback Unlocked Interaction” for my current project. Read Shots ID 1887 in library/index/shots.json and inspect library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/video.mp4. Review guides/shots/1887/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Order Purchased Cashback Unlocked Interaction” for my current project. Look up OpenUI reference 1129278044 in library/index/shots.json and inspect library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/video.mp4. Review guides/references/1129278044/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -162,15 +169,16 @@ This high-energy reward sequence begins with a central cashback badge that trigg
 
 </details>
 
-## Entry 1886
+<a id="entry-1886"></a>
+## Entry 1385991072
 
 **CRED Order Purchased Offer Card Expand Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.5 s
 
-[Design guide](../guides/shots/1886/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1385991072/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Order Purchased Offer Card Expand Interaction” for my current project. Read Shots ID 1886 in library/index/shots.json and inspect library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/video.mp4. Review guides/shots/1886/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Order Purchased Offer Card Expand Interaction” for my current project. Look up OpenUI reference 1385991072 in library/index/shots.json and inspect library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/video.mp4. Review guides/references/1385991072/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -181,15 +189,16 @@ Upon landing on the order confirmation screen, a promotional card automatically 
 
 </details>
 
-## Entry 1875
+<a id="entry-1875"></a>
+## Entry 1983327733
 
 **Flashback Swipe to Tear Image Delete Interaction**　 ·　 [Play video](../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.6 s
 
-[Design guide](../guides/shots/1875/DESIGN.md) · [App design](../guides/apps/flashback-34434a4a/DESIGN.md)
+[Design guide](../guides/references/1983327733/DESIGN.md) · [App design](../guides/apps/flashback-34434a4a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flashback Swipe to Tear Image Delete Interaction” for my current project. Read Shots ID 1875 in library/index/shots.json and inspect library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/video.mp4. Review guides/shots/1875/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flashback Swipe to Tear Image Delete Interaction” for my current project. Look up OpenUI reference 1983327733 in library/index/shots.json and inspect library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/video.mp4. Review guides/references/1983327733/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -200,15 +209,16 @@ Users swipe across a polaroid photo to physically tear it. Tearing the photo tri
 
 </details>
 
-## Entry 1871
+<a id="entry-1871"></a>
+## Entry 1208847230
 
 **Dtd Sounds Sun Morph Screensaver Animation**　 ·　 [Play video](../library/by-app/Dtd%20Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.4 s
 
-[Design guide](../guides/shots/1871/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
+[Design guide](../guides/references/1208847230/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Sun Morph Screensaver Animation” for my current project. Read Shots ID 1871 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/video.mp4. Review guides/shots/1871/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Sun Morph Screensaver Animation” for my current project. Look up OpenUI reference 1208847230 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/video.mp4. Review guides/references/1208847230/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -219,15 +229,16 @@ When the user stops the focus timer, the interface transitions from a cozy indoo
 
 </details>
 
-## Entry 1855
+<a id="entry-1855"></a>
+## Entry 1206979010
 
 **Superlist Loading Line Path Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1855-superlist-line-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.8 s
 
-[Design guide](../guides/shots/1855/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/references/1206979010/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superlist Loading Line Path Animation” for my current project. Read Shots ID 1855 in library/index/shots.json and inspect library/by-app/Superlist/shots/1855-superlist-line-path-animation/video.mp4. Review guides/shots/1855/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superlist Loading Line Path Animation” for my current project. Look up OpenUI reference 1206979010 in library/index/shots.json and inspect library/by-app/Superlist/shots/1855-superlist-line-path-animation/video.mp4. Review guides/references/1206979010/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -238,15 +249,16 @@ A minimalist and delightful loading indicator from Superlist. A thin, light-gray
 
 </details>
 
-## Entry 1846
+<a id="entry-1846"></a>
+## Entry 1251567362
 
 **Apple Wallet Autofill Apple Pay Intro Animation**　 ·　 [Play video](../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1846/DESIGN.md) · [App design](../guides/apps/wallet-b60862f4/DESIGN.md)
+[Design guide](../guides/references/1251567362/DESIGN.md) · [App design](../guides/apps/wallet-b60862f4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Wallet Autofill Apple Pay Intro Animation” for my current project. Read Shots ID 1846 in library/index/shots.json and inspect library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/video.mp4. Review guides/shots/1846/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Wallet Autofill Apple Pay Intro Animation” for my current project. Look up OpenUI reference 1251567362 in library/index/shots.json and inspect library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/video.mp4. Review guides/references/1251567362/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -261,15 +273,16 @@ Clarity, Progress, Confidence, Recognition, Reassurance.
 
 </details>
 
-## Entry 1829
+<a id="entry-1829"></a>
+## Entry 1626009217
 
 **Duolingo Chess Play with Player Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.5 s
 
-[Design guide](../guides/shots/1829/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1626009217/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chess Play with Player Interaction” for my current project. Read Shots ID 1829 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/video.mp4. Review guides/shots/1829/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chess Play with Player Interaction” for my current project. Look up OpenUI reference 1626009217 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/video.mp4. Review guides/references/1626009217/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -280,15 +293,16 @@ This interaction showcases a chess match within the Duolingo app. When a player 
 
 </details>
 
-## Entry 1821
+<a id="entry-1821"></a>
+## Entry 1903973058
 
 **Quartr Suggestion Expand on Click Interaction**　 ·　 [Play video](../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 21.1 s
 
-[Design guide](../guides/shots/1821/DESIGN.md) · [App design](../guides/apps/quartr-c6ae5f53/DESIGN.md)
+[Design guide](../guides/references/1903973058/DESIGN.md) · [App design](../guides/apps/quartr-c6ae5f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Quartr Suggestion Expand on Click Interaction” for my current project. Read Shots ID 1821 in library/index/shots.json and inspect library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/video.mp4. Review guides/shots/1821/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Quartr Suggestion Expand on Click Interaction” for my current project. Look up OpenUI reference 1903973058 in library/index/shots.json and inspect library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/video.mp4. Review guides/references/1903973058/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -299,15 +313,16 @@ During onboarding, the user selects companies from a 4-column logo grid. Tapping
 
 </details>
 
-## Entry 1819
+<a id="entry-1819"></a>
+## Entry 1258437977
 
 **Quartr Logo Auto Carousel in Sheet Animation**　 ·　 [Play video](../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.7 s
 
-[Design guide](../guides/shots/1819/DESIGN.md) · [App design](../guides/apps/quartr-c6ae5f53/DESIGN.md)
+[Design guide](../guides/references/1258437977/DESIGN.md) · [App design](../guides/apps/quartr-c6ae5f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Quartr Logo Auto Carousel in Sheet Animation” for my current project. Read Shots ID 1819 in library/index/shots.json and inspect library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/video.mp4. Review guides/shots/1819/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Quartr Logo Auto Carousel in Sheet Animation” for my current project. Look up OpenUI reference 1258437977 in library/index/shots.json and inspect library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/video.mp4. Review guides/references/1258437977/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -318,15 +333,16 @@ During the onboarding flow, a bottom sheet prompts the user to personalize their
 
 </details>
 
-## Entry 1799
+<a id="entry-1799"></a>
+## Entry 1311582383
 
 **FocusFlight Boarding Pass Check in Scroll Interaction**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.7 s
 
-[Design guide](../guides/shots/1799/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/references/1311582383/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Boarding Pass Check in Scroll Interaction” for my current project. Read Shots ID 1799 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4. Review guides/shots/1799/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Boarding Pass Check in Scroll Interaction” for my current project. Look up OpenUI reference 1311582383 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4. Review guides/references/1311582383/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -341,15 +357,16 @@ Focus, Progress, Anticipation, Immersion, Motivation.
 
 </details>
 
-## Entry 1764
+<a id="entry-1764"></a>
+## Entry 1136045909
 
 **Flip Phone Flipped State Interaction**　 ·　 [Play video](../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.0 s
 
-[Design guide](../guides/shots/1764/DESIGN.md) · [App design](../guides/apps/flip-phone-2589f262/DESIGN.md)
+[Design guide](../guides/references/1136045909/DESIGN.md) · [App design](../guides/apps/flip-phone-2589f262/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flip Phone Flipped State Interaction” for my current project. Read Shots ID 1764 in library/index/shots.json and inspect library/by-app/Flip Phone/shots/1764-flip-phone-flipped-state-interaction/video.mp4. Review guides/shots/1764/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flip Phone Flipped State Interaction” for my current project. Look up OpenUI reference 1136045909 in library/index/shots.json and inspect library/by-app/Flip Phone/shots/1764-flip-phone-flipped-state-interaction/video.mp4. Review guides/references/1136045909/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -360,15 +377,16 @@ During an active focus session, the screen displays full-bleed vibrant purple gr
 
 </details>
 
-## Entry 1746
+<a id="entry-1746"></a>
+## Entry 1487478210
 
 **Atlys Roadmap Path Animation**　 ·　 [Play video](../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.6 s
 
-[Design guide](../guides/shots/1746/DESIGN.md) · [App design](../guides/apps/atlys-d469310d/DESIGN.md)
+[Design guide](../guides/references/1487478210/DESIGN.md) · [App design](../guides/apps/atlys-d469310d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlys Roadmap Path Animation” for my current project. Read Shots ID 1746 in library/index/shots.json and inspect library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/video.mp4. Review guides/shots/1746/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlys Roadmap Path Animation” for my current project. Look up OpenUI reference 1487478210 in library/index/shots.json and inspect library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/video.mp4. Review guides/references/1487478210/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -379,15 +397,16 @@ Upon selecting a travel date option, the application transitions to a personaliz
 
 </details>
 
-## Entry 1710
+<a id="entry-1710"></a>
+## Entry 1747140354
 
 **Wabi Chat Suggestion Swipe Cards Carousel Interaction**　 ·　 [Play video](../library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.6 s
 
-[Design guide](../guides/shots/1710/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/references/1747140354/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Chat Suggestion Swipe Cards Carousel Interaction” for my current project. Read Shots ID 1710 in library/index/shots.json and inspect library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/video.mp4. Review guides/shots/1710/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Chat Suggestion Swipe Cards Carousel Interaction” for my current project. Look up OpenUI reference 1747140354 in library/index/shots.json and inspect library/by-app/Wabi/shots/1710-wabi-chat-suggestion-swipe-cards-carousel-interaction/video.mp4. Review guides/references/1747140354/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -398,15 +417,16 @@ The interaction begins with a horizontal card carousel displaying AI prompt sugg
 
 </details>
 
-## Entry 1689
+<a id="entry-1689"></a>
+## Entry 1598591177
 
 **FocusFlight Animated Text and Video Background Onboarding**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4)　 ·　 2160 × 2160　 ·　 21.8 s
 
-[Design guide](../guides/shots/1689/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/references/1598591177/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Animated Text and Video Background Onboarding” for my current project. Read Shots ID 1689 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4. Review guides/shots/1689/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Animated Text and Video Background Onboarding” for my current project. Look up OpenUI reference 1598591177 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4. Review guides/references/1598591177/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -417,15 +437,16 @@ This onboarding flow guides users through new features with a series of highly p
 
 </details>
 
-## Entry 1673
+<a id="entry-1673"></a>
+## Entry 1502536767
 
 **FitWoody Onboarding Progress Text Slide In Animation**　 ·　 [Play video](../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.7 s
 
-[Design guide](../guides/shots/1673/DESIGN.md) · [App design](../guides/apps/fitwoody-9d6ddba0/DESIGN.md)
+[Design guide](../guides/references/1502536767/DESIGN.md) · [App design](../guides/apps/fitwoody-9d6ddba0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FitWoody Onboarding Progress Text Slide In Animation” for my current project. Read Shots ID 1673 in library/index/shots.json and inspect library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/video.mp4. Review guides/shots/1673/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FitWoody Onboarding Progress Text Slide In Animation” for my current project. Look up OpenUI reference 1502536767 in library/index/shots.json and inspect library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/video.mp4. Review guides/references/1502536767/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -436,15 +457,16 @@ During an onboarding setup phase, status checklist items are revealed sequential
 
 </details>
 
-## Entry 1614
+<a id="entry-1614"></a>
+## Entry 1039069603
 
 **The Outsiders Sleep Consistency Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/1614/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1039069603/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Consistency Graph Slide Interaction” for my current project. Read Shots ID 1614 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/video.mp4. Review guides/shots/1614/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Consistency Graph Slide Interaction” for my current project. Look up OpenUI reference 1039069603 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1614-the-outsiders-sleep-consistency-graph-slide-interaction/video.mp4. Review guides/references/1039069603/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -455,15 +477,16 @@ This interaction demonstrates a highly tactile way to scrub through data on a ba
 
 </details>
 
-## Entry 1604
+<a id="entry-1604"></a>
+## Entry 1702434913
 
 **Trip Way Intro Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/1604/DESIGN.md) · [App design](../guides/apps/trip-way-d7887dc4/DESIGN.md)
+[Design guide](../guides/references/1702434913/DESIGN.md) · [App design](../guides/apps/trip-way-d7887dc4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trip Way Intro Carousel Swipe Interaction” for my current project. Read Shots ID 1604 in library/index/shots.json and inspect library/by-app/Trip Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4. Review guides/shots/1604/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trip Way Intro Carousel Swipe Interaction” for my current project. Look up OpenUI reference 1702434913 in library/index/shots.json and inspect library/by-app/Trip Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4. Review guides/references/1702434913/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -474,15 +497,16 @@ This onboarding flow transitions smoothly between slides using a swipe gesture. 
 
 </details>
 
-## Entry 1602
+<a id="entry-1602"></a>
+## Entry 1644300685
 
 **GO Club Onboarding Interaction**　 ·　 [Play video](../library/by-app/GO%20Club/shots/1602-go-club-onboarding-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.6 s
 
-[Design guide](../guides/shots/1602/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
+[Design guide](../guides/references/1644300685/DESIGN.md) · [App design](../guides/apps/go-club-e1720e84/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Onboarding Interaction” for my current project. Read Shots ID 1602 in library/index/shots.json and inspect library/by-app/GO Club/shots/1602-go-club-onboarding-interaction/video.mp4. Review guides/shots/1602/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GO Club Onboarding Interaction” for my current project. Look up OpenUI reference 1644300685 in library/index/shots.json and inspect library/by-app/GO Club/shots/1602-go-club-onboarding-interaction/video.mp4. Review guides/references/1644300685/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

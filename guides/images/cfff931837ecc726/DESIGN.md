@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Paper](../../apps/paper-22d507f2/DESIGN.md)
-- Supporting image · [App Sites 097 · Paper Mono Specimen Book Page Flip Animation](../../appsites/097/DESIGN.md)
+- Supporting image · [App Sites 3879972764 · Paper Mono Specimen Book Page Flip Animation](../../references/3879972764/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

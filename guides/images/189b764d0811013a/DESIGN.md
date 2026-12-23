@@ -1,4 +1,4 @@
-# Motion 055 · Flip Lingoes by Ozon Studio · Poster
+# Motion 4188186444 · Flip Lingoes by Ozon Studio · Poster
 
 <img src="../../../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 055 · Flip Lingoes by Ozon Studio](../../motion/055/DESIGN.md)
+- Poster · [Motion 4188186444 · Flip Lingoes by Ozon Studio](../../references/4188186444/DESIGN.md)
 
 The brand system centers on a dynamic mark formed by three card-like rounded blocks rotating and flipping along their axes. Surrounding applications highlight double-sided flashcards, mobile social clips, and language-pairing typography that flip and alternate in rhythm with the kinetic mark.
 

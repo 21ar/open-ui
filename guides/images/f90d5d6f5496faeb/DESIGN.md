@@ -1,4 +1,4 @@
-# Shots 0719 · Queue Emoji Pop Animation · Poster
+# Shots 1813007753 · Queue Emoji Pop Animation · Poster
 
 <img src="../../../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0719 · Queue Emoji Pop Animation](../../shots/0719/DESIGN.md)
+- Poster · [Shots 1813007753 · Queue Emoji Pop Animation](../../references/1813007753/DESIGN.md)
 
 In the Queue podcast player, when playback reaches a timestamped comment or reaction, an emoji emerges directly from the playhead. The emoji rapidly scales up from zero with a bouncy spring overshoot, drifts vertically upward, and gently fades out. This micro-interaction provides a delightful, lightweight visual cue for timestamped listener activity without interrupting the main playback experience.
 

@@ -1,4 +1,4 @@
-# Shots 0631 · Emphasis Commit Circular Timer Animation · Poster
+# Shots 1074427887 · Emphasis Commit Circular Timer Animation · Poster
 
 <img src="../../../library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0631 · Emphasis Commit Circular Timer Animation](../../shots/0631/DESIGN.md)
+- Poster · [Shots 1074427887 · Emphasis Commit Circular Timer Animation](../../references/1074427887/DESIGN.md)
 
 When the user taps the prominent circular play button on the &#x27;Commit to the Timer&#x27; screen, the play icon (triangle) quickly scales down and fades away. Simultaneously, a white sector representing a timer duration sweeps open in a clockwise radial wipe animation. The surrounding radial tick marks remain intact, anchoring the visual transition. This smooth morphing effect transforms an interactive trigger into a clear, static representation of the timer&#x27;s starting state.
 

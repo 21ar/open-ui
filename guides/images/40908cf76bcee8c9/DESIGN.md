@@ -1,4 +1,4 @@
-# Shots 0520 · [untitled] Player Disk Peak Interaction · Poster
+# Shots 1296325987 · [untitled] Player Disk Peak Interaction · Poster
 
 <img src="../../../library/by-app/%5Buntitled%5D/shots/0520-untitled-player-disk-peak-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0520 · [untitled] Player Disk Peak Interaction](../../shots/0520/DESIGN.md)
+- Poster · [Shots 1296325987 · [untitled] Player Disk Peak Interaction](../../references/1296325987/DESIGN.md)
 
 When the user taps the play button, a circular vinyl-like disk slides out from behind the main square album artwork on the right side. As it reveals itself, it rotates slightly to mimic a spinning record. When playback is paused, the disk slides back behind the artwork and disappears. The transition is smooth and springy, giving a physical, tactile feel to the digital player.
 

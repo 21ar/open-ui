@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1321)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1314357639)
 
-# Shots 1321 · Honk Presence Indicator Interaction
+# Shots 1314357639 · Honk Presence Indicator Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/video.mp4)
 

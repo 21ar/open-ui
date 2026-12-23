@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dot](../../apps/dot-46856bf7/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0038)
+[Open UI](../../../README.md) · [Dot](../../apps/dot-46856bf7/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1336985942)
 
-# Shots 0038 · Dot Onboarding
+# Shots 1336985942 · Dot Onboarding
 
 [<img src="../../../library/by-app/Dot/shots/0038-dot-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dot/shots/0038-dot-onboarding/video.mp4)
 

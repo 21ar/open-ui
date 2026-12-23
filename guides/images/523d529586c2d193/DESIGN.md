@@ -1,4 +1,4 @@
-# Shots 1572 · Lights Out Swipe to Switch Race Map Interaction · Poster
+# Shots 1820973818 · Lights Out Swipe to Switch Race Map Interaction · Poster
 
 <img src="../../../library/by-app/Lights%20Out/shots/1572-lights-out-swipe-to-switch-race-map-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1572 · Lights Out Swipe to Switch Race Map Interaction](../../shots/1572/DESIGN.md)
+- Poster · [Shots 1820973818 · Lights Out Swipe to Switch Race Map Interaction](../../references/1820973818/DESIGN.md)
 
 This interaction uses a horizontal swipe gesture to navigate between Formula 1 race locations on a 3D satellite globe. As the user swipes the bottom card, the camera performs a coordinated zoom-out and rotation to the next destination before zooming back in. The transition feels physical and weighted, utilizing spring physics to snap the globe and the bottom sheet content into place. The map markers and flight-path-style arcs update dynamically, providing a high-end, immersive data visualization experience.
 

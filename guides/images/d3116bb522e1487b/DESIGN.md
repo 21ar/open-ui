@@ -1,4 +1,4 @@
-# Shots 1919 · Kuvera Intro Animation · Poster
+# Shots 1989723618 · Kuvera Intro Animation · Poster
 
 <img src="../../../library/by-app/Kuvera/shots/1919-kuvera-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1919 · Kuvera Intro Animation](../../shots/1919/DESIGN.md)
+- Poster · [Shots 1989723618 · Kuvera Intro Animation](../../references/1989723618/DESIGN.md)
 
 An auto-playing, looping intro animation on a financial onboarding screen. The central illustration features a 3D-style archway with green and grey bar graphs. The camera perspective zooms forward, causing the bar graphs to scale up, grow taller, and move past the viewer, while the archway scales up and fades out. The animation smoothly loops back to its starting state, creating a continuous, premium ambient motion that draws the user&#x27;s eye.
 

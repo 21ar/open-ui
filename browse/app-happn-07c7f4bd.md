@@ -4,7 +4,7 @@
 
 # Happn
 
-[Read DESIGN.md](../guides/apps/happn-07c7f4bd/DESIGN.md)
+**Reference 2893965061** · [Read DESIGN.md](../guides/references/2893965061/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4"><img src="../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happn-07c7f4bd.md"><strong>Happn</strong></a><br><a href="../browse/shots-70.md#entry-1152">Happn Daily Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Happn/shots/1141-happn-splash/video.mp4"><img src="../library/by-app/Happn/shots/1141-happn-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happn-07c7f4bd.md"><strong>Happn</strong></a><br><a href="../browse/shots-70.md#entry-1141">Happn Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4"><img src="../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happn-07c7f4bd.md"><strong>Happn</strong></a><br><a href="../browse/shots-70.md#entry-1426835374">Happn Daily Feature Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Happn/shots/1141-happn-splash/video.mp4"><img src="../library/by-app/Happn/shots/1141-happn-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happn-07c7f4bd.md"><strong>Happn</strong></a><br><a href="../browse/shots-70.md#entry-1095222906">Happn Splash</a></td></tr>
 </table>
 

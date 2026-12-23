@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1373)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1205715542)
 
-# Shots 1373 · Family Dynamic Tray Expand Contract Interaction
+# Shots 1205715542 · Family Dynamic Tray Expand Contract Interaction
 
 [<img src="../../../library/by-app/Family/shots/1373-family-dynamic-tray-expand-contract-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1373-family-dynamic-tray-expand-contract-interaction/video.mp4)
 

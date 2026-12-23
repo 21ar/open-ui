@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1565)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1579413407)
 
-# Shots 1565 · Perplexity Voice Mode Chat Stroke Animation
+# Shots 1579413407 · Perplexity Voice Mode Chat Stroke Animation
 
 [<img src="../../../library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/1565-perplexity-voice-mode-chat-stroke-animation/video.mp4)
 

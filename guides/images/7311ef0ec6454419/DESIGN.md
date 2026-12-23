@@ -1,4 +1,4 @@
-# Shots 0443 · Medium Clap Count Pop · Poster
+# Shots 1100685695 · Medium Clap Count Pop · Poster
 
 <img src="../../../library/by-app/Medium/shots/0443-medium-clap-count-pop/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0443 · Medium Clap Count Pop](../../shots/0443/DESIGN.md)
+- Poster · [Shots 1100685695 · Medium Clap Count Pop](../../references/1100685695/DESIGN.md)
 
 When holding down the clap button, a green circular badge emerges above the icon, displaying the incremental clap count (e.g., +2, +4, +8). The badge scales up with a springy overshoot on each increment. Simultaneously, small green circular particles shoot outwards and float upwards, fading out like sparks. The main clap counter text also updates in real-time. Once the hold gesture is released, the temporary green badge scales up and fades away.
 

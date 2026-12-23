@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple Invites](../../apps/apple-invites-a077ffe7/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1093)
+[Open UI](../../../README.md) · [Apple Invites](../../apps/apple-invites-a077ffe7/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1587811275)
 
-# Shots 1093 · Apple Invites Intro Carousel Animation
+# Shots 1587811275 · Apple Invites Intro Carousel Animation
 
 [<img src="../../../library/by-app/Apple%20Invites/shots/1093-apple-invites-intro-carousel-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple%20Invites/shots/1093-apple-invites-intro-carousel-animation/video.mp4)
 

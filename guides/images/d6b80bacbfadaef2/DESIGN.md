@@ -1,4 +1,4 @@
-# Shots 0403 · Klima Intro Swipes · Poster
+# Shots 1369116636 · Klima Intro Swipes · Poster
 
 <img src="../../../library/by-app/Klima/shots/0403-klima-intro-swipes/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0403 · Klima Intro Swipes](../../shots/0403/DESIGN.md)
+- Poster · [Shots 1369116636 · Klima Intro Swipes](../../references/1369116636/DESIGN.md)
 
 This onboarding flow guides users through Klima&#x27;s features using a horizontal swipe gesture. The transition between slides uses a smooth, slightly springy horizontal slide effect. Several slides feature rich content such as looping background videos and isometric 3D device mockups that slide in with subtle parallax. A persistent pagination indicator at the bottom tracks progress, and the final slide transitions to a full-bleed video background with a prominent green &#x27;Sign up&#x27; call-to-action button.
 

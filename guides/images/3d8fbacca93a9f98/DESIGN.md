@@ -1,4 +1,4 @@
-# Shots 0812 · Airlearn Pro Black Friday Pill Text Animation · Poster
+# Shots 1067033526 · Airlearn Pro Black Friday Pill Text Animation · Poster
 
 <img src="../../../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0812 · Airlearn Pro Black Friday Pill Text Animation](../../shots/0812/DESIGN.md)
+- Poster · [Shots 1067033526 · Airlearn Pro Black Friday Pill Text Animation](../../references/1067033526/DESIGN.md)
 
 The top-right pill badge in the navigation bar alternates between two states using a vertical 3D flip animation. It starts as an orange badge with PRO text, then rotates 180 degrees along its horizontal axis to reveal a black BLACK FRIDAY badge. After a few seconds, it flips back to its original state. The rotation is snappy with a subtle springy bounce upon settling, drawing attention to a seasonal promotion without disrupting the user experience.
 

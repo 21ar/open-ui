@@ -1,4 +1,4 @@
-# Shots 1369 · Family Buttons Icons Morph Between Sheet Screen Transition · Poster
+# Shots 1038973268 · Family Buttons Icons Morph Between Sheet Screen Transition · Poster
 
 <img src="../../../library/by-app/Family/shots/1369-family-buttons-icons-morph-between-sheet-screen-transition/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1369 · Family Buttons Icons Morph Between Sheet Screen Transition](../../shots/1369/DESIGN.md)
+- Poster · [Shots 1038973268 · Family Buttons Icons Morph Between Sheet Screen Transition](../../references/1038973268/DESIGN.md)
 
 Upon selecting &#x27;New Group&#x27;, a confirmation bottom sheet slides up with an explanation and a &#x27;Continue&#x27; primary button. Tapping continue triggers a seamless shared-element morph transition where the sheet transforms into the next screen, the progress bar steps forward, the keyboard animates up, and the action button repositions smoothly. Navigating back reverses the transition with fluid spring physics.
 

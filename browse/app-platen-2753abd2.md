@@ -4,7 +4,7 @@
 
 # Platen
 
-[Read DESIGN.md](../guides/apps/platen-2753abd2/DESIGN.md)
+**Reference 2620300339** · [Read DESIGN.md](../guides/references/2620300339/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/video.mp4"><img src="../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-platen-2753abd2.md"><strong>Platen</strong></a><br><a href="../browse/shots-78.md#entry-2109">Platen Typewriter Intro How to Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/video.mp4"><img src="../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-platen-2753abd2.md"><strong>Platen</strong></a><br><a href="../browse/shots-78.md#entry-1576477528">Platen Typewriter Intro How to Interaction</a></td></tr>
 </table>
 

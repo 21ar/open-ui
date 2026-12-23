@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Todo CLI](../../apps/todo-cli-e8b052e0/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1024)
+[Open UI](../../../README.md) · [Todo CLI](../../apps/todo-cli-e8b052e0/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1234517672)
 
-# Shots 1024 · Todo CLI Task Complete Interaction
+# Shots 1234517672 · Todo CLI Task Complete Interaction
 
 [<img src="../../../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/video.mp4)
 

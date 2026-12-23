@@ -1,4 +1,4 @@
-# Shots 2146 · DOOD Illustrations Swipe on Pricing Interaction · Poster
+# Shots 1179677868 · DOOD Illustrations Swipe on Pricing Interaction · Poster
 
 <img src="../../../library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2146 · DOOD Illustrations Swipe on Pricing Interaction](../../shots/2146/DESIGN.md)
+- Poster · [Shots 1179677868 · DOOD Illustrations Swipe on Pricing Interaction](../../references/1179677868/DESIGN.md)
 
 At the top of a subscription paywall modal, a series of playful hand-drawn illustrations scroll horizontally from right to left in a continuous automated marquee loop. The linear motion adds personality and visual delight while maintaining focus on the pricing plans below.
 

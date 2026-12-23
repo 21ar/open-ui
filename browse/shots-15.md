@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/video.mp4"><img src="../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-h-m-61e49403.md"><strong>H&amp;M</strong></a><br><a href="../browse/shots-15.md#entry-1863">H&amp;M Header Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4"><img src="../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-orbit-b6c22d03.md"><strong>Orbit</strong></a><br><a href="../browse/shots-15.md#entry-1834">Orbit Header Icons Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ben%20Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/video.mp4"><img src="../library/by-app/Ben%20Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ben-journal-b920951f.md"><strong>Ben Journal</strong></a><br><a href="../browse/shots-15.md#entry-1812">Ben Journal Pull Down Morph to List Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1792-duolingo-earn-xp-weekend-quest-sculpture-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1792-duolingo-earn-xp-weekend-quest-sculpture-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-15.md#entry-1792">Duolingo Earn XP Weekend Quest Sculpture Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BON/shots/1786-bon-splash/video.mp4"><img src="../library/by-app/BON/shots/1786-bon-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bon-eb686c39.md"><strong>BON</strong></a><br><a href="../browse/shots-15.md#entry-1786">BON Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1697-namma-yatri-book-cab-3d-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1697-namma-yatri-book-cab-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-15.md#entry-1697">Namma Yatri Book Cab 3D Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1680-liquid-cats-fill-up-animation/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1680-liquid-cats-fill-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-15.md#entry-1680">Liquid Cats Fill Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4"><img src="../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-play-5d12bd53.md"><strong>Play</strong></a><br><a href="../browse/shots-15.md#entry-0200">Play Swipe to Add and View Layers</a></td><td width="33%" valign="top"><a href="../library/by-app/Luma/shots/0020-luma-splash/video.mp4"><img src="../library/by-app/Luma/shots/0020-luma-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luma-c202f0fb.md"><strong>Luma</strong></a><br><a href="../browse/shots-15.md#entry-0020">Luma Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/video.mp4"><img src="../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitwoody-9d6ddba0.md"><strong>FitWoody</strong></a><br><a href="../browse/shots-15.md#entry-1675">FitWoody Analysis Icon Scale Pulse Circular Rotation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Things%203/shots/1645-things-3-drag-to-create-to-do-interaction/video.mp4"><img src="../library/by-app/Things%203/shots/1645-things-3-drag-to-create-to-do-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-things-3-27b318a2.md"><strong>Things 3</strong></a><br><a href="../browse/shots-15.md#entry-1645">Things 3 Drag to Create To-Do Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4"><img src="../library/by-app/Pika/shots/1644-pika-video-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pika-59a3960b.md"><strong>Pika</strong></a><br><a href="../browse/shots-15.md#entry-1644">Pika Video Onboarding</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/video.mp4"><img src="../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-15.md#entry-1609">Must Feed Preview Cards Snap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-15.md#entry-1580">Instagram Reels on Maps Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/video.mp4"><img src="../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-movies-bf07bf4f.md"><strong>Queue · Movies</strong></a><br><a href="../browse/shots-15.md#entry-1570">Queue Swipe Up to Spin Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-15.md#entry-1541">Grok Pull Down to Go Back Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-15.md#entry-1533">Apple Photographic Styles Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/video.mp4"><img src="../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-15.md#entry-1530">Timepage Rain Alert Umbrella Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ACKO/shots/1525-acko-splash/video.mp4"><img src="../library/by-app/ACKO/shots/1525-acko-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-acko-528436eb.md"><strong>ACKO</strong></a><br><a href="../browse/shots-15.md#entry-1525">ACKO Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-15.md#entry-1524">Duolingo Moved Down a League Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/video.mp4"><img src="../library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-15.md#entry-1485">Google Lens Border Gradient Pulse Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/video.mp4"><img src="../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cobot-10ec2a14.md"><strong>Cobot</strong></a><br><a href="../browse/shots-15.md#entry-1484">Cobot Toast Expand Shrink Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/video.mp4"><img src="../library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-15.md#entry-1481">Spielwerk Swipe to Play Games Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1480-cred-tab-icons-animation/video.mp4"><img src="../library/by-app/CRED/shots/1480-cred-tab-icons-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-15.md#entry-1480">CRED Tab Icons Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/video.mp4"><img src="../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-h-m-61e49403.md"><strong>H&amp;M</strong></a><br><a href="../browse/shots-15.md#entry-1183965233">H&amp;M Header Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4"><img src="../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-orbit-b6c22d03.md"><strong>Orbit</strong></a><br><a href="../browse/shots-15.md#entry-1931009321">Orbit Header Icons Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ben%20Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/video.mp4"><img src="../library/by-app/Ben%20Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ben-journal-b920951f.md"><strong>Ben Journal</strong></a><br><a href="../browse/shots-15.md#entry-1547576687">Ben Journal Pull Down Morph to List Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1792-duolingo-earn-xp-weekend-quest-sculpture-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1792-duolingo-earn-xp-weekend-quest-sculpture-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-15.md#entry-1240638891">Duolingo Earn XP Weekend Quest Sculpture Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BON/shots/1786-bon-splash/video.mp4"><img src="../library/by-app/BON/shots/1786-bon-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bon-eb686c39.md"><strong>BON</strong></a><br><a href="../browse/shots-15.md#entry-1017480859">BON Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1697-namma-yatri-book-cab-3d-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1697-namma-yatri-book-cab-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-15.md#entry-1373445134">Namma Yatri Book Cab 3D Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Liquid%20Cats/shots/1680-liquid-cats-fill-up-animation/video.mp4"><img src="../library/by-app/Liquid%20Cats/shots/1680-liquid-cats-fill-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-liquid-cats-5db4bf91.md"><strong>Liquid Cats</strong></a><br><a href="../browse/shots-15.md#entry-1854477454">Liquid Cats Fill Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4"><img src="../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-play-5d12bd53.md"><strong>Play</strong></a><br><a href="../browse/shots-15.md#entry-1411490498">Play Swipe to Add and View Layers</a></td><td width="33%" valign="top"><a href="../library/by-app/Luma/shots/0020-luma-splash/video.mp4"><img src="../library/by-app/Luma/shots/0020-luma-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luma-c202f0fb.md"><strong>Luma</strong></a><br><a href="../browse/shots-15.md#entry-1003411745">Luma Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/video.mp4"><img src="../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitwoody-9d6ddba0.md"><strong>FitWoody</strong></a><br><a href="../browse/shots-15.md#entry-1519686965">FitWoody Analysis Icon Scale Pulse Circular Rotation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Things%203/shots/1645-things-3-drag-to-create-to-do-interaction/video.mp4"><img src="../library/by-app/Things%203/shots/1645-things-3-drag-to-create-to-do-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-things-3-27b318a2.md"><strong>Things 3</strong></a><br><a href="../browse/shots-15.md#entry-1926076783">Things 3 Drag to Create To-Do Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4"><img src="../library/by-app/Pika/shots/1644-pika-video-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pika-59a3960b.md"><strong>Pika</strong></a><br><a href="../browse/shots-15.md#entry-1382985478">Pika Video Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/video.mp4"><img src="../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-15.md#entry-1016576245">Must Feed Preview Cards Snap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-15.md#entry-1892277718">Instagram Reels on Maps Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/video.mp4"><img src="../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-movies-bf07bf4f.md"><strong>Queue · Movies</strong></a><br><a href="../browse/shots-15.md#entry-1421888499">Queue Swipe Up to Spin Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-15.md#entry-1211154797">Grok Pull Down to Go Back Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-15.md#entry-1540973130">Apple Photographic Styles Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/video.mp4"><img src="../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-15.md#entry-1088232814">Timepage Rain Alert Umbrella Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ACKO/shots/1525-acko-splash/video.mp4"><img src="../library/by-app/ACKO/shots/1525-acko-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-acko-528436eb.md"><strong>ACKO</strong></a><br><a href="../browse/shots-15.md#entry-1926306452">ACKO Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-15.md#entry-1006217695">Duolingo Moved Down a League Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/video.mp4"><img src="../library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-15.md#entry-1621433459">Google Lens Border Gradient Pulse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/video.mp4"><img src="../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cobot-10ec2a14.md"><strong>Cobot</strong></a><br><a href="../browse/shots-15.md#entry-1714813952">Cobot Toast Expand Shrink Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/video.mp4"><img src="../library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-15.md#entry-1056321945">Spielwerk Swipe to Play Games Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1480-cred-tab-icons-animation/video.mp4"><img src="../library/by-app/CRED/shots/1480-cred-tab-icons-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-15.md#entry-1262924467">CRED Tab Icons Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [12](shots-12.md)　 [13](shots-13.md)　 [14](shots-14.md)　 **15**　 [16](shots-16.md)　 [17](shots-17.md)　 [18](shots-18.md)　 [91](shots-91.md)
 
-## Entry 1863
+<a id="entry-1863"></a>
+## Entry 1183965233
 
 **H&amp;M Header Swipe Interaction**　 ·　 [Play video](../library/by-app/H%26M/shots/1863-h-m-header-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.0 s
 
-[Design guide](../guides/shots/1863/DESIGN.md) · [App design](../guides/apps/h-m-61e49403/DESIGN.md)
+[Design guide](../guides/references/1183965233/DESIGN.md) · [App design](../guides/apps/h-m-61e49403/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “H&M Header Swipe Interaction” for my current project. Read Shots ID 1863 in library/index/shots.json and inspect library/by-app/H&M/shots/1863-h-m-header-swipe-interaction/video.mp4. Review guides/shots/1863/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “H&M Header Swipe Interaction” for my current project. Look up OpenUI reference 1183965233 in library/index/shots.json and inspect library/by-app/H&M/shots/1863-h-m-header-swipe-interaction/video.mp4. Review guides/references/1183965233/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The interaction uses a vertical swipe gesture to page through a series of full-b
 
 </details>
 
-## Entry 1834
+<a id="entry-1834"></a>
+## Entry 1931009321
 
 **Orbit Header Icons Spin Animation**　 ·　 [Play video](../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.6 s
 
-[Design guide](../guides/shots/1834/DESIGN.md) · [App design](../guides/apps/orbit-b6c22d03/DESIGN.md)
+[Design guide](../guides/references/1931009321/DESIGN.md) · [App design](../guides/apps/orbit-b6c22d03/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Orbit Header Icons Spin Animation” for my current project. Read Shots ID 1834 in library/index/shots.json and inspect library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4. Review guides/shots/1834/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Orbit Header Icons Spin Animation” for my current project. Look up OpenUI reference 1931009321 in library/index/shots.json and inspect library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4. Review guides/references/1931009321/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ A delightful micro-interaction in the Orbit app header. When the user taps the c
 
 </details>
 
-## Entry 1812
+<a id="entry-1812"></a>
+## Entry 1547576687
 
 **Ben Journal Pull Down Morph to List Interaction**　 ·　 [Play video](../library/by-app/Ben%20Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 1.6 s
 
-[Design guide](../guides/shots/1812/DESIGN.md) · [App design](../guides/apps/ben-journal-b920951f/DESIGN.md)
+[Design guide](../guides/references/1547576687/DESIGN.md) · [App design](../guides/apps/ben-journal-b920951f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ben Journal Pull Down Morph to List Interaction” for my current project. Read Shots ID 1812 in library/index/shots.json and inspect library/by-app/Ben Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/video.mp4. Review guides/shots/1812/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ben Journal Pull Down Morph to List Interaction” for my current project. Look up OpenUI reference 1547576687 in library/index/shots.json and inspect library/by-app/Ben Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/video.mp4. Review guides/references/1547576687/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction demonstrates a seamless transition between a focused daily dash
 
 </details>
 
-## Entry 1792
+<a id="entry-1792"></a>
+## Entry 1240638891
 
 **Duolingo Earn XP Weekend Quest Sculpture Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1792-duolingo-earn-xp-weekend-quest-sculpture-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.9 s
 
-[Design guide](../guides/shots/1792/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1240638891/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Earn XP Weekend Quest Sculpture Pop Animation” for my current project. Read Shots ID 1792 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1792-duolingo-earn-xp-weekend-quest-sculpture-pop-animation/video.mp4. Review guides/shots/1792/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Earn XP Weekend Quest Sculpture Pop Animation” for my current project. Look up OpenUI reference 1240638891 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1792-duolingo-earn-xp-weekend-quest-sculpture-pop-animation/video.mp4. Review guides/references/1240638891/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon loading the Weekend Quest screen, the stone Duo sculpture triggers a deligh
 
 </details>
 
-## Entry 1786
+<a id="entry-1786"></a>
+## Entry 1017480859
 
 **BON Splash**　 ·　 [Play video](../library/by-app/BON/shots/1786-bon-splash/video.mp4)　 ·　 2160 × 2160　 ·　 3.1 s
 
-[Design guide](../guides/shots/1786/DESIGN.md) · [App design](../guides/apps/bon-eb686c39/DESIGN.md)
+[Design guide](../guides/references/1017480859/DESIGN.md) · [App design](../guides/apps/bon-eb686c39/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BON Splash” for my current project. Read Shots ID 1786 in library/index/shots.json and inspect library/by-app/BON/shots/1786-bon-splash/video.mp4. Review guides/shots/1786/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BON Splash” for my current project. Look up OpenUI reference 1017480859 in library/index/shots.json and inspect library/by-app/BON/shots/1786-bon-splash/video.mp4. Review guides/references/1017480859/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon app launch, a small white flower icon on a black background rapidly scales 
 
 </details>
 
-## Entry 1697
+<a id="entry-1697"></a>
+## Entry 1373445134
 
 **Namma Yatri Book Cab 3D Animation**　 ·　 [Play video](../library/by-app/Namma%20Yatri/shots/1697-namma-yatri-book-cab-3d-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1697/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
+[Design guide](../guides/references/1373445134/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Book Cab 3D Animation” for my current project. Read Shots ID 1697 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1697-namma-yatri-book-cab-3d-animation/video.mp4. Review guides/shots/1697/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Book Cab 3D Animation” for my current project. Look up OpenUI reference 1373445134 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1697-namma-yatri-book-cab-3d-animation/video.mp4. Review guides/references/1373445134/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ On the map screen, a 3D auto-rickshaw illustration sits on the route. After a br
 
 </details>
 
-## Entry 1680
+<a id="entry-1680"></a>
+## Entry 1854477454
 
 **Liquid Cats Fill Up Animation**　 ·　 [Play video](../library/by-app/Liquid%20Cats/shots/1680-liquid-cats-fill-up-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.6 s
 
-[Design guide](../guides/shots/1680/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
+[Design guide](../guides/references/1854477454/DESIGN.md) · [App design](../guides/apps/liquid-cats-5db4bf91/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Fill Up Animation” for my current project. Read Shots ID 1680 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1680-liquid-cats-fill-up-animation/video.mp4. Review guides/shots/1680/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Liquid Cats Fill Up Animation” for my current project. Look up OpenUI reference 1854477454 in library/index/shots.json and inspect library/by-app/Liquid Cats/shots/1680-liquid-cats-fill-up-animation/video.mp4. Review guides/references/1854477454/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ Upon tapping to log a drink, the cat-shaped container dynamically fills with a w
 
 </details>
 
-## Entry 0200
+<a id="entry-0200"></a>
+## Entry 1411490498
 
 **Play Swipe to Add and View Layers**　 ·　 [Play video](../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/0200/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
+[Design guide](../guides/references/1411490498/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Play Swipe to Add and View Layers” for my current project. Read Shots ID 0200 in library/index/shots.json and inspect library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4. Review guides/shots/0200/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Play Swipe to Add and View Layers” for my current project. Look up OpenUI reference 1411490498 in library/index/shots.json and inspect library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4. Review guides/references/1411490498/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ In this mobile design editor, swiping from the right edge of the screen scales d
 
 </details>
 
-## Entry 0020
+<a id="entry-0020"></a>
+## Entry 1003411745
 
 **Luma Splash**　 ·　 [Play video](../library/by-app/Luma/shots/0020-luma-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/0020/DESIGN.md) · [App design](../guides/apps/luma-c202f0fb/DESIGN.md)
+[Design guide](../guides/references/1003411745/DESIGN.md) · [App design](../guides/apps/luma-c202f0fb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luma Splash” for my current project. Read Shots ID 0020 in library/index/shots.json and inspect library/by-app/Luma/shots/0020-luma-splash/video.mp4. Review guides/shots/0020/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luma Splash” for my current project. Look up OpenUI reference 1003411745 in library/index/shots.json and inspect library/by-app/Luma/shots/0020-luma-splash/video.mp4. Review guides/references/1003411745/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The interaction begins with a pulsing, glowing star logo centered on a white scr
 
 </details>
 
-## Entry 1675
+<a id="entry-1675"></a>
+## Entry 1519686965
 
 **FitWoody Analysis Icon Scale Pulse Circular Rotation Animation**　 ·　 [Play video](../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.8 s
 
-[Design guide](../guides/shots/1675/DESIGN.md) · [App design](../guides/apps/fitwoody-9d6ddba0/DESIGN.md)
+[Design guide](../guides/references/1519686965/DESIGN.md) · [App design](../guides/apps/fitwoody-9d6ddba0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FitWoody Analysis Icon Scale Pulse Circular Rotation Animation” for my current project. Read Shots ID 1675 in library/index/shots.json and inspect library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/video.mp4. Review guides/shots/1675/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FitWoody Analysis Icon Scale Pulse Circular Rotation Animation” for my current project. Look up OpenUI reference 1519686965 in library/index/shots.json and inspect library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/video.mp4. Review guides/references/1519686965/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Upon entering the analysis screen, a circular network of health icons animates i
 
 </details>
 
-## Entry 1645
+<a id="entry-1645"></a>
+## Entry 1926076783
 
 **Things 3 Drag to Create To-Do Interaction**　 ·　 [Play video](../library/by-app/Things%203/shots/1645-things-3-drag-to-create-to-do-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.6 s
 
-[Design guide](../guides/shots/1645/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md)
+[Design guide](../guides/references/1926076783/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Things 3 Drag to Create To-Do Interaction” for my current project. Read Shots ID 1645 in library/index/shots.json and inspect library/by-app/Things 3/shots/1645-things-3-drag-to-create-to-do-interaction/video.mp4. Review guides/shots/1645/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Things 3 Drag to Create To-Do Interaction” for my current project. Look up OpenUI reference 1926076783 in library/index/shots.json and inspect library/by-app/Things 3/shots/1645-things-3-drag-to-create-to-do-interaction/video.mp4. Review guides/references/1926076783/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The floating action button (FAB) in the bottom right corner morphs into a struct
 
 </details>
 
-## Entry 1644
+<a id="entry-1644"></a>
+## Entry 1382985478
 
 **Pika Video Onboarding**　 ·　 [Play video](../library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4)　 ·　 2160 × 2160　 ·　 10.6 s
 
-[Design guide](../guides/shots/1644/DESIGN.md) · [App design](../guides/apps/pika-59a3960b/DESIGN.md)
+[Design guide](../guides/references/1382985478/DESIGN.md) · [App design](../guides/apps/pika-59a3960b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pika Video Onboarding” for my current project. Read Shots ID 1644 in library/index/shots.json and inspect library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4. Review guides/shots/1644/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pika Video Onboarding” for my current project. Look up OpenUI reference 1382985478 in library/index/shots.json and inspect library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4. Review guides/references/1382985478/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The onboarding screen for Pika displays a continuous, looping sequence of divers
 
 </details>
 
-## Entry 1609
+<a id="entry-1609"></a>
+## Entry 1016576245
 
 **Must Feed Preview Cards Snap Interaction**　 ·　 [Play video](../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.4 s
 
-[Design guide](../guides/shots/1609/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
+[Design guide](../guides/references/1016576245/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Feed Preview Cards Snap Interaction” for my current project. Read Shots ID 1609 in library/index/shots.json and inspect library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/video.mp4. Review guides/shots/1609/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Feed Preview Cards Snap Interaction” for my current project. Look up OpenUI reference 1016576245 in library/index/shots.json and inspect library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/video.mp4. Review guides/references/1016576245/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ In the Must app, scrolling through the &#x27;New and trending&#x27; feed feature
 
 </details>
 
-## Entry 1580
+<a id="entry-1580"></a>
+## Entry 1892277718
 
 **Instagram Reels on Maps Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/shots/1580/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1892277718/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Reels on Maps Interaction” for my current project. Read Shots ID 1580 in library/index/shots.json and inspect library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/video.mp4. Review guides/shots/1580/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Reels on Maps Interaction” for my current project. Look up OpenUI reference 1892277718 in library/index/shots.json and inspect library/by-app/Instagram/shots/1580-instagram-reels-on-maps-interaction/video.mp4. Review guides/references/1892277718/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This interaction demonstrates how Instagram transitions from a map-based discove
 
 </details>
 
-## Entry 1570
+<a id="entry-1570"></a>
+## Entry 1421888499
 
 **Queue Swipe Up to Spin Interaction**　 ·　 [Play video](../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 29.4 s
 
-[Design guide](../guides/shots/1570/DESIGN.md) · [App design](../guides/apps/queue-movies-bf07bf4f/DESIGN.md)
+[Design guide](../guides/references/1421888499/DESIGN.md) · [App design](../guides/apps/queue-movies-bf07bf4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Swipe Up to Spin Interaction” for my current project. Read Shots ID 1570 in library/index/shots.json and inspect library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/video.mp4. Review guides/shots/1570/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Swipe Up to Spin Interaction” for my current project. Look up OpenUI reference 1421888499 in library/index/shots.json and inspect library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/video.mp4. Review guides/references/1421888499/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The interaction centers on a theater-inspired wheel at the bottom of the screen.
 
 </details>
 
-## Entry 1541
+<a id="entry-1541"></a>
+## Entry 1211154797
 
 **Grok Pull Down to Go Back Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/1541/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1211154797/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Pull Down to Go Back Interaction” for my current project. Read Shots ID 1541 in library/index/shots.json and inspect library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4. Review guides/shots/1541/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Pull Down to Go Back Interaction” for my current project. Look up OpenUI reference 1211154797 in library/index/shots.json and inspect library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4. Review guides/references/1211154797/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ The interaction starts with a tap on a gallery card, which triggers a shared-ele
 
 </details>
 
-## Entry 1533
+<a id="entry-1533"></a>
+## Entry 1540973130
 
 **Apple Photographic Styles Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.4 s
 
-[Design guide](../guides/shots/1533/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1540973130/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Photographic Styles Carousel Swipe Interaction” for my current project. Read Shots ID 1533 in library/index/shots.json and inspect library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/video.mp4. Review guides/shots/1533/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Photographic Styles Carousel Swipe Interaction” for my current project. Look up OpenUI reference 1540973130 in library/index/shots.json and inspect library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/video.mp4. Review guides/references/1540973130/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This interaction demonstrates a setup flow within iOS camera settings. Tapping a
 
 </details>
 
-## Entry 1530
+<a id="entry-1530"></a>
+## Entry 1088232814
 
 **Timepage Rain Alert Umbrella Animation**　 ·　 [Play video](../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1530/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/references/1088232814/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Rain Alert Umbrella Animation” for my current project. Read Shots ID 1530 in library/index/shots.json and inspect library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/video.mp4. Review guides/shots/1530/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Rain Alert Umbrella Animation” for my current project. Look up OpenUI reference 1088232814 in library/index/shots.json and inspect library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/video.mp4. Review guides/references/1088232814/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ In the Timepage rain alerts setup, users navigate between different rain intensi
 
 </details>
 
-## Entry 1525
+<a id="entry-1525"></a>
+## Entry 1926306452
 
 **ACKO Splash**　 ·　 [Play video](../library/by-app/ACKO/shots/1525-acko-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/1525/DESIGN.md) · [App design](../guides/apps/acko-528436eb/DESIGN.md)
+[Design guide](../guides/references/1926306452/DESIGN.md) · [App design](../guides/apps/acko-528436eb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ACKO Splash” for my current project. Read Shots ID 1525 in library/index/shots.json and inspect library/by-app/ACKO/shots/1525-acko-splash/video.mp4. Review guides/shots/1525/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ACKO Splash” for my current project. Look up OpenUI reference 1926306452 in library/index/shots.json and inspect library/by-app/ACKO/shots/1525-acko-splash/video.mp4. Review guides/references/1926306452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Upon launching the app, the 3D brand symbol settles at the center of a dark grad
 
 </details>
 
-## Entry 1524
+<a id="entry-1524"></a>
+## Entry 1006217695
 
 **Duolingo Moved Down a League Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1524/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1006217695/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Moved Down a League Animation” for my current project. Read Shots ID 1524 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/video.mp4. Review guides/shots/1524/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Moved Down a League Animation” for my current project. Look up OpenUI reference 1006217695 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1524-duolingo-moved-down-a-league-animation/video.mp4. Review guides/references/1006217695/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ When navigating to the league results screen, the central intact stone trophy sh
 
 </details>
 
-## Entry 1485
+<a id="entry-1485"></a>
+## Entry 1621433459
 
 **Google Lens Border Gradient Pulse Animation**　 ·　 [Play video](../library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/1485/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/references/1621433459/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Lens Border Gradient Pulse Animation” for my current project. Read Shots ID 1485 in library/index/shots.json and inspect library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/video.mp4. Review guides/shots/1485/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Lens Border Gradient Pulse Animation” for my current project. Look up OpenUI reference 1621433459 in library/index/shots.json and inspect library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/video.mp4. Review guides/references/1621433459/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ This interaction features a thin, vibrant gradient border that traces the entire
 
 </details>
 
-## Entry 1484
+<a id="entry-1484"></a>
+## Entry 1714813952
 
 **Cobot Toast Expand Shrink Interaction**　 ·　 [Play video](../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/1484/DESIGN.md) · [App design](../guides/apps/cobot-10ec2a14/DESIGN.md)
+[Design guide](../guides/references/1714813952/DESIGN.md) · [App design](../guides/apps/cobot-10ec2a14/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cobot Toast Expand Shrink Interaction” for my current project. Read Shots ID 1484 in library/index/shots.json and inspect library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/video.mp4. Review guides/shots/1484/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cobot Toast Expand Shrink Interaction” for my current project. Look up OpenUI reference 1714813952 in library/index/shots.json and inspect library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/video.mp4. Review guides/references/1714813952/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ When an authentication error occurs, a prominent rounded toast notification is p
 
 </details>
 
-## Entry 1481
+<a id="entry-1481"></a>
+## Entry 1056321945
 
 **Spielwerk Swipe to Play Games Interaction**　 ·　 [Play video](../library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 22.2 s
 
-[Design guide](../guides/shots/1481/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
+[Design guide](../guides/references/1056321945/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Swipe to Play Games Interaction” for my current project. Read Shots ID 1481 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/video.mp4. Review guides/shots/1481/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spielwerk Swipe to Play Games Interaction” for my current project. Look up OpenUI reference 1056321945 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/video.mp4. Review guides/references/1056321945/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ The interaction features a full-screen vertical feed of mini-games. Users naviga
 
 </details>
 
-## Entry 1480
+<a id="entry-1480"></a>
+## Entry 1262924467
 
 **CRED Tab Icons Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1480-cred-tab-icons-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.6 s
 
-[Design guide](../guides/shots/1480/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1262924467/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Tab Icons Animation” for my current project. Read Shots ID 1480 in library/index/shots.json and inspect library/by-app/CRED/shots/1480-cred-tab-icons-animation/video.mp4. Review guides/shots/1480/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Tab Icons Animation” for my current project. Look up OpenUI reference 1262924467 in library/index/shots.json and inspect library/by-app/CRED/shots/1480-cred-tab-icons-animation/video.mp4. Review guides/references/1262924467/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

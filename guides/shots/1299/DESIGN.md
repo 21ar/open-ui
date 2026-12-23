@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1299)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1982032524)
 
-# Shots 1299 · Honk Chat Theme Picker Interaction
+# Shots 1982032524 · Honk Chat Theme Picker Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1299-honk-chat-theme-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1299-honk-chat-theme-picker-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0292 · Telegram Chat Emoji Reaction · Poster
+# Shots 1419652751 · Telegram Chat Emoji Reaction · Poster
 
 <img src="../../../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0292 · Telegram Chat Emoji Reaction](../../shots/0292/DESIGN.md)
+- Poster · [Shots 1419652751 · Telegram Chat Emoji Reaction](../../references/1419652751/DESIGN.md)
 
 When a user long-presses a chat message, the background dims and blurs while a context menu slides up from the bottom and a row of emoji reactions scales up above the message. Tapping an emoji (like the fire emoji) dismisses the menu and triggers a dramatic, full-screen animated effect. Large, stylized fire graphics erupt from the bottom of the screen, floating upwards with playful physics and varying scales before fading out, providing a highly delightful and expressive feedback loop.
 

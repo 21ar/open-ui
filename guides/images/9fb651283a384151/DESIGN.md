@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Visitors](../../apps/visitors-f8f3b6f9/DESIGN.md)
-- Supporting image · [App Sites 046 · Visitors 3D Globe Interaction](../../appsites/046/DESIGN.md)
+- Supporting image · [App Sites 3769060802 · Visitors 3D Globe Interaction](../../references/3769060802/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

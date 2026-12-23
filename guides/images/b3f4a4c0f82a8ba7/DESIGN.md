@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [P.A.C.](../../apps/p-a-c-9bb0e345/DESIGN.md)
-- Supporting image · [Motion 106 · P.A.C. by Polar](../../motion/106/DESIGN.md)
+- Supporting image · [Motion 4560214465 · P.A.C. by Polar](../../references/4560214465/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

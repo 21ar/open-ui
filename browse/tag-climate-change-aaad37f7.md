@@ -2,4 +2,4 @@
 
 # Climate Change
 
-- Motion · [Brandmelder by NEW STANDARD.S](motion-2.md#entry-070)
+- Motion · [Brandmelder by NEW STANDARD.S](motion-2.md#entry-4755896443)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1300)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1373947588)
 
-# Shots 1300 · Honk Delete Account Sheet Stack Interaction
+# Shots 1373947588 · Honk Delete Account Sheet Stack Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/video.mp4)
 

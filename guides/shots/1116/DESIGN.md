@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1116)
+[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1491009155)
 
-# Shots 1116 · GO Club Pulse Loading Animation
+# Shots 1491009155 · GO Club Pulse Loading Animation
 
 [<img src="../../../library/by-app/GO%20Club/shots/1116-go-club-pulse-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/GO%20Club/shots/1116-go-club-pulse-loading-animation/video.mp4)
 

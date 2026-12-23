@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0605)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1472871852)
 
-# Shots 0605 · Spotify Clips Touchpoint Nudge Animation
+# Shots 1472871852 · Spotify Clips Touchpoint Nudge Animation
 
 [<img src="../../../library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/video.mp4)
 

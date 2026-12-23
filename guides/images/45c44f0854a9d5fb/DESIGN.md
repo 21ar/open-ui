@@ -1,4 +1,4 @@
-# Shots 0495 · Blinkit Tab Icon Animation · Poster
+# Shots 1119296000 · Blinkit Tab Icon Animation · Poster
 
 <img src="../../../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0495 · Blinkit Tab Icon Animation](../../shots/0495/DESIGN.md)
+- Poster · [Shots 1119296000 · Blinkit Tab Icon Animation](../../references/1119296000/DESIGN.md)
 
 A set of delightful micro-interactions for a bottom navigation bar. When a tab is tapped, its icon undergoes a unique, springy animation: the Home icon bounces with a yellow background reveal, the Order Again bag stretches and squishes, the Categories grid rotates and scales, and the Print icon ejects a tiny sheet of paper. Unselected icons transition back to their static, outline states smoothly.
 

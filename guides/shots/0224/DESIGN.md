@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0224)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1810394584)
 
-# Shots 0224 · Brilliant Onboarding
+# Shots 1810394584 · Brilliant Onboarding
 
 [<img src="../../../library/by-app/Brilliant/shots/0224-brilliant-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/0224-brilliant-onboarding/video.mp4)
 

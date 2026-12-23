@@ -1,4 +1,4 @@
-# Motion 087 · Shuffle by Roleplay · Poster
+# Motion 4625766313 · Shuffle by Roleplay · Poster
 
 <img src="../../../library/by-app/Shuffle/motion/087-shuffle-by-roleplay/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 087 · Shuffle by Roleplay](../../motion/087/DESIGN.md)
+- Poster · [Motion 4625766313 · Shuffle by Roleplay](../../references/4625766313/DESIGN.md)
 
 The Shuffle identity centers on a stylized running figure icon and a bold rounded sans-serif wordmark set in electric magenta over deep plum. Motion is driven by playful typography reveals where characters shift rapidly into place, complemented by ticking dashboard metrics, illuminated 3D environmental signage, and street-level billboard displays.
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Reset/motion/090-reset-by-studio-kiln/video.mp4"><img src="../library/by-app/Reset/motion/090-reset-by-studio-kiln/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-reset-44c57abd.md"><strong>Reset</strong></a><br><a href="../browse/motion.md#entry-090">Reset by Studio Kiln</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Reset/motion/090-reset-by-studio-kiln/video.mp4"><img src="../library/by-app/Reset/motion/090-reset-by-studio-kiln/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-reset-44c57abd.md"><strong>Reset</strong></a><br><a href="../browse/motion.md#entry-4013800047">Reset by Studio Kiln</a></td></tr>
 </table>
 

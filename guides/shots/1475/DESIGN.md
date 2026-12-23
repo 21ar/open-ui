@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1475)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1337928887)
 
-# Shots 1475 · Duolingo Pearl League Reveal Animation
+# Shots 1337928887 · Duolingo Pearl League Reveal Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1475-duolingo-pearl-league-reveal-animation/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Four Seasons is a travel app for guests to connect with hotels and resorts worldwide. The interface features interactive onboarding tutorials with animated hand indicators and sliding menu gestures.
 
+**OpenUI reference:** 2394834357
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 12.02 s
@@ -16,11 +18,11 @@ Button (1) · Drag (1) · Fade (1) · Get Started (1) · Hold (1) · Icon (1) ·
 
 ## Input and response
 
-- [Shots 0745](../../shots/0745/DESIGN.md) · In the first step, an animated hand indicator performs a horizontal swipe gesture to demonstrate sliding through a floating icon menu.
+- [Shots 1964063703](../../references/1964063703/DESIGN.md) · In the first step, an animated hand indicator performs a horizontal swipe gesture to demonstrate sliding through a floating icon menu.
 
 ## Patterns to study
 
-### [Four Seasons Navigation Gestures Tip](../../shots/0745/DESIGN.md)
+### [Four Seasons Navigation Gestures Tip](../../references/1964063703/DESIGN.md)
 
 [<img src="../../../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/image-0.png" width="184" alt="Reference">](../../../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#2B2828` `#261D1A` `#353637`
 
 ## All examples
 
-- [Shots 0745 · Four Seasons Navigation Gestures Tip](../../shots/0745/DESIGN.md) · [Video](../../../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/video.mp4)
+- [Shots 1964063703 · Four Seasons Navigation Gestures Tip](../../references/1964063703/DESIGN.md) · [Video](../../../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/video.mp4)

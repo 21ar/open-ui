@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0064)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1194659736)
 
-# Shots 0064 · Arc Search Fidget Spinner
+# Shots 1194659736 · Arc Search Fidget Spinner
 
 [<img src="../../../library/by-app/Arc%20Search/shots/0064-arc-search-fidget-spinner/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/0064-arc-search-fidget-spinner/video.mp4)
 

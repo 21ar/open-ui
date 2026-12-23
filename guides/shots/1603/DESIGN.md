@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Arts &amp; Culture](../../apps/google-arts-culture-05d46d4a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1603)
+[Open UI](../../../README.md) · [Google Arts &amp; Culture](../../apps/google-arts-culture-05d46d4a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1564170355)
 
-# Shots 1603 · Google Arts &amp; Culture Cards Slide and Pop Animation
+# Shots 1564170355 · Google Arts &amp; Culture Cards Slide and Pop Animation
 
 [<img src="../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0058 · Offsuit Stake Buy In Slider · Poster
+# Shots 1196949270 · Offsuit Stake Buy In Slider · Poster
 
 <img src="../../../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0058 · Offsuit Stake Buy In Slider](../../shots/0058/DESIGN.md)
+- Poster · [Shots 1196949270 · Offsuit Stake Buy In Slider](../../references/1196949270/DESIGN.md)
 
 This interaction features a horizontal slider with minimalist tick marks that the user scrubs to adjust game stakes and buy-in limits. As the user drags left or right, the text values update instantly, and the text color smoothly transitions from a clean white for low stakes to an intense red-pink gradient for high stakes. The tick marks slide horizontally with a light springiness, providing tactile visual feedback that communicates the scale of the stakes.
 

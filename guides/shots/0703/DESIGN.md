@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0703)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1050071814)
 
-# Shots 0703 · Swiggy Tip Delivery Partners Diwali Theme Animation
+# Shots 1050071814 · Swiggy Tip Delivery Partners Diwali Theme Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/0703-swiggy-tip-delivery-partners-diwali-theme-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0703-swiggy-tip-delivery-partners-diwali-theme-animation/video.mp4)
 

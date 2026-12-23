@@ -1,4 +1,4 @@
-# Shots 2089 · Sudoku Select Level Interaction · Poster
+# Shots 1067735088 · Sudoku Select Level Interaction · Poster
 
 <img src="../../../library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2089 · Sudoku Select Level Interaction](../../shots/2089/DESIGN.md)
+- Poster · [Shots 1067735088 · Sudoku Select Level Interaction](../../references/1067735088/DESIGN.md)
 
 In an onboarding or difficulty selection screen, tapping an option simultaneously collapses the previously active card and expands the newly selected card. The active card dynamically animates its height, fades in a descriptive subtitle and checkmark icon, and transitions its background to an accent color unique to that difficulty tier. Surrounding list items fluidly translate along the vertical axis with a subtle spring easing.
 

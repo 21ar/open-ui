@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-0296)
+[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1607622919)
 
-# Shots 0296 · Apple App Store Arcade Previews
+# Shots 1607622919 · Apple App Store Arcade Previews
 
 [<img src="../../../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/image-0.png" width="260" alt="Reference">](../../../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/video.mp4)
 

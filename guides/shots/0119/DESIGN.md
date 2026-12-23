@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Any Distance](../../apps/any-distance-b697d95f/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0119)
+[Open UI](../../../README.md) · [Any Distance](../../apps/any-distance-b697d95f/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1251801025)
 
-# Shots 0119 · Any Distance Badge Showcase
+# Shots 1251801025 · Any Distance Badge Showcase
 
 [<img src="../../../library/by-app/Any%20Distance/shots/0119-any-distance-badge-showcase/image-0.png" width="260" alt="Reference">](../../../library/by-app/Any%20Distance/shots/0119-any-distance-badge-showcase/video.mp4)
 

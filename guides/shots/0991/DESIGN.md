@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0991)
+[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1844831699)
 
-# Shots 0991 · Slack Emoji Reaction Intro Sheet Animation
+# Shots 1844831699 · Slack Emoji Reaction Intro Sheet Animation
 
 [<img src="../../../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/video.mp4)
 

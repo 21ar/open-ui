@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [DOOD](../../apps/dood-8267c8d1/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-2146)
+[Open UI](../../../README.md) · [DOOD](../../apps/dood-8267c8d1/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1179677868)
 
-# Shots 2146 · DOOD Illustrations Swipe on Pricing Interaction
+# Shots 1179677868 · DOOD Illustrations Swipe on Pricing Interaction
 
 [<img src="../../../library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/video.mp4)
 

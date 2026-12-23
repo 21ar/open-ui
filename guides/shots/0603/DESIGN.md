@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0603)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1551351976)
 
-# Shots 0603 · Spotify Swipe Up Tooltip
+# Shots 1551351976 · Spotify Swipe Up Tooltip
 
 [<img src="../../../library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/video.mp4)
 

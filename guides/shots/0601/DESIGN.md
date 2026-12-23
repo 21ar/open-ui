@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0601)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1278155757)
 
-# Shots 0601 · Opal Splash
+# Shots 1278155757 · Opal Splash
 
 [<img src="../../../library/by-app/Opal/shots/0601-opal-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/0601-opal-splash/video.mp4)
 

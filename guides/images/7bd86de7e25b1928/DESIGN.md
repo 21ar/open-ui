@@ -1,4 +1,4 @@
-# Shots 1875 · Flashback Swipe to Tear Image Delete Interaction · Poster
+# Shots 1983327733 · Flashback Swipe to Tear Image Delete Interaction · Poster
 
 <img src="../../../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1875 · Flashback Swipe to Tear Image Delete Interaction](../../shots/1875/DESIGN.md)
+- Poster · [Shots 1983327733 · Flashback Swipe to Tear Image Delete Interaction](../../references/1983327733/DESIGN.md)
 
 Users swipe across a polaroid photo to physically tear it. Tearing the photo triggers a confirmation modal, which leads to a smooth transition to an empty state.
 

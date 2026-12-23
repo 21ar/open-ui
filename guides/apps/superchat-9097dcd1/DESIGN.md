@@ -8,6 +8,8 @@
 
 Superchat helps people chat with AI in a private and secure way. The interface uses springy sliders, color theme previews, and sliding character elements.
 
+**OpenUI reference:** 2715522624
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 4.97 s
@@ -16,17 +18,17 @@ Chat (2) · Text (2) · AI (1) · Apple (1) · Bottom Sheet (1) · Button (1) ·
 
 ## Input and response
 
-- [Shots 0568](../../shots/0568/DESIGN.md) · The user adjusts the message text size using a horizontal slider.
+- [Shots 1031163873](../../references/1031163873/DESIGN.md) · The user adjusts the message text size using a horizontal slider.
 
 ## Patterns to study
 
-### [Superchat Splash](../../shots/0569/DESIGN.md)
+### [Superchat Splash](../../references/1090677313/DESIGN.md)
 
 [<img src="../../../library/by-app/Superchat/shots/0569-superchat-welcome-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4)
 
 Upon launching the app, several Memoji characters slide in from the screen edges to surround a central &#x27;S&#x27; logo. Simultaneously, a clean white onboarding card slides up from the bottom of the screen. The card contains a welcome message, a &#x27;Get started&#x27; button, and legal terms. The entire transition uses a spring-based easing that gives the elements a playful, physical bounce as they settle into their final positions.
 
-### [Superchat Message Text Size Slider](../../shots/0568/DESIGN.md)
+### [Superchat Message Text Size Slider](../../references/1031163873/DESIGN.md)
 
 [<img src="../../../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#131114` `#1B171A` `#F5F7FB`
 
 ## All examples
 
-- [Shots 0569 · Superchat Splash](../../shots/0569/DESIGN.md) · [Video](../../../library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4)
-- [Shots 0568 · Superchat Message Text Size Slider](../../shots/0568/DESIGN.md) · [Video](../../../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4)
+- [Shots 1090677313 · Superchat Splash](../../references/1090677313/DESIGN.md) · [Video](../../../library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4)
+- [Shots 1031163873 · Superchat Message Text Size Slider](../../references/1031163873/DESIGN.md) · [Video](../../../library/by-app/Superchat/shots/0568-superchat-message-text-size-slider/video.mp4)

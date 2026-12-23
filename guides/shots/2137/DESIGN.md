@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2137)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1930968970)
 
-# Shots 2137 · Plasma Card Setup Animation
+# Shots 1930968970 · Plasma Card Setup Animation
 
 [<img src="../../../library/by-app/Plasma/shots/2137-plasma-card-setup-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2137-plasma-card-setup-animation/video.mp4)
 

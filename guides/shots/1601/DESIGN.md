@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1601)
+[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1912069618)
 
-# Shots 1601 · Dropset Subscription Tabs Switch Interaction
+# Shots 1912069618 · Dropset Subscription Tabs Switch Interaction
 
 [<img src="../../../library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/video.mp4)
 

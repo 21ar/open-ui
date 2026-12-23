@@ -8,6 +8,8 @@
 
 Klima is a lifestyle app focused on daily habits. The interactions include onboarding questionnaires with looping background videos, chat bubbles that slide in, and horizontal carousel swipes.
 
+**OpenUI reference:** 2001505335
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 14.27 s
@@ -16,25 +18,25 @@ Button (3) · Fade (3) · Onboarding (3) · Slide (3) · Tap (3) · Text (3) · 
 
 ## Input and response
 
-- [Shots 0403](../../shots/0403/DESIGN.md) · This onboarding flow guides users through Klima&#x27;s features using a horizontal swipe gesture.
-- [Shots 0405](../../shots/0405/DESIGN.md) · Tapping anywhere on the screen triggers a smooth crossfade to a new background video of misty forests, while the &#x27;Tap to start&#x27; prompt fades out and the primary onboarding buttons slide up from the bottom with a gentle ease-out transition.
-- [Shots 0406](../../shots/0406/DESIGN.md) · As the user progresses, chat bubbles and selection cards slide up from the bottom with a staggered, springy motion.
+- [Shots 1369116636](../../references/1369116636/DESIGN.md) · This onboarding flow guides users through Klima&#x27;s features using a horizontal swipe gesture.
+- [Shots 1872701209](../../references/1872701209/DESIGN.md) · Tapping anywhere on the screen triggers a smooth crossfade to a new background video of misty forests, while the &#x27;Tap to start&#x27; prompt fades out and the primary onboarding buttons slide up from the bottom with a gentle ease-out transition.
+- [Shots 1166041358](../../references/1166041358/DESIGN.md) · As the user progresses, chat bubbles and selection cards slide up from the bottom with a staggered, springy motion.
 
 ## Patterns to study
 
-### [Klima Intro Swipes](../../shots/0403/DESIGN.md)
+### [Klima Intro Swipes](../../references/1369116636/DESIGN.md)
 
 [<img src="../../../library/by-app/Klima/shots/0403-klima-intro-swipes/image-0.png" width="184" alt="Reference">](../../../library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4)
 
 This onboarding flow guides users through Klima&#x27;s features using a horizontal swipe gesture. The transition between slides uses a smooth, slightly springy horizontal slide effect. Several slides feature rich content such as looping background videos and isometric 3D device mockups that slide in with subtle parallax. A persistent pagination indicator at the bottom tracks progress, and the final slide transitions to a full-bleed video background with a prominent green &#x27;Sign up&#x27; call-to-action button.
 
-### [Klima Onboarding Chat Interaction](../../shots/0406/DESIGN.md)
+### [Klima Onboarding Chat Interaction](../../references/1166041358/DESIGN.md)
 
 [<img src="../../../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4)
 
 The Klima onboarding flow uses an interactive chat-like questionnaire overlaid on looping background videos that change contextually with each question. As the user progresses, chat bubbles and selection cards slide up from the bottom with a staggered, springy motion. Selecting certain options expands the card to reveal additional explanatory text. At the top, a live carbon footprint counter dynamically ticks up or down, accompanied by a small colored arrow indicating the direction of change. Upon completion, a loading indicator transitions to a results screen where comparison and breakdown bar charts animate upwards with a staggered vertical scale.
 
-### [Klima Splash Background Shuffle](../../shots/0405/DESIGN.md)
+### [Klima Splash Background Shuffle](../../references/1872701209/DESIGN.md)
 
 [<img src="../../../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/image-0.png" width="184" alt="Reference">](../../../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#FDFBFE` `#000001` `#171817`
 
 ## All examples
 
-- [Shots 0406 · Klima Onboarding Chat Interaction](../../shots/0406/DESIGN.md) · [Video](../../../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4)
-- [Shots 0405 · Klima Splash Background Shuffle](../../shots/0405/DESIGN.md) · [Video](../../../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4)
-- [Shots 0403 · Klima Intro Swipes](../../shots/0403/DESIGN.md) · [Video](../../../library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4)
+- [Shots 1166041358 · Klima Onboarding Chat Interaction](../../references/1166041358/DESIGN.md) · [Video](../../../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4)
+- [Shots 1872701209 · Klima Splash Background Shuffle](../../references/1872701209/DESIGN.md) · [Video](../../../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/video.mp4)
+- [Shots 1369116636 · Klima Intro Swipes](../../references/1369116636/DESIGN.md) · [Video](../../../library/by-app/Klima/shots/0403-klima-intro-swipes/video.mp4)

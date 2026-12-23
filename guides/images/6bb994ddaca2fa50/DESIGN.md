@@ -1,4 +1,4 @@
-# Shots 0039 · Pi Splash · Poster
+# Shots 1130035496 · Pi Splash · Poster
 
 <img src="../../../library/by-app/Pi/shots/0039-pi-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0039 · Pi Splash](../../shots/0039/DESIGN.md)
+- Poster · [Shots 1130035496 · Pi Splash](../../references/1130035496/DESIGN.md)
 
 The onboarding flow begins with a clean splash screen that transitions into the first slide featuring a large serif logo and illustration. Swiping to the next slide reveals a central text prompt followed by a staggered, floating entrance of illustrative cards representing use cases. A final swipe brings up the sign-up call to action with a prominent button and illustration, all moving with a smooth, springy horizontal slide.
 

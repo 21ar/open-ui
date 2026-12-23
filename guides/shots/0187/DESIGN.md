@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0187)
+[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1509960067)
 
-# Shots 0187 · Supersonic Set Goals Intro
+# Shots 1509960067 · Supersonic Set Goals Intro
 
 [<img src="../../../library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/video.mp4)
 

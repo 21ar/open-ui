@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Gusto](../../apps/gusto-175d2430/DESIGN.md)
-- Supporting image · [Motion 083 · Gusto by Smith &amp; Diction](../../motion/083/DESIGN.md)
+- Supporting image · [Motion 4616690706 · Gusto by Smith &amp; Diction](../../references/4616690706/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

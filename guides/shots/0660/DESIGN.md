@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Phantom](../../apps/phantom-023f16c0/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0660)
+[Open UI](../../../README.md) · [Phantom](../../apps/phantom-023f16c0/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1212008500)
 
-# Shots 0660 · Phantom Splash to Welcome
+# Shots 1212008500 · Phantom Splash to Welcome
 
 [<img src="../../../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/image-0.png" width="260" alt="Reference">](../../../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4)
 

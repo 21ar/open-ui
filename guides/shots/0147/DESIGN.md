@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-0147)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1201088943)
 
-# Shots 0147 · Monopoly Go Color Wheel Spin
+# Shots 1201088943 · Monopoly Go Color Wheel Spin
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0147-monopoly-go-color-wheel-spin/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0147-monopoly-go-color-wheel-spin/video.mp4)
 

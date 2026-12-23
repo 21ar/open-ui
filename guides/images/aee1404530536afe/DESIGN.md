@@ -1,4 +1,4 @@
-# Shots 0849 · Revolut Welcome 3D Company Coins Flip Animation · Poster
+# Shots 1718572631 · Revolut Welcome 3D Company Coins Flip Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0849 · Revolut Welcome 3D Company Coins Flip Animation](../../shots/0849/DESIGN.md)
+- Poster · [Shots 1718572631 · Revolut Welcome 3D Company Coins Flip Animation](../../references/1718572631/DESIGN.md)
 
 On the Revolut welcome screen, a vertical stack of three 3D coins representing various investable companies continuously rotates. The coins flip along their horizontal axes in a staggered top-to-bottom sequence. Each flip reveals a different company logo on the reverse side, creating a dynamic showcase of investment options. The motion is smooth with a subtle spring-like settling effect at the end of each rotation, set against a dark, minimalist background.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2019)
+[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1423415002)
 
-# Shots 2019 · Pool Importing Screenshots Animation
+# Shots 1423415002 · Pool Importing Screenshots Animation
 
 [<img src="../../../library/by-app/Pool/shots/2019-pool-importing-screenshots-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pool/shots/2019-pool-importing-screenshots-animation/video.mp4)
 

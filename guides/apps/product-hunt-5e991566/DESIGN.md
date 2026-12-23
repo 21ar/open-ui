@@ -8,6 +8,8 @@
 
 Product Hunt is a social network for tech enthusiasts to discover startups and new tools. The interactions use springy element reveals and animated logo transitions.
 
+**OpenUI reference:** 2045217452
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 36.75 s
@@ -16,11 +18,11 @@ Button (1) · Card (1) · Carousel (1) · Fade (1) · Featured (1) · Grow (1) �
 
 ## Input and response
 
-- [Shots 0255](../../shots/0255/DESIGN.md) · The interaction begins with a tap on a featured story card, triggering a loading state.
+- [Shots 1308847363](../../references/1308847363/DESIGN.md) · The interaction begins with a tap on a featured story card, triggering a loading state.
 
 ## Patterns to study
 
-### [Product Hunt Pulse Story](../../shots/0255/DESIGN.md)
+### [Product Hunt Pulse Story](../../references/1308847363/DESIGN.md)
 
 [<img src="../../../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/image-0.png" width="184" alt="Reference">](../../../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#22232F` `#181820`
 
 ## All examples
 
-- [Shots 0255 · Product Hunt Pulse Story](../../shots/0255/DESIGN.md) · [Video](../../../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/video.mp4)
+- [Shots 1308847363 · Product Hunt Pulse Story](../../references/1308847363/DESIGN.md) · [Video](../../../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/video.mp4)

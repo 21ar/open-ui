@@ -14,7 +14,7 @@ Inspect the linked image for color and proportion. · [Image notes](../../images
 
 ## Patterns to study
 
-### [Brightfield by Justified Studio](../../motion/027/DESIGN.md)
+### [Brightfield by Justified Studio](../../references/4106820197/DESIGN.md)
 
 [<img src="../../../library/by-app/Brightfield/motion/027-brightfield-by-justified-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Brightfield/motion/027-brightfield-by-justified-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F2F2F2` `#3E271F` `#4B2A1E`
 
 ## All examples
 
-- [Motion 027 · Brightfield by Justified Studio](../../motion/027/DESIGN.md) · [Video](../../../library/by-app/Brightfield/motion/027-brightfield-by-justified-studio/video.mp4)
+- [Motion 4106820197 · Brightfield by Justified Studio](../../references/4106820197/DESIGN.md) · [Video](../../../library/by-app/Brightfield/motion/027-brightfield-by-justified-studio/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Habitastic](../../apps/habitastic-d0d8c2f7/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1743)
+[Open UI](../../../README.md) · [Habitastic](../../apps/habitastic-d0d8c2f7/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1986908826)
 
-# Shots 1743 · Habitastic Sleep Hours Counter Text Flip Interaction
+# Shots 1986908826 · Habitastic Sleep Hours Counter Text Flip Interaction
 
 [<img src="../../../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/video.mp4)
 

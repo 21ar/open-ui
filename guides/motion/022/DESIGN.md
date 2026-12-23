@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sunday](../../apps/sunday-bc5dd045/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-022)
+[Open UI](../../../README.md) · [Sunday](../../apps/sunday-bc5dd045/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4787613350)
 
-# Motion 022 · Sunday by Standard Projects
+# Motion 4787613350 · Sunday by Standard Projects
 
 [<img src="../../../library/by-app/Sunday/motion/022-sunday-by-standard-projects/image-2.png" width="260" alt="Reference">](../../../library/by-app/Sunday/motion/022-sunday-by-standard-projects/video.mp4)
 

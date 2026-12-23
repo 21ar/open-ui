@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 034](../../appsites/034/DESIGN.md) · Clicking &#x27;VIEW&#x27; on a project card triggers a continuous scale and expand transition where the screen contents zoom out into a full-length, scrollable modal overlay.
+- [App Sites 3275713340](../../references/3275713340/DESIGN.md) · Clicking &#x27;VIEW&#x27; on a project card triggers a continuous scale and expand transition where the screen contents zoom out into a full-length, scrollable modal overlay.
 
 ## Patterns to study
 
-### [Todd Hamilton Retro Mac Page Zoom Interaction](../../appsites/034/DESIGN.md)
+### [Todd Hamilton Retro Mac Page Zoom Interaction](../../references/3275713340/DESIGN.md)
 
 [<img src="../../../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#979DA1` `#D9D9DA`
 
 ## All examples
 
-- [App Sites 034 · Todd Hamilton Retro Mac Page Zoom Interaction](../../appsites/034/DESIGN.md) · [Video](../../../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4)
+- [App Sites 3275713340 · Todd Hamilton Retro Mac Page Zoom Interaction](../../references/3275713340/DESIGN.md) · [Video](../../../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4)

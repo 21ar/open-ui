@@ -1,4 +1,4 @@
-# Shots 0538 · Train Workout Recovery Graph · Poster
+# Shots 1643010002 · Train Workout Recovery Graph · Poster
 
 <img src="../../../library/by-app/Train/shots/0538-train-workout-recovery-graph/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0538 · Train Workout Recovery Graph](../../shots/0538/DESIGN.md)
+- Poster · [Shots 1643010002 · Train Workout Recovery Graph](../../references/1643010002/DESIGN.md)
 
 In this workout tracking app, users swipe horizontally to cycle through different muscle groups. Each swipe transitions to a new card featuring a circular recovery graph. As the new card enters, the circular progress bar dynamically draws itself to the corresponding percentage, changing color from green (fully recovered) to orange and red (needs recovery). Simultaneously, the background gradient shifts color to match the recovery state, and the text elements crossfade and slide into place, creating a highly responsive and visually cohesive tracking experience.
 

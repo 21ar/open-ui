@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0415)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1150393508)
 
-# Shots 0415 · CRED Distance Picker Slider
+# Shots 1150393508 · CRED Distance Picker Slider
 
 [<img src="../../../library/by-app/CRED/shots/0415-cred-distance-picker-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0415-cred-distance-picker-slider/video.mp4)
 

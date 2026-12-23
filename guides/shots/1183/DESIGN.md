@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WintWealth](../../apps/wintwealth-27df40a0/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1183)
+[Open UI](../../../README.md) · [WintWealth](../../apps/wintwealth-27df40a0/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1900734063)
 
-# Shots 1183 · WintWealth Splash Logo Morph Animation
+# Shots 1900734063 · WintWealth Splash Logo Morph Animation
 
 [<img src="../../../library/by-app/WintWealth/shots/1183-wintwealth-splash-logo-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/WintWealth/shots/1183-wintwealth-splash-logo-morph-animation/video.mp4)
 

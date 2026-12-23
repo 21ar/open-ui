@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Moonlitt](../../apps/moonlitt-028c01fa/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1178)
+[Open UI](../../../README.md) · [Moonlitt](../../apps/moonlitt-028c01fa/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1236667765)
 
-# Shots 1178 · Moonlitt Gestures Tooltip
+# Shots 1236667765 · Moonlitt Gestures Tooltip
 
 [<img src="../../../library/by-app/Moonlitt/shots/1178-moonlitt-gestures-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Moonlitt/shots/1178-moonlitt-gestures-tooltip/video.mp4)
 

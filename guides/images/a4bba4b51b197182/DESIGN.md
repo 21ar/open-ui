@@ -1,4 +1,4 @@
-# Shots 1470 · ElevenLabs Model Values Slider Interaction · Poster
+# Shots 1539108185 · ElevenLabs Model Values Slider Interaction · Poster
 
 <img src="../../../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1470 · ElevenLabs Model Values Slider Interaction](../../shots/1470/DESIGN.md)
+- Poster · [Shots 1539108185 · ElevenLabs Model Values Slider Interaction](../../references/1539108185/DESIGN.md)
 
 In the ElevenLabs model settings view, the user drags the Similarity parameter slider thumb from its minimum value (&#x27;Low&#x27;) on the left across the track to the maximum value (&#x27;High&#x27;) on the right. The white indicator pill smoothly tracks the user&#x27;s drag gesture, providing real-time tactile feedback for precise parameter tuning.
 

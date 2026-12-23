@@ -1,4 +1,4 @@
-# Shots 1030 · Jupiter Convert Jewels to Gold Drag Interaction · Poster
+# Shots 1009186680 · Jupiter Convert Jewels to Gold Drag Interaction · Poster
 
 <img src="../../../library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1030 · Jupiter Convert Jewels to Gold Drag Interaction](../../shots/1030/DESIGN.md)
+- Poster · [Shots 1009186680 · Jupiter Convert Jewels to Gold Drag Interaction](../../references/1009186680/DESIGN.md)
 
 Users can drag a red hexagonal jewel badge containing their balance downwards into a gold card container. As the badge is dragged, it follows the finger with springy physics. Upon release over the target area, the badge smoothly merges and fades out, completing the conversion process with a satisfying transition.
 

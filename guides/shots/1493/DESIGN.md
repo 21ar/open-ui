@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1493)
+[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1761313715)
 
-# Shots 1493 · Wise Numbers Scale Up Down Interaction
+# Shots 1761313715 · Wise Numbers Scale Up Down Interaction
 
 [<img src="../../../library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/video.mp4)
 

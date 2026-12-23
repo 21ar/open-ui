@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Wana](../../apps/wana-4b34455f/DESIGN.md)
-- Supporting image · [Motion 085 · Wana by Stout Design, Inc.](../../motion/085/DESIGN.md)
+- Supporting image · [Motion 4896550057 · Wana by Stout Design, Inc.](../../references/4896550057/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

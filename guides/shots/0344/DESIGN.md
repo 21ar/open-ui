@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Assistant](../../apps/google-assistant-b5fd110e/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0344)
+[Open UI](../../../README.md) · [Google Assistant](../../apps/google-assistant-b5fd110e/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1180137445)
 
-# Shots 0344 · Google Assistant Mic Animation
+# Shots 1180137445 · Google Assistant Mic Animation
 
 [<img src="../../../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/video.mp4)
 

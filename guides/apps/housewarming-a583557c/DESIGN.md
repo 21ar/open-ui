@@ -8,6 +8,8 @@
 
 Housewarming is a social networking app for connecting with friends. The interactions feature a quick illustrative splash sequence leading into an onboarding screen.
 
+**OpenUI reference:** 2245955064
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 14.45 s
@@ -16,7 +18,7 @@ Button (1) · Color (1) · Fade (1) · Get Started (1) · Illustration (1) · Lo
 
 ## Patterns to study
 
-### [Housewarming! Splash](../../shots/1592/DESIGN.md)
+### [Housewarming! Splash](../../references/1675133507/DESIGN.md)
 
 [<img src="../../../library/by-app/Housewarming%21/shots/1592-housewarming-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Housewarming%21/shots/1592-housewarming-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#4B92AF` `#000000` `#FDFDFD`
 
 ## All examples
 
-- [Shots 1592 · Housewarming! Splash](../../shots/1592/DESIGN.md) · [Video](../../../library/by-app/Housewarming%21/shots/1592-housewarming-splash/video.mp4)
+- [Shots 1675133507 · Housewarming! Splash](../../references/1675133507/DESIGN.md) · [Video](../../../library/by-app/Housewarming%21/shots/1592-housewarming-splash/video.mp4)

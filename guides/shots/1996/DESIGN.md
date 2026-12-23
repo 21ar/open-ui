@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spark](../../apps/spark-85f5955f/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1996)
+[Open UI](../../../README.md) · [Spark](../../apps/spark-85f5955f/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1461291792)
 
-# Shots 1996 · Spark Streak Flame Animation
+# Shots 1461291792 · Spark Streak Flame Animation
 
 [<img src="../../../library/by-app/Spark/shots/1996-spark-streak-flame-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spark/shots/1996-spark-streak-flame-animation/video.mp4)
 

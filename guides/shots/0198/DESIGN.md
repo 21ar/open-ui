@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airchat](../../apps/airchat-511b8297/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0198)
+[Open UI](../../../README.md) · [Airchat](../../apps/airchat-511b8297/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1903852759)
 
-# Shots 0198 · Airchat Reply Sheet
+# Shots 1903852759 · Airchat Reply Sheet
 
 [<img src="../../../library/by-app/Airchat/shots/0198-airchat-reply-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airchat/shots/0198-airchat-reply-sheet/video.mp4)
 

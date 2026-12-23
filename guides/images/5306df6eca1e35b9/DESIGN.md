@@ -1,4 +1,4 @@
-# Shots 0083 · Gentler Streak Monthly Recap Detail · Poster
+# Shots 1928132682 · Gentler Streak Monthly Recap Detail · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/0083-gentler-streak-monthly-recap-detail/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0083 · Gentler Streak Monthly Recap Detail](../../shots/0083/DESIGN.md)
+- Poster · [Shots 1928132682 · Gentler Streak Monthly Recap Detail](../../references/1928132682/DESIGN.md)
 
 Upon tapping the monthly recap card, a smooth transition opens the detail view. As the user scrolls down, fitness metrics are revealed using playful, engaging animations: a grid of colored activity dots scales up with a staggered delay, calorie-equivalent food emojis pop into view row-by-row with a bouncy spring, and horizontal progress bars smoothly animate their widths from left to right. These scroll-triggered micro-interactions make digesting monthly fitness data feel rewarding and interactive.
 

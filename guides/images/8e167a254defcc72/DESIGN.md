@@ -1,4 +1,4 @@
-# Shots 1192 · Superlist Onboarding AI Making Animation · Poster
+# Shots 1102778144 · Superlist Onboarding AI Making Animation · Poster
 
 <img src="../../../library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1192 · Superlist Onboarding AI Making Animation](../../shots/1192/DESIGN.md)
+- Poster · [Shots 1102778144 · Superlist Onboarding AI Making Animation](../../references/1102778144/DESIGN.md)
 
 This onboarding sequence showcases the app&#x27;s AI-powered list generation. It starts with a blank &#x27;New list&#x27; card on a vibrant purple background. An input field slides up onto the card, typing out a prompt to create a coffee subscription business plan. Once the typing completes, the card morphs and expands to reveal a fully populated checklist titled &#x27;Summit Roasters&#x27;. The list items, complete with headers and checkboxes, stagger in from the bottom while a &#x27;Making...&#x27; status indicator pulses and resolves, illustrating a seamless and delightful creation process.
 

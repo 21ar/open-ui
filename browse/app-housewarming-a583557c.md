@@ -4,7 +4,7 @@
 
 # Housewarming!
 
-[Read DESIGN.md](../guides/apps/housewarming-a583557c/DESIGN.md)
+**Reference 2245955064** · [Read DESIGN.md](../guides/references/2245955064/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Housewarming%21/shots/1592-housewarming-splash/video.mp4"><img src="../library/by-app/Housewarming%21/shots/1592-housewarming-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-housewarming-a583557c.md"><strong>Housewarming!</strong></a><br><a href="../browse/shots-23.md#entry-1592">Housewarming! Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Housewarming%21/shots/1592-housewarming-splash/video.mp4"><img src="../library/by-app/Housewarming%21/shots/1592-housewarming-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-housewarming-a583557c.md"><strong>Housewarming!</strong></a><br><a href="../browse/shots-23.md#entry-1675133507">Housewarming! Splash</a></td></tr>
 </table>
 

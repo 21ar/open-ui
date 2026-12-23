@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1401)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1601397356)
 
-# Shots 1401 · Duolingo Ruby League Reveal Animation
+# Shots 1601397356 · Duolingo Ruby League Reveal Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1401-duolingo-ruby-league-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1401-duolingo-ruby-league-reveal-animation/video.mp4)
 

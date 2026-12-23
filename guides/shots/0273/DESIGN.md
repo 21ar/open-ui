@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0273)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1591048691)
 
-# Shots 0273 · Duolingo Lesson Complete State
+# Shots 1591048691 · Duolingo Lesson Complete State
 
 [<img src="../../../library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/video.mp4)
 

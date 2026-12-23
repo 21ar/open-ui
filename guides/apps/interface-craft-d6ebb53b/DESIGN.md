@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 045](../../appsites/045/DESIGN.md) · Users can swipe or drag the active card off-screen.
+- [App Sites 3925722292](../../references/3925722292/DESIGN.md) · Users can swipe or drag the active card off-screen.
 
 ## Patterns to study
 
-### [Interface Craft Card Stack Swipe Interaction](../../appsites/045/DESIGN.md)
+### [Interface Craft Card Stack Swipe Interaction](../../references/3925722292/DESIGN.md)
 
 [<img src="../../../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#248EC7` `#1574B4`
 
 ## All examples
 
-- [App Sites 045 · Interface Craft Card Stack Swipe Interaction](../../appsites/045/DESIGN.md) · [Video](../../../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4)
+- [App Sites 3925722292 · Interface Craft Card Stack Swipe Interaction](../../references/3925722292/DESIGN.md) · [Video](../../../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 1268 · Airbnb New Intro Sequence · Poster
+# Shots 1396181925 · Airbnb New Intro Sequence · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1268-airbnb-new-intro-sequence/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1268 · Airbnb New Intro Sequence](../../shots/1268/DESIGN.md)
+- Poster · [Shots 1396181925 · Airbnb New Intro Sequence](../../references/1396181925/DESIGN.md)
 
 This onboarding sequence guides users through Airbnb&#x27;s updated tabs inside a simulated device frame. The interface automatically cycles through Homes, Experiences, and Services, updating content with smooth crossfades. Text overlays dynamically update to explain the features. Finally, the device frame scales up seamlessly, transitioning the user directly into the active app experience.
 

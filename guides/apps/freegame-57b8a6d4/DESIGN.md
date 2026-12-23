@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [Motion 132](../../motion/132/DESIGN.md) · The motion system emphasizes speed and impact, using horizontal ticker tapes and sliding panel transitions to cycle through branded basketballs, helmets, and athlete photography.
+- [Motion 4880680191](../../references/4880680191/DESIGN.md) · The motion system emphasizes speed and impact, using horizontal ticker tapes and sliding panel transitions to cycle through branded basketballs, helmets, and athlete photography.
 
 ## Patterns to study
 
-### [FreeGame by TinyWins](../../motion/132/DESIGN.md)
+### [FreeGame by TinyWins](../../references/4880680191/DESIGN.md)
 
 [<img src="../../../library/by-app/FreeGame/motion/132-freegame-by-tinywins/image-1.png" width="184" alt="Reference">](../../../library/by-app/FreeGame/motion/132-freegame-by-tinywins/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#010101` `#000000` `#040303`
 
 ## All examples
 
-- [Motion 132 · FreeGame by TinyWins](../../motion/132/DESIGN.md) · [Video](../../../library/by-app/FreeGame/motion/132-freegame-by-tinywins/video.mp4)
+- [Motion 4880680191 · FreeGame by TinyWins](../../references/4880680191/DESIGN.md) · [Video](../../../library/by-app/FreeGame/motion/132-freegame-by-tinywins/video.mp4)

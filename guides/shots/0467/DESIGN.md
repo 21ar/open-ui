@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Fit](../../apps/google-fit-e910aaae/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0467)
+[Open UI](../../../README.md) · [Google Fit](../../apps/google-fit-e910aaae/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1400899355)
 
-# Shots 0467 · Google Fit Graph Interaction
+# Shots 1400899355 · Google Fit Graph Interaction
 
 [<img src="../../../library/by-app/Google%20Fit/shots/0467-google-fit-graph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Fit/shots/0467-google-fit-graph-interaction/video.mp4)
 

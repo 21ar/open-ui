@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1071)
+[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1603922621)
 
-# Shots 1071 · Ultrahuman Late Sleeper Mascot Animation
+# Shots 1603922621 · Ultrahuman Late Sleeper Mascot Animation
 
 [<img src="../../../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/video.mp4)
 

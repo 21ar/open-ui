@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Sky Money by Clay](../../motion/014/DESIGN.md)
+### [Sky Money by Clay](../../references/4071822704/DESIGN.md)
 
 [<img src="../../../library/by-app/Sky%20Money/motion/014-sky-money-by-clay/image-2.png" width="184" alt="Reference">](../../../library/by-app/Sky%20Money/motion/014-sky-money-by-clay/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#17133D` `#4A39D1` `#F3EDF3`
 
 ## All examples
 
-- [Motion 014 · Sky Money by Clay](../../motion/014/DESIGN.md) · [Video](../../../library/by-app/Sky%20Money/motion/014-sky-money-by-clay/video.mp4)
+- [Motion 4071822704 · Sky Money by Clay](../../references/4071822704/DESIGN.md) · [Video](../../../library/by-app/Sky%20Money/motion/014-sky-money-by-clay/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0237)
+[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1966930030)
 
-# Shots 0237 · Tiimo Onboarding
+# Shots 1966930030 · Tiimo Onboarding
 
 [<img src="../../../library/by-app/Tiimo/shots/0237-tiimo-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-0353)
+[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1935488273)
 
-# Shots 0353 · Shop Cart Sheet
+# Shots 1935488273 · Shop Cart Sheet
 
 [<img src="../../../library/by-app/Shop/shots/0353-shop-cart-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1496)
+[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1548189896)
 
-# Shots 1496 · Google Todo Check Interaction
+# Shots 1548189896 · Google Todo Check Interaction
 
 [<img src="../../../library/by-app/Google/shots/1496-google-todo-check-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google/shots/1496-google-todo-check-interaction/video.mp4)
 

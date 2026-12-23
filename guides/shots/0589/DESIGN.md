@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stocks](../../apps/stocks-a037c2c3/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0589)
+[Open UI](../../../README.md) · [Stocks](../../apps/stocks-a037c2c3/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1587760721)
 
-# Shots 0589 · Apple Stocks Splash
+# Shots 1587760721 · Apple Stocks Splash
 
 [<img src="../../../library/by-app/Stocks/shots/0589-apple-stocks-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stocks/shots/0589-apple-stocks-splash/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [How We Feel](../../apps/how-we-feel-770f4fc5/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0151)
+[Open UI](../../../README.md) · [How We Feel](../../apps/how-we-feel-770f4fc5/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1814399500)
 
-# Shots 0151 · How We Feel Splash
+# Shots 1814399500 · How We Feel Splash
 
 [<img src="../../../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/video.mp4)
 

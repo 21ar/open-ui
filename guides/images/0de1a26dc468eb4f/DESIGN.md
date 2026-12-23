@@ -1,4 +1,4 @@
-# Shots 0615 · CRED Travel Story Swipes · Poster
+# Shots 1464991234 · CRED Travel Story Swipes · Poster
 
 <img src="../../../library/by-app/CRED/shots/0615-cred-travel-story-swipes/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0615 · CRED Travel Story Swipes](../../shots/0615/DESIGN.md)
+- Poster · [Shots 1464991234 · CRED Travel Story Swipes](../../references/1464991234/DESIGN.md)
 
 This interaction showcases a premium travel story carousel. Swiping horizontally transitions between stories. During the swipe, the background video crossfades smoothly while the typography (title, location, and coordinates) fades out and slides up to reveal the next story&#x27;s details. A prominent central &#x27;Explore&#x27; button features a rotating text border that spins dynamically in response to the swipe gesture, adding a tactile, playful feel to the navigation.
 

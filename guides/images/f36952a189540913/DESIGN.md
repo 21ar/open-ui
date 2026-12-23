@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Wyllow](../../apps/wyllow-2e8f98bb/DESIGN.md)
-- Supporting image · [Motion 097 · Wyllow by Feely Studio](../../motion/097/DESIGN.md)
+- Supporting image · [Motion 4987229892 · Wyllow by Feely Studio](../../references/4987229892/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

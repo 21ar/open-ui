@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Ubisoft Anno](../../apps/ubisoft-anno-8af3b611/DESIGN.md)
-- Supporting image · [Motion 185 · Ubisoft Anno by Wolff Olins](../../motion/185/DESIGN.md)
+- Supporting image · [Motion 4002422875 · Ubisoft Anno by Wolff Olins](../../references/4002422875/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zerocam](../../apps/zerocam-a87ffa21/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0168)
+[Open UI](../../../README.md) · [Zerocam](../../apps/zerocam-a87ffa21/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1760634963)
 
-# Shots 0168 · Zerocam Splash
+# Shots 1760634963 · Zerocam Splash
 
 [<img src="../../../library/by-app/Zerocam/shots/0168-zerocam-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4)
 

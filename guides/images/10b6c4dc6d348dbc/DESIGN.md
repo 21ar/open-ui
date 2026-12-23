@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Dub](../../apps/dub-a40af3a7/DESIGN.md)
-- Supporting image · [App Sites 018 · Dub Slide to Compare Interaction](../../appsites/018/DESIGN.md)
+- Supporting image · [App Sites 3693817377 · Dub Slide to Compare Interaction](../../references/3693817377/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4"><img src="../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-stripe-sessions-1efa68a2.md"><strong>Stripe Sessions</strong></a><br><a href="../browse/appsites-5.md#entry-053">Stripe Sessions Speakers Card Swipe Tilt Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4"><img src="../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-stripe-sessions-1efa68a2.md"><strong>Stripe Sessions</strong></a><br><a href="../browse/appsites-5.md#entry-3248833128">Stripe Sessions Speakers Card Swipe Tilt Interaction</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 0091 · Unwind Splash · Poster
+# Shots 1470536674 · Unwind Splash · Poster
 
 <img src="../../../library/by-app/Unwind/shots/0091-unwind-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0091 · Unwind Splash](../../shots/0091/DESIGN.md)
+- Poster · [Shots 1470536674 · Unwind Splash](../../references/1470536674/DESIGN.md)
 
 The interaction begins with a dark splash screen featuring a central breathing capsule and instructional text. After a brief breathing prompt, the blue capsule smoothly expands to fill the entire screen, transitioning the background color from black to light blue. As the background settles, the main UI elements, including a detailed landscape illustration, a focus card, and player controls, fade and slide up into place with a subtle staggered timing, creating a seamless and calming onboarding flow.
 

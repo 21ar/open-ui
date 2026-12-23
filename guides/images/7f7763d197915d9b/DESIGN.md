@@ -1,4 +1,4 @@
-# Shots 2171 · Wispr Flow Voice Keyboard Intro Animation · Poster
+# Shots 1021040335 · Wispr Flow Voice Keyboard Intro Animation · Poster
 
 <img src="../../../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2171 · Wispr Flow Voice Keyboard Intro Animation](../../shots/2171/DESIGN.md)
+- Poster · [Shots 1021040335 · Wispr Flow Voice Keyboard Intro Animation](../../references/1021040335/DESIGN.md)
 
 Wispr Flow introduces its voice-first keyboard using a multi-step carousel onboarding flow. Interactive feature cards demonstrate real-time voice input visualizers, audio waveform controls, and dark ambient background video overlays. Tapping Get Started smoothly slides the entire interface leftward into a clean, light-themed onboarding questionnaire with selectabe option tiles.
 

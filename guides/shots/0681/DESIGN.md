@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0681)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1764611892)
 
-# Shots 0681 · Duolingo Thermometer Slider
+# Shots 1764611892 · Duolingo Thermometer Slider
 
 [<img src="../../../library/by-app/Duolingo/shots/0681-duolingo-thermometer-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0681-duolingo-thermometer-slider/video.mp4)
 

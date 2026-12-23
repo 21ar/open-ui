@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0226)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1413266192)
 
-# Shots 0226 · Instagram Add Note
+# Shots 1413266192 · Instagram Add Note
 
 [<img src="../../../library/by-app/Instagram/shots/0226-instagram-add-note/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0226-instagram-add-note/video.mp4)
 

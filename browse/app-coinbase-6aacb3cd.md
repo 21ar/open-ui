@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Coinbase/motion/073-coinbase-by-koto/video.mp4"><img src="../library/by-app/Coinbase/motion/073-coinbase-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-coinbase-6aacb3cd.md"><strong>Coinbase</strong></a><br><a href="../browse/motion-2.md#entry-073">Coinbase by Koto</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Coinbase/motion/073-coinbase-by-koto/video.mp4"><img src="../library/by-app/Coinbase/motion/073-coinbase-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-coinbase-6aacb3cd.md"><strong>Coinbase</strong></a><br><a href="../browse/motion-2.md#entry-4624788832">Coinbase by Koto</a></td></tr>
 </table>
 

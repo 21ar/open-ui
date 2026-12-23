@@ -1,4 +1,4 @@
-# Shots 0165 · Not Boring Vibes Presence Meter Interaction · Poster
+# Shots 1783996583 · Not Boring Vibes Presence Meter Interaction · Poster
 
 <img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0165 · Not Boring Vibes Presence Meter Interaction](../../shots/0165/DESIGN.md)
+- Poster · [Shots 1783996583 · Not Boring Vibes Presence Meter Interaction](../../references/1783996583/DESIGN.md)
 
 This interaction demonstrates a seamless transition between different environmental themes (&#x27;vibe states&#x27;) in a 3D landscape. When the user triggers a state change, the entire 3D scene morphs: the sky color shifts from pastel pink to deep space black, rocks shift positions with smooth 3D translation, and a bold, centered text title scales up and fades in before dissolving. The bottom-right dial indicator dynamically updates to reflect the current state, while the overall lighting and atmosphere of the scene adapt fluidly to create an immersive, tactile experience.
 

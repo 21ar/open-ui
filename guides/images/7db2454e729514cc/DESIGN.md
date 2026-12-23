@@ -1,4 +1,4 @@
-# Shots 1322 · Honk Left Chat Contextual Wave Emoji Burst Animation · Poster
+# Shots 1687640424 · Honk Left Chat Contextual Wave Emoji Burst Animation · Poster
 
 <img src="../../../library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1322 · Honk Left Chat Contextual Wave Emoji Burst Animation](../../shots/1322/DESIGN.md)
+- Poster · [Shots 1687640424 · Honk Left Chat Contextual Wave Emoji Burst Animation](../../references/1687640424/DESIGN.md)
 
 When a user&#x27;s chat partner leaves the chat, the header updates with a &#x27;Left the Chat&#x27; status. Simultaneously, a contextual &#x27;HONK&#x27; button featuring a waving hand icon slides into the input toolbar. To draw attention and offer a quick goodbye gesture, a playful burst of waving hand emojis erupts from the new button, floating upwards, scattering, and gently fading out.
 

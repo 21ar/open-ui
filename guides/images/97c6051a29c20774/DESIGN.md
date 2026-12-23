@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [ui.sh](../../apps/ui-sh-876102ec/DESIGN.md)
-- Supporting image · [App Sites 062 · ui.sh Header Text Animation](../../appsites/062/DESIGN.md)
+- Supporting image · [App Sites 3068990068 · ui.sh Header Text Animation](../../references/3068990068/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

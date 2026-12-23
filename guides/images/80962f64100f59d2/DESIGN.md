@@ -1,4 +1,4 @@
-# Shots 0608 · CRED Referral Cashback Promo Animation · Poster
+# Shots 1500162334 · CRED Referral Cashback Promo Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0608 · CRED Referral Cashback Promo Animation](../../shots/0608/DESIGN.md)
+- Poster · [Shots 1500162334 · CRED Referral Cashback Promo Animation](../../references/1500162334/DESIGN.md)
 
 This auto-playing promotional sequence showcases a gamified referral system. It begins by cycling through Level 1 to Level 4, where cashback amounts increment and user avatars orbit a central level badge. The screen then transitions to a text slide (&#x27;turn friendships into fortune&#x27;) before revealing a central user avatar connecting to a network of friends with springy, scaling animations. Finally, a 3D-style gift box opens to release a floating rupee icon, illustrating the reward mechanism before looping back to the start.
 

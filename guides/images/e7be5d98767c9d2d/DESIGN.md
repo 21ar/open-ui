@@ -1,4 +1,4 @@
-# Shots 1317 · Honk Chat Bubble Dynamic Resize Back and Forth Interaction · Poster
+# Shots 1566407471 · Honk Chat Bubble Dynamic Resize Back and Forth Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1317 · Honk Chat Bubble Dynamic Resize Back and Forth Interaction](../../shots/1317/DESIGN.md)
+- Poster · [Shots 1566407471 · Honk Chat Bubble Dynamic Resize Back and Forth Interaction](../../references/1566407471/DESIGN.md)
 
 In the Honk chat interface, the user&#x27;s message bubble dynamically adjusts its width and height in real-time to perfectly fit the text as it is typed. Rather than waiting for a message to be sent, the bubble expands, shrinks, and morphs character-by-character. This fluid transition uses spring physics, giving the bubble an elastic, organic feel that reacts instantly to keystrokes and backspaces.
 

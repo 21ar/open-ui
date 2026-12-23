@@ -1,4 +1,4 @@
-# Motion 048 · Silo by Gold Front · Poster
+# Motion 4213976471 · Silo by Gold Front · Poster
 
 <img src="../../../library/by-app/Silo/motion/048-silo-by-gold-front/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 048 · Silo by Gold Front](../../motion/048/DESIGN.md)
+- Poster · [Motion 4213976471 · Silo by Gold Front](../../references/4213976471/DESIGN.md)
 
 Built around a deep forest green and cream palette accented with vibrant neon tones, the identity deconstructs the wordmark&#x27;s vertical letterforms into an architectural multi-column monogram. Motion explores rhythmic geometric morphs between typographic glyphs and structural marks, synced with quick-cut interface walkthroughs and data visualizations.
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4"><img src="../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-agentic-ui-95607f41.md"><strong>Agentic UI</strong></a><br><a href="../browse/appsites-3.md#entry-050">Agentic UI Logo Glitch Spin Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4"><img src="../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-agentic-ui-95607f41.md"><strong>Agentic UI</strong></a><br><a href="../browse/appsites-3.md#entry-3912296678">Agentic UI Logo Glitch Spin Animation</a></td></tr>
 </table>
 

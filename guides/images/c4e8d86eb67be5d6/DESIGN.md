@@ -1,4 +1,4 @@
-# Shots 0447 · Hipstamatic Permissions Sequence · Poster
+# Shots 1209251188 · Hipstamatic Permissions Sequence · Poster
 
 <img src="../../../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0447 · Hipstamatic Permissions Sequence](../../shots/0447/DESIGN.md)
+- Poster · [Shots 1209251188 · Hipstamatic Permissions Sequence](../../references/1209251188/DESIGN.md)
 
 This onboarding flow gamifies standard system permissions (camera, photos, and location) by mapping them to physical camera components. When the user taps &#x27;Continue&#x27;, the camera rotates in 3D space to highlight a specific area. A lens flies in and attaches to represent camera access, a film roll drops in to represent photo library access, and a yellow shutter button screws on to represent location tagging. Each step features smooth 3D camera transitions, realistic mechanical animations, and staggered text fade-ins.
 

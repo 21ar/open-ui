@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1295)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1063065938)
 
-# Shots 1295 · Honk Find Someone Profile Stats Carousel Interaction
+# Shots 1063065938 · Honk Find Someone Profile Stats Carousel Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/video.mp4)
 

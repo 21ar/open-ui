@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1115)
+[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1147233961)
 
-# Shots 1115 · GO Club Steps Graph Switch Animation
+# Shots 1147233961 · GO Club Steps Graph Switch Animation
 
 [<img src="../../../library/by-app/GO%20Club/shots/1115-go-club-steps-graph-switch-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/GO%20Club/shots/1115-go-club-steps-graph-switch-animation/video.mp4)
 

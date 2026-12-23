@@ -1,4 +1,4 @@
-# Shots 0181 · CRED Claim Reward Chest Open · Poster
+# Shots 1536197724 · CRED Claim Reward Chest Open · Poster
 
 <img src="../../../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0181 · CRED Claim Reward Chest Open](../../shots/0181/DESIGN.md)
+- Poster · [Shots 1536197724 · CRED Claim Reward Chest Open](../../references/1536197724/DESIGN.md)
 
 The interaction begins with a 3D reward chest on a dark interface. Upon tapping the &#x27;Open&#x27; button, secondary UI elements fade out, focusing attention on the chest which wiggles in anticipation. This is followed by a bold, full-screen zoom and spin transition of vibrant geometric shapes. Once the transition clears, confetti rains down as the &#x27;congratulations&#x27; screen reveals the reward. Finally, the screen transitions to the rewards dashboard where the user&#x27;s cash balance and coin count dynamically tick up to reflect the new winnings.
 

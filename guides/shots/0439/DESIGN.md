@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [YouTube Music](../../apps/youtube-music-59d0dc19/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0439)
+[Open UI](../../../README.md) · [YouTube Music](../../apps/youtube-music-59d0dc19/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1311556708)
 
-# Shots 0439 · YouTube Music Tab Switch Background
+# Shots 1311556708 · YouTube Music Tab Switch Background
 
 [<img src="../../../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/image-0.png" width="260" alt="Reference">](../../../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/video.mp4)
 

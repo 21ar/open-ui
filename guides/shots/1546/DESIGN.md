@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1546)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1688949229)
 
-# Shots 1546 · Retro Profile Member Since Circular Text Animation
+# Shots 1688949229 · Retro Profile Member Since Circular Text Animation
 
 [<img src="../../../library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/video.mp4)
 

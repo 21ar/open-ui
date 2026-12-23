@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1994)
+[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1971210716)
 
-# Shots 1994 · Bump Splash Animation
+# Shots 1971210716 · Bump Splash Animation
 
 [<img src="../../../library/by-app/Bump/shots/1994-bump-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bump/shots/1994-bump-splash-animation/video.mp4)
 

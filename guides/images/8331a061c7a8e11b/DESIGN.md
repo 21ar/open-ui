@@ -1,4 +1,4 @@
-# Shots 1748 · Quartr Scrub Timeline Chapter Text Interaction · Poster
+# Shots 1872124092 · Quartr Scrub Timeline Chapter Text Interaction · Poster
 
 <img src="../../../library/by-app/Quartr/shots/1748-quartr-scrub-timeline-chapter-text-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1748 · Quartr Scrub Timeline Chapter Text Interaction](../../shots/1748/DESIGN.md)
+- Poster · [Shots 1872124092 · Quartr Scrub Timeline Chapter Text Interaction](../../references/1872124092/DESIGN.md)
 
 While scrubbing the audio playback timeline, the current timestamp and chapter title text below the slider dynamically update. The text transitions smoothly using a rapid crossfade and subtle horizontal slide, ensuring readability and responsiveness during fast scrubbing. The slider thumb responds to the drag gesture, gliding fluidly across the segmented timeline bar.
 

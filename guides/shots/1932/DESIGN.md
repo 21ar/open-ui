@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1932)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1142144704)
 
-# Shots 1932 · Swiggy Q AI Chat Logo Animation
+# Shots 1142144704 · Swiggy Q AI Chat Logo Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1932-swiggy-q-ai-chat-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1932-swiggy-q-ai-chat-logo-animation/video.mp4)
 

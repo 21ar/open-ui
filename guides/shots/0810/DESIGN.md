@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0810)
+[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1214963423)
 
-# Shots 0810 · Airlearn Lessons Bar Fill and XP Text Animation
+# Shots 1214963423 · Airlearn Lessons Bar Fill and XP Text Animation
 
 [<img src="../../../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/video.mp4)
 

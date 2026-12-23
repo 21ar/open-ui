@@ -1,4 +1,4 @@
-# Shots 1482 · CRED Rewards Feature Icon Spin Animation · Poster
+# Shots 1141652203 · CRED Rewards Feature Icon Spin Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/1482-cred-rewards-feature-icon-spin-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1482 · CRED Rewards Feature Icon Spin Animation](../../shots/1482/DESIGN.md)
+- Poster · [Shots 1141652203 · CRED Rewards Feature Icon Spin Animation](../../references/1141652203/DESIGN.md)
 
 The rewards icon in the grid menu performs a periodic 3D vertical flip, mimicking a slot machine reel. It cycles through &#x27;777&#x27; symbols before snapping back to the original icon with a bouncy spring settle. This idle animation serves as a subtle nudge to the user, leveraging gamification to highlight the rewards section and create a sense of anticipation and luck.
 

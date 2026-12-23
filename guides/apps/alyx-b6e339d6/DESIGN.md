@@ -8,6 +8,8 @@
 
 Alyx is a health and fitness tracker that records caffeine intake and estimates its effects on sleep and daily energy levels. The onboarding flow uses staggered card reveals and a picker that toggles between card selections and numeric inputs.
 
+**OpenUI reference:** 2080363176
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 8.44 s
@@ -16,17 +18,17 @@ Blur (2) · Button (2) · Card (2) · Fade (2) · Onboarding (2) · Bounce (1) �
 
 ## Input and response
 
-- [Shots 1865](../../shots/1865/DESIGN.md) · Tapping preset cards updates the central limit display with a springy number change.
+- [Shots 1275814792](../../references/1275814792/DESIGN.md) · Tapping preset cards updates the central limit display with a springy number change.
 
 ## Patterns to study
 
-### [Alyx Intro Value Prop Card Animation](../../shots/1868/DESIGN.md)
+### [Alyx Intro Value Prop Card Animation](../../references/1742059759/DESIGN.md)
 
 [<img src="../../../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4)
 
 Upon entering the onboarding screen, the welcome text slides down and fades in, followed closely by a grid of six colorful feature cards that transition from a heavily blurred, scaled-down state into sharp, vibrant focus. This staggered entrance is completed by a primary action button sliding up from the bottom. Once settled, the individual cards showcase their functionality through continuous micro-animations: a dial rotates, log bars adjust, text values flip, and graph lines animate, bringing the dashboard to life.
 
-### [Alyx Limit Picker Interaction](../../shots/1865/DESIGN.md)
+### [Alyx Limit Picker Interaction](../../references/1275814792/DESIGN.md)
 
 [<img src="../../../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFDFD` `#F6F4F3` `#FBFBFB`
 
 ## All examples
 
-- [Shots 1868 · Alyx Intro Value Prop Card Animation](../../shots/1868/DESIGN.md) · [Video](../../../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4)
-- [Shots 1865 · Alyx Limit Picker Interaction](../../shots/1865/DESIGN.md) · [Video](../../../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4)
+- [Shots 1742059759 · Alyx Intro Value Prop Card Animation](../../references/1742059759/DESIGN.md) · [Video](../../../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4)
+- [Shots 1275814792 · Alyx Limit Picker Interaction](../../references/1275814792/DESIGN.md) · [Video](../../../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4)

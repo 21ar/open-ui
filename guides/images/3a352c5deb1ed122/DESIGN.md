@@ -1,4 +1,4 @@
-# Shots 0998 · Kann Curvy Bottom Tab Interaction · Poster
+# Shots 1203630138 · Kann Curvy Bottom Tab Interaction · Poster
 
 <img src="../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0998 · Kann Curvy Bottom Tab Interaction](../../shots/0998/DESIGN.md)
+- Poster · [Shots 1203630138 · Kann Curvy Bottom Tab Interaction](../../references/1203630138/DESIGN.md)
 
 When the user taps different items in the floating bottom navigation bar, the active tab indicator (a dark circular capsule) slides horizontally to the new selection. During the transition, the indicator exhibits elastic stretching (morphing) in the direction of movement, accompanied by a springy overshoot and settle. The icons crossfade color between inactive grey and active white, while the unique curved background shape of the tab bar remains stable, providing a playful yet premium navigation experience.
 

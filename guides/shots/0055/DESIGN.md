@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0055)
+[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1934721407)
 
-# Shots 0055 · Mymind Create New Note Sheet
+# Shots 1934721407 · Mymind Create New Note Sheet
 
 [<img src="../../../library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/video.mp4)
 

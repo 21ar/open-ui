@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0818)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1755357299)
 
-# Shots 0818 · Monopoly Go Gallery Scroll Interaction
+# Shots 1755357299 · Monopoly Go Gallery Scroll Interaction
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0818-monopoly-go-gallery-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0818-monopoly-go-gallery-scroll-interaction/video.mp4)
 

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [GridScout by Skogen](../../motion/109/DESIGN.md)
+### [GridScout by Skogen](../../references/4316063596/DESIGN.md)
 
 [<img src="../../../library/by-app/GridScout/motion/109-gridscout-by-skogen/image-2.png" width="184" alt="Reference">](../../../library/by-app/GridScout/motion/109-gridscout-by-skogen/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FBFAEB` `#F3F5DB` `#5D5C57`
 
 ## All examples
 
-- [Motion 109 · GridScout by Skogen](../../motion/109/DESIGN.md) · [Video](../../../library/by-app/GridScout/motion/109-gridscout-by-skogen/video.mp4)
+- [Motion 4316063596 · GridScout by Skogen](../../references/4316063596/DESIGN.md) · [Video](../../../library/by-app/GridScout/motion/109-gridscout-by-skogen/video.mp4)

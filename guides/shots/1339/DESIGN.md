@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1339)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1912584418)
 
-# Shots 1339 · Duolingo Gems Chest Pop Animation
+# Shots 1912584418 · Duolingo Gems Chest Pop Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/video.mp4)
 

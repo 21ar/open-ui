@@ -1,4 +1,4 @@
-# Shots 2007 · Pico Cam Shake and Swipe Coach Mark Animation · Poster
+# Shots 1349404486 · Pico Cam Shake and Swipe Coach Mark Animation · Poster
 
 <img src="../../../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2007 · Pico Cam Shake and Swipe Coach Mark Animation](../../shots/2007/DESIGN.md)
+- Poster · [Shots 1349404486 · Pico Cam Shake and Swipe Coach Mark Animation](../../references/1349404486/DESIGN.md)
 
 A newly captured polaroid develops in center screen while an illustrated hand wiggles side-to-side, prompting the user to shake the device. As the photo develops and a photo library permission alert is dismissed, an animated hand and arrow indicator prompts a swipe-down gesture. Swiping down fluidly drags, scales down, and slots the polaroid card directly into an album gallery view as a shared element transition.
 

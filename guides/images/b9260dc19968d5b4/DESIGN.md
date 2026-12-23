@@ -1,4 +1,4 @@
-# Shots 0653 · Zomato AR Intro Sheet · Poster
+# Shots 1909625658 · Zomato AR Intro Sheet · Poster
 
 <img src="../../../library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0653 · Zomato AR Intro Sheet](../../shots/0653/DESIGN.md)
+- Poster · [Shots 1909625658 · Zomato AR Intro Sheet](../../references/1909625658/DESIGN.md)
 
 This interaction features an onboarding bottom sheet introducing an Augmented Reality (AR) food exploration feature. Inside a realistic phone mockup, an auto-playing video loop demonstrates the AR experience by showing a 3D burger being scanned and viewed from different angles. The background behind the phone mockup also shifts slightly, creating a sense of depth and context.
 

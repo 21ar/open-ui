@@ -1,4 +1,4 @@
-# Shots 0205 · Crouton Pick Meal Type Menu · Poster
+# Shots 1925281100 · Crouton Pick Meal Type Menu · Poster
 
 <img src="../../../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0205 · Crouton Pick Meal Type Menu](../../shots/0205/DESIGN.md)
+- Poster · [Shots 1925281100 · Crouton Pick Meal Type Menu](../../references/1925281100/DESIGN.md)
 
 When the user taps the plus button on a meal plan day, a custom context menu appears. Tapping the &#x27;Section&#x27; option expands the menu inline to reveal meal times (Breakfast, Lunch, Dinner, Dessert) with a smooth vertical slide and fade. Selecting an option (e.g., Breakfast) dismisses the menu and inserts the selected meal type card into the daily schedule. The new card fades and slides in from the top of its container, while the subsequent days of the week smoothly slide down to accommodate the new content.
 

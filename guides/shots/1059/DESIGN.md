@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1059)
+[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1636916686)
 
-# Shots 1059 · WhatsApp Privacy Sheet Animation
+# Shots 1636916686 · WhatsApp Privacy Sheet Animation
 
 [<img src="../../../library/by-app/WhatsApp/shots/1059-whatsapp-privacy-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/WhatsApp/shots/1059-whatsapp-privacy-sheet-animation/video.mp4)
 

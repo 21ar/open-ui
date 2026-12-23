@@ -4,7 +4,7 @@
 
 # Wispr Flow
 
-[Read DESIGN.md](../guides/apps/wispr-flow-25b183db/DESIGN.md)
+**Reference 2283354566** · [Read DESIGN.md](../guides/references/2283354566/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/video.mp4"><img src="../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wispr-flow-25b183db.md"><strong>Wispr Flow</strong></a><br><a href="../browse/shots-32.md#entry-2171">Wispr Flow Voice Keyboard Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/video.mp4"><img src="../library/by-app/Wispr%20Flow/shots/2171-wispr-flow-voice-keyboard-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wispr-flow-25b183db.md"><strong>Wispr Flow</strong></a><br><a href="../browse/shots-32.md#entry-1021040335">Wispr Flow Voice Keyboard Intro Animation</a></td></tr>
 </table>
 

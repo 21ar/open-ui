@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0587)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1906972578)
 
-# Shots 0587 · Opal Gem Unlocked Animation
+# Shots 1906972578 · Opal Gem Unlocked Animation
 
 [<img src="../../../library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/video.mp4)
 

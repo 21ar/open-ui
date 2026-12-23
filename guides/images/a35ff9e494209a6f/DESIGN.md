@@ -1,4 +1,4 @@
-# Shots 0304 · Fold Fetch Accounts Card Reveal · Poster
+# Shots 1066783716 · Fold Fetch Accounts Card Reveal · Poster
 
 <img src="../../../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0304 · Fold Fetch Accounts Card Reveal](../../shots/0304/DESIGN.md)
+- Poster · [Shots 1066783716 · Fold Fetch Accounts Card Reveal](../../references/1066783716/DESIGN.md)
 
 The interaction begins with a horizontal card carousel. Swiping left dismisses the carousel and transitions into the main onboarding screen. The primary action card (&#x27;Fetch Bank Accounts&#x27;) scales up dynamically with a springy overshoot. Simultaneously, colorful abstract background illustrations float outwards and settle with a subtle stagger, creating a lively and welcoming introduction to the app&#x27;s setup process.
 

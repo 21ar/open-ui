@@ -1,4 +1,4 @@
-# Shots 0630 · Emphasis Choose Focus Areas List Page Transition · Poster
+# Shots 1481962510 · Emphasis Choose Focus Areas List Page Transition · Poster
 
 <img src="../../../library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0630 · Emphasis Choose Focus Areas List Page Transition](../../shots/0630/DESIGN.md)
+- Poster · [Shots 1481962510 · Emphasis Choose Focus Areas List Page Transition](../../references/1481962510/DESIGN.md)
 
 Upon tapping the &#x27;Get started&#x27; button on the splash screen, the central logo fades out while the onboarding screen elements animate in. The header text slides down and fades in from the top, while the focus area list items slide up and fade in with a subtle top-to-bottom stagger. Simultaneously, the bottom action button slides up into place from the bottom screen edge, creating a cohesive and polished entrance.
 

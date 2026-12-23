@@ -1,4 +1,4 @@
-# App Sites 024 · Sunflower 3D Footer Animation · Poster
+# App Sites 3049619419 · Sunflower 3D Footer Animation · Poster
 
 <img src="../../../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 024 · Sunflower 3D Footer Animation](../../appsites/024/DESIGN.md)
+- Poster · [App Sites 3049619419 · Sunflower 3D Footer Animation](../../references/3049619419/DESIGN.md)
 
 At the bottom of the landing page, a glowing neon-blue 3D flower slowly unfurls its petals behind dark, elegant typography. Rendered as a 3D graphic canvas, the object smoothly transitions from a closed bud state into a full bloom over several seconds, creating a captivating ambient visual anchor for the footer and waitlist call-to-action.
 

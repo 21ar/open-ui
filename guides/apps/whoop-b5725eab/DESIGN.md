@@ -8,6 +8,8 @@
 
 Whoop is a health and fitness wearable companion app for tracking sleep, strain, and recovery. Its interactions feature circular loading spinners that morph into text wordmarks.
 
+**OpenUI reference:** 2556995820
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.38 s
@@ -16,7 +18,7 @@ Draw (1) · Fade (1) · Loading (1) · Logo (1) · Morph (1) · Reveal (1) · Se
 
 ## Patterns to study
 
-### [Whoop Splash](../../shots/0223/DESIGN.md)
+### [Whoop Splash](../../references/1974816740/DESIGN.md)
 
 [<img src="../../../library/by-app/Whoop/shots/0223-whoop-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#040305` `#010002`
 
 ## All examples
 
-- [Shots 0223 · Whoop Splash](../../shots/0223/DESIGN.md) · [Video](../../../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4)
+- [Shots 1974816740 · Whoop Splash](../../references/1974816740/DESIGN.md) · [Video](../../../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4)

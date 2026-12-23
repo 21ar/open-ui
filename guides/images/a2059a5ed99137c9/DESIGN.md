@@ -1,4 +1,4 @@
-# Shots 1151 · GitHub Badges Showcase Interaction · Poster
+# Shots 1717747837 · GitHub Badges Showcase Interaction · Poster
 
 <img src="../../../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1151 · GitHub Badges Showcase Interaction](../../shots/1151/DESIGN.md)
+- Poster · [Shots 1717747837 · GitHub Badges Showcase Interaction](../../references/1717747837/DESIGN.md)
 
 This interaction showcases GitHub profile badges in a modal carousel. Swiping horizontally transitions between different earned badges, smoothly morphing the modal&#x27;s background color to match the theme of the active badge. Each badge features a rich 3D illustration that subtly rotates on its Y-axis during the drag gesture, adding physical depth. The transition uses spring physics to snap cards into place, accompanied by a fading text transition for the badge details. Tapping the close button gracefully scales down and fades out the modal to return to the profile screen.
 

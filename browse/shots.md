@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/video.mp4"><img src="../library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots.md#entry-0888">Fold Cash Flow Graph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots.md#entry-0838">Duolingo Ruler Drag Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots.md#entry-0793">Apple Action Button Assign Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/video.mp4"><img src="../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-persist-e481064d.md"><strong>Persist</strong></a><br><a href="../browse/shots.md#entry-0774">Persist All Done High Five Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots.md#entry-0732">Droplay Drag and Drop Album Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/video.mp4"><img src="../library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots.md#entry-0701">CRED Slide to Unlock Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4"><img src="../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blood-oxygen-a8ad9ff5.md"><strong>Blood Oxygen</strong></a><br><a href="../browse/shots.md#entry-0636">Apple Blood Oxygen Vein Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots.md#entry-0492">Dtd Sounds Pomodoro Timer Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/video.mp4"><img src="../library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stresswatch-5ddade3a.md"><strong>StressWatch</strong></a><br><a href="../browse/shots.md#entry-0470">StressWatch Splash to Get Started</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/video.mp4"><img src="../library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots.md#entry-0453">Bevel Watch Resistant Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4"><img src="../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-klima-4f8f1761.md"><strong>Klima</strong></a><br><a href="../browse/shots.md#entry-0406">Klima Onboarding Chat Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4"><img src="../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots.md#entry-0381">Clear Swipe Right to Check Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/video.mp4"><img src="../library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots.md#entry-2202">Bevel Personality Picker Dark Mode Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4"><img src="../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dayrise-be8157a2.md"><strong>Dayrise</strong></a><br><a href="../browse/shots.md#entry-2201">Dayrise Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/video.mp4"><img src="../library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-claude-f60dab43.md"><strong>Claude</strong></a><br><a href="../browse/shots.md#entry-2084">Claude Ultracode Effort Selection Easter Egg Tap Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4"><img src="../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatsapp-b336fc55.md"><strong>WhatsApp</strong></a><br><a href="../browse/shots.md#entry-2057">WhatsApp Plus Theme Illustration Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2050-monogram-tap-and-hold-mic-liquid-blur-pulse-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2050-monogram-tap-and-hold-mic-liquid-blur-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots.md#entry-2050">Monogram Tap and Hold Mic Liquid Blur Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/video.mp4"><img src="../library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots.md#entry-1928">Spotify BTS ARMY Campaign 3D Intro Play Message Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4"><img src="../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alyx-b6e339d6.md"><strong>Alyx</strong></a><br><a href="../browse/shots.md#entry-1868">Alyx Intro Value Prop Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/video.mp4"><img src="../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-freeletics-289e60cb.md"><strong>Freeletics</strong></a><br><a href="../browse/shots.md#entry-0377">Freeletics Coach Setup Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0299-arc-search-raise-to-call-arc/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0299-arc-search-raise-to-call-arc/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots.md#entry-0299">Arc Search Raise to Call Arc</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0271-duolingo-super-splash/video.mp4"><img src="../library/by-app/Duolingo/shots/0271-duolingo-super-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots.md#entry-0271">Duolingo Super Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4"><img src="../library/by-app/Tiimo/shots/0236-tiimo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots.md#entry-0236">Tiimo Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/video.mp4"><img src="../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-five-cents-b08a19b4.md"><strong>Five Cents</strong></a><br><a href="../browse/shots.md#entry-0027">Five Cents Pull to Add Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/video.mp4"><img src="../library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots.md#entry-1864182538">Fold Cash Flow Graph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots.md#entry-1583022289">Duolingo Ruler Drag Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots.md#entry-1966347403">Apple Action Button Assign Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/video.mp4"><img src="../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-persist-e481064d.md"><strong>Persist</strong></a><br><a href="../browse/shots.md#entry-1947417929">Persist All Done High Five Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots.md#entry-1216973108">Droplay Drag and Drop Album Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/video.mp4"><img src="../library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots.md#entry-1979564102">CRED Slide to Unlock Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4"><img src="../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blood-oxygen-a8ad9ff5.md"><strong>Blood Oxygen</strong></a><br><a href="../browse/shots.md#entry-1487595089">Apple Blood Oxygen Vein Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots.md#entry-1934932376">Dtd Sounds Pomodoro Timer Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/video.mp4"><img src="../library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stresswatch-5ddade3a.md"><strong>StressWatch</strong></a><br><a href="../browse/shots.md#entry-1277955982">StressWatch Splash to Get Started</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/video.mp4"><img src="../library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots.md#entry-1931303281">Bevel Watch Resistant Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4"><img src="../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-klima-4f8f1761.md"><strong>Klima</strong></a><br><a href="../browse/shots.md#entry-1166041358">Klima Onboarding Chat Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4"><img src="../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots.md#entry-1939126436">Clear Swipe Right to Check Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/video.mp4"><img src="../library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots.md#entry-1641945550">Bevel Personality Picker Dark Mode Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4"><img src="../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dayrise-be8157a2.md"><strong>Dayrise</strong></a><br><a href="../browse/shots.md#entry-1128074908">Dayrise Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/video.mp4"><img src="../library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-claude-f60dab43.md"><strong>Claude</strong></a><br><a href="../browse/shots.md#entry-1303079494">Claude Ultracode Effort Selection Easter Egg Tap Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4"><img src="../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatsapp-b336fc55.md"><strong>WhatsApp</strong></a><br><a href="../browse/shots.md#entry-1236427190">WhatsApp Plus Theme Illustration Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2050-monogram-tap-and-hold-mic-liquid-blur-pulse-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2050-monogram-tap-and-hold-mic-liquid-blur-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots.md#entry-1272804426">Monogram Tap and Hold Mic Liquid Blur Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/video.mp4"><img src="../library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots.md#entry-1212462517">Spotify BTS ARMY Campaign 3D Intro Play Message Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4"><img src="../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alyx-b6e339d6.md"><strong>Alyx</strong></a><br><a href="../browse/shots.md#entry-1742059759">Alyx Intro Value Prop Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/video.mp4"><img src="../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-freeletics-289e60cb.md"><strong>Freeletics</strong></a><br><a href="../browse/shots.md#entry-1358038699">Freeletics Coach Setup Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0299-arc-search-raise-to-call-arc/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0299-arc-search-raise-to-call-arc/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots.md#entry-1907845256">Arc Search Raise to Call Arc</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0271-duolingo-super-splash/video.mp4"><img src="../library/by-app/Duolingo/shots/0271-duolingo-super-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots.md#entry-1880837056">Duolingo Super Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4"><img src="../library/by-app/Tiimo/shots/0236-tiimo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots.md#entry-1374599206">Tiimo Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/video.mp4"><img src="../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-five-cents-b08a19b4.md"><strong>Five Cents</strong></a><br><a href="../browse/shots.md#entry-1185390660">Five Cents Pull to Add Interaction</a></td></tr>
 </table>
 
 **1**　 [2](shots-2.md)　 [3](shots-3.md)　 [4](shots-4.md)　 [91](shots-91.md)
 
-## Entry 0888
+<a id="entry-0888"></a>
+## Entry 1864182538
 
 **Fold Cash Flow Graph Interaction**　 ·　 [Play video](../library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0888/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1864182538/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Cash Flow Graph Interaction” for my current project. Read Shots ID 0888 in library/index/shots.json and inspect library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/video.mp4. Review guides/shots/0888/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Cash Flow Graph Interaction” for my current project. Look up OpenUI reference 1864182538 in library/index/shots.json and inspect library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/video.mp4. Review guides/references/1864182538/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This interaction demonstrates a highly responsive financial cash flow graph. As 
 
 </details>
 
-## Entry 0838
+<a id="entry-0838"></a>
+## Entry 1583022289
 
 **Duolingo Ruler Drag Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0838/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1583022289/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Ruler Drag Interaction” for my current project. Read Shots ID 0838 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/video.mp4. Review guides/shots/0838/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Ruler Drag Interaction” for my current project. Look up OpenUI reference 1583022289 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0838-duolingo-ruler-drag-interaction/video.mp4. Review guides/references/1583022289/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction demonstrates a gamified slider used for measurement learning. T
 
 </details>
 
-## Entry 0793
+<a id="entry-0793"></a>
+## Entry 1966347403
 
 **Apple Action Button Assign Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 24.3 s
 
-[Design guide](../guides/shots/0793/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1966347403/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Action Button Assign Interaction” for my current project. Read Shots ID 0793 in library/index/shots.json and inspect library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/video.mp4. Review guides/shots/0793/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Action Button Assign Interaction” for my current project. Look up OpenUI reference 1966347403 in library/index/shots.json and inspect library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/video.mp4. Review guides/references/1966347403/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction showcases the customization screen for the iOS Action Button. U
 
 </details>
 
-## Entry 0774
+<a id="entry-0774"></a>
+## Entry 1947417929
 
 **Persist All Done High Five Animation**　 ·　 [Play video](../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/video.mp4)　 ·　 1280 × 1280　 ·　 3.7 s
 
-[Design guide](../guides/shots/0774/DESIGN.md) · [App design](../guides/apps/persist-e481064d/DESIGN.md)
+[Design guide](../guides/references/1947417929/DESIGN.md) · [App design](../guides/apps/persist-e481064d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Persist All Done High Five Animation” for my current project. Read Shots ID 0774 in library/index/shots.json and inspect library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/video.mp4. Review guides/shots/0774/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Persist All Done High Five Animation” for my current project. Look up OpenUI reference 1947417929 in library/index/shots.json and inspect library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/video.mp4. Review guides/references/1947417929/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon completing all daily tasks, the central green status circle scales down sli
 
 </details>
 
-## Entry 0732
+<a id="entry-0732"></a>
+## Entry 1216973108
 
 **Droplay Drag and Drop Album Interaction**　 ·　 [Play video](../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/0732/DESIGN.md) · [App design](../guides/apps/droplay-bc904b87/DESIGN.md)
+[Design guide](../guides/references/1216973108/DESIGN.md) · [App design](../guides/apps/droplay-bc904b87/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Droplay Drag and Drop Album Interaction” for my current project. Read Shots ID 0732 in library/index/shots.json and inspect library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4. Review guides/shots/0732/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Droplay Drag and Drop Album Interaction” for my current project. Look up OpenUI reference 1216973108 in library/index/shots.json and inspect library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4. Review guides/references/1216973108/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ This interaction showcases a highly tactile and skeuomorphic music player. Users
 
 </details>
 
-## Entry 0701
+<a id="entry-0701"></a>
+## Entry 1979564102
 
 **CRED Slide to Unlock Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.9 s
 
-[Design guide](../guides/shots/0701/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1979564102/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Slide to Unlock Interaction” for my current project. Read Shots ID 0701 in library/index/shots.json and inspect library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/video.mp4. Review guides/shots/0701/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Slide to Unlock Interaction” for my current project. Look up OpenUI reference 1979564102 in library/index/shots.json and inspect library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/video.mp4. Review guides/references/1979564102/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The interaction begins with a slide-to-unlock gesture on a bottom pill button. D
 
 </details>
 
-## Entry 0636
+<a id="entry-0636"></a>
+## Entry 1487595089
 
 **Apple Blood Oxygen Vein Animation**　 ·　 [Play video](../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4)　 ·　 960 × 960　 ·　 24.8 s
 
-[Design guide](../guides/shots/0636/DESIGN.md) · [App design](../guides/apps/blood-oxygen-a8ad9ff5/DESIGN.md)
+[Design guide](../guides/references/1487595089/DESIGN.md) · [App design](../guides/apps/blood-oxygen-a8ad9ff5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Blood Oxygen Vein Animation” for my current project. Read Shots ID 0636 in library/index/shots.json and inspect library/by-app/Blood Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4. Review guides/shots/0636/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Blood Oxygen Vein Animation” for my current project. Look up OpenUI reference 1487595089 in library/index/shots.json and inspect library/by-app/Blood Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4. Review guides/references/1487595089/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction begins with a tap on the &#x27;Start&#x27; button, which fades o
 
 </details>
 
-## Entry 0492
+<a id="entry-0492"></a>
+## Entry 1934932376
 
 **Dtd Sounds Pomodoro Timer Slider Interaction**　 ·　 [Play video](../library/by-app/Dtd%20Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 18.8 s
 
-[Design guide](../guides/shots/0492/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
+[Design guide](../guides/references/1934932376/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Pomodoro Timer Slider Interaction” for my current project. Read Shots ID 0492 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/video.mp4. Review guides/shots/0492/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Pomodoro Timer Slider Interaction” for my current project. Look up OpenUI reference 1934932376 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/0492-dtd-sounds-pomodoro-timer-slider-interaction/video.mp4. Review guides/references/1934932376/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This interaction showcases a highly tactile Pomodoro timer setup. When adjusting
 
 </details>
 
-## Entry 0470
+<a id="entry-0470"></a>
+## Entry 1277955982
 
 **StressWatch Splash to Get Started**　 ·　 [Play video](../library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0470/DESIGN.md) · [App design](../guides/apps/stresswatch-5ddade3a/DESIGN.md)
+[Design guide](../guides/references/1277955982/DESIGN.md) · [App design](../guides/apps/stresswatch-5ddade3a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “StressWatch Splash to Get Started” for my current project. Read Shots ID 0470 in library/index/shots.json and inspect library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/video.mp4. Review guides/shots/0470/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “StressWatch Splash to Get Started” for my current project. Look up OpenUI reference 1277955982 in library/index/shots.json and inspect library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/video.mp4. Review guides/references/1277955982/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The interaction begins with a splash screen where the green logo draws and morph
 
 </details>
 
-## Entry 0453
+<a id="entry-0453"></a>
+## Entry 1931303281
 
 **Bevel Watch Resistant Scroll Interaction**　 ·　 [Play video](../library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/video.mp4)　 ·　 952 × 960　 ·　 27.8 s
 
-[Design guide](../guides/shots/0453/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/references/1931303281/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Watch Resistant Scroll Interaction” for my current project. Read Shots ID 0453 in library/index/shots.json and inspect library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/video.mp4. Review guides/shots/0453/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Watch Resistant Scroll Interaction” for my current project. Look up OpenUI reference 1931303281 in library/index/shots.json and inspect library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/video.mp4. Review guides/references/1931303281/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This watchOS interaction demonstrates fluid navigation within a fitness tracking
 
 </details>
 
-## Entry 0406
+<a id="entry-0406"></a>
+## Entry 1166041358
 
 **Klima Onboarding Chat Interaction**　 ·　 [Play video](../library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 63.4 s
 
-[Design guide](../guides/shots/0406/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md)
+[Design guide](../guides/references/1166041358/DESIGN.md) · [App design](../guides/apps/klima-4f8f1761/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Klima Onboarding Chat Interaction” for my current project. Read Shots ID 0406 in library/index/shots.json and inspect library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4. Review guides/shots/0406/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Klima Onboarding Chat Interaction” for my current project. Look up OpenUI reference 1166041358 in library/index/shots.json and inspect library/by-app/Klima/shots/0406-klima-onboarding-chat-interaction/video.mp4. Review guides/references/1166041358/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The Klima onboarding flow uses an interactive chat-like questionnaire overlaid o
 
 </details>
 
-## Entry 0381
+<a id="entry-0381"></a>
+## Entry 1939126436
 
 **Clear Swipe Right to Check Interaction**　 ·　 [Play video](../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0381/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
+[Design guide](../guides/references/1939126436/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Swipe Right to Check Interaction” for my current project. Read Shots ID 0381 in library/index/shots.json and inspect library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4. Review guides/shots/0381/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Swipe Right to Check Interaction” for my current project. Look up OpenUI reference 1939126436 in library/index/shots.json and inspect library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4. Review guides/references/1939126436/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ Learning, Retention, Engagement
 
 </details>
 
-## Entry 2202
+<a id="entry-2202"></a>
+## Entry 1641945550
 
 **Bevel Personality Picker Dark Mode Interaction**　 ·　 [Play video](../library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.7 s
 
-[Design guide](../guides/shots/2202/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/references/1641945550/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Personality Picker Dark Mode Interaction” for my current project. Read Shots ID 2202 in library/index/shots.json and inspect library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/video.mp4. Review guides/shots/2202/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Personality Picker Dark Mode Interaction” for my current project. Look up OpenUI reference 1641945550 in library/index/shots.json and inspect library/by-app/Bevel/shots/2202-bevel-personality-picker-dark-mode-interaction/video.mp4. Review guides/references/1641945550/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ During onboarding, the screen introduces an AI personality selector where a glow
 
 </details>
 
-## Entry 2201
+<a id="entry-2201"></a>
+## Entry 1128074908
 
 **Dayrise Onboarding Animation**　 ·　 [Play video](../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4)　 ·　 2160 × 2160　 ·　 25.1 s
 
-[Design guide](../guides/shots/2201/DESIGN.md) · [App design](../guides/apps/dayrise-be8157a2/DESIGN.md)
+[Design guide](../guides/references/1128074908/DESIGN.md) · [App design](../guides/apps/dayrise-be8157a2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dayrise Onboarding Animation” for my current project. Read Shots ID 2201 in library/index/shots.json and inspect library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4. Review guides/shots/2201/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dayrise Onboarding Animation” for my current project. Look up OpenUI reference 1128074908 in library/index/shots.json and inspect library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/video.mp4. Review guides/references/1128074908/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ A dark-mode onboarding tour demonstrates core app capabilities through simulated
 
 </details>
 
-## Entry 2084
+<a id="entry-2084"></a>
+## Entry 1303079494
 
 **Claude Ultracode Effort Selection Easter Egg Tap Interaction**　 ·　 [Play video](../library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 23.2 s
 
-[Design guide](../guides/shots/2084/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md)
+[Design guide](../guides/references/1303079494/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Claude Ultracode Effort Selection Easter Egg Tap Interaction” for my current project. Read Shots ID 2084 in library/index/shots.json and inspect library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/video.mp4. Review guides/shots/2084/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Claude Ultracode Effort Selection Easter Egg Tap Interaction” for my current project. Look up OpenUI reference 1303079494 in library/index/shots.json and inspect library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/video.mp4. Review guides/references/1303079494/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The interaction begins in the Effort picker bottom sheet, moves back to the main
 
 </details>
 
-## Entry 2057
+<a id="entry-2057"></a>
+## Entry 1236427190
 
 **WhatsApp Plus Theme Illustration Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/2057/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/references/1236427190/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WhatsApp Plus Theme Illustration Animation” for my current project. Read Shots ID 2057 in library/index/shots.json and inspect library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4. Review guides/shots/2057/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WhatsApp Plus Theme Illustration Animation” for my current project. Look up OpenUI reference 1236427190 in library/index/shots.json and inspect library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4. Review guides/references/1236427190/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ Within a promotional bottom sheet modal for WhatsApp Plus, a vector illustration
 
 </details>
 
-## Entry 2050
+<a id="entry-2050"></a>
+## Entry 1272804426
 
 **Monogram Tap and Hold Mic Liquid Blur Pulse Interaction**　 ·　 [Play video](../library/by-app/Monogram/shots/2050-monogram-tap-and-hold-mic-liquid-blur-pulse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 17.0 s
 
-[Design guide](../guides/shots/2050/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
+[Design guide](../guides/references/1272804426/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Tap and Hold Mic Liquid Blur Pulse Interaction” for my current project. Read Shots ID 2050 in library/index/shots.json and inspect library/by-app/Monogram/shots/2050-monogram-tap-and-hold-mic-liquid-blur-pulse-interaction/video.mp4. Review guides/shots/2050/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Tap and Hold Mic Liquid Blur Pulse Interaction” for my current project. Look up OpenUI reference 1272804426 in library/index/shots.json and inspect library/by-app/Monogram/shots/2050-monogram-tap-and-hold-mic-liquid-blur-pulse-interaction/video.mp4. Review guides/references/1272804426/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ When the user taps and holds the central circular microphone button, the main sc
 
 </details>
 
-## Entry 1928
+<a id="entry-1928"></a>
+## Entry 1212462517
 
 **Spotify BTS ARMY Campaign 3D Intro Play Message Interaction**　 ·　 [Play video](../library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 60.4 s
 
-[Design guide](../guides/shots/1928/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1212462517/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify BTS ARMY Campaign 3D Intro Play Message Interaction” for my current project. Read Shots ID 1928 in library/index/shots.json and inspect library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/video.mp4. Review guides/shots/1928/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify BTS ARMY Campaign 3D Intro Play Message Interaction” for my current project. Look up OpenUI reference 1212462517 in library/index/shots.json and inspect library/by-app/Spotify/shots/1928-spotify-bts-army-campaign-3d-intro-play-message-interaction/video.mp4. Review guides/references/1212462517/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ The interaction begins with a 3D intro sequence showcasing a highly detailed, sk
 
 </details>
 
-## Entry 1868
+<a id="entry-1868"></a>
+## Entry 1742059759
 
 **Alyx Intro Value Prop Card Animation**　 ·　 [Play video](../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.6 s
 
-[Design guide](../guides/shots/1868/DESIGN.md) · [App design](../guides/apps/alyx-b6e339d6/DESIGN.md)
+[Design guide](../guides/references/1742059759/DESIGN.md) · [App design](../guides/apps/alyx-b6e339d6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alyx Intro Value Prop Card Animation” for my current project. Read Shots ID 1868 in library/index/shots.json and inspect library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4. Review guides/shots/1868/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alyx Intro Value Prop Card Animation” for my current project. Look up OpenUI reference 1742059759 in library/index/shots.json and inspect library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4. Review guides/references/1742059759/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ Upon entering the onboarding screen, the welcome text slides down and fades in, 
 
 </details>
 
-## Entry 0377
+<a id="entry-0377"></a>
+## Entry 1358038699
 
 **Freeletics Coach Setup Loader**　 ·　 [Play video](../library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0377/DESIGN.md) · [App design](../guides/apps/freeletics-289e60cb/DESIGN.md)
+[Design guide](../guides/references/1358038699/DESIGN.md) · [App design](../guides/apps/freeletics-289e60cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Freeletics Coach Setup Loader” for my current project. Read Shots ID 0377 in library/index/shots.json and inspect library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/video.mp4. Review guides/shots/0377/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Freeletics Coach Setup Loader” for my current project. Look up OpenUI reference 1358038699 in library/index/shots.json and inspect library/by-app/Freeletics/shots/0377-freeletics-coach-setup-loader/video.mp4. Review guides/references/1358038699/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ The interaction begins with a splash screen featuring the Freeletics logo, which
 
 </details>
 
-## Entry 0299
+<a id="entry-0299"></a>
+## Entry 1907845256
 
 **Arc Search Raise to Call Arc**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0299-arc-search-raise-to-call-arc/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0299/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1907845256/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Raise to Call Arc” for my current project. Read Shots ID 0299 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0299-arc-search-raise-to-call-arc/video.mp4. Review guides/shots/0299/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Raise to Call Arc” for my current project. Look up OpenUI reference 1907845256 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0299-arc-search-raise-to-call-arc/video.mp4. Review guides/references/1907845256/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ The interaction begins on the standard Arc Search home screen. Upon triggering t
 
 </details>
 
-## Entry 0271
+<a id="entry-0271"></a>
+## Entry 1880837056
 
 **Duolingo Super Splash**　 ·　 [Play video](../library/by-app/Duolingo/shots/0271-duolingo-super-splash/video.mp4)　 ·　 2000 × 2000　 ·　 19.8 s
 
-[Design guide](../guides/shots/0271/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1880837056/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Super Splash” for my current project. Read Shots ID 0271 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0271-duolingo-super-splash/video.mp4. Review guides/shots/0271/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Super Splash” for my current project. Look up OpenUI reference 1880837056 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0271-duolingo-super-splash/video.mp4. Review guides/references/1880837056/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ The interaction begins with a shimmering &#x27;Super Duolingo&#x27; logo on a da
 
 </details>
 
-## Entry 0236
+<a id="entry-0236"></a>
+## Entry 1374599206
 
 **Tiimo Splash**　 ·　 [Play video](../library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0236/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/references/1374599206/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Splash” for my current project. Read Shots ID 0236 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4. Review guides/shots/0236/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Splash” for my current project. Look up OpenUI reference 1374599206 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4. Review guides/references/1374599206/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ Upon opening the app, two colored circles (orange and purple) on a soft peach gr
 
 </details>
 
-## Entry 0027
+<a id="entry-0027"></a>
+## Entry 1185390660
 
 **Five Cents Pull to Add Interaction**　 ·　 [Play video](../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0027/DESIGN.md) · [App design](../guides/apps/five-cents-b08a19b4/DESIGN.md)
+[Design guide](../guides/references/1185390660/DESIGN.md) · [App design](../guides/apps/five-cents-b08a19b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Five Cents Pull to Add Interaction” for my current project. Read Shots ID 0027 in library/index/shots.json and inspect library/by-app/Five Cents/shots/0027-five-cents-pull-to-add-interaction/video.mp4. Review guides/shots/0027/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Five Cents Pull to Add Interaction” for my current project. Look up OpenUI reference 1185390660 in library/index/shots.json and inspect library/by-app/Five Cents/shots/0027-five-cents-pull-to-add-interaction/video.mp4. Review guides/references/1185390660/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

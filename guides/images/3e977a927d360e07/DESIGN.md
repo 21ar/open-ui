@@ -1,4 +1,4 @@
-# Shots 0220 · Wise Splash Value Prop · Poster
+# Shots 1295616074 · Wise Splash Value Prop · Poster
 
 <img src="../../../library/by-app/Wise/shots/0220-wise-splash-value-prop/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0220 · Wise Splash Value Prop](../../shots/0220/DESIGN.md)
+- Poster · [Shots 1295616074 · Wise Splash Value Prop](../../references/1295616074/DESIGN.md)
 
 The interaction begins on a vibrant green splash screen featuring the Wise logo. Swiping up reveals a colorful, textured pill-shaped track with an arrow, transitioning the app into a dark-themed onboarding story carousel. Each slide of the carousel automatically advances, tracked by a segmented progress bar at the top. The slides showcase playful, textured 3D illustrations (falling coins into jars, a paper airplane, a floating card over a globe, growing cylinders, a padlock, and orbiting coins) that gently rotate, wiggle, or bounce. The final slide reveals action buttons for logging in, registering, or signing in with Apple.
 

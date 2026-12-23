@@ -1,4 +1,4 @@
-# Motion 033 · Ivo by Motto® · Poster
+# Motion 4497757408 · Ivo by Motto® · Poster
 
 <img src="../../../library/by-app/Ivo/motion/033-ivo-by-motto/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 033 · Ivo by Motto®](../../motion/033/DESIGN.md)
+- Poster · [Motion 4497757408 · Ivo by Motto®](../../references/4497757408/DESIGN.md)
 
 Ivo pairs legal intelligence with classical aesthetics, anchoring the identity in an organic segmented emblem, deep olive tones, and editorial typography. Motion unfolds through continuous line-drawn logos, floating UI micro-interactions, editorial book mockups, and smooth portrait carousels.
 

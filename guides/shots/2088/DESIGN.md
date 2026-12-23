@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2088)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1421271453)
 
-# Shots 2088 · X NFL Game Pull Down Text Logo Morph Interaction
+# Shots 1421271453 · X NFL Game Pull Down Text Logo Morph Interaction
 
 [<img src="../../../library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/2088-x-nfl-game-pull-down-text-logo-morph-interaction/video.mp4)
 

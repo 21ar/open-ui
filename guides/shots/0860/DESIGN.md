@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Up Ahead](../../apps/up-ahead-85d5e50e/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0860)
+[Open UI](../../../README.md) · [Up Ahead](../../apps/up-ahead-85d5e50e/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1216973363)
 
-# Shots 0860 · Up Ahead Add Widget Tooltip Animation in Sheet
+# Shots 1216973363 · Up Ahead Add Widget Tooltip Animation in Sheet
 
 [<img src="../../../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/video.mp4)
 

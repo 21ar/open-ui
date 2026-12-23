@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0880)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1022478324)
 
-# Shots 0880 · Duolingo Hearts Vacuum Animation
+# Shots 1022478324 · Duolingo Hearts Vacuum Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/video.mp4)
 

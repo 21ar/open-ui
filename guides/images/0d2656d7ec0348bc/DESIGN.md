@@ -1,4 +1,4 @@
-# Shots 0060 · Jupiter Splash · Poster
+# Shots 1369211201 · Jupiter Splash · Poster
 
 <img src="../../../library/by-app/Jupiter/shots/0060-jupiter-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0060 · Jupiter Splash](../../shots/0060/DESIGN.md)
+- Poster · [Shots 1369211201 · Jupiter Splash](../../references/1369211201/DESIGN.md)
 
 The interaction begins with a minimalist splash screen displaying the red &#x27;Jupiter&#x27; logo. The logo quickly transitions as the text fades and a central red circle containing a white &#x27;J&#x27; scales up. Surrounding this central &#x27;planet&#x27; are orbiting rings, illustrated coins, and floating feature icons that rotate and settle into place. This planetary metaphor elegantly represents the brand name &#x27;Jupiter&#x27;. Following this intro, the screen transitions into a multi-step feature showcase where detailed cards (Savings Account, Credit Card, and Insights) slide up from the bottom, accompanied by background color changes, before settling on the final &#x27;Get started&#x27; screen.
 

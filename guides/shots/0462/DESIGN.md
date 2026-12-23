@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Agora](../../apps/agora-809cae57/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0462)
+[Open UI](../../../README.md) · [Agora](../../apps/agora-809cae57/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1207094684)
 
-# Shots 0462 · Agora Theme Color Picker
+# Shots 1207094684 · Agora Theme Color Picker
 
 [<img src="../../../library/by-app/Agora/shots/0462-agora-theme-color-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Agora/shots/0462-agora-theme-color-picker/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Currency Simple Converter](../../apps/currency-simple-converter-0bdf6389/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1885)
+[Open UI](../../../README.md) · [Currency Simple Converter](../../apps/currency-simple-converter-0bdf6389/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1879570296)
 
-# Shots 1885 · Currency Simple Converter Draw Symbol Interaction
+# Shots 1879570296 · Currency Simple Converter Draw Symbol Interaction
 
 [<img src="../../../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4)
 

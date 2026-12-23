@@ -1,4 +1,4 @@
-# Shots 0729 · CRED Sending SMS Animation · Poster
+# Shots 1610403064 · CRED Sending SMS Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0729-cred-sending-sms-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0729 · CRED Sending SMS Animation](../../shots/0729/DESIGN.md)
+- Poster · [Shots 1610403064 · CRED Sending SMS Animation](../../references/1610403064/DESIGN.md)
 
 This screen visualizes the background process of sending a verification SMS during UPI setup. It features a central isometric illustration where a circular green arrow continuously rotates around an envelope resting on a layered platform. The envelope itself exhibits a subtle floating or pulsing animation. At the bottom of the screen, a thin neon-green progress bar steadily fills from left to right, indicating the overall progress of the verification. The combination of dark aesthetics, glowing green accents, and continuous motion creates a premium, secure, and reassuring waiting experience.
 

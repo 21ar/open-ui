@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0993)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1490828040)
 
-# Shots 0993 · Gentler Streak Activity Recap Fuel Burnt
+# Shots 1490828040 · Gentler Streak Activity Recap Fuel Burnt
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/video.mp4)
 

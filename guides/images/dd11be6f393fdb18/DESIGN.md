@@ -1,4 +1,4 @@
-# Shots 0682 · Duolingo Perfect Lesson Disco · Poster
+# Shots 1096293468 · Duolingo Perfect Lesson Disco · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0682-duolingo-perfect-lesson-disco/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0682 · Duolingo Perfect Lesson Disco](../../shots/0682/DESIGN.md)
+- Poster · [Shots 1096293468 · Duolingo Perfect Lesson Disco](../../references/1096293468/DESIGN.md)
 
 Upon completing a perfect lesson, the screen transitions to a celebratory DJ booth scene. The mascots (Duo and a friend) animate in a playful loop, scratching records and bobbing to the beat. Simultaneously, colorful starburst sparkles pop and rotate in the background. Below the illustration, three stat cards (Total XP, Blazing time, and Amazing percentage) slide up from the bottom of the screen one by one in a staggered sequence, settling with a distinct springy bounce.
 

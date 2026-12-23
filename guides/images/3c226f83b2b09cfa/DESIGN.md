@@ -1,4 +1,4 @@
-# Shots 0285 · Vantage Splash · Poster
+# Shots 1500809521 · Vantage Splash · Poster
 
 <img src="../../../library/by-app/Vantage/shots/0285-vantage-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0285 · Vantage Splash](../../shots/0285/DESIGN.md)
+- Poster · [Shots 1500809521 · Vantage Splash](../../references/1500809521/DESIGN.md)
 
 Upon launching the app, a sleek black splash screen initiates a staggered fade-in sequence. First, a minimalist white calendar icon and the bold headline &#x27;Who says calendars can&#x27;t be fun?&#x27; fade in smoothly in the center. Shortly after, a secondary, smaller &#x27;Tap anywhere&#x27; call-to-action text fades in at the bottom, guiding the user to proceed. The transition relies on a gentle opacity change that feels premium and deliberate.
 

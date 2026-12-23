@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1195)
+[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1363031895)
 
-# Shots 1195 · Superlist Onboarding Cards Spin Animation
+# Shots 1363031895 · Superlist Onboarding Cards Spin Animation
 
 [<img src="../../../library/by-app/Superlist/shots/1195-superlist-onboarding-cards-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superlist/shots/1195-superlist-onboarding-cards-spin-animation/video.mp4)
 

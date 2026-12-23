@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Coinbase](../../apps/coinbase-6aacb3cd/DESIGN.md)
-- Supporting image · [Motion 073 · Coinbase by Koto](../../motion/073/DESIGN.md)
+- Supporting image · [Motion 4624788832 · Coinbase by Koto](../../references/4624788832/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0624)
+[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1437833238)
 
-# Shots 0624 · Shuffles Animator Welcome Tooltip Animation
+# Shots 1437833238 · Shuffles Animator Welcome Tooltip Animation
 
 [<img src="../../../library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/video.mp4)
 

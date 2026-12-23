@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0859)
+[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1779917968)
 
-# Shots 0859 · Clear Pull Up to Clear Interaction
+# Shots 1779917968 · Clear Pull Up to Clear Interaction
 
 [<img src="../../../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clear/shots/0859-clear-pull-up-to-clear-interaction/video.mp4)
 

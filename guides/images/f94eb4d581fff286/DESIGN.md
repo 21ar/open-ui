@@ -1,4 +1,4 @@
-# Motion 006 · Digs by Saint Urbain · Poster
+# Motion 4840683733 · Digs by Saint Urbain · Poster
 
 <img src="../../../library/by-app/Digs/motion/006-digs-by-saint-urbain/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 006 · Digs by Saint Urbain](../../motion/006/DESIGN.md)
+- Poster · [Motion 4840683733 · Digs by Saint Urbain](../../references/4840683733/DESIGN.md)
 
 The identity centers around a custom wordmark that morphs fluidly between geometric letterforms and a cartoon dog face complete with animated ears and eyes. Fast, stop-motion-like frame cuts synchronize kinetic typography switching between &#x27;Eat&#x27;, &#x27;Sleep&#x27;, and &#x27;Play&#x27; with shifting background shapes and a wiggling mascot illustration. High-contrast vector morphs and snappy elastic transforms give the visual system an energetic, lighthearted rhythm.
 

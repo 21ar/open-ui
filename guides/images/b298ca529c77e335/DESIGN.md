@@ -1,4 +1,4 @@
-# Shots 1305 · Honk Customize Button Emoji Pop on Selection Interaction · Poster
+# Shots 1409923186 · Honk Customize Button Emoji Pop on Selection Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1305-honk-customize-button-emoji-pop-on-selection-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1305 · Honk Customize Button Emoji Pop on Selection Interaction](../../shots/1305/DESIGN.md)
+- Poster · [Shots 1409923186 · Honk Customize Button Emoji Pop on Selection Interaction](../../references/1409923186/DESIGN.md)
 
 When a user taps an option inside the Honk Button customization bottom sheet, a representative emoji from that category dynamically pops out from the selected circle. The emoji scales up quickly with a springy overshoot, floats upward, and fades out. Simultaneously, a blue checkmark badge animates to the newly selected option, providing instant visual feedback.
 

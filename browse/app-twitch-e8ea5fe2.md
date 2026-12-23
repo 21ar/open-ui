@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/video.mp4"><img src="../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-twitch-e8ea5fe2.md"><strong>Twitch</strong></a><br><a href="../browse/motion-2.md#entry-076">Twitch by Porto Rocha</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/video.mp4"><img src="../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-twitch-e8ea5fe2.md"><strong>Twitch</strong></a><br><a href="../browse/motion-2.md#entry-4397302894">Twitch by Porto Rocha</a></td></tr>
 </table>
 

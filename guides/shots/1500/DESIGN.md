@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [AllTrails](../../apps/alltrails-026a28ab/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1500)
+[Open UI](../../../README.md) · [AllTrails](../../apps/alltrails-026a28ab/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1492781262)
 
-# Shots 1500 · AllTrails Achievements Badges Swipe Interaction
+# Shots 1492781262 · AllTrails Achievements Badges Swipe Interaction
 
 [<img src="../../../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4)
 

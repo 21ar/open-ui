@@ -14,7 +14,7 @@ Black (1) · Blue (1) · Brand Guidelines (1) · Business Card (1) · Colourful 
 
 ## Patterns to study
 
-### [QT Hotels by Houston Group](../../motion/013/DESIGN.md)
+### [QT Hotels by Houston Group](../../references/4658381189/DESIGN.md)
 
 [<img src="../../../library/by-app/QT%20Hotels/motion/013-qt-hotels-by-houston-group/image-2.png" width="184" alt="Reference">](../../../library/by-app/QT%20Hotels/motion/013-qt-hotels-by-houston-group/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#EEEEE9` `#1D0302` `#FAFAF9`
 
 ## All examples
 
-- [Motion 013 · QT Hotels by Houston Group](../../motion/013/DESIGN.md) · [Video](../../../library/by-app/QT%20Hotels/motion/013-qt-hotels-by-houston-group/video.mp4)
+- [Motion 4658381189 · QT Hotels by Houston Group](../../references/4658381189/DESIGN.md) · [Video](../../../library/by-app/QT%20Hotels/motion/013-qt-hotels-by-houston-group/video.mp4)

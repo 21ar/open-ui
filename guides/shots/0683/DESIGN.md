@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0683)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1859730142)
 
-# Shots 0683 · Duolingo Practice Complete Dance
+# Shots 1859730142 · Duolingo Practice Complete Dance
 
 [<img src="../../../library/by-app/Duolingo/shots/0683-duolingo-practice-complete-dance/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0683-duolingo-practice-complete-dance/video.mp4)
 

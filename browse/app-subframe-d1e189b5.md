@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Subframe/appsites/075-subframe-hero-illustration-scroll-animation/video.mp4"><img src="../library/by-app/Subframe/appsites/075-subframe-hero-illustration-scroll-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-subframe-d1e189b5.md"><strong>Subframe</strong></a><br><a href="../browse/appsites-4.md#entry-075">Subframe Hero Illustration Scroll Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Subframe/appsites/075-subframe-hero-illustration-scroll-animation/video.mp4"><img src="../library/by-app/Subframe/appsites/075-subframe-hero-illustration-scroll-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-subframe-d1e189b5.md"><strong>Subframe</strong></a><br><a href="../browse/appsites-4.md#entry-3267399674">Subframe Hero Illustration Scroll Animation</a></td></tr>
 </table>
 

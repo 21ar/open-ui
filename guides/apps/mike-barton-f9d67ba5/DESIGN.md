@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 091](../../appsites/091/DESIGN.md) · On page load, an interactive boarding pass floats diagonally above a skeuomorphic reader slot with the instruction &#x27;Swipe boarding pass to enter&#x27;.
+- [App Sites 3817714693](../../references/3817714693/DESIGN.md) · On page load, an interactive boarding pass floats diagonally above a skeuomorphic reader slot with the instruction &#x27;Swipe boarding pass to enter&#x27;.
 
 ## Patterns to study
 
-### [Mike Barton Swipe Boarding Pass to Enter Interaction](../../appsites/091/DESIGN.md)
+### [Mike Barton Swipe Boarding Pass to Enter Interaction](../../references/3817714693/DESIGN.md)
 
 [<img src="../../../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F6F0F2` `#E8E3E2` `#9A9796`
 
 ## All examples
 
-- [App Sites 091 · Mike Barton Swipe Boarding Pass to Enter Interaction](../../appsites/091/DESIGN.md) · [Video](../../../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4)
+- [App Sites 3817714693 · Mike Barton Swipe Boarding Pass to Enter Interaction](../../references/3817714693/DESIGN.md) · [Video](../../../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4)

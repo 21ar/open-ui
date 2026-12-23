@@ -14,7 +14,7 @@ Advertising (1) · App (1) · Billboard (1) · Bold (1) · Digital (1) · Icons 
 
 ## Patterns to study
 
-### [Eventbrite by BUCK](../../motion/064/DESIGN.md)
+### [Eventbrite by BUCK](../../references/4869709005/DESIGN.md)
 
 [<img src="../../../library/by-app/Eventbrite/motion/064-eventbrite-by-buck/image-2.png" width="184" alt="Reference">](../../../library/by-app/Eventbrite/motion/064-eventbrite-by-buck/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#EFF3EB` `#F2F2ED` `#34464A`
 
 ## All examples
 
-- [Motion 064 · Eventbrite by BUCK](../../motion/064/DESIGN.md) · [Video](../../../library/by-app/Eventbrite/motion/064-eventbrite-by-buck/video.mp4)
+- [Motion 4869709005 · Eventbrite by BUCK](../../references/4869709005/DESIGN.md) · [Video](../../../library/by-app/Eventbrite/motion/064-eventbrite-by-buck/video.mp4)

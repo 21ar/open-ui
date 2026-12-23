@@ -1,4 +1,4 @@
-# Shots 1402 · Family Entering Values to Confirm Screen Morph Interaction · Poster
+# Shots 1522972987 · Family Entering Values to Confirm Screen Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1402-family-entering-values-to-confirm-screen-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1402 · Family Entering Values to Confirm Screen Morph Interaction](../../shots/1402/DESIGN.md)
+- Poster · [Shots 1522972987 · Family Entering Values to Confirm Screen Morph Interaction](../../references/1522972987/DESIGN.md)
 
 Tapping Continue smoothly morphs the amount entry screen into the transaction confirmation view. Shared elements like amount, recipient, and button containers transition effortlessly with responsive spring physics. Tapping the back button seamlessly morphs the confirm screen back into the value entry keypad view.
 

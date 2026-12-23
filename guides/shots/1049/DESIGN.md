@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1049)
+[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1867714047)
 
-# Shots 1049 · Stompers Add Widget Setup
+# Shots 1867714047 · Stompers Add Widget Setup
 
 [<img src="../../../library/by-app/Stompers/shots/1049-stompers-add-widget-setup/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stompers/shots/1049-stompers-add-widget-setup/video.mp4)
 

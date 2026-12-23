@@ -1,4 +1,4 @@
-# Shots 1157 · Grok Voice Gradient Animation · Poster
+# Shots 1559466497 · Grok Voice Gradient Animation · Poster
 
 <img src="../../../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1157 · Grok Voice Gradient Animation](../../shots/1157/DESIGN.md)
+- Poster · [Shots 1559466497 · Grok Voice Gradient Animation](../../references/1559466497/DESIGN.md)
 
 When the voice assistant is in a listening state, a vibrant teal-to-blue gradient flows and pulses horizontally across the bottom input bar. The animation is continuous and organic, simulating a sound wave or active processing state without using traditional waveform lines. The glow is contained within the pill-shaped container, providing a modern, premium feel that signals the system is actively listening.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [222](../../apps/222-1c6637a8/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1879)
+[Open UI](../../../README.md) · [222](../../apps/222-1c6637a8/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1984467191)
 
-# Shots 1879 · 222 Intro Video Sequence
+# Shots 1984467191 · 222 Intro Video Sequence
 
 [<img src="../../../library/by-app/222/shots/1879-222-intro-video-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/222/shots/1879-222-intro-video-sequence/video.mp4)
 

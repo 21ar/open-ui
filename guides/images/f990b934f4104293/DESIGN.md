@@ -1,4 +1,4 @@
-# Shots 0820 · Navi Mutual Funds Title Text Animation · Poster
+# Shots 1975702173 · Navi Mutual Funds Title Text Animation · Poster
 
 <img src="../../../library/by-app/Navi/shots/0820-navi-mutual-funds-title-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0820 · Navi Mutual Funds Title Text Animation](../../shots/0820/DESIGN.md)
+- Poster · [Shots 1975702173 · Navi Mutual Funds Title Text Animation](../../references/1975702173/DESIGN.md)
 
 The header text dynamically cycles through key benefits by transitioning the second word. The active word (&#x27;commission&#x27;) slides downward and fades out, while the incoming word (&#x27;exit load&#x27;) slides down from above into its place. This smooth vertical push transition keeps the layout compact while communicating multiple value propositions in a limited space.
 

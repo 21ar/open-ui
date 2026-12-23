@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FocusPomo](../../apps/focuspomo-192937f0/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0570)
+[Open UI](../../../README.md) · [FocusPomo](../../apps/focuspomo-192937f0/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1988532316)
 
-# Shots 0570 · FocusPomo Gyroscope
+# Shots 1988532316 · FocusPomo Gyroscope
 
 [<img src="../../../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/video.mp4)
 

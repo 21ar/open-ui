@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0274)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1362835624)
 
-# Shots 0274 · Duolingo Streak Commit and Rewards
+# Shots 1362835624 · Duolingo Streak Commit and Rewards
 
 [<img src="../../../library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/video.mp4)
 

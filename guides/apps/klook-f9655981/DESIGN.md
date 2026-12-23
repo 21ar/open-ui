@@ -8,6 +8,8 @@
 
 Klook helps travelers find and book hotel accommodations, local activities, and day tours. The app opens with a splash screen animation where scattered brand shapes rotate into a logo mark.
 
+**OpenUI reference:** 2649020344
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.50 s
@@ -16,11 +18,11 @@ Grow (1) · Illustration (1) · Intro (1) · Loading (1) · Logo (1) · Morph (1
 
 ## Input and response
 
-- [Shots 0114](../../shots/0114/DESIGN.md) · They quickly shrink, rotate, and pull inward with a springy, elastic motion to assemble into the final, cohesive circular brand mark above the &#x27;klook&#x27; wordmark.
+- [Shots 1596382742](../../references/1596382742/DESIGN.md) · They quickly shrink, rotate, and pull inward with a springy, elastic motion to assemble into the final, cohesive circular brand mark above the &#x27;klook&#x27; wordmark.
 
 ## Patterns to study
 
-### [Klook Splash](../../shots/0114/DESIGN.md)
+### [Klook Splash](../../references/1596382742/DESIGN.md)
 
 [<img src="../../../library/by-app/Klook/shots/0114-klook-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Klook/shots/0114-klook-splash/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#D5A295` `#ECDAD3`
 
 ## All examples
 
-- [Shots 0114 · Klook Splash](../../shots/0114/DESIGN.md) · [Video](../../../library/by-app/Klook/shots/0114-klook-splash/video.mp4)
+- [Shots 1596382742 · Klook Splash](../../references/1596382742/DESIGN.md) · [Video](../../../library/by-app/Klook/shots/0114-klook-splash/video.mp4)

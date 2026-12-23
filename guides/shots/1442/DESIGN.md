@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1442)
+[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1806648599)
 
-# Shots 1442 · Wise Number Input Interaction
+# Shots 1806648599 · Wise Number Input Interaction
 
 [<img src="../../../library/by-app/Wise/shots/1442-wise-number-input-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wise/shots/1442-wise-number-input-interaction/video.mp4)
 

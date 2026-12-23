@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Kinetik](../../apps/kinetik-28282131/DESIGN.md)
-- Supporting image · [Motion 093 · Kinetik by Afternow](../../motion/093/DESIGN.md)
+- Supporting image · [Motion 4678920310 · Kinetik by Afternow](../../references/4678920310/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Loóna](../../apps/loo-na-f1c9be2b/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0400)
+[Open UI](../../../README.md) · [Loóna](../../apps/loo-na-f1c9be2b/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1579588261)
 
-# Shots 0400 · Loóna Intro
+# Shots 1579588261 · Loóna Intro
 
 [<img src="../../../library/by-app/Loo%CC%81na/shots/0400-loona-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Loo%CC%81na/shots/0400-loona-intro/video.mp4)
 

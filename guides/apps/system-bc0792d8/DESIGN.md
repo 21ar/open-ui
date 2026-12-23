@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 082](../../appsites/082/DESIGN.md) · A horizontal portfolio case study where layout content scrolls smoothly across the screen.
+- [App Sites 3888902502](../../references/3888902502/DESIGN.md) · A horizontal portfolio case study where layout content scrolls smoothly across the screen.
 
 ## Patterns to study
 
-### [System Edge Scroll Distortion Interaction](../../appsites/082/DESIGN.md)
+### [System Edge Scroll Distortion Interaction](../../references/3888902502/DESIGN.md)
 
 [<img src="../../../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FCFCFC` `#E5E5E4`
 
 ## All examples
 
-- [App Sites 082 · System Edge Scroll Distortion Interaction](../../appsites/082/DESIGN.md) · [Video](../../../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/video.mp4)
+- [App Sites 3888902502 · System Edge Scroll Distortion Interaction](../../references/3888902502/DESIGN.md) · [Video](../../../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/video.mp4)

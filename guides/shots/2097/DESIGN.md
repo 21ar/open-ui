@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2097)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1327194006)
 
-# Shots 2097 · Revolut Number of Transactions Interaction
+# Shots 1327194006 · Revolut Number of Transactions Interaction
 
 [<img src="../../../library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/video.mp4)
 

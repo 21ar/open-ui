@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Particle News](../../apps/particle-news-7810f6e5/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1608)
+[Open UI](../../../README.md) · [Particle News](../../apps/particle-news-7810f6e5/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1877424750)
 
-# Shots 1608 · Particle News Cards Swipe Interaction
+# Shots 1877424750 · Particle News Cards Swipe Interaction
 
 [<img src="../../../library/by-app/Particle%20News/shots/1608-particle-news-cards-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Particle%20News/shots/1608-particle-news-cards-swipe-interaction/video.mp4)
 

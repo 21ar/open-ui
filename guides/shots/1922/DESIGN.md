@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1922)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1095396287)
 
-# Shots 1922 · Swiggy Chat Response Loading Animation
+# Shots 1095396287 · Swiggy Chat Response Loading Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1922-swiggy-chat-response-loading-animation/video.mp4)
 

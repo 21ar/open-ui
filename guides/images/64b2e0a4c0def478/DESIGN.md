@@ -1,4 +1,4 @@
-# Shots 0762 · BlueNote Review Sheet Stars Animation · Poster
+# Shots 1424941860 · BlueNote Review Sheet Stars Animation · Poster
 
 <img src="../../../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0762 · BlueNote Review Sheet Stars Animation](../../shots/0762/DESIGN.md)
+- Poster · [Shots 1424941860 · BlueNote Review Sheet Stars Animation](../../references/1424941860/DESIGN.md)
 
 When the review bottom sheet is presented, the five rating stars animate in a staggered sequence from left to right. Each star performs a 3D-like spin along its vertical axis, accompanied by a springy bounce that overshoots and settles. The dark background of the sheet features subtle, drifting sparkle particles that enhance the celebratory and rewarding feel of the interface.
 

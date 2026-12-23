@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Twinnin](../../apps/twinnin-ee04c939/DESIGN.md)
-- Supporting image · [Motion 103 · Twinnin by UnitedUs](../../motion/103/DESIGN.md)
+- Supporting image · [Motion 4097946796 · Twinnin by UnitedUs](../../references/4097946796/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

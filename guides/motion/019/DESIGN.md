@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Work With Island](../../apps/work-with-island-f0489ff3/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-019)
+[Open UI](../../../README.md) · [Work With Island](../../apps/work-with-island-f0489ff3/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-4417839212)
 
-# Motion 019 · Work With Island by Bruno
+# Motion 4417839212 · Work With Island by Bruno
 
 [<img src="../../../library/by-app/Work%20With%20Island/motion/019-work-with-island-by-bruno/image-2.png" width="260" alt="Reference">](../../../library/by-app/Work%20With%20Island/motion/019-work-with-island-by-bruno/video.mp4)
 

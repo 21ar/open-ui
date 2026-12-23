@@ -8,6 +8,8 @@
 
 Fuse is a smart wallet app for managing digital assets on the Solana network using multifactor authentication. Its interface uses multi-step confirmation flows with card morphing and vertical ticker animations.
 
+**OpenUI reference:** 2754887017
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 6.86 s
@@ -16,18 +18,18 @@ Button (2) · Color (2) · Fade (2) · Icon (2) · Illustration (2) · Blur (1) 
 
 ## Input and response
 
-- [Shots 1474](../../shots/1474/DESIGN.md) · As each action scrolls into the center focal position, its typography scales up to full opacity and color while a vibrant paired icon animates into view.
-- [Shots 1634](../../shots/1634/DESIGN.md) · The user must check four confirmation boxes to enable the &#x27;Confirm&#x27; button.
+- [Shots 1333758931](../../references/1333758931/DESIGN.md) · As each action scrolls into the center focal position, its typography scales up to full opacity and color while a vibrant paired icon animates into view.
+- [Shots 1266820628](../../references/1266820628/DESIGN.md) · The user must check four confirmation boxes to enable the &#x27;Confirm&#x27; button.
 
 ## Patterns to study
 
-### [Fuse Intro Value Prop Cycle Animation](../../shots/1474/DESIGN.md)
+### [Fuse Intro Value Prop Cycle Animation](../../references/1333758931/DESIGN.md)
 
 [<img src="../../../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4)
 
 On the onboarding screen, an automatic vertical ticker cycles through core financial actions (Spend, Earn, Save, Pay, Invest). As each action scrolls into the center focal position, its typography scales up to full opacity and color while a vibrant paired icon animates into view. Inactive items above and below remain smaller and semi-transparent, smoothly sliding upward in an automated looping cadence.
 
-### [Fuse Delete Wallet Sheet Checkbox Interaction](../../shots/1634/DESIGN.md)
+### [Fuse Delete Wallet Sheet Checkbox Interaction](../../references/1266820628/DESIGN.md)
 
 [<img src="../../../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#F0EDF0` `#FDFBFE` `#E0DCE0`
 
 ## All examples
 
-- [Shots 1634 · Fuse Delete Wallet Sheet Checkbox Interaction](../../shots/1634/DESIGN.md) · [Video](../../../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4)
-- [Shots 1474 · Fuse Intro Value Prop Cycle Animation](../../shots/1474/DESIGN.md) · [Video](../../../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4)
+- [Shots 1266820628 · Fuse Delete Wallet Sheet Checkbox Interaction](../../references/1266820628/DESIGN.md) · [Video](../../../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4)
+- [Shots 1333758931 · Fuse Intro Value Prop Cycle Animation](../../references/1333758931/DESIGN.md) · [Video](../../../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4)

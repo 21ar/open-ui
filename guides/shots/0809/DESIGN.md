@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0809)
+[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1199793492)
 
-# Shots 0809 · Airlearn League Badge Reveal Animation
+# Shots 1199793492 · Airlearn League Badge Reveal Animation
 
 [<img src="../../../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/video.mp4)
 

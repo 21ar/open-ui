@@ -1,4 +1,4 @@
-# Shots 1396 · Family Spinner Move to Bottom Navigation on Confirm Transaction · Poster
+# Shots 1680845157 · Family Spinner Move to Bottom Navigation on Confirm Transaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1396-family-spinner-move-to-bottom-navigation-on-confirm-transaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1396 · Family Spinner Move to Bottom Navigation on Confirm Transaction](../../shots/1396/DESIGN.md)
+- Poster · [Shots 1680845157 · Family Spinner Move to Bottom Navigation on Confirm Transaction](../../references/1680845157/DESIGN.md)
 
 Upon tapping the confirm button, the element morphs into a loading spinner. The interface then transitions to a dark loading state featuring a large, glowing central spinner. As the transaction process completes, this central element shrinks and slides downward, morphing seamlessly into the primary action button within the bottom navigation bar. The main wallet dashboard fades in behind this transition, and the bottom navigation icon settles with a subtle spring bounce.
 

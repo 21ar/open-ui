@@ -1,4 +1,4 @@
-# Shots 1618 · Slack Channel Options Morph Interaction · Poster
+# Shots 1622896589 · Slack Channel Options Morph Interaction · Poster
 
 <img src="../../../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1618 · Slack Channel Options Morph Interaction](../../shots/1618/DESIGN.md)
+- Poster · [Shots 1622896589 · Slack Channel Options Morph Interaction](../../references/1622896589/DESIGN.md)
 
 This interaction showcases a fluid morph transition in Slack. Tapping the channel header triggers a spring-loaded expansion, morphing the header container into a comprehensive options card. The internal elements, including quick action buttons (Add, Star, Search) and list items, fade and stagger into place, creating a cohesive and context-preserving navigation experience.
 

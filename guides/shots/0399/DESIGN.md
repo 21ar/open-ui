@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Carrot](../../apps/carrot-617fec0e/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0399)
+[Open UI](../../../README.md) · [Carrot](../../apps/carrot-617fec0e/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1749279104)
 
-# Shots 0399 · Carrot Pricing
+# Shots 1749279104 · Carrot Pricing
 
 [<img src="../../../library/by-app/Carrot/shots/0399-carrot-pricing/image-0.png" width="260" alt="Reference">](../../../library/by-app/Carrot/shots/0399-carrot-pricing/video.mp4)
 

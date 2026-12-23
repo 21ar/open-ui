@@ -1,4 +1,4 @@
-# Shots 0782 · Family QR Logo 3D Rotate Color Pulse Interaction · Poster
+# Shots 1170463991 · Family QR Logo 3D Rotate Color Pulse Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0782 · Family QR Logo 3D Rotate Color Pulse Interaction](../../shots/0782/DESIGN.md)
+- Poster · [Shots 1170463991 · Family QR Logo 3D Rotate Color Pulse Interaction](../../references/1170463991/DESIGN.md)
 
 This interaction showcases a dynamic QR code on a dark background. The central logo rotates along its Y-axis in a smooth 3D flip, morphing into different brand icons and colors. Simultaneously, the QR code&#x27;s finder patterns and inner dots pulse and shift colors in perfect synchronization with the central logo. The fluid transition between colors and the 3D rotation of the logo create a highly engaging, premium, and playful idle state.
 

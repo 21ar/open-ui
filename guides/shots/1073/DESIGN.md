@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chess](../../apps/chess-f95715a8/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1073)
+[Open UI](../../../README.md) · [Chess](../../apps/chess-f95715a8/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1908438283)
 
-# Shots 1073 · Chess Splash
+# Shots 1908438283 · Chess Splash
 
 [<img src="../../../library/by-app/Chess/shots/1073-chess-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chess/shots/1073-chess-splash/video.mp4)
 

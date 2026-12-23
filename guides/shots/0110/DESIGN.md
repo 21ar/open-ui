@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Weather](../../apps/not-boring-weather-9a3b2e9f/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0110)
+[Open UI](../../../README.md) · [Not Boring Weather](../../apps/not-boring-weather-9a3b2e9f/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1672866322)
 
-# Shots 0110 · Not Boring Weather Temperature Slider
+# Shots 1672866322 · Not Boring Weather Temperature Slider
 
 [<img src="../../../library/by-app/Not%20Boring%20Weather/shots/0110-not-boring-weather-temperature-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Weather/shots/0110-not-boring-weather-temperature-slider/video.mp4)
 

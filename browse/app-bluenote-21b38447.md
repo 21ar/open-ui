@@ -4,7 +4,7 @@
 
 # BlueNote
 
-[Read DESIGN.md](../guides/apps/bluenote-21b38447/DESIGN.md)
+**Reference 2892141039** · [Read DESIGN.md](../guides/references/2892141039/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4"><img src="../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-59.md#entry-0767">BlueNote Pro Icon Galaxy Animation in Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4"><img src="../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-58.md#entry-0762">BlueNote Review Sheet Stars Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4"><img src="../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-38.md#entry-0066">BlueNote Small Sliders</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4"><img src="../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-59.md#entry-1336288923">BlueNote Pro Icon Galaxy Animation in Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4"><img src="../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-58.md#entry-1424941860">BlueNote Review Sheet Stars Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4"><img src="../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-38.md#entry-1635426817">BlueNote Small Sliders</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1235)
+[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1138185379)
 
-# Shots 1235 · Abode Invite Friends Pop Animation
+# Shots 1138185379 · Abode Invite Friends Pop Animation
 
 [<img src="../../../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4)
 

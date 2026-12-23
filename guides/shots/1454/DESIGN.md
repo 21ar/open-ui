@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Substack](../../apps/substack-00f8a2c2/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1454)
+[Open UI](../../../README.md) · [Substack](../../apps/substack-00f8a2c2/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1401241368)
 
-# Shots 1454 · Substack Enable Notification Video in Sheet
+# Shots 1401241368 · Substack Enable Notification Video in Sheet
 
 [<img src="../../../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4)
 

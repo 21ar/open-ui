@@ -1,4 +1,4 @@
-# Shots 0379 · Freeletics Stats Text Animation · Poster
+# Shots 1594197565 · Freeletics Stats Text Animation · Poster
 
 <img src="../../../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0379 · Freeletics Stats Text Animation](../../shots/0379/DESIGN.md)
+- Poster · [Shots 1594197565 · Freeletics Stats Text Animation](../../references/1594197565/DESIGN.md)
 
 Upon loading the onboarding screen, the large statistic number dynamically counts up. Each digit rolls vertically in a ticker-style animation, settling into the final value of 1,32,10,725. This motion adds a sense of momentum and scale to the social proof metric, making the achievement feel active and impressive.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1952)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1268780485)
 
-# Shots 1952 · Grok App Icons in Sheet Arc Animation
+# Shots 1268780485 · Grok App Icons in Sheet Arc Animation
 
 [<img src="../../../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/video.mp4)
 

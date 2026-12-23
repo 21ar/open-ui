@@ -1,4 +1,4 @@
-# Shots 0809 · Airlearn League Badge Reveal Animation · Poster
+# Shots 1199793492 · Airlearn League Badge Reveal Animation · Poster
 
 <img src="../../../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0809 · Airlearn League Badge Reveal Animation](../../shots/0809/DESIGN.md)
+- Poster · [Shots 1199793492 · Airlearn League Badge Reveal Animation](../../references/1199793492/DESIGN.md)
 
 Upon entering the league screen, the central Rookie League badge executes a smooth 3D-like rotation around its vertical Y-axis. Starting from a profile edge-on view, it spins 90 degrees to face the user. As it settles, a subtle radial glow expands outwards from behind the badge, drawing focus to the user&#x27;s current tier. The motion is smooth and deliberate, reinforcing the gamified achievement feel.
 

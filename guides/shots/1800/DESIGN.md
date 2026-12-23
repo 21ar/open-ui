@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1800)
+[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1144241821)
 
-# Shots 1800 · Craft Snappy Scroll Interaction
+# Shots 1144241821 · Craft Snappy Scroll Interaction
 
 [<img src="../../../library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Craft/shots/1800-craft-snappy-scroll-interaction/video.mp4)
 

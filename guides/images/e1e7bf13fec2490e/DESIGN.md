@@ -1,4 +1,4 @@
-# Shots 0452 · Mindfulness Inhale Exhale Animation · Poster
+# Shots 1829105567 · Mindfulness Inhale Exhale Animation · Poster
 
 <img src="../../../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0452 · Mindfulness Inhale Exhale Animation](../../shots/0452/DESIGN.md)
+- Poster · [Shots 1829105567 · Mindfulness Inhale Exhale Animation](../../references/1829105567/DESIGN.md)
 
 This animation guides breathing through a central geometric flower that expands and rotates during inhalation, then contracts during exhalation. The overlapping translucent layers create a glowing, organic feel that visually reinforces the breathing rhythm.
 

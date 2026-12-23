@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1780)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1377828060)
 
-# Shots 1780 · Swiggy How India Swiggy&#x27;d 2025 Wrong Answer Animation
+# Shots 1377828060 · Swiggy How India Swiggy&#x27;d 2025 Wrong Answer Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1780-swiggy-how-india-swiggy-d-2025-wrong-answer-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1780-swiggy-how-india-swiggy-d-2025-wrong-answer-animation/video.mp4)
 

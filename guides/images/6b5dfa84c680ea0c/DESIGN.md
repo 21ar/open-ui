@@ -1,4 +1,4 @@
-# Shots 1416 · Google Gemini Share Camera Screen Feature Popup Animation · Poster
+# Shots 1250525198 · Google Gemini Share Camera Screen Feature Popup Animation · Poster
 
 <img src="../../../library/by-app/Google%20Gemini/shots/1416-google-gemini-share-camera-screen-feature-popup-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1416 · Google Gemini Share Camera Screen Feature Popup Animation](../../shots/1416/DESIGN.md)
+- Poster · [Shots 1250525198 · Google Gemini Share Camera Screen Feature Popup Animation](../../references/1250525198/DESIGN.md)
 
 This interaction features a looping idle animation inside a modal card. The animation starts with a camera icon centered in a dark frame. It then transitions into a stylized scene representing a physical environment with a plant on a desk. A scanning effect, represented by a moving lens and floating UI elements, pans across the scene to demonstrate the AI&#x27;s vision capabilities. The motion uses smooth fades, subtle pans, and staggered reveals of illustrative elements to create a continuous, informative loop that explains the feature&#x27;s purpose.
 

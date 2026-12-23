@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0984)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1934970719)
 
-# Shots 0984 · Brilliant Koji Intro Animation
+# Shots 1934970719 · Brilliant Koji Intro Animation
 
 [<img src="../../../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0012)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1961521810)
 
-# Shots 0012 · Bevel Energy Bank Indicator
+# Shots 1961521810 · Bevel Energy Bank Indicator
 
 [<img src="../../../library/by-app/Bevel/shots/0012-bevel-energy-bank-indicator/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/0012-bevel-energy-bank-indicator/video.mp4)
 

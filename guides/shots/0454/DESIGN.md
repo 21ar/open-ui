@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0454)
+[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1225061830)
 
-# Shots 0454 · Sunlit Watch Gyroscope
+# Shots 1225061830 · Sunlit Watch Gyroscope
 
 [<img src="../../../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/video.mp4)
 

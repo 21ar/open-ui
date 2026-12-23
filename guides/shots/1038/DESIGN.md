@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1038)
+[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1818141015)
 
-# Shots 1038 · BLKJCK Intro Card Slide Animation
+# Shots 1818141015 · BLKJCK Intro Card Slide Animation
 
 [<img src="../../../library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/video.mp4)
 

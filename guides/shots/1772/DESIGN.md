@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1772)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1725502889)
 
-# Shots 1772 · Swiggy Santa Banner Celebration Text Animation
+# Shots 1725502889 · Swiggy Santa Banner Celebration Text Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1772-swiggy-santa-banner-celebration-text-animation/video.mp4)
 

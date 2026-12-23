@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Play](../../apps/play-5d12bd53/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0203)
+[Open UI](../../../README.md) · [Play](../../apps/play-5d12bd53/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1467686379)
 
-# Shots 0203 · Play Page Settings Slider
+# Shots 1467686379 · Play Page Settings Slider
 
 [<img src="../../../library/by-app/Play/shots/0203-play-page-settings-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Play/shots/0203-play-page-settings-slider/video.mp4)
 

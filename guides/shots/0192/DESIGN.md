@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-0192)
+[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1740433749)
 
-# Shots 0192 · Canopi Create Collection Sheet
+# Shots 1740433749 · Canopi Create Collection Sheet
 
 [<img src="../../../library/by-app/Canopi/shots/0192-canopi-create-collection-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Canopi/shots/0192-canopi-create-collection-sheet/video.mp4)
 

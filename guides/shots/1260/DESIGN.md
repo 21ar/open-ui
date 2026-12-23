@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1260)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1760588730)
 
-# Shots 1260 · Airbnb Yoga Class Card Carousel Morph Interaction
+# Shots 1760588730 · Airbnb Yoga Class Card Carousel Morph Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2169)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1304155977)
 
-# Shots 2169 · Plasma Rewards Tiers Intro Swipe Interaction
+# Shots 1304155977 · Plasma Rewards Tiers Intro Swipe Interaction
 
 [<img src="../../../library/by-app/Plasma/shots/2169-plasma-rewards-tiers-intro-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2169-plasma-rewards-tiers-intro-swipe-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1722)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1841634931)
 
-# Shots 1722 · Apple Music Replay 2025 Summary Background Animation
+# Shots 1841634931 · Apple Music Replay 2025 Summary Background Animation
 
 [<img src="../../../library/by-app/Music/shots/1722-apple-music-replay-2025-summary-background-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/1722-apple-music-replay-2025-summary-background-animation/video.mp4)
 

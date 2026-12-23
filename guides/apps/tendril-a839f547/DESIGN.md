@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [Motion 145](../../motion/145/DESIGN.md) · The serif wordmark Tendril is presented through elegant light sweeps on physical cards and horizontal scrolls across illustrated landscapes, while the self-watering planter is revealed through exploded 3D views and material close-ups that emphasize its matte texture and functional components.
+- [Motion 4356319993](../../references/4356319993/DESIGN.md) · The serif wordmark Tendril is presented through elegant light sweeps on physical cards and horizontal scrolls across illustrated landscapes, while the self-watering planter is revealed through exploded 3D views and material close-ups that emphasize its matte texture and functional components.
 
 ## Patterns to study
 
-### [Tendril by Red Antler](../../motion/145/DESIGN.md)
+### [Tendril by Red Antler](../../references/4356319993/DESIGN.md)
 
 [<img src="../../../library/by-app/Tendril/motion/145-tendril-by-red-antler/image-2.png" width="184" alt="Reference">](../../../library/by-app/Tendril/motion/145-tendril-by-red-antler/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FFFFFF` `#544826` `#9F9678`
 
 ## All examples
 
-- [Motion 145 · Tendril by Red Antler](../../motion/145/DESIGN.md) · [Video](../../../library/by-app/Tendril/motion/145-tendril-by-red-antler/video.mp4)
+- [Motion 4356319993 · Tendril by Red Antler](../../references/4356319993/DESIGN.md) · [Video](../../../library/by-app/Tendril/motion/145-tendril-by-red-antler/video.mp4)

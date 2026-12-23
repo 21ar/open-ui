@@ -1,4 +1,4 @@
-# Shots 0581 · Family Key Pulse Animation · Poster
+# Shots 1124087763 · Family Key Pulse Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/0581-family-key-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0581 · Family Key Pulse Animation](../../shots/0581/DESIGN.md)
+- Poster · [Shots 1124087763 · Family Key Pulse Animation](../../references/1124087763/DESIGN.md)
 
 This onboarding screen features a blue card with a central key icon enclosed in a white circle. A continuous, subtle pulse animation radiates outward from the key circle. Surrounding it, various crypto-related icons, including an Ethereum symbol, a dollar sign, a shield, and a recovery phrase checklist, gently bob up and down with offset timings to create a floating effect. This ambient loop runs continuously without user interaction, keeping the setup screen dynamic and engaging.
 

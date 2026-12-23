@@ -1,4 +1,4 @@
-# Shots 1939 · Swiggy Scenes Circular Filter Menu Interaction · Poster
+# Shots 1749962984 · Swiggy Scenes Circular Filter Menu Interaction · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/1939-swiggy-scenes-circular-filter-menu-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1939 · Swiggy Scenes Circular Filter Menu Interaction](../../shots/1939/DESIGN.md)
+- Poster · [Shots 1749962984 · Swiggy Scenes Circular Filter Menu Interaction](../../references/1749962984/DESIGN.md)
 
 This interaction showcases a unique circular filter menu positioned at the bottom of the screen. Upon activation, filter pills slide up and arrange themselves along a curved, circular arc. Tapping a filter option rotates the entire arc, smoothly centering the selected pill with a springy, physical feel. While the content updates, a 3D purple table asset spins in the center of the screen as a playful loading indicator, accompanied by skeleton loading states for the event cards, which then fade into view.
 

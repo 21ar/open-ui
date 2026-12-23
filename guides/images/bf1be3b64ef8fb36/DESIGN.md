@@ -1,4 +1,4 @@
-# Shots 1903 · CRED Swipe Unlock BG Scale Interaction · Poster
+# Shots 1511792884 · CRED Swipe Unlock BG Scale Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1903-cred-swipe-unlock-bg-scale-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1903 · CRED Swipe Unlock BG Scale Interaction](../../shots/1903/DESIGN.md)
+- Poster · [Shots 1511792884 · CRED Swipe Unlock BG Scale Interaction](../../references/1511792884/DESIGN.md)
 
 Upon completing the swipe action on the green slider button, the foreground text content and button container fade out. Simultaneously, the background 3D temple illustration scales up smoothly, zooming in toward the center doorway to create an immersive transitional entrance.
 

@@ -8,6 +8,8 @@
 
 Rooms is a 3D creation tool and game platform for builders and cozy gamers. The interface uses perspective zoom transitions to switch between an isometric grid and individual spaces.
 
+**OpenUI reference:** 2692156012
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.13 s
@@ -16,11 +18,11 @@ Rooms is a 3D creation tool and game platform for builders and cozy gamers. The 
 
 ## Input and response
 
-- [Shots 0124](../../shots/0124/DESIGN.md) · Users can pan and scroll through an infinite-feeling isometric grid of hexagonal rooms.
+- [Shots 1055695433](../../references/1055695433/DESIGN.md) · Users can pan and scroll through an infinite-feeling isometric grid of hexagonal rooms.
 
 ## Patterns to study
 
-### [Rooms Canvas Explore](../../shots/0124/DESIGN.md)
+### [Rooms Canvas Explore](../../references/1055695433/DESIGN.md)
 
 [<img src="../../../library/by-app/Rooms/shots/0124-rooms-canvas-explore/image-0.png" width="184" alt="Reference">](../../../library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#09080A` `#6C5E5A` `#261D22`
 
 ## All examples
 
-- [Shots 0124 · Rooms Canvas Explore](../../shots/0124/DESIGN.md) · [Video](../../../library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4)
+- [Shots 1055695433 · Rooms Canvas Explore](../../references/1055695433/DESIGN.md) · [Video](../../../library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4)

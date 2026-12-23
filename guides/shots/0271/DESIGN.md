@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0271)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1880837056)
 
-# Shots 0271 · Duolingo Super Splash
+# Shots 1880837056 · Duolingo Super Splash
 
 [<img src="../../../library/by-app/Duolingo/shots/0271-duolingo-super-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0271-duolingo-super-splash/video.mp4)
 

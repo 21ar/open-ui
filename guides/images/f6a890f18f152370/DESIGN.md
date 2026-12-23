@@ -1,4 +1,4 @@
-# Shots 1915 · CRED Induslnd Credit Card Intro Video · Poster
+# Shots 1483066862 · CRED Induslnd Credit Card Intro Video · Poster
 
 <img src="../../../library/by-app/CRED/shots/1915-cred-induslnd-credit-card-intro-video/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1915 · CRED Induslnd Credit Card Intro Video](../../shots/1915/DESIGN.md)
+- Poster · [Shots 1483066862 · CRED Induslnd Credit Card Intro Video](../../references/1483066862/DESIGN.md)
 
 The product showcase features an auto-playing background video positioned behind a fixed foreground UI. While the navigation bar, headline text, reward metric chips, and primary CTA button stay completely static, the video content cycles through high-tempo jump-cuts of technical 3D renders. The sequence cuts rapidly between an illuminated microchip on a pedestal, laser grid crosshairs, glowing crest emblems, and macro tracking shots of the credit card&#x27;s edge, embossed typography, and textures.
 

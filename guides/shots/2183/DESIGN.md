@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2183)
+[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1807894780)
 
-# Shots 2183 · Google Photos Feature Intro Swipe Interaction
+# Shots 1807894780 · Google Photos Feature Intro Swipe Interaction
 
 [<img src="../../../library/by-app/Google%20Photos/shots/2183-google-photos-feature-intro-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Photos/shots/2183-google-photos-feature-intro-swipe-interaction/video.mp4)
 

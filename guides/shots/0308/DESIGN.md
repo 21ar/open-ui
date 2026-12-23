@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Asana](../../apps/asana-409f3527/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0308)
+[Open UI](../../../README.md) · [Asana](../../apps/asana-409f3527/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1207462652)
 
-# Shots 0308 · Asana Onboarding
+# Shots 1207462652 · Asana Onboarding
 
 [<img src="../../../library/by-app/Asana/shots/0308-asana-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1371 · Namma Yatri Driver Greet Animation · Poster
+# Shots 1562994373 · Namma Yatri Driver Greet Animation · Poster
 
 <img src="../../../library/by-app/Namma%20Yatri/shots/1371-namma-yatri-driver-greet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1371 · Namma Yatri Driver Greet Animation](../../shots/1371/DESIGN.md)
+- Poster · [Shots 1562994373 · Namma Yatri Driver Greet Animation](../../references/1562994373/DESIGN.md)
 
 On app launch, an illustrated driver mascot appears above the search card. A black speech bubble scales up with a springy overshoot, floats upward, and fades out to create a welcoming entry.
 

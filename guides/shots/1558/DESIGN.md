@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [AllTrails](../../apps/alltrails-026a28ab/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1558)
+[Open UI](../../../README.md) · [AllTrails](../../apps/alltrails-026a28ab/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1888990315)
 
-# Shots 1558 · AllTrails Tab Icon Animation
+# Shots 1888990315 · AllTrails Tab Icon Animation
 
 [<img src="../../../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4)
 

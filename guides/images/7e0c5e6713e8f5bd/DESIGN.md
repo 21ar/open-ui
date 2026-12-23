@@ -1,4 +1,4 @@
-# Shots 0833 · Pokémon TCG Pocket Card Flip Animation · Poster
+# Shots 1100702297 · Pokémon TCG Pocket Card Flip Animation · Poster
 
 <img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0833-poke-mon-tcg-pocket-card-flip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0833 · Pokémon TCG Pocket Card Flip Animation](../../shots/0833/DESIGN.md)
+- Poster · [Shots 1100702297 · Pokémon TCG Pocket Card Flip Animation](../../references/1100702297/DESIGN.md)
 
 Upon card reveal, a shimmering holographic foil effect sweeps across the illustration. A star icon bounces into the bottom-left corner with a springy scale animation, followed by a &#x27;Tap to Proceed&#x27; prompt fading in.
 

@@ -1,4 +1,4 @@
-# Shots 1820 · Quartr Selection Liquid Glass Pulse Interaction · Poster
+# Shots 1455614462 · Quartr Selection Liquid Glass Pulse Interaction · Poster
 
 <img src="../../../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1820 · Quartr Selection Liquid Glass Pulse Interaction](../../shots/1820/DESIGN.md)
+- Poster · [Shots 1455614462 · Quartr Selection Liquid Glass Pulse Interaction](../../references/1455614462/DESIGN.md)
 
 When a user taps a list item to select it, the checkbox icon performs a quick pulse animation with a subtle spring overshoot. Simultaneously, a liquid glass effect, a soft, blurred glow, appears behind the selected row, providing high-end visual feedback. The interaction is fast and responsive, using subtle spring physics to make the selection feel tactile and premium within a dark-themed bottom sheet.
 

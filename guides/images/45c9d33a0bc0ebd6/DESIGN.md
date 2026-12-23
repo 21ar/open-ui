@@ -1,4 +1,4 @@
-# Shots 0864 · Unwind Dot Mandala Breathing Animation · Poster
+# Shots 1850922091 · Unwind Dot Mandala Breathing Animation · Poster
 
 <img src="../../../library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0864 · Unwind Dot Mandala Breathing Animation](../../shots/0864/DESIGN.md)
+- Poster · [Shots 1850922091 · Unwind Dot Mandala Breathing Animation](../../references/1850922091/DESIGN.md)
 
 This breathing animation uses a dot mandala spiral that slowly expands and contracts in a continuous loop. As the mandala grows, the individual dots scale up and move outward along spiral paths, rotating slightly to create a mesmerizing, organic blooming effect. During the contraction phase, the dots scale down and pull back toward the center. The slow, deliberate timing and smooth ease-in-out easing mimic natural deep breathing, providing a calming visual anchor for meditation and mindfulness applications.
 

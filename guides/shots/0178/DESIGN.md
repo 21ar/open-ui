@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-0178)
+[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1236935665)
 
-# Shots 0178 · Waterllama Add Water Picker to Slider
+# Shots 1236935665 · Waterllama Add Water Picker to Slider
 
 [<img src="../../../library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/video.mp4)
 

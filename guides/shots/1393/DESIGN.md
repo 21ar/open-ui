@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1393)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1777756738)
 
-# Shots 1393 · Family Add Wallet Button Text Transformations
+# Shots 1777756738 · Family Add Wallet Button Text Transformations
 
 [<img src="../../../library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/video.mp4)
 

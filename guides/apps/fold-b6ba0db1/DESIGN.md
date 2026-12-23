@@ -8,6 +8,8 @@
 
 Fold is a personal finance tracker for Indian users to monitor bank accounts, loans, and spending automatically. The interactions feature morphing bottom sheets, interactive line graphs, and sliding account connection controls.
 
+**OpenUI reference:** 2190432554
+
 ## Interaction vocabulary
 
 17 distinct recordings · median clip length 4.43 s
@@ -16,26 +18,26 @@ Card (12) · Illustration (9) · Onboarding (9) · Slide (9) · Morph (7) · But
 
 ## Input and response
 
-- [Shots 0264](../../shots/0264/DESIGN.md) · When the user taps the continue button, the current screen&#x27;s illustrations, headline, and body text slide out to the left while the next screen&#x27;s elements slide in from the right.
-- [Shots 0307](../../shots/0307/DESIGN.md) · Dragging the slider handle from left to right reveals a vibrant green gradient progress track.
-- [Shots 0498](../../shots/0498/DESIGN.md) · This onboarding flow introduces personal finance widgets using a vertical story-swipe interaction.
-- [Shots 0888](../../shots/0888/DESIGN.md) · As the user drags horizontally across the chart, a vertical indicator line snaps smoothly to each month&#x27;s column.
+- [Shots 1840190716](../../references/1840190716/DESIGN.md) · When the user taps the continue button, the current screen&#x27;s illustrations, headline, and body text slide out to the left while the next screen&#x27;s elements slide in from the right.
+- [Shots 1043561399](../../references/1043561399/DESIGN.md) · Dragging the slider handle from left to right reveals a vibrant green gradient progress track.
+- [Shots 1673958614](../../references/1673958614/DESIGN.md) · This onboarding flow introduces personal finance widgets using a vertical story-swipe interaction.
+- [Shots 1864182538](../../references/1864182538/DESIGN.md) · As the user drags horizontally across the chart, a vertical indicator line snaps smoothly to each month&#x27;s column.
 
 ## Patterns to study
 
-### [Fold Cash Calculator Morph from Sheet Interaction](../../shots/1463/DESIGN.md)
+### [Fold Cash Calculator Morph from Sheet Interaction](../../references/1158667641/DESIGN.md)
 
 [<img src="../../../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/video.mp4)
 
 Upon tapping the Enter Cash Balance CTA, the onboarding bottom sheet seamlessly morphs and expands into an active numeric input screen with a light spring bounce. The action buttons fade out as the custom keypad and formatted currency display fade in, maintaining direct spatial continuity. Tapping the keypad dynamically appends numbers to the live currency balance with real-time formatting.
 
-### [Fold Widget Into Vertical Story Swipe](../../shots/0498/DESIGN.md)
+### [Fold Widget Into Vertical Story Swipe](../../references/1673958614/DESIGN.md)
 
 [<img src="../../../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/video.mp4)
 
 This onboarding flow introduces personal finance widgets using a vertical story-swipe interaction. Swiping up transitions to the next slide, where the previous slide moves upward and fades out, while the incoming slide slides up from the bottom. Each slide features a beautifully rendered widget card that animates into place. A vertical page indicator on the bottom left tracks progress, smoothly transitioning its active state as the user navigates.
 
-### [Fold Recurring Tab Coming Soon Animation](../../shots/0501/DESIGN.md)
+### [Fold Recurring Tab Coming Soon Animation](../../references/1099730465/DESIGN.md)
 
 [<img src="../../../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/video.mp4)
 
@@ -53,20 +55,20 @@ Frequently sampled colors across the clips include `#EFEFF5` `#FDFBFE` `#E8EBEE`
 
 ## All examples
 
-- [Shots 1935 · Fold Cards Empty State Animation](../../shots/1935/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1935-fold-cards-empty-state-animation/video.mp4)
-- [Shots 1934 · Fold Spaces Empty State Animation](../../shots/1934/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/video.mp4)
-- [Shots 1495 · Fold Calculator Morph In Out of Sheet Interaction](../../shots/1495/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/video.mp4)
-- [Shots 1467 · Fold Question Mark Icon Morph to Logo in Sheet Animation](../../shots/1467/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/video.mp4)
-- [Shots 1466 · Fold Calendar Filter Year Month Tab Swipe Interaction](../../shots/1466/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1466-fold-calendar-filter-year-month-tab-swipe-interaction/video.mp4)
-- [Shots 1463 · Fold Cash Calculator Morph from Sheet Interaction](../../shots/1463/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/video.mp4)
-- [Shots 1460 · Fold Widget Size in Sheet Animation](../../shots/1460/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/video.mp4)
-- [Shots 0888 · Fold Cash Flow Graph Interaction](../../shots/0888/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/video.mp4)
-- [Shots 0887 · Fold Successful Payment Check Animation](../../shots/0887/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/video.mp4)
-- [Shots 0501 · Fold Recurring Tab Coming Soon Animation](../../shots/0501/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/video.mp4)
-- [Shots 0498 · Fold Widget Into Vertical Story Swipe](../../shots/0498/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/video.mp4)
-- [Shots 0307 · Fold Slide to Connect Account Interaction](../../shots/0307/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/video.mp4)
-- [Shots 0306 · Fold Onboarding Cards](../../shots/0306/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0306-fold-onboarding-cards/video.mp4)
-- [Shots 0305 · Fold Accounts Discovered Check Animation](../../shots/0305/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/video.mp4)
-- [Shots 0304 · Fold Fetch Accounts Card Reveal](../../shots/0304/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/video.mp4)
-- [Shots 0264 · Fold Intro Story](../../shots/0264/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0264-fold-intro-story/video.mp4)
-- [Shots 0034 · Fold Empty State](../../shots/0034/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0034-fold-empty-state/video.mp4)
+- [Shots 1591868610 · Fold Cards Empty State Animation](../../references/1591868610/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1935-fold-cards-empty-state-animation/video.mp4)
+- [Shots 1228134877 · Fold Spaces Empty State Animation](../../references/1228134877/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1934-fold-spaces-empty-state-animation/video.mp4)
+- [Shots 1648312633 · Fold Calculator Morph In Out of Sheet Interaction](../../references/1648312633/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/video.mp4)
+- [Shots 1358172635 · Fold Question Mark Icon Morph to Logo in Sheet Animation](../../references/1358172635/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1467-fold-question-mark-icon-morph-to-logo-in-sheet-animation/video.mp4)
+- [Shots 1597364899 · Fold Calendar Filter Year Month Tab Swipe Interaction](../../references/1597364899/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1466-fold-calendar-filter-year-month-tab-swipe-interaction/video.mp4)
+- [Shots 1158667641 · Fold Cash Calculator Morph from Sheet Interaction](../../references/1158667641/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/video.mp4)
+- [Shots 1367429543 · Fold Widget Size in Sheet Animation](../../references/1367429543/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/1460-fold-widget-size-in-sheet-animation/video.mp4)
+- [Shots 1864182538 · Fold Cash Flow Graph Interaction](../../references/1864182538/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0888-fold-cash-flow-graph-interaction/video.mp4)
+- [Shots 1441611695 · Fold Successful Payment Check Animation](../../references/1441611695/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/video.mp4)
+- [Shots 1099730465 · Fold Recurring Tab Coming Soon Animation](../../references/1099730465/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/video.mp4)
+- [Shots 1673958614 · Fold Widget Into Vertical Story Swipe](../../references/1673958614/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/video.mp4)
+- [Shots 1043561399 · Fold Slide to Connect Account Interaction](../../references/1043561399/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/video.mp4)
+- [Shots 1059463866 · Fold Onboarding Cards](../../references/1059463866/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0306-fold-onboarding-cards/video.mp4)
+- [Shots 1515818233 · Fold Accounts Discovered Check Animation](../../references/1515818233/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/video.mp4)
+- [Shots 1066783716 · Fold Fetch Accounts Card Reveal](../../references/1066783716/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/video.mp4)
+- [Shots 1840190716 · Fold Intro Story](../../references/1840190716/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0264-fold-intro-story/video.mp4)
+- [Shots 1974365890 · Fold Empty State](../../references/1974365890/DESIGN.md) · [Video](../../../library/by-app/Fold/shots/0034-fold-empty-state/video.mp4)

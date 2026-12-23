@@ -1,4 +1,4 @@
-# Shots 1742 · Mirror Invite Friends Sheet Gradient Background Animation · Poster
+# Shots 1579871032 · Mirror Invite Friends Sheet Gradient Background Animation · Poster
 
 <img src="../../../library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1742 · Mirror Invite Friends Sheet Gradient Background Animation](../../shots/1742/DESIGN.md)
+- Poster · [Shots 1579871032 · Mirror Invite Friends Sheet Gradient Background Animation](../../references/1579871032/DESIGN.md)
 
 The interaction begins with a loading state featuring a rotating ring of circles. At the bottom, a persistent invite card displays a constantly shifting, fluid, liquid-glass gradient background. Once the content loads, the main feed fades and slides down into view, while the loading indicator fades out. The colorful gradient on the invite card continues its slow, mesmerizing, organic color-shifting loop, drawing subtle attention to the premium referral feature.
 

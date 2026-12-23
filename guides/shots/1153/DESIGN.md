@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1153)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1486321812)
 
-# Shots 1153 · Swiggy Scratch Card Interaction
+# Shots 1486321812 · Swiggy Scratch Card Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1153-swiggy-scratch-card-interaction/video.mp4)
 

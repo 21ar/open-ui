@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1330)
+[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1934897626)
 
-# Shots 1330 · I am Set Up Lock Screen Widgets Animation
+# Shots 1934897626 · I am Set Up Lock Screen Widgets Animation
 
 [<img src="../../../library/by-app/I%20am/shots/1330-i-am-set-up-lock-screen-widgets-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/I%20am/shots/1330-i-am-set-up-lock-screen-widgets-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1699)
+[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1273267264)
 
-# Shots 1699 · Google Chrome Close Tabs Pulse Animation
+# Shots 1273267264 · Google Chrome Close Tabs Pulse Animation
 
 [<img src="../../../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1211)
+[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1619018983)
 
-# Shots 1211 · Lume City Selector Interaction
+# Shots 1619018983 · Lume City Selector Interaction
 
 [<img src="../../../library/by-app/Lume/shots/1211-lume-city-selector-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lume/shots/1211-lume-city-selector-interaction/video.mp4)
 

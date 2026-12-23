@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-2033)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1434288002)
 
-# Shots 2033 · Duolingo Cards Spin Mascot Word Wizard Animation
+# Shots 1434288002 · Duolingo Cards Spin Mascot Word Wizard Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2033-duolingo-cards-spin-mascot-word-wizard-animation/video.mp4)
 

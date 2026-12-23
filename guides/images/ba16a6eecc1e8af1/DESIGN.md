@@ -1,4 +1,4 @@
-# Shots 1694 · Brilliant Swipe Levels Interaction · Poster
+# Shots 1363581504 · Brilliant Swipe Levels Interaction · Poster
 
 <img src="../../../library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1694 · Brilliant Swipe Levels Interaction](../../shots/1694/DESIGN.md)
+- Poster · [Shots 1363581504 · Brilliant Swipe Levels Interaction](../../references/1363581504/DESIGN.md)
 
 This interaction showcases a seamless horizontal swipe gesture to navigate between different educational levels. As the user swipes, the central 3D illustration scales and slides off-screen, replaced by the next level&#x27;s illustration with a subtle springy overshoot. Simultaneously, the entire screen&#x27;s color theme (including the primary button, active page indicator dot, and text highlights) morphs smoothly to match the new category. The lower list items also update with a quick staggered fade-in, creating a cohesive and highly polished transition.
 

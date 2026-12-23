@@ -8,6 +8,8 @@
 
 Polar delivers sales notifications and business analytics for software creators. The app features a single splash screen intro with a staggered de-blur reveal.
 
+**OpenUI reference:** 2109586221
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.97 s
@@ -16,7 +18,7 @@ Blur (1) · Button (1) · Fade (1) · Get Started (1) · Grow (1) · Intro (1) �
 
 ## Patterns to study
 
-### [Polar Splash Intro Animation](../../shots/1716/DESIGN.md)
+### [Polar Splash Intro Animation](../../references/1216974924/DESIGN.md)
 
 [<img src="../../../library/by-app/Polar/shots/1716-polar-splash-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Polar/shots/1716-polar-splash-intro-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#101010` `#111213` `#111113`
 
 ## All examples
 
-- [Shots 1716 · Polar Splash Intro Animation](../../shots/1716/DESIGN.md) · [Video](../../../library/by-app/Polar/shots/1716-polar-splash-intro-animation/video.mp4)
+- [Shots 1216974924 · Polar Splash Intro Animation](../../references/1216974924/DESIGN.md) · [Video](../../../library/by-app/Polar/shots/1716-polar-splash-intro-animation/video.mp4)

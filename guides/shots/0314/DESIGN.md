@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0314)
+[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1741086154)
 
-# Shots 0314 · Slack Intro Splash
+# Shots 1741086154 · Slack Intro Splash
 
 [<img src="../../../library/by-app/Slack/shots/0314-slack-intro-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4)
 

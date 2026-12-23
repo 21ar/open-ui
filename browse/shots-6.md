@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/video.mp4"><img src="../library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atoms-f53a9828.md"><strong>Atoms</strong></a><br><a href="../browse/shots-6.md#entry-1649">Atoms Long Press to Get Started Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/video.mp4"><img src="../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-6.md#entry-1526">Grok AI Voice Download Spinner Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-6.md#entry-1498">Namma Yatri Payment Processing Spinner Train Loader Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/video.mp4"><img src="../library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wise-a5b171d7.md"><strong>Wise</strong></a><br><a href="../browse/shots-6.md#entry-1448">Wise Share with 3 Friends Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-6.md#entry-1437">Duolingo Emerald League Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1324-honk-chat-typing-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1324-honk-chat-typing-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1324">Honk Chat Typing Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1323">Honk Clear Chat Tooltip Bubble Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/video.mp4"><img src="../library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-6.md#entry-0178">Waterllama Add Water Picker to Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1321">Honk Presence Indicator Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1296">Honk Find Someone Terms Sign Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1295">Honk Find Someone Profile Stats Carousel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-6.md#entry-1286">Airbnb Host Pop Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/video.mp4"><img src="../library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-6.md#entry-1254">Finma Import Transactions Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/video.mp4"><img src="../library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-6.md#entry-1031">Jupiter Jewels Redeemed Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/video.mp4"><img src="../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-todo-cli-e8b052e0.md"><strong>Todo CLI</strong></a><br><a href="../browse/shots-6.md#entry-1024">Todo CLI Task Complete Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0994-gentler-streak-activity-recap-outro/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0994-gentler-streak-activity-recap-outro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-6.md#entry-0994">Gentler Streak Activity Recap Outro</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-6.md#entry-0985">Brilliant Streak Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0983-brilliant-lesson-complete-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0983-brilliant-lesson-complete-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-6.md#entry-0983">Brilliant Lesson Complete Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0977-monopoly-go-city-progress-path-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0977-monopoly-go-city-progress-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-6.md#entry-0977">Monopoly Go City Progress Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/video.mp4"><img src="../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-scribe-c280f481.md"><strong>Scribe</strong></a><br><a href="../browse/shots-6.md#entry-0938">Scribe Recording Sheet Disk Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-6.md#entry-0925">Blinkit Christmas Section Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/video.mp4"><img src="../library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-6.md#entry-0920">Apple Messages Send With Fireworks Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/video.mp4"><img src="../library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-6.md#entry-0899">CRED Claim Rewards Cashback Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/video.mp4"><img src="../library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-6.md#entry-0882">Blinkit Shared Activity Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/video.mp4"><img src="../library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atoms-f53a9828.md"><strong>Atoms</strong></a><br><a href="../browse/shots-6.md#entry-1130448413">Atoms Long Press to Get Started Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/video.mp4"><img src="../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-6.md#entry-1678478018">Grok AI Voice Download Spinner Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-6.md#entry-1431087212">Namma Yatri Payment Processing Spinner Train Loader Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/video.mp4"><img src="../library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wise-a5b171d7.md"><strong>Wise</strong></a><br><a href="../browse/shots-6.md#entry-1930003484">Wise Share with 3 Friends Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-6.md#entry-1603188233">Duolingo Emerald League Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1324-honk-chat-typing-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1324-honk-chat-typing-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1613228360">Honk Chat Typing Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1581313525">Honk Clear Chat Tooltip Bubble Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/video.mp4"><img src="../library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-6.md#entry-1236935665">Waterllama Add Water Picker to Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1314357639">Honk Presence Indicator Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1237790252">Honk Find Someone Terms Sign Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-6.md#entry-1063065938">Honk Find Someone Profile Stats Carousel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-6.md#entry-1278156442">Airbnb Host Pop Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/video.mp4"><img src="../library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-6.md#entry-1060160754">Finma Import Transactions Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/video.mp4"><img src="../library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-6.md#entry-1233998760">Jupiter Jewels Redeemed Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/video.mp4"><img src="../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-todo-cli-e8b052e0.md"><strong>Todo CLI</strong></a><br><a href="../browse/shots-6.md#entry-1234517672">Todo CLI Task Complete Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0994-gentler-streak-activity-recap-outro/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0994-gentler-streak-activity-recap-outro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-6.md#entry-1983284550">Gentler Streak Activity Recap Outro</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-6.md#entry-1154181916">Brilliant Streak Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0983-brilliant-lesson-complete-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0983-brilliant-lesson-complete-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-6.md#entry-1150173301">Brilliant Lesson Complete Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0977-monopoly-go-city-progress-path-animation/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0977-monopoly-go-city-progress-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-6.md#entry-1149327957">Monopoly Go City Progress Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/video.mp4"><img src="../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-scribe-c280f481.md"><strong>Scribe</strong></a><br><a href="../browse/shots-6.md#entry-1210268173">Scribe Recording Sheet Disk Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-6.md#entry-1714041425">Blinkit Christmas Section Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/video.mp4"><img src="../library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-6.md#entry-1832268249">Apple Messages Send With Fireworks Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/video.mp4"><img src="../library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-6.md#entry-1133674068">CRED Claim Rewards Cashback Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/video.mp4"><img src="../library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-6.md#entry-1968847408">Blinkit Shared Activity Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [3](shots-3.md)　 [4](shots-4.md)　 [5](shots-5.md)　 **6**　 [7](shots-7.md)　 [8](shots-8.md)　 [9](shots-9.md)　 [91](shots-91.md)
 
-## Entry 1649
+<a id="entry-1649"></a>
+## Entry 1130448413
 
 **Atoms Long Press to Get Started Pulse Interaction**　 ·　 [Play video](../library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1649/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md)
+[Design guide](../guides/references/1130448413/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atoms Long Press to Get Started Pulse Interaction” for my current project. Read Shots ID 1649 in library/index/shots.json and inspect library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/video.mp4. Review guides/shots/1649/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atoms Long Press to Get Started Pulse Interaction” for my current project. Look up OpenUI reference 1130448413 in library/index/shots.json and inspect library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/video.mp4. Review guides/references/1130448413/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The interaction begins on a light-themed onboarding screen with a central &#x27;
 
 </details>
 
-## Entry 1526
+<a id="entry-1526"></a>
+## Entry 1678478018
 
 **Grok AI Voice Download Spinner Loader Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/1526/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1678478018/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok AI Voice Download Spinner Loader Animation” for my current project. Read Shots ID 1526 in library/index/shots.json and inspect library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/video.mp4. Review guides/shots/1526/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok AI Voice Download Spinner Loader Animation” for my current project. Look up OpenUI reference 1678478018 in library/index/shots.json and inspect library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/video.mp4. Review guides/references/1678478018/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ When a voice-related action is triggered, the keyboard and lower UI components, 
 
 </details>
 
-## Entry 1498
+<a id="entry-1498"></a>
+## Entry 1431087212
 
 **Namma Yatri Payment Processing Spinner Train Loader Animation**　 ·　 [Play video](../library/by-app/Namma%20Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.7 s
 
-[Design guide](../guides/shots/1498/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
+[Design guide](../guides/references/1431087212/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Payment Processing Spinner Train Loader Animation” for my current project. Read Shots ID 1498 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/video.mp4. Review guides/shots/1498/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Payment Processing Spinner Train Loader Animation” for my current project. Look up OpenUI reference 1431087212 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/video.mp4. Review guides/references/1431087212/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ During the payment processing state in Namma Yatri, a dark modal screen displays
 
 </details>
 
-## Entry 1448
+<a id="entry-1448"></a>
+## Entry 1930003484
 
 **Wise Share with 3 Friends Animation**　 ·　 [Play video](../library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1448/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/references/1930003484/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wise Share with 3 Friends Animation” for my current project. Read Shots ID 1448 in library/index/shots.json and inspect library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/video.mp4. Review guides/shots/1448/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wise Share with 3 Friends Animation” for my current project. Look up OpenUI reference 1930003484 in library/index/shots.json and inspect library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/video.mp4. Review guides/references/1930003484/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ On the referral screen, an inline animated visual continuously cycles through se
 
 </details>
 
-## Entry 1437
+<a id="entry-1437"></a>
+## Entry 1603188233
 
 **Duolingo Emerald League Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 16.5 s
 
-[Design guide](../guides/shots/1437/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1603188233/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Emerald League Reveal Animation” for my current project. Read Shots ID 1437 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/video.mp4. Review guides/shots/1437/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Emerald League Reveal Animation” for my current project. Look up OpenUI reference 1603188233 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/video.mp4. Review guides/references/1603188233/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Duolingo&#x27;s week-end league transition flow guides users through their leade
 
 </details>
 
-## Entry 1324
+<a id="entry-1324"></a>
+## Entry 1613228360
 
 **Honk Chat Typing Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1324-honk-chat-typing-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 26.5 s
 
-[Design guide](../guides/shots/1324/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1613228360/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Chat Typing Interaction” for my current project. Read Shots ID 1324 in library/index/shots.json and inspect library/by-app/Honk/shots/1324-honk-chat-typing-interaction/video.mp4. Review guides/shots/1324/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Chat Typing Interaction” for my current project. Look up OpenUI reference 1613228360 in library/index/shots.json and inspect library/by-app/Honk/shots/1324-honk-chat-typing-interaction/video.mp4. Review guides/references/1613228360/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ In this live messaging interaction from Honk, text renders in real-time characte
 
 </details>
 
-## Entry 1323
+<a id="entry-1323"></a>
+## Entry 1581313525
 
 **Honk Clear Chat Tooltip Bubble Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1323/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1581313525/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Clear Chat Tooltip Bubble Interaction” for my current project. Read Shots ID 1323 in library/index/shots.json and inspect library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/video.mp4. Review guides/shots/1323/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Clear Chat Tooltip Bubble Interaction” for my current project. Look up OpenUI reference 1581313525 in library/index/shots.json and inspect library/by-app/Honk/shots/1323-honk-clear-chat-tooltip-bubble-interaction/video.mp4. Review guides/references/1581313525/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ In this onboarding flow for Honk, a tooltip guides the user to tap the erase but
 
 </details>
 
-## Entry 0178
+<a id="entry-0178"></a>
+## Entry 1236935665
 
 **Waterllama Add Water Picker to Slider**　 ·　 [Play video](../library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0178/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/references/1236935665/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Add Water Picker to Slider” for my current project. Read Shots ID 0178 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/video.mp4. Review guides/shots/0178/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Add Water Picker to Slider” for my current project. Look up OpenUI reference 1236935665 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0178-waterllama-add-water-picker-to-slider/video.mp4. Review guides/references/1236935665/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ In the Waterllama app, scrolling horizontally through the water volume picker at
 
 </details>
 
-## Entry 1321
+<a id="entry-1321"></a>
+## Entry 1314357639
 
 **Honk Presence Indicator Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/shots/1321/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1314357639/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Presence Indicator Interaction” for my current project. Read Shots ID 1321 in library/index/shots.json and inspect library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/video.mp4. Review guides/shots/1321/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Presence Indicator Interaction” for my current project. Look up OpenUI reference 1314357639 in library/index/shots.json and inspect library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/video.mp4. Review guides/references/1314357639/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ When a user becomes active in the chat, the &#x27;Left the Chat&#x27; subtitle u
 
 </details>
 
-## Entry 1296
+<a id="entry-1296"></a>
+## Entry 1237790252
 
 **Honk Find Someone Terms Sign Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1296/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1237790252/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Find Someone Terms Sign Interaction” for my current project. Read Shots ID 1296 in library/index/shots.json and inspect library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/video.mp4. Review guides/shots/1296/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Find Someone Terms Sign Interaction” for my current project. Look up OpenUI reference 1237790252 in library/index/shots.json and inspect library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/video.mp4. Review guides/references/1237790252/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ When the user completes drawing their signature on the terms agreement screen, t
 
 </details>
 
-## Entry 1295
+<a id="entry-1295"></a>
+## Entry 1063065938
 
 **Honk Find Someone Profile Stats Carousel Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 22.8 s
 
-[Design guide](../guides/shots/1295/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1063065938/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Find Someone Profile Stats Carousel Interaction” for my current project. Read Shots ID 1295 in library/index/shots.json and inspect library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/video.mp4. Review guides/shots/1295/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Find Someone Profile Stats Carousel Interaction” for my current project. Look up OpenUI reference 1063065938 in library/index/shots.json and inspect library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/video.mp4. Review guides/references/1063065938/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Upon tapping the &#x27;Find&#x27; button, a searching screen with floating parti
 
 </details>
 
-## Entry 1286
+<a id="entry-1286"></a>
+## Entry 1278156442
 
 **Airbnb Host Pop Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/1286/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1278156442/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Host Pop Animation” for my current project. Read Shots ID 1286 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/video.mp4. Review guides/shots/1286/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Host Pop Animation” for my current project. Look up OpenUI reference 1278156442 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/video.mp4. Review guides/references/1278156442/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ Upon entering the referral screen, the central 3D illustration of hosts animates
 
 </details>
 
-## Entry 1254
+<a id="entry-1254"></a>
+## Entry 1060160754
 
 **Finma Import Transactions Onboarding Animation**　 ·　 [Play video](../library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/1254/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
+[Design guide](../guides/references/1060160754/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Import Transactions Onboarding Animation” for my current project. Read Shots ID 1254 in library/index/shots.json and inspect library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/video.mp4. Review guides/shots/1254/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Import Transactions Onboarding Animation” for my current project. Look up OpenUI reference 1060160754 in library/index/shots.json and inspect library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/video.mp4. Review guides/references/1060160754/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ During onboarding, a looping idle animation demonstrates importing transactions.
 
 </details>
 
-## Entry 1031
+<a id="entry-1031"></a>
+## Entry 1233998760
 
 **Jupiter Jewels Redeemed Check Animation**　 ·　 [Play video](../library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/1031/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
+[Design guide](../guides/references/1233998760/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Jewels Redeemed Check Animation” for my current project. Read Shots ID 1031 in library/index/shots.json and inspect library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/video.mp4. Review guides/shots/1031/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Jewels Redeemed Check Animation” for my current project. Look up OpenUI reference 1233998760 in library/index/shots.json and inspect library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/video.mp4. Review guides/references/1233998760/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This success screen confirms a digital gold redemption with a central badge cont
 
 </details>
 
-## Entry 1024
+<a id="entry-1024"></a>
+## Entry 1234517672
 
 **Todo CLI Task Complete Interaction**　 ·　 [Play video](../library/by-app/Todo%20CLI/shots/1024-todo-cli-task-complete-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/1024/DESIGN.md) · [App design](../guides/apps/todo-cli-e8b052e0/DESIGN.md)
+[Design guide](../guides/references/1234517672/DESIGN.md) · [App design](../guides/apps/todo-cli-e8b052e0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Todo CLI Task Complete Interaction” for my current project. Read Shots ID 1024 in library/index/shots.json and inspect library/by-app/Todo CLI/shots/1024-todo-cli-task-complete-interaction/video.mp4. Review guides/shots/1024/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Todo CLI Task Complete Interaction” for my current project. Look up OpenUI reference 1234517672 in library/index/shots.json and inspect library/by-app/Todo CLI/shots/1024-todo-cli-task-complete-interaction/video.mp4. Review guides/references/1234517672/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ In this terminal-themed todo application, tapping a task strikes it through and 
 
 </details>
 
-## Entry 0994
+<a id="entry-0994"></a>
+## Entry 1983284550
 
 **Gentler Streak Activity Recap Outro**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0994-gentler-streak-activity-recap-outro/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0994/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1983284550/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Outro” for my current project. Read Shots ID 0994 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0994-gentler-streak-activity-recap-outro/video.mp4. Review guides/shots/0994/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Outro” for my current project. Look up OpenUI reference 1983284550 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0994-gentler-streak-activity-recap-outro/video.mp4. Review guides/references/1983284550/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ The outro sequence begins with a staggered text reveal of the main headline over
 
 </details>
 
-## Entry 0985
+<a id="entry-0985"></a>
+## Entry 1154181916
 
 **Brilliant Streak Pulse Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 26.7 s
 
-[Design guide](../guides/shots/0985/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1154181916/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Streak Pulse Animation” for my current project. Read Shots ID 0985 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/video.mp4. Review guides/shots/0985/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Streak Pulse Animation” for my current project. Look up OpenUI reference 1154181916 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/video.mp4. Review guides/references/1154181916/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ During an onboarding flow, the app demonstrates how streaks work. The streak cou
 
 </details>
 
-## Entry 0983
+<a id="entry-0983"></a>
+## Entry 1150173301
 
 **Brilliant Lesson Complete Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0983-brilliant-lesson-complete-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0983/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1150173301/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Lesson Complete Animation” for my current project. Read Shots ID 0983 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0983-brilliant-lesson-complete-animation/video.mp4. Review guides/shots/0983/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Lesson Complete Animation” for my current project. Look up OpenUI reference 1150173301 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0983-brilliant-lesson-complete-animation/video.mp4. Review guides/references/1150173301/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ Upon tapping the continue button on the lesson completion screen, the interface 
 
 </details>
 
-## Entry 0977
+<a id="entry-0977"></a>
+## Entry 1149327957
 
 **Monopoly Go City Progress Path Animation**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0977-monopoly-go-city-progress-path-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0977/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1149327957/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go City Progress Path Animation” for my current project. Read Shots ID 0977 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0977-monopoly-go-city-progress-path-animation/video.mp4. Review guides/shots/0977/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go City Progress Path Animation” for my current project. Look up OpenUI reference 1149327957 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0977-monopoly-go-city-progress-path-animation/video.mp4. Review guides/references/1149327957/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ The interaction begins with a mascot tooltip at the bottom of the screen explain
 
 </details>
 
-## Entry 0938
+<a id="entry-0938"></a>
+## Entry 1210268173
 
 **Scribe Recording Sheet Disk Morph**　 ·　 [Play video](../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0938/DESIGN.md) · [App design](../guides/apps/scribe-c280f481/DESIGN.md)
+[Design guide](../guides/references/1210268173/DESIGN.md) · [App design](../guides/apps/scribe-c280f481/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Scribe Recording Sheet Disk Morph” for my current project. Read Shots ID 0938 in library/index/shots.json and inspect library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/video.mp4. Review guides/shots/0938/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Scribe Recording Sheet Disk Morph” for my current project. Look up OpenUI reference 1210268173 in library/index/shots.json and inspect library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/video.mp4. Review guides/references/1210268173/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ In this voice recording app, tapping to collapse the recording sheet triggers a 
 
 </details>
 
-## Entry 0925
+<a id="entry-0925"></a>
+## Entry 1714041425
 
 **Blinkit Christmas Section Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.9 s
 
-[Design guide](../guides/shots/0925/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1714041425/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Christmas Section Animation” for my current project. Read Shots ID 0925 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/video.mp4. Review guides/shots/0925/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Christmas Section Animation” for my current project. Look up OpenUI reference 1714041425 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/video.mp4. Review guides/references/1714041425/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ This interaction showcases a seasonal Christmas-themed banner that dynamically r
 
 </details>
 
-## Entry 0920
+<a id="entry-0920"></a>
+## Entry 1832268249
 
 **Apple Messages Send With Fireworks Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0920/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1832268249/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Fireworks Animation” for my current project. Read Shots ID 0920 in library/index/shots.json and inspect library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/video.mp4. Review guides/shots/0920/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Fireworks Animation” for my current project. Look up OpenUI reference 1832268249 in library/index/shots.json and inspect library/by-app/Messages/shots/0920-apple-messages-send-with-fireworks-animation/video.mp4. Review guides/references/1832268249/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This interaction showcases the full-screen &#x27;Fireworks&#x27; message effect 
 
 </details>
 
-## Entry 0899
+<a id="entry-0899"></a>
+## Entry 1133674068
 
 **CRED Claim Rewards Cashback Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0899/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1133674068/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Claim Rewards Cashback Animation” for my current project. Read Shots ID 0899 in library/index/shots.json and inspect library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/video.mp4. Review guides/shots/0899/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Claim Rewards Cashback Animation” for my current project. Look up OpenUI reference 1133674068 in library/index/shots.json and inspect library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/video.mp4. Review guides/references/1133674068/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ The interaction begins with a tap on the &#x27;Claim now&#x27; button. This trig
 
 </details>
 
-## Entry 0882
+<a id="entry-0882"></a>
+## Entry 1968847408
 
 **Blinkit Shared Activity Interaction**　 ·　 [Play video](../library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0882/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1968847408/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Shared Activity Interaction” for my current project. Read Shots ID 0882 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/video.mp4. Review guides/shots/0882/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Shared Activity Interaction” for my current project. Look up OpenUI reference 1968847408 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0882-blinkit-shared-activity-interaction/video.mp4. Review guides/references/1968847408/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

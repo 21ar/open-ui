@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-0797)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1201534874)
 
-# Shots 0797 · Swiggy Category Tabs Animation
+# Shots 1201534874 · Swiggy Category Tabs Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0797-swiggy-category-tabs-animation/video.mp4)
 

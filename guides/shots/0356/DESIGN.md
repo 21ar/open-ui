@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0356)
+[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1052272034)
 
-# Shots 0356 · Endel Intro
+# Shots 1052272034 · Endel Intro
 
 [<img src="../../../library/by-app/Endel/shots/0356-endel-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Endel/shots/0356-endel-intro/video.mp4)
 

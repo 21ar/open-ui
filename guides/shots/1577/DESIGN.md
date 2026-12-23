@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lumy](../../apps/lumy-8e5d1cbd/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1577)
+[Open UI](../../../README.md) · [Lumy](../../apps/lumy-8e5d1cbd/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1617880765)
 
-# Shots 1577 · Lumy Select Location Sheet Interaction
+# Shots 1617880765 · Lumy Select Location Sheet Interaction
 
 [<img src="../../../library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lumy/shots/1577-lumy-select-location-sheet-interaction/video.mp4)
 

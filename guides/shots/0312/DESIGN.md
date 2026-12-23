@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0312)
+[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1307199909)
 
-# Shots 0312 · Supersonic Community Map
+# Shots 1307199909 · Supersonic Community Map
 
 [<img src="../../../library/by-app/Supersonic/shots/0312-supersonic-community-map/image-0.png" width="260" alt="Reference">](../../../library/by-app/Supersonic/shots/0312-supersonic-community-map/video.mp4)
 

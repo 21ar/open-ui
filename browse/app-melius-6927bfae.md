@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4"><img src="../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-melius-6927bfae.md"><strong>Melius</strong></a><br><a href="../browse/appsites-3.md#entry-080">Melius Hero 3D Assets Explode Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/video.mp4"><img src="../library/by-app/Melius/appsites/080-melius-hero-3d-assets-explode-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-melius-6927bfae.md"><strong>Melius</strong></a><br><a href="../browse/appsites-3.md#entry-3162257272">Melius Hero 3D Assets Explode Animation</a></td></tr>
 </table>
 

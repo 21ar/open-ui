@@ -1,4 +1,4 @@
-# Shots 0948 · ShutEye Time Picker Interaction · Poster
+# Shots 1096602624 · ShutEye Time Picker Interaction · Poster
 
 <img src="../../../library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0948 · ShutEye Time Picker Interaction](../../shots/0948/DESIGN.md)
+- Poster · [Shots 1096602624 · ShutEye Time Picker Interaction](../../references/1096602624/DESIGN.md)
 
 This interaction showcases a custom time picker designed for setting an alarm. Users drag the hour and minute columns vertically. The numbers scale down and fade out as they move away from the active center row, mimicking a physical cylinder. When scrolled rapidly or released, the columns exhibit a highly responsive spring physics behavior, overshooting slightly before snapping precisely into place with satisfying, elastic deceleration.
 

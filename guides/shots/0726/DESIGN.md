@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0726)
+[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1436629275)
 
-# Shots 0726 · Queue Bottom Mini Player Morph
+# Shots 1436629275 · Queue Bottom Mini Player Morph
 
 [<img src="../../../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1705 · FocusFlight Duration Slider Swipe Interaction · Poster
+# Shots 1172592418 · FocusFlight Duration Slider Swipe Interaction · Poster
 
 <img src="../../../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1705 · FocusFlight Duration Slider Swipe Interaction](../../shots/1705/DESIGN.md)
+- Poster · [Shots 1172592418 · FocusFlight Duration Slider Swipe Interaction](../../references/1172592418/DESIGN.md)
 
 Horizontal drag interaction on a time duration ruler slider that dynamically expands a radar distance overlay on a satellite map. As the user scrubs through flight duration times, map pins dynamically reveal, flight vector lines draw, and the bottom card carousel scrolls smoothly to highlight destinations matching the selected flight time.
 

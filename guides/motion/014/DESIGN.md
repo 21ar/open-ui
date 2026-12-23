@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sky Money](../../apps/sky-money-05c2611e/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-014)
+[Open UI](../../../README.md) · [Sky Money](../../apps/sky-money-05c2611e/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4071822704)
 
-# Motion 014 · Sky Money by Clay
+# Motion 4071822704 · Sky Money by Clay
 
 [<img src="../../../library/by-app/Sky%20Money/motion/014-sky-money-by-clay/image-2.png" width="260" alt="Reference">](../../../library/by-app/Sky%20Money/motion/014-sky-money-by-clay/video.mp4)
 

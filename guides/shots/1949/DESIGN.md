@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1949)
+[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1777652546)
 
-# Shots 1949 · Google Chrome Gemini Feature Intro Sheet Animation
+# Shots 1777652546 · Google Chrome Gemini Feature Intro Sheet Animation
 
 [<img src="../../../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chrome/shots/1949-google-chrome-gemini-feature-intro-sheet-animation/video.mp4)
 

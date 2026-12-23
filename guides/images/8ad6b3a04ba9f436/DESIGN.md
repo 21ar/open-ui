@@ -1,4 +1,4 @@
-# Shots 2183 · Google Photos Feature Intro Swipe Interaction · Poster
+# Shots 1807894780 · Google Photos Feature Intro Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Google%20Photos/shots/2183-google-photos-feature-intro-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2183 · Google Photos Feature Intro Swipe Interaction](../../shots/2183/DESIGN.md)
+- Poster · [Shots 1807894780 · Google Photos Feature Intro Swipe Interaction](../../references/1807894780/DESIGN.md)
 
 This interaction demonstrates a feature intro card in Google Photos highlighting search and AI creation tools. Full-bleed background images auto-advance with smooth crossfades behind a dark gradient scrim while text prompts update in sync. A prominent &#x27;Try it out&#x27; pill button at the bottom features a dynamic animated rainbow glow running along its perimeter.
 

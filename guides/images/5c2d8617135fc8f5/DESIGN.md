@@ -1,4 +1,4 @@
-# Shots 0869 · Unwind Session Finished Scene Animation · Poster
+# Shots 1179015704 · Unwind Session Finished Scene Animation · Poster
 
 <img src="../../../library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0869 · Unwind Session Finished Scene Animation](../../shots/0869/DESIGN.md)
+- Poster · [Shots 1179015704 · Unwind Session Finished Scene Animation](../../references/1179015704/DESIGN.md)
 
 This screen demonstrates a serene transition at the end of a breathing session. As the timer counts down from &#x27;Now relax&#x27; to &#x27;Session finished&#x27;, the text elements smoothly crossfade and slide vertically. The background features a warm, illustrated landscape with a gently spinning windmill and twinkling stars, creating a deeply calming atmosphere. The transition is entirely automated, driven by the countdown timer, and concludes with a gentle audio chime.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-2057)
+[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1236427190)
 
-# Shots 2057 · WhatsApp Plus Theme Illustration Animation
+# Shots 1236427190 · WhatsApp Plus Theme Illustration Animation
 
 [<img src="../../../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/WhatsApp/shots/2057-whatsapp-plus-theme-illustration-animation/video.mp4)
 

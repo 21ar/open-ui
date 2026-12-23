@@ -1,4 +1,4 @@
-# Shots 1801 · Dreams Intro Video Background Text Animation · Poster
+# Shots 1614122909 · Dreams Intro Video Background Text Animation · Poster
 
 <img src="../../../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1801 · Dreams Intro Video Background Text Animation](../../shots/1801/DESIGN.md)
+- Poster · [Shots 1614122909 · Dreams Intro Video Background Text Animation](../../references/1614122909/DESIGN.md)
 
 The interaction begins with a full-screen video background. A central cloud icon fades into view, followed by a staggered reveal of the welcome title, descriptive subtext, and primary/secondary action buttons. The background video continuously transitions through various aspirational lifestyle clips using crossfades, creating a dynamic yet calm atmosphere for the user&#x27;s first entry into the app.
 

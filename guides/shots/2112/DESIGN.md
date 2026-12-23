@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Run Receipt](../../apps/run-receipt-96d02f7f/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2112)
+[Open UI](../../../README.md) · [Run Receipt](../../apps/run-receipt-96d02f7f/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1973615540)
 
-# Shots 2112 · Run Receipt Signature Interaction
+# Shots 1973615540 · Run Receipt Signature Interaction
 
 [<img src="../../../library/by-app/Run%20Receipt/shots/2112-run-receipt-signature-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Run%20Receipt/shots/2112-run-receipt-signature-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0582)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1368010412)
 
-# Shots 0582 · Duolingo Combo Mascot Thunder Animation
+# Shots 1368010412 · Duolingo Combo Mascot Thunder Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/video.mp4)
 

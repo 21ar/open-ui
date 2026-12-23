@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0106)
+[Open UI](../../../README.md) · [Dropset](../../apps/dropset-6e47ad73/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1613903768)
 
-# Shots 0106 · Dropset Interval Slider Picker
+# Shots 1613903768 · Dropset Interval Slider Picker
 
 [<img src="../../../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/video.mp4)
 

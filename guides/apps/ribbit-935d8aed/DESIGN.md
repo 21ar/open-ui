@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 003](../../appsites/003/DESIGN.md) · On the Ribbit mobile website, scrolling down scrubs a 3D page flip transition on a featured visual card (&#x27;Ribbit&#x27;s Creative PROCESS&#x27;).
+- [App Sites 3810510405](../../references/3810510405/DESIGN.md) · On the Ribbit mobile website, scrolling down scrubs a 3D page flip transition on a featured visual card (&#x27;Ribbit&#x27;s Creative PROCESS&#x27;).
 
 ## Patterns to study
 
-### [Ribbit Book Flip on Swipe Down Interaction](../../appsites/003/DESIGN.md)
+### [Ribbit Book Flip on Swipe Down Interaction](../../references/3810510405/DESIGN.md)
 
 [<img src="../../../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#451AA2` `#6844C4` `#AD99EA`
 
 ## All examples
 
-- [App Sites 003 · Ribbit Book Flip on Swipe Down Interaction](../../appsites/003/DESIGN.md) · [Video](../../../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/video.mp4)
+- [App Sites 3810510405 · Ribbit Book Flip on Swipe Down Interaction](../../references/3810510405/DESIGN.md) · [Video](../../../library/by-app/Ribbit/appsites/003-ribbit-book-flip-on-swipe-down-interaction/video.mp4)

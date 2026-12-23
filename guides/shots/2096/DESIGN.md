@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monologue](../../apps/monologue-238b0764/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2096)
+[Open UI](../../../README.md) · [Monologue](../../apps/monologue-238b0764/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1058509641)
 
-# Shots 2096 · Monologue Intro Animation
+# Shots 1058509641 · Monologue Intro Animation
 
 [<img src="../../../library/by-app/Monologue/shots/2096-monologue-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monologue/shots/2096-monologue-intro-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [AllTrails](../../apps/alltrails-026a28ab/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1559)
+[Open UI](../../../README.md) · [AllTrails](../../apps/alltrails-026a28ab/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1301484419)
 
-# Shots 1559 · AllTrails Plan Selection Interaction
+# Shots 1301484419 · AllTrails Plan Selection Interaction
 
 [<img src="../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Coinbase](../../apps/coinbase-6aacb3cd/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-073)
+[Open UI](../../../README.md) · [Coinbase](../../apps/coinbase-6aacb3cd/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4624788832)
 
-# Motion 073 · Coinbase by Koto
+# Motion 4624788832 · Coinbase by Koto
 
 [<img src="../../../library/by-app/Coinbase/motion/073-coinbase-by-koto/image-2.png" width="260" alt="Reference">](../../../library/by-app/Coinbase/motion/073-coinbase-by-koto/video.mp4)
 

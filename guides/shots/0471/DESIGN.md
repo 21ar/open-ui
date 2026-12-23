@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nominazer](../../apps/nominazer-e2d6f35a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0471)
+[Open UI](../../../README.md) · [Nominazer](../../apps/nominazer-e2d6f35a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1600367286)
 
-# Shots 0471 · Nominazer Names Swipe Interaction
+# Shots 1600367286 · Nominazer Names Swipe Interaction
 
 [<img src="../../../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4)
 

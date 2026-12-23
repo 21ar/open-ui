@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stocks](../../apps/stocks-a037c2c3/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0965)
+[Open UI](../../../README.md) · [Stocks](../../apps/stocks-a037c2c3/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1900297151)
 
-# Shots 0965 · Apple Stocks Ticker Tape Scroll Interaction
+# Shots 1900297151 · Apple Stocks Ticker Tape Scroll Interaction
 
 [<img src="../../../library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/video.mp4)
 

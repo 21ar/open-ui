@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Melike%20Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/video.mp4"><img src="../library/by-app/Melike%20Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-melike-turgut-c215eadd.md"><strong>Melike Turgut</strong></a><br><a href="../browse/appsites.md#entry-100">Melike Turgut Snow Wipe Gesture Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/video.mp4"><img src="../library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites.md#entry-099">Apple iCloud+ Cloud To App Icons Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/video.mp4"><img src="../library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites.md#entry-098">Apple iPad Mini Pencil Color Reveal Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/video.mp4"><img src="../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-paper-22d507f2.md"><strong>Paper</strong></a><br><a href="../browse/appsites.md#entry-097">Paper Mono Specimen Book Page Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4"><img src="../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-interface-craft-d6ebb53b.md"><strong>Interface Craft</strong></a><br><a href="../browse/appsites.md#entry-045">Interface Craft Card Stack Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4"><img src="../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-uncommon-630e0b25.md"><strong>Uncommon</strong></a><br><a href="../browse/appsites.md#entry-044">Uncommon Image Generating Blur Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4"><img src="../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-desktop-fm-dacdcca6.md"><strong>Desktop FM</strong></a><br><a href="../browse/appsites.md#entry-043">Desktop FM 3D Disk Spin Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/video.mp4"><img src="../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shopify-winter-26-5d5efc15.md"><strong>Shopify Winter 26</strong></a><br><a href="../browse/appsites.md#entry-042">Shopify Winter 26 3D Records Pop In Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/video.mp4"><img src="../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shopify-winter-26-5d5efc15.md"><strong>Shopify Winter 26</strong></a><br><a href="../browse/appsites.md#entry-041">Shopify Winter 26 Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Super%20Random%20Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/video.mp4"><img src="../library/by-app/Super%20Random%20Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-super-random-studio-f9db84f2.md"><strong>Super Random Studio</strong></a><br><a href="../browse/appsites.md#entry-040">Super Random Studio Toggle Read Receipts Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlas%20Card/appsites/039-atlas-card-zoom-morph-text-animation/video.mp4"><img src="../library/by-app/Atlas%20Card/appsites/039-atlas-card-zoom-morph-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlas-card-ad228213.md"><strong>Atlas Card</strong></a><br><a href="../browse/appsites.md#entry-039">Atlas Card Zoom Morph Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/video.mp4"><img src="../library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-linear-af502f2b.md"><strong>Linear</strong></a><br><a href="../browse/appsites.md#entry-038">Linear Plan Compass Horizontal Scroll Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4"><img src="../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/appsites.md#entry-037">Cash App 3D Card Spin on Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/036-apple-iphone-air-hand-slide-hold-animation/video.mp4"><img src="../library/by-app/Apple/appsites/036-apple-iphone-air-hand-slide-hold-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites.md#entry-036">Apple iPhone Air Hand Slide Hold Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4"><img src="../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cursor-2239943c.md"><strong>Cursor</strong></a><br><a href="../browse/appsites.md#entry-035">Cursor Year in Review Timeline Animations</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4"><img src="../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-todd-hamilton-e0610c8d.md"><strong>Todd Hamilton</strong></a><br><a href="../browse/appsites.md#entry-034">Todd Hamilton Retro Mac Page Zoom Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4"><img src="../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/appsites.md#entry-033">Cash App Canvas Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4"><img src="../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-net-9bb81c2e.md"><strong>Net</strong></a><br><a href="../browse/appsites.md#entry-032">Net Contextual Elements Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4"><img src="../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-framer-acb2c480.md"><strong>Framer</strong></a><br><a href="../browse/appsites.md#entry-031">Framer Awards 3D Cash Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/video.mp4"><img src="../library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-rivian-5087aa0e.md"><strong>Rivian</strong></a><br><a href="../browse/appsites.md#entry-030">Rivian Modes Swipe Morph to Scenes Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Charmin%20Kumar%20Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/video.mp4"><img src="../library/by-app/Charmin%20Kumar%20Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-charmin-kumar-vemula-90ccc270.md"><strong>Charmin Kumar Vemula</strong></a><br><a href="../browse/appsites.md#entry-029">Charmin Kumar Vemula 3D Card Stack Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/video.mp4"><img src="../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shopify-winter-26-5d5efc15.md"><strong>Shopify Winter 26</strong></a><br><a href="../browse/appsites.md#entry-028">Shopify Winter 26 Scroll Sparkle Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4"><img src="../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-framer-acb2c480.md"><strong>Framer</strong></a><br><a href="../browse/appsites.md#entry-027">Framer 3D Shinny Coin Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlas%20Card/appsites/026-atlas-card-header-video-zoom-transitions/video.mp4"><img src="../library/by-app/Atlas%20Card/appsites/026-atlas-card-header-video-zoom-transitions/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlas-card-ad228213.md"><strong>Atlas Card</strong></a><br><a href="../browse/appsites.md#entry-026">Atlas Card Header Video Zoom Transitions</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Melike%20Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/video.mp4"><img src="../library/by-app/Melike%20Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-melike-turgut-c215eadd.md"><strong>Melike Turgut</strong></a><br><a href="../browse/appsites.md#entry-3429453705">Melike Turgut Snow Wipe Gesture Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/video.mp4"><img src="../library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites.md#entry-3763711617">Apple iCloud+ Cloud To App Icons Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/video.mp4"><img src="../library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites.md#entry-3864642428">Apple iPad Mini Pencil Color Reveal Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/video.mp4"><img src="../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-paper-22d507f2.md"><strong>Paper</strong></a><br><a href="../browse/appsites.md#entry-3879972764">Paper Mono Specimen Book Page Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4"><img src="../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-interface-craft-d6ebb53b.md"><strong>Interface Craft</strong></a><br><a href="../browse/appsites.md#entry-3925722292">Interface Craft Card Stack Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4"><img src="../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-uncommon-630e0b25.md"><strong>Uncommon</strong></a><br><a href="../browse/appsites.md#entry-3495347633">Uncommon Image Generating Blur Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4"><img src="../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-desktop-fm-dacdcca6.md"><strong>Desktop FM</strong></a><br><a href="../browse/appsites.md#entry-3972163748">Desktop FM 3D Disk Spin Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/video.mp4"><img src="../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shopify-winter-26-5d5efc15.md"><strong>Shopify Winter 26</strong></a><br><a href="../browse/appsites.md#entry-3880990910">Shopify Winter 26 3D Records Pop In Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/video.mp4"><img src="../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shopify-winter-26-5d5efc15.md"><strong>Shopify Winter 26</strong></a><br><a href="../browse/appsites.md#entry-3799672752">Shopify Winter 26 Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Super%20Random%20Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/video.mp4"><img src="../library/by-app/Super%20Random%20Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-super-random-studio-f9db84f2.md"><strong>Super Random Studio</strong></a><br><a href="../browse/appsites.md#entry-3875683105">Super Random Studio Toggle Read Receipts Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlas%20Card/appsites/039-atlas-card-zoom-morph-text-animation/video.mp4"><img src="../library/by-app/Atlas%20Card/appsites/039-atlas-card-zoom-morph-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlas-card-ad228213.md"><strong>Atlas Card</strong></a><br><a href="../browse/appsites.md#entry-3936224135">Atlas Card Zoom Morph Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/video.mp4"><img src="../library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-linear-af502f2b.md"><strong>Linear</strong></a><br><a href="../browse/appsites.md#entry-3557941466">Linear Plan Compass Horizontal Scroll Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4"><img src="../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/appsites.md#entry-3213771819">Cash App 3D Card Spin on Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/036-apple-iphone-air-hand-slide-hold-animation/video.mp4"><img src="../library/by-app/Apple/appsites/036-apple-iphone-air-hand-slide-hold-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites.md#entry-3145895453">Apple iPhone Air Hand Slide Hold Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4"><img src="../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cursor-2239943c.md"><strong>Cursor</strong></a><br><a href="../browse/appsites.md#entry-3487210426">Cursor Year in Review Timeline Animations</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4"><img src="../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-todd-hamilton-e0610c8d.md"><strong>Todd Hamilton</strong></a><br><a href="../browse/appsites.md#entry-3275713340">Todd Hamilton Retro Mac Page Zoom Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4"><img src="../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/appsites.md#entry-3197234573">Cash App Canvas Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4"><img src="../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-net-9bb81c2e.md"><strong>Net</strong></a><br><a href="../browse/appsites.md#entry-3862826177">Net Contextual Elements Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4"><img src="../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-framer-acb2c480.md"><strong>Framer</strong></a><br><a href="../browse/appsites.md#entry-3868620622">Framer Awards 3D Cash Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/video.mp4"><img src="../library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-rivian-5087aa0e.md"><strong>Rivian</strong></a><br><a href="../browse/appsites.md#entry-3087329480">Rivian Modes Swipe Morph to Scenes Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Charmin%20Kumar%20Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/video.mp4"><img src="../library/by-app/Charmin%20Kumar%20Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-charmin-kumar-vemula-90ccc270.md"><strong>Charmin Kumar Vemula</strong></a><br><a href="../browse/appsites.md#entry-3699268235">Charmin Kumar Vemula 3D Card Stack Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/video.mp4"><img src="../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-shopify-winter-26-5d5efc15.md"><strong>Shopify Winter 26</strong></a><br><a href="../browse/appsites.md#entry-3222658872">Shopify Winter 26 Scroll Sparkle Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4"><img src="../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-framer-acb2c480.md"><strong>Framer</strong></a><br><a href="../browse/appsites.md#entry-3075326343">Framer 3D Shinny Coin Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlas%20Card/appsites/026-atlas-card-header-video-zoom-transitions/video.mp4"><img src="../library/by-app/Atlas%20Card/appsites/026-atlas-card-header-video-zoom-transitions/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlas-card-ad228213.md"><strong>Atlas Card</strong></a><br><a href="../browse/appsites.md#entry-3935819933">Atlas Card Header Video Zoom Transitions</a></td></tr>
 </table>
 
 **1**　 [2](appsites-2.md)　 [3](appsites-3.md)　 [4](appsites-4.md)　 [5](appsites-5.md)
 
-## Entry 100
+<a id="entry-100"></a>
+## Entry 3429453705
 
 **Melike Turgut Snow Wipe Gesture Animation**　 ·　 [Play video](../library/by-app/Melike%20Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/video.mp4)　 ·　 2160 × 2160　 ·　 15.3 s
 
-[Design guide](../guides/appsites/100/DESIGN.md) · [App design](../guides/apps/melike-turgut-c215eadd/DESIGN.md)
+[Design guide](../guides/references/3429453705/DESIGN.md) · [App design](../guides/apps/melike-turgut-c215eadd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Melike Turgut Snow Wipe Gesture Animation” for my current project. Read App Sites ID 100 in library/index/appsites.json and inspect library/by-app/Melike Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/video.mp4. Review guides/appsites/100/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Melike Turgut Snow Wipe Gesture Animation” for my current project. Look up OpenUI reference 3429453705 in library/index/appsites.json and inspect library/by-app/Melike Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/video.mp4. Review guides/references/3429453705/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This interaction simulates clearing a layer of powdered sugar or snow from a sur
 
 </details>
 
-## Entry 099
+<a id="entry-099"></a>
+## Entry 3763711617
 
 **Apple iCloud+ Cloud To App Icons Morph Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.9 s
 
-[Design guide](../guides/appsites/099/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/3763711617/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iCloud+ Cloud To App Icons Morph Animation” for my current project. Read App Sites ID 099 in library/index/appsites.json and inspect library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/video.mp4. Review guides/appsites/099/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iCloud+ Cloud To App Icons Morph Animation” for my current project. Look up OpenUI reference 3763711617 in library/index/appsites.json and inspect library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/video.mp4. Review guides/references/3763711617/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ On Apple&#x27;s iCloud+ webpage, a central 3D translucent blue cloud illustratio
 
 </details>
 
-## Entry 098
+<a id="entry-098"></a>
+## Entry 3864642428
 
 **Apple iPad Mini Pencil Color Reveal Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/appsites/098/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/3864642428/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iPad Mini Pencil Color Reveal Animation” for my current project. Read App Sites ID 098 in library/index/appsites.json and inspect library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/video.mp4. Review guides/appsites/098/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iPad Mini Pencil Color Reveal Animation” for my current project. Look up OpenUI reference 3864642428 in library/index/appsites.json and inspect library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/video.mp4. Review guides/references/3864642428/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ On the Apple iPad mini landing page, an Apple Pencil rotates and glides diagonal
 
 </details>
 
-## Entry 097
+<a id="entry-097"></a>
+## Entry 3879972764
 
 **Paper Mono Specimen Book Page Flip Animation**　 ·　 [Play video](../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/video.mp4)　 ·　 2160 × 2160　 ·　 22.6 s
 
-[Design guide](../guides/appsites/097/DESIGN.md) · [App design](../guides/apps/paper-22d507f2/DESIGN.md)
+[Design guide](../guides/references/3879972764/DESIGN.md) · [App design](../guides/apps/paper-22d507f2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Paper Mono Specimen Book Page Flip Animation” for my current project. Read App Sites ID 097 in library/index/appsites.json and inspect library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/video.mp4. Review guides/appsites/097/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Paper Mono Specimen Book Page Flip Animation” for my current project. Look up OpenUI reference 3879972764 in library/index/appsites.json and inspect library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/video.mp4. Review guides/references/3879972764/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ On the Paper Mono font specimen landing page viewed in a mobile frame, a realist
 
 </details>
 
-## Entry 045
+<a id="entry-045"></a>
+## Entry 3925722292
 
 **Interface Craft Card Stack Swipe Interaction**　 ·　 [Play video](../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.1 s
 
-[Design guide](../guides/appsites/045/DESIGN.md) · [App design](../guides/apps/interface-craft-d6ebb53b/DESIGN.md)
+[Design guide](../guides/references/3925722292/DESIGN.md) · [App design](../guides/apps/interface-craft-d6ebb53b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Interface Craft Card Stack Swipe Interaction” for my current project. Read App Sites ID 045 in library/index/appsites.json and inspect library/by-app/Interface Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4. Review guides/appsites/045/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Interface Craft Card Stack Swipe Interaction” for my current project. Look up OpenUI reference 3925722292 in library/index/appsites.json and inspect library/by-app/Interface Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4. Review guides/references/3925722292/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ On the Interface Craft website, a featured content section presents a deck of ov
 
 </details>
 
-## Entry 044
+<a id="entry-044"></a>
+## Entry 3495347633
 
 **Uncommon Image Generating Blur Animation**　 ·　 [Play video](../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.7 s
 
-[Design guide](../guides/appsites/044/DESIGN.md) · [App design](../guides/apps/uncommon-630e0b25/DESIGN.md)
+[Design guide](../guides/references/3495347633/DESIGN.md) · [App design](../guides/apps/uncommon-630e0b25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uncommon Image Generating Blur Animation” for my current project. Read App Sites ID 044 in library/index/appsites.json and inspect library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4. Review guides/appsites/044/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uncommon Image Generating Blur Animation” for my current project. Look up OpenUI reference 3495347633 in library/index/appsites.json and inspect library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4. Review guides/references/3495347633/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Upon triggering content generation or state refresh, the asset preview cards in 
 
 </details>
 
-## Entry 043
+<a id="entry-043"></a>
+## Entry 3972163748
 
 **Desktop FM 3D Disk Spin Swipe Interaction**　 ·　 [Play video](../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.5 s
 
-[Design guide](../guides/appsites/043/DESIGN.md) · [App design](../guides/apps/desktop-fm-dacdcca6/DESIGN.md)
+[Design guide](../guides/references/3972163748/DESIGN.md) · [App design](../guides/apps/desktop-fm-dacdcca6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Desktop FM 3D Disk Spin Swipe Interaction” for my current project. Read App Sites ID 043 in library/index/appsites.json and inspect library/by-app/Desktop FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4. Review guides/appsites/043/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Desktop FM 3D Disk Spin Swipe Interaction” for my current project. Look up OpenUI reference 3972163748 in library/index/appsites.json and inspect library/by-app/Desktop FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4. Review guides/references/3972163748/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ A promotional landing page hero interaction for Desktop.fm featuring a photoreal
 
 </details>
 
-## Entry 042
+<a id="entry-042"></a>
+## Entry 3880990910
 
 **Shopify Winter 26 3D Records Pop In Out Interaction**　 ·　 [Play video](../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.8 s
 
-[Design guide](../guides/appsites/042/DESIGN.md) · [App design](../guides/apps/shopify-winter-26-5d5efc15/DESIGN.md)
+[Design guide](../guides/references/3880990910/DESIGN.md) · [App design](../guides/apps/shopify-winter-26-5d5efc15/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shopify Winter 26 3D Records Pop In Out Interaction” for my current project. Read App Sites ID 042 in library/index/appsites.json and inspect library/by-app/Shopify Winter 26/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/video.mp4. Review guides/appsites/042/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shopify Winter 26 3D Records Pop In Out Interaction” for my current project. Look up OpenUI reference 3880990910 in library/index/appsites.json and inspect library/by-app/Shopify Winter 26/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/video.mp4. Review guides/references/3880990910/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ A 3D stacked album card deck for Shopify Editions where individual edition cards
 
 </details>
 
-## Entry 041
+<a id="entry-041"></a>
+## Entry 3799672752
 
 **Shopify Winter 26 Text Animation**　 ·　 [Play video](../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.5 s
 
-[Design guide](../guides/appsites/041/DESIGN.md) · [App design](../guides/apps/shopify-winter-26-5d5efc15/DESIGN.md)
+[Design guide](../guides/references/3799672752/DESIGN.md) · [App design](../guides/apps/shopify-winter-26-5d5efc15/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shopify Winter 26 Text Animation” for my current project. Read App Sites ID 041 in library/index/appsites.json and inspect library/by-app/Shopify Winter 26/appsites/041-shopify-winter-26-text-animation/video.mp4. Review guides/appsites/041/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shopify Winter 26 Text Animation” for my current project. Look up OpenUI reference 3799672752 in library/index/appsites.json and inspect library/by-app/Shopify Winter 26/appsites/041-shopify-winter-26-text-animation/video.mp4. Review guides/references/3799672752/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ In this promotional hero screen for Shopify Editions Winter &#x27;26, the headli
 
 </details>
 
-## Entry 040
+<a id="entry-040"></a>
+## Entry 3875683105
 
 **Super Random Studio Toggle Read Receipts Interaction**　 ·　 [Play video](../library/by-app/Super%20Random%20Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/appsites/040/DESIGN.md) · [App design](../guides/apps/super-random-studio-f9db84f2/DESIGN.md)
+[Design guide](../guides/references/3875683105/DESIGN.md) · [App design](../guides/apps/super-random-studio-f9db84f2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Super Random Studio Toggle Read Receipts Interaction” for my current project. Read App Sites ID 040 in library/index/appsites.json and inspect library/by-app/Super Random Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/video.mp4. Review guides/appsites/040/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Super Random Studio Toggle Read Receipts Interaction” for my current project. Look up OpenUI reference 3875683105 in library/index/appsites.json and inspect library/by-app/Super Random Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/video.mp4. Review guides/references/3875683105/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ On Super Random Studio&#x27;s interactive site, a detailed 3D/skeuomorphic recei
 
 </details>
 
-## Entry 039
+<a id="entry-039"></a>
+## Entry 3936224135
 
 **Atlas Card Zoom Morph Text Animation**　 ·　 [Play video](../library/by-app/Atlas%20Card/appsites/039-atlas-card-zoom-morph-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/appsites/039/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md)
+[Design guide](../guides/references/3936224135/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlas Card Zoom Morph Text Animation” for my current project. Read App Sites ID 039 in library/index/appsites.json and inspect library/by-app/Atlas Card/appsites/039-atlas-card-zoom-morph-text-animation/video.mp4. Review guides/appsites/039/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlas Card Zoom Morph Text Animation” for my current project. Look up OpenUI reference 3936224135 in library/index/appsites.json and inspect library/by-app/Atlas Card/appsites/039-atlas-card-zoom-morph-text-animation/video.mp4. Review guides/references/3936224135/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ On the mobile web hero section of Atlas Card, a floating card initially displays
 
 </details>
 
-## Entry 038
+<a id="entry-038"></a>
+## Entry 3557941466
 
 **Linear Plan Compass Horizontal Scroll Interaction**　 ·　 [Play video](../library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/appsites/038/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
+[Design guide](../guides/references/3557941466/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Linear Plan Compass Horizontal Scroll Interaction” for my current project. Read App Sites ID 038 in library/index/appsites.json and inspect library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/video.mp4. Review guides/appsites/038/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Linear Plan Compass Horizontal Scroll Interaction” for my current project. Look up OpenUI reference 3557941466 in library/index/appsites.json and inspect library/by-app/Linear/appsites/038-linear-plan-compass-horizontal-scroll-interaction/video.mp4. Review guides/references/3557941466/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ On Linear&#x27;s mobile product page for Linear Plan, a futuristic curved horizo
 
 </details>
 
-## Entry 037
+<a id="entry-037"></a>
+## Entry 3213771819
 
 **Cash App 3D Card Spin on Scroll Interaction**　 ·　 [Play video](../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.0 s
 
-[Design guide](../guides/appsites/037/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
+[Design guide](../guides/references/3213771819/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cash App 3D Card Spin on Scroll Interaction” for my current project. Read App Sites ID 037 in library/index/appsites.json and inspect library/by-app/Cash App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4. Review guides/appsites/037/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cash App 3D Card Spin on Scroll Interaction” for my current project. Look up OpenUI reference 3213771819 in library/index/appsites.json and inspect library/by-app/Cash App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4. Review guides/references/3213771819/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ On design.cash.app, scrolling vertically navigates through a stack of custom Cas
 
 </details>
 
-## Entry 036
+<a id="entry-036"></a>
+## Entry 3145895453
 
 **Apple iPhone Air Hand Slide Hold Animation**　 ·　 [Play video](../library/by-app/Apple/appsites/036-apple-iphone-air-hand-slide-hold-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/appsites/036/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/3145895453/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iPhone Air Hand Slide Hold Animation” for my current project. Read App Sites ID 036 in library/index/appsites.json and inspect library/by-app/Apple/appsites/036-apple-iphone-air-hand-slide-hold-animation/video.mp4. Review guides/appsites/036/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iPhone Air Hand Slide Hold Animation” for my current project. Look up OpenUI reference 3145895453 in library/index/appsites.json and inspect library/by-app/Apple/appsites/036-apple-iphone-air-hand-slide-hold-animation/video.mp4. Review guides/references/3145895453/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ On a mobile web product landing page, a rendered showcase introduces the &#x27;i
 
 </details>
 
-## Entry 035
+<a id="entry-035"></a>
+## Entry 3487210426
 
 **Cursor Year in Review Timeline Animations**　 ·　 [Play video](../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4)　 ·　 2160 × 2160　 ·　 131.1 s
 
-[Design guide](../guides/appsites/035/DESIGN.md) · [App design](../guides/apps/cursor-2239943c/DESIGN.md)
+[Design guide](../guides/references/3487210426/DESIGN.md) · [App design](../guides/apps/cursor-2239943c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cursor Year in Review Timeline Animations” for my current project. Read App Sites ID 035 in library/index/appsites.json and inspect library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4. Review guides/appsites/035/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cursor Year in Review Timeline Animations” for my current project. Look up OpenUI reference 3487210426 in library/index/appsites.json and inspect library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4. Review guides/references/3487210426/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ Cursor&#x27;s Year in Review web experience guides users through personalized co
 
 </details>
 
-## Entry 034
+<a id="entry-034"></a>
+## Entry 3275713340
 
 **Todd Hamilton Retro Mac Page Zoom Interaction**　 ·　 [Play video](../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.9 s
 
-[Design guide](../guides/appsites/034/DESIGN.md) · [App design](../guides/apps/todd-hamilton-e0610c8d/DESIGN.md)
+[Design guide](../guides/references/3275713340/DESIGN.md) · [App design](../guides/apps/todd-hamilton-e0610c8d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Todd Hamilton Retro Mac Page Zoom Interaction” for my current project. Read App Sites ID 034 in library/index/appsites.json and inspect library/by-app/Todd Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4. Review guides/appsites/034/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Todd Hamilton Retro Mac Page Zoom Interaction” for my current project. Look up OpenUI reference 3275713340 in library/index/appsites.json and inspect library/by-app/Todd Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4. Review guides/references/3275713340/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ On Todd Hamilton&#x27;s portfolio site, project previews are framed inside a 3D 
 
 </details>
 
-## Entry 033
+<a id="entry-033"></a>
+## Entry 3197234573
 
 **Cash App Canvas Scroll Interaction**　 ·　 [Play video](../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.2 s
 
-[Design guide](../guides/appsites/033/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
+[Design guide](../guides/references/3197234573/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cash App Canvas Scroll Interaction” for my current project. Read App Sites ID 033 in library/index/appsites.json and inspect library/by-app/Cash App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4. Review guides/appsites/033/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cash App Canvas Scroll Interaction” for my current project. Look up OpenUI reference 3197234573 in library/index/appsites.json and inspect library/by-app/Cash App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4. Review guides/references/3197234573/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ On Cash App&#x27;s brand website (design.cash.app), scrolling through the page s
 
 </details>
 
-## Entry 032
+<a id="entry-032"></a>
+## Entry 3862826177
 
 **Net Contextual Elements Text Animation**　 ·　 [Play video](../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.1 s
 
-[Design guide](../guides/appsites/032/DESIGN.md) · [App design](../guides/apps/net-9bb81c2e/DESIGN.md)
+[Design guide](../guides/references/3862826177/DESIGN.md) · [App design](../guides/apps/net-9bb81c2e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Net Contextual Elements Text Animation” for my current project. Read App Sites ID 032 in library/index/appsites.json and inspect library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4. Review guides/appsites/032/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Net Contextual Elements Text Animation” for my current project. Look up OpenUI reference 3862826177 in library/index/appsites.json and inspect library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4. Review guides/references/3862826177/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ On a landing page showcase, multiple email notification cards float into view fr
 
 </details>
 
-## Entry 031
+<a id="entry-031"></a>
+## Entry 3868620622
 
 **Framer Awards 3D Cash Spin Animation**　 ·　 [Play video](../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.7 s
 
-[Design guide](../guides/appsites/031/DESIGN.md) · [App design](../guides/apps/framer-acb2c480/DESIGN.md)
+[Design guide](../guides/references/3868620622/DESIGN.md) · [App design](../guides/apps/framer-acb2c480/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Framer Awards 3D Cash Spin Animation” for my current project. Read App Sites ID 031 in library/index/appsites.json and inspect library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4. Review guides/appsites/031/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Framer Awards 3D Cash Spin Animation” for my current project. Look up OpenUI reference 3868620622 in library/index/appsites.json and inspect library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4. Review guides/references/3868620622/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ A promotional hero card featuring a 3D animated ring of US dollar bills rotating
 
 </details>
 
-## Entry 030
+<a id="entry-030"></a>
+## Entry 3087329480
 
 **Rivian Modes Swipe Morph to Scenes Interaction**　 ·　 [Play video](../library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.0 s
 
-[Design guide](../guides/appsites/030/DESIGN.md) · [App design](../guides/apps/rivian-5087aa0e/DESIGN.md)
+[Design guide](../guides/references/3087329480/DESIGN.md) · [App design](../guides/apps/rivian-5087aa0e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rivian Modes Swipe Morph to Scenes Interaction” for my current project. Read App Sites ID 030 in library/index/appsites.json and inspect library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/video.mp4. Review guides/appsites/030/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rivian Modes Swipe Morph to Scenes Interaction” for my current project. Look up OpenUI reference 3087329480 in library/index/appsites.json and inspect library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/video.mp4. Review guides/references/3087329480/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ A mobile web interface demonstrating Rivian drive mode options. Swiping horizont
 
 </details>
 
-## Entry 029
+<a id="entry-029"></a>
+## Entry 3699268235
 
 **Charmin Kumar Vemula 3D Card Stack Swipe Interaction**　 ·　 [Play video](../library/by-app/Charmin%20Kumar%20Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 17.4 s
 
-[Design guide](../guides/appsites/029/DESIGN.md) · [App design](../guides/apps/charmin-kumar-vemula-90ccc270/DESIGN.md)
+[Design guide](../guides/references/3699268235/DESIGN.md) · [App design](../guides/apps/charmin-kumar-vemula-90ccc270/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Charmin Kumar Vemula 3D Card Stack Swipe Interaction” for my current project. Read App Sites ID 029 in library/index/appsites.json and inspect library/by-app/Charmin Kumar Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/video.mp4. Review guides/appsites/029/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Charmin Kumar Vemula 3D Card Stack Swipe Interaction” for my current project. Look up OpenUI reference 3699268235 in library/index/appsites.json and inspect library/by-app/Charmin Kumar Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/video.mp4. Review guides/references/3699268235/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ A tactile card stack interaction featured on a mobile portfolio interface. Users
 
 </details>
 
-## Entry 028
+<a id="entry-028"></a>
+## Entry 3222658872
 
 **Shopify Winter 26 Scroll Sparkle Morph Interaction**　 ·　 [Play video](../library/by-app/Shopify%20Winter%2026/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.7 s
 
-[Design guide](../guides/appsites/028/DESIGN.md) · [App design](../guides/apps/shopify-winter-26-5d5efc15/DESIGN.md)
+[Design guide](../guides/references/3222658872/DESIGN.md) · [App design](../guides/apps/shopify-winter-26-5d5efc15/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shopify Winter 26 Scroll Sparkle Morph Interaction” for my current project. Read App Sites ID 028 in library/index/appsites.json and inspect library/by-app/Shopify Winter 26/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/video.mp4. Review guides/appsites/028/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shopify Winter 26 Scroll Sparkle Morph Interaction” for my current project. Look up OpenUI reference 3222658872 in library/index/appsites.json and inspect library/by-app/Shopify Winter 26/appsites/028-shopify-winter-26-scroll-sparkle-morph-interaction/video.mp4. Review guides/references/3222658872/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ On Shopify&#x27;s Winter &#x27;26 Edition landing page, scrolling down drives a 
 
 </details>
 
-## Entry 027
+<a id="entry-027"></a>
+## Entry 3075326343
 
 **Framer 3D Shinny Coin Flip Animation**　 ·　 [Play video](../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.1 s
 
-[Design guide](../guides/appsites/027/DESIGN.md) · [App design](../guides/apps/framer-acb2c480/DESIGN.md)
+[Design guide](../guides/references/3075326343/DESIGN.md) · [App design](../guides/apps/framer-acb2c480/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Framer 3D Shinny Coin Flip Animation” for my current project. Read App Sites ID 027 in library/index/appsites.json and inspect library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4. Review guides/appsites/027/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Framer 3D Shinny Coin Flip Animation” for my current project. Look up OpenUI reference 3075326343 in library/index/appsites.json and inspect library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4. Review guides/references/3075326343/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ A sleek, metallic 3D gold coin featuring the Framer logo continuously rotates ar
 
 </details>
 
-## Entry 026
+<a id="entry-026"></a>
+## Entry 3935819933
 
 **Atlas Card Header Video Zoom Transitions**　 ·　 [Play video](../library/by-app/Atlas%20Card/appsites/026-atlas-card-header-video-zoom-transitions/video.mp4)　 ·　 2160 × 2160　 ·　 22.4 s
 
-[Design guide](../guides/appsites/026/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md)
+[Design guide](../guides/references/3935819933/DESIGN.md) · [App design](../guides/apps/atlas-card-ad228213/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlas Card Header Video Zoom Transitions” for my current project. Read App Sites ID 026 in library/index/appsites.json and inspect library/by-app/Atlas Card/appsites/026-atlas-card-header-video-zoom-transitions/video.mp4. Review guides/appsites/026/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlas Card Header Video Zoom Transitions” for my current project. Look up OpenUI reference 3935819933 in library/index/appsites.json and inspect library/by-app/Atlas Card/appsites/026-atlas-card-header-video-zoom-transitions/video.mp4. Review guides/references/3935819933/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

@@ -8,6 +8,8 @@
 
 Phantom is a crypto wallet for buying, trading, and holding tokens across multiple chains. Its interactions feature playful mascot animations, bouncy onboarding sequences, and micro-interactions on navigation bars.
 
+**OpenUI reference:** 2327693461
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 3.45 s
@@ -16,23 +18,23 @@ Grow (3) · Spring Physics (3) · Bounce (2) · Button (2) · Easter Egg (2) · 
 
 ## Input and response
 
-- [Shots 0546](../../shots/0546/DESIGN.md) · The mascot remains in the center with a subtle floating animation, creating a clean and celebratory final state before the user taps Get Started.
+- [Shots 1122319340](../../references/1122319340/DESIGN.md) · The mascot remains in the center with a subtle floating animation, creating a clean and celebratory final state before the user taps Get Started.
 
 ## Patterns to study
 
-### [Phantom Wallet Creation Successful Animation](../../shots/0546/DESIGN.md)
+### [Phantom Wallet Creation Successful Animation](../../references/1122319340/DESIGN.md)
 
 [<img src="../../../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4)
 
 Upon completing the wallet creation process, the success screen displays a central ghost mascot surrounded by colorful abstract shapes. These shapes quickly scale down and disperse outwards in a radial explosion pattern, fading into the dark background. The mascot remains in the center with a subtle floating animation, creating a clean and celebratory final state before the user taps Get Started.
 
-### [Phantom Splash to Welcome](../../shots/0660/DESIGN.md)
+### [Phantom Splash to Welcome](../../references/1212008500/DESIGN.md)
 
 [<img src="../../../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/image-0.png" width="184" alt="Reference">](../../../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4)
 
 The interaction begins on a solid purple splash screen featuring the white Phantom ghost mascot. Upon loading, the purple background scales down and morphs into a circular container behind the mascot. Simultaneously, a constellation of colorful cryptocurrency and NFT icons scales up and floats into an orbiting arrangement around the central mascot with a springy bounce. From the bottom of the screen, the welcome header, terms of service checkbox, and primary call-to-action buttons slide up into place, completing the onboarding setup screen.
 
-### [Phantom Bottom Tabs Icon Animation](../../shots/0550/DESIGN.md)
+### [Phantom Bottom Tabs Icon Animation](../../references/1090025629/DESIGN.md)
 
 [<img src="../../../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4)
 
@@ -50,6 +52,6 @@ Frequently sampled colors across the clips include `#1C1A1E` `#1A181B` `#9889EE`
 
 ## All examples
 
-- [Shots 0660 · Phantom Splash to Welcome](../../shots/0660/DESIGN.md) · [Video](../../../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4)
-- [Shots 0550 · Phantom Bottom Tabs Icon Animation](../../shots/0550/DESIGN.md) · [Video](../../../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4)
-- [Shots 0546 · Phantom Wallet Creation Successful Animation](../../shots/0546/DESIGN.md) · [Video](../../../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4)
+- [Shots 1212008500 · Phantom Splash to Welcome](../../references/1212008500/DESIGN.md) · [Video](../../../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4)
+- [Shots 1090025629 · Phantom Bottom Tabs Icon Animation](../../references/1090025629/DESIGN.md) · [Video](../../../library/by-app/Phantom/shots/0550-phantom-bottom-tabs-icon-animation/video.mp4)
+- [Shots 1122319340 · Phantom Wallet Creation Successful Animation](../../references/1122319340/DESIGN.md) · [Video](../../../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4)

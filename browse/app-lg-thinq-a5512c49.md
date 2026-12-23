@@ -4,7 +4,7 @@
 
 # LG ThinQ
 
-[Read DESIGN.md](../guides/apps/lg-thinq-a5512c49/DESIGN.md)
+**Reference 2229575637** · [Read DESIGN.md](../guides/references/2229575637/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4"><img src="../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lg-thinq-a5512c49.md"><strong>LG ThinQ</strong></a><br><a href="../browse/shots-72.md#entry-1204">LG ThinQ Remote Drag Coachmark Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/video.mp4"><img src="../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lg-thinq-a5512c49.md"><strong>LG ThinQ</strong></a><br><a href="../browse/shots-71.md#entry-1191">LG ThinQ Coachmarks Onboarding Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/video.mp4"><img src="../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lg-thinq-a5512c49.md"><strong>LG ThinQ</strong></a><br><a href="../browse/shots-71.md#entry-1177">LG ThinQ Onboarding Assets 3D Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4"><img src="../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lg-thinq-a5512c49.md"><strong>LG ThinQ</strong></a><br><a href="../browse/shots-72.md#entry-1391931485">LG ThinQ Remote Drag Coachmark Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/video.mp4"><img src="../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lg-thinq-a5512c49.md"><strong>LG ThinQ</strong></a><br><a href="../browse/shots-71.md#entry-1950562351">LG ThinQ Coachmarks Onboarding Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/video.mp4"><img src="../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lg-thinq-a5512c49.md"><strong>LG ThinQ</strong></a><br><a href="../browse/shots-71.md#entry-1637388995">LG ThinQ Onboarding Assets 3D Animation</a></td></tr>
 </table>
 

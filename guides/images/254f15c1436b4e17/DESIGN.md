@@ -1,4 +1,4 @@
-# Shots 1082 · Co-Star Loading Animation · Poster
+# Shots 1442910542 · Co-Star Loading Animation · Poster
 
 <img src="../../../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1082 · Co-Star Loading Animation](../../shots/1082/DESIGN.md)
+- Poster · [Shots 1442910542 · Co-Star Loading Animation](../../references/1442910542/DESIGN.md)
 
 This loading screen uses a minimalist aesthetic to engage users during wait times. In the center, a monochrome moon icon continuously morphs through different lunar phases with a subtle blur effect. Below the moon, short poetic phrases fade in and out sequentially, ensuring the text is fully gone before the next line appears. The slow, deliberate pacing of both the visual morphing and the text transitions creates a calm, mystical atmosphere that matches the app&#x27;s astrology theme.
 

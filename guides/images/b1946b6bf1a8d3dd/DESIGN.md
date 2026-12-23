@@ -1,4 +1,4 @@
-# Shots 0824 · Apple Delete Wallpaper Dismiss Animation · Poster
+# Shots 1802124761 · Apple Delete Wallpaper Dismiss Animation · Poster
 
 <img src="../../../library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0824 · Apple Delete Wallpaper Dismiss Animation](../../shots/0824/DESIGN.md)
+- Poster · [Shots 1802124761 · Apple Delete Wallpaper Dismiss Animation](../../references/1802124761/DESIGN.md)
 
 When the user taps &#x27;Cancel&#x27; on the delete confirmation dialog, the bottom sheet slides down off-screen with a fluid, natural deceleration. Simultaneously, the background wallpaper preview scales up slightly back to its focused state, and the dark dimming overlay fades away. This coordinated transition seamlessly returns the user to the wallpaper editing interface without abrupt visual jumps.
 

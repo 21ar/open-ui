@@ -1,4 +1,4 @@
-# Shots 0764 · Bump Notification Bell Swing Animation · Poster
+# Shots 1056637342 · Bump Notification Bell Swing Animation · Poster
 
 <img src="../../../library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0764 · Bump Notification Bell Swing Animation](../../shots/0764/DESIGN.md)
+- Poster · [Shots 1056637342 · Bump Notification Bell Swing Animation](../../references/1056637342/DESIGN.md)
 
 An elegant, looping 3D bell animation designed for an empty notification screen. The metallic bell swings side-to-side in a realistic pendular motion, with dynamic light reflections shifting across its chrome surface as it rotates. This subtle yet engaging motion breathes life into an otherwise static empty state, providing a delightful and premium user experience.
 

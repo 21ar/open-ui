@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Train](../../apps/train-3b278ea9/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1081)
+[Open UI](../../../README.md) · [Train](../../apps/train-3b278ea9/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1365528239)
 
-# Shots 1081 · Train Shake to Report Bug Animation
+# Shots 1365528239 · Train Shake to Report Bug Animation
 
 [<img src="../../../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [West](../../apps/west-dd322f2d/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-113)
+[Open UI](../../../README.md) · [West](../../apps/west-dd322f2d/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4719331578)
 
-# Motion 113 · West by Saint-Urbain
+# Motion 4719331578 · West by Saint-Urbain
 
 [<img src="../../../library/by-app/West/motion/113-west-by-saint-urbain/image-1.png" width="260" alt="Reference">](../../../library/by-app/West/motion/113-west-by-saint-urbain/video.mp4)
 

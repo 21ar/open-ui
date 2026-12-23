@@ -1,4 +1,4 @@
-# Shots 1998 · Spark Silver Medal Animation · Poster
+# Shots 1933873502 · Spark Silver Medal Animation · Poster
 
 <img src="../../../library/by-app/Spark/shots/1998-spark-silver-medal-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1998 · Spark Silver Medal Animation](../../shots/1998/DESIGN.md)
+- Poster · [Shots 1933873502 · Spark Silver Medal Animation](../../references/1933873502/DESIGN.md)
 
 Upon tapping &#x27;See results&#x27;, the view transitions to a recap screen where a illustrated silver medal badge drops and bounces into position with elastic spring physics. Floating decorative sparkles pop around the badge while accuracy stats and primary action buttons fade in sequentially below.
 

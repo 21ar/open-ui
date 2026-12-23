@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/0063-uber-splash/video.mp4"><img src="../library/by-app/Uber/shots/0063-uber-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-76.md#entry-0063">Uber Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/video.mp4"><img src="../library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-76.md#entry-0056">Mymind Serendipity Waitlist</a></td><td width="33%" valign="top"><a href="../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/video.mp4"><img src="../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cmra-90c240e6.md"><strong>CMRA</strong></a><br><a href="../browse/shots-76.md#entry-2185">CMRA Bottom Sheet Logo Variant Flip Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4"><img src="../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/shots-76.md#entry-2182">Cash App Lock Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-76.md#entry-2180">Swiggy Gourmet Header Dish Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/video.mp4"><img src="../library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-76.md#entry-2177">Wabi Assistant Icons Shuffle Copy Prompt Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/video.mp4"><img src="../library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-76.md#entry-2149">Plasma Feature Onboarding Value Props Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/video.mp4"><img src="../library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-health-3703cd21.md"><strong>Health</strong></a><br><a href="../browse/shots-76.md#entry-2140">Apple Health Longevity Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-76.md#entry-2139">Runmo Lab Pulse Heart ECG Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2117-revolut-feature-buttons-coachmark-border-pulse-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2117-revolut-feature-buttons-coachmark-border-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-76.md#entry-2117">Revolut Feature Buttons Coachmark Border Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4"><img src="../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stoic-bf8a5cb5.md"><strong>Stoic</strong></a><br><a href="../browse/shots-76.md#entry-0026">Stoic Feeling Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/video.mp4"><img src="../library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-76.md#entry-2107">CRED Autopay Bills Stack Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/video.mp4"><img src="../library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-76.md#entry-2102">District Weekend Pick Card Scroll Snap Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/video.mp4"><img src="../library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-76.md#entry-2099">Netflix Poster Reflection on Bottom Tabs Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/video.mp4"><img src="../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swatch-this-8f8a0bd8.md"><strong>Swatch This</strong></a><br><a href="../browse/shots-76.md#entry-2087">Swatch This 3D Camera Flip Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/video.mp4"><img src="../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sabbath-ec97f77c.md"><strong>Sabbath</strong></a><br><a href="../browse/shots-76.md#entry-2069">Sabbath Screen Time Permission Tap Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/video.mp4"><img src="../library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-76.md#entry-2045">X Tabs Text Morph Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/video.mp4"><img src="../library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-picky-d4444b55.md"><strong>Picky</strong></a><br><a href="../browse/shots-76.md#entry-2003">Picky Card Scan Sort Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Run%20Receipt/shots/2001-run-receipt-connect-data-interaction/video.mp4"><img src="../library/by-app/Run%20Receipt/shots/2001-run-receipt-connect-data-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-run-receipt-96d02f7f.md"><strong>Run Receipt</strong></a><br><a href="../browse/shots-76.md#entry-2001">Run Receipt Connect Data Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4"><img src="../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-76.md#entry-1990">Grok Connect Tools Logo Carousel Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/video.mp4"><img src="../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallet-b60862f4.md"><strong>Wallet</strong></a><br><a href="../browse/shots-76.md#entry-1982">Apple Wallet Card Gyro Pattern Color Change Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Run%20Receipt/shots/1968-run-receipt-scroll-animation/video.mp4"><img src="../library/by-app/Run%20Receipt/shots/1968-run-receipt-scroll-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-run-receipt-96d02f7f.md"><strong>Run Receipt</strong></a><br><a href="../browse/shots-76.md#entry-1968">Run Receipt Scroll Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4"><img src="../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xchat-7bc83212.md"><strong>XChat</strong></a><br><a href="../browse/shots-76.md#entry-1961">XChat Logo Color Change on Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/video.mp4"><img src="../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-76.md#entry-1952">Grok App Icons in Sheet Arc Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/0063-uber-splash/video.mp4"><img src="../library/by-app/Uber/shots/0063-uber-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-76.md#entry-1769003978">Uber Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/video.mp4"><img src="../library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-76.md#entry-1054564342">Mymind Serendipity Waitlist</a></td><td width="33%" valign="top"><a href="../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/video.mp4"><img src="../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cmra-90c240e6.md"><strong>CMRA</strong></a><br><a href="../browse/shots-76.md#entry-1376132590">CMRA Bottom Sheet Logo Variant Flip Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4"><img src="../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/shots-76.md#entry-1183069635">Cash App Lock Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-76.md#entry-1008909684">Swiggy Gourmet Header Dish Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/video.mp4"><img src="../library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-76.md#entry-1102625241">Wabi Assistant Icons Shuffle Copy Prompt Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/video.mp4"><img src="../library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-76.md#entry-1647747428">Plasma Feature Onboarding Value Props Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/video.mp4"><img src="../library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-health-3703cd21.md"><strong>Health</strong></a><br><a href="../browse/shots-76.md#entry-1103854680">Apple Health Longevity Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-76.md#entry-1929545699">Runmo Lab Pulse Heart ECG Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2117-revolut-feature-buttons-coachmark-border-pulse-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2117-revolut-feature-buttons-coachmark-border-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-76.md#entry-1966373018">Revolut Feature Buttons Coachmark Border Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4"><img src="../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stoic-bf8a5cb5.md"><strong>Stoic</strong></a><br><a href="../browse/shots-76.md#entry-1290719568">Stoic Feeling Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/video.mp4"><img src="../library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-76.md#entry-1078636388">CRED Autopay Bills Stack Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/video.mp4"><img src="../library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-76.md#entry-1946922286">District Weekend Pick Card Scroll Snap Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/video.mp4"><img src="../library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-76.md#entry-1648729689">Netflix Poster Reflection on Bottom Tabs Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/video.mp4"><img src="../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swatch-this-8f8a0bd8.md"><strong>Swatch This</strong></a><br><a href="../browse/shots-76.md#entry-1040156326">Swatch This 3D Camera Flip Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/video.mp4"><img src="../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sabbath-ec97f77c.md"><strong>Sabbath</strong></a><br><a href="../browse/shots-76.md#entry-1029996645">Sabbath Screen Time Permission Tap Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/video.mp4"><img src="../library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-76.md#entry-1519153889">X Tabs Text Morph Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/video.mp4"><img src="../library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-picky-d4444b55.md"><strong>Picky</strong></a><br><a href="../browse/shots-76.md#entry-1953047686">Picky Card Scan Sort Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Run%20Receipt/shots/2001-run-receipt-connect-data-interaction/video.mp4"><img src="../library/by-app/Run%20Receipt/shots/2001-run-receipt-connect-data-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-run-receipt-96d02f7f.md"><strong>Run Receipt</strong></a><br><a href="../browse/shots-76.md#entry-1187720920">Run Receipt Connect Data Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4"><img src="../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-76.md#entry-1903072079">Grok Connect Tools Logo Carousel Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/video.mp4"><img src="../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wallet-b60862f4.md"><strong>Wallet</strong></a><br><a href="../browse/shots-76.md#entry-1880957501">Apple Wallet Card Gyro Pattern Color Change Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Run%20Receipt/shots/1968-run-receipt-scroll-animation/video.mp4"><img src="../library/by-app/Run%20Receipt/shots/1968-run-receipt-scroll-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-run-receipt-96d02f7f.md"><strong>Run Receipt</strong></a><br><a href="../browse/shots-76.md#entry-1826243389">Run Receipt Scroll Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4"><img src="../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xchat-7bc83212.md"><strong>XChat</strong></a><br><a href="../browse/shots-76.md#entry-1373111596">XChat Logo Color Change on Tap Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/video.mp4"><img src="../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-76.md#entry-1268780485">Grok App Icons in Sheet Arc Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [73](shots-73.md)　 [74](shots-74.md)　 [75](shots-75.md)　 **76**　 [77](shots-77.md)　 [78](shots-78.md)　 [79](shots-79.md)　 [91](shots-91.md)
 
-## Entry 0063
+<a id="entry-0063"></a>
+## Entry 1769003978
 
 **Uber Splash**　 ·　 [Play video](../library/by-app/Uber/shots/0063-uber-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/0063/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/references/1769003978/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Splash” for my current project. Read Shots ID 0063 in library/index/shots.json and inspect library/by-app/Uber/shots/0063-uber-splash/video.mp4. Review guides/shots/0063/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Splash” for my current project. Look up OpenUI reference 1769003978 in library/index/shots.json and inspect library/by-app/Uber/shots/0063-uber-splash/video.mp4. Review guides/references/1769003978/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The interaction begins on a black splash screen featuring two vertical white lin
 
 </details>
 
-## Entry 0056
+<a id="entry-0056"></a>
+## Entry 1054564342
 
 **Mymind Serendipity Waitlist**　 ·　 [Play video](../library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/video.mp4)　 ·　 2000 × 2000　 ·　 15.9 s
 
-[Design guide](../guides/shots/0056/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/references/1054564342/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Serendipity Waitlist” for my current project. Read Shots ID 0056 in library/index/shots.json and inspect library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/video.mp4. Review guides/shots/0056/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Serendipity Waitlist” for my current project. Look up OpenUI reference 1054564342 in library/index/shots.json and inspect library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/video.mp4. Review guides/references/1054564342/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Upon navigating to the Serendipity tab, the empty state content smoothly fades a
 
 </details>
 
-## Entry 2185
+<a id="entry-2185"></a>
+## Entry 1376132590
 
 **CMRA Bottom Sheet Logo Variant Flip Interaction**　 ·　 [Play video](../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 1.6 s
 
-[Design guide](../guides/shots/2185/DESIGN.md) · [App design](../guides/apps/cmra-90c240e6/DESIGN.md)
+[Design guide](../guides/references/1376132590/DESIGN.md) · [App design](../guides/apps/cmra-90c240e6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CMRA Bottom Sheet Logo Variant Flip Interaction” for my current project. Read Shots ID 2185 in library/index/shots.json and inspect library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/video.mp4. Review guides/shots/2185/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CMRA Bottom Sheet Logo Variant Flip Interaction” for my current project. Look up OpenUI reference 1376132590 in library/index/shots.json and inspect library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/video.mp4. Review guides/references/1376132590/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ At the top of an onboarding bottom sheet, the central app icon performs a snappy
 
 </details>
 
-## Entry 2182
+<a id="entry-2182"></a>
+## Entry 1183069635
 
 **Cash App Lock Card Interaction**　 ·　 [Play video](../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4)　 ·　 1500 × 1500　 ·　 9.0 s
 
-[Design guide](../guides/shots/2182/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
+[Design guide](../guides/references/1183069635/DESIGN.md) · [App design](../guides/apps/cash-app-9bc737ce/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cash App Lock Card Interaction” for my current project. Read Shots ID 2182 in library/index/shots.json and inspect library/by-app/Cash App/shots/2182-cash-app-lock-card-interaction/video.mp4. Review guides/shots/2182/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cash App Lock Card Interaction” for my current project. Look up OpenUI reference 1183069635 in library/index/shots.json and inspect library/by-app/Cash App/shots/2182-cash-app-lock-card-interaction/video.mp4. Review guides/references/1183069635/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Tapping the card lock button dims the card surface and displays a centered lock 
 
 </details>
 
-## Entry 2180
+<a id="entry-2180"></a>
+## Entry 1008909684
 
 **Swiggy Gourmet Header Dish Carousel Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.3 s
 
-[Design guide](../guides/shots/2180/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1008909684/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Gourmet Header Dish Carousel Animation” for my current project. Read Shots ID 2180 in library/index/shots.json and inspect library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/video.mp4. Review guides/shots/2180/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Gourmet Header Dish Carousel Animation” for my current project. Look up OpenUI reference 1008909684 in library/index/shots.json and inspect library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/video.mp4. Review guides/references/1008909684/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In the Swiggy Gourmet header, an automated continuous carousel displays small di
 
 </details>
 
-## Entry 2177
+<a id="entry-2177"></a>
+## Entry 1102625241
 
 **Wabi Assistant Icons Shuffle Copy Prompt Interaction**　 ·　 [Play video](../library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.4 s
 
-[Design guide](../guides/shots/2177/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/references/1102625241/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Assistant Icons Shuffle Copy Prompt Interaction” for my current project. Read Shots ID 2177 in library/index/shots.json and inspect library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/video.mp4. Review guides/shots/2177/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Assistant Icons Shuffle Copy Prompt Interaction” for my current project. Look up OpenUI reference 1102625241 in library/index/shots.json and inspect library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/video.mp4. Review guides/references/1102625241/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ On an AI onboarding screen, a stack of floating assistant icons subtly shuffles 
 
 </details>
 
-## Entry 2149
+<a id="entry-2149"></a>
+## Entry 1647747428
 
 **Plasma Feature Onboarding Value Props Swipe Interaction**　 ·　 [Play video](../library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.8 s
 
-[Design guide](../guides/shots/2149/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1647747428/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Feature Onboarding Value Props Swipe Interaction” for my current project. Read Shots ID 2149 in library/index/shots.json and inspect library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/video.mp4. Review guides/shots/2149/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Feature Onboarding Value Props Swipe Interaction” for my current project. Look up OpenUI reference 1647747428 in library/index/shots.json and inspect library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/video.mp4. Review guides/references/1647747428/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ Tapping into the feature onboarding opens a modal walkthrough that guides users 
 
 </details>
 
-## Entry 2140
+<a id="entry-2140"></a>
+## Entry 1103854680
 
 **Apple Health Longevity Intro Animation**　 ·　 [Play video](../library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/2140/DESIGN.md) · [App design](../guides/apps/health-3703cd21/DESIGN.md)
+[Design guide](../guides/references/1103854680/DESIGN.md) · [App design](../guides/apps/health-3703cd21/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Health Longevity Intro Animation” for my current project. Read Shots ID 2140 in library/index/shots.json and inspect library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/video.mp4. Review guides/shots/2140/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Health Longevity Intro Animation” for my current project. Look up OpenUI reference 1103854680 in library/index/shots.json and inspect library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/video.mp4. Review guides/references/1103854680/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ On the Longevity tab intro screen, a central vector illustration plays an automa
 
 </details>
 
-## Entry 2139
+<a id="entry-2139"></a>
+## Entry 1929545699
 
 **Runmo Lab Pulse Heart ECG Interaction**　 ·　 [Play video](../library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.8 s
 
-[Design guide](../guides/shots/2139/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
+[Design guide](../guides/references/1929545699/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Lab Pulse Heart ECG Interaction” for my current project. Read Shots ID 2139 in library/index/shots.json and inspect library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/video.mp4. Review guides/shots/2139/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Lab Pulse Heart ECG Interaction” for my current project. Look up OpenUI reference 1929545699 in library/index/shots.json and inspect library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/video.mp4. Review guides/references/1929545699/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ On the Lab screen of a running fitness app, an ECG heartbeat waveform traces smo
 
 </details>
 
-## Entry 2117
+<a id="entry-2117"></a>
+## Entry 1966373018
 
 **Revolut Feature Buttons Coachmark Border Pulse Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2117-revolut-feature-buttons-coachmark-border-pulse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.8 s
 
-[Design guide](../guides/shots/2117/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1966373018/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Feature Buttons Coachmark Border Pulse Interaction” for my current project. Read Shots ID 2117 in library/index/shots.json and inspect library/by-app/Revolut/shots/2117-revolut-feature-buttons-coachmark-border-pulse-interaction/video.mp4. Review guides/shots/2117/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Feature Buttons Coachmark Border Pulse Interaction” for my current project. Look up OpenUI reference 1966373018 in library/index/shots.json and inspect library/by-app/Revolut/shots/2117-revolut-feature-buttons-coachmark-border-pulse-interaction/video.mp4. Review guides/references/1966373018/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This onboarding sequence introduces the app&#x27;s core features by cycling thro
 
 </details>
 
-## Entry 0026
+<a id="entry-0026"></a>
+## Entry 1290719568
 
 **Stoic Feeling Story Interaction**　 ·　 [Play video](../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/0026/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md)
+[Design guide](../guides/references/1290719568/DESIGN.md) · [App design](../guides/apps/stoic-bf8a5cb5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stoic Feeling Story Interaction” for my current project. Read Shots ID 0026 in library/index/shots.json and inspect library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4. Review guides/shots/0026/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stoic Feeling Story Interaction” for my current project. Look up OpenUI reference 1290719568 in library/index/shots.json and inspect library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4. Review guides/references/1290719568/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ When a user selects a mood category using the face icons at the top, the corresp
 
 </details>
 
-## Entry 2107
+<a id="entry-2107"></a>
+## Entry 1078636388
 
 **CRED Autopay Bills Stack Animation**　 ·　 [Play video](../library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.5 s
 
-[Design guide](../guides/shots/2107/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1078636388/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Autopay Bills Stack Animation” for my current project. Read Shots ID 2107 in library/index/shots.json and inspect library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/video.mp4. Review guides/shots/2107/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Autopay Bills Stack Animation” for my current project. Look up OpenUI reference 1078636388 in library/index/shots.json and inspect library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/video.mp4. Review guides/references/1078636388/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ In an onboarding modal, individual bill payment cards cycle automatically throug
 
 </details>
 
-## Entry 2102
+<a id="entry-2102"></a>
+## Entry 1946922286
 
 **District Weekend Pick Card Scroll Snap Selection Interaction**　 ·　 [Play video](../library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/2102/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1946922286/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Weekend Pick Card Scroll Snap Selection Interaction” for my current project. Read Shots ID 2102 in library/index/shots.json and inspect library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/video.mp4. Review guides/shots/2102/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Weekend Pick Card Scroll Snap Selection Interaction” for my current project. Look up OpenUI reference 1946922286 in library/index/shots.json and inspect library/by-app/District/shots/2102-district-weekend-pick-card-scroll-snap-selection-interaction/video.mp4. Review guides/references/1946922286/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ In this destination selector, items are arranged in a vertical list where only t
 
 </details>
 
-## Entry 2099
+<a id="entry-2099"></a>
+## Entry 1648729689
 
 **Netflix Poster Reflection on Bottom Tabs Interaction**　 ·　 [Play video](../library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.4 s
 
-[Design guide](../guides/shots/2099/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/references/1648729689/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix Poster Reflection on Bottom Tabs Interaction” for my current project. Read Shots ID 2099 in library/index/shots.json and inspect library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/video.mp4. Review guides/shots/2099/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix Poster Reflection on Bottom Tabs Interaction” for my current project. Look up OpenUI reference 1648729689 in library/index/shots.json and inspect library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/video.mp4. Review guides/references/1648729689/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ A horizontal row of movie and television show posters is scrolled horizontally w
 
 </details>
 
-## Entry 2087
+<a id="entry-2087"></a>
+## Entry 1040156326
 
 **Swatch This 3D Camera Flip Interaction**　 ·　 [Play video](../library/by-app/Swatch%20This/shots/2087-swatch-this-3d-camera-flip-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.1 s
 
-[Design guide](../guides/shots/2087/DESIGN.md) · [App design](../guides/apps/swatch-this-8f8a0bd8/DESIGN.md)
+[Design guide](../guides/references/1040156326/DESIGN.md) · [App design](../guides/apps/swatch-this-8f8a0bd8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swatch This 3D Camera Flip Interaction” for my current project. Read Shots ID 2087 in library/index/shots.json and inspect library/by-app/Swatch This/shots/2087-swatch-this-3d-camera-flip-interaction/video.mp4. Review guides/shots/2087/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swatch This 3D Camera Flip Interaction” for my current project. Look up OpenUI reference 1040156326 in library/index/shots.json and inspect library/by-app/Swatch This/shots/2087-swatch-this-3d-camera-flip-interaction/video.mp4. Review guides/references/1040156326/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ Upon tapping the camera icon, it rotates 180 degrees with a 3D flip effect to re
 
 </details>
 
-## Entry 2069
+<a id="entry-2069"></a>
+## Entry 1029996645
 
 **Sabbath Screen Time Permission Tap Animation**　 ·　 [Play video](../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/video.mp4)　 ·　 2160 × 2160　 ·　 31.3 s
 
-[Design guide](../guides/shots/2069/DESIGN.md) · [App design](../guides/apps/sabbath-ec97f77c/DESIGN.md)
+[Design guide](../guides/references/1029996645/DESIGN.md) · [App design](../guides/apps/sabbath-ec97f77c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sabbath Screen Time Permission Tap Animation” for my current project. Read Shots ID 2069 in library/index/shots.json and inspect library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/video.mp4. Review guides/shots/2069/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sabbath Screen Time Permission Tap Animation” for my current project. Look up OpenUI reference 1029996645 in library/index/shots.json and inspect library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/video.mp4. Review guides/references/1029996645/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ During onboarding, headline copy types onto the screen over a soft cloud backgro
 
 </details>
 
-## Entry 2045
+<a id="entry-2045"></a>
+## Entry 1519153889
 
 **X Tabs Text Morph Swipe Interaction**　 ·　 [Play video](../library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.1 s
 
-[Design guide](../guides/shots/2045/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/references/1519153889/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Tabs Text Morph Swipe Interaction” for my current project. Read Shots ID 2045 in library/index/shots.json and inspect library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/video.mp4. Review guides/shots/2045/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Tabs Text Morph Swipe Interaction” for my current project. Look up OpenUI reference 1519153889 in library/index/shots.json and inspect library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/video.mp4. Review guides/references/1519153889/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ When swiping horizontally between profile sub-tabs (Posts, Replies, Reposts, Vid
 
 </details>
 
-## Entry 2003
+<a id="entry-2003"></a>
+## Entry 1953047686
 
 **Picky Card Scan Sort Interaction**　 ·　 [Play video](../library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.7 s
 
-[Design guide](../guides/shots/2003/DESIGN.md) · [App design](../guides/apps/picky-d4444b55/DESIGN.md)
+[Design guide](../guides/references/1953047686/DESIGN.md) · [App design](../guides/apps/picky-d4444b55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Picky Card Scan Sort Interaction” for my current project. Read Shots ID 2003 in library/index/shots.json and inspect library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/video.mp4. Review guides/shots/2003/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Picky Card Scan Sort Interaction” for my current project. Look up OpenUI reference 1953047686 in library/index/shots.json and inspect library/by-app/Picky/shots/2003-picky-card-scan-sort-interaction/video.mp4. Review guides/references/1953047686/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ The interaction begins with two polaroid-style cards sliding in from the left an
 
 </details>
 
-## Entry 2001
+<a id="entry-2001"></a>
+## Entry 1187720920
 
 **Run Receipt Connect Data Interaction**　 ·　 [Play video](../library/by-app/Run%20Receipt/shots/2001-run-receipt-connect-data-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 14.6 s
 
-[Design guide](../guides/shots/2001/DESIGN.md) · [App design](../guides/apps/run-receipt-96d02f7f/DESIGN.md)
+[Design guide](../guides/references/1187720920/DESIGN.md) · [App design](../guides/apps/run-receipt-96d02f7f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Run Receipt Connect Data Interaction” for my current project. Read Shots ID 2001 in library/index/shots.json and inspect library/by-app/Run Receipt/shots/2001-run-receipt-connect-data-interaction/video.mp4. Review guides/shots/2001/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Run Receipt Connect Data Interaction” for my current project. Look up OpenUI reference 1187720920 in library/index/shots.json and inspect library/by-app/Run Receipt/shots/2001-run-receipt-connect-data-interaction/video.mp4. Review guides/references/1187720920/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ An update pop-up dismisses to trigger a receipt paper printing reveal from the t
 
 </details>
 
-## Entry 1990
+<a id="entry-1990"></a>
+## Entry 1903072079
 
 **Grok Connect Tools Logo Carousel Spin Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.3 s
 
-[Design guide](../guides/shots/1990/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1903072079/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Connect Tools Logo Carousel Spin Animation” for my current project. Read Shots ID 1990 in library/index/shots.json and inspect library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4. Review guides/shots/1990/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Connect Tools Logo Carousel Spin Animation” for my current project. Look up OpenUI reference 1903072079 in library/index/shots.json and inspect library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4. Review guides/references/1903072079/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ Attention, Discoverability, Trust, Familiarity, Memorability.
 
 </details>
 
-## Entry 1982
+<a id="entry-1982"></a>
+## Entry 1880957501
 
 **Apple Wallet Card Gyro Pattern Color Change Interaction**　 ·　 [Play video](../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.6 s
 
-[Design guide](../guides/shots/1982/DESIGN.md) · [App design](../guides/apps/wallet-b60862f4/DESIGN.md)
+[Design guide](../guides/references/1880957501/DESIGN.md) · [App design](../guides/apps/wallet-b60862f4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Wallet Card Gyro Pattern Color Change Interaction” for my current project. Read Shots ID 1982 in library/index/shots.json and inspect library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/video.mp4. Review guides/shots/1982/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Wallet Card Gyro Pattern Color Change Interaction” for my current project. Look up OpenUI reference 1880957501 in library/index/shots.json and inspect library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/video.mp4. Review guides/references/1880957501/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This interaction features a dynamic pattern of dots on an Apple Cash card that r
 
 </details>
 
-## Entry 1968
+<a id="entry-1968"></a>
+## Entry 1826243389
 
 **Run Receipt Scroll Animation**　 ·　 [Play video](../library/by-app/Run%20Receipt/shots/1968-run-receipt-scroll-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.8 s
 
-[Design guide](../guides/shots/1968/DESIGN.md) · [App design](../guides/apps/run-receipt-96d02f7f/DESIGN.md)
+[Design guide](../guides/references/1826243389/DESIGN.md) · [App design](../guides/apps/run-receipt-96d02f7f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Run Receipt Scroll Animation” for my current project. Read Shots ID 1968 in library/index/shots.json and inspect library/by-app/Run Receipt/shots/1968-run-receipt-scroll-animation/video.mp4. Review guides/shots/1968/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Run Receipt Scroll Animation” for my current project. Look up OpenUI reference 1826243389 in library/index/shots.json and inspect library/by-app/Run Receipt/shots/1968-run-receipt-scroll-animation/video.mp4. Review guides/references/1826243389/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ Engagement, Clarity, Progress, Delight, Memorability.
 
 </details>
 
-## Entry 1961
+<a id="entry-1961"></a>
+## Entry 1373111596
 
 **XChat Logo Color Change on Tap Interaction**　 ·　 [Play video](../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.8 s
 
-[Design guide](../guides/shots/1961/DESIGN.md) · [App design](../guides/apps/xchat-7bc83212/DESIGN.md)
+[Design guide](../guides/references/1373111596/DESIGN.md) · [App design](../guides/apps/xchat-7bc83212/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “XChat Logo Color Change on Tap Interaction” for my current project. Read Shots ID 1961 in library/index/shots.json and inspect library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4. Review guides/shots/1961/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “XChat Logo Color Change on Tap Interaction” for my current project. Look up OpenUI reference 1373111596 in library/index/shots.json and inspect library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4. Review guides/references/1373111596/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ On the onboarding screen of XChat, tapping triggers a synchronized color transit
 
 </details>
 
-## Entry 1952
+<a id="entry-1952"></a>
+## Entry 1268780485
 
 **Grok App Icons in Sheet Arc Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1952/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1268780485/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok App Icons in Sheet Arc Animation” for my current project. Read Shots ID 1952 in library/index/shots.json and inspect library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/video.mp4. Review guides/shots/1952/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok App Icons in Sheet Arc Animation” for my current project. Look up OpenUI reference 1268780485 in library/index/shots.json and inspect library/by-app/Grok/shots/1952-grok-app-icons-in-sheet-arc-animation/video.mp4. Review guides/references/1268780485/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

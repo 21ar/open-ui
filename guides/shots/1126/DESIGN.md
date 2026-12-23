@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Maps](../../apps/google-maps-40cd7fa7/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1126)
+[Open UI](../../../README.md) · [Google Maps](../../apps/google-maps-40cd7fa7/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1552942114)
 
-# Shots 1126 · Google Maps Vehicle Customization Interaction
+# Shots 1552942114 · Google Maps Vehicle Customization Interaction
 
 [<img src="../../../library/by-app/Google%20Maps/shots/1126-google-maps-vehicle-customization-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Maps/shots/1126-google-maps-vehicle-customization-interaction/video.mp4)
 

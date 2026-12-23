@@ -1,4 +1,4 @@
-# Shots 1141 · Happn Splash · Poster
+# Shots 1095222906 · Happn Splash · Poster
 
 <img src="../../../library/by-app/Happn/shots/1141-happn-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1141 · Happn Splash](../../shots/1141/DESIGN.md)
+- Poster · [Shots 1095222906 · Happn Splash](../../references/1095222906/DESIGN.md)
 
 On app launch, a thin white line draws a stylized loop on a black background. Once complete, the vector path rapidly scales up and thickens, acting as a fluid mask that transitions the screen to solid white.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Silo](../../apps/silo-054e38ba/DESIGN.md)
-- Supporting image · [Motion 048 · Silo by Gold Front](../../motion/048/DESIGN.md)
+- Supporting image · [Motion 4213976471 · Silo by Gold Front](../../references/4213976471/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2175)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1211379468)
 
-# Shots 2175 · Wabi Enable Face ID Icon Tilt Animation
+# Shots 1211379468 · Wabi Enable Face ID Icon Tilt Animation
 
 [<img src="../../../library/by-app/Wabi/shots/2175-wabi-enable-face-id-icon-tilt-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/2175-wabi-enable-face-id-icon-tilt-animation/video.mp4)
 

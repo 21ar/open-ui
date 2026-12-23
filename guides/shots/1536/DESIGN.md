@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FirstClub](../../apps/firstclub-6f450057/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1536)
+[Open UI](../../../README.md) · [FirstClub](../../apps/firstclub-6f450057/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1618339023)
 
-# Shots 1536 · FirstClub Intro Button Progress Animation
+# Shots 1618339023 · FirstClub Intro Button Progress Animation
 
 [<img src="../../../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/video.mp4)
 

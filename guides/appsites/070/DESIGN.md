@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Jace](../../apps/jace-34ae6629/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-070)
+[Open UI](../../../README.md) · [Jace](../../apps/jace-34ae6629/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3404295549)
 
-# App Sites 070 · Jace Thumbnail Hero Transition
+# App Sites 3404295549 · Jace Thumbnail Hero Transition
 
 [<img src="../../../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/image-1.png" width="260" alt="Reference">](../../../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/video.mp4)
 

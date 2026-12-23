@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Vercel](../../apps/vercel-4a7b27e9/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-086)
+[Open UI](../../../README.md) · [Vercel](../../apps/vercel-4a7b27e9/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3798036480)
 
-# App Sites 086 · Vercel Sticker Darg and Drop Interaction
+# App Sites 3798036480 · Vercel Sticker Darg and Drop Interaction
 
 [<img src="../../../library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/video.mp4)
 

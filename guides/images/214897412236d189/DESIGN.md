@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Byron](../../apps/byron-76f0ab30/DESIGN.md)
-- Supporting image · [Motion 140 · Byron by Interstate](../../motion/140/DESIGN.md)
+- Supporting image · [Motion 4306189187 · Byron by Interstate](../../references/4306189187/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

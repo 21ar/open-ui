@@ -1,4 +1,4 @@
-# Shots 0310 · SeatGeek Ticket and Section Picker · Poster
+# Shots 1782833425 · SeatGeek Ticket and Section Picker · Poster
 
 <img src="../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0310 · SeatGeek Ticket and Section Picker](../../shots/0310/DESIGN.md)
+- Poster · [Shots 1782833425 · SeatGeek Ticket and Section Picker](../../references/1782833425/DESIGN.md)
 
 The interaction begins with a smooth transition from an event listing to a skeleton loader, which resolves into an interactive stadium seat map and a ticket quantity selector bottom sheet. Tapping a ticket quantity updates the map with green availability indicators. Tapping on specific stadium sections triggers a springy, scaling price badge directly over the section, while the bottom sheet smoothly transitions to display filtered ticket listings for that section, complete with mini-map thumbnails.
 

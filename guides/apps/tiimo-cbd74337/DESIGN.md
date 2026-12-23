@@ -8,6 +8,8 @@
 
 Tiimo is an AI planning partner and productivity app for neurodivergent users. Its interactions feature circular drag gestures, multi-step page transitions, and morphing vector logo animations.
 
+**OpenUI reference:** 2724400513
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 7.98 s
@@ -16,25 +18,25 @@ Fade (5) · Button (3) · Illustration (3) · Onboarding (3) · Splash (3) · Te
 
 ## Input and response
 
-- [Shots 0236](../../shots/0236/DESIGN.md) · Simultaneously, the onboarding content, including a stylized illustration, headline, body text, and action buttons, slides up and fades in with a subtle staggered timing, creating a welcoming and polished first-time user experience.
-- [Shots 0237](../../shots/0237/DESIGN.md) · Tapping &#x27;Continue&#x27; initiates a horizontal slide transition to the next step, while the top progress bar fills incrementally.
-- [Shots 0871](../../shots/0871/DESIGN.md) · The user drags a checkmark handle clockwise along a circular progress ring to manually complete a focus timer.
+- [Shots 1374599206](../../references/1374599206/DESIGN.md) · Simultaneously, the onboarding content, including a stylized illustration, headline, body text, and action buttons, slides up and fades in with a subtle staggered timing, creating a welcoming and polished first-time user experience.
+- [Shots 1966930030](../../references/1966930030/DESIGN.md) · Tapping &#x27;Continue&#x27; initiates a horizontal slide transition to the next step, while the top progress bar fills incrementally.
+- [Shots 1661250810](../../references/1661250810/DESIGN.md) · The user drags a checkmark handle clockwise along a circular progress ring to manually complete a focus timer.
 
 ## Patterns to study
 
-### [Tiimo Circular Swipe to Finish Focus Timer](../../shots/0871/DESIGN.md)
+### [Tiimo Circular Swipe to Finish Focus Timer](../../references/1661250810/DESIGN.md)
 
 [<img src="../../../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4)
 
 The user drags a checkmark handle clockwise along a circular progress ring to manually complete a focus timer. As the handle is scrubbed, the progress ring fills. Upon reaching the 12 o&#x27;clock position to complete the circle, the timer interface smoothly scales up and fades out, while a task summary card slides up from the bottom with a subtle spring, revealing the next steps.
 
-### [Tiimo Welcome Features Animation Across Devices](../../shots/0870/DESIGN.md)
+### [Tiimo Welcome Features Animation Across Devices](../../references/1337030421/DESIGN.md)
 
 [<img src="../../../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4)
 
 The onboarding screen displays a static bottom area with call-to-action buttons while the upper half features a dynamic device mockup. The mockup automatically cycles through different product interfaces (timer, calendar schedule, desktop view, Apple Watch) in a timed sequence. Each transition crossfades the device mockup, the UI screen content, and the surrounding background color and hand-drawn illustrations, creating a cohesive, multi-device feature walkthrough.
 
-### [Tiimo Onboarding](../../shots/0237/DESIGN.md)
+### [Tiimo Onboarding](../../references/1966930030/DESIGN.md)
 
 [<img src="../../../library/by-app/Tiimo/shots/0237-tiimo-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4)
 
@@ -52,8 +54,8 @@ Frequently sampled colors across the clips include `#FAF7F9` `#F6F0EF` `#FCFAFD`
 
 ## All examples
 
-- [Shots 0871 · Tiimo Circular Swipe to Finish Focus Timer](../../shots/0871/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4)
-- [Shots 0870 · Tiimo Welcome Features Animation Across Devices](../../shots/0870/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4)
-- [Shots 0827 · Tiimo Splash Logo Animation](../../shots/0827/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4)
-- [Shots 0237 · Tiimo Onboarding](../../shots/0237/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4)
-- [Shots 0236 · Tiimo Splash](../../shots/0236/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4)
+- [Shots 1661250810 · Tiimo Circular Swipe to Finish Focus Timer](../../references/1661250810/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4)
+- [Shots 1337030421 · Tiimo Welcome Features Animation Across Devices](../../references/1337030421/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4)
+- [Shots 1835603159 · Tiimo Splash Logo Animation](../../references/1835603159/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4)
+- [Shots 1966930030 · Tiimo Onboarding](../../references/1966930030/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4)
+- [Shots 1374599206 · Tiimo Splash](../../references/1374599206/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4)

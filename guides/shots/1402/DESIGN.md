@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1402)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1522972987)
 
-# Shots 1402 · Family Entering Values to Confirm Screen Morph Interaction
+# Shots 1522972987 · Family Entering Values to Confirm Screen Morph Interaction
 
 [<img src="../../../library/by-app/Family/shots/1402-family-entering-values-to-confirm-screen-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1402-family-entering-values-to-confirm-screen-morph-interaction/video.mp4)
 

@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-4.md#entry-1783">Swiggy Dineout DineCash Toggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-4.md#entry-1779">Duolingo Weekend Quest Sculpture Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-4.md#entry-1739">Spotify 2025 Wrapped Intro Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1726-apple-music-replay-2025-top-album-circular-path-animation/video.mp4"><img src="../library/by-app/Music/shots/1726-apple-music-replay-2025-top-album-circular-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-4.md#entry-1726">Apple Music Replay 2025 Top Album Circular Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1721-apple-music-replay-2025-artist-bubble-animation/video.mp4"><img src="../library/by-app/Music/shots/1721-apple-music-replay-2025-artist-bubble-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-4.md#entry-1721">Apple Music Replay 2025 Artist Bubble Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/video.mp4"><img src="../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-4.md#entry-1718">Mymind Splash Intro Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4"><img src="../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runbuds-45d89db4.md"><strong>Runbuds</strong></a><br><a href="../browse/shots-4.md#entry-1713">Runbuds App Icon Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4"><img src="../library/by-app/Hinge/shots/1695-hinge-intro-background-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hinge-e58bb795.md"><strong>Hinge</strong></a><br><a href="../browse/shots-4.md#entry-1695">Hinge Intro Background Video</a></td><td width="33%" valign="top"><a href="../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/video.mp4"><img src="../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endless-summer-fec57679.md"><strong>Endless Summer</strong></a><br><a href="../browse/shots-4.md#entry-1616">Endless Summer Intro Video</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Waymo/shots/1505-waymo-intro-video/video.mp4"><img src="../library/by-app/Waymo/shots/1505-waymo-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waymo-ab3d54dd.md"><strong>Waymo</strong></a><br><a href="../browse/shots-4.md#entry-1505">Waymo Intro Video</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1360-family-top-navigation-icon-morph-between-screens/video.mp4"><img src="../library/by-app/Family/shots/1360-family-top-navigation-icon-morph-between-screens/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-4.md#entry-1360">Family Top Navigation Icon Morph Between Screens</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-camera-81904b9e.md"><strong>Not Boring Camera</strong></a><br><a href="../browse/shots-4.md#entry-1328">Not Boring Camera Customize Camera Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Snapseed/shots/1327-snapseed-splash/video.mp4"><img src="../library/by-app/Snapseed/shots/1327-snapseed-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-snapseed-3cad0e0d.md"><strong>Snapseed</strong></a><br><a href="../browse/shots-4.md#entry-1327">Snapseed Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1298-honk-i-m-feeling-lucky-sheet-slide-to-spin-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1298-honk-i-m-feeling-lucky-sheet-slide-to-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-4.md#entry-1298">Honk I&#x27;m Feeling Lucky Sheet Slide to Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4"><img src="../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-intowallet-10380f9e.md"><strong>IntoWallet</strong></a><br><a href="../browse/shots-4.md#entry-1243">IntoWallet Onboarding Torch Focus Effect</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Coinbase%20Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/video.mp4"><img src="../library/by-app/Coinbase%20Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-coinbase-wallet-d7b9b0e3.md"><strong>Coinbase Wallet</strong></a><br><a href="../browse/shots-4.md#entry-1200">Coinbase Wallet Onboarding Assets Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-4.md#entry-1144">Unfold Accept Payments Bio Sites Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1135-unfold-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1135-unfold-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-4.md#entry-1135">Unfold Intro Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/video.mp4"><img src="../library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-4.md#entry-0172">Waterllama Invite Friends Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/video.mp4"><img src="../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sortd-671110f1.md"><strong>Sortd</strong></a><br><a href="../browse/shots-4.md#entry-1045">Sortd Intro Logo Vacuum Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Converter/shots/0855-currency-converter-app-intro-animation-sequence/video.mp4"><img src="../library/by-app/Currency%20Converter/shots/0855-currency-converter-app-intro-animation-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-converter-755ca5a4.md"><strong>Currency Converter</strong></a><br><a href="../browse/shots-4.md#entry-0855">Currency Converter App Intro Animation Sequence</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0823-cred-button-loading-to-tick-animation/video.mp4"><img src="../library/by-app/CRED/shots/0823-cred-button-loading-to-tick-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-4.md#entry-0823">CRED Button Loading to Tick Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0765-cred-button-loader-animation/video.mp4"><img src="../library/by-app/CRED/shots/0765-cred-button-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-4.md#entry-0765">CRED Button Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/YouTube/shots/0736-youtube-premium-features-story/video.mp4"><img src="../library/by-app/YouTube/shots/0736-youtube-premium-features-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-558865a1.md"><strong>YouTube</strong></a><br><a href="../browse/shots-4.md#entry-0736">YouTube Premium Features Story</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-4.md#entry-1122731057">Swiggy Dineout DineCash Toggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-4.md#entry-1504485564">Duolingo Weekend Quest Sculpture Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/video.mp4"><img src="../library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-4.md#entry-1218794074">Spotify 2025 Wrapped Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1726-apple-music-replay-2025-top-album-circular-path-animation/video.mp4"><img src="../library/by-app/Music/shots/1726-apple-music-replay-2025-top-album-circular-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-4.md#entry-1472695056">Apple Music Replay 2025 Top Album Circular Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1721-apple-music-replay-2025-artist-bubble-animation/video.mp4"><img src="../library/by-app/Music/shots/1721-apple-music-replay-2025-artist-bubble-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-4.md#entry-1317817061">Apple Music Replay 2025 Artist Bubble Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/video.mp4"><img src="../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mymind-28680df2.md"><strong>Mymind</strong></a><br><a href="../browse/shots-4.md#entry-1699436839">Mymind Splash Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4"><img src="../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runbuds-45d89db4.md"><strong>Runbuds</strong></a><br><a href="../browse/shots-4.md#entry-1031019737">Runbuds App Icon Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4"><img src="../library/by-app/Hinge/shots/1695-hinge-intro-background-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hinge-e58bb795.md"><strong>Hinge</strong></a><br><a href="../browse/shots-4.md#entry-1304638179">Hinge Intro Background Video</a></td><td width="33%" valign="top"><a href="../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/video.mp4"><img src="../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endless-summer-fec57679.md"><strong>Endless Summer</strong></a><br><a href="../browse/shots-4.md#entry-1457214583">Endless Summer Intro Video</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Waymo/shots/1505-waymo-intro-video/video.mp4"><img src="../library/by-app/Waymo/shots/1505-waymo-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waymo-ab3d54dd.md"><strong>Waymo</strong></a><br><a href="../browse/shots-4.md#entry-1444067855">Waymo Intro Video</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1360-family-top-navigation-icon-morph-between-screens/video.mp4"><img src="../library/by-app/Family/shots/1360-family-top-navigation-icon-morph-between-screens/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-4.md#entry-1311037474">Family Top Navigation Icon Morph Between Screens</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-camera-81904b9e.md"><strong>Not Boring Camera</strong></a><br><a href="../browse/shots-4.md#entry-1649501807">Not Boring Camera Customize Camera Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Snapseed/shots/1327-snapseed-splash/video.mp4"><img src="../library/by-app/Snapseed/shots/1327-snapseed-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-snapseed-3cad0e0d.md"><strong>Snapseed</strong></a><br><a href="../browse/shots-4.md#entry-1275111529">Snapseed Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1298-honk-i-m-feeling-lucky-sheet-slide-to-spin-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1298-honk-i-m-feeling-lucky-sheet-slide-to-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-4.md#entry-1961901375">Honk I&#x27;m Feeling Lucky Sheet Slide to Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4"><img src="../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-intowallet-10380f9e.md"><strong>IntoWallet</strong></a><br><a href="../browse/shots-4.md#entry-1949204855">IntoWallet Onboarding Torch Focus Effect</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Coinbase%20Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/video.mp4"><img src="../library/by-app/Coinbase%20Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-coinbase-wallet-d7b9b0e3.md"><strong>Coinbase Wallet</strong></a><br><a href="../browse/shots-4.md#entry-1885252925">Coinbase Wallet Onboarding Assets Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-4.md#entry-1777476693">Unfold Accept Payments Bio Sites Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unfold/shots/1135-unfold-intro-animation/video.mp4"><img src="../library/by-app/Unfold/shots/1135-unfold-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unfold-02d85ea4.md"><strong>Unfold</strong></a><br><a href="../browse/shots-4.md#entry-1342226747">Unfold Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/video.mp4"><img src="../library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-4.md#entry-1461930966">Waterllama Invite Friends Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/video.mp4"><img src="../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sortd-671110f1.md"><strong>Sortd</strong></a><br><a href="../browse/shots-4.md#entry-1913210082">Sortd Intro Logo Vacuum Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Converter/shots/0855-currency-converter-app-intro-animation-sequence/video.mp4"><img src="../library/by-app/Currency%20Converter/shots/0855-currency-converter-app-intro-animation-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-converter-755ca5a4.md"><strong>Currency Converter</strong></a><br><a href="../browse/shots-4.md#entry-1697092268">Currency Converter App Intro Animation Sequence</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0823-cred-button-loading-to-tick-animation/video.mp4"><img src="../library/by-app/CRED/shots/0823-cred-button-loading-to-tick-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-4.md#entry-1064151540">CRED Button Loading to Tick Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0765-cred-button-loader-animation/video.mp4"><img src="../library/by-app/CRED/shots/0765-cred-button-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-4.md#entry-1664886709">CRED Button Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/YouTube/shots/0736-youtube-premium-features-story/video.mp4"><img src="../library/by-app/YouTube/shots/0736-youtube-premium-features-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-558865a1.md"><strong>YouTube</strong></a><br><a href="../browse/shots-4.md#entry-1528413169">YouTube Premium Features Story</a></td></tr>
 </table>
 
 [1](shots.md)　 [2](shots-2.md)　 [3](shots-3.md)　 **4**　 [5](shots-5.md)　 [6](shots-6.md)　 [7](shots-7.md)　 [91](shots-91.md)
 
-## Entry 1783
+<a id="entry-1783"></a>
+## Entry 1122731057
 
 **Swiggy Dineout DineCash Toggle Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.5 s
 
-[Design guide](../guides/shots/1783/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1122731057/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Dineout DineCash Toggle Interaction” for my current project. Read Shots ID 1783 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/video.mp4. Review guides/shots/1783/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Dineout DineCash Toggle Interaction” for my current project. Look up OpenUI reference 1122731057 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1783-swiggy-dineout-dinecash-toggle-interaction/video.mp4. Review guides/references/1122731057/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ When the user taps the &#x27;Use DineCash&#x27; toggle, the bill summary section
 
 </details>
 
-## Entry 1779
+<a id="entry-1779"></a>
+## Entry 1504485564
 
 **Duolingo Weekend Quest Sculpture Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.0 s
 
-[Design guide](../guides/shots/1779/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1504485564/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Weekend Quest Sculpture Pop Animation” for my current project. Read Shots ID 1779 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/video.mp4. Review guides/shots/1779/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Weekend Quest Sculpture Pop Animation” for my current project. Look up OpenUI reference 1504485564 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/video.mp4. Review guides/references/1504485564/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases a celebratory reveal of a quest sculpture. The animat
 
 </details>
 
-## Entry 1739
+<a id="entry-1739"></a>
+## Entry 1218794074
 
 **Spotify 2025 Wrapped Intro Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1739/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1218794074/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Intro Animation” for my current project. Read Shots ID 1739 in library/index/shots.json and inspect library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/video.mp4. Review guides/shots/1739/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify 2025 Wrapped Intro Animation” for my current project. Look up OpenUI reference 1218794074 in library/index/shots.json and inspect library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/video.mp4. Review guides/references/1218794074/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The animation begins with a bold splash screen featuring a rotating Spotify logo
 
 </details>
 
-## Entry 1726
+<a id="entry-1726"></a>
+## Entry 1472695056
 
 **Apple Music Replay 2025 Top Album Circular Path Animation**　 ·　 [Play video](../library/by-app/Music/shots/1726-apple-music-replay-2025-top-album-circular-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.9 s
 
-[Design guide](../guides/shots/1726/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1472695056/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Top Album Circular Path Animation” for my current project. Read Shots ID 1726 in library/index/shots.json and inspect library/by-app/Music/shots/1726-apple-music-replay-2025-top-album-circular-path-animation/video.mp4. Review guides/shots/1726/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Top Album Circular Path Animation” for my current project. Look up OpenUI reference 1472695056 in library/index/shots.json and inspect library/by-app/Music/shots/1726-apple-music-replay-2025-top-album-circular-path-animation/video.mp4. Review guides/references/1472695056/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This interaction is part of the Apple Music Replay story sequence. It begins wit
 
 </details>
 
-## Entry 1721
+<a id="entry-1721"></a>
+## Entry 1317817061
 
 **Apple Music Replay 2025 Artist Bubble Animation**　 ·　 [Play video](../library/by-app/Music/shots/1721-apple-music-replay-2025-artist-bubble-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.1 s
 
-[Design guide](../guides/shots/1721/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1317817061/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Artist Bubble Animation” for my current project. Read Shots ID 1721 in library/index/shots.json and inspect library/by-app/Music/shots/1721-apple-music-replay-2025-artist-bubble-animation/video.mp4. Review guides/shots/1721/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Artist Bubble Animation” for my current project. Look up OpenUI reference 1317817061 in library/index/shots.json and inspect library/by-app/Music/shots/1721-apple-music-replay-2025-artist-bubble-animation/video.mp4. Review guides/references/1317817061/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ This interaction features a series of circular artist avatars that orbit and flo
 
 </details>
 
-## Entry 1718
+<a id="entry-1718"></a>
+## Entry 1699436839
 
 **Mymind Splash Intro Animation**　 ·　 [Play video](../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.7 s
 
-[Design guide](../guides/shots/1718/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
+[Design guide](../guides/references/1699436839/DESIGN.md) · [App design](../guides/apps/mymind-28680df2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Splash Intro Animation” for my current project. Read Shots ID 1718 in library/index/shots.json and inspect library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/video.mp4. Review guides/shots/1718/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mymind Splash Intro Animation” for my current project. Look up OpenUI reference 1699436839 in library/index/shots.json and inspect library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/video.mp4. Review guides/references/1699436839/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ Focus, Clarity, Recognition, Trust, Delight.
 
 </details>
 
-## Entry 1713
+<a id="entry-1713"></a>
+## Entry 1031019737
 
 **Runbuds App Icon Lock Animation**　 ·　 [Play video](../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.0 s
 
-[Design guide](../guides/shots/1713/DESIGN.md) · [App design](../guides/apps/runbuds-45d89db4/DESIGN.md)
+[Design guide](../guides/references/1031019737/DESIGN.md) · [App design](../guides/apps/runbuds-45d89db4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runbuds App Icon Lock Animation” for my current project. Read Shots ID 1713 in library/index/shots.json and inspect library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4. Review guides/shots/1713/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runbuds App Icon Lock Animation” for my current project. Look up OpenUI reference 1031019737 in library/index/shots.json and inspect library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4. Review guides/references/1031019737/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ This interaction features a central app icon with a colorful gradient background
 
 </details>
 
-## Entry 1695
+<a id="entry-1695"></a>
+## Entry 1304638179
 
 **Hinge Intro Background Video**　 ·　 [Play video](../library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4)　 ·　 2160 × 2160　 ·　 16.2 s
 
-[Design guide](../guides/shots/1695/DESIGN.md) · [App design](../guides/apps/hinge-e58bb795/DESIGN.md)
+[Design guide](../guides/references/1304638179/DESIGN.md) · [App design](../guides/apps/hinge-e58bb795/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hinge Intro Background Video” for my current project. Read Shots ID 1695 in library/index/shots.json and inspect library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4. Review guides/shots/1695/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hinge Intro Background Video” for my current project. Look up OpenUI reference 1304638179 in library/index/shots.json and inspect library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4. Review guides/references/1304638179/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ Upon launching the app, a warm, cinematic video montage plays continuously in th
 
 </details>
 
-## Entry 1616
+<a id="entry-1616"></a>
+## Entry 1457214583
 
 **Endless Summer Intro Video**　 ·　 [Play video](../library/by-app/Endless%20Summer/shots/1616-endless-summer-intro-video/video.mp4)　 ·　 2160 × 2160　 ·　 27.0 s
 
-[Design guide](../guides/shots/1616/DESIGN.md) · [App design](../guides/apps/endless-summer-fec57679/DESIGN.md)
+[Design guide](../guides/references/1457214583/DESIGN.md) · [App design](../guides/apps/endless-summer-fec57679/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endless Summer Intro Video” for my current project. Read Shots ID 1616 in library/index/shots.json and inspect library/by-app/Endless Summer/shots/1616-endless-summer-intro-video/video.mp4. Review guides/shots/1616/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endless Summer Intro Video” for my current project. Look up OpenUI reference 1457214583 in library/index/shots.json and inspect library/by-app/Endless Summer/shots/1616-endless-summer-intro-video/video.mp4. Review guides/references/1457214583/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ The onboarding screen for Endless Summer features a static header, description t
 
 </details>
 
-## Entry 1505
+<a id="entry-1505"></a>
+## Entry 1444067855
 
 **Waymo Intro Video**　 ·　 [Play video](../library/by-app/Waymo/shots/1505-waymo-intro-video/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/1505/DESIGN.md) · [App design](../guides/apps/waymo-ab3d54dd/DESIGN.md)
+[Design guide](../guides/references/1444067855/DESIGN.md) · [App design](../guides/apps/waymo-ab3d54dd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waymo Intro Video” for my current project. Read Shots ID 1505 in library/index/shots.json and inspect library/by-app/Waymo/shots/1505-waymo-intro-video/video.mp4. Review guides/shots/1505/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waymo Intro Video” for my current project. Look up OpenUI reference 1444067855 in library/index/shots.json and inspect library/by-app/Waymo/shots/1505-waymo-intro-video/video.mp4. Review guides/references/1444067855/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ An immersive onboarding splash screen featuring a continuous background video sh
 
 </details>
 
-## Entry 1360
+<a id="entry-1360"></a>
+## Entry 1311037474
 
 **Family Top Navigation Icon Morph Between Screens**　 ·　 [Play video](../library/by-app/Family/shots/1360-family-top-navigation-icon-morph-between-screens/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1360/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1311037474/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Top Navigation Icon Morph Between Screens” for my current project. Read Shots ID 1360 in library/index/shots.json and inspect library/by-app/Family/shots/1360-family-top-navigation-icon-morph-between-screens/video.mp4. Review guides/shots/1360/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Top Navigation Icon Morph Between Screens” for my current project. Look up OpenUI reference 1311037474 in library/index/shots.json and inspect library/by-app/Family/shots/1360-family-top-navigation-icon-morph-between-screens/video.mp4. Review guides/references/1311037474/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ During a multi-step wallet creation flow, tapping Continue advances from the &#x
 
 </details>
 
-## Entry 1328
+<a id="entry-1328"></a>
+## Entry 1649501807
 
 **Not Boring Camera Customize Camera Morph Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/1328/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md)
+[Design guide](../guides/references/1649501807/DESIGN.md) · [App design](../guides/apps/not-boring-camera-81904b9e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Camera Customize Camera Morph Interaction” for my current project. Read Shots ID 1328 in library/index/shots.json and inspect library/by-app/Not Boring Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/video.mp4. Review guides/shots/1328/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Camera Customize Camera Morph Interaction” for my current project. Look up OpenUI reference 1649501807 in library/index/shots.json and inspect library/by-app/Not Boring Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/video.mp4. Review guides/references/1649501807/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ The interaction starts with a tap on the customize option, triggering a complex 
 
 </details>
 
-## Entry 1327
+<a id="entry-1327"></a>
+## Entry 1275111529
 
 **Snapseed Splash**　 ·　 [Play video](../library/by-app/Snapseed/shots/1327-snapseed-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1327/DESIGN.md) · [App design](../guides/apps/snapseed-3cad0e0d/DESIGN.md)
+[Design guide](../guides/references/1275111529/DESIGN.md) · [App design](../guides/apps/snapseed-3cad0e0d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Snapseed Splash” for my current project. Read Shots ID 1327 in library/index/shots.json and inspect library/by-app/Snapseed/shots/1327-snapseed-splash/video.mp4. Review guides/shots/1327/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Snapseed Splash” for my current project. Look up OpenUI reference 1275111529 in library/index/shots.json and inspect library/by-app/Snapseed/shots/1327-snapseed-splash/video.mp4. Review guides/references/1275111529/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ Upon launching the app, a centered elliptical photo mask containing the Snapseed
 
 </details>
 
-## Entry 1298
+<a id="entry-1298"></a>
+## Entry 1961901375
 
 **Honk I&#x27;m Feeling Lucky Sheet Slide to Spin Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1298-honk-i-m-feeling-lucky-sheet-slide-to-spin-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.9 s
 
-[Design guide](../guides/shots/1298/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1961901375/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk I'm Feeling Lucky Sheet Slide to Spin Interaction” for my current project. Read Shots ID 1298 in library/index/shots.json and inspect library/by-app/Honk/shots/1298-honk-i-m-feeling-lucky-sheet-slide-to-spin-interaction/video.mp4. Review guides/shots/1298/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk I'm Feeling Lucky Sheet Slide to Spin Interaction” for my current project. Look up OpenUI reference 1961901375 in library/index/shots.json and inspect library/by-app/Honk/shots/1298-honk-i-m-feeling-lucky-sheet-slide-to-spin-interaction/video.mp4. Review guides/references/1961901375/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ Tapping the &#x27;I&#x27;m Feeling Lucky&#x27; card opens a bottom sheet with a 
 
 </details>
 
-## Entry 1243
+<a id="entry-1243"></a>
+## Entry 1949204855
 
 **IntoWallet Onboarding Torch Focus Effect**　 ·　 [Play video](../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4)　 ·　 2000 × 2000　 ·　 6.9 s
 
-[Design guide](../guides/shots/1243/DESIGN.md) · [App design](../guides/apps/intowallet-10380f9e/DESIGN.md)
+[Design guide](../guides/references/1949204855/DESIGN.md) · [App design](../guides/apps/intowallet-10380f9e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “IntoWallet Onboarding Torch Focus Effect” for my current project. Read Shots ID 1243 in library/index/shots.json and inspect library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4. Review guides/shots/1243/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “IntoWallet Onboarding Torch Focus Effect” for my current project. Look up OpenUI reference 1949204855 in library/index/shots.json and inspect library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4. Review guides/references/1949204855/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ During this onboarding sequence, a digital wallet pass remains centered on the s
 
 </details>
 
-## Entry 1200
+<a id="entry-1200"></a>
+## Entry 1885252925
 
 **Coinbase Wallet Onboarding Assets Animation**　 ·　 [Play video](../library/by-app/Coinbase%20Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/video.mp4)　 ·　 2000 × 2000　 ·　 19.9 s
 
-[Design guide](../guides/shots/1200/DESIGN.md) · [App design](../guides/apps/coinbase-wallet-d7b9b0e3/DESIGN.md)
+[Design guide](../guides/references/1885252925/DESIGN.md) · [App design](../guides/apps/coinbase-wallet-d7b9b0e3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Coinbase Wallet Onboarding Assets Animation” for my current project. Read Shots ID 1200 in library/index/shots.json and inspect library/by-app/Coinbase Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/video.mp4. Review guides/shots/1200/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Coinbase Wallet Onboarding Assets Animation” for my current project. Look up OpenUI reference 1885252925 in library/index/shots.json and inspect library/by-app/Coinbase Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/video.mp4. Review guides/references/1885252925/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ This onboarding sequence for Coinbase Wallet uses a series of beautifully timed,
 
 </details>
 
-## Entry 1144
+<a id="entry-1144"></a>
+## Entry 1777476693
 
 **Unfold Accept Payments Bio Sites Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/1144/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/references/1777476693/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Accept Payments Bio Sites Intro Animation” for my current project. Read Shots ID 1144 in library/index/shots.json and inspect library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/video.mp4. Review guides/shots/1144/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Accept Payments Bio Sites Intro Animation” for my current project. Look up OpenUI reference 1777476693 in library/index/shots.json and inspect library/by-app/Unfold/shots/1144-unfold-accept-payments-bio-sites-intro-animation/video.mp4. Review guides/references/1777476693/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ This intro animation showcases the &#x27;Accept payments&#x27; feature of Bio Si
 
 </details>
 
-## Entry 1135
+<a id="entry-1135"></a>
+## Entry 1342226747
 
 **Unfold Intro Animation**　 ·　 [Play video](../library/by-app/Unfold/shots/1135-unfold-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 13.1 s
 
-[Design guide](../guides/shots/1135/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
+[Design guide](../guides/references/1342226747/DESIGN.md) · [App design](../guides/apps/unfold-02d85ea4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Intro Animation” for my current project. Read Shots ID 1135 in library/index/shots.json and inspect library/by-app/Unfold/shots/1135-unfold-intro-animation/video.mp4. Review guides/shots/1135/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unfold Intro Animation” for my current project. Look up OpenUI reference 1342226747 in library/index/shots.json and inspect library/by-app/Unfold/shots/1135-unfold-intro-animation/video.mp4. Review guides/references/1342226747/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ The onboarding screen starts with a dark purple background featuring a metallic,
 
 </details>
 
-## Entry 0172
+<a id="entry-0172"></a>
+## Entry 1461930966
 
 **Waterllama Invite Friends Sheet**　 ·　 [Play video](../library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0172/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/references/1461930966/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Invite Friends Sheet” for my current project. Read Shots ID 0172 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/video.mp4. Review guides/shots/0172/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Invite Friends Sheet” for my current project. Look up OpenUI reference 1461930966 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/video.mp4. Review guides/references/1461930966/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ Upon tapping the &#x27;Invite Friend&#x27; button, a full-screen bottom sheet sl
 
 </details>
 
-## Entry 1045
+<a id="entry-1045"></a>
+## Entry 1913210082
 
 **Sortd Intro Logo Vacuum Animation**　 ·　 [Play video](../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/1045/DESIGN.md) · [App design](../guides/apps/sortd-671110f1/DESIGN.md)
+[Design guide](../guides/references/1913210082/DESIGN.md) · [App design](../guides/apps/sortd-671110f1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sortd Intro Logo Vacuum Animation” for my current project. Read Shots ID 1045 in library/index/shots.json and inspect library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/video.mp4. Review guides/shots/1045/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sortd Intro Logo Vacuum Animation” for my current project. Look up OpenUI reference 1913210082 in library/index/shots.json and inspect library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/video.mp4. Review guides/references/1913210082/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This onboarding intro animation for Sortd begins with content cards being sucked
 
 </details>
 
-## Entry 0855
+<a id="entry-0855"></a>
+## Entry 1697092268
 
 **Currency Converter App Intro Animation Sequence**　 ·　 [Play video](../library/by-app/Currency%20Converter/shots/0855-currency-converter-app-intro-animation-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 33.4 s
 
-[Design guide](../guides/shots/0855/DESIGN.md) · [App design](../guides/apps/currency-converter-755ca5a4/DESIGN.md)
+[Design guide](../guides/references/1697092268/DESIGN.md) · [App design](../guides/apps/currency-converter-755ca5a4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Converter App Intro Animation Sequence” for my current project. Read Shots ID 0855 in library/index/shots.json and inspect library/by-app/Currency Converter/shots/0855-currency-converter-app-intro-animation-sequence/video.mp4. Review guides/shots/0855/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Converter App Intro Animation Sequence” for my current project. Look up OpenUI reference 1697092268 in library/index/shots.json and inspect library/by-app/Currency Converter/shots/0855-currency-converter-app-intro-animation-sequence/video.mp4. Review guides/references/1697092268/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ The animation begins on a dark splash screen with a prominent red logo and a &#x
 
 </details>
 
-## Entry 0823
+<a id="entry-0823"></a>
+## Entry 1064151540
 
 **CRED Button Loading to Tick Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0823-cred-button-loading-to-tick-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0823/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1064151540/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Button Loading to Tick Animation” for my current project. Read Shots ID 0823 in library/index/shots.json and inspect library/by-app/CRED/shots/0823-cred-button-loading-to-tick-animation/video.mp4. Review guides/shots/0823/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Button Loading to Tick Animation” for my current project. Look up OpenUI reference 1064151540 in library/index/shots.json and inspect library/by-app/CRED/shots/0823-cred-button-loading-to-tick-animation/video.mp4. Review guides/references/1064151540/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ Upon tapping the primary &#x27;Continue&#x27; button, the text &#x27;Continue -&
 
 </details>
 
-## Entry 0765
+<a id="entry-0765"></a>
+## Entry 1664886709
 
 **CRED Button Loader Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0765-cred-button-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0765/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1664886709/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Button Loader Animation” for my current project. Read Shots ID 0765 in library/index/shots.json and inspect library/by-app/CRED/shots/0765-cred-button-loader-animation/video.mp4. Review guides/shots/0765/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Button Loader Animation” for my current project. Look up OpenUI reference 1664886709 in library/index/shots.json and inspect library/by-app/CRED/shots/0765-cred-button-loader-animation/video.mp4. Review guides/references/1664886709/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ An OTP verification screen features a black primary button containing a unique l
 
 </details>
 
-## Entry 0736
+<a id="entry-0736"></a>
+## Entry 1528413169
 
 **YouTube Premium Features Story**　 ·　 [Play video](../library/by-app/YouTube/shots/0736-youtube-premium-features-story/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0736/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
+[Design guide](../guides/references/1528413169/DESIGN.md) · [App design](../guides/apps/youtube-558865a1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “YouTube Premium Features Story” for my current project. Read Shots ID 0736 in library/index/shots.json and inspect library/by-app/YouTube/shots/0736-youtube-premium-features-story/video.mp4. Review guides/shots/0736/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “YouTube Premium Features Story” for my current project. Look up OpenUI reference 1528413169 in library/index/shots.json and inspect library/by-app/YouTube/shots/0736-youtube-premium-features-story/video.mp4. Review guides/references/1528413169/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

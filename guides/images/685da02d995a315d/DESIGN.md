@@ -1,4 +1,4 @@
-# Shots 1070 · Ultrahuman Consistent Sleeper Mascot Animation · Poster
+# Shots 1745890236 · Ultrahuman Consistent Sleeper Mascot Animation · Poster
 
 <img src="../../../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1070 · Ultrahuman Consistent Sleeper Mascot Animation](../../shots/1070/DESIGN.md)
+- Poster · [Shots 1745890236 · Ultrahuman Consistent Sleeper Mascot Animation](../../references/1745890236/DESIGN.md)
 
 A 3D meditating mascot floats and breathes in a continuous loop inside a dashboard card. The character gently bobs up and down while its golden halo rotates slowly, creating a calming and premium idle state.
 

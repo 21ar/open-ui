@@ -8,6 +8,8 @@
 
 Gowalla is a social map and messenger for friends to share places and check in. The interactions use spring physics for sliding sheets and shape scaling for screen transitions.
 
+**OpenUI reference:** 2500737448
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 8.12 s
@@ -16,17 +18,17 @@ Icon (2) · Map (2) · Reveal (2) · Spring Physics (2) · Bottom Sheet (1) · B
 
 ## Input and response
 
-- [Shots 0252](../../shots/0252/DESIGN.md) · When a user taps a map pin, a detailed bottom sheet slides up from the bottom of the screen with a responsive spring animation.
+- [Shots 1251073157](../../references/1251073157/DESIGN.md) · When a user taps a map pin, a detailed bottom sheet slides up from the bottom of the screen with a responsive spring animation.
 
 ## Patterns to study
 
-### [Gowalla Splash](../../shots/0250/DESIGN.md)
+### [Gowalla Splash](../../references/1432854068/DESIGN.md)
 
 [<img src="../../../library/by-app/Gowalla/shots/0250-gowalla-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4)
 
 The splash screen starts with a solid red background and a white &#x27;Go&#x27; logo. The logo performs a brief scale-down anticipation before scaling up and fading out. Simultaneously, the full-screen red background shrinks down with a springy, elastic bounce into a circular map marker, revealing the map interface underneath. This clever transition establishes spatial continuity by turning the splash background directly into a core UI element on the map.
 
-### [Gowalla Pointers Map Sheet](../../shots/0252/DESIGN.md)
+### [Gowalla Pointers Map Sheet](../../references/1251073157/DESIGN.md)
 
 [<img src="../../../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FD3E2F` `#FE3F30` `#200706`
 
 ## All examples
 
-- [Shots 0252 · Gowalla Pointers Map Sheet](../../shots/0252/DESIGN.md) · [Video](../../../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4)
-- [Shots 0250 · Gowalla Splash](../../shots/0250/DESIGN.md) · [Video](../../../library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4)
+- [Shots 1251073157 · Gowalla Pointers Map Sheet](../../references/1251073157/DESIGN.md) · [Video](../../../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4)
+- [Shots 1432854068 · Gowalla Splash](../../references/1432854068/DESIGN.md) · [Video](../../../library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4)

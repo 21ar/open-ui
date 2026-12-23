@@ -8,6 +8,8 @@
 
 Bluesky is a social networking platform for public conversations and community feeds. The onboarding flow uses a splash screen transition where a solid blue background collapses and morphs into a butterfly logo.
 
+**OpenUI reference:** 2982531437
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.55 s
@@ -16,11 +18,11 @@ Button (1) · Fade (1) · Get Started (1) · Grow (1) · Logo (1) · Morph (1) �
 
 ## Input and response
 
-- [Shots 1007](../../shots/1007/DESIGN.md) · This background dynamically pinches inward from the top and bottom, morphing via a custom mask into the central butterfly logo.
+- [Shots 1749119085](../../references/1749119085/DESIGN.md) · This background dynamically pinches inward from the top and bottom, morphing via a custom mask into the central butterfly logo.
 
 ## Patterns to study
 
-### [Bluesky Splash](../../shots/1007/DESIGN.md)
+### [Bluesky Splash](../../references/1749119085/DESIGN.md)
 
 [<img src="../../../library/by-app/Bluesky/shots/1007-bluesky-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#1A74FE` `#2C8AFE` `#217DFE`
 
 ## All examples
 
-- [Shots 1007 · Bluesky Splash](../../shots/1007/DESIGN.md) · [Video](../../../library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4)
+- [Shots 1749119085 · Bluesky Splash](../../references/1749119085/DESIGN.md) · [Video](../../../library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4)

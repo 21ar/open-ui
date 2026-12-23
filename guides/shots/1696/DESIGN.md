@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Exoplan](../../apps/exoplan-2c466e3c/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1696)
+[Open UI](../../../README.md) · [Exoplan](../../apps/exoplan-2c466e3c/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1162983390)
 
-# Shots 1696 · Exoplan Splash to Plus Fab Morph Animation
+# Shots 1162983390 · Exoplan Splash to Plus Fab Morph Animation
 
 [<img src="../../../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1905)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1297353004)
 
-# Shots 1905 · Airbnb New Card Thumbnails Scale Pop Animation
+# Shots 1297353004 · Airbnb New Card Thumbnails Scale Pop Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/video.mp4)
 

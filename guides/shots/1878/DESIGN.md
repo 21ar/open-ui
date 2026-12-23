@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [AgBr](../../apps/agbr-774d828b/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1878)
+[Open UI](../../../README.md) · [AgBr](../../apps/agbr-774d828b/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1850132901)
 
-# Shots 1878 · AgBr Film Emulation Slider Interaction
+# Shots 1850132901 · AgBr Film Emulation Slider Interaction
 
 [<img src="../../../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4)
 

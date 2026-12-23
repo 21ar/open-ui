@@ -1,4 +1,4 @@
-# Shots 1077 · Revolut Trust Hero Animation · Poster
+# Shots 1551197572 · Revolut Trust Hero Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1077 · Revolut Trust Hero Animation](../../shots/1077/DESIGN.md)
+- Poster · [Shots 1551197572 · Revolut Trust Hero Animation](../../references/1551197572/DESIGN.md)
 
 This idle animation features a series of translucent, glass-like cards arranged in an isometric wireframe box. The cards gently slide along the depth axis while their cyan glow and opacity pulse in a staggered sequence. This high-fidelity visual loop serves as a hero illustration on an onboarding screen, conveying security and modern technology.
 

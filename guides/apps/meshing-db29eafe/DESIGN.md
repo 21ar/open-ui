@@ -8,6 +8,8 @@
 
 Meshing is a gradient wallpaper creator for designers and developers. The app features multi stage splash screens with staggered text unblurring over color grids.
 
+**OpenUI reference:** 2632258631
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.32 s
@@ -16,7 +18,7 @@ Blur (1) · Button (1) · Color (1) · Fade (1) · Get Started (1) · Onboarding
 
 ## Patterns to study
 
-### [Meshing Splash Animation](../../shots/0487/DESIGN.md)
+### [Meshing Splash Animation](../../references/1691481741/DESIGN.md)
 
 [<img src="../../../library/by-app/Meshing/shots/0487-meshing-splash-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Meshing/shots/0487-meshing-splash-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#673676` `#444F7A` `#534082`
 
 ## All examples
 
-- [Shots 0487 · Meshing Splash Animation](../../shots/0487/DESIGN.md) · [Video](../../../library/by-app/Meshing/shots/0487-meshing-splash-animation/video.mp4)
+- [Shots 1691481741 · Meshing Splash Animation](../../references/1691481741/DESIGN.md) · [Video](../../../library/by-app/Meshing/shots/0487-meshing-splash-animation/video.mp4)

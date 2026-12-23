@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Happier](../../apps/happier-06156745/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0478)
+[Open UI](../../../README.md) · [Happier](../../apps/happier-06156745/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1740032701)
 
-# Shots 0478 · Happier Cards
+# Shots 1740032701 · Happier Cards
 
 [<img src="../../../library/by-app/Happier/shots/0478-happier-cards/image-0.png" width="260" alt="Reference">](../../../library/by-app/Happier/shots/0478-happier-cards/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1029 · Grok Sign In Text Animation · Poster
+# Shots 1843887053 · Grok Sign In Text Animation · Poster
 
 <img src="../../../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1029 · Grok Sign In Text Animation](../../shots/1029/DESIGN.md)
+- Poster · [Shots 1843887053 · Grok Sign In Text Animation](../../references/1843887053/DESIGN.md)
 
 Upon opening the app, the &#x27;Grok&#x27; logo smoothly fades in from black. Immediately following, the subtitle &#x27;Understand the universe_&#x27; is revealed character-by-character, mimicking a terminal typing effect with a trailing underscore cursor. The sign-in buttons at the bottom remain static, drawing focus to the clean, futuristic text animation against a dark, wireframe globe background.
 

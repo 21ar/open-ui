@@ -1,4 +1,4 @@
-# Shots 0868 · Unwind Circles Breathing Animation · Poster
+# Shots 1112076499 · Unwind Circles Breathing Animation · Poster
 
 <img src="../../../library/by-app/Unwind/shots/0868-unwind-circles-breathing-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0868 · Unwind Circles Breathing Animation](../../shots/0868/DESIGN.md)
+- Poster · [Shots 1112076499 · Unwind Circles Breathing Animation](../../references/1112076499/DESIGN.md)
 
 This idle animation serves as a visual guide for breathing exercises. A series of concentric circles, styled like a warm sun over a minimalist landscape, smoothly expands and contracts in a continuous loop. As the circles grow, they represent inhalation, and as they shrink back down, they represent exhalation. The outer rings subtly fade out as they reach their maximum scale, creating a soft, organic pulse that promotes relaxation and mindfulness.
 

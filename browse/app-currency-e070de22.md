@@ -4,7 +4,7 @@
 
 # Currency
 
-[Read DESIGN.md](../guides/apps/currency-e070de22/DESIGN.md)
+**Reference 2123472857** · [Read DESIGN.md](../guides/references/2123472857/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4"><img src="../library/by-app/Currency/shots/0763-currency-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-e070de22.md"><strong>Currency</strong></a><br><a href="../browse/shots-59.md#entry-0763">Currency Graph Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4"><img src="../library/by-app/Currency/shots/0763-currency-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-e070de22.md"><strong>Currency</strong></a><br><a href="../browse/shots-59.md#entry-1428794780">Currency Graph Animation</a></td></tr>
 </table>
 

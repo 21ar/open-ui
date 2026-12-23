@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Currency Converter](../../apps/currency-converter-755ca5a4/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1032)
+[Open UI](../../../README.md) · [Currency Converter](../../apps/currency-converter-755ca5a4/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1539098790)
 
-# Shots 1032 · Currency Converter Graph Interaction
+# Shots 1539098790 · Currency Converter Graph Interaction
 
 [<img src="../../../library/by-app/Currency%20Converter/shots/1032-currency-converter-graph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Currency%20Converter/shots/1032-currency-converter-graph-interaction/video.mp4)
 

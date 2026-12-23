@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Train](../../apps/train-3b278ea9/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0540)
+[Open UI](../../../README.md) · [Train](../../apps/train-3b278ea9/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1385526326)
 
-# Shots 0540 · Train Swipe to Log Set Tooltip
+# Shots 1385526326 · Train Swipe to Log Set Tooltip
 
 [<img src="../../../library/by-app/Train/shots/0540-train-swipe-to-log-set-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Train/shots/0540-train-swipe-to-log-set-tooltip/video.mp4)
 

@@ -14,7 +14,7 @@ Advertising (1) · App (1) · Bold (1) · Business Card (1) · Colourful (1) · 
 
 ## Patterns to study
 
-### [Silo by Gold Front](../../motion/048/DESIGN.md)
+### [Silo by Gold Front](../../references/4213976471/DESIGN.md)
 
 [<img src="../../../library/by-app/Silo/motion/048-silo-by-gold-front/image-2.png" width="184" alt="Reference">](../../../library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FAF8F7` `#F7F1EB` `#FAF7F6`
 
 ## All examples
 
-- [Motion 048 · Silo by Gold Front](../../motion/048/DESIGN.md) · [Video](../../../library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4)
+- [Motion 4213976471 · Silo by Gold Front](../../references/4213976471/DESIGN.md) · [Video](../../../library/by-app/Silo/motion/048-silo-by-gold-front/video.mp4)

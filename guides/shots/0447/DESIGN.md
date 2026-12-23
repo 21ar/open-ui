@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Hipstamatic](../../apps/hipstamatic-fad2ff17/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0447)
+[Open UI](../../../README.md) · [Hipstamatic](../../apps/hipstamatic-fad2ff17/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1209251188)
 
-# Shots 0447 · Hipstamatic Permissions Sequence
+# Shots 1209251188 · Hipstamatic Permissions Sequence
 
 [<img src="../../../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1959 · Swypn Left Right Card Swipe Interaction · Poster
+# Shots 1783809856 · Swypn Left Right Card Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1959 · Swypn Left Right Card Swipe Interaction](../../shots/1959/DESIGN.md)
+- Poster · [Shots 1783809856 · Swypn Left Right Card Swipe Interaction](../../references/1783809856/DESIGN.md)
 
 Users categorize images as &#x27;Real&#x27; or &#x27;AI&#x27; by either swiping cards left or right, or by tapping the corresponding buttons at the bottom. Upon selection, a feedback icon (checkmark or X) appears on the card, which then rotates and slides off-screen with spring physics. A depletion timer at the top resets for each card, and a score counter in the top right increments for correct answers. The sequence ends with a recap screen featuring a circular progress animation and an illustrative mascot.
 

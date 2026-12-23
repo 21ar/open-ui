@@ -1,4 +1,4 @@
-# Shots 0476 · Telegram Pull Down Story Interaction · Poster
+# Shots 1994763422 · Telegram Pull Down Story Interaction · Poster
 
 <img src="../../../library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0476 · Telegram Pull Down Story Interaction](../../shots/0476/DESIGN.md)
+- Poster · [Shots 1994763422 · Telegram Pull Down Story Interaction](../../references/1994763422/DESIGN.md)
 
 In Telegram, pulling down on the main chat list reveals a hidden row of story bubbles. As the user drags downward, the story avatars scale up and fade in with an elastic, springy motion. Dragging further stretches the container, demonstrating playful physical resistance. Releasing the drag snaps the list into its open state. Tapping a story bubble opens a full-screen story viewer with a smooth zoom-in transition, while closing it zooms back down to the avatar&#x27;s original position.
 

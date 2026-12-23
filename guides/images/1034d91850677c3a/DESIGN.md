@@ -1,4 +1,4 @@
-# Shots 0750 · Mist Peace Switch Interaction · Poster
+# Shots 1301959726 · Mist Peace Switch Interaction · Poster
 
 <img src="../../../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0750 · Mist Peace Switch Interaction](../../shots/0750/DESIGN.md)
+- Poster · [Shots 1301959726 · Mist Peace Switch Interaction](../../references/1301959726/DESIGN.md)
 
 When the user taps the green &#x27;Peace&#x27; button on the skeuomorphic control panel, the button depresses with a quick springy scale-down animation. Simultaneously, the CRT monitor above transitions with a scanline glitch effect, changing its background color from red to green. A new serene face with closed eyes is drawn onto the screen, accompanied by retro-styled text typing out a message letter-by-letter. The transition is snappy, tactile, and mimics old-school hardware.
 

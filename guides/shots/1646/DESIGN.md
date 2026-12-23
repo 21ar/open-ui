@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1646)
+[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1130091377)
 
-# Shots 1646 · WhatsApp Welcome Logo Illustration Morph Animation
+# Shots 1130091377 · WhatsApp Welcome Logo Illustration Morph Animation
 
 [<img src="../../../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/WhatsApp/shots/1646-whatsapp-welcome-logo-illustration-morph-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# App Sites 030 · Rivian Modes Swipe Morph to Scenes Interaction · Poster
+# App Sites 3087329480 · Rivian Modes Swipe Morph to Scenes Interaction · Poster
 
 <img src="../../../library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 030 · Rivian Modes Swipe Morph to Scenes Interaction](../../appsites/030/DESIGN.md)
+- Poster · [App Sites 3087329480 · Rivian Modes Swipe Morph to Scenes Interaction](../../references/3087329480/DESIGN.md)
 
 A mobile web interface demonstrating Rivian drive mode options. Swiping horizontally through the mode carousel transitions both the graphic scene and text parameters. The stylized vehicle illustrations morph seamlessly between environments (such as asphalt, snow, mud, rally terrain, and sand dunes), while indicator bars for Ride Height, Regen braking, Ride Feel, and Stability Control dynamically animate to reflect the selected configuration settings.
 

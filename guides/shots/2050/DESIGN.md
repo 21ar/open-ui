@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-2050)
+[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1272804426)
 
-# Shots 2050 · Monogram Tap and Hold Mic Liquid Blur Pulse Interaction
+# Shots 1272804426 · Monogram Tap and Hold Mic Liquid Blur Pulse Interaction
 
 [<img src="../../../library/by-app/Monogram/shots/2050-monogram-tap-and-hold-mic-liquid-blur-pulse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monogram/shots/2050-monogram-tap-and-hold-mic-liquid-blur-pulse-interaction/video.mp4)
 

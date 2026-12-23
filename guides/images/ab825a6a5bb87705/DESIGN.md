@@ -1,4 +1,4 @@
-# Shots 0498 · Fold Widget Into Vertical Story Swipe · Poster
+# Shots 1673958614 · Fold Widget Into Vertical Story Swipe · Poster
 
 <img src="../../../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0498 · Fold Widget Into Vertical Story Swipe](../../shots/0498/DESIGN.md)
+- Poster · [Shots 1673958614 · Fold Widget Into Vertical Story Swipe](../../references/1673958614/DESIGN.md)
 
 This onboarding flow introduces personal finance widgets using a vertical story-swipe interaction. Swiping up transitions to the next slide, where the previous slide moves upward and fades out, while the incoming slide slides up from the bottom. Each slide features a beautifully rendered widget card that animates into place. A vertical page indicator on the bottom left tracks progress, smoothly transitioning its active state as the user navigates.
 

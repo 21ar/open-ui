@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zara](../../apps/zara-3e08adeb/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1899)
+[Open UI](../../../README.md) · [Zara](../../apps/zara-3e08adeb/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1470933757)
 
-# Shots 1899 · Zara Logo Splash to Permissions Story Interaction
+# Shots 1470933757 · Zara Logo Splash to Permissions Story Interaction
 
 [<img src="../../../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zara/shots/1899-zara-logo-splash-to-permissions-story-interaction/video.mp4)
 

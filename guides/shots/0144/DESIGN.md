@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dice](../../apps/dice-7927f138/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0144)
+[Open UI](../../../README.md) · [Dice](../../apps/dice-7927f138/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1593237980)
 
-# Shots 0144 · Dice Splash
+# Shots 1593237980 · Dice Splash
 
 [<img src="../../../library/by-app/Dice/shots/0144-dice-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dice/shots/0144-dice-splash/video.mp4)
 

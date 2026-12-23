@@ -1,4 +1,4 @@
-# Shots 0772 · Family QR Pupils Slider · Poster
+# Shots 1044239548 · Family QR Pupils Slider · Poster
 
 <img src="../../../library/by-app/Family/shots/0772-family-qr-pupils-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0772 · Family QR Pupils Slider](../../shots/0772/DESIGN.md)
+- Poster · [Shots 1044239548 · Family QR Pupils Slider](../../references/1044239548/DESIGN.md)
 
 In this QR code customization interface, dragging the horizontal slider dynamically morphs the shape of the pupils (the inner squares of the corner finder patterns). The transition between shapes is fluid and continuous, responding instantly to the user&#x27;s touch. The slider thumb itself moves with a responsive, springy feel, while the QR code elements morph seamlessly from sharp squares to rounded circles and custom geometric shapes, providing immediate visual feedback.
 

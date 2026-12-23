@@ -1,4 +1,4 @@
-# Shots 1053 · Tinder Splash · Poster
+# Shots 1615522117 · Tinder Splash · Poster
 
 <img src="../../../library/by-app/Tinder/shots/1053-tinder-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1053 · Tinder Splash](../../shots/1053/DESIGN.md)
+- Poster · [Shots 1615522117 · Tinder Splash](../../references/1615522117/DESIGN.md)
 
 Upon launching the app, a centered Tinder flame logo is displayed on a white background alongside a prominent red diagonal block on the right. The red block dynamically sweeps across the screen from right to left with a fast, smooth easing, completely masking the initial view and transitioning the interface into the brand&#x27;s signature color.
 

@@ -1,4 +1,4 @@
-# Shots 0758 · Solos Tactic Player Controls · Poster
+# Shots 1260626167 · Solos Tactic Player Controls · Poster
 
 <img src="../../../library/by-app/Solos/shots/0758-solos-tactic-player-controls/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0758 · Solos Tactic Player Controls](../../shots/0758/DESIGN.md)
+- Poster · [Shots 1260626167 · Solos Tactic Player Controls](../../references/1260626167/DESIGN.md)
 
 This interaction showcases a retro-inspired cassette player interface where digital controls behave like physical hardware. Tapping the skip button triggers a realistic 3D depression animation, where the button sinks into the deck&#x27;s chassis with shifting shadows and a springy rebound. Simultaneously, the cassette tape&#x27;s reels spin rapidly to simulate a mechanical track change, while the song title and artist label smoothly crossfade to the next track. The physical feedback of the buttons combined with the mechanical motion of the reels creates an incredibly satisfying and nostalgic user experience.
 

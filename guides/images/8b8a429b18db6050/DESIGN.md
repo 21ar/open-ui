@@ -1,4 +1,4 @@
-# Shots 0144 · Dice Splash · Poster
+# Shots 1593237980 · Dice Splash · Poster
 
 <img src="../../../library/by-app/Dice/shots/0144-dice-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0144 · Dice Splash](../../shots/0144/DESIGN.md)
+- Poster · [Shots 1593237980 · Dice Splash](../../references/1593237980/DESIGN.md)
 
 An elegant, minimalist splash screen for the Dice app featuring a black diamond-shaped mascot with legs. The mascot stands in the center of a stark white background and performs a very subtle, playful idle animation where its closed eyes squint or blink. This tiny detail brings character to the brand right from the app launch.
 

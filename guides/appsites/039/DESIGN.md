@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atlas Card](../../apps/atlas-card-ad228213/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-039)
+[Open UI](../../../README.md) · [Atlas Card](../../apps/atlas-card-ad228213/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3936224135)
 
-# App Sites 039 · Atlas Card Zoom Morph Text Animation
+# App Sites 3936224135 · Atlas Card Zoom Morph Text Animation
 
 [<img src="../../../library/by-app/Atlas%20Card/appsites/039-atlas-card-zoom-morph-text-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Atlas%20Card/appsites/039-atlas-card-zoom-morph-text-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1864)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1564132383)
 
-# Shots 1864 · Duolingo Copy Link Toast Bounce Interaction
+# Shots 1564132383 · Duolingo Copy Link Toast Bounce Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1864-duolingo-copy-link-toast-bounce-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1864-duolingo-copy-link-toast-bounce-interaction/video.mp4)
 

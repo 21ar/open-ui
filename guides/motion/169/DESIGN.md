@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zap Energy](../../apps/zap-energy-8829a9e2/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-169)
+[Open UI](../../../README.md) · [Zap Energy](../../apps/zap-energy-8829a9e2/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-4141336420)
 
-# Motion 169 · Zap Energy by M A N U A L
+# Motion 4141336420 · Zap Energy by M A N U A L
 
 [<img src="../../../library/by-app/Zap%20Energy/motion/169-zap-energy-by-m-a-n-u-a-l/image-2.png" width="260" alt="Reference">](../../../library/by-app/Zap%20Energy/motion/169-zap-energy-by-m-a-n-u-a-l/video.mp4)
 

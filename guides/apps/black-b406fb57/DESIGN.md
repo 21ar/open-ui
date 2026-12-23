@@ -8,6 +8,8 @@
 
 Black is a finance app for investing in mutual funds and filing taxes in India. The startup sequence features a geometric loader that transforms into a text logo.
 
+**OpenUI reference:** 2402521567
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.08 s
@@ -16,7 +18,7 @@ Color (1) · Draw (1) · Intro (1) · Loading (1) · Logo (1) · Morph (1) · Re
 
 ## Patterns to study
 
-### [Black Splash](../../shots/0103/DESIGN.md)
+### [Black Splash](../../references/1667525811/DESIGN.md)
 
 [<img src="../../../library/by-app/Black/shots/0103-black-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Black/shots/0103-black-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#090203` `#2B292C`
 
 ## All examples
 
-- [Shots 0103 · Black Splash](../../shots/0103/DESIGN.md) · [Video](../../../library/by-app/Black/shots/0103-black-splash/video.mp4)
+- [Shots 1667525811 · Black Splash](../../references/1667525811/DESIGN.md) · [Video](../../../library/by-app/Black/shots/0103-black-splash/video.mp4)

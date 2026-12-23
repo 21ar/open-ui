@@ -1,4 +1,4 @@
-# App Sites 012 · Inkwell Spiral Split Animation · Poster
+# App Sites 3116337264 · Inkwell Spiral Split Animation · Poster
 
 <img src="../../../library/by-app/Inkwell/appsites/012-inkwell-spiral-split-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 012 · Inkwell Spiral Split Animation](../../appsites/012/DESIGN.md)
+- Poster · [App Sites 3116337264 · Inkwell Spiral Split Animation](../../references/3116337264/DESIGN.md)
 
 Upon initial entrance, a single compressed, stacked visual element in the center of the viewport rapidly unfolds into numerous distinct image thumbnails. The thumbnails travel outward along an arc path to form a full circular spiral gallery around a central text statement, using pronounced staggered timing and smooth scaling.
 

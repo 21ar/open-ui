@@ -8,6 +8,8 @@
 
 Trackables is a health monitor that gathers activity, sleep, and heart data from your phone and wearables into one view. The app relies on shared-element transitions across its layout. Tapping any metric card on the main dashboard directly morphs the element into a detailed full-screen chart.
 
+**OpenUI reference:** 2574577896
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.05 s
@@ -16,11 +18,11 @@ Card (1) · Graph (1) · Grow (1) · Morph (1) · Progress (1) · Shared Element
 
 ## Input and response
 
-- [Shots 2068](../../shots/2068/DESIGN.md) · From a dark-mode health dashboard grid, tapping any metric card smoothly expands its container bounds and corner radius to fill the screen as a detailed view.
+- [Shots 1925098757](../../references/1925098757/DESIGN.md) · From a dark-mode health dashboard grid, tapping any metric card smoothly expands its container bounds and corner radius to fill the screen as a detailed view.
 
 ## Patterns to study
 
-### [Trackables Card Morph to Screen Interaction](../../shots/2068/DESIGN.md)
+### [Trackables Card Morph to Screen Interaction](../../references/1925098757/DESIGN.md)
 
 [<img src="../../../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#121321` `#959AA1` `#643565`
 
 ## All examples
 
-- [Shots 2068 · Trackables Card Morph to Screen Interaction](../../shots/2068/DESIGN.md) · [Video](../../../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/video.mp4)
+- [Shots 1925098757 · Trackables Card Morph to Screen Interaction](../../references/1925098757/DESIGN.md) · [Video](../../../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/video.mp4)

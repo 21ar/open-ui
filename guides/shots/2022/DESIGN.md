@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Binsoo](../../apps/binsoo-899fb172/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-2022)
+[Open UI](../../../README.md) · [Binsoo](../../apps/binsoo-899fb172/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1907824407)
 
-# Shots 2022 · Binsoo Filter 3D Camera Images Spin Interaction
+# Shots 1907824407 · Binsoo Filter 3D Camera Images Spin Interaction
 
 [<img src="../../../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/video.mp4)
 

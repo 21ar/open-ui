@@ -1,4 +1,4 @@
-# Shots 0261 · Nike Run Club Difficult Slider · Poster
+# Shots 1180743761 · Nike Run Club Difficult Slider · Poster
 
 <img src="../../../library/by-app/Nike%20Run%20Club/shots/0261-nike-run-club-difficult-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0261 · Nike Run Club Difficult Slider](../../shots/0261/DESIGN.md)
+- Poster · [Shots 1180743761 · Nike Run Club Difficult Slider](../../references/1180743761/DESIGN.md)
 
 This interaction features a horizontal slider at the bottom of the screen used to rate run difficulty from 1 to 10. As the user scrubs or taps along the slider, the green progress bar expands or retracts to match the selection. Simultaneously, the large central rating number dynamically updates, scaling up with a springy overshoot before settling back down. The descriptive text below the number updates instantly to match the selected level, creating a highly responsive and physical feedback loop.
 

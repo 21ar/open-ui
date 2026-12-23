@@ -1,4 +1,4 @@
-# Motion 167 · Copilot by Microsoft Design · Poster
+# Motion 4381230126 · Copilot by Microsoft Design · Poster
 
 <img src="../../../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 167 · Copilot by Microsoft Design](../../motion/167/DESIGN.md)
+- Poster · [Motion 4381230126 · Copilot by Microsoft Design](../../references/4381230126/DESIGN.md)
 
 Microsoft Copilot&#x27;s visual identity showcases fluid glassmorphic ribbons shifting across cyan, emerald, and warm orange gradients. The system contrasts geometric grid precision with soft prompt bars and live document surfaces. Motion highlights seamless shape morphing, text entry, and dynamic layout synthesis.
 

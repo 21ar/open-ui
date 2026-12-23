@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airchat](../../apps/airchat-511b8297/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0199)
+[Open UI](../../../README.md) · [Airchat](../../apps/airchat-511b8297/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1996783893)
 
-# Shots 0199 · Airchat Audio View
+# Shots 1996783893 · Airchat Audio View
 
 [<img src="../../../library/by-app/Airchat/shots/0199-airchat-audio-view/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airchat/shots/0199-airchat-audio-view/video.mp4)
 

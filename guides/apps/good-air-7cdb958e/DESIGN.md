@@ -8,6 +8,8 @@
 
 Good Air is a weather utility that tracks local forecasts and air quality index readings from the EPA network. Its screens rely on line-drawing transitions and scrubbable controls. Dragging an interactive time slider updates the sky lighting and temperature across day and night cycles.
 
+**OpenUI reference:** 2839645798
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 11.93 s
@@ -16,13 +18,13 @@ Fade (2) · Text (2) · Weather (2) · Button (1) · Color (1) · Counter (1) ·
 
 ## Patterns to study
 
-### [Good Air Splash](../../shots/2013/DESIGN.md)
+### [Good Air Splash](../../references/1022997687/DESIGN.md)
 
 [<img src="../../../library/by-app/Good%20Air/shots/2013-good-air-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Good%20Air/shots/2013-good-air-splash/video.mp4)
 
 Upon launch, the app displays a soft blue-to-white diffuse gradient background. A minimal outline leaf icon appears and draws at the center, then translates upward. As it rises, the title &#x27;Good Air&#x27; fades in underneath. Directly at the bottom of the screen, a rounded white &#x27;Continue to App&#x27; button and accompanying legal disclaimer fade into place without a container or sheet. Finally, the subtitle &#x27;Hyperlocal air quality, built for India&#x27; resolves into view beneath the title in a staggered text reveal.
 
-### [Good Air Time Slider Dynamic Weather Interaction](../../shots/2012/DESIGN.md)
+### [Good Air Time Slider Dynamic Weather Interaction](../../references/1490070453/DESIGN.md)
 
 [<img src="../../../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#FDFDFD` `#71A4EA` `#93B9EB`
 
 ## All examples
 
-- [Shots 2013 · Good Air Splash](../../shots/2013/DESIGN.md) · [Video](../../../library/by-app/Good%20Air/shots/2013-good-air-splash/video.mp4)
-- [Shots 2012 · Good Air Time Slider Dynamic Weather Interaction](../../shots/2012/DESIGN.md) · [Video](../../../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/video.mp4)
+- [Shots 1022997687 · Good Air Splash](../../references/1022997687/DESIGN.md) · [Video](../../../library/by-app/Good%20Air/shots/2013-good-air-splash/video.mp4)
+- [Shots 1490070453 · Good Air Time Slider Dynamic Weather Interaction](../../references/1490070453/DESIGN.md) · [Video](../../../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/video.mp4)

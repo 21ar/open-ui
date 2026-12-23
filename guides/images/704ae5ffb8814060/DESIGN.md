@@ -1,4 +1,4 @@
-# App Sites 044 · Uncommon Image Generating Blur Animation · Poster
+# App Sites 3495347633 · Uncommon Image Generating Blur Animation · Poster
 
 <img src="../../../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 044 · Uncommon Image Generating Blur Animation](../../appsites/044/DESIGN.md)
+- Poster · [App Sites 3495347633 · Uncommon Image Generating Blur Animation](../../references/3495347633/DESIGN.md)
 
 Upon triggering content generation or state refresh, the asset preview cards in the grid transition through a heavy Gaussian blur. While blurred, the imagery smoothly crossfades into new AI-generated branding assets (deck, logo badge, website mockup, snippet card), which then smoothly deblur and snap into crisp high-resolution focus. This creates an elegant loading/regeneration state without disruptive skeleton loaders or abrupt pops.
 

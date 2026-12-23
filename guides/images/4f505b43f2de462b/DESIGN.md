@@ -1,4 +1,4 @@
-# Shots 1526 · Grok AI Voice Download Spinner Loader Animation · Poster
+# Shots 1678478018 · Grok AI Voice Download Spinner Loader Animation · Poster
 
 <img src="../../../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1526 · Grok AI Voice Download Spinner Loader Animation](../../shots/1526/DESIGN.md)
+- Poster · [Shots 1678478018 · Grok AI Voice Download Spinner Loader Animation](../../references/1678478018/DESIGN.md)
 
 When a voice-related action is triggered, the keyboard and lower UI components, including the input bar and quick action cards, slide downward and fade out of view. The main screen area clears to a minimal state, leaving only the central brand logo. In the top banner card, a circular loading spinner appears and rotates continuously, providing visual feedback that the system is preparing the voice interface. This transition effectively shifts the user&#x27;s focus from text input to a waiting state for audio interaction.
 

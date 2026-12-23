@@ -14,7 +14,7 @@ Inspect the linked image for color and proportion. · [Image notes](../../images
 
 ## Patterns to study
 
-### [Maiella by Multiverse Studio](../../motion/118/DESIGN.md)
+### [Maiella by Multiverse Studio](../../references/4889687335/DESIGN.md)
 
 [<img src="../../../library/by-app/Maiella/motion/118-maiella-by-multiverse-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Maiella/motion/118-maiella-by-multiverse-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FFFFFF` `#1F2B1E` `#4F5A53`
 
 ## All examples
 
-- [Motion 118 · Maiella by Multiverse Studio](../../motion/118/DESIGN.md) · [Video](../../../library/by-app/Maiella/motion/118-maiella-by-multiverse-studio/video.mp4)
+- [Motion 4889687335 · Maiella by Multiverse Studio](../../references/4889687335/DESIGN.md) · [Video](../../../library/by-app/Maiella/motion/118-maiella-by-multiverse-studio/video.mp4)

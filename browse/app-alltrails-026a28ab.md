@@ -4,7 +4,7 @@
 
 # AllTrails
 
-[Read DESIGN.md](../guides/apps/alltrails-026a28ab/DESIGN.md)
+**Reference 2988137717** · [Read DESIGN.md](../guides/references/2988137717/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4"><img src="../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-36.md#entry-1559">AllTrails Plan Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4"><img src="../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-36.md#entry-1558">AllTrails Tab Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4"><img src="../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-24.md#entry-1500">AllTrails Achievements Badges Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4"><img src="../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-36.md#entry-1301484419">AllTrails Plan Selection Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4"><img src="../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-36.md#entry-1888990315">AllTrails Tab Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4"><img src="../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alltrails-026a28ab.md"><strong>AllTrails</strong></a><br><a href="../browse/shots-24.md#entry-1492781262">AllTrails Achievements Badges Swipe Interaction</a></td></tr>
 </table>
 

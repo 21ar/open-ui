@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0228)
+[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1317169301)
 
-# Shots 0228 · Spoil Me Streak
+# Shots 1317169301 · Spoil Me Streak
 
 [<img src="../../../library/by-app/Spoil%20Me/shots/0228-spoil-me-streak/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spoil%20Me/shots/0228-spoil-me-streak/video.mp4)
 

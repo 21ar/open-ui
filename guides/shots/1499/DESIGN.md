@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1499)
+[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1813483474)
 
-# Shots 1499 · Namma Yatri Ticket Feature Empty State Train Hover Animation
+# Shots 1813483474 · Namma Yatri Ticket Feature Empty State Train Hover Animation
 
 [<img src="../../../library/by-app/Namma%20Yatri/shots/1499-namma-yatri-ticket-feature-empty-state-train-hover-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Namma%20Yatri/shots/1499-namma-yatri-ticket-feature-empty-state-train-hover-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Everyday](../../apps/everyday-bdcc12ca/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2052)
+[Open UI](../../../README.md) · [Everyday](../../apps/everyday-bdcc12ca/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1047879152)
 
-# Shots 2052 · Everyday Splash Intro Animation
+# Shots 1047879152 · Everyday Splash Intro Animation
 
 [<img src="../../../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4)
 

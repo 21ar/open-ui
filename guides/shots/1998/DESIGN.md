@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spark](../../apps/spark-85f5955f/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1998)
+[Open UI](../../../README.md) · [Spark](../../apps/spark-85f5955f/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1933873502)
 
-# Shots 1998 · Spark Silver Medal Animation
+# Shots 1933873502 · Spark Silver Medal Animation
 
 [<img src="../../../library/by-app/Spark/shots/1998-spark-silver-medal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spark/shots/1998-spark-silver-medal-animation/video.mp4)
 

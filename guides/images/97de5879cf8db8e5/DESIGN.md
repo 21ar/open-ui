@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [Sanamekan](../../apps/sanamekan-3bfbca51/DESIGN.md)
-- Supporting image · [Motion 127 · Sanamekan by FUHA](../../motion/127/DESIGN.md)
+- Supporting image · [Motion 4677123497 · Sanamekan by FUHA](../../references/4677123497/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

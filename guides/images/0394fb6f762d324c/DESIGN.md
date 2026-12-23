@@ -1,4 +1,4 @@
-# Shots 0002 · Stoic Slider · Poster
+# Shots 1743457924 · Stoic Slider · Poster
 
 <img src="../../../library/by-app/Stoic/shots/0002-stoic-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0002 · Stoic Slider](../../shots/0002/DESIGN.md)
+- Poster · [Shots 1743457924 · Stoic Slider](../../references/1743457924/DESIGN.md)
 
 The interaction begins with a tap on the &#x27;Unguided&#x27; meditation card, triggering a bottom sheet to slide up. Within this sheet, a horizontal ruler-style slider allows users to scrub and select their desired meditation duration. As the user drags, the tick marks glide smoothly with realistic inertia and snap cleanly to the nearest minute. The central numeric readout dynamically updates in real-time, providing clear and immediate visual feedback.
 

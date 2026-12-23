@@ -1,4 +1,4 @@
-# Shots 0984 · Brilliant Koji Intro Animation · Poster
+# Shots 1934970719 · Brilliant Koji Intro Animation · Poster
 
 <img src="../../../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0984 · Brilliant Koji Intro Animation](../../shots/0984/DESIGN.md)
+- Poster · [Shots 1934970719 · Brilliant Koji Intro Animation](../../references/1934970719/DESIGN.md)
 
 The onboarding flow begins with four green dots falling into a dark puddle, which morphs and springs upward to reveal Koji, a green diamond-shaped mascot. A speech bubble tooltip scales up with a springy bounce saying &#x27;Hi, I&#x27;m Koji.&#x27; Tapping the continue button triggers a transition where the tooltip disappears, Koji spins and morphs, and a new tooltip scales up with a personalized message while Koji&#x27;s face expression updates.
 

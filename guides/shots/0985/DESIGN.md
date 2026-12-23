@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-0985)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1154181916)
 
-# Shots 0985 · Brilliant Streak Pulse Animation
+# Shots 1154181916 · Brilliant Streak Pulse Animation
 
 [<img src="../../../library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/0985-brilliant-streak-pulse-animation/video.mp4)
 

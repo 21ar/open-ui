@@ -8,6 +8,8 @@
 
 Ladder provides structured, coach-built strength training plans for home or gym workouts. The interaction features a tap-triggered reaction where floating and scaling elements erupt from an avatar.
 
+**OpenUI reference:** 2059214199
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.88 s
@@ -16,11 +18,11 @@ Bounce (1) · Button (1) · Confetti (1) · Fade (1) · Gamification (1) · Grow
 
 ## Input and response
 
-- [Shots 0425](../../shots/0425/DESIGN.md) · When a user taps on a teammate&#x27;s avatar in the &#x27;Teammates Working Out&#x27; section, a playful burst of yellow fist-bump emojis erupts from the tapped profile.
+- [Shots 1640483822](../../references/1640483822/DESIGN.md) · When a user taps on a teammate&#x27;s avatar in the &#x27;Teammates Working Out&#x27; section, a playful burst of yellow fist-bump emojis erupts from the tapped profile.
 
 ## Patterns to study
 
-### [Ladder Send Cheers Interaction](../../shots/0425/DESIGN.md)
+### [Ladder Send Cheers Interaction](../../references/1640483822/DESIGN.md)
 
 [<img src="../../../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#100D11` `#222121` `#585442`
 
 ## All examples
 
-- [Shots 0425 · Ladder Send Cheers Interaction](../../shots/0425/DESIGN.md) · [Video](../../../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4)
+- [Shots 1640483822 · Ladder Send Cheers Interaction](../../references/1640483822/DESIGN.md) · [Video](../../../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4)

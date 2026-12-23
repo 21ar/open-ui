@@ -1,4 +1,4 @@
-# Shots 1904 · Zomato Holi Splash Animation · Poster
+# Shots 1348304112 · Zomato Holi Splash Animation · Poster
 
 <img src="../../../library/by-app/Zomato/shots/1904-zomato-holi-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1904 · Zomato Holi Splash Animation](../../shots/1904/DESIGN.md)
+- Poster · [Shots 1348304112 · Zomato Holi Splash Animation](../../references/1348304112/DESIGN.md)
 
 This festive intro animation for Zomato celebrates Holi. Upon app launch, three 3D water guns at the bottom of a red screen fire pink and purple liquid droplets almost instantly. The droplets travel upward and expand into a large, organic splash that settles behind the brand logo. The motion uses rapid scaling and upward translation to create a punchy, celebratory effect that feels both energetic and playful.
 

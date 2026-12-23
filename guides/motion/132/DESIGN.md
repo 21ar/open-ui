@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FreeGame](../../apps/freegame-57b8a6d4/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-132)
+[Open UI](../../../README.md) · [FreeGame](../../apps/freegame-57b8a6d4/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4880680191)
 
-# Motion 132 · FreeGame by TinyWins
+# Motion 4880680191 · FreeGame by TinyWins
 
 [<img src="../../../library/by-app/FreeGame/motion/132-freegame-by-tinywins/image-1.png" width="260" alt="Reference">](../../../library/by-app/FreeGame/motion/132-freegame-by-tinywins/video.mp4)
 

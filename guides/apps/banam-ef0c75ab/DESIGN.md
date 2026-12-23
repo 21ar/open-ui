@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Banam by White Bear](../../motion/124/DESIGN.md)
+### [Banam by White Bear](../../references/4069680508/DESIGN.md)
 
 [<img src="../../../library/by-app/Banam/motion/124-banam-by-white-bear/image-2.png" width="184" alt="Reference">](../../../library/by-app/Banam/motion/124-banam-by-white-bear/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#3CC8E7` `#FFF8D5` `#FFED2F`
 
 ## All examples
 
-- [Motion 124 · Banam by White Bear](../../motion/124/DESIGN.md) · [Video](../../../library/by-app/Banam/motion/124-banam-by-white-bear/video.mp4)
+- [Motion 4069680508 · Banam by White Bear](../../references/4069680508/DESIGN.md) · [Video](../../../library/by-app/Banam/motion/124-banam-by-white-bear/video.mp4)

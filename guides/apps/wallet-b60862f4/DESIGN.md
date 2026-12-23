@@ -8,6 +8,8 @@
 
 Wallet lets iPhone users store payment cards, transit passes, IDs, and keys in one place to pay and authenticate. Its motion centers on responsive card graphics that shift colors with device tilt, along with sequential onboarding cards that scale, stack, and morph into confirmation badges.
 
+**OpenUI reference:** 2351759204
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 4.80 s
@@ -16,19 +18,19 @@ Apple (3) · Card (3) · Setup (3) · Card Stack (2) · Checkmark (2) · Fade (2
 
 ## Patterns to study
 
-### [Apple Wallet Autofill Intro Animation](../../shots/1835/DESIGN.md)
+### [Apple Wallet Autofill Intro Animation](../../references/1888712259/DESIGN.md)
 
 [<img src="../../../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/video.mp4)
 
 The animation begins with three individual card representations, dark rectangles displaying card icons and digits, scaling and fading into view with a subtle stagger. These elements then fluidly morph into a colorful card stack illustration (blue, yellow, and red). In the final stage of the sequence, the card stack transforms into a circular blue badge containing a white checkmark icon, signifying a successful setup state. The entire sequence uses spring physics to create a smooth, organic feel.
 
-### [Apple Wallet Card Gyro Pattern Color Change Interaction](../../shots/1982/DESIGN.md)
+### [Apple Wallet Card Gyro Pattern Color Change Interaction](../../references/1880957501/DESIGN.md)
 
 [<img src="../../../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/video.mp4)
 
 This interaction features a dynamic pattern of dots on an Apple Cash card that responds to the device&#x27;s gyroscope. As the orientation changes, the dots transition through a vibrant spectrum of colors, shifting from warm yellows and oranges to cool greens, blues, and purples, before settling into a neutral grey. This effect mimics the light-refractive properties of physical holographic cards, adding a sense of materiality and premium polish to the digital interface.
 
-### [Apple Wallet Autofill Apple Pay Intro Animation](../../shots/1846/DESIGN.md)
+### [Apple Wallet Autofill Apple Pay Intro Animation](../../references/1251567362/DESIGN.md)
 
 [<img src="../../../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/video.mp4)
 
@@ -46,6 +48,6 @@ Frequently sampled colors across the clips include `#EDEDF3` `#171719` `#FDFDFD`
 
 ## All examples
 
-- [Shots 1982 · Apple Wallet Card Gyro Pattern Color Change Interaction](../../shots/1982/DESIGN.md) · [Video](../../../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/video.mp4)
-- [Shots 1846 · Apple Wallet Autofill Apple Pay Intro Animation](../../shots/1846/DESIGN.md) · [Video](../../../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/video.mp4)
-- [Shots 1835 · Apple Wallet Autofill Intro Animation](../../shots/1835/DESIGN.md) · [Video](../../../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/video.mp4)
+- [Shots 1880957501 · Apple Wallet Card Gyro Pattern Color Change Interaction](../../references/1880957501/DESIGN.md) · [Video](../../../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/video.mp4)
+- [Shots 1251567362 · Apple Wallet Autofill Apple Pay Intro Animation](../../references/1251567362/DESIGN.md) · [Video](../../../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/video.mp4)
+- [Shots 1888712259 · Apple Wallet Autofill Intro Animation](../../references/1888712259/DESIGN.md) · [Video](../../../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/video.mp4)

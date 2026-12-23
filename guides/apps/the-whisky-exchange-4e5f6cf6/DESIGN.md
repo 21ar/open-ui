@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [Motion 144](../../motion/144/DESIGN.md) · Typography is treated with an editorial sensibility, featuring smooth vertical scrolls, staggered text reveals, and high-contrast layouts that balance traditional prestige with modern motion techniques.
+- [Motion 4915779110](../../references/4915779110/DESIGN.md) · Typography is treated with an editorial sensibility, featuring smooth vertical scrolls, staggered text reveals, and high-contrast layouts that balance traditional prestige with modern motion techniques.
 
 ## Patterns to study
 
-### [The Whisky Exchange by Otherway](../../motion/144/DESIGN.md)
+### [The Whisky Exchange by Otherway](../../references/4915779110/DESIGN.md)
 
 [<img src="../../../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/image-2.png" width="184" alt="Reference">](../../../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FFFFFF` `#9899F6` `#CCC8CA`
 
 ## All examples
 
-- [Motion 144 · The Whisky Exchange by Otherway](../../motion/144/DESIGN.md) · [Video](../../../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/video.mp4)
+- [Motion 4915779110 · The Whisky Exchange by Otherway](../../references/4915779110/DESIGN.md) · [Video](../../../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/video.mp4)

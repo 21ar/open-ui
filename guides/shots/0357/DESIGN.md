@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0357)
+[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1786330158)
 
-# Shots 0357 · Endel Splash
+# Shots 1786330158 · Endel Splash
 
 [<img src="../../../library/by-app/Endel/shots/0357-endel-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Endel/shots/0357-endel-splash/video.mp4)
 

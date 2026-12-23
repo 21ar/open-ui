@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Avec](../../apps/avec-1c71daf7/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1946)
+[Open UI](../../../README.md) · [Avec](../../apps/avec-1c71daf7/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1303477407)
 
-# Shots 1946 · Avec How to Card Left Right Swipe Interaction
+# Shots 1303477407 · Avec How to Card Left Right Swipe Interaction
 
 [<img src="../../../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/video.mp4)
 

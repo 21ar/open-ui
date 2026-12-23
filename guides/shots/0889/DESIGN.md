@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MakeMyTrip](../../apps/makemytrip-d79e40ba/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0889)
+[Open UI](../../../README.md) · [MakeMyTrip](../../apps/makemytrip-d79e40ba/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1738121114)
 
-# Shots 0889 · MakeMyTrip App Logo Splash Animation
+# Shots 1738121114 · MakeMyTrip App Logo Splash Animation
 
 [<img src="../../../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/video.mp4)
 

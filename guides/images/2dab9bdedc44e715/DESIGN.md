@@ -1,4 +1,4 @@
-# Shots 1154 · CRED Milestone Badges Interaction · Poster
+# Shots 1415146862 · CRED Milestone Badges Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1154-cred-milestone-badges-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1154 · CRED Milestone Badges Interaction](../../shots/1154/DESIGN.md)
+- Poster · [Shots 1415146862 · CRED Milestone Badges Interaction](../../references/1415146862/DESIGN.md)
 
 Users navigate through earned and locked milestone badges using horizontal swipe gestures. Each swipe triggers a fluid transition where the current badge slides out and rotates slightly in 3D space, while the next badge slides in with a subtle spring bounce. Simultaneously, the full-screen background gradient smoothly morphs to match the color palette of the active badge. Below the badge, the milestone title, description, and share button fade out and slide down, then reappear for the new badge with a staggered, upward-sliding fade-in. Locked badges are presented in a monochromatic silver style against a solid black background, emphasizing their locked state.
 

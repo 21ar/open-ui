@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [Maiella](../../apps/maiella-18bef0e9/DESIGN.md)
-- Supporting image · [Motion 118 · Maiella by Multiverse Studio](../../motion/118/DESIGN.md)
+- Supporting image · [Motion 4889687335 · Maiella by Multiverse Studio](../../references/4889687335/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

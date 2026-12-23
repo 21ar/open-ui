@@ -1,4 +1,4 @@
-# Shots 1333 · Airbnb 3D Card Payment Animation · Poster
+# Shots 1723227535 · Airbnb 3D Card Payment Animation · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1333-airbnb-3d-card-payment-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1333 · Airbnb 3D Card Payment Animation](../../shots/1333/DESIGN.md)
+- Poster · [Shots 1723227535 · Airbnb 3D Card Payment Animation](../../references/1723227535/DESIGN.md)
 
 The interaction begins with a 3D scene featuring a credit card sliding into a payment terminal. As the card inserts, the terminal&#x27;s screen displays a circular loading indicator. Once processed, the indicator transforms into a green checkmark, and the terminal performs a subtle bounce. The scene then fades and slides out to reveal a clean, high-contrast confirmation card containing reservation details, which slides up from the bottom with a spring-based transition.
 

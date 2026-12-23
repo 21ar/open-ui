@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-0706)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1084764030)
 
-# Shots 0706 · Airbnb Price Toggle Interaction
+# Shots 1084764030 · Airbnb Price Toggle Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/0706-airbnb-price-toggle-interaction/video.mp4)
 

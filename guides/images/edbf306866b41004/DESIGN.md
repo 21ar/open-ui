@@ -1,4 +1,4 @@
-# Shots 0268 · Duolingo Try Super Page · Poster
+# Shots 1716544442 · Duolingo Try Super Page · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0268-duolingo-try-super-page/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0268 · Duolingo Try Super Page](../../shots/0268/DESIGN.md)
+- Poster · [Shots 1716544442 · Duolingo Try Super Page](../../references/1716544442/DESIGN.md)
 
 This interaction showcases the Duolingo Super subscription upsell screen. The layout is divided by a wavy, organic vector mask separating the dark blue header from the white feature list. The main mascot illustration at the top features a continuous, gentle idle bobbing animation. When the user scrolls down, the header elements slide up and out of view, revealing a secondary mascot illustration at the bottom that also bobs playfully. The primary &#x27;Try&#x27; button remains sticky at the bottom of the screen throughout the scroll, ensuring the conversion action is always accessible.
 

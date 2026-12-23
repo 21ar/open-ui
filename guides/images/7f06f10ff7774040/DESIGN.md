@@ -1,4 +1,4 @@
-# Shots 1096 · One Year Dark Mode Toggle Interaction · Poster
+# Shots 1124047234 · One Year Dark Mode Toggle Interaction · Poster
 
 <img src="../../../library/by-app/One%20Year/shots/1096-one-year-dark-mode-toggle-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1096 · One Year Dark Mode Toggle Interaction](../../shots/1096/DESIGN.md)
+- Poster · [Shots 1124047234 · One Year Dark Mode Toggle Interaction](../../references/1124047234/DESIGN.md)
 
 When the user taps the theme toggle button in the floating bottom dock, the entire interface transitions seamlessly between light and dark modes. In light mode, the top section features intricate line-art illustrations representing growth, which fade out to reveal a clean, minimalist dot grid in dark mode. The background color shifts smoothly from light lavender to deep black, while the active toggle icon crossfades to reflect the current state. The transition is soft and atmospheric, relying on synchronized opacity fades and color shifts rather than sudden motion.
 

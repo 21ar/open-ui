@@ -4,7 +4,7 @@
 
 # Foodllama
 
-[Read DESIGN.md](../guides/apps/foodllama-3252411c/DESIGN.md)
+**Reference 2919862532** · [Read DESIGN.md](../guides/references/2919862532/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/video.mp4"><img src="../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-foodllama-3252411c.md"><strong>Foodllama</strong></a><br><a href="../browse/shots-24.md#entry-1504">Foodllama Goal Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/video.mp4"><img src="../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-foodllama-3252411c.md"><strong>Foodllama</strong></a><br><a href="../browse/shots-25.md#entry-1489">Foodllama Intro Icons Hover Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/video.mp4"><img src="../library/by-app/Foodllama/shots/1504-foodllama-goal-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-foodllama-3252411c.md"><strong>Foodllama</strong></a><br><a href="../browse/shots-24.md#entry-1303138059">Foodllama Goal Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/video.mp4"><img src="../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-foodllama-3252411c.md"><strong>Foodllama</strong></a><br><a href="../browse/shots-25.md#entry-1278777178">Foodllama Intro Icons Hover Animation</a></td></tr>
 </table>
 

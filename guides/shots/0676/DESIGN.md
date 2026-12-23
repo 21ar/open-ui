@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0676)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1403945255)
 
-# Shots 0676 · Duolingo Math and Music Splash
+# Shots 1403945255 · Duolingo Math and Music Splash
 
 [<img src="../../../library/by-app/Duolingo/shots/0676-duolingo-math-and-music-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0676-duolingo-math-and-music-splash/video.mp4)
 

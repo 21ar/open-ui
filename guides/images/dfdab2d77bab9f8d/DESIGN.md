@@ -1,4 +1,4 @@
-# Shots 1359 · Family Button Morph to Sheet Button Interaction · Poster
+# Shots 1924532225 · Family Button Morph to Sheet Button Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1359-family-button-morph-to-sheet-button-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1359 · Family Button Morph to Sheet Button Interaction](../../shots/1359/DESIGN.md)
+- Poster · [Shots 1924532225 · Family Button Morph to Sheet Button Interaction](../../references/1924532225/DESIGN.md)
 
 In Family&#x27;s swap confirmation screen, tapping the slippage pill triggers a fluid spring animation where a dark settings modal card expands upward into view. Simultaneously, the bottom white confirmation button maintains continuity by seamlessly morphing its label from &#x27;Confirm&#x27; to &#x27;Confirm Slippage&#x27; with subtle spring physics. When dismissed via the close button, the card collapses smoothly back into the list row as the CTA label crossfades back to &#x27;Confirm&#x27;.
 

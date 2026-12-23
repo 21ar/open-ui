@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2061)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1883681828)
 
-# Shots 2061 · Wabi New Button Glass Gradient 3D Animation
+# Shots 1883681828 · Wabi New Button Glass Gradient 3D Animation
 
 [<img src="../../../library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/video.mp4)
 

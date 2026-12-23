@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Find My](../../apps/find-my-d0b5d1c1/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0393)
+[Open UI](../../../README.md) · [Find My](../../apps/find-my-d0b5d1c1/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1000477481)
 
-# Shots 0393 · Apple Find My Finding Key Gyroscope
+# Shots 1000477481 · Apple Find My Finding Key Gyroscope
 
 [<img src="../../../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/video.mp4)
 

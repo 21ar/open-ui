@@ -1,4 +1,4 @@
-# Shots 1891 · Biscuit Camera Tap Pinch Drag Interaction · Poster
+# Shots 1376051007 · Biscuit Camera Tap Pinch Drag Interaction · Poster
 
 <img src="../../../library/by-app/Biscuit%20Camera/shots/1891-biscuit-camera-tap-pinch-drag-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1891 · Biscuit Camera Tap Pinch Drag Interaction](../../shots/1891/DESIGN.md)
+- Poster · [Shots 1376051007 · Biscuit Camera Tap Pinch Drag Interaction](../../references/1376051007/DESIGN.md)
 
 This interaction showcases a highly playful camera interface where users can customize the viewfinder mask. Tapping the screen morphs the mask shape through various organic forms (flower, heart, oval, clover, rounded square). A pinch gesture smoothly scales the mask size. Dragging repositions the mask, accompanied by a subtle alignment guide line. A bottom sheet slides up to offer background color customization, which updates the canvas instantly. The camera zoom level can also be toggled, scaling the feed within the mask. Every transition is fluid, utilizing spring physics to feel tactile and responsive.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Omnui](../../apps/omnui-5f2197b8/DESIGN.md)
-- Supporting image · [Motion 108 · Omnui by Velvele](../../motion/108/DESIGN.md)
+- Supporting image · [Motion 4002852962 · Omnui by Velvele](../../references/4002852962/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

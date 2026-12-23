@@ -1,4 +1,4 @@
-# Shots 1845 · Airbnb Add Guests in Sheet Interaction · Poster
+# Shots 1777369751 · Airbnb Add Guests in Sheet Interaction · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1845-airbnb-add-guests-in-sheet-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1845 · Airbnb Add Guests in Sheet Interaction](../../shots/1845/DESIGN.md)
+- Poster · [Shots 1777369751 · Airbnb Add Guests in Sheet Interaction](../../references/1777369751/DESIGN.md)
 
 This interaction occurs within a bottom sheet for selecting the number of guests. As the user taps the plus button, the central counter increments with a subtle spring animation. Simultaneously, unique illustrated characters appear in a horizontal line above the text, scaling up with a bouncy spring effect. The row of characters expands to accommodate more guests, providing a delightful visual representation of the group size. When the counter reaches 16, a dog illustration is added as a final touch of delight, and the number displays a plus symbol.
 

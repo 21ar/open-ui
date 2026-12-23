@@ -14,7 +14,7 @@ Bold (1) · Brown (1) · Colourful (1) · Gradient (1) · Identity (1) · Logo (
 
 ## Patterns to study
 
-### [West by Saint-Urbain](../../motion/113/DESIGN.md)
+### [West by Saint-Urbain](../../references/4719331578/DESIGN.md)
 
 [<img src="../../../library/by-app/West/motion/113-west-by-saint-urbain/image-1.png" width="184" alt="Reference">](../../../library/by-app/West/motion/113-west-by-saint-urbain/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#0C4105` `#F4F6F3` `#F7F7F6`
 
 ## All examples
 
-- [Motion 113 · West by Saint-Urbain](../../motion/113/DESIGN.md) · [Video](../../../library/by-app/West/motion/113-west-by-saint-urbain/video.mp4)
+- [Motion 4719331578 · West by Saint-Urbain](../../references/4719331578/DESIGN.md) · [Video](../../../library/by-app/West/motion/113-west-by-saint-urbain/video.mp4)

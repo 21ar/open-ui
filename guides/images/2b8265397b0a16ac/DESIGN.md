@@ -1,4 +1,4 @@
-# Shots 0315 · Asana Get Started Checkpoints · Poster
+# Shots 1872003996 · Asana Get Started Checkpoints · Poster
 
 <img src="../../../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0315 · Asana Get Started Checkpoints](../../shots/0315/DESIGN.md)
+- Poster · [Shots 1872003996 · Asana Get Started Checkpoints](../../references/1872003996/DESIGN.md)
 
 Upon completing the final onboarding task, a celebratory unicorn mascot flies across the screen with a rainbow trail. The checklist card then crossfades and morphs into a purple success card. Tapping the primary button on this success card triggers a smooth height collapse, sliding the rest of the home screen content upwards into its final position.
 

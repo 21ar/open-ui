@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Teamtailor/motion/153-teamtailor/video.mp4"><img src="../library/by-app/Teamtailor/motion/153-teamtailor/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-teamtailor-15837d62.md"><strong>Teamtailor</strong></a><br><a href="../browse/motion-6.md#entry-153">Teamtailor</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Teamtailor/motion/153-teamtailor/video.mp4"><img src="../library/by-app/Teamtailor/motion/153-teamtailor/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-teamtailor-15837d62.md"><strong>Teamtailor</strong></a><br><a href="../browse/motion-6.md#entry-4027755840">Teamtailor</a></td></tr>
 </table>
 

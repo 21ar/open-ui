@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Antimetal](../../apps/antimetal-ad5548ea/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-074)
+[Open UI](../../../README.md) · [Antimetal](../../apps/antimetal-ad5548ea/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3397542101)
 
-# App Sites 074 · Antimetal Hero Pixel Animation
+# App Sites 3397542101 · Antimetal Hero Pixel Animation
 
 [<img src="../../../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/video.mp4)
 

@@ -4,7 +4,7 @@
 
 # LookUp
 
-[Read DESIGN.md](../guides/apps/lookup-0b247a49/DESIGN.md)
+**Reference 2341843392** · [Read DESIGN.md](../guides/references/2341843392/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4"><img src="../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lookup-0b247a49.md"><strong>LookUp</strong></a><br><a href="../browse/shots-46.md#entry-0336">LookUp Notification Time Curve Picker</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4"><img src="../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lookup-0b247a49.md"><strong>LookUp</strong></a><br><a href="../browse/shots-46.md#entry-1414418684">LookUp Notification Time Curve Picker</a></td></tr>
 </table>
 

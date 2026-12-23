@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-079)
+[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4159893530)
 
-# Motion 079 · Wise by Ragged Edge
+# Motion 4159893530 · Wise by Ragged Edge
 
 [<img src="../../../library/by-app/Wise/motion/079-wise-by-ragged-edge/image-2.png" width="260" alt="Reference">](../../../library/by-app/Wise/motion/079-wise-by-ragged-edge/video.mp4)
 

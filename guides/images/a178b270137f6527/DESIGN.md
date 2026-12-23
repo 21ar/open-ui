@@ -1,4 +1,4 @@
-# Shots 0582 · Duolingo Combo Mascot Thunder Animation · Poster
+# Shots 1368010412 · Duolingo Combo Mascot Thunder Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0582-duolingo-combo-mascot-thunder-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0582 · Duolingo Combo Mascot Thunder Animation](../../shots/0582/DESIGN.md)
+- Poster · [Shots 1368010412 · Duolingo Combo Mascot Thunder Animation](../../references/1368010412/DESIGN.md)
 
 Upon completing a lesson, the owl mascot flies into view with lightning effects before settling into an electric idle pose. Below the mascot, lesson performance metrics pop in sequentially with rapid numerical updates, counting up XP, combo multipliers, and completion speed before prompting the user to claim their reward.
 

@@ -8,6 +8,8 @@
 
 Surreal is an entertainment app. The interactions feature looping vector animations on onboarding screens.
 
+**OpenUI reference:** 2805583020
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 10.12 s
@@ -16,7 +18,7 @@ Draw (1) · Illustration (1) · Morph (1) · Onboarding (1) · Sequence (1) · S
 
 ## Patterns to study
 
-### [Surreal Splash Animation](../../shots/0248/DESIGN.md)
+### [Surreal Splash Animation](../../references/1760251649/DESIGN.md)
 
 [<img src="../../../library/by-app/Surreal/shots/0248-surreal-splash-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Surreal/shots/0248-surreal-splash-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#110F12` `#131114` `#6C6B6C`
 
 ## All examples
 
-- [Shots 0248 · Surreal Splash Animation](../../shots/0248/DESIGN.md) · [Video](../../../library/by-app/Surreal/shots/0248-surreal-splash-animation/video.mp4)
+- [Shots 1760251649 · Surreal Splash Animation](../../references/1760251649/DESIGN.md) · [Video](../../../library/by-app/Surreal/shots/0248-surreal-splash-animation/video.mp4)

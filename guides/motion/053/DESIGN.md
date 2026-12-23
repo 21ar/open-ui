@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Anthropic](../../apps/anthropic-b780a23b/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-053)
+[Open UI](../../../README.md) · [Anthropic](../../apps/anthropic-b780a23b/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4850881372)
 
-# Motion 053 · Anthropic by Geist
+# Motion 4850881372 · Anthropic by Geist
 
 [<img src="../../../library/by-app/Anthropic/motion/053-anthropic-by-geist/image-2.png" width="260" alt="Reference">](../../../library/by-app/Anthropic/motion/053-anthropic-by-geist/video.mp4)
 

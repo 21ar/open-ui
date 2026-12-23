@@ -4,7 +4,7 @@
 
 # Walk
 
-[Read DESIGN.md](../guides/apps/walk-e0c705d1/DESIGN.md)
+**Reference 2089440737** · [Read DESIGN.md](../guides/references/2089440737/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4"><img src="../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-e0c705d1.md"><strong>Walk</strong></a><br><a href="../browse/shots-91.md#entry-1682">Walk Intro Shoes Bounce Gyro Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4"><img src="../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-e0c705d1.md"><strong>Walk</strong></a><br><a href="../browse/shots-91.md#entry-1501387041">Walk Intro Shoes Bounce Gyro Interaction</a></td></tr>
 </table>
 

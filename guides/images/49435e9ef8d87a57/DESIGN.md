@@ -1,4 +1,4 @@
-# App Sites 099 · Apple iCloud+ Cloud To App Icons Morph Animation · Poster
+# App Sites 3763711617 · Apple iCloud+ Cloud To App Icons Morph Animation · Poster
 
 <img src="../../../library/by-app/Apple/appsites/099-apple-icloud-cloud-to-app-icons-morph-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 099 · Apple iCloud+ Cloud To App Icons Morph Animation](../../appsites/099/DESIGN.md)
+- Poster · [App Sites 3763711617 · Apple iCloud+ Cloud To App Icons Morph Animation](../../references/3763711617/DESIGN.md)
 
 On Apple&#x27;s iCloud+ webpage, a central 3D translucent blue cloud illustration transitions into a multi-colored glass state while service icons (Notes, Photos, Files, Mail, Contacts) emerge and float outward around it. After a brief pause, the icons implode back into the cloud as it smoothly shifts back to its baseline solid blue visual state.
 

@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1315">Honk Double Tap Friends Chat Heart Emoji Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1317">Honk Chat Bubble Dynamic Resize Back and Forth Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/video.mp4"><img src="../library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1319">Honk Chat Type Text Scale Effect</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/video.mp4"><img src="../library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1320">Honk Dashed Profile Outline Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/video.mp4"><img src="../library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1322">Honk Left Chat Contextual Wave Emoji Burst Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/video.mp4"><img src="../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-snapseed-3cad0e0d.md"><strong>Snapseed</strong></a><br><a href="../browse/shots-75.md#entry-1326">Snapseed Intro Photos Hover Effect</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/video.mp4"><img src="../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-snapseed-3cad0e0d.md"><strong>Snapseed</strong></a><br><a href="../browse/shots-75.md#entry-1334">Snapseed Photos Pop Shuffle Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1371-namma-yatri-driver-greet-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1371-namma-yatri-driver-greet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-75.md#entry-1371">Namma Yatri Driver Greet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/video.mp4"><img src="../library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-75.md#entry-1376">Family Scrubbing Graph Arrow Direction Up Down Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1383-family-token-list-item-morph-to-send-screen-transition/video.mp4"><img src="../library/by-app/Family/shots/1383-family-token-list-item-morph-to-send-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-75.md#entry-1383">Family Token List Item Morph to Send Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/video.mp4"><img src="../library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-75.md#entry-1386">Family Tokens Drag and Drop Stacking Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/video.mp4"><img src="../library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-75.md#entry-1392">Family Wallet Grouping Sort Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4"><img src="../library/by-app/Haptic/shots/0006-haptic-top-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-haptic-1d9a36b5.md"><strong>Haptic</strong></a><br><a href="../browse/shots-75.md#entry-0006">Haptic Top Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4"><img src="../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-75.md#entry-2179">Okuri How To Use Stickers Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-75.md#entry-2089">Sudoku Select Level Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4"><img src="../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-bot-c2ced68f.md"><strong>Grok Bot</strong></a><br><a href="../browse/shots-75.md#entry-2080">Grok Bot Splash Mascot Expression Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/video.mp4"><img src="../library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-recollect-10215d76.md"><strong>Recollect</strong></a><br><a href="../browse/shots-75.md#entry-2066">Recollect Value Prop Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/video.mp4"><img src="../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-75.md#entry-1992">Cosmos No Internet Spot Illustration Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4"><img src="../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oppie-03f0a2ca.md"><strong>Oppie</strong></a><br><a href="../browse/shots-75.md#entry-0021">Oppie Translate Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/video.mp4"><img src="../library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-75.md#entry-1896">Threads Ghost Posts Toggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4"><img src="../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-habitastic-d0d8c2f7.md"><strong>Habitastic</strong></a><br><a href="../browse/shots-75.md#entry-1666">Habitastic Realistic Page Turn Onboarding Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4"><img src="../library/by-app/Timepage/shots/0099-timepage-date-time-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-75.md#entry-0099">Timepage Date Time Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Skratch/shots/0076-skratch-onboarding-slides/video.mp4"><img src="../library/by-app/Skratch/shots/0076-skratch-onboarding-slides/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-skratch-4aa26cdf.md"><strong>Skratch</strong></a><br><a href="../browse/shots-75.md#entry-0076">Skratch Onboarding Slides</a></td><td width="33%" valign="top"><a href="../library/by-app/JioHotstar/shots/0072-hotstar-splash/video.mp4"><img src="../library/by-app/JioHotstar/shots/0072-hotstar-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jiohotstar-60a2e001.md"><strong>JioHotstar</strong></a><br><a href="../browse/shots-75.md#entry-0072">Hotstar Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1113560703">Honk Double Tap Friends Chat Heart Emoji Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1566407471">Honk Chat Bubble Dynamic Resize Back and Forth Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/video.mp4"><img src="../library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1981802219">Honk Chat Type Text Scale Effect</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/video.mp4"><img src="../library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1002002448">Honk Dashed Profile Outline Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/video.mp4"><img src="../library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-75.md#entry-1687640424">Honk Left Chat Contextual Wave Emoji Burst Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/video.mp4"><img src="../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-snapseed-3cad0e0d.md"><strong>Snapseed</strong></a><br><a href="../browse/shots-75.md#entry-1409167746">Snapseed Intro Photos Hover Effect</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/video.mp4"><img src="../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-snapseed-3cad0e0d.md"><strong>Snapseed</strong></a><br><a href="../browse/shots-75.md#entry-1238496253">Snapseed Photos Pop Shuffle Effect</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1371-namma-yatri-driver-greet-animation/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1371-namma-yatri-driver-greet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-75.md#entry-1562994373">Namma Yatri Driver Greet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/video.mp4"><img src="../library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-75.md#entry-1644004465">Family Scrubbing Graph Arrow Direction Up Down Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1383-family-token-list-item-morph-to-send-screen-transition/video.mp4"><img src="../library/by-app/Family/shots/1383-family-token-list-item-morph-to-send-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-75.md#entry-1093833219">Family Token List Item Morph to Send Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/video.mp4"><img src="../library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-75.md#entry-1973607389">Family Tokens Drag and Drop Stacking Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/video.mp4"><img src="../library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-75.md#entry-1336465393">Family Wallet Grouping Sort Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4"><img src="../library/by-app/Haptic/shots/0006-haptic-top-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-haptic-1d9a36b5.md"><strong>Haptic</strong></a><br><a href="../browse/shots-75.md#entry-1023212120">Haptic Top Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4"><img src="../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-okuri-a7441cb2.md"><strong>Okuri</strong></a><br><a href="../browse/shots-75.md#entry-1088146377">Okuri How To Use Stickers Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-75.md#entry-1067735088">Sudoku Select Level Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4"><img src="../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-bot-c2ced68f.md"><strong>Grok Bot</strong></a><br><a href="../browse/shots-75.md#entry-1316700653">Grok Bot Splash Mascot Expression Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/video.mp4"><img src="../library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-recollect-10215d76.md"><strong>Recollect</strong></a><br><a href="../browse/shots-75.md#entry-1595844694">Recollect Value Prop Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/video.mp4"><img src="../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cosmos-b1cdcb55.md"><strong>Cosmos</strong></a><br><a href="../browse/shots-75.md#entry-1523494527">Cosmos No Internet Spot Illustration Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4"><img src="../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oppie-03f0a2ca.md"><strong>Oppie</strong></a><br><a href="../browse/shots-75.md#entry-1824277118">Oppie Translate Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/video.mp4"><img src="../library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-75.md#entry-1902167031">Threads Ghost Posts Toggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4"><img src="../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-habitastic-d0d8c2f7.md"><strong>Habitastic</strong></a><br><a href="../browse/shots-75.md#entry-1948390343">Habitastic Realistic Page Turn Onboarding Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4"><img src="../library/by-app/Timepage/shots/0099-timepage-date-time-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-timepage-d66159be.md"><strong>Timepage</strong></a><br><a href="../browse/shots-75.md#entry-1071088588">Timepage Date Time Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Skratch/shots/0076-skratch-onboarding-slides/video.mp4"><img src="../library/by-app/Skratch/shots/0076-skratch-onboarding-slides/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-skratch-4aa26cdf.md"><strong>Skratch</strong></a><br><a href="../browse/shots-75.md#entry-1153362929">Skratch Onboarding Slides</a></td><td width="33%" valign="top"><a href="../library/by-app/JioHotstar/shots/0072-hotstar-splash/video.mp4"><img src="../library/by-app/JioHotstar/shots/0072-hotstar-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jiohotstar-60a2e001.md"><strong>JioHotstar</strong></a><br><a href="../browse/shots-75.md#entry-1795211849">Hotstar Splash</a></td></tr>
 </table>
 
 [1](shots.md)　 [72](shots-72.md)　 [73](shots-73.md)　 [74](shots-74.md)　 **75**　 [76](shots-76.md)　 [77](shots-77.md)　 [78](shots-78.md)　 [91](shots-91.md)
 
-## Entry 1315
+<a id="entry-1315"></a>
+## Entry 1113560703
 
 **Honk Double Tap Friends Chat Heart Emoji Pop Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.2 s
 
-[Design guide](../guides/shots/1315/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1113560703/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Double Tap Friends Chat Heart Emoji Pop Interaction” for my current project. Read Shots ID 1315 in library/index/shots.json and inspect library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/video.mp4. Review guides/shots/1315/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Double Tap Friends Chat Heart Emoji Pop Interaction” for my current project. Look up OpenUI reference 1113560703 in library/index/shots.json and inspect library/by-app/Honk/shots/1315-honk-double-tap-friends-chat-heart-emoji-pop-interaction/video.mp4. Review guides/references/1113560703/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Double-tapping the chat interface triggers an energetic reaction where three hea
 
 </details>
 
-## Entry 1317
+<a id="entry-1317"></a>
+## Entry 1566407471
 
 **Honk Chat Bubble Dynamic Resize Back and Forth Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.2 s
 
-[Design guide](../guides/shots/1317/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1566407471/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Chat Bubble Dynamic Resize Back and Forth Interaction” for my current project. Read Shots ID 1317 in library/index/shots.json and inspect library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/video.mp4. Review guides/shots/1317/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Chat Bubble Dynamic Resize Back and Forth Interaction” for my current project. Look up OpenUI reference 1566407471 in library/index/shots.json and inspect library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/video.mp4. Review guides/references/1566407471/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ In the Honk chat interface, the user&#x27;s message bubble dynamically adjusts i
 
 </details>
 
-## Entry 1319
+<a id="entry-1319"></a>
+## Entry 1981802219
 
 **Honk Chat Type Text Scale Effect**　 ·　 [Play video](../library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/video.mp4)　 ·　 2160 × 2160　 ·　 11.9 s
 
-[Design guide](../guides/shots/1319/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1981802219/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Chat Type Text Scale Effect” for my current project. Read Shots ID 1319 in library/index/shots.json and inspect library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/video.mp4. Review guides/shots/1319/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Chat Type Text Scale Effect” for my current project. Look up OpenUI reference 1981802219 in library/index/shots.json and inspect library/by-app/Honk/shots/1319-honk-chat-type-text-scale-effect/video.mp4. Review guides/references/1981802219/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ In the Honk messaging app, text inside the chat bubble dynamically shrinks in fo
 
 </details>
 
-## Entry 1320
+<a id="entry-1320"></a>
+## Entry 1002002448
 
 **Honk Dashed Profile Outline Animation**　 ·　 [Play video](../library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.1 s
 
-[Design guide](../guides/shots/1320/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1002002448/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Dashed Profile Outline Animation” for my current project. Read Shots ID 1320 in library/index/shots.json and inspect library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/video.mp4. Review guides/shots/1320/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Dashed Profile Outline Animation” for my current project. Look up OpenUI reference 1002002448 in library/index/shots.json and inspect library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/video.mp4. Review guides/references/1002002448/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ When a user performs an action like viewing chat details, their profile avatar i
 
 </details>
 
-## Entry 1322
+<a id="entry-1322"></a>
+## Entry 1687640424
 
 **Honk Left Chat Contextual Wave Emoji Burst Animation**　 ·　 [Play video](../library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1322/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1687640424/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Left Chat Contextual Wave Emoji Burst Animation” for my current project. Read Shots ID 1322 in library/index/shots.json and inspect library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/video.mp4. Review guides/shots/1322/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Left Chat Contextual Wave Emoji Burst Animation” for my current project. Look up OpenUI reference 1687640424 in library/index/shots.json and inspect library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/video.mp4. Review guides/references/1687640424/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ When a user&#x27;s chat partner leaves the chat, the header updates with a &#x27
 
 </details>
 
-## Entry 1326
+<a id="entry-1326"></a>
+## Entry 1409167746
 
 **Snapseed Intro Photos Hover Effect**　 ·　 [Play video](../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/1326/DESIGN.md) · [App design](../guides/apps/snapseed-3cad0e0d/DESIGN.md)
+[Design guide](../guides/references/1409167746/DESIGN.md) · [App design](../guides/apps/snapseed-3cad0e0d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Snapseed Intro Photos Hover Effect” for my current project. Read Shots ID 1326 in library/index/shots.json and inspect library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/video.mp4. Review guides/shots/1326/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Snapseed Intro Photos Hover Effect” for my current project. Look up OpenUI reference 1409167746 in library/index/shots.json and inspect library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/video.mp4. Review guides/references/1409167746/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ On the Snapseed welcome screen, a collage of overlapping photos floats above a c
 
 </details>
 
-## Entry 1334
+<a id="entry-1334"></a>
+## Entry 1238496253
 
 **Snapseed Photos Pop Shuffle Effect**　 ·　 [Play video](../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/1334/DESIGN.md) · [App design](../guides/apps/snapseed-3cad0e0d/DESIGN.md)
+[Design guide](../guides/references/1238496253/DESIGN.md) · [App design](../guides/apps/snapseed-3cad0e0d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Snapseed Photos Pop Shuffle Effect” for my current project. Read Shots ID 1334 in library/index/shots.json and inspect library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/video.mp4. Review guides/shots/1334/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Snapseed Photos Pop Shuffle Effect” for my current project. Look up OpenUI reference 1238496253 in library/index/shots.json and inspect library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/video.mp4. Review guides/references/1238496253/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ Upon loading the empty state screen, a sequence of photo cards animates from the
 
 </details>
 
-## Entry 1371
+<a id="entry-1371"></a>
+## Entry 1562994373
 
 **Namma Yatri Driver Greet Animation**　 ·　 [Play video](../library/by-app/Namma%20Yatri/shots/1371-namma-yatri-driver-greet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1371/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
+[Design guide](../guides/references/1562994373/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Driver Greet Animation” for my current project. Read Shots ID 1371 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1371-namma-yatri-driver-greet-animation/video.mp4. Review guides/shots/1371/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Driver Greet Animation” for my current project. Look up OpenUI reference 1562994373 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1371-namma-yatri-driver-greet-animation/video.mp4. Review guides/references/1562994373/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ On app launch, an illustrated driver mascot appears above the search card. A bla
 
 </details>
 
-## Entry 1376
+<a id="entry-1376"></a>
+## Entry 1644004465
 
 **Family Scrubbing Graph Arrow Direction Up Down Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1376/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1644004465/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Scrubbing Graph Arrow Direction Up Down Interaction” for my current project. Read Shots ID 1376 in library/index/shots.json and inspect library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/video.mp4. Review guides/shots/1376/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Scrubbing Graph Arrow Direction Up Down Interaction” for my current project. Look up OpenUI reference 1644004465 in library/index/shots.json and inspect library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/video.mp4. Review guides/references/1644004465/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ When the user presses and scrubs across the line chart, a vertical guide line an
 
 </details>
 
-## Entry 1383
+<a id="entry-1383"></a>
+## Entry 1093833219
 
 **Family Token List Item Morph to Send Screen Transition**　 ·　 [Play video](../library/by-app/Family/shots/1383-family-token-list-item-morph-to-send-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1383/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1093833219/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Token List Item Morph to Send Screen Transition” for my current project. Read Shots ID 1383 in library/index/shots.json and inspect library/by-app/Family/shots/1383-family-token-list-item-morph-to-send-screen-transition/video.mp4. Review guides/shots/1383/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Token List Item Morph to Send Screen Transition” for my current project. Look up OpenUI reference 1093833219 in library/index/shots.json and inspect library/by-app/Family/shots/1383-family-token-list-item-morph-to-send-screen-transition/video.mp4. Review guides/references/1093833219/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ When a user taps a token from the list, the selected item morphs into a compact,
 
 </details>
 
-## Entry 1386
+<a id="entry-1386"></a>
+## Entry 1973607389
 
 **Family Tokens Drag and Drop Stacking Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/1386/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1973607389/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Tokens Drag and Drop Stacking Interaction” for my current project. Read Shots ID 1386 in library/index/shots.json and inspect library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/video.mp4. Review guides/shots/1386/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Tokens Drag and Drop Stacking Interaction” for my current project. Look up OpenUI reference 1973607389 in library/index/shots.json and inspect library/by-app/Family/shots/1386-family-tokens-drag-and-drop-stacking-interaction/video.mp4. Review guides/references/1973607389/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The interaction begins with entering an edit state where list items gain selecti
 
 </details>
 
-## Entry 1392
+<a id="entry-1392"></a>
+## Entry 1336465393
 
 **Family Wallet Grouping Sort Animation**　 ·　 [Play video](../library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1392/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1336465393/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Wallet Grouping Sort Animation” for my current project. Read Shots ID 1392 in library/index/shots.json and inspect library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/video.mp4. Review guides/shots/1392/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Wallet Grouping Sort Animation” for my current project. Look up OpenUI reference 1336465393 in library/index/shots.json and inspect library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/video.mp4. Review guides/references/1336465393/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ When the user taps the group button in the top right, the grid of wallet cards s
 
 </details>
 
-## Entry 0006
+<a id="entry-0006"></a>
+## Entry 1023212120
 
 **Haptic Top Sheet**　 ·　 [Play video](../library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 22.4 s
 
-[Design guide](../guides/shots/0006/DESIGN.md) · [App design](../guides/apps/haptic-1d9a36b5/DESIGN.md)
+[Design guide](../guides/references/1023212120/DESIGN.md) · [App design](../guides/apps/haptic-1d9a36b5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Haptic Top Sheet” for my current project. Read Shots ID 0006 in library/index/shots.json and inspect library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4. Review guides/shots/0006/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Haptic Top Sheet” for my current project. Look up OpenUI reference 1023212120 in library/index/shots.json and inspect library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4. Review guides/references/1023212120/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ The main white content card slides down smoothly with spring physics when dragge
 
 </details>
 
-## Entry 2179
+<a id="entry-2179"></a>
+## Entry 1088146377
 
 **Okuri How To Use Stickers Drop Animation**　 ·　 [Play video](../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.1 s
 
-[Design guide](../guides/shots/2179/DESIGN.md) · [App design](../guides/apps/okuri-a7441cb2/DESIGN.md)
+[Design guide](../guides/references/1088146377/DESIGN.md) · [App design](../guides/apps/okuri-a7441cb2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Okuri How To Use Stickers Drop Animation” for my current project. Read Shots ID 2179 in library/index/shots.json and inspect library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4. Review guides/shots/2179/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Okuri How To Use Stickers Drop Animation” for my current project. Look up OpenUI reference 1088146377 in library/index/shots.json and inspect library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4. Review guides/references/1088146377/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ In this onboarding screen, swiping up triggers a skeuomorphic paper peel effect 
 
 </details>
 
-## Entry 2089
+<a id="entry-2089"></a>
+## Entry 1067735088
 
 **Sudoku Select Level Interaction**　 ·　 [Play video](../library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.3 s
 
-[Design guide](../guides/shots/2089/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
+[Design guide](../guides/references/1067735088/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Select Level Interaction” for my current project. Read Shots ID 2089 in library/index/shots.json and inspect library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/video.mp4. Review guides/shots/2089/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Select Level Interaction” for my current project. Look up OpenUI reference 1067735088 in library/index/shots.json and inspect library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/video.mp4. Review guides/references/1067735088/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ In an onboarding or difficulty selection screen, tapping an option simultaneousl
 
 </details>
 
-## Entry 2080
+<a id="entry-2080"></a>
+## Entry 1316700653
 
 **Grok Bot Splash Mascot Expression Animation**　 ·　 [Play video](../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.6 s
 
-[Design guide](../guides/shots/2080/DESIGN.md) · [App design](../guides/apps/grok-bot-c2ced68f/DESIGN.md)
+[Design guide](../guides/references/1316700653/DESIGN.md) · [App design](../guides/apps/grok-bot-c2ced68f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Bot Splash Mascot Expression Animation” for my current project. Read Shots ID 2080 in library/index/shots.json and inspect library/by-app/Grok Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4. Review guides/shots/2080/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Bot Splash Mascot Expression Animation” for my current project. Look up OpenUI reference 1316700653 in library/index/shots.json and inspect library/by-app/Grok Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4. Review guides/references/1316700653/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ On the splash screen for Grok Bot, stylized geometric mascots representing agent
 
 </details>
 
-## Entry 2066
+<a id="entry-2066"></a>
+## Entry 1595844694
 
 **Recollect Value Prop Morph Interaction**　 ·　 [Play video](../library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.2 s
 
-[Design guide](../guides/shots/2066/DESIGN.md) · [App design](../guides/apps/recollect-10215d76/DESIGN.md)
+[Design guide](../guides/references/1595844694/DESIGN.md) · [App design](../guides/apps/recollect-10215d76/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Recollect Value Prop Morph Interaction” for my current project. Read Shots ID 2066 in library/index/shots.json and inspect library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/video.mp4. Review guides/shots/2066/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Recollect Value Prop Morph Interaction” for my current project. Look up OpenUI reference 1595844694 in library/index/shots.json and inspect library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/video.mp4. Review guides/references/1595844694/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ During an onboarding flow, the initial sync status card collapses into a compact
 
 </details>
 
-## Entry 1992
+<a id="entry-1992"></a>
+## Entry 1523494527
 
 **Cosmos No Internet Spot Illustration Animation**　 ·　 [Play video](../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.5 s
 
-[Design guide](../guides/shots/1992/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
+[Design guide](../guides/references/1523494527/DESIGN.md) · [App design](../guides/apps/cosmos-b1cdcb55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos No Internet Spot Illustration Animation” for my current project. Read Shots ID 1992 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/video.mp4. Review guides/shots/1992/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cosmos No Internet Spot Illustration Animation” for my current project. Look up OpenUI reference 1523494527 in library/index/shots.json and inspect library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/video.mp4. Review guides/references/1523494527/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ When a network disconnection occurs, a modal overlay appears containing a spot i
 
 </details>
 
-## Entry 0021
+<a id="entry-0021"></a>
+## Entry 1824277118
 
 **Oppie Translate Card Interaction**　 ·　 [Play video](../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/0021/DESIGN.md) · [App design](../guides/apps/oppie-03f0a2ca/DESIGN.md)
+[Design guide](../guides/references/1824277118/DESIGN.md) · [App design](../guides/apps/oppie-03f0a2ca/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Oppie Translate Card Interaction” for my current project. Read Shots ID 0021 in library/index/shots.json and inspect library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4. Review guides/shots/0021/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Oppie Translate Card Interaction” for my current project. Look up OpenUI reference 1824277118 in library/index/shots.json and inspect library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4. Review guides/references/1824277118/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Tapping the card triggers a fluid morph transition. The dark card expands to fil
 
 </details>
 
-## Entry 1896
+<a id="entry-1896"></a>
+## Entry 1902167031
 
 **Threads Ghost Posts Toggle Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/shots/1896/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1902167031/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Ghost Posts Toggle Interaction” for my current project. Read Shots ID 1896 in library/index/shots.json and inspect library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/video.mp4. Review guides/shots/1896/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Ghost Posts Toggle Interaction” for my current project. Look up OpenUI reference 1902167031 in library/index/shots.json and inspect library/by-app/Threads/shots/1896-threads-ghost-posts-toggle-interaction/video.mp4. Review guides/references/1902167031/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ Tapping the ghost icon toggle above the keyboard triggers a smooth, springy reve
 
 </details>
 
-## Entry 1666
+<a id="entry-1666"></a>
+## Entry 1948390343
 
 **Habitastic Realistic Page Turn Onboarding Interaction**　 ·　 [Play video](../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 14.2 s
 
-[Design guide](../guides/shots/1666/DESIGN.md) · [App design](../guides/apps/habitastic-d0d8c2f7/DESIGN.md)
+[Design guide](../guides/references/1948390343/DESIGN.md) · [App design](../guides/apps/habitastic-d0d8c2f7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Habitastic Realistic Page Turn Onboarding Interaction” for my current project. Read Shots ID 1666 in library/index/shots.json and inspect library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4. Review guides/shots/1666/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Habitastic Realistic Page Turn Onboarding Interaction” for my current project. Look up OpenUI reference 1948390343 in library/index/shots.json and inspect library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4. Review guides/references/1948390343/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ This onboarding flow uses a highly realistic 3D page-curl transition to mimic re
 
 </details>
 
-## Entry 0099
+<a id="entry-0099"></a>
+## Entry 1071088588
 
 **Timepage Date Time Slider**　 ·　 [Play video](../library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0099/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
+[Design guide](../guides/references/1071088588/DESIGN.md) · [App design](../guides/apps/timepage-d66159be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Date Time Slider” for my current project. Read Shots ID 0099 in library/index/shots.json and inspect library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4. Review guides/shots/0099/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Timepage Date Time Slider” for my current project. Look up OpenUI reference 1071088588 in library/index/shots.json and inspect library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4. Review guides/references/1071088588/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ In Moleskine Timepage, users can adjust event start and end times by dragging or
 
 </details>
 
-## Entry 0076
+<a id="entry-0076"></a>
+## Entry 1153362929
 
 **Skratch Onboarding Slides**　 ·　 [Play video](../library/by-app/Skratch/shots/0076-skratch-onboarding-slides/video.mp4)　 ·　 2000 × 2000　 ·　 18.9 s
 
-[Design guide](../guides/shots/0076/DESIGN.md) · [App design](../guides/apps/skratch-4aa26cdf/DESIGN.md)
+[Design guide](../guides/references/1153362929/DESIGN.md) · [App design](../guides/apps/skratch-4aa26cdf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Skratch Onboarding Slides” for my current project. Read Shots ID 0076 in library/index/shots.json and inspect library/by-app/Skratch/shots/0076-skratch-onboarding-slides/video.mp4. Review guides/shots/0076/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Skratch Onboarding Slides” for my current project. Look up OpenUI reference 1153362929 in library/index/shots.json and inspect library/by-app/Skratch/shots/0076-skratch-onboarding-slides/video.mp4. Review guides/references/1153362929/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ The onboarding flow begins with a clean splash screen that transitions smoothly 
 
 </details>
 
-## Entry 0072
+<a id="entry-0072"></a>
+## Entry 1795211849
 
 **Hotstar Splash**　 ·　 [Play video](../library/by-app/JioHotstar/shots/0072-hotstar-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0072/DESIGN.md) · [App design](../guides/apps/jiohotstar-60a2e001/DESIGN.md)
+[Design guide](../guides/references/1795211849/DESIGN.md) · [App design](../guides/apps/jiohotstar-60a2e001/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hotstar Splash” for my current project. Read Shots ID 0072 in library/index/shots.json and inspect library/by-app/JioHotstar/shots/0072-hotstar-splash/video.mp4. Review guides/shots/0072/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hotstar Splash” for my current project. Look up OpenUI reference 1795211849 in library/index/shots.json and inspect library/by-app/JioHotstar/shots/0072-hotstar-splash/video.mp4. Review guides/references/1795211849/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

@@ -1,4 +1,4 @@
-# Shots 0079 · Gentler Streak Activities Graph · Poster
+# Shots 1598466335 · Gentler Streak Activities Graph · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/0079-gentler-streak-activities-graph/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0079 · Gentler Streak Activities Graph](../../shots/0079/DESIGN.md)
+- Poster · [Shots 1598466335 · Gentler Streak Activities Graph](../../references/1598466335/DESIGN.md)
 
 When transitioning between different activity metrics, the graph line smoothly grows and morphs upwards from a flat baseline. The line transitions with a highly elastic, springy motion, accompanied by fading grid lines and a pulsing data point indicator. The corresponding metric card below highlights to match the active state, creating a cohesive and delightful data visualization experience.
 

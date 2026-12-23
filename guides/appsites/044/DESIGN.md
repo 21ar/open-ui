@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uncommon](../../apps/uncommon-630e0b25/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-044)
+[Open UI](../../../README.md) · [Uncommon](../../apps/uncommon-630e0b25/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3495347633)
 
-# App Sites 044 · Uncommon Image Generating Blur Animation
+# App Sites 3495347633 · Uncommon Image Generating Blur Animation
 
 [<img src="../../../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Alfread is a read later app designed to help users manage reading queues and set weekly goals. The navigation features springy bottom sheets and minimalist horizontal sliders with snapping number pickers.
 
+**OpenUI reference:** 2417105536
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 5.80 s
@@ -16,25 +18,25 @@ Slide (3) · Card (2) · Color (2) · Drag (2) · Fade (2) · Onboarding (2) · 
 
 ## Input and response
 
-- [Shots 0155](../../shots/0155/DESIGN.md) · Users drag or swipe horizontally to change the value.
-- [Shots 0156](../../shots/0156/DESIGN.md) · Cards slide horizontally off-screen to transition, mimicking the swipe gestures being taught while the bottom navigation updates in sync.
-- [Shots 0158](../../shots/0158/DESIGN.md) · Upon completing a reading task, a celebratory bottom sheet slides up from the bottom of the screen to display the user&#x27;s daily streak.
+- [Shots 1726016271](../../references/1726016271/DESIGN.md) · Users drag or swipe horizontally to change the value.
+- [Shots 1748810498](../../references/1748810498/DESIGN.md) · Cards slide horizontally off-screen to transition, mimicking the swipe gestures being taught while the bottom navigation updates in sync.
+- [Shots 1854383270](../../references/1854383270/DESIGN.md) · Upon completing a reading task, a celebratory bottom sheet slides up from the bottom of the screen to display the user&#x27;s daily streak.
 
 ## Patterns to study
 
-### [Alfread Left Right Cards Swipe Tooltip](../../shots/0156/DESIGN.md)
+### [Alfread Left Right Cards Swipe Tooltip](../../references/1748810498/DESIGN.md)
 
 [<img src="../../../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/image-0.png" width="184" alt="Reference">](../../../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4)
 
 An onboarding sequence guiding users through core gestures using animated cards. Cards slide horizontally off-screen to transition, mimicking the swipe gestures being taught while the bottom navigation updates in sync.
 
-### [Alfread Articles Per Week Slider](../../shots/0155/DESIGN.md)
+### [Alfread Articles Per Week Slider](../../references/1726016271/DESIGN.md)
 
 [<img src="../../../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4)
 
 This interaction showcases a horizontal number picker used during onboarding to set a weekly reading goal. Users drag or swipe horizontally to change the value. As numbers move closer to the center, they scale up and fade in to full opacity, while numbers moving away scale down and fade out. The picker features snappy, spring-like physics that align the selected number perfectly between two subtle arrow indicators. The overall aesthetic is clean and editorial, using elegant serif typography.
 
-### [Alfread Streak Sheet](../../shots/0158/DESIGN.md)
+### [Alfread Streak Sheet](../../references/1854383270/DESIGN.md)
 
 [<img src="../../../library/by-app/Alfread/shots/0158-alfread-streak-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#FDFBFE` `#F7F6EF` `#EAE9E2`
 
 ## All examples
 
-- [Shots 0158 · Alfread Streak Sheet](../../shots/0158/DESIGN.md) · [Video](../../../library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4)
-- [Shots 0156 · Alfread Left Right Cards Swipe Tooltip](../../shots/0156/DESIGN.md) · [Video](../../../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4)
-- [Shots 0155 · Alfread Articles Per Week Slider](../../shots/0155/DESIGN.md) · [Video](../../../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4)
+- [Shots 1854383270 · Alfread Streak Sheet](../../references/1854383270/DESIGN.md) · [Video](../../../library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4)
+- [Shots 1748810498 · Alfread Left Right Cards Swipe Tooltip](../../references/1748810498/DESIGN.md) · [Video](../../../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4)
+- [Shots 1726016271 · Alfread Articles Per Week Slider](../../references/1726016271/DESIGN.md) · [Video](../../../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4)

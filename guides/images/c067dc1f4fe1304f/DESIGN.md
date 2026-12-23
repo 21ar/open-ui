@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [Neveo](../../apps/neveo-ccba2dd1/DESIGN.md)
-- Supporting image · [Motion 135 · Neveo by Nemesis Studio](../../motion/135/DESIGN.md)
+- Supporting image · [Motion 4285164902 · Neveo by Nemesis Studio](../../references/4285164902/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

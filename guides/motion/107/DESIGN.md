@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Omega Yeast](../../apps/omega-yeast-df8e73c5/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-107)
+[Open UI](../../../README.md) · [Omega Yeast](../../apps/omega-yeast-df8e73c5/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4894027840)
 
-# Motion 107 · Omega Yeast by Love and Money
+# Motion 4894027840 · Omega Yeast by Love and Money
 
 [<img src="../../../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/image-2.png" width="260" alt="Reference">](../../../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/video.mp4)
 

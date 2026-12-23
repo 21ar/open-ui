@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Combyne](../../apps/combyne-9487f76d/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1701)
+[Open UI](../../../README.md) · [Combyne](../../apps/combyne-9487f76d/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1883821320)
 
-# Shots 1701 · Combyne Video Intro Animation
+# Shots 1883821320 · Combyne Video Intro Animation
 
 [<img src="../../../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/video.mp4)
 

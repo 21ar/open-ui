@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Avenga/motion/012-avenga-by-studio-najbrt/video.mp4"><img src="../library/by-app/Avenga/motion/012-avenga-by-studio-najbrt/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-avenga-77cf90d3.md"><strong>Avenga</strong></a><br><a href="../browse/motion-9.md#entry-012">Avenga by Studio Najbrt</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Avenga/motion/012-avenga-by-studio-najbrt/video.mp4"><img src="../library/by-app/Avenga/motion/012-avenga-by-studio-najbrt/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-avenga-77cf90d3.md"><strong>Avenga</strong></a><br><a href="../browse/motion-9.md#entry-4934683707">Avenga by Studio Najbrt</a></td></tr>
 </table>
 

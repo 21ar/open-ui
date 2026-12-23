@@ -1,4 +1,4 @@
-# Shots 1137 · Unfold Splash · Poster
+# Shots 1848189585 · Unfold Splash · Poster
 
 <img src="../../../library/by-app/Unfold/shots/1137-unfold-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1137 · Unfold Splash](../../shots/1137/DESIGN.md)
+- Poster · [Shots 1848189585 · Unfold Splash](../../references/1848189585/DESIGN.md)
 
 Upon launching the app, the splash screen displays a minimalist white background. In the center, two disconnected black vector arcs rotate clockwise. As they spin, they smoothly morph and expand, seamlessly connecting to form the completed Unfold infinity-loop logo. The transition ends with a subtle springy settle, creating a premium and polished brand introduction.
 

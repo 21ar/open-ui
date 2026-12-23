@@ -8,6 +8,8 @@
 
 Y-Pod is a life planner for people who manage goals across decades and days. The app uses scaling and rotating graphs that bloom into place, alongside a slowly morphing color gradient behind onboarding text.
 
+**OpenUI reference:** 2836850111
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 6.29 s
@@ -16,18 +18,18 @@ Color (2) · Blur (1) · Fade (1) · Get Started (1) · Graph (1) · Grow (1) ·
 
 ## Input and response
 
-- [Shots 0610](../../shots/0610/DESIGN.md) · Upon tapping the life areas icon in the navigation bar, the screen transitions to reveal a vibrant, multi-colored flower graph.
-- [Shots 0616](../../shots/0616/DESIGN.md) · This ambient animation runs continuously without user interaction, creating a premium and dreamlike atmosphere that complements the &#x27;Planner of Dreams&#x27; theme.
+- [Shots 1395343776](../../references/1395343776/DESIGN.md) · Upon tapping the life areas icon in the navigation bar, the screen transitions to reveal a vibrant, multi-colored flower graph.
+- [Shots 1980081694](../../references/1980081694/DESIGN.md) · This ambient animation runs continuously without user interaction, creating a premium and dreamlike atmosphere that complements the &#x27;Planner of Dreams&#x27; theme.
 
 ## Patterns to study
 
-### [Y-Pod Rainbow Mesh Gradient Effect](../../shots/0616/DESIGN.md)
+### [Y-Pod Rainbow Mesh Gradient Effect](../../references/1980081694/DESIGN.md)
 
 [<img src="../../../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/image-0.png" width="184" alt="Reference">](../../../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/video.mp4)
 
 A fluid and vibrant mesh gradient background slowly morphs and shifts colors behind a minimalist onboarding screen. The background features a spectrum of rich colors including purple, blue, green, yellow, and magenta, blending seamlessly into one another. This ambient animation runs continuously without user interaction, creating a premium and dreamlike atmosphere that complements the &#x27;Planner of Dreams&#x27; theme.
 
-### [Y-Pod Life Areas Flower Graph Animation](../../shots/0610/DESIGN.md)
+### [Y-Pod Life Areas Flower Graph Animation](../../references/1395343776/DESIGN.md)
 
 [<img src="../../../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#000001` `#1D1F1F` `#020003`
 
 ## All examples
 
-- [Shots 0616 · Y-Pod Rainbow Mesh Gradient Effect](../../shots/0616/DESIGN.md) · [Video](../../../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/video.mp4)
-- [Shots 0610 · Y-Pod Life Areas Flower Graph Animation](../../shots/0610/DESIGN.md) · [Video](../../../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/video.mp4)
+- [Shots 1980081694 · Y-Pod Rainbow Mesh Gradient Effect](../../references/1980081694/DESIGN.md) · [Video](../../../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/video.mp4)
+- [Shots 1395343776 · Y-Pod Life Areas Flower Graph Animation](../../references/1395343776/DESIGN.md) · [Video](../../../library/by-app/Y-Pod/shots/0610-y-pod-life-areas-flower-graph-animation/video.mp4)

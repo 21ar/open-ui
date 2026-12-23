@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1873)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1089205457)
 
-# Shots 1873 · Telegram Real Time Translation Feature Sheet Animation
+# Shots 1089205457 · Telegram Real Time Translation Feature Sheet Animation
 
 [<img src="../../../library/by-app/Telegram/shots/1873-telegram-real-time-translation-feature-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/1873-telegram-real-time-translation-feature-sheet-animation/video.mp4)
 

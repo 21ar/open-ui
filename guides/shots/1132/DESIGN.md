@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1132)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1848425468)
 
-# Shots 1132 · CRED Loan Type 3D Picker Interaction
+# Shots 1848425468 · CRED Loan Type 3D Picker Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/video.mp4)
 

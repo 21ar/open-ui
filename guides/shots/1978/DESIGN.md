@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1978)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1897577299)
 
-# Shots 1978 · Apple Music Album Art Illustration Pattern Animation
+# Shots 1897577299 · Apple Music Album Art Illustration Pattern Animation
 
 [<img src="../../../library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/1978-apple-music-album-art-illustration-pattern-animation/video.mp4)
 

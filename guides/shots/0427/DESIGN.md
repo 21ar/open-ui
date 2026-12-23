@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ketchup](../../apps/ketchup-60e27650/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0427)
+[Open UI](../../../README.md) · [Ketchup](../../apps/ketchup-60e27650/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1472711901)
 
-# Shots 0427 · Ketchup Wheel Picker
+# Shots 1472711901 · Ketchup Wheel Picker
 
 [<img src="../../../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ketchup/shots/0427-ketchup-wheel-picker/video.mp4)
 

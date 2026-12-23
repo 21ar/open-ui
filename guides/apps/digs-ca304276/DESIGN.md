@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Digs by Saint Urbain](../../motion/006/DESIGN.md)
+### [Digs by Saint Urbain](../../references/4840683733/DESIGN.md)
 
 [<img src="../../../library/by-app/Digs/motion/006-digs-by-saint-urbain/image-2.png" width="184" alt="Reference">](../../../library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#D899BD` `#79A1C5` `#542F49`
 
 ## All examples
 
-- [Motion 006 · Digs by Saint Urbain](../../motion/006/DESIGN.md) · [Video](../../../library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4)
+- [Motion 4840683733 · Digs by Saint Urbain](../../references/4840683733/DESIGN.md) · [Video](../../../library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4)

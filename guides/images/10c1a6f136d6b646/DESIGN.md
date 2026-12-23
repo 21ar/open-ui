@@ -1,4 +1,4 @@
-# Shots 1213 · Sudoku Board Intro Animation · Poster
+# Shots 1056271344 · Sudoku Board Intro Animation · Poster
 
 <img src="../../../library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1213 · Sudoku Board Intro Animation](../../shots/1213/DESIGN.md)
+- Poster · [Shots 1056271344 · Sudoku Board Intro Animation](../../references/1056271344/DESIGN.md)
 
 Upon loading the onboarding screen, the Sudoku board&#x27;s numbers animate into view using a staggered sequence. Starting with a partially filled grid, additional numbers scale up and fade in one by one, creating a playful and dynamic preview of the game board before settling into its final state.
 

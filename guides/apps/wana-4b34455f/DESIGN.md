@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [Motion 085](../../motion/085/DESIGN.md) · Wana&#x27;s visual identity centers around a distinctive three-pointed leaf emblem and custom rounded wordmark, paired with a dynamic, continuously scrolling spectrum of fruit-inspired color swatches.
+- [Motion 4896550057](../../references/4896550057/DESIGN.md) · Wana&#x27;s visual identity centers around a distinctive three-pointed leaf emblem and custom rounded wordmark, paired with a dynamic, continuously scrolling spectrum of fruit-inspired color swatches.
 
 ## Patterns to study
 
-### [Wana by Stout Design, Inc.](../../motion/085/DESIGN.md)
+### [Wana by Stout Design, Inc.](../../references/4896550057/DESIGN.md)
 
 [<img src="../../../library/by-app/Wana/motion/085-wana-by-stout-design-inc/image-2.png" width="184" alt="Reference">](../../../library/by-app/Wana/motion/085-wana-by-stout-design-inc/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#E8FB7B` `#A5A094` `#704038`
 
 ## All examples
 
-- [Motion 085 · Wana by Stout Design, Inc.](../../motion/085/DESIGN.md) · [Video](../../../library/by-app/Wana/motion/085-wana-by-stout-design-inc/video.mp4)
+- [Motion 4896550057 · Wana by Stout Design, Inc.](../../references/4896550057/DESIGN.md) · [Video](../../../library/by-app/Wana/motion/085-wana-by-stout-design-inc/video.mp4)

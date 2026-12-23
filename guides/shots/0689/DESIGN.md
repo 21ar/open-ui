@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0689)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1522709581)
 
-# Shots 0689 · Duolingo Streak Card and Share Sheet
+# Shots 1522709581 · Duolingo Streak Card and Share Sheet
 
 [<img src="../../../library/by-app/Duolingo/shots/0689-duolingo-streak-card-and-share-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0689-duolingo-streak-card-and-share-sheet/video.mp4)
 

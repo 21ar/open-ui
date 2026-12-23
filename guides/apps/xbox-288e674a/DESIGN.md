@@ -8,6 +8,8 @@
 
 Xbox connects gamers to their friends, messaging, and game library from mobile devices. The app opens with a minimalist splash screen where the logo fades into view.
 
+**OpenUI reference:** 2456430442
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.52 s
@@ -16,7 +18,7 @@ Color (1) · Fade (1) · Grow (1) · Icon (1) · Logo (1) · Reveal (1) · Splas
 
 ## Patterns to study
 
-### [Xbox Splash](../../shots/0107/DESIGN.md)
+### [Xbox Splash](../../references/1085911833/DESIGN.md)
 
 [<img src="../../../library/by-app/Xbox/shots/0107-xbox-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Xbox/shots/0107-xbox-splash/video.mp4)
 
@@ -33,4 +35,4 @@ Frequently sampled colors across the clips include `#000001` `#020001` `#0B0D10`
 
 ## All examples
 
-- [Shots 0107 · Xbox Splash](../../shots/0107/DESIGN.md) · [Video](../../../library/by-app/Xbox/shots/0107-xbox-splash/video.mp4)
+- [Shots 1085911833 · Xbox Splash](../../references/1085911833/DESIGN.md) · [Video](../../../library/by-app/Xbox/shots/0107-xbox-splash/video.mp4)

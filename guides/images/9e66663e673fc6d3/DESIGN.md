@@ -1,4 +1,4 @@
-# Shots 1001 · Gentler Streak Activity Recap Distance · Poster
+# Shots 1594343394 · Gentler Streak Activity Recap Distance · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/1001-gentler-streak-activity-recap-distance/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1001 · Gentler Streak Activity Recap Distance](../../shots/1001/DESIGN.md)
+- Poster · [Shots 1594343394 · Gentler Streak Activity Recap Distance](../../references/1594343394/DESIGN.md)
 
 This interaction showcases a yearly activity recap in a story format. First, the total distance text slides up while a stadium-shaped track outline scales in. Then, colored lines representing different workout distances draw along the track sequentially, complete with floating labels. Finally, the screen transitions to a breakdown view where a dark organic wave morphs down, revealing a staggered grid of workout icons and their respective distances.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0231)
+[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1631094328)
 
-# Shots 0231 · Spoil Me Loading
+# Shots 1631094328 · Spoil Me Loading
 
 [<img src="../../../library/by-app/Spoil%20Me/shots/0231-spoil-me-loading/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spoil%20Me/shots/0231-spoil-me-loading/video.mp4)
 

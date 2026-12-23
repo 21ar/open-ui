@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Five Cents](../../apps/five-cents-b08a19b4/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0444)
+[Open UI](../../../README.md) · [Five Cents](../../apps/five-cents-b08a19b4/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1539304572)
 
-# Shots 0444 · Five Cents Add Expense Sheet
+# Shots 1539304572 · Five Cents Add Expense Sheet
 
 [<img src="../../../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/video.mp4)
 

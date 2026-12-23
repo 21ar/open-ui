@@ -8,6 +8,8 @@
 
 AgBr is a black and white film emulator for photographers who want to process digital photos with analog textures. The interface includes a horizontal preset picker with live image filtering and a slide-up sheet for purchases.
 
+**OpenUI reference:** 2258607226
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 16.03 s
@@ -16,11 +18,11 @@ Bottom Sheet (1) · Carousel (1) · Drag (1) · Grow (1) · Picker (1) · Pricin
 
 ## Input and response
 
-- [Shots 1878](../../shots/1878/DESIGN.md) · Dragging or scrubbing horizontally through the bottom carousel slides the preset cards.
+- [Shots 1850132901](../../references/1850132901/DESIGN.md) · Dragging or scrubbing horizontally through the bottom carousel slides the preset cards.
 
 ## Patterns to study
 
-### [AgBr Film Emulation Slider Interaction](../../shots/1878/DESIGN.md)
+### [AgBr Film Emulation Slider Interaction](../../references/1850132901/DESIGN.md)
 
 [<img src="../../../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000000` `#020202` `#010101`
 
 ## All examples
 
-- [Shots 1878 · AgBr Film Emulation Slider Interaction](../../shots/1878/DESIGN.md) · [Video](../../../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4)
+- [Shots 1850132901 · AgBr Film Emulation Slider Interaction](../../references/1850132901/DESIGN.md) · [Video](../../../library/by-app/AgBr/shots/1878-agbr-film-emulation-slider-interaction/video.mp4)

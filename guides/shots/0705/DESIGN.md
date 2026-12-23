@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Luminar](../../apps/luminar-ff949288/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0705)
+[Open UI](../../../README.md) · [Luminar](../../apps/luminar-ff949288/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1810055957)
 
-# Shots 0705 · Luminar Enhance AI Semicircular Slider
+# Shots 1810055957 · Luminar Enhance AI Semicircular Slider
 
 [<img src="../../../library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/video.mp4)
 

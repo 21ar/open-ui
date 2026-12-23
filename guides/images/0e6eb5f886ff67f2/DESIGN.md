@@ -1,4 +1,4 @@
-# Shots 0016 · Bevel Onboarding · Poster
+# Shots 1485750447 · Bevel Onboarding · Poster
 
 <img src="../../../library/by-app/Bevel/shots/0016-bevel-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0016 · Bevel Onboarding](../../shots/0016/DESIGN.md)
+- Poster · [Shots 1485750447 · Bevel Onboarding](../../references/1485750447/DESIGN.md)
 
 The onboarding experience guides users through key health metrics (Strain, Recovery, and Sleep) using a linear step-by-step structure. Tapping the &#x27;Next&#x27; button triggers a horizontal slide transition to the next screen. Upon arrival, the main circular progress ring animates by drawing itself with a subtle springy overshoot. Simultaneously, the informational list items below fade and slide up in a staggered sequence, creating a polished, premium feel that keeps the user engaged without overwhelming them.
 

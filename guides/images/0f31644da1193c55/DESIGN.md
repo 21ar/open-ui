@@ -1,4 +1,4 @@
-# Shots 0607 · CRED Promo Badge Shimmer Animation · Poster
+# Shots 1717915266 · CRED Promo Badge Shimmer Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0607-cred-promo-badge-shimmer-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0607 · CRED Promo Badge Shimmer Animation](../../shots/0607/DESIGN.md)
+- Poster · [Shots 1717915266 · CRED Promo Badge Shimmer Animation](../../references/1717915266/DESIGN.md)
 
 The interaction showcases a promotional badge with a continuous, looping shimmer effect sweeping from left to right to draw attention. As the user scrolls down the page, the green badge smoothly transitions to stick at the bottom of the viewport, resting just above the persistent booking bar. This ensures the promotional offer remains highly visible without obstructing the primary call-to-action.
 

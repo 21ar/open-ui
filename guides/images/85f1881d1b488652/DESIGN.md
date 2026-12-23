@@ -1,4 +1,4 @@
-# Shots 0361 · Elevate Explain Sheet to Page Conversation · Poster
+# Shots 1597478255 · Elevate Explain Sheet to Page Conversation · Poster
 
 <img src="../../../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0361 · Elevate Explain Sheet to Page Conversation](../../shots/0361/DESIGN.md)
+- Poster · [Shots 1597478255 · Elevate Explain Sheet to Page Conversation](../../references/1597478255/DESIGN.md)
 
 Upon tapping the &#x27;Tell Me More&#x27; button, the dark purple game screen is replaced as a light grey full-screen chat interface expands to fill the viewport. A virtual assistant then delivers a step-by-step breakdown of the math problem. Each message bubble is preceded by a pulsing three-dot typing indicator, then slides up and fades in sequentially. Once the explanation is complete, two quick-reply buttons slide up from the bottom of the screen with a subtle springy bounce.
 

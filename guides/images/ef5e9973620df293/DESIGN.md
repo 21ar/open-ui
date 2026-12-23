@@ -1,4 +1,4 @@
-# Shots 0113 · Monday Splash · Poster
+# Shots 1914830385 · Monday Splash · Poster
 
 <img src="../../../library/by-app/Monday/shots/0113-monday-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0113 · Monday Splash](../../shots/0113/DESIGN.md)
+- Poster · [Shots 1914830385 · Monday Splash](../../references/1914830385/DESIGN.md)
 
 The splash screen starts with colorful abstract shapes morphing into the monday.com logo. The logo then shrinks into a central green dot that rapidly scales up, masking and revealing the main application interface.
 

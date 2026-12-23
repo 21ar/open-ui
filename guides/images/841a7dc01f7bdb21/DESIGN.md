@@ -1,4 +1,4 @@
-# Motion 151 · Alpha Bank by Pentagram · Poster
+# Motion 4668223636 · Alpha Bank by Pentagram · Poster
 
 <img src="../../../library/by-app/Alpha%20Bank/motion/151-alpha-bank-by-pentagram/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 151 · Alpha Bank by Pentagram](../../motion/151/DESIGN.md)
+- Poster · [Motion 4668223636 · Alpha Bank by Pentagram](../../references/4668223636/DESIGN.md)
 
 The motion system for Alpha Bank emphasizes clarity and structure, utilizing a high-contrast blue and white palette. The circular &#x27;A&#x27; emblem serves as a recurring anchor, appearing as a watermark, a mask for video content, and a primary brand mark on environmental signage and digital apps. Transitions are rhythmic and precise, moving between static print layouts and dynamic lifestyle footage with a focus on typographic hierarchy and grid-based compositions.
 

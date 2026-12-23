@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [QT Hotels](../../apps/qt-hotels-157d73e3/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-013)
+[Open UI](../../../README.md) · [QT Hotels](../../apps/qt-hotels-157d73e3/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4658381189)
 
-# Motion 013 · QT Hotels by Houston Group
+# Motion 4658381189 · QT Hotels by Houston Group
 
 [<img src="../../../library/by-app/QT%20Hotels/motion/013-qt-hotels-by-houston-group/image-2.png" width="260" alt="Reference">](../../../library/by-app/QT%20Hotels/motion/013-qt-hotels-by-houston-group/video.mp4)
 

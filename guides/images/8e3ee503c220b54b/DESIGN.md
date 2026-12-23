@@ -1,4 +1,4 @@
-# Shots 0445 · Canopi Add Stickers to Date · Poster
+# Shots 1084052920 · Canopi Add Stickers to Date · Poster
 
 <img src="../../../library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0445 · Canopi Add Stickers to Date](../../shots/0445/DESIGN.md)
+- Poster · [Shots 1084052920 · Canopi Add Stickers to Date](../../references/1084052920/DESIGN.md)
 
 Tapping the plus button slides up an emoji keyboard bottom sheet. Selecting emojis causes them to spring-scale onto the canvas with a delete badge. Tapping &#x27;Done&#x27; dismisses the keyboard, hides the delete badges, and settles the stickers around the central date.
 

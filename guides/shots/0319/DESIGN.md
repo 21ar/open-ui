@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-0319)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1541978559)
 
-# Shots 0319 · Amie Pricing
+# Shots 1541978559 · Amie Pricing
 
 [<img src="../../../library/by-app/Amie/shots/0319-amie-pricing/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0319-amie-pricing/video.mp4)
 

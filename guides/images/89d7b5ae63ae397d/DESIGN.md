@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Globe-Trotter](../../apps/globe-trotter-6391e58f/DESIGN.md)
-- Supporting image · [Motion 136 · Globe-Trotter by Ragged Edge](../../motion/136/DESIGN.md)
+- Supporting image · [Motion 4944581314 · Globe-Trotter by Ragged Edge](../../references/4944581314/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

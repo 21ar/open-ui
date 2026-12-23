@@ -1,4 +1,4 @@
-# Shots 0446 · Five Cents Delete Transaction Sheet · Poster
+# Shots 1373608042 · Five Cents Delete Transaction Sheet · Poster
 
 <img src="../../../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0446 · Five Cents Delete Transaction Sheet](../../shots/0446/DESIGN.md)
+- Poster · [Shots 1373608042 · Five Cents Delete Transaction Sheet](../../references/1373608042/DESIGN.md)
 
 Upon tapping the delete button inside the transaction detail bottom sheet, the sheet smoothly slides downward and fades away. Simultaneously, the corresponding transaction item in the background list collapses vertically and fades out of view, updating the list layout seamlessly.
 

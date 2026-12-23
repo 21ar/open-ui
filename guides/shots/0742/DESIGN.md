@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0742)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1977632943)
 
-# Shots 0742 · Swiggy IPO Story Interaction
+# Shots 1977632943 · Swiggy IPO Story Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/video.mp4)
 

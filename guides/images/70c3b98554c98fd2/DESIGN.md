@@ -1,4 +1,4 @@
-# Shots 1521 · Duolingo Obsidian League Reveal Animation · Poster
+# Shots 1438000961 · Duolingo Obsidian League Reveal Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1521 · Duolingo Obsidian League Reveal Animation](../../shots/1521/DESIGN.md)
+- Poster · [Shots 1438000961 · Duolingo Obsidian League Reveal Animation](../../references/1438000961/DESIGN.md)
 
 Tapping the &#x27;Continue&#x27; button on the weekly leaderboard recap dismisses the ranking list and slides the previous league trophy to the side. A glowing, animated cyan outline of the next league trophy scales up in the center, pulsing with light before snapping into a solid Obsidian League trophy accompanied by celebratory particle stars. Congratulatory text and a primary action button smoothly fade in beneath the new trophy.
 

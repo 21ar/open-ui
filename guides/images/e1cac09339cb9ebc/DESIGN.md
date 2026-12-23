@@ -1,4 +1,4 @@
-# Shots 0783 · Family QR Color Slider · Poster
+# Shots 1638718468 · Family QR Color Slider · Poster
 
 <img src="../../../library/by-app/Family/shots/0783-family-qr-color-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0783 · Family QR Color Slider](../../shots/0783/DESIGN.md)
+- Poster · [Shots 1638718468 · Family QR Color Slider](../../references/1638718468/DESIGN.md)
 
 In this customization screen, dragging the slider handle across the vibrant gradient bar instantly changes the background color of the QR code preview. The circular color preview icon on the left updates in sync with the slider&#x27;s position, providing immediate visual feedback. The transition is fluid and perfectly tracked to the user&#x27;s drag gesture, making the customization process feel tactile and engaging.
 

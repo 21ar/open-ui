@@ -1,4 +1,4 @@
-# Shots 0978 · CRED 3D Card Swipe Interaction · Poster
+# Shots 1804998150 · CRED 3D Card Swipe Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0978 · CRED 3D Card Swipe Interaction](../../shots/0978/DESIGN.md)
+- Poster · [Shots 1804998150 · CRED 3D Card Swipe Interaction](../../references/1804998150/DESIGN.md)
 
 A horizontal swipe gesture navigates through a stack of promotional cards. As the user drags, the cards rotate in 3D space, mimicking a physical carousel wheel. The active card moves to the foreground, scaling up and straightening, while the adjacent cards recede into the background, tilting away with realistic perspective distortion. The transition settles with a snappy spring-physics bounce, reinforcing depth and tactile feedback.
 

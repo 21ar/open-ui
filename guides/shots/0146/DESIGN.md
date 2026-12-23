@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [How We Feel](../../apps/how-we-feel-770f4fc5/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0146)
+[Open UI](../../../README.md) · [How We Feel](../../apps/how-we-feel-770f4fc5/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1856068634)
 
-# Shots 0146 · How We Feel Tools Card
+# Shots 1856068634 · How We Feel Tools Card
 
 [<img src="../../../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/image-0.png" width="260" alt="Reference">](../../../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/video.mp4)
 

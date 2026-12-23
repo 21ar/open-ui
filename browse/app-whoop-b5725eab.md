@@ -4,7 +4,7 @@
 
 # Whoop
 
-[Read DESIGN.md](../guides/apps/whoop-b5725eab/DESIGN.md)
+**Reference 2556995820** · [Read DESIGN.md](../guides/references/2556995820/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4"><img src="../library/by-app/Whoop/shots/0223-whoop-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whoop-b5725eab.md"><strong>Whoop</strong></a><br><a href="../browse/shots-20.md#entry-0223">Whoop Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4"><img src="../library/by-app/Whoop/shots/0223-whoop-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whoop-b5725eab.md"><strong>Whoop</strong></a><br><a href="../browse/shots-20.md#entry-1974816740">Whoop Splash</a></td></tr>
 </table>
 

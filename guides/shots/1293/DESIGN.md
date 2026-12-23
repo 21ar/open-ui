@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1293)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1380788889)
 
-# Shots 1293 · Honk Remove Pronouns Scale Down Interaction
+# Shots 1380788889 · Honk Remove Pronouns Scale Down Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1293-honk-remove-pronouns-scale-down-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1293-honk-remove-pronouns-scale-down-interaction/video.mp4)
 

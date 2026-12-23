@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Linear](../../apps/linear-af502f2b/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-047)
+[Open UI](../../../README.md) · [Linear](../../apps/linear-af502f2b/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3568748736)
 
-# App Sites 047 · Linear Logo Blur Scale Glow Animation
+# App Sites 3568748736 · Linear Logo Blur Scale Glow Animation
 
 [<img src="../../../library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Linear/appsites/047-linear-logo-blur-scale-glow-animation/video.mp4)
 

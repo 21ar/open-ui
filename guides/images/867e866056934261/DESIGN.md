@@ -1,4 +1,4 @@
-# Shots 0426 · Apple Health Watch Section Scroll · Poster
+# Shots 1164932888 · Apple Health Watch Section Scroll · Poster
 
 <img src="../../../library/by-app/Health/shots/0426-apple-health-watch-section-scroll/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0426 · Apple Health Watch Section Scroll](../../shots/0426/DESIGN.md)
+- Poster · [Shots 1164932888 · Apple Health Watch Section Scroll](../../references/1164932888/DESIGN.md)
 
 This interaction showcases the vertical scrolling navigation within the Apple Watch Heart Rate app. When the user scrolls, the active screen blurs, scales down, and fades out, while the next screen blurs, scales up, and fades in. A vertical dot indicator on the right edge tracks the scroll position. The transition is highly fluid, utilizing a spring-like easing that responds dynamically to the scroll input, creating a premium, tactile feel.
 

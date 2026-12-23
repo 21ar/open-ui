@@ -8,6 +8,8 @@
 
 Detail combines a camera app with an AI video editor for creators. The interface features a single layout transition that morphs card aspect ratios on tab switches.
 
+**OpenUI reference:** 2469130704
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.05 s
@@ -16,7 +18,7 @@ AI (1) · Card (1) · Fade (1) · Morph (1) · Show/Hide (1) · Spring Physics (
 
 ## Patterns to study
 
-### [Detail Tab Switch Morph Interaction](../../shots/1703/DESIGN.md)
+### [Detail Tab Switch Morph Interaction](../../references/1471171147/DESIGN.md)
 
 [<img src="../../../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#171719` `#221F22` `#19181A`
 
 ## All examples
 
-- [Shots 1703 · Detail Tab Switch Morph Interaction](../../shots/1703/DESIGN.md) · [Video](../../../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/video.mp4)
+- [Shots 1471171147 · Detail Tab Switch Morph Interaction](../../references/1471171147/DESIGN.md) · [Video](../../../library/by-app/Detail/shots/1703-detail-tab-switch-morph-interaction/video.mp4)

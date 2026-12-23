@@ -1,4 +1,4 @@
-# Motion 010 · Indicium AI by Justified Studio · Supporting image
+# Motion 4464665723 · Indicium AI by Justified Studio · Supporting image
 
 <img src="../../../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 010 · Indicium AI by Justified Studio](../../motion/010/DESIGN.md)
+- Supporting image · [Motion 4464665723 · Indicium AI by Justified Studio](../../references/4464665723/DESIGN.md)
 
 The identity centers on an isometric continuous-line prism and monospace system tags that cycle through data states like Complexity, Clarity, and Knowledge. Motion pairs 3D perspective tumbling of the core mark with rapid typewriter text shifts and tactile pill badge resizing across outdoor digital hoardings, totems, and mobile UI screens.
 

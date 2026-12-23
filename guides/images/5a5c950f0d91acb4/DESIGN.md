@@ -1,4 +1,4 @@
-# Shots 1438 · Google Photos Infinite Wiggly Circular Progress · Poster
+# Shots 1230323638 · Google Photos Infinite Wiggly Circular Progress · Poster
 
 <img src="../../../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1438 · Google Photos Infinite Wiggly Circular Progress](../../shots/1438/DESIGN.md)
+- Poster · [Shots 1230323638 · Google Photos Infinite Wiggly Circular Progress](../../references/1230323638/DESIGN.md)
 
 A circular loading indicator that combines continuous rotation with a fluid, organic morphing effect. Instead of a static ring, the stroke wiggles and changes shape as it spins, suggesting active processing or scanning. This organic motion feels less mechanical than a standard spinner, providing a more friendly and dynamic feedback loop for long-running background tasks like photo library indexing.
 

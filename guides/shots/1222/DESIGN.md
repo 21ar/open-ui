@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1222)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1699324748)
 
-# Shots 1222 · Family Accounts Mascot Animation
+# Shots 1699324748 · Family Accounts Mascot Animation
 
 [<img src="../../../library/by-app/Family/shots/1222-family-accounts-mascot-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1222-family-accounts-mascot-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Find My](../../apps/find-my-d0b5d1c1/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0707)
+[Open UI](../../../README.md) · [Find My](../../apps/find-my-d0b5d1c1/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1182500034)
 
-# Shots 0707 · Apple Find My Replace Battery Animation
+# Shots 1182500034 · Apple Find My Replace Battery Animation
 
 [<img src="../../../library/by-app/Find%20My/shots/0707-apple-find-my-replace-battery-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Find%20My/shots/0707-apple-find-my-replace-battery-animation/video.mp4)
 

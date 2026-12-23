@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0366)
+[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1245046330)
 
-# Shots 0366 · Outlook Tab Icon Animation on Swipes
+# Shots 1245046330 · Outlook Tab Icon Animation on Swipes
 
 [<img src="../../../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/video.mp4)
 

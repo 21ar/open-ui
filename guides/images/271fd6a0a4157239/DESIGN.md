@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Terreno Barrio Hotel](../../apps/terreno-barrio-hotel-7579086a/DESIGN.md)
-- Supporting image · [Motion 100 · Terreno Barrio Hotel by Studio Roses](../../motion/100/DESIGN.md)
+- Supporting image · [Motion 4527105249 · Terreno Barrio Hotel by Studio Roses](../../references/4527105249/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

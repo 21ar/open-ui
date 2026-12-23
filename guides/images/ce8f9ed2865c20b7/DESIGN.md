@@ -1,4 +1,4 @@
-# Motion 158 · Thesis by Studio Freight · Supporting image
+# Motion 4398177593 · Thesis by Studio Freight · Supporting image
 
 <img src="../../../library/by-app/Thesis/motion/158-thesis-by-studio-freight/image-1.png" width="320" alt="Reference">
 
@@ -8,9 +8,9 @@
 
 ## Context
 
-- Supporting image · [Motion 158 · Thesis by Studio Freight](../../motion/158/DESIGN.md)
-- Supporting image · [Motion 068 · Brex by Studio Freight](../../motion/068/DESIGN.md)
-- Supporting image · [Motion 065 · Perplexity Comet Browser by Studio Freight](../../motion/065/DESIGN.md)
+- Supporting image · [Motion 4398177593 · Thesis by Studio Freight](../../references/4398177593/DESIGN.md)
+- Supporting image · [Motion 4681734766 · Brex by Studio Freight](../../references/4681734766/DESIGN.md)
+- Supporting image · [Motion 4493638805 · Perplexity Comet Browser by Studio Freight](../../references/4493638805/DESIGN.md)
 
 The brand system for Thesis utilizes a signature neon yellow asterisk as a primary 3D mark, often shown rotating or extruding within minimalist architectural environments and digital displays. The motion language is built on rapid, rhythmic cuts that alternate between clean 3D mockups and raw, high-contrast black-and-white graphic patterns, including dot-matrix grids and dithered photographic textures.
 

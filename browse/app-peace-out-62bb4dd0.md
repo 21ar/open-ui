@@ -4,7 +4,7 @@
 
 # Peace Out
 
-[Read DESIGN.md](../guides/apps/peace-out-62bb4dd0/DESIGN.md)
+**Reference 2284969207** · [Read DESIGN.md](../guides/references/2284969207/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/video.mp4"><img src="../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peace-out-62bb4dd0.md"><strong>Peace Out</strong></a><br><a href="../browse/shots-19.md#entry-0412">Peace Out Timer Screen Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/video.mp4"><img src="../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-peace-out-62bb4dd0.md"><strong>Peace Out</strong></a><br><a href="../browse/shots-19.md#entry-1676497328">Peace Out Timer Screen Animation</a></td></tr>
 </table>
 

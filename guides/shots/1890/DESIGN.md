@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1890)
+[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1708496120)
 
-# Shots 1890 · Elevate Correct Answer Words Morph Interaction
+# Shots 1708496120 · Elevate Correct Answer Words Morph Interaction
 
 [<img src="../../../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/video.mp4)
 

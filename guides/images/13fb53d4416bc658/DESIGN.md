@@ -1,4 +1,4 @@
-# Shots 0159 · Not Boring Vibes Permissions · Poster
+# Shots 1934361177 · Not Boring Vibes Permissions · Poster
 
 <img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0159 · Not Boring Vibes Permissions](../../shots/0159/DESIGN.md)
+- Poster · [Shots 1934361177 · Not Boring Vibes Permissions](../../references/1934361177/DESIGN.md)
 
 The onboarding flow guides users through enabling motion permissions and setting up audio. It starts with a vibrant, gradient-filled activity icon that scales up and performs a smooth 3D flip on its vertical axis. Tapping the &#x27;Enable Activity&#x27; button triggers a loading spinner inside the button before prompting the native iOS permission dialog. Once dismissed, the screen transitions to a spatial audio setup page where a pair of minimalist headphones fades in and subtly rotates to convey depth.
 

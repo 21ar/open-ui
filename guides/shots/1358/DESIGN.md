@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1358)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1564737683)
 
-# Shots 1358 · Family Transfer Options Sheet Checkbox Interaction
+# Shots 1564737683 · Family Transfer Options Sheet Checkbox Interaction
 
 [<img src="../../../library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1358-family-transfer-options-sheet-checkbox-interaction/video.mp4)
 

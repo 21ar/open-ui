@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Eventbrite/motion/064-eventbrite-by-buck/video.mp4"><img src="../library/by-app/Eventbrite/motion/064-eventbrite-by-buck/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-eventbrite-e9e40074.md"><strong>Eventbrite</strong></a><br><a href="../browse/motion-2.md#entry-064">Eventbrite by BUCK</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Eventbrite/motion/064-eventbrite-by-buck/video.mp4"><img src="../library/by-app/Eventbrite/motion/064-eventbrite-by-buck/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-eventbrite-e9e40074.md"><strong>Eventbrite</strong></a><br><a href="../browse/motion-2.md#entry-4869709005">Eventbrite by BUCK</a></td></tr>
 </table>
 

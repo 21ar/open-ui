@@ -1,4 +1,4 @@
-# Motion 194 · One Daydream by Bandit® Branding &amp; Design Project · Poster
+# Motion 4803380835 · One Daydream by Bandit® Branding &amp; Design Project · Poster
 
 <img src="../../../library/by-app/One%20Daydream/motion/194-one-daydream-by-bandit-branding-design-project/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 194 · One Daydream by Bandit® Branding &amp; Design Project](../../motion/194/DESIGN.md)
+- Poster · [Motion 4803380835 · One Daydream by Bandit® Branding &amp; Design Project](../../references/4803380835/DESIGN.md)
 
 Bandit&#x27;s identity system for One Daydream pairs a quirky, variable-texture display wordmark, combining pixelated stems with smooth classical curves, with soft blush pinks, sky imagery, and reflective metallic finishes. Digital applications demonstrate fluid vertical scrolling through mobile lookbooks and packaging showcases, complemented by desktop cursor tracking across interactive typographic headlines. Merchandise extensions include die-cut acrylic keytags and a delicate line-icon suite featuring clouds, cosmic sparkles, and playful emblems that reinforce the agency&#x27;s ethereal yet contemporary tone.
 

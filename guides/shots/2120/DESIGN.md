@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2120)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1878214014)
 
-# Shots 2120 · Revolut Create Close Pocket Interaction
+# Shots 1878214014 · Revolut Create Close Pocket Interaction
 
 [<img src="../../../library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/2120-revolut-create-close-pocket-interaction/video.mp4)
 

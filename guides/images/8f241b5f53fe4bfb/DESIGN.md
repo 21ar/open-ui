@@ -1,4 +1,4 @@
-# Shots 0306 · Fold Onboarding Cards · Poster
+# Shots 1059463866 · Fold Onboarding Cards · Poster
 
 <img src="../../../library/by-app/Fold/shots/0306-fold-onboarding-cards/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0306 · Fold Onboarding Cards](../../shots/0306/DESIGN.md)
+- Poster · [Shots 1059463866 · Fold Onboarding Cards](../../references/1059463866/DESIGN.md)
 
 An onboarding flow featuring a horizontal carousel of colorful cards. Swiping left or right transitions between cards with a satisfying spring physics and subtle overshoot. Crucially, a small icon container positioned above the main heading morphs and animates its icon to match the currently active card, creating a highly cohesive and delightful transition.
 

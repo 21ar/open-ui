@@ -1,4 +1,4 @@
-# Motion 097 · Wyllow by Feely Studio · Supporting image
+# Motion 4987229892 · Wyllow by Feely Studio · Supporting image
 
 <img src="../../../library/by-app/Wyllow/motion/097-wyllow-by-feely-studio/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 097 · Wyllow by Feely Studio](../../motion/097/DESIGN.md)
+- Supporting image · [Motion 4987229892 · Wyllow by Feely Studio](../../references/4987229892/DESIGN.md)
 
 Wyllow&#x27;s brand identity centers around a friendly blobby &#x27;W&#x27; mascot set against a vibrant yellow and white color scheme with bold black typography. Across the showcase, character animation brings the mascot to life through bouncing and wiggling motions, alongside smooth wordmark morphing and snappy UI selection toggles.
 

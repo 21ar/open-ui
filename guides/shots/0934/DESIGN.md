@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tips](../../apps/tips-4cf1b54b/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0934)
+[Open UI](../../../README.md) · [Tips](../../apps/tips-4cf1b54b/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1073039619)
 
-# Shots 0934 · Tips Discover Apple Intelligence Animation
+# Shots 1073039619 · Tips Discover Apple Intelligence Animation
 
 [<img src="../../../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/video.mp4)
 

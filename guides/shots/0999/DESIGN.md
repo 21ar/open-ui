@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [StepsApp](../../apps/stepsapp-2d264837/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0999)
+[Open UI](../../../README.md) · [StepsApp](../../apps/stepsapp-2d264837/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1321893641)
 
-# Shots 0999 · StepsApp Splash
+# Shots 1321893641 · StepsApp Splash
 
 [<img src="../../../library/by-app/StepsApp/shots/0999-stepsapp-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/StepsApp/shots/0999-stepsapp-splash/video.mp4)
 

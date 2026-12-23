@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-2157)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1731209968)
 
-# Shots 2157 · Duolingo Year in Review Streak Card Animation
+# Shots 1731209968 · Duolingo Year in Review Streak Card Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2157-duolingo-year-in-review-streak-card-animation/video.mp4)
 

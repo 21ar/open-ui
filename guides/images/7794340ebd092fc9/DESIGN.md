@@ -1,4 +1,4 @@
-# Shots 1018 · Blinkit 2024 Badges Intro Sequence · Poster
+# Shots 1301567963 · Blinkit 2024 Badges Intro Sequence · Poster
 
 <img src="../../../library/by-app/Blinkit/shots/1018-blinkit-2024-badges-intro-sequence/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1018 · Blinkit 2024 Badges Intro Sequence](../../shots/1018/DESIGN.md)
+- Poster · [Shots 1301567963 · Blinkit 2024 Badges Intro Sequence](../../references/1301567963/DESIGN.md)
 
 This intro sequence for Blinkit&#x27;s 2024 Badges plays like a social media story, transitioning automatically through a series of typographic and color-blocked frames. It begins with a heavily blurred, shifting gradient background that sharpens into bold, centered text. Each frame transitions with custom color shifts, such as warm orange for &#x27;TRAVELLED&#x27; and soft purple for &#x27;COOKED&#x27;, accompanied by subtle star sparkles and particle effects. The sequence culminates in a vibrant yellow frame where circular 3D badge illustrations float, rotate, and scale up around the main title, creating a celebratory and gamified atmosphere.
 

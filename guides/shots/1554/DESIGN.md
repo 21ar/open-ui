@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1554)
+[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1564182425)
 
-# Shots 1554 · Namma Yatri Book Metro 3D Animation
+# Shots 1564182425 · Namma Yatri Book Metro 3D Animation
 
 [<img src="../../../library/by-app/Namma%20Yatri/shots/1554-namma-yatri-book-metro-3d-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Namma%20Yatri/shots/1554-namma-yatri-book-metro-3d-animation/video.mp4)
 

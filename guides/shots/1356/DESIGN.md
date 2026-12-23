@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1356)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1975833472)
 
-# Shots 1356 · Family Bottom Navigation Interaction
+# Shots 1975833472 · Family Bottom Navigation Interaction
 
 [<img src="../../../library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1356-family-directional-tabs-switching-interaction/video.mp4)
 

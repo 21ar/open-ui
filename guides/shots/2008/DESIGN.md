@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2008)
+[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1649654424)
 
-# Shots 2008 · Pool Widgets Size Swipe Interaction
+# Shots 1649654424 · Pool Widgets Size Swipe Interaction
 
 [<img src="../../../library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/video.mp4)
 

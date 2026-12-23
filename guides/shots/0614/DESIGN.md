@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-0614)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1934107458)
 
-# Shots 0614 · Zomato Image Preview Slider
+# Shots 1934107458 · Zomato Image Preview Slider
 
 [<img src="../../../library/by-app/Zomato/shots/0614-zomato-image-preview-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/0614-zomato-image-preview-slider/video.mp4)
 

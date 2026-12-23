@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-0099)
+[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1071088588)
 
-# Shots 0099 · Timepage Date Time Slider
+# Shots 1071088588 · Timepage Date Time Slider
 
 [<img src="../../../library/by-app/Timepage/shots/0099-timepage-date-time-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4)
 

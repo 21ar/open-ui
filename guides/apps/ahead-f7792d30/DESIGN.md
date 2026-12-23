@@ -8,6 +8,8 @@
 
 Ahead is an emotional intelligence app that helps users manage stress and anger through short daily steps. The navigation relies on playful mascot reactions, custom canvas drawing steps, and springy card carousels.
 
+**OpenUI reference:** 2837131402
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 9.32 s
@@ -16,26 +18,26 @@ Button (5) · Illustration (5) · Mascot (5) · Onboarding (5) · Setup (4) · T
 
 ## Input and response
 
-- [Shots 0137](../../shots/0137/DESIGN.md) · Tapping forward transitions the screen horizontally to an introduction page featuring floating, subtly wiggling emotion icons.
-- [Shots 0139](../../shots/0139/DESIGN.md) · On the stats screen, testimonial cards can be swiped horizontally with a springy, snapping carousel behavior.
-- [Shots 0142](../../shots/0142/DESIGN.md) · On the subsequent questionnaire screen, a custom slider styled as a bar graph allows the user to scrub horizontally.
-- [Shots 0485](../../shots/0485/DESIGN.md) · When the user is prompted with &#x27;Will you be back tomorrow?&#x27;, a prominent &#x27;Tap here&#x27; button appears next to the mascot.
+- [Shots 1365005768](../../references/1365005768/DESIGN.md) · Tapping forward transitions the screen horizontally to an introduction page featuring floating, subtly wiggling emotion icons.
+- [Shots 1317234982](../../references/1317234982/DESIGN.md) · On the stats screen, testimonial cards can be swiped horizontally with a springy, snapping carousel behavior.
+- [Shots 1715727965](../../references/1715727965/DESIGN.md) · On the subsequent questionnaire screen, a custom slider styled as a bar graph allows the user to scrub horizontally.
+- [Shots 1835992150](../../references/1835992150/DESIGN.md) · When the user is prompted with &#x27;Will you be back tomorrow?&#x27;, a prominent &#x27;Tap here&#x27; button appears next to the mascot.
 
 ## Patterns to study
 
-### [Ahead Analyzing Profile](../../shots/0145/DESIGN.md)
+### [Ahead Analyzing Profile](../../references/1322221437/DESIGN.md)
 
 [<img src="../../../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4)
 
 The interaction begins with a loading screen where three progress bars (&#x27;Profile&#x27;, &#x27;Goals&#x27;, and &#x27;Personalization&#x27;) fill sequentially to 100% while a playful purple mascot juggles above. Once complete, the screen transitions to the &#x27;Your emotional profile&#x27; screen. Here, a radar chart&#x27;s data polygon dynamically expands outward from the center with a springy bounce. Simultaneously, the content below, including a mini mascot, highlight cards with colorful badges, and a primary &#x27;Continue&#x27; button, fades and slides up into place.
 
-### [Ahead Splash and Promise](../../shots/0137/DESIGN.md)
+### [Ahead Splash and Promise](../../references/1365005768/DESIGN.md)
 
 [<img src="../../../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4)
 
 The interaction begins with a calming splash screen where a cute purple ghost mascot and sun gently pulse to simulate breathing. Tapping forward transitions the screen horizontally to an introduction page featuring floating, subtly wiggling emotion icons. The next step presents a commitment screen where the user must physically draw a checkmark on a canvas to unlock the primary action button, which then triggers a smooth slide transition to the next state.
 
-### [Ahead Quit the App Nudge](../../shots/0485/DESIGN.md)
+### [Ahead Quit the App Nudge](../../references/1835992150/DESIGN.md)
 
 [<img src="../../../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4)
 
@@ -53,8 +55,8 @@ Frequently sampled colors across the clips include `#FDFBFE` `#382A8A` `#FAF7FB`
 
 ## All examples
 
-- [Shots 0485 · Ahead Quit the App Nudge](../../shots/0485/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4)
-- [Shots 0145 · Ahead Analyzing Profile](../../shots/0145/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4)
-- [Shots 0142 · Ahead Onboarding Slider](../../shots/0142/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/video.mp4)
-- [Shots 0139 · Ahead Stats to Commit to Pricing](../../shots/0139/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0139-ahead-stats-to-commit-to-pricing/video.mp4)
-- [Shots 0137 · Ahead Splash and Promise](../../shots/0137/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4)
+- [Shots 1835992150 · Ahead Quit the App Nudge](../../references/1835992150/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4)
+- [Shots 1322221437 · Ahead Analyzing Profile](../../references/1322221437/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4)
+- [Shots 1715727965 · Ahead Onboarding Slider](../../references/1715727965/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/video.mp4)
+- [Shots 1317234982 · Ahead Stats to Commit to Pricing](../../references/1317234982/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0139-ahead-stats-to-commit-to-pricing/video.mp4)
+- [Shots 1365005768 · Ahead Splash and Promise](../../references/1365005768/DESIGN.md) · [Video](../../../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4)

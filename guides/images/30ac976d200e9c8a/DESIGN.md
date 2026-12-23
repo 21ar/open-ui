@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Hermeus](../../apps/hermeus-81031876/DESIGN.md)
-- Supporting image · [App Sites 089 · Hermeus Text Reaction Effect Interaction](../../appsites/089/DESIGN.md)
+- Supporting image · [App Sites 3237013852 · Hermeus Text Reaction Effect Interaction](../../references/3237013852/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

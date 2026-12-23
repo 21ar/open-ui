@@ -14,11 +14,11 @@ Blue (1) · Food (1) · Handdrawn (1) · Identity (1) · Illustration (1) · Lin
 
 ## Input and response
 
-- [Motion 106](../../motion/106/DESIGN.md) · Motion is defined by a rhythmic, staccato editing style where individual letters of the wordmark flicker and pulse, while a vertical filmstrip of hand-drawn characters and food items scrolls continuously.
+- [Motion 4560214465](../../references/4560214465/DESIGN.md) · Motion is defined by a rhythmic, staccato editing style where individual letters of the wordmark flicker and pulse, while a vertical filmstrip of hand-drawn characters and food items scrolls continuously.
 
 ## Patterns to study
 
-### [P.A.C. by Polar](../../motion/106/DESIGN.md)
+### [P.A.C. by Polar](../../references/4560214465/DESIGN.md)
 
 [<img src="../../../library/by-app/P.A.C/motion/106-p-a-c-by-polar/image-1.png" width="184" alt="Reference">](../../../library/by-app/P.A.C/motion/106-p-a-c-by-polar/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#2A60E3` `#A7A39E` `#EAEBEA`
 
 ## All examples
 
-- [Motion 106 · P.A.C. by Polar](../../motion/106/DESIGN.md) · [Video](../../../library/by-app/P.A.C/motion/106-p-a-c-by-polar/video.mp4)
+- [Motion 4560214465 · P.A.C. by Polar](../../references/4560214465/DESIGN.md) · [Video](../../../library/by-app/P.A.C/motion/106-p-a-c-by-polar/video.mp4)

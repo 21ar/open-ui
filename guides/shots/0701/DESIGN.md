@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0701)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1979564102)
 
-# Shots 0701 · CRED Slide to Unlock Interaction
+# Shots 1979564102 · CRED Slide to Unlock Interaction
 
 [<img src="../../../library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0701-cred-slide-to-unlock-interaction/video.mp4)
 

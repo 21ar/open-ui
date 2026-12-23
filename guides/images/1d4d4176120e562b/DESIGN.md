@@ -1,4 +1,4 @@
-# Shots 0845 · MD Vinyl Player Next Song Interaction · Poster
+# Shots 1915608423 · MD Vinyl Player Next Song Interaction · Poster
 
 <img src="../../../library/by-app/MD%20Vinyl/shots/0845-md-vinyl-player-next-song-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0845 · MD Vinyl Player Next Song Interaction](../../shots/0845/DESIGN.md)
+- Poster · [Shots 1915608423 · MD Vinyl Player Next Song Interaction](../../references/1915608423/DESIGN.md)
 
 When the user taps the next song button, the tonearm realistically lifts off the spinning vinyl record and swings back to its resting position. Simultaneously, the current vinyl record fades out, revealing the blurred background. A new vinyl record then fades and scales into view, and the tonearm smoothly swings back onto the record to resume playback. The entire sequence mimics the physical mechanics of a real record player, creating a tactile and premium music-listening experience.
 

@@ -1,4 +1,4 @@
-# Shots 0889 · MakeMyTrip App Logo Splash Animation · Poster
+# Shots 1738121114 · MakeMyTrip App Logo Splash Animation · Poster
 
 <img src="../../../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0889 · MakeMyTrip App Logo Splash Animation](../../shots/0889/DESIGN.md)
+- Poster · [Shots 1738121114 · MakeMyTrip App Logo Splash Animation](../../references/1738121114/DESIGN.md)
 
 The splash screen starts with a solid red background and a centered white handwritten logo. A circular loading spinner and celebratory tagline fade in at the bottom. Once loading is complete, the logo rapidly scales up to fill the entire screen, acting as a transition mask to reveal the next view.
 

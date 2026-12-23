@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Days](../../apps/days-f6bb0f46/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0579)
+[Open UI](../../../README.md) · [Days](../../apps/days-f6bb0f46/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1573999768)
 
-# Shots 0579 · Days Custom App Icon Animation
+# Shots 1573999768 · Days Custom App Icon Animation
 
 [<img src="../../../library/by-app/Days/shots/0579-days-custom-app-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Days/shots/0579-days-custom-app-icon-animation/video.mp4)
 

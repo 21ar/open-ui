@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BON](../../apps/bon-eb686c39/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1786)
+[Open UI](../../../README.md) · [BON](../../apps/bon-eb686c39/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1017480859)
 
-# Shots 1786 · BON Splash
+# Shots 1017480859 · BON Splash
 
 [<img src="../../../library/by-app/BON/shots/1786-bon-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/BON/shots/1786-bon-splash/video.mp4)
 

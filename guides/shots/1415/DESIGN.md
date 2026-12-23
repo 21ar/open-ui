@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1415)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1148753548)
 
-# Shots 1415 · Uber One Splash
+# Shots 1148753548 · Uber One Splash
 
 [<img src="../../../library/by-app/Uber/shots/1415-uber-one-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/1415-uber-one-splash/video.mp4)
 

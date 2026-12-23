@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atoms](../../apps/atoms-f53a9828/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0059)
+[Open UI](../../../README.md) · [Atoms](../../apps/atoms-f53a9828/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1779941604)
 
-# Shots 0059 · Atoms Splash
+# Shots 1779941604 · Atoms Splash
 
 [<img src="../../../library/by-app/Atoms/shots/0059-atoms-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Atoms/shots/0059-atoms-splash/video.mp4)
 

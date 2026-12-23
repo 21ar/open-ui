@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wiwa](../../apps/wiwa-f0b28bdb/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-192)
+[Open UI](../../../README.md) · [Wiwa](../../apps/wiwa-f0b28bdb/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4476935562)
 
-# Motion 192 · Wiwa by Luna Lunares
+# Motion 4476935562 · Wiwa by Luna Lunares
 
 [<img src="../../../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/image-2.png" width="260" alt="Reference">](../../../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1150 · Unfold Customize Bio Sites Intro Animation · Poster
+# Shots 1352229880 · Unfold Customize Bio Sites Intro Animation · Poster
 
 <img src="../../../library/by-app/Unfold/shots/1150-unfold-customize-bio-sites-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1150 · Unfold Customize Bio Sites Intro Animation](../../shots/1150/DESIGN.md)
+- Poster · [Shots 1352229880 · Unfold Customize Bio Sites Intro Animation](../../references/1352229880/DESIGN.md)
 
 This intro sequence begins with a central card previewing a bio site that automatically transitions its theme and background color. It then triggers a fanning animation where multiple styled cards slide out from behind the main preview, showcasing design variety.
 

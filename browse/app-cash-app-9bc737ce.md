@@ -4,7 +4,7 @@
 
 # Cash App
 
-[Read DESIGN.md](../guides/apps/cash-app-9bc737ce/DESIGN.md)
+**Reference 2858088679** · [Read DESIGN.md](../guides/references/2858088679/DESIGN.md)
 
 
 ```text
@@ -12,7 +12,7 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4"><img src="../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/shots-76.md#entry-2182">Cash App Lock Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4"><img src="../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/appsites.md#entry-037">Cash App 3D Card Spin on Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4"><img src="../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/appsites.md#entry-033">Cash App Canvas Scroll Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/motion/061-cash-app/video.mp4"><img src="../library/by-app/Cash%20App/motion/061-cash-app/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/motion-2.md#entry-061">Cash App</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4"><img src="../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/shots-76.md#entry-1183069635">Cash App Lock Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4"><img src="../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/appsites.md#entry-3213771819">Cash App 3D Card Spin on Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4"><img src="../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/appsites.md#entry-3197234573">Cash App Canvas Scroll Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cash%20App/motion/061-cash-app/video.mp4"><img src="../library/by-app/Cash%20App/motion/061-cash-app/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-cash-app-9bc737ce.md"><strong>Cash App</strong></a><br><a href="../browse/motion-2.md#entry-4010567736">Cash App</a></td></tr>
 </table>
 

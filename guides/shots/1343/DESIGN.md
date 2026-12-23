@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1343)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1355370930)
 
-# Shots 1343 · Duolingo Gems for Streak Chest Pop Animation
+# Shots 1355370930 · Duolingo Gems for Streak Chest Pop Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1343-duolingo-gems-for-streak-chest-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1343-duolingo-gems-for-streak-chest-pop-animation/video.mp4)
 

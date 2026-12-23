@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gist](../../apps/gist-46f80905/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0116)
+[Open UI](../../../README.md) · [Gist](../../apps/gist-46f80905/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1043615038)
 
-# Shots 0116 · Gist Onboarding
+# Shots 1043615038 · Gist Onboarding
 
 [<img src="../../../library/by-app/Gist/shots/0116-gist-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gist/shots/0116-gist-onboarding/video.mp4)
 

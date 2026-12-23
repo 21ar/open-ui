@@ -1,4 +1,4 @@
-# Shots 1046 · Stompers Intro · Poster
+# Shots 1020049997 · Stompers Intro · Poster
 
 <img src="../../../library/by-app/Stompers/shots/1046-stompers-intro/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1046 · Stompers Intro](../../shots/1046/DESIGN.md)
+- Poster · [Shots 1020049997 · Stompers Intro](../../references/1020049997/DESIGN.md)
 
 Upon app launch, a retro concentric circle graphic morphs and scales outward to reveal a looping cartoon walking animation. Foreground foliage scrolls past to create depth, while the logo scales up and a subtitle fades in.
 

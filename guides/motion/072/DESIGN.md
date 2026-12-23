@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Univers](../../apps/univers-08771266/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-072)
+[Open UI](../../../README.md) · [Univers](../../apps/univers-08771266/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4762110677)
 
-# Motion 072 · Univers by Pentagram
+# Motion 4762110677 · Univers by Pentagram
 
 [<img src="../../../library/by-app/Univers/motion/072-univers-by-pentagram/image-2.png" width="260" alt="Reference">](../../../library/by-app/Univers/motion/072-univers-by-pentagram/video.mp4)
 

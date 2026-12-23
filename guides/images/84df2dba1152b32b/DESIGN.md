@@ -1,4 +1,4 @@
-# Shots 1239 · Slice Splash Intro · Poster
+# Shots 1397623368 · Slice Splash Intro · Poster
 
 <img src="../../../library/by-app/Slice/shots/1239-slice-splash-intro/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1239 · Slice Splash Intro](../../shots/1239/DESIGN.md)
+- Poster · [Shots 1397623368 · Slice Splash Intro](../../references/1397623368/DESIGN.md)
 
 This intro sequence for the slice app automatically cycles through key value propositions. Each transition features a 3D isometric illustration sliding vertically out of and into a bed of stylized purple clouds. Simultaneously, the central text crossfades to update the message. An airship floats across the screen, adding secondary motion and depth. The background clouds and foreground elements create a parallax effect, while the &#x27;Get started&#x27; button remains fixed at the bottom.
 

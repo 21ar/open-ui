@@ -1,4 +1,4 @@
-# App Sites 006 · Stripe Press 3D Book Stack Morph Interaction · Poster
+# App Sites 3021288414 · Stripe Press 3D Book Stack Morph Interaction · Poster
 
 <img src="../../../library/by-app/Stripe%20Press/appsites/006-stripe-press-3d-book-stack-morph-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 006 · Stripe Press 3D Book Stack Morph Interaction](../../appsites/006/DESIGN.md)
+- Poster · [App Sites 3021288414 · Stripe Press 3D Book Stack Morph Interaction](../../references/3021288414/DESIGN.md)
 
 On Stripe Press mobile website, a hero 3D rendered book seamlessly rotates, flattens, and shifts into a stacked deck list of books as the user scrolls. The transformation smoothly bridges WebGL canvas 3D object rendering with structured UI card navigation.
 

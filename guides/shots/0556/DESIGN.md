@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0556)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1064423279)
 
-# Shots 0556 · Lake Splash
+# Shots 1064423279 · Lake Splash
 
 [<img src="../../../library/by-app/Lake/shots/0556-lake-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/0556-lake-splash/video.mp4)
 

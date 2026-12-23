@@ -1,4 +1,4 @@
-# Shots 0338 · Google Chrome Pull Down to Reload and New Tab · Poster
+# Shots 1832147650 · Google Chrome Pull Down to Reload and New Tab · Poster
 
 <img src="../../../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0338 · Google Chrome Pull Down to Reload and New Tab](../../shots/0338/DESIGN.md)
+- Poster · [Shots 1832147650 · Google Chrome Pull Down to Reload and New Tab](../../references/1832147650/DESIGN.md)
 
 This interaction showcases Google Chrome&#x27;s elegant pull-to-action gesture on iOS. Dragging down from the top of the page reveals three options: New Tab (+), Reload (circular arrow), and Close Tab (X). As the user drags downward, these elements slide and fade into view. Sliding horizontally scrubs the selection, causing a fluid gray circular background to morph and slide between the icons, accompanied by a fading text label indicating the active action. Releasing the drag triggers the highlighted action with a snappy transition.
 

@@ -1,4 +1,4 @@
-# Shots 1529 · Cassette Pick VHS Slide Interaction · Poster
+# Shots 1936996608 · Cassette Pick VHS Slide Interaction · Poster
 
 <img src="../../../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1529 · Cassette Pick VHS Slide Interaction](../../shots/1529/DESIGN.md)
+- Poster · [Shots 1936996608 · Cassette Pick VHS Slide Interaction](../../references/1936996608/DESIGN.md)
 
 When a user taps a VHS tape card from the grid, the card animates upwards, rotating and scaling to align perfectly with the slot of a skeuomorphic VHS player. The motion uses spring physics to simulate the physical resistance and &#x27;click&#x27; of inserting a tape. Once inserted, the player&#x27;s interface activates, transitioning the screen to a playback mode with retro controls. This shared-element transition bridges the gap between selection and playback through a tactile, physical metaphor.
 

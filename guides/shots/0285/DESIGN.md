@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Vantage](../../apps/vantage-edeabd85/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0285)
+[Open UI](../../../README.md) · [Vantage](../../apps/vantage-edeabd85/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1500809521)
 
-# Shots 0285 · Vantage Splash
+# Shots 1500809521 · Vantage Splash
 
 [<img src="../../../library/by-app/Vantage/shots/0285-vantage-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Vantage/shots/0285-vantage-splash/video.mp4)
 

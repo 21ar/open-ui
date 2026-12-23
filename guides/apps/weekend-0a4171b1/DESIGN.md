@@ -14,7 +14,7 @@ Advertising (1) · Billboard (1) · Black (1) · Consumer Brands (1) · Editoria
 
 ## Patterns to study
 
-### [Weekend by Jekyll](../../motion/138/DESIGN.md)
+### [Weekend by Jekyll](../../references/4357794771/DESIGN.md)
 
 [<img src="../../../library/by-app/Weekend/motion/138-weekend-by-jekyll/image-2.png" width="184" alt="Reference">](../../../library/by-app/Weekend/motion/138-weekend-by-jekyll/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#83AAD3` `#F5EB6E` `#E1D948`
 
 ## All examples
 
-- [Motion 138 · Weekend by Jekyll](../../motion/138/DESIGN.md) · [Video](../../../library/by-app/Weekend/motion/138-weekend-by-jekyll/video.mp4)
+- [Motion 4357794771 · Weekend by Jekyll](../../references/4357794771/DESIGN.md) · [Video](../../../library/by-app/Weekend/motion/138-weekend-by-jekyll/video.mp4)

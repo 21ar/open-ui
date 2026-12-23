@@ -1,4 +1,4 @@
-# Shots 0415 · CRED Distance Picker Slider · Poster
+# Shots 1150393508 · CRED Distance Picker Slider · Poster
 
 <img src="../../../library/by-app/CRED/shots/0415-cred-distance-picker-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0415 · CRED Distance Picker Slider](../../shots/0415/DESIGN.md)
+- Poster · [Shots 1150393508 · CRED Distance Picker Slider](../../references/1150393508/DESIGN.md)
 
 This interaction features a horizontal ruler-style distance picker used during car setup. As the user drags or scrubs the ruler left and right, the numeric readout updates dynamically. Crucially, the wheels of the static car illustration rotate in real-time, matching the speed and direction of the scroll. The ruler ticks and numbers fade out towards the edges, and the slider snaps smoothly to a stop with a subtle spring easing when released.
 

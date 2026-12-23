@@ -1,4 +1,4 @@
-# Shots 1281 · Not Boring Camera Colorway Picker Interaction · Poster
+# Shots 1889615784 · Not Boring Camera Colorway Picker Interaction · Poster
 
 <img src="../../../library/by-app/Not%20Boring%20Camera/shots/1281-not-boring-camera-colorway-picker-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1281 · Not Boring Camera Colorway Picker Interaction](../../shots/1281/DESIGN.md)
+- Poster · [Shots 1889615784 · Not Boring Camera Colorway Picker Interaction](../../references/1889615784/DESIGN.md)
 
 The onboarding sequence transitions from permissions to a theme selection screen. The header text fades and slides, followed by a staggered, spring-loaded entrance of six colorful option cards. A primary action button slides up from the bottom with a subtle bounce. Tapping a colorway card triggers a responsive, springy scale-down and scale-up press state, providing instant tactile feedback to the user&#x27;s selection.
 

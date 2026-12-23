@@ -1,4 +1,4 @@
-# Shots 1304 · Honk Rage Tap Emoji Spam Interaction · Poster
+# Shots 1325771388 · Honk Rage Tap Emoji Spam Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1304-honk-rage-tap-emoji-spam-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1304 · Honk Rage Tap Emoji Spam Interaction](../../shots/1304/DESIGN.md)
+- Poster · [Shots 1325771388 · Honk Rage Tap Emoji Spam Interaction](../../references/1325771388/DESIGN.md)
 
 When a user rapidly taps emojis in the picker, the app triggers a full-screen particle explosion. Dozens of the selected emojis shoot upwards from the keyboard area, scaling up, rotating, and floating towards the top of the screen. The emojis bounce and scatter across the interface, creating a dense, chaotic fountain effect. As they reach the top, they fade out and shrink, leaving the interface clean again. This high-energy interaction provides instant, playful feedback for expressive messaging.
 

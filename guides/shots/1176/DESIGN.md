@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Moonlitt](../../apps/moonlitt-028c01fa/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1176)
+[Open UI](../../../README.md) · [Moonlitt](../../apps/moonlitt-028c01fa/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1584867880)
 
-# Shots 1176 · Moonlitt Swipe to Reveal Bottom Actions Interaction
+# Shots 1584867880 · Moonlitt Swipe to Reveal Bottom Actions Interaction
 
 [<img src="../../../library/by-app/Moonlitt/shots/1176-moonlitt-swipe-to-reveal-bottom-actions-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Moonlitt/shots/1176-moonlitt-swipe-to-reveal-bottom-actions-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0975 · Monopoly Go Tooltip Spotlight Animation · Poster
+# Shots 1964119478 · Monopoly Go Tooltip Spotlight Animation · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0975-monopoly-go-tooltip-spotlight-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0975 · Monopoly Go Tooltip Spotlight Animation](../../shots/0975/DESIGN.md)
+- Poster · [Shots 1964119478 · Monopoly Go Tooltip Spotlight Animation](../../references/1964119478/DESIGN.md)
 
 Upon collecting a reward, the game board dims with a dark overlay, leaving only the newly filled reward slot highlighted. Simultaneously, the Mr. Monopoly mascot slides in from the left while a speech bubble tooltip scales up with a subtle spring bounce. The tutorial text then fades in to guide the player on how to collect rewards.
 

@@ -1,4 +1,4 @@
-# Shots 1494 · Google Add Widget Animation · Poster
+# Shots 1946671638 · Google Add Widget Animation · Poster
 
 <img src="../../../library/by-app/Google/shots/1494-google-add-widget-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1494 · Google Add Widget Animation](../../shots/1494/DESIGN.md)
+- Poster · [Shots 1946671638 · Google Add Widget Animation](../../references/1946671638/DESIGN.md)
 
 This onboarding animation guides users through two methods of adding a Google widget. The first sequence follows the standard iOS path: a long-press on the home screen triggers jiggle mode, followed by navigating the widget gallery. The second sequence showcases a more integrated approach where long-pressing the Google app icon itself opens a context menu, allowing the icon to fluidly morph and expand into a functional search widget. The motion is characterized by authentic iOS-style spring physics, subtle wiggles, and smooth scaling transitions that maintain spatial consistency.
 

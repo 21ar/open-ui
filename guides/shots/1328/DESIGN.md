@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1328)
+[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1649501807)
 
-# Shots 1328 · Not Boring Camera Customize Camera Morph Interaction
+# Shots 1649501807 · Not Boring Camera Customize Camera Morph Interaction
 
 [<img src="../../../library/by-app/Not%20Boring%20Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Camera/shots/1328-not-boring-camera-customize-camera-morph-interaction/video.mp4)
 

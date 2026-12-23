@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1631)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1312027121)
 
-# Shots 1631 · Airbnb Media Morph Preview Scale Interaction
+# Shots 1312027121 · Airbnb Media Morph Preview Scale Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1631-airbnb-media-morph-preview-scale-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1797 · Duolingo Duo Pop from Mascot Head Animation · Poster
+# Shots 1591731778 · Duolingo Duo Pop from Mascot Head Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1797 · Duolingo Duo Pop from Mascot Head Animation](../../shots/1797/DESIGN.md)
+- Poster · [Shots 1591731778 · Duolingo Duo Pop from Mascot Head Animation](../../references/1591731778/DESIGN.md)
 
 When the user successfully completes a chess puzzle by dragging their knight to capture the rook, a success state is triggered. Duo the owl dynamically pops up from behind Oscar&#x27;s head with a playful, springy overshoot and slight rotation. Simultaneously, the speech bubble updates its text to explain the concept of &#x27;having the advantage&#x27;.
 

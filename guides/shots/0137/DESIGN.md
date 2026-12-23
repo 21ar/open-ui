@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0137)
+[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1365005768)
 
-# Shots 0137 · Ahead Splash and Promise
+# Shots 1365005768 · Ahead Splash and Promise
 
 [<img src="../../../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 2173 · Arc Search Sign Up On Computer Smiley Animation · Poster
+# Shots 1310750876 · Arc Search Sign Up On Computer Smiley Animation · Poster
 
 <img src="../../../library/by-app/Arc%20Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2173 · Arc Search Sign Up On Computer Smiley Animation](../../shots/2173/DESIGN.md)
+- Poster · [Shots 1310750876 · Arc Search Sign Up On Computer Smiley Animation](../../references/1310750876/DESIGN.md)
 
 A minimalist onboarding screen displaying a blue smiley face logo above the main title Sign up on your computer first. Instructional body copy directs users to visit arc.net on Mac or Windows to create an account, accompanied by a clean Go back button anchored at the bottom. The view remains completely still across all frames with no animated transitions.
 

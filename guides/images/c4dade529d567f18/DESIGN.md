@@ -1,4 +1,4 @@
-# Motion 084 · Avril Supermarché by Caserne · Poster
+# Motion 4848884022 · Avril Supermarché by Caserne · Poster
 
 <img src="../../../library/by-app/Avril%20Supermarch%C3%A9/motion/084-avril-supermarche-by-caserne/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 084 · Avril Supermarché by Caserne](../../motion/084/DESIGN.md)
+- Poster · [Motion 4848884022 · Avril Supermarché by Caserne](../../references/4848884022/DESIGN.md)
 
 Caserne&#x27;s visual refresh centers around botanical serif details, rich vegetable illustrations, and typographic puns rendered in warm terracotta, lime, and forest green palettes. Kinetic typography smoothly traces infinity-curved paths while product packshots and cycling flavor labels lock into an upbeat, rhythmic showcase of fresh supermarket culture.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0440)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1284323688)
 
-# Shots 0440 · Family Splash
+# Shots 1284323688 · Family Splash
 
 [<img src="../../../library/by-app/Family/shots/0440-family-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0440-family-splash/video.mp4)
 

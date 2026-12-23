@@ -1,4 +1,4 @@
-# Shots 2079 · Wabi Soothing Loading Fade Reveal Animation · Poster
+# Shots 1384130786 · Wabi Soothing Loading Fade Reveal Animation · Poster
 
 <img src="../../../library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2079 · Wabi Soothing Loading Fade Reveal Animation](../../shots/2079/DESIGN.md)
+- Poster · [Shots 1384130786 · Wabi Soothing Loading Fade Reveal Animation](../../references/1384130786/DESIGN.md)
 
 Upon tapping the Next button, the interface transitions into a meditative loading state. A soft, vibrant gradient background fades in, featuring a central glowing orb and a subtle pulse effect. Status text reading Learning about you... appears and then smoothly crossfades into a second message, Suggesting wabis for you.... The entire scene then blurs and fades out as the next screen, Suggested for you, resolves into view, revealing a grid of selectable cards.
 

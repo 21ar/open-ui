@@ -1,4 +1,4 @@
-# Shots 2028 · Duolingo Foam Finger Mascot Combo Animation · Poster
+# Shots 1211636507 · Duolingo Foam Finger Mascot Combo Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2028-duolingo-foam-finger-mascot-combo-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2028 · Duolingo Foam Finger Mascot Combo Animation](../../shots/2028/DESIGN.md)
+- Poster · [Shots 1211636507 · Duolingo Foam Finger Mascot Combo Animation](../../references/1211636507/DESIGN.md)
 
 Following lesson completion, the screen transitions to a combo celebration screen. Duolingo&#x27;s mascot Duo is displayed holding a number-one foam finger and winking while sparkle particles gently twinkle around it. Below the combo header, reward and stat cards stagger in from the bottom with spring physics, featuring an animated counter for XP calculation alongside combo and speed badges, before settling above the bottom primary action button.
 

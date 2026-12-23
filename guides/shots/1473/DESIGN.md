@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1473)
+[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1200646487)
 
-# Shots 1473 · Slack Pinch to Summarize Interaction
+# Shots 1200646487 · Slack Pinch to Summarize Interaction
 
 [<img src="../../../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slack/shots/1473-slack-pinch-to-summarize-interaction/video.mp4)
 

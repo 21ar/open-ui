@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Qalta](../../apps/qalta-d739219a/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1760)
+[Open UI](../../../README.md) · [Qalta](../../apps/qalta-d739219a/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1222287268)
 
-# Shots 1760 · Qalta Category Slider Money Flip Toggle Expense Income Interaction
+# Shots 1222287268 · Qalta Category Slider Money Flip Toggle Expense Income Interaction
 
 [<img src="../../../library/by-app/Qalta/shots/1760-qalta-category-slider-money-flip-toggle-expense-income-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Qalta/shots/1760-qalta-category-slider-money-flip-toggle-expense-income-interaction/video.mp4)
 

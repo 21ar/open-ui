@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Tabbbb](../../apps/tabbbb-449f5922/DESIGN.md)
-- Supporting image · [Motion 134 · Tabbbb by M-N Associates](../../motion/134/DESIGN.md)
+- Supporting image · [Motion 4953974251 · Tabbbb by M-N Associates](../../references/4953974251/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

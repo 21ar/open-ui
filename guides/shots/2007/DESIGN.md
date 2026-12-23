@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pico Cam](../../apps/pico-cam-dfdc3016/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2007)
+[Open UI](../../../README.md) · [Pico Cam](../../apps/pico-cam-dfdc3016/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1349404486)
 
-# Shots 2007 · Pico Cam Shake and Swipe Coach Mark Animation
+# Shots 1349404486 · Pico Cam Shake and Swipe Coach Mark Animation
 
 [<img src="../../../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4)
 

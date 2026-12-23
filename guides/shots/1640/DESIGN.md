@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1640)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1401417897)
 
-# Shots 1640 · Perplexity Conversation Word Sentence Audio Interaction
+# Shots 1401417897 · Perplexity Conversation Word Sentence Audio Interaction
 
 [<img src="../../../library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/1640-perplexity-conversation-word-sentence-audio-interaction/video.mp4)
 

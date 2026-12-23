@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [855-HOW-TO-QUIT](../../apps/855-how-to-quit-f173079a/DESIGN.md)
-- Supporting image · [Motion 015 · 855-HOW-TO-QUIT by Raw Materials](../../motion/015/DESIGN.md)
+- Supporting image · [Motion 4667708716 · 855-HOW-TO-QUIT by Raw Materials](../../references/4667708716/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

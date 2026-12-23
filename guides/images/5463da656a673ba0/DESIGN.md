@@ -1,4 +1,4 @@
-# Shots 0175 · Waterllama Goal Finished Celebration · Poster
+# Shots 1554777421 · Waterllama Goal Finished Celebration · Poster
 
 <img src="../../../library/by-app/Waterllama/shots/0175-waterllama-goal-finished-celebration/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0175 · Waterllama Goal Finished Celebration](../../shots/0175/DESIGN.md)
+- Poster · [Shots 1554777421 · Waterllama Goal Finished Celebration](../../references/1554777421/DESIGN.md)
 
 Upon reaching the daily hydration goal, the app triggers a vibrant celebration. The flat blue mascot silhouette morphs and expands into a fully illustrated, colorful giraffe. Simultaneously, colorful confetti bursts and floats down the screen. A &#x27;Celebrate Your Day&#x27; promotional card slides in from the bottom left. Tapping this card opens a share sheet where the preview card scales up and social sharing buttons slide up from the bottom in a staggered sequence.
 

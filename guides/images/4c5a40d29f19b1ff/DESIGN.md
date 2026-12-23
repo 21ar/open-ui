@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Skiper UI](../../apps/skiper-ui-6116ee62/DESIGN.md)
-- Supporting image · [App Sites 004 · Skiper UI Accordion Interaction](../../appsites/004/DESIGN.md)
+- Supporting image · [App Sites 3474951791 · Skiper UI Accordion Interaction](../../references/3474951791/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

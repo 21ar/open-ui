@@ -1,4 +1,4 @@
-# Motion 122 · L’Artista by Hochburg · Poster
+# Motion 4949303846 · L’Artista by Hochburg · Poster
 
 <img src="../../../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 122 · L’Artista by Hochburg](../../motion/122/DESIGN.md)
+- Poster · [Motion 4949303846 · L’Artista by Hochburg](../../references/4949303846/DESIGN.md)
 
 The brand identity for L’Artista utilizes a vibrant red, black, and white palette to create a raw, urban aesthetic. The motion design features a fluid script logo that draws itself onto the screen, contrasted by heavy, blocky sans-serif typography that slides and flickers across high-contrast food and lifestyle imagery. The reel uses fast-paced, rhythmic cuts to showcase the identity across pizza boxes, apparel, and digital posters, emphasizing a &#x27;punk&#x27; attitude within the culinary space.
 

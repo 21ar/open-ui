@@ -1,4 +1,4 @@
-# Motion 148 · Nurture by Under After · Poster
+# Motion 4174531300 · Nurture by Under After · Poster
 
 <img src="../../../library/by-app/Nurture/motion/148-nurture-by-under-after/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 148 · Nurture by Under After](../../motion/148/DESIGN.md)
+- Poster · [Motion 4174531300 · Nurture by Under After](../../references/4174531300/DESIGN.md)
 
 This brand identity uses a grid-based visual language where macro shots of leaves, bees, and flowers are fragmented into blocky, glitch-inspired patterns. The motion design employs rapid rhythmic cuts and pixel-displacement transitions to bridge the gap between biological life and digital data, applied across apparel and cinematic environmental scenes.
 

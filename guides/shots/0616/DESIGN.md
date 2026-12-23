@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Y-Pod](../../apps/y-pod-bbbf2468/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0616)
+[Open UI](../../../README.md) · [Y-Pod](../../apps/y-pod-bbbf2468/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1980081694)
 
-# Shots 0616 · Y-Pod Rainbow Mesh Gradient Effect
+# Shots 1980081694 · Y-Pod Rainbow Mesh Gradient Effect
 
 [<img src="../../../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/image-0.png" width="260" alt="Reference">](../../../library/by-app/Y-Pod/shots/0616-y-pod-rainbow-mesh-gradient-effect/video.mp4)
 

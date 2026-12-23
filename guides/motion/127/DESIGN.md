@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sanamekan](../../apps/sanamekan-3bfbca51/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-127)
+[Open UI](../../../README.md) · [Sanamekan](../../apps/sanamekan-3bfbca51/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4677123497)
 
-# Motion 127 · Sanamekan by FUHA
+# Motion 4677123497 · Sanamekan by FUHA
 
 [<img src="../../../library/by-app/Sanamekan/motion/127-sanamekan-by-fuha/image-2.png" width="260" alt="Reference">](../../../library/by-app/Sanamekan/motion/127-sanamekan-by-fuha/video.mp4)
 

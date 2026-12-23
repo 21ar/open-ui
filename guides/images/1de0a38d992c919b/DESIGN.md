@@ -1,4 +1,4 @@
-# Shots 1675 · FitWoody Analysis Icon Scale Pulse Circular Rotation Animation · Poster
+# Shots 1519686965 · FitWoody Analysis Icon Scale Pulse Circular Rotation Animation · Poster
 
 <img src="../../../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1675 · FitWoody Analysis Icon Scale Pulse Circular Rotation Animation](../../shots/1675/DESIGN.md)
+- Poster · [Shots 1519686965 · FitWoody Analysis Icon Scale Pulse Circular Rotation Animation](../../references/1519686965/DESIGN.md)
 
 Upon entering the analysis screen, a circular network of health icons animates in. The icons scale up sequentially with a springy bounce along a dotted circular path, pulsing gently to indicate data preparation.
 

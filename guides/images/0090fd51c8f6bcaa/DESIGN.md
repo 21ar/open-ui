@@ -1,4 +1,4 @@
-# Motion 137 · Onest by BR*Studio · Poster
+# Motion 4871256298 · Onest by BR*Studio · Poster
 
 <img src="../../../library/by-app/Onest/motion/137-onest-by-br-studio/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 137 · Onest by BR*Studio](../../motion/137/DESIGN.md)
+- Poster · [Motion 4871256298 · Onest by BR*Studio](../../references/4871256298/DESIGN.md)
 
 The identity centers on the clean lowercase wordmark &#x27;onest.&#x27; paired with playful, abstract fruit icon silhouettes in a palette of warm yellow, leaf green, soft berry pink, and rich dark chocolate. Across the presentation layout, typography expands from a central letterform while background panels wipe color blocks in rhythm with social media templates and physical bottle packaging visual highlights.
 

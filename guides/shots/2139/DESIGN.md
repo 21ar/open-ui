@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2139)
+[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1929545699)
 
-# Shots 2139 · Runmo Lab Pulse Heart ECG Interaction
+# Shots 1929545699 · Runmo Lab Pulse Heart ECG Interaction
 
 [<img src="../../../library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/video.mp4)
 

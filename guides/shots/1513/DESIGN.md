@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FOLO](../../apps/folo-ba54d580/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1513)
+[Open UI](../../../README.md) · [FOLO](../../apps/folo-ba54d580/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1694931812)
 
-# Shots 1513 · FOLO Onboarding Text Animation
+# Shots 1694931812 · FOLO Onboarding Text Animation
 
 [<img src="../../../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4)
 

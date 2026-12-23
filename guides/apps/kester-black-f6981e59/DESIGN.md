@@ -14,11 +14,11 @@ Black (1) · Box (1) · Brand Identity (1) · Consumer Brands (1) · Editorial (
 
 ## Input and response
 
-- [Motion 177](../../motion/177/DESIGN.md) · Typographic motion features the heavy geometric &#x27;KESTER BLACK&#x27; wordmark shifting through horizontal motion blurs, tape-like label overlays, and rapid typographic step-throughs, while physical packaging boxes slowly orbit under soft studio lighting to reveal subtle foil stamp detailing.
+- [Motion 4516701199](../../references/4516701199/DESIGN.md) · Typographic motion features the heavy geometric &#x27;KESTER BLACK&#x27; wordmark shifting through horizontal motion blurs, tape-like label overlays, and rapid typographic step-throughs, while physical packaging boxes slowly orbit under soft studio lighting to reveal subtle foil stamp detailing.
 
 ## Patterns to study
 
-### [Kester Black by Bandit® Branding &amp; Design Project](../../motion/177/DESIGN.md)
+### [Kester Black by Bandit® Branding &amp; Design Project](../../references/4516701199/DESIGN.md)
 
 [<img src="../../../library/by-app/Kester%20Black/motion/177-kester-black-by-bandit-branding-design-project/image-2.png" width="184" alt="Reference">](../../../library/by-app/Kester%20Black/motion/177-kester-black-by-bandit-branding-design-project/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#8D958C` `#BEC3B9` `#D0D1CA`
 
 ## All examples
 
-- [Motion 177 · Kester Black by Bandit® Branding &amp; Design Project](../../motion/177/DESIGN.md) · [Video](../../../library/by-app/Kester%20Black/motion/177-kester-black-by-bandit-branding-design-project/video.mp4)
+- [Motion 4516701199 · Kester Black by Bandit® Branding &amp; Design Project](../../references/4516701199/DESIGN.md) · [Video](../../../library/by-app/Kester%20Black/motion/177-kester-black-by-bandit-branding-design-project/video.mp4)

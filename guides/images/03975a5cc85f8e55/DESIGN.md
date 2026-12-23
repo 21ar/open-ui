@@ -1,4 +1,4 @@
-# Shots 0543 · Zomato Bottom Sticky Discount Confetti · Poster
+# Shots 1345970641 · Zomato Bottom Sticky Discount Confetti · Poster
 
 <img src="../../../library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0543 · Zomato Bottom Sticky Discount Confetti](../../shots/0543/DESIGN.md)
+- Poster · [Shots 1345970641 · Zomato Bottom Sticky Discount Confetti](../../references/1345970641/DESIGN.md)
 
 When the cart is updated, a sticky bottom bar displays the item count and discount details. To draw subtle attention and celebrate the action, a tiny, colorful burst of confetti particles shoots outwards from behind the green checkmark icon. The particles quickly disperse, scaling down and fading away, providing a delightful micro-interaction that reinforces a successful cart update without disrupting the user experience.
 

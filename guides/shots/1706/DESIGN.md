@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1706)
+[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1194282554)
 
-# Shots 1706 · GO Club Share Cards Swipe Interaction
+# Shots 1194282554 · GO Club Share Cards Swipe Interaction
 
 [<img src="../../../library/by-app/GO%20Club/shots/1706-go-club-share-cards-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/GO%20Club/shots/1706-go-club-share-cards-swipe-interaction/video.mp4)
 

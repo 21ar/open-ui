@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plays](../../apps/plays-a6bc73a2/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0132)
+[Open UI](../../../README.md) · [Plays](../../apps/plays-a6bc73a2/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1024173820)
 
-# Shots 0132 · Plays Splash
+# Shots 1024173820 · Plays Splash
 
 [<img src="../../../library/by-app/Plays/shots/0132-plays-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plays/shots/0132-plays-splash/video.mp4)
 

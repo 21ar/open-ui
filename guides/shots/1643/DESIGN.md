@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bop](../../apps/bop-d0d08781/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1643)
+[Open UI](../../../README.md) · [Bop](../../apps/bop-d0d08781/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1487418851)
 
-# Shots 1643 · Bop Drag and Drop Coachmark Interaction
+# Shots 1487418851 · Bop Drag and Drop Coachmark Interaction
 
 [<img src="../../../library/by-app/Bop/shots/1643-bop-drag-and-drop-coachmark-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bop/shots/1643-bop-drag-and-drop-coachmark-interaction/video.mp4)
 

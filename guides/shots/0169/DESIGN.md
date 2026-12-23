@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zerocam](../../apps/zerocam-a87ffa21/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-0169)
+[Open UI](../../../README.md) · [Zerocam](../../apps/zerocam-a87ffa21/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1748364597)
 
-# Shots 0169 · Zerocam Permissions
+# Shots 1748364597 · Zerocam Permissions
 
 [<img src="../../../library/by-app/Zerocam/shots/0169-zerocam-permissions/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4)
 

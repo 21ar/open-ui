@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Kuvera](../../apps/kuvera-798da366/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2151)
+[Open UI](../../../README.md) · [Kuvera](../../apps/kuvera-798da366/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1681248771)
 
-# Shots 2151 · Kuvera Stock Selection Interaction
+# Shots 1681248771 · Kuvera Stock Selection Interaction
 
 [<img src="../../../library/by-app/Kuvera/shots/2151-kuvera-stock-selection-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Kuvera/shots/2151-kuvera-stock-selection-interaction/video.mp4)
 

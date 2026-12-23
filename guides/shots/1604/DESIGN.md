@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Trip Way](../../apps/trip-way-d7887dc4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1604)
+[Open UI](../../../README.md) · [Trip Way](../../apps/trip-way-d7887dc4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1702434913)
 
-# Shots 1604 · Trip Way Intro Carousel Swipe Interaction
+# Shots 1702434913 · Trip Way Intro Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4)
 

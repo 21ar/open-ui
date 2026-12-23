@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Immersy](../../apps/immersy-90ce5435/DESIGN.md)
-- Supporting image · [Motion 131 · Immersy by Revelatio](../../motion/131/DESIGN.md)
+- Supporting image · [Motion 4407517763 · Immersy by Revelatio](../../references/4407517763/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

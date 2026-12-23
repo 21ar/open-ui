@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0627)
+[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1986137049)
 
-# Shots 0627 · Shuffles Animator Make Changes Tooltip Animation
+# Shots 1986137049 · Shuffles Animator Make Changes Tooltip Animation
 
 [<img src="../../../library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/video.mp4)
 

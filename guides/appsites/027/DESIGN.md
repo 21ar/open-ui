@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Framer](../../apps/framer-acb2c480/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-027)
+[Open UI](../../../README.md) · [Framer](../../apps/framer-acb2c480/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3075326343)
 
-# App Sites 027 · Framer 3D Shinny Coin Flip Animation
+# App Sites 3075326343 · Framer 3D Shinny Coin Flip Animation
 
 [<img src="../../../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4)
 

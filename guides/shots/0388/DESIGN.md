@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0388)
+[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1402544899)
 
-# Shots 0388 · Endel Pricing Screen Pop
+# Shots 1402544899 · Endel Pricing Screen Pop
 
 [<img src="../../../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/image-0.png" width="260" alt="Reference">](../../../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4)
 

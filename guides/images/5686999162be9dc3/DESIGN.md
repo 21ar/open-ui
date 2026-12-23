@@ -1,4 +1,4 @@
-# Shots 0082 · Gentler Streak Perceived Exertion Slider · Poster
+# Shots 1275927688 · Gentler Streak Perceived Exertion Slider · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/0082-gentler-streak-perceived-exertion-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0082 · Gentler Streak Perceived Exertion Slider](../../shots/0082/DESIGN.md)
+- Poster · [Shots 1275927688 · Gentler Streak Perceived Exertion Slider](../../references/1275927688/DESIGN.md)
 
 Users drag a slider to log workout intensity. The heart mascot morphs its expression, color, and shape in real-time. Contextual badges slide in to indicate if the exertion is above or below the user&#x27;s usual range, accompanied by smooth text crossfades.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-2195)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1057981389)
 
-# Shots 2195 · Opal Streak Animation
+# Shots 1057981389 · Opal Streak Animation
 
 [<img src="../../../library/by-app/Opal/shots/2195-opal-streak-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/2195-opal-streak-animation/video.mp4)
 

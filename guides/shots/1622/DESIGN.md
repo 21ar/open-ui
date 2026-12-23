@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1622)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1642390365)
 
-# Shots 1622 · Duolingo Streak Freeze Animation
+# Shots 1642390365 · Duolingo Streak Freeze Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/video.mp4)
 

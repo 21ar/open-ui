@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-0172)
+[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1461930966)
 
-# Shots 0172 · Waterllama Invite Friends Sheet
+# Shots 1461930966 · Waterllama Invite Friends Sheet
 
 [<img src="../../../library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waterllama/shots/0172-waterllama-invite-friends-sheet/video.mp4)
 

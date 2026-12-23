@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0773)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1963416930)
 
-# Shots 0773 · Family QR Logo Pulse Animation
+# Shots 1963416930 · Family QR Logo Pulse Animation
 
 [<img src="../../../library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0773-family-qr-logo-pulse-animation/video.mp4)
 

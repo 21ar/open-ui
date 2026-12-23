@@ -1,4 +1,4 @@
-# Shots 1175 · Polaroid Select Film Double Navigation Interaction · Poster
+# Shots 1854872507 · Polaroid Select Film Double Navigation Interaction · Poster
 
 <img src="../../../library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1175 · Polaroid Select Film Double Navigation Interaction](../../shots/1175/DESIGN.md)
+- Poster · [Shots 1854872507 · Polaroid Select Film Double Navigation Interaction](../../references/1854872507/DESIGN.md)
 
 This interaction showcases a horizontal text picker for selecting film layouts (Double, Triple, Four, Six). Swiping horizontally slides the text tabs and triggers a smooth, springy transition of the Polaroid-style frame placeholders below. When navigating to the &#x27;Four&#x27; layout, the frames dynamically shift from a structured 2x2 grid into a scattered, rotated stack, demonstrating a playful and tactile physical behavior before settling. The transitions use spring physics to give the frames weight and elasticity, aligning with the tactile brand of Polaroid.
 

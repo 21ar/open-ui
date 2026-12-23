@@ -1,4 +1,4 @@
-# Shots 2014 · Bevel New Features Story Interaction · Poster
+# Shots 1724410756 · Bevel New Features Story Interaction · Poster
 
 <img src="../../../library/by-app/Bevel/shots/2014-bevel-new-features-story-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2014 · Bevel New Features Story Interaction](../../shots/2014/DESIGN.md)
+- Poster · [Shots 1724410756 · Bevel New Features Story Interaction](../../references/1724410756/DESIGN.md)
 
 A feature walkthrough story viewer displaying embedded video clips and app previews inside a segmented progress view. Tapping navigation buttons or progress steps transitions smoothly between cards, updating bottom metadata text and dynamic background gradient tones.
 

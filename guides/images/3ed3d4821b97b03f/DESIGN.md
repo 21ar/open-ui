@@ -1,4 +1,4 @@
-# Shots 1380 · Family Backup Card Scale on Page Transition · Poster
+# Shots 1379863166 · Family Backup Card Scale on Page Transition · Poster
 
 <img src="../../../library/by-app/Family/shots/1380-family-backup-card-scale-on-page-transition/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1380 · Family Backup Card Scale on Page Transition](../../shots/1380/DESIGN.md)
+- Poster · [Shots 1379863166 · Family Backup Card Scale on Page Transition](../../references/1379863166/DESIGN.md)
 
 Upon tapping the acknowledgment button on the bottom sheet modal, the sheet slides down out of view while the secret recovery phrase card shrinks and translates upward into the top navigation bar. The card collapses into a small purple badge centered in the header, while the subsequent &#x27;Confirm Backup&#x27; step fades and slides into place with its word field and number grid.
 

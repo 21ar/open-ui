@@ -8,6 +8,8 @@
 
 Schema is a database client for developers and indie hackers working with MySQL and Postgres on iOS. The interactions rely on spring physics and drop animations to guide you through onboarding and security details.
 
+**OpenUI reference:** 2749472262
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.67 s
@@ -16,11 +18,11 @@ Blur (1) · Bounce (1) · Button (1) · Card (1) · Fade (1) · Get Started (1) 
 
 ## Input and response
 
-- [Shots 1265](../../shots/1265/DESIGN.md) · Upon tapping the &#x27;Continue&#x27; button on the welcome screen, the interface transitions to a clean canvas where large, colorful icons (a user profile and a key) drop from the top of the screen.
+- [Shots 1831885285](../../references/1831885285/DESIGN.md) · Upon tapping the &#x27;Continue&#x27; button on the welcome screen, the interface transitions to a clean canvas where large, colorful icons (a user profile and a key) drop from the top of the screen.
 
 ## Patterns to study
 
-### [Schema Splash Continue Icon Drop Animation](../../shots/1265/DESIGN.md)
+### [Schema Splash Continue Icon Drop Animation](../../references/1831885285/DESIGN.md)
 
 [<img src="../../../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#EEEEF4` `#E8E9ED` `#ECEDF3`
 
 ## All examples
 
-- [Shots 1265 · Schema Splash Continue Icon Drop Animation](../../shots/1265/DESIGN.md) · [Video](../../../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/video.mp4)
+- [Shots 1831885285 · Schema Splash Continue Icon Drop Animation](../../references/1831885285/DESIGN.md) · [Video](../../../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/video.mp4)

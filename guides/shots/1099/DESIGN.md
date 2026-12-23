@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1099)
+[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1707062919)
 
-# Shots 1099 · Queue Subscribed Logo Flip Animation
+# Shots 1707062919 · Queue Subscribed Logo Flip Animation
 
 [<img src="../../../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/video.mp4)
 

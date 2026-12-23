@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Runnit](../../apps/runnit-450175d2/DESIGN.md)
-- Supporting image · [Motion 001 · Runnit by Robert James Powell](../../motion/001/DESIGN.md)
+- Supporting image · [Motion 4102978638 · Runnit by Robert James Powell](../../references/4102978638/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

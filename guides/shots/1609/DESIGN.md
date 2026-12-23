@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1609)
+[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1016576245)
 
-# Shots 1609 · Must Feed Preview Cards Snap Interaction
+# Shots 1016576245 · Must Feed Preview Cards Snap Interaction
 
 [<img src="../../../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Must/shots/1609-must-feed-preview-cards-snap-interaction/video.mp4)
 

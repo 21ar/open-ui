@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Hero Assistant](../../apps/hero-assistant-213be467/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1155)
+[Open UI](../../../README.md) · [Hero Assistant](../../apps/hero-assistant-213be467/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1676288841)
 
-# Shots 1155 · Hero Assistant Intro Sequence
+# Shots 1676288841 · Hero Assistant Intro Sequence
 
 [<img src="../../../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Hero%20Assistant/shots/1155-hero-assistant-intro-sequence/video.mp4)
 

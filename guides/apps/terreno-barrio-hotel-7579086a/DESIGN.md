@@ -14,7 +14,7 @@ Brand Identity (1) · Editorial (1) · Hotel (1) · Identity (1) · Logo (1) · 
 
 ## Patterns to study
 
-### [Terreno Barrio Hotel by Studio Roses](../../motion/100/DESIGN.md)
+### [Terreno Barrio Hotel by Studio Roses](../../references/4527105249/DESIGN.md)
 
 [<img src="../../../library/by-app/Terreno%20Barrio%20Hotel/motion/100-terreno-barrio-hotel-by-studio-roses/image-2.png" width="184" alt="Reference">](../../../library/by-app/Terreno%20Barrio%20Hotel/motion/100-terreno-barrio-hotel-by-studio-roses/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#410003` `#580007` `#410002`
 
 ## All examples
 
-- [Motion 100 · Terreno Barrio Hotel by Studio Roses](../../motion/100/DESIGN.md) · [Video](../../../library/by-app/Terreno%20Barrio%20Hotel/motion/100-terreno-barrio-hotel-by-studio-roses/video.mp4)
+- [Motion 4527105249 · Terreno Barrio Hotel by Studio Roses](../../references/4527105249/DESIGN.md) · [Video](../../../library/by-app/Terreno%20Barrio%20Hotel/motion/100-terreno-barrio-hotel-by-studio-roses/video.mp4)

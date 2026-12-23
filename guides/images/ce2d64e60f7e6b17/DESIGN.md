@@ -1,4 +1,4 @@
-# Shots 1634 · Fuse Delete Wallet Sheet Checkbox Interaction · Poster
+# Shots 1266820628 · Fuse Delete Wallet Sheet Checkbox Interaction · Poster
 
 <img src="../../../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1634 · Fuse Delete Wallet Sheet Checkbox Interaction](../../shots/1634/DESIGN.md)
+- Poster · [Shots 1266820628 · Fuse Delete Wallet Sheet Checkbox Interaction](../../references/1266820628/DESIGN.md)
 
 This interaction showcases a secure wallet deletion flow within a bottom sheet. The user must check four confirmation boxes to enable the &#x27;Confirm&#x27; button. Upon tapping &#x27;Confirm&#x27;, the interface transitions smoothly: the large red card illustration morphs into a compact white card with a red trash icon, the checkboxes fade out, and new warning text slides up. Simultaneously, the primary action button morphs from a pink &#x27;Confirm&#x27; button to a black &#x27;Continue&#x27; button, and the &#x27;Back&#x27; button transitions to &#x27;Cancel&#x27;.
 

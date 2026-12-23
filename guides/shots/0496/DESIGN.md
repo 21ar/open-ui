@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Up Ahead](../../apps/up-ahead-85d5e50e/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0496)
+[Open UI](../../../README.md) · [Up Ahead](../../apps/up-ahead-85d5e50e/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1062286417)
 
-# Shots 0496 · Up Ahead Onboarding
+# Shots 1062286417 · Up Ahead Onboarding
 
 [<img src="../../../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0642)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1639650208)
 
-# Shots 0642 · Apple iCloud Subscriber Badge Animation
+# Shots 1639650208 · Apple iCloud Subscriber Badge Animation
 
 [<img src="../../../library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/video.mp4)
 

@@ -4,7 +4,7 @@
 
 # Home
 
-[Read DESIGN.md](../guides/apps/home-70f8bb9a/DESIGN.md)
+**Reference 2893333873** · [Read DESIGN.md](../guides/references/2893333873/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4"><img src="../library/by-app/Home/shots/0148-apple-home-lamp-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-home-70f8bb9a.md"><strong>Home</strong></a><br><a href="../browse/shots-40.md#entry-0148">Apple Home Lamp Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4"><img src="../library/by-app/Home/shots/0148-apple-home-lamp-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-home-70f8bb9a.md"><strong>Home</strong></a><br><a href="../browse/shots-40.md#entry-1707900816">Apple Home Lamp Slider</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 1405 · Suno Create Song Popup Background Animation · Poster
+# Shots 1731231183 · Suno Create Song Popup Background Animation · Poster
 
 <img src="../../../library/by-app/Suno/shots/1405-suno-create-song-popup-background-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1405 · Suno Create Song Popup Background Animation](../../shots/1405/DESIGN.md)
+- Poster · [Shots 1731231183 · Suno Create Song Popup Background Animation](../../references/1731231183/DESIGN.md)
 
 The interaction features a persistent idle animation in the background of a &#x27;Create your first song&#x27; onboarding modal. The background consists of soft, organic shapes that morph and blend into one another with a liquid-like quality. The colors shift between deep reds, purples, and pinks, creating a sense of depth and creativity. A subtle film grain or noise texture is applied over the colors to give it a tactile, analog feel. This continuous movement serves to draw the user&#x27;s eye to the call-to-action while reinforcing the app&#x27;s creative, AI-driven identity.
 

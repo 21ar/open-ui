@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0629)
+[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1648920930)
 
-# Shots 0629 · Emphasis Calendar Swipe Interaction
+# Shots 1648920930 · Emphasis Calendar Swipe Interaction
 
 [<img src="../../../library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/video.mp4)
 

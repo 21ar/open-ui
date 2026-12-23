@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1238)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1024169388)
 
-# Shots 1238 · Family Password Strength Interaction
+# Shots 1024169388 · Family Password Strength Interaction
 
 [<img src="../../../library/by-app/Family/shots/1238-family-password-strength-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1238-family-password-strength-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2172)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1207759160)
 
-# Shots 2172 · Bevel Intelligence Feature Cards Pop Animation
+# Shots 1207759160 · Bevel Intelligence Feature Cards Pop Animation
 
 [<img src="../../../library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/video.mp4)
 

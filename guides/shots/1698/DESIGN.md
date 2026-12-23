@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1698)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1529324253)
 
-# Shots 1698 · Brilliant Koji Mascot Gained New Streak Animation
+# Shots 1529324253 · Brilliant Koji Mascot Gained New Streak Animation
 
 [<img src="../../../library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/1698-brilliant-koji-mascot-gained-new-streak-animation/video.mp4)
 

@@ -4,7 +4,7 @@
 
 # Loowner
 
-[Read DESIGN.md](../guides/apps/loowner-ddd4bc03/DESIGN.md)
+**Reference 2810940813** · [Read DESIGN.md](../guides/references/2810940813/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Loowner/shots/0022-loowner-splash/video.mp4"><img src="../library/by-app/Loowner/shots/0022-loowner-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loowner-ddd4bc03.md"><strong>Loowner</strong></a><br><a href="../browse/shots-85.md#entry-0022">Loowner Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Loowner/shots/0022-loowner-splash/video.mp4"><img src="../library/by-app/Loowner/shots/0022-loowner-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-loowner-ddd4bc03.md"><strong>Loowner</strong></a><br><a href="../browse/shots-85.md#entry-1494799007">Loowner Splash</a></td></tr>
 </table>
 

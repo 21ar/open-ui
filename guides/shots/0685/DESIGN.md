@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0685)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1151629967)
 
-# Shots 0685 · Duolingo Perfect Lesson
+# Shots 1151629967 · Duolingo Perfect Lesson
 
 [<img src="../../../library/by-app/Duolingo/shots/0685-duolingo-perfect-lesson/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0685-duolingo-perfect-lesson/video.mp4)
 

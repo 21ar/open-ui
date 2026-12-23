@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dropbox%20Brand%20Guidelines/appsites/008-dropbox-brand-guidelines-menu-interaction/video.mp4"><img src="../library/by-app/Dropbox%20Brand%20Guidelines/appsites/008-dropbox-brand-guidelines-menu-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropbox-brand-guidelines-17cf77d8.md"><strong>Dropbox Brand Guidelines</strong></a><br><a href="../browse/appsites-2.md#entry-008">Dropbox Brand Guidelines Menu Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dropbox%20Brand%20Guidelines/appsites/008-dropbox-brand-guidelines-menu-interaction/video.mp4"><img src="../library/by-app/Dropbox%20Brand%20Guidelines/appsites/008-dropbox-brand-guidelines-menu-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropbox-brand-guidelines-17cf77d8.md"><strong>Dropbox Brand Guidelines</strong></a><br><a href="../browse/appsites-2.md#entry-3008428869">Dropbox Brand Guidelines Menu Interaction</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1233)
+[Open UI](../../../README.md) · [Abode](../../apps/abode-07b94c50/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1019682318)
 
-# Shots 1233 · Abode Shuffle Names Interaction
+# Shots 1019682318 · Abode Shuffle Names Interaction
 
 [<img src="../../../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/video.mp4)
 

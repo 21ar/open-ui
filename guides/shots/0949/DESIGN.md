@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0949)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1400444969)
 
-# Shots 0949 · ShutEye Storied Cover Carousel Animation
+# Shots 1400444969 · ShutEye Storied Cover Carousel Animation
 
 [<img src="../../../library/by-app/ShutEye/shots/0949-shuteye-storied-cover-carousel-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0949-shuteye-storied-cover-carousel-animation/video.mp4)
 

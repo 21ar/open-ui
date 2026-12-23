@@ -1,4 +1,4 @@
-# Shots 1249 · Xiaomi Home Device Card Rearrange Tip Animation · Poster
+# Shots 1357381731 · Xiaomi Home Device Card Rearrange Tip Animation · Poster
 
 <img src="../../../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1249 · Xiaomi Home Device Card Rearrange Tip Animation](../../shots/1249/DESIGN.md)
+- Poster · [Shots 1357381731 · Xiaomi Home Device Card Rearrange Tip Animation](../../references/1357381731/DESIGN.md)
 
 An instructional loop animation on an onboarding screen demonstrating card rearrangement. A large device card with a yellow lightbulb icon is highlighted, lifts up with a subtle scale and shadow effect, wiggles slightly to indicate it is active, and is dragged to the right. The neighboring cards shift smoothly to rearrange themselves, demonstrating the drag-and-drop gesture in a clear, stylized preview.
 

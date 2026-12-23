@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BlueNote](../../apps/bluenote-21b38447/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0066)
+[Open UI](../../../README.md) · [BlueNote](../../apps/bluenote-21b38447/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1635426817)
 
-# Shots 0066 · BlueNote Small Sliders
+# Shots 1635426817 · BlueNote Small Sliders
 
 [<img src="../../../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/image-0.png" width="260" alt="Reference">](../../../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4)
 

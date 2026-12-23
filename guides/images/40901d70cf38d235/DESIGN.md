@@ -1,4 +1,4 @@
-# Shots 0899 · CRED Claim Rewards Cashback Animation · Poster
+# Shots 1133674068 · CRED Claim Rewards Cashback Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0899 · CRED Claim Rewards Cashback Animation](../../shots/0899/DESIGN.md)
+- Poster · [Shots 1133674068 · CRED Claim Rewards Cashback Animation](../../references/1133674068/DESIGN.md)
 
 The interaction begins with a tap on the &#x27;Claim now&#x27; button. This triggers a full-screen white starburst flash that expands to mask the transition. As the flash clears, a dark screen with subtle sparkles is revealed. The text &#x27;YOU WON&#x27; fades in, followed by a central currency value that rapidly ticks up from ₹1 to ₹45. Simultaneously, a stylized purple cashback card rotates and scales up into the center, accompanied by floating confetti. Once the final value is reached, the card settles with a subtle glow before transitioning back to the main dashboard.
 

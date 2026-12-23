@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Coda](../../apps/coda-9a476090/DESIGN.md)
-- Supporting image · [Motion 038 · Coda by Koto](../../motion/038/DESIGN.md)
+- Supporting image · [Motion 4460941963 · Coda by Koto](../../references/4460941963/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

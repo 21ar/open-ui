@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1308)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1692081680)
 
-# Shots 1308 · Honk Image Caption Scale Up Down Interaction
+# Shots 1692081680 · Honk Image Caption Scale Up Down Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/video.mp4)
 

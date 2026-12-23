@@ -1,4 +1,4 @@
-# Shots 1158 · CRED Swipe Left Tooltip · Poster
+# Shots 1795413884 · CRED Swipe Left Tooltip · Poster
 
 <img src="../../../library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1158 · CRED Swipe Left Tooltip](../../shots/1158/DESIGN.md)
+- Poster · [Shots 1795413884 · CRED Swipe Left Tooltip](../../references/1795413884/DESIGN.md)
 
 This interaction guides users to discover a hidden detailed view by using an animated hand gesture overlay. Swiping left smoothly transitions the main circular credit score graphic off-screen to the left, while simultaneously sliding in a detailed color-coded legend from the right. At the same time, a dark bottom sheet slides up from the bottom containing instructional text and a &#x27;Got it&#x27; button to dismiss the onboarding tip.
 

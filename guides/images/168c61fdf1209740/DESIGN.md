@@ -1,4 +1,4 @@
-# App Sites 010 · Wildy Riftian Text Animation · Poster
+# App Sites 3613687469 · Wildy Riftian Text Animation · Poster
 
 <img src="../../../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 010 · Wildy Riftian Text Animation](../../appsites/010/DESIGN.md)
+- Poster · [App Sites 3613687469 · Wildy Riftian Text Animation](../../references/3613687469/DESIGN.md)
 
 In the hero section of Wildy Riftian&#x27;s portfolio site, the phrase completing &#x27;Wildy Riftian does&#x27; automatically cycles through various creative disciplines (&#x27;motion design&#x27;, &#x27;branding&#x27;, &#x27;editorial design&#x27;, &#x27;photography&#x27;, &#x27;illustration&#x27;, &#x27;3D text&#x27;). The cursive script dynamically switches on a timed loop, creating an engaging visual contrast against the bold, structured serif headline and bright yellow poster canvas.
 

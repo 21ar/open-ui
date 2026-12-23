@@ -1,4 +1,4 @@
-# Shots 0695 · Luminar Saturation and Vibrance Graph Slider · Poster
+# Shots 1364794449 · Luminar Saturation and Vibrance Graph Slider · Poster
 
 <img src="../../../library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0695 · Luminar Saturation and Vibrance Graph Slider](../../shots/0695/DESIGN.md)
+- Poster · [Shots 1364794449 · Luminar Saturation and Vibrance Graph Slider](../../references/1364794449/DESIGN.md)
 
 This interaction showcases a dual-axis adjustment tool where the user drags a four-pointed star handle across a grid of matrixed dots. The grid represents saturation and vibrance, with color-coded dots indicating the spectrum. The handle moves fluidly with a high-fidelity drag gesture, responding instantly to touch and settling with a subtle spring-like deceleration when moved quickly.
 

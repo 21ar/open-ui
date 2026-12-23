@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1581)
+[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1393881219)
 
-# Shots 1581 · Walk the World Steps on Map Path Animation
+# Shots 1393881219 · Walk the World Steps on Map Path Animation
 
 [<img src="../../../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/video.mp4)
 

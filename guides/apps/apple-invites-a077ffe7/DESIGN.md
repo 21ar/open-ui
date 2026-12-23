@@ -8,6 +8,8 @@
 
 Apple Invites helps you create unique event invitations and share memories with friends. Its interface uses a color-shifting card carousel to guide you through introductory onboarding steps.
 
+**OpenUI reference:** 2985881078
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 8.18 s
@@ -16,11 +18,11 @@ Apple (1) · Blur (1) · Button (1) · Card (1) · Carousel (1) · Color (1) · 
 
 ## Input and response
 
-- [Shots 1093](../../shots/1093/DESIGN.md) · As the user swipes horizontally through the invitation cards, the carousel snaps each card into focus with a springy settling motion.
+- [Shots 1587811275](../../references/1587811275/DESIGN.md) · As the user swipes horizontally through the invitation cards, the carousel snaps each card into focus with a springy settling motion.
 
 ## Patterns to study
 
-### [Apple Invites Intro Carousel Animation](../../shots/1093/DESIGN.md)
+### [Apple Invites Intro Carousel Animation](../../references/1587811275/DESIGN.md)
 
 [<img src="../../../library/by-app/Apple%20Invites/shots/1093-apple-invites-intro-carousel-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Apple%20Invites/shots/1093-apple-invites-intro-carousel-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#3B4539` `#323D29` `#3F3D2D`
 
 ## All examples
 
-- [Shots 1093 · Apple Invites Intro Carousel Animation](../../shots/1093/DESIGN.md) · [Video](../../../library/by-app/Apple%20Invites/shots/1093-apple-invites-intro-carousel-animation/video.mp4)
+- [Shots 1587811275 · Apple Invites Intro Carousel Animation](../../references/1587811275/DESIGN.md) · [Video](../../../library/by-app/Apple%20Invites/shots/1093-apple-invites-intro-carousel-animation/video.mp4)

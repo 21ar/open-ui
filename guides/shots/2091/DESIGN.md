@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2091)
+[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1547541080)
 
-# Shots 2091 · Recollect Pro Bottom Sheet to Page Interaction
+# Shots 1547541080 · Recollect Pro Bottom Sheet to Page Interaction
 
 [<img src="../../../library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/video.mp4)
 

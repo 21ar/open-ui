@@ -4,7 +4,7 @@
 
 # Saily
 
-[Read DESIGN.md](../guides/apps/saily-f1b8bf42/DESIGN.md)
+**Reference 2020993662** · [Read DESIGN.md](../guides/references/2020993662/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4"><img src="../library/by-app/Saily/shots/1621-saily-auto-topup-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-saily-f1b8bf42.md"><strong>Saily</strong></a><br><a href="../browse/shots-80.md#entry-1621">Saily Auto Topup Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4"><img src="../library/by-app/Saily/shots/1621-saily-auto-topup-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-saily-f1b8bf42.md"><strong>Saily</strong></a><br><a href="../browse/shots-80.md#entry-1113934150">Saily Auto Topup Animation</a></td></tr>
 </table>
 

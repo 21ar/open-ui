@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Moonlitt](../../apps/moonlitt-028c01fa/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1170)
+[Open UI](../../../README.md) · [Moonlitt](../../apps/moonlitt-028c01fa/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1769846050)
 
-# Shots 1170 · Moonlitt Intro Scale In Animation
+# Shots 1769846050 · Moonlitt Intro Scale In Animation
 
 [<img src="../../../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4)
 

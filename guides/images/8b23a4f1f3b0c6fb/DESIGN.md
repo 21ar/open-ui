@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [SŌM](../../apps/s-m-b701fcf5/DESIGN.md)
-- Supporting image · [Motion 125 · SŌM by .raw](../../motion/125/DESIGN.md)
+- Supporting image · [Motion 4492474929 · SŌM by .raw](../../references/4492474929/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

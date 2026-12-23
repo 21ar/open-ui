@@ -1,4 +1,4 @@
-# Shots 1454 · Substack Enable Notification Video in Sheet · Poster
+# Shots 1401241368 · Substack Enable Notification Video in Sheet · Poster
 
 <img src="../../../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1454 · Substack Enable Notification Video in Sheet](../../shots/1454/DESIGN.md)
+- Poster · [Shots 1401241368 · Substack Enable Notification Video in Sheet](../../references/1401241368/DESIGN.md)
 
 A bottom sheet modal presents a notification request titled Don&#x27;t miss anything. Inside the hero media card, an inline video sequence plays on a loop, transitioning from a mailbox image metaphor to a smartphone lock screen scene. As the video progresses, a notification banner animates onto the lock screen mockup alongside dynamic text overlays explaining the value of push notifications before prompting the user with an Enable notifications button.
 

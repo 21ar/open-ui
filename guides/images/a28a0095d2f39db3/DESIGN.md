@@ -1,4 +1,4 @@
-# Shots 0313 · Slack Intro Onboarding · Poster
+# Shots 1544608713 · Slack Intro Onboarding · Poster
 
 <img src="../../../library/by-app/Slack/shots/0313-slack-intro-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0313 · Slack Intro Onboarding](../../shots/0313/DESIGN.md)
+- Poster · [Shots 1544608713 · Slack Intro Onboarding](../../references/1544608713/DESIGN.md)
 
 This onboarding sequence introduces the app&#x27;s core value proposition through a seamless, auto-playing slideshow. It begins with a phone mockup displaying a chat interface. As the explanatory copy changes, the mockup smoothly pans, scrolls, and zooms to highlight specific features like channels and direct messages. The mockup then transitions into a stylized globe illustration featuring floating team avatars, concluding with a prominent &#x27;Get started&#x27; call-to-action button.
 

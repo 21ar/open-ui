@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2045)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1519153889)
 
-# Shots 2045 · X Tabs Text Morph Swipe Interaction
+# Shots 1519153889 · X Tabs Text Morph Swipe Interaction
 
 [<img src="../../../library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/2045-x-tabs-text-morph-swipe-interaction/video.mp4)
 

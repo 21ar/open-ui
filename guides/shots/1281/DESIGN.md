@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1281)
+[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1889615784)
 
-# Shots 1281 · Not Boring Camera Colorway Picker Interaction
+# Shots 1889615784 · Not Boring Camera Colorway Picker Interaction
 
 [<img src="../../../library/by-app/Not%20Boring%20Camera/shots/1281-not-boring-camera-colorway-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Camera/shots/1281-not-boring-camera-colorway-picker-interaction/video.mp4)
 

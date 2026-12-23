@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lemo FM](../../apps/lemo-fm-e17be756/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0597)
+[Open UI](../../../README.md) · [Lemo FM](../../apps/lemo-fm-e17be756/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1309134468)
 
-# Shots 0597 · Lemo FM Onboarding Swipes
+# Shots 1309134468 · Lemo FM Onboarding Swipes
 
 [<img src="../../../library/by-app/Lemo%20FM/shots/0597-lemo-fm-onboarding-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lemo%20FM/shots/0597-lemo-fm-onboarding-swipes/video.mp4)
 

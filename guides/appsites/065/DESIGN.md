@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Diem](../../apps/diem-7982b8cd/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-065)
+[Open UI](../../../README.md) · [Diem](../../apps/diem-7982b8cd/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3620163438)
 
-# App Sites 065 · Diem Header Input Elements Animation
+# App Sites 3620163438 · Diem Header Input Elements Animation
 
 [<img src="../../../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/video.mp4)
 

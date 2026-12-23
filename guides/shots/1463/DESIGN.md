@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1463)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1158667641)
 
-# Shots 1463 · Fold Cash Calculator Morph from Sheet Interaction
+# Shots 1158667641 · Fold Cash Calculator Morph from Sheet Interaction
 
 [<img src="../../../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/video.mp4)
 

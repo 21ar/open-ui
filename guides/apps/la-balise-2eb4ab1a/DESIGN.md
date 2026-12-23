@@ -14,7 +14,7 @@ Art & Design (1) · Bold (1) · Book (1) · Brand Identity (1) · Colourful (1) 
 
 ## Patterns to study
 
-### [La Balise by Owmel](../../motion/197/DESIGN.md)
+### [La Balise by Owmel](../../references/4953127653/DESIGN.md)
 
 [<img src="../../../library/by-app/La%20Balise/motion/197-la-balise-by-owmel/image-1.png" width="184" alt="Reference">](../../../library/by-app/La%20Balise/motion/197-la-balise-by-owmel/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#59524C` `#30120F` `#311310`
 
 ## All examples
 
-- [Motion 197 · La Balise by Owmel](../../motion/197/DESIGN.md) · [Video](../../../library/by-app/La%20Balise/motion/197-la-balise-by-owmel/video.mp4)
+- [Motion 4953127653 · La Balise by Owmel](../../references/4953127653/DESIGN.md) · [Video](../../../library/by-app/La%20Balise/motion/197-la-balise-by-owmel/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 1008 · Lampa Onboarding Image Toggle · Poster
+# Shots 1441847359 · Lampa Onboarding Image Toggle · Poster
 
 <img src="../../../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1008 · Lampa Onboarding Image Toggle](../../shots/1008/DESIGN.md)
+- Poster · [Shots 1441847359 · Lampa Onboarding Image Toggle](../../references/1441847359/DESIGN.md)
 
 An onboarding screen featuring a segmented control to toggle between a standard phone camera and the Lampa camera. Tapping a tab slides the selection pill with a springy transition while crossfading the corresponding comparison images.
 

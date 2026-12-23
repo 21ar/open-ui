@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Droplay](../../apps/droplay-bc904b87/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0735)
+[Open UI](../../../README.md) · [Droplay](../../apps/droplay-bc904b87/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1728161258)
 
-# Shots 0735 · Droplay How to Use Sheet Swipes
+# Shots 1728161258 · Droplay How to Use Sheet Swipes
 
 [<img src="../../../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0173)
+[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1859582334)
 
-# Shots 0173 · Waterllama Setup Goal
+# Shots 1859582334 · Waterllama Setup Goal
 
 [<img src="../../../library/by-app/Waterllama/shots/0173-waterllama-setup-goal/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waterllama/shots/0173-waterllama-setup-goal/video.mp4)
 

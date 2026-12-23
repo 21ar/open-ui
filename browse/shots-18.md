@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-18.md#entry-0813">Airlearn Reward Scratch Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/video.mp4"><img src="../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stuff-226d042d.md"><strong>Stuff</strong></a><br><a href="../browse/shots-18.md#entry-0800">Stuff Intro Animated Checkbox</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-18.md#entry-0790">Swiggy Slide to Pay Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0772-family-qr-pupils-slider/video.mp4"><img src="../library/by-app/Family/shots/0772-family-qr-pupils-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-18.md#entry-0772">Family QR Pupils Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0730-queue-splash/video.mp4"><img src="../library/by-app/Queue/shots/0730-queue-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-18.md#entry-0730">Queue Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/World%20App/shots/0723-world-app-intro-logo-pluse-animation/video.mp4"><img src="../library/by-app/World%20App/shots/0723-world-app-intro-logo-pluse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-app-3a922e48.md"><strong>World App</strong></a><br><a href="../browse/shots-18.md#entry-0723">World App Intro Logo Pluse Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/video.mp4"><img src="../library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-18.md#entry-0664">Marathon Splash to Sign In Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/video.mp4"><img src="../library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-18.md#entry-0662">Marathon Turn on Notifications Pop Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/video.mp4"><img src="../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-home-ca5ed30d.md"><strong>Google Home</strong></a><br><a href="../browse/shots-18.md#entry-0654">Google Home Plug Device Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/video.mp4"><img src="../library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-canopi-57c80978.md"><strong>Canopi</strong></a><br><a href="../browse/shots-18.md#entry-0650">Canopi Welcome Moments Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/video.mp4"><img src="../library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-18.md#entry-0642">Apple iCloud Subscriber Badge Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-18.md#entry-0639">Duolingo League Advanced Badge Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4"><img src="../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-heart-rate-dde6e8f7.md"><strong>Heart Rate</strong></a><br><a href="../browse/shots-18.md#entry-0635">Apple Heart Rate Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/video.mp4"><img src="../library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-18.md#entry-0630">Emphasis Choose Focus Areas List Page Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-18.md#entry-0624">Shuffles Animator Welcome Tooltip Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/video.mp4"><img src="../library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-18.md#entry-0620">Breathwrk Player Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0607-cred-promo-badge-shimmer-animation/video.mp4"><img src="../library/by-app/CRED/shots/0607-cred-promo-badge-shimmer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-18.md#entry-0607">CRED Promo Badge Shimmer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/video.mp4"><img src="../library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-18.md#entry-0605">Spotify Clips Touchpoint Nudge Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/video.mp4"><img src="../library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-18.md#entry-0586">Zomato Pull to Refresh Mascot</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0581-family-key-pulse-animation/video.mp4"><img src="../library/by-app/Family/shots/0581-family-key-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-18.md#entry-0581">Family Key Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0574-days-splash/video.mp4"><img src="../library/by-app/Days/shots/0574-days-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-18.md#entry-0574">Days Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4"><img src="../library/by-app/Superchat/shots/0569-superchat-welcome-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superchat-9097dcd1.md"><strong>Superchat</strong></a><br><a href="../browse/shots-18.md#entry-0569">Superchat Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/video.mp4"><img src="../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-18.md#entry-0527">Outlook Select Multiple Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0517-untitled-phone-number-sign-in-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0517-untitled-phone-number-sign-in-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-18.md#entry-0517">[untitled] Phone Number Sign in Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-18.md#entry-1425762318">Airlearn Reward Scratch Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/video.mp4"><img src="../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stuff-226d042d.md"><strong>Stuff</strong></a><br><a href="../browse/shots-18.md#entry-1571425841">Stuff Intro Animated Checkbox</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-18.md#entry-1871810625">Swiggy Slide to Pay Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0772-family-qr-pupils-slider/video.mp4"><img src="../library/by-app/Family/shots/0772-family-qr-pupils-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-18.md#entry-1044239548">Family QR Pupils Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0730-queue-splash/video.mp4"><img src="../library/by-app/Queue/shots/0730-queue-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-18.md#entry-1378060524">Queue Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/World%20App/shots/0723-world-app-intro-logo-pluse-animation/video.mp4"><img src="../library/by-app/World%20App/shots/0723-world-app-intro-logo-pluse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-app-3a922e48.md"><strong>World App</strong></a><br><a href="../browse/shots-18.md#entry-1853592515">World App Intro Logo Pluse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/video.mp4"><img src="../library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-18.md#entry-1078248251">Marathon Splash to Sign In Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/video.mp4"><img src="../library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-18.md#entry-1795140110">Marathon Turn on Notifications Pop Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/video.mp4"><img src="../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-home-ca5ed30d.md"><strong>Google Home</strong></a><br><a href="../browse/shots-18.md#entry-1666018771">Google Home Plug Device Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/video.mp4"><img src="../library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-canopi-57c80978.md"><strong>Canopi</strong></a><br><a href="../browse/shots-18.md#entry-1431960976">Canopi Welcome Moments Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/video.mp4"><img src="../library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-18.md#entry-1639650208">Apple iCloud Subscriber Badge Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-18.md#entry-1398954497">Duolingo League Advanced Badge Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4"><img src="../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-heart-rate-dde6e8f7.md"><strong>Heart Rate</strong></a><br><a href="../browse/shots-18.md#entry-1437312329">Apple Heart Rate Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/video.mp4"><img src="../library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-18.md#entry-1481962510">Emphasis Choose Focus Areas List Page Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-18.md#entry-1437833238">Shuffles Animator Welcome Tooltip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/video.mp4"><img src="../library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-18.md#entry-1133225410">Breathwrk Player Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0607-cred-promo-badge-shimmer-animation/video.mp4"><img src="../library/by-app/CRED/shots/0607-cred-promo-badge-shimmer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-18.md#entry-1717915266">CRED Promo Badge Shimmer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/video.mp4"><img src="../library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-18.md#entry-1472871852">Spotify Clips Touchpoint Nudge Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/video.mp4"><img src="../library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-18.md#entry-1961183046">Zomato Pull to Refresh Mascot</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0581-family-key-pulse-animation/video.mp4"><img src="../library/by-app/Family/shots/0581-family-key-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-18.md#entry-1124087763">Family Key Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Days/shots/0574-days-splash/video.mp4"><img src="../library/by-app/Days/shots/0574-days-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-days-f6bb0f46.md"><strong>Days</strong></a><br><a href="../browse/shots-18.md#entry-1078654213">Days Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4"><img src="../library/by-app/Superchat/shots/0569-superchat-welcome-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superchat-9097dcd1.md"><strong>Superchat</strong></a><br><a href="../browse/shots-18.md#entry-1090677313">Superchat Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/video.mp4"><img src="../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-18.md#entry-1926191954">Outlook Select Multiple Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0517-untitled-phone-number-sign-in-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0517-untitled-phone-number-sign-in-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-18.md#entry-1085260209">[untitled] Phone Number Sign in Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [15](shots-15.md)　 [16](shots-16.md)　 [17](shots-17.md)　 **18**　 [19](shots-19.md)　 [20](shots-20.md)　 [21](shots-21.md)　 [91](shots-91.md)
 
-## Entry 0813
+<a id="entry-0813"></a>
+## Entry 1425762318
 
 **Airlearn Reward Scratch Confetti Animation**　 ·　 [Play video](../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/0813/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
+[Design guide](../guides/references/1425762318/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Reward Scratch Confetti Animation” for my current project. Read Shots ID 0813 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/video.mp4. Review guides/shots/0813/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Reward Scratch Confetti Animation” for my current project. Look up OpenUI reference 1425762318 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/video.mp4. Review guides/references/1425762318/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This reward reveal sequence begins with a teal scratch card featuring a cat masc
 
 </details>
 
-## Entry 0800
+<a id="entry-0800"></a>
+## Entry 1571425841
 
 **Stuff Intro Animated Checkbox**　 ·　 [Play video](../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0800/DESIGN.md) · [App design](../guides/apps/stuff-226d042d/DESIGN.md)
+[Design guide](../guides/references/1571425841/DESIGN.md) · [App design](../guides/apps/stuff-226d042d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stuff Intro Animated Checkbox” for my current project. Read Shots ID 0800 in library/index/shots.json and inspect library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/video.mp4. Review guides/shots/0800/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stuff Intro Animated Checkbox” for my current project. Look up OpenUI reference 1571425841 in library/index/shots.json and inspect library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/video.mp4. Review guides/references/1571425841/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Upon launching, the app displays a full-screen grid of blue checkboxes, checkmar
 
 </details>
 
-## Entry 0790
+<a id="entry-0790"></a>
+## Entry 1871810625
 
 **Swiggy Slide to Pay Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0790/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1871810625/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Slide to Pay Interaction” for my current project. Read Shots ID 0790 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/video.mp4. Review guides/shots/0790/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Slide to Pay Interaction” for my current project. Look up OpenUI reference 1871810625 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/video.mp4. Review guides/references/1871810625/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction features a slide-to-pay confirmation button at the bottom of a 
 
 </details>
 
-## Entry 0772
+<a id="entry-0772"></a>
+## Entry 1044239548
 
 **Family QR Pupils Slider**　 ·　 [Play video](../library/by-app/Family/shots/0772-family-qr-pupils-slider/video.mp4)　 ·　 1280 × 1280　 ·　 4.0 s
 
-[Design guide](../guides/shots/0772/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1044239548/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Pupils Slider” for my current project. Read Shots ID 0772 in library/index/shots.json and inspect library/by-app/Family/shots/0772-family-qr-pupils-slider/video.mp4. Review guides/shots/0772/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Pupils Slider” for my current project. Look up OpenUI reference 1044239548 in library/index/shots.json and inspect library/by-app/Family/shots/0772-family-qr-pupils-slider/video.mp4. Review guides/references/1044239548/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ In this QR code customization interface, dragging the horizontal slider dynamica
 
 </details>
 
-## Entry 0730
+<a id="entry-0730"></a>
+## Entry 1378060524
 
 **Queue Splash**　 ·　 [Play video](../library/by-app/Queue/shots/0730-queue-splash/video.mp4)　 ·　 2000 × 2000　 ·　 31.0 s
 
-[Design guide](../guides/shots/0730/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1378060524/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Splash” for my current project. Read Shots ID 0730 in library/index/shots.json and inspect library/by-app/Queue/shots/0730-queue-splash/video.mp4. Review guides/shots/0730/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Splash” for my current project. Look up OpenUI reference 1378060524 in library/index/shots.json and inspect library/by-app/Queue/shots/0730-queue-splash/video.mp4. Review guides/references/1378060524/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ The onboarding sequence begins with a dynamic stream of blurred podcast artwork 
 
 </details>
 
-## Entry 0723
+<a id="entry-0723"></a>
+## Entry 1853592515
 
 **World App Intro Logo Pluse Animation**　 ·　 [Play video](../library/by-app/World%20App/shots/0723-world-app-intro-logo-pluse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0723/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
+[Design guide](../guides/references/1853592515/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “World App Intro Logo Pluse Animation” for my current project. Read Shots ID 0723 in library/index/shots.json and inspect library/by-app/World App/shots/0723-world-app-intro-logo-pluse-animation/video.mp4. Review guides/shots/0723/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “World App Intro Logo Pluse Animation” for my current project. Look up OpenUI reference 1853592515 in library/index/shots.json and inspect library/by-app/World App/shots/0723-world-app-intro-logo-pluse-animation/video.mp4. Review guides/references/1853592515/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This onboarding screen features a central black circular logo with a soft, glowi
 
 </details>
 
-## Entry 0664
+<a id="entry-0664"></a>
+## Entry 1078248251
 
 **Marathon Splash to Sign In Sheet**　 ·　 [Play video](../library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 14.0 s
 
-[Design guide](../guides/shots/0664/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
+[Design guide](../guides/references/1078248251/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Splash to Sign In Sheet” for my current project. Read Shots ID 0664 in library/index/shots.json and inspect library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/video.mp4. Review guides/shots/0664/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Splash to Sign In Sheet” for my current project. Look up OpenUI reference 1078248251 in library/index/shots.json and inspect library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/video.mp4. Review guides/references/1078248251/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction begins on a dark splash screen featuring a green TV icon, a titl
 
 </details>
 
-## Entry 0662
+<a id="entry-0662"></a>
+## Entry 1795140110
 
 **Marathon Turn on Notifications Pop Up Interaction**　 ·　 [Play video](../library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0662/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
+[Design guide](../guides/references/1795140110/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Turn on Notifications Pop Up Interaction” for my current project. Read Shots ID 0662 in library/index/shots.json and inspect library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/video.mp4. Review guides/shots/0662/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Turn on Notifications Pop Up Interaction” for my current project. Look up OpenUI reference 1795140110 in library/index/shots.json and inspect library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/video.mp4. Review guides/references/1795140110/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This interaction demonstrates a notification permission prompt that visually pre
 
 </details>
 
-## Entry 0654
+<a id="entry-0654"></a>
+## Entry 1666018771
 
 **Google Home Plug Device Animation**　 ·　 [Play video](../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0654/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
+[Design guide](../guides/references/1666018771/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Home Plug Device Animation” for my current project. Read Shots ID 0654 in library/index/shots.json and inspect library/by-app/Google Home/shots/0654-google-home-plug-device-animation/video.mp4. Review guides/shots/0654/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Home Plug Device Animation” for my current project. Look up OpenUI reference 1666018771 in library/index/shots.json and inspect library/by-app/Google Home/shots/0654-google-home-plug-device-animation/video.mp4. Review guides/references/1666018771/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ Visual Storytelling
 
 </details>
 
-## Entry 0650
+<a id="entry-0650"></a>
+## Entry 1431960976
 
 **Canopi Welcome Moments Carousel Animation**　 ·　 [Play video](../library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.7 s
 
-[Design guide](../guides/shots/0650/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
+[Design guide](../guides/references/1431960976/DESIGN.md) · [App design](../guides/apps/canopi-57c80978/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Canopi Welcome Moments Carousel Animation” for my current project. Read Shots ID 0650 in library/index/shots.json and inspect library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/video.mp4. Review guides/shots/0650/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Canopi Welcome Moments Carousel Animation” for my current project. Look up OpenUI reference 1431960976 in library/index/shots.json and inspect library/by-app/Canopi/shots/0650-canopi-welcome-moments-carousel-animation/video.mp4. Review guides/references/1431960976/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ On the welcome screen of the Canopi app, a horizontal carousel of styled feature
 
 </details>
 
-## Entry 0642
+<a id="entry-0642"></a>
+## Entry 1639650208
 
 **Apple iCloud Subscriber Badge Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.2 s
 
-[Design guide](../guides/shots/0642/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1639650208/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iCloud Subscriber Badge Animation” for my current project. Read Shots ID 0642 in library/index/shots.json and inspect library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/video.mp4. Review guides/shots/0642/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iCloud Subscriber Badge Animation” for my current project. Look up OpenUI reference 1639650208 in library/index/shots.json and inspect library/by-app/Apple/shots/0642-apple-icloud-subscriber-badge-animation/video.mp4. Review guides/references/1639650208/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ In the Apple Account iCloud+ settings screen, a circular subscriber badge featur
 
 </details>
 
-## Entry 0639
+<a id="entry-0639"></a>
+## Entry 1398954497
 
 **Duolingo League Advanced Badge Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0639/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1398954497/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo League Advanced Badge Animation” for my current project. Read Shots ID 0639 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/video.mp4. Review guides/shots/0639/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo League Advanced Badge Animation” for my current project. Look up OpenUI reference 1398954497 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0639-duolingo-league-advanced-badge-animation/video.mp4. Review guides/references/1398954497/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ The animation showcases a league advancement badge transitioning from bronze to 
 
 </details>
 
-## Entry 0635
+<a id="entry-0635"></a>
+## Entry 1437312329
 
 **Apple Heart Rate Pulse Animation**　 ·　 [Play video](../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4)　 ·　 960 × 960　 ·　 19.5 s
 
-[Design guide](../guides/shots/0635/DESIGN.md) · [App design](../guides/apps/heart-rate-dde6e8f7/DESIGN.md)
+[Design guide](../guides/references/1437312329/DESIGN.md) · [App design](../guides/apps/heart-rate-dde6e8f7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Heart Rate Pulse Animation” for my current project. Read Shots ID 0635 in library/index/shots.json and inspect library/by-app/Heart Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4. Review guides/shots/0635/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Heart Rate Pulse Animation” for my current project. Look up OpenUI reference 1437312329 in library/index/shots.json and inspect library/by-app/Heart Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4. Review guides/references/1437312329/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ The animation begins with a dark red, subtly pulsing 3D heart and a &#x27;Measur
 
 </details>
 
-## Entry 0630
+<a id="entry-0630"></a>
+## Entry 1481962510
 
 **Emphasis Choose Focus Areas List Page Transition**　 ·　 [Play video](../library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0630/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
+[Design guide](../guides/references/1481962510/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Choose Focus Areas List Page Transition” for my current project. Read Shots ID 0630 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/video.mp4. Review guides/shots/0630/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Choose Focus Areas List Page Transition” for my current project. Look up OpenUI reference 1481962510 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/video.mp4. Review guides/references/1481962510/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ Upon tapping the &#x27;Get started&#x27; button on the splash screen, the centra
 
 </details>
 
-## Entry 0624
+<a id="entry-0624"></a>
+## Entry 1437833238
 
 **Shuffles Animator Welcome Tooltip Animation**　 ·　 [Play video](../library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.3 s
 
-[Design guide](../guides/shots/0624/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
+[Design guide](../guides/references/1437833238/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Animator Welcome Tooltip Animation” for my current project. Read Shots ID 0624 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/video.mp4. Review guides/shots/0624/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Animator Welcome Tooltip Animation” for my current project. Look up OpenUI reference 1437833238 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0624-shuffles-animator-welcome-tooltip-animation/video.mp4. Review guides/references/1437833238/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The onboarding tooltip card features a playful, looping instructional animation 
 
 </details>
 
-## Entry 0620
+<a id="entry-0620"></a>
+## Entry 1133225410
 
 **Breathwrk Player Slider Interaction**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.8 s
 
-[Design guide](../guides/shots/0620/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/references/1133225410/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Player Slider Interaction” for my current project. Read Shots ID 0620 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/video.mp4. Review guides/shots/0620/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Player Slider Interaction” for my current project. Look up OpenUI reference 1133225410 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/video.mp4. Review guides/references/1133225410/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ In the Breathwrk player, dragging the progress slider lifts the current time ind
 
 </details>
 
-## Entry 0607
+<a id="entry-0607"></a>
+## Entry 1717915266
 
 **CRED Promo Badge Shimmer Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0607-cred-promo-badge-shimmer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0607/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1717915266/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Promo Badge Shimmer Animation” for my current project. Read Shots ID 0607 in library/index/shots.json and inspect library/by-app/CRED/shots/0607-cred-promo-badge-shimmer-animation/video.mp4. Review guides/shots/0607/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Promo Badge Shimmer Animation” for my current project. Look up OpenUI reference 1717915266 in library/index/shots.json and inspect library/by-app/CRED/shots/0607-cred-promo-badge-shimmer-animation/video.mp4. Review guides/references/1717915266/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ The interaction showcases a promotional badge with a continuous, looping shimmer
 
 </details>
 
-## Entry 0605
+<a id="entry-0605"></a>
+## Entry 1472871852
 
 **Spotify Clips Touchpoint Nudge Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/0605/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1472871852/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Clips Touchpoint Nudge Animation” for my current project. Read Shots ID 0605 in library/index/shots.json and inspect library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/video.mp4. Review guides/shots/0605/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Clips Touchpoint Nudge Animation” for my current project. Look up OpenUI reference 1472871852 in library/index/shots.json and inspect library/by-app/Spotify/shots/0605-spotify-clips-touchpoint-nudge-animation/video.mp4. Review guides/references/1472871852/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ Upon landing on the podcast episode page, a circular creator avatar at the botto
 
 </details>
 
-## Entry 0586
+<a id="entry-0586"></a>
+## Entry 1961183046
 
 **Zomato Pull to Refresh Mascot**　 ·　 [Play video](../library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/video.mp4)　 ·　 2000 × 2000　 ·　 1.8 s
 
-[Design guide](../guides/shots/0586/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1961183046/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Pull to Refresh Mascot” for my current project. Read Shots ID 0586 in library/index/shots.json and inspect library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/video.mp4. Review guides/shots/0586/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Pull to Refresh Mascot” for my current project. Look up OpenUI reference 1961183046 in library/index/shots.json and inspect library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/video.mp4. Review guides/references/1961183046/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ When the user pulls down on the home feed, a cute tomato mascot is revealed in t
 
 </details>
 
-## Entry 0581
+<a id="entry-0581"></a>
+## Entry 1124087763
 
 **Family Key Pulse Animation**　 ·　 [Play video](../library/by-app/Family/shots/0581-family-key-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0581/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1124087763/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Key Pulse Animation” for my current project. Read Shots ID 0581 in library/index/shots.json and inspect library/by-app/Family/shots/0581-family-key-pulse-animation/video.mp4. Review guides/shots/0581/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Key Pulse Animation” for my current project. Look up OpenUI reference 1124087763 in library/index/shots.json and inspect library/by-app/Family/shots/0581-family-key-pulse-animation/video.mp4. Review guides/references/1124087763/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This onboarding screen features a blue card with a central key icon enclosed in 
 
 </details>
 
-## Entry 0574
+<a id="entry-0574"></a>
+## Entry 1078654213
 
 **Days Splash**　 ·　 [Play video](../library/by-app/Days/shots/0574-days-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/0574/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
+[Design guide](../guides/references/1078654213/DESIGN.md) · [App design](../guides/apps/days-f6bb0f46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Splash” for my current project. Read Shots ID 0574 in library/index/shots.json and inspect library/by-app/Days/shots/0574-days-splash/video.mp4. Review guides/shots/0574/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Days Splash” for my current project. Look up OpenUI reference 1078654213 in library/index/shots.json and inspect library/by-app/Days/shots/0574-days-splash/video.mp4. Review guides/references/1078654213/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ The interaction begins on a minimalist splash screen featuring a large, stylized
 
 </details>
 
-## Entry 0569
+<a id="entry-0569"></a>
+## Entry 1090677313
 
 **Superchat Splash**　 ·　 [Play video](../library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0569/DESIGN.md) · [App design](../guides/apps/superchat-9097dcd1/DESIGN.md)
+[Design guide](../guides/references/1090677313/DESIGN.md) · [App design](../guides/apps/superchat-9097dcd1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superchat Splash” for my current project. Read Shots ID 0569 in library/index/shots.json and inspect library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4. Review guides/shots/0569/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superchat Splash” for my current project. Look up OpenUI reference 1090677313 in library/index/shots.json and inspect library/by-app/Superchat/shots/0569-superchat-welcome-animation/video.mp4. Review guides/references/1090677313/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ Upon launching the app, several Memoji characters slide in from the screen edges
 
 </details>
 
-## Entry 0527
+<a id="entry-0527"></a>
+## Entry 1926191954
 
 **Outlook Select Multiple Animation**　 ·　 [Play video](../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0527/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
+[Design guide](../guides/references/1926191954/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Select Multiple Animation” for my current project. Read Shots ID 0527 in library/index/shots.json and inspect library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/video.mp4. Review guides/shots/0527/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Select Multiple Animation” for my current project. Look up OpenUI reference 1926191954 in library/index/shots.json and inspect library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/video.mp4. Review guides/references/1926191954/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ This interaction demonstrates a multi-select feature inside an onboarding bottom
 
 </details>
 
-## Entry 0517
+<a id="entry-0517"></a>
+## Entry 1085260209
 
 **[untitled] Phone Number Sign in Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0517-untitled-phone-number-sign-in-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0517/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1085260209/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Phone Number Sign in Interaction” for my current project. Read Shots ID 0517 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0517-untitled-phone-number-sign-in-interaction/video.mp4. Review guides/shots/0517/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Phone Number Sign in Interaction” for my current project. Look up OpenUI reference 1085260209 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0517-untitled-phone-number-sign-in-interaction/video.mp4. Review guides/references/1085260209/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

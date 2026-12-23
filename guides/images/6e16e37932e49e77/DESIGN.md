@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Ryuki Place](../../apps/ryuki-place-20dfd5ea/DESIGN.md)
-- Supporting image · [App Sites 068 · Ryuki Place Cassette Play Tracks Interaction](../../appsites/068/DESIGN.md)
+- Supporting image · [App Sites 3054029935 · Ryuki Place Cassette Play Tracks Interaction](../../references/3054029935/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

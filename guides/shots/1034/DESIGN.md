@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1034)
+[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1679676740)
 
-# Shots 1034 · BLKJCK Get Chips Popup Animation
+# Shots 1679676740 · BLKJCK Get Chips Popup Animation
 
 [<img src="../../../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/video.mp4)
 

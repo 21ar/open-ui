@@ -9,7 +9,7 @@
 ## Context
 
 - App or product icon · [OpenAI](../../apps/openai-a19ee5a9/DESIGN.md)
-- Supporting image · [App Sites 092 · OpenAI Dots Intro Mascot Animation](../../appsites/092/DESIGN.md)
-- Supporting image · [Motion 054 · OpenAI by Studio Dumbar](../../motion/054/DESIGN.md)
+- Supporting image · [App Sites 3432678482 · OpenAI Dots Intro Mascot Animation](../../references/3432678482/DESIGN.md)
+- Supporting image · [Motion 4890946454 · OpenAI by Studio Dumbar](../../references/4890946454/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

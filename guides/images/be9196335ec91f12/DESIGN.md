@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Brandmelder](../../apps/brandmelder-a18334b6/DESIGN.md)
-- Supporting image · [Motion 070 · Brandmelder by NEW STANDARD.S](../../motion/070/DESIGN.md)
+- Supporting image · [Motion 4755896443 · Brandmelder by NEW STANDARD.S](../../references/4755896443/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

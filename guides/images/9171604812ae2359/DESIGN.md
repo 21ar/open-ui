@@ -1,4 +1,4 @@
-# Shots 1421 · Snapseed Grid Toggle Interaction · Poster
+# Shots 1502168449 · Snapseed Grid Toggle Interaction · Poster
 
 <img src="../../../library/by-app/Snapseed/shots/1421-snapseed-grid-toggle-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1421 · Snapseed Grid Toggle Interaction](../../shots/1421/DESIGN.md)
+- Poster · [Shots 1502168449 · Snapseed Grid Toggle Interaction](../../references/1502168449/DESIGN.md)
 
 In the Snapseed gallery view, tapping the grid toggle icon in the top right corner triggers a fluid transition between a two-column and three-column layout. The image cards scale and reposition simultaneously, utilizing spring physics to create a tactile, bouncy feel as they settle into their new positions. This motion ensures that the user maintains visual context of the images while the interface adapts to show more or less content.
 

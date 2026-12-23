@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Alipay+](../../apps/alipay-57ff554a/DESIGN.md)
-- Supporting image · [Motion 036 · Alipay+ by Further](../../motion/036/DESIGN.md)
+- Supporting image · [Motion 4767646934 · Alipay+ by Further](../../references/4767646934/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

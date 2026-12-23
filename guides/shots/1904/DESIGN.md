@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1904)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1348304112)
 
-# Shots 1904 · Zomato Holi Splash Animation
+# Shots 1348304112 · Zomato Holi Splash Animation
 
 [<img src="../../../library/by-app/Zomato/shots/1904-zomato-holi-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/1904-zomato-holi-splash-animation/video.mp4)
 

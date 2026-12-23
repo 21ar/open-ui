@@ -1,4 +1,4 @@
-# Shots 1234 · Abode Theme Picker Interaction · Poster
+# Shots 1831620286 · Abode Theme Picker Interaction · Poster
 
 <img src="../../../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1234 · Abode Theme Picker Interaction](../../shots/1234/DESIGN.md)
+- Poster · [Shots 1831620286 · Abode Theme Picker Interaction](../../references/1831620286/DESIGN.md)
 
 In this onboarding screen, users choose a color theme. Tapping a theme pill triggers a springy expansion of the pill, revealing a unique animated mascot that pops out from behind it. Simultaneously, the unselected pill shrinks back, and the primary button at the bottom smoothly transitions its background color to match the newly selected theme.
 

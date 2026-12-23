@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0313)
+[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1544608713)
 
-# Shots 0313 · Slack Intro Onboarding
+# Shots 1544608713 · Slack Intro Onboarding
 
 [<img src="../../../library/by-app/Slack/shots/0313-slack-intro-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4)
 

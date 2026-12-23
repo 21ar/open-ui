@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0189)
+[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1011466225)
 
-# Shots 0189 · Supersonic Set Reminder Sheet
+# Shots 1011466225 · Supersonic Set Reminder Sheet
 
 [<img src="../../../library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/video.mp4)
 

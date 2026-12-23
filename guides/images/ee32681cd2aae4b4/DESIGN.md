@@ -1,4 +1,4 @@
-# Shots 0790 · Swiggy Slide to Pay Interaction · Poster
+# Shots 1871810625 · Swiggy Slide to Pay Interaction · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/0790-swiggy-slide-to-pay-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0790 · Swiggy Slide to Pay Interaction](../../shots/0790/DESIGN.md)
+- Poster · [Shots 1871810625 · Swiggy Slide to Pay Interaction](../../references/1871810625/DESIGN.md)
 
 This interaction features a slide-to-pay confirmation button at the bottom of a checkout screen. Users drag the circular green handle containing double chevrons from left to right along the track. The motion is direct and responsive, tracking the user&#x27;s finger. If released before reaching the end, the handle snaps back to its starting position with a springy ease. Upon reaching the end, it triggers the payment flow, typically transitioning into a loading spinner or success animation.
 

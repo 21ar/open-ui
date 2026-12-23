@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Run Receipt](../../apps/run-receipt-96d02f7f/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2000)
+[Open UI](../../../README.md) · [Run Receipt](../../apps/run-receipt-96d02f7f/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1462190254)
 
-# Shots 2000 · Run Receipt Image Pixel Effect Interaction
+# Shots 1462190254 · Run Receipt Image Pixel Effect Interaction
 
 [<img src="../../../library/by-app/Run%20Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Run%20Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/video.mp4)
 

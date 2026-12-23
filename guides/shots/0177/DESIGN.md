@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-0177)
+[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1176719361)
 
-# Shots 0177 · Waterllama Add Water Input
+# Shots 1176719361 · Waterllama Add Water Input
 
 [<img src="../../../library/by-app/Waterllama/shots/0177-waterllama-add-water-input/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waterllama/shots/0177-waterllama-add-water-input/video.mp4)
 

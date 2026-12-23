@@ -1,4 +1,4 @@
-# Shots 0775 · Things 3 Intro Logo Animation · Poster
+# Shots 1041588153 · Things 3 Intro Logo Animation · Poster
 
 <img src="../../../library/by-app/Things%203/shots/0775-things-3-intro-logo-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0775 · Things 3 Intro Logo Animation](../../shots/0775/DESIGN.md)
+- Poster · [Shots 1041588153 · Things 3 Intro Logo Animation](../../references/1041588153/DESIGN.md)
 
 On the welcome card of the Things 3 onboarding screen, the brand icon animates dynamically. A white sheet of paper slides down into the blue container. As it settles, a blue checkmark is drawn onto the paper, completing the iconic Things checkbox logo. The motion is smooth and organic, utilizing subtle spring physics to give the paper weight and the checkmark a satisfying snap.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1540)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1004097393)
 
-# Shots 1540 · CRED Recurring Payments Card Swipe Interaction
+# Shots 1004097393 · CRED Recurring Payments Card Swipe Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/video.mp4)
 

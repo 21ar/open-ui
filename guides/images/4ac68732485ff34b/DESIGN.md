@@ -1,4 +1,4 @@
-# Shots 1059 · WhatsApp Privacy Sheet Animation · Poster
+# Shots 1636916686 · WhatsApp Privacy Sheet Animation · Poster
 
 <img src="../../../library/by-app/WhatsApp/shots/1059-whatsapp-privacy-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1059 · WhatsApp Privacy Sheet Animation](../../shots/1059/DESIGN.md)
+- Poster · [Shots 1636916686 · WhatsApp Privacy Sheet Animation](../../references/1636916686/DESIGN.md)
 
 Upon opening the Privacy Checkup sheet, the illustration at the top comes to life. Specifically, the green clock icon on the right wiggles playfully back and forth while its inner hand spins rapidly. The other elements of the illustration, the shield, lock, and crossed-out eye, remain static. This targeted micro-interaction draws the user&#x27;s eye to the illustration, making the onboarding flow feel friendly and polished without being overly distracting.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alyx](../../apps/alyx-b6e339d6/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1868)
+[Open UI](../../../README.md) · [Alyx](../../apps/alyx-b6e339d6/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1742059759)
 
-# Shots 1868 · Alyx Intro Value Prop Card Animation
+# Shots 1742059759 · Alyx Intro Value Prop Card Animation
 
 [<img src="../../../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alyx/shots/1868-alyx-intro-value-prop-card-animation/video.mp4)
 

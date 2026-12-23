@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/0016-bevel-onboarding/video.mp4"><img src="../library/by-app/Bevel/shots/0016-bevel-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-38.md#entry-0016">Bevel Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0017-untitled-folder-interaction-concept/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0017-untitled-folder-interaction-concept/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-38.md#entry-0017">[untitled] Folder Interaction Concept</a></td><td width="33%" valign="top"><a href="../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/video.mp4"><img src="../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-acute-calc-572ae33c.md"><strong>Acute Calc</strong></a><br><a href="../browse/shots-38.md#entry-0018">Acute Calc Onboarding</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/video.mp4"><img src="../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-globetrotter-0f453403.md"><strong>Globetrotter</strong></a><br><a href="../browse/shots-38.md#entry-0024">Globetrotter Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4"><img src="../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-38.md#entry-0025">Amie Custom Time Circular Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Ather/shots/0028-ather-splash/video.mp4"><img src="../library/by-app/Ather/shots/0028-ather-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ather-4c53ca8c.md"><strong>Ather</strong></a><br><a href="../browse/shots-38.md#entry-0028">Ather Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ather/shots/0029-ather-tutorial/video.mp4"><img src="../library/by-app/Ather/shots/0029-ather-tutorial/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ather-4c53ca8c.md"><strong>Ather</strong></a><br><a href="../browse/shots-38.md#entry-0029">Ather Tutorial</a></td><td width="33%" valign="top"><a href="../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4"><img src="../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevenreader-e0742d4c.md"><strong>ElevenReader</strong></a><br><a href="../browse/shots-38.md#entry-0031">ElevenLabs Reader Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0032-airbnb-setup-slider/video.mp4"><img src="../library/by-app/Airbnb/shots/0032-airbnb-setup-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-38.md#entry-0032">Airbnb Setup Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-38.md#entry-0033">Airbnb Add Guests Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0034-fold-empty-state/video.mp4"><img src="../library/by-app/Fold/shots/0034-fold-empty-state/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-38.md#entry-0034">Fold Empty State</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0035-cred-investment-slider/video.mp4"><img src="../library/by-app/CRED/shots/0035-cred-investment-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-38.md#entry-0035">CRED Investment Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0036-cred-interest-selection/video.mp4"><img src="../library/by-app/CRED/shots/0036-cred-interest-selection/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-38.md#entry-0036">CRED Interest Selection</a></td><td width="33%" valign="top"><a href="../library/by-app/Dot/shots/0038-dot-onboarding/video.mp4"><img src="../library/by-app/Dot/shots/0038-dot-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dot-46856bf7.md"><strong>Dot</strong></a><br><a href="../browse/shots-38.md#entry-0038">Dot Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0041-any-distance-time-goal-slider/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0041-any-distance-time-goal-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-38.md#entry-0041">Any Distance Time Goal Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/video.mp4"><img src="../library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-38.md#entry-0042">Airbnb Icons Countdown</a></td><td width="33%" valign="top"><a href="../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4"><img src="../library/by-app/Artifact/shots/0051-artifact-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-artifact-aa778b50.md"><strong>Artifact</strong></a><br><a href="../browse/shots-38.md#entry-0051">Artifact Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4"><img src="../library/by-app/ChatGPT/shots/0052-chatgpt-listening/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-38.md#entry-0052">ChatGPT Listening</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4"><img src="../library/by-app/1Password/shots/0057-1password-watchtower-meter/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-1password-08bc4be4.md"><strong>1Password</strong></a><br><a href="../browse/shots-38.md#entry-0057">1Password Watchtower Meter</a></td><td width="33%" valign="top"><a href="../library/by-app/Atoms/shots/0059-atoms-splash/video.mp4"><img src="../library/by-app/Atoms/shots/0059-atoms-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atoms-f53a9828.md"><strong>Atoms</strong></a><br><a href="../browse/shots-38.md#entry-0059">Atoms Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0062-airbnb-switching-splash/video.mp4"><img src="../library/by-app/Airbnb/shots/0062-airbnb-switching-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-38.md#entry-0062">Airbnb Switching Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0064-arc-search-fidget-spinner/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0064-arc-search-fidget-spinner/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-38.md#entry-0064">Arc Search Fidget Spinner</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-38.md#entry-0065">Arc Search Summarize Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4"><img src="../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-38.md#entry-0066">BlueNote Small Sliders</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bevel/shots/0016-bevel-onboarding/video.mp4"><img src="../library/by-app/Bevel/shots/0016-bevel-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bevel-a2a7fc6a.md"><strong>Bevel</strong></a><br><a href="../browse/shots-38.md#entry-1485750447">Bevel Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0017-untitled-folder-interaction-concept/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0017-untitled-folder-interaction-concept/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-38.md#entry-1416935454">[untitled] Folder Interaction Concept</a></td><td width="33%" valign="top"><a href="../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/video.mp4"><img src="../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-acute-calc-572ae33c.md"><strong>Acute Calc</strong></a><br><a href="../browse/shots-38.md#entry-1428021235">Acute Calc Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/video.mp4"><img src="../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-globetrotter-0f453403.md"><strong>Globetrotter</strong></a><br><a href="../browse/shots-38.md#entry-1822927345">Globetrotter Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4"><img src="../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-38.md#entry-1188604555">Amie Custom Time Circular Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Ather/shots/0028-ather-splash/video.mp4"><img src="../library/by-app/Ather/shots/0028-ather-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ather-4c53ca8c.md"><strong>Ather</strong></a><br><a href="../browse/shots-38.md#entry-1094543957">Ather Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ather/shots/0029-ather-tutorial/video.mp4"><img src="../library/by-app/Ather/shots/0029-ather-tutorial/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ather-4c53ca8c.md"><strong>Ather</strong></a><br><a href="../browse/shots-38.md#entry-1181002554">Ather Tutorial</a></td><td width="33%" valign="top"><a href="../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4"><img src="../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevenreader-e0742d4c.md"><strong>ElevenReader</strong></a><br><a href="../browse/shots-38.md#entry-1475049737">ElevenLabs Reader Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0032-airbnb-setup-slider/video.mp4"><img src="../library/by-app/Airbnb/shots/0032-airbnb-setup-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-38.md#entry-1116436457">Airbnb Setup Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-38.md#entry-1277228957">Airbnb Add Guests Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0034-fold-empty-state/video.mp4"><img src="../library/by-app/Fold/shots/0034-fold-empty-state/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-38.md#entry-1974365890">Fold Empty State</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0035-cred-investment-slider/video.mp4"><img src="../library/by-app/CRED/shots/0035-cred-investment-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-38.md#entry-1487948725">CRED Investment Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0036-cred-interest-selection/video.mp4"><img src="../library/by-app/CRED/shots/0036-cred-interest-selection/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-38.md#entry-1639757637">CRED Interest Selection</a></td><td width="33%" valign="top"><a href="../library/by-app/Dot/shots/0038-dot-onboarding/video.mp4"><img src="../library/by-app/Dot/shots/0038-dot-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dot-46856bf7.md"><strong>Dot</strong></a><br><a href="../browse/shots-38.md#entry-1336985942">Dot Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0041-any-distance-time-goal-slider/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0041-any-distance-time-goal-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-38.md#entry-1133383383">Any Distance Time Goal Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/video.mp4"><img src="../library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-38.md#entry-1492232941">Airbnb Icons Countdown</a></td><td width="33%" valign="top"><a href="../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4"><img src="../library/by-app/Artifact/shots/0051-artifact-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-artifact-aa778b50.md"><strong>Artifact</strong></a><br><a href="../browse/shots-38.md#entry-1732843645">Artifact Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4"><img src="../library/by-app/ChatGPT/shots/0052-chatgpt-listening/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-38.md#entry-1369893032">ChatGPT Listening</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4"><img src="../library/by-app/1Password/shots/0057-1password-watchtower-meter/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-1password-08bc4be4.md"><strong>1Password</strong></a><br><a href="../browse/shots-38.md#entry-1932119436">1Password Watchtower Meter</a></td><td width="33%" valign="top"><a href="../library/by-app/Atoms/shots/0059-atoms-splash/video.mp4"><img src="../library/by-app/Atoms/shots/0059-atoms-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atoms-f53a9828.md"><strong>Atoms</strong></a><br><a href="../browse/shots-38.md#entry-1779941604">Atoms Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0062-airbnb-switching-splash/video.mp4"><img src="../library/by-app/Airbnb/shots/0062-airbnb-switching-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-38.md#entry-1423473300">Airbnb Switching Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0064-arc-search-fidget-spinner/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0064-arc-search-fidget-spinner/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-38.md#entry-1194659736">Arc Search Fidget Spinner</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-38.md#entry-1690952624">Arc Search Summarize Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4"><img src="../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-38.md#entry-1635426817">BlueNote Small Sliders</a></td></tr>
 </table>
 
 [1](shots.md)　 [35](shots-35.md)　 [36](shots-36.md)　 [37](shots-37.md)　 **38**　 [39](shots-39.md)　 [40](shots-40.md)　 [41](shots-41.md)　 [91](shots-91.md)
 
-## Entry 0016
+<a id="entry-0016"></a>
+## Entry 1485750447
 
 **Bevel Onboarding**　 ·　 [Play video](../library/by-app/Bevel/shots/0016-bevel-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 16.8 s
 
-[Design guide](../guides/shots/0016/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
+[Design guide](../guides/references/1485750447/DESIGN.md) · [App design](../guides/apps/bevel-a2a7fc6a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Onboarding” for my current project. Read Shots ID 0016 in library/index/shots.json and inspect library/by-app/Bevel/shots/0016-bevel-onboarding/video.mp4. Review guides/shots/0016/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bevel Onboarding” for my current project. Look up OpenUI reference 1485750447 in library/index/shots.json and inspect library/by-app/Bevel/shots/0016-bevel-onboarding/video.mp4. Review guides/references/1485750447/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The onboarding experience guides users through key health metrics (Strain, Recov
 
 </details>
 
-## Entry 0017
+<a id="entry-0017"></a>
+## Entry 1416935454
 
 **[untitled] Folder Interaction Concept**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0017-untitled-folder-interaction-concept/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/0017/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1416935454/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Folder Interaction Concept” for my current project. Read Shots ID 0017 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0017-untitled-folder-interaction-concept/video.mp4. Review guides/shots/0017/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Folder Interaction Concept” for my current project. Look up OpenUI reference 1416935454 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0017-untitled-folder-interaction-concept/video.mp4. Review guides/references/1416935454/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases a highly tactile drag-and-drop system for organizing 
 
 </details>
 
-## Entry 0018
+<a id="entry-0018"></a>
+## Entry 1428021235
 
 **Acute Calc Onboarding**　 ·　 [Play video](../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0018/DESIGN.md) · [App design](../guides/apps/acute-calc-572ae33c/DESIGN.md)
+[Design guide](../guides/references/1428021235/DESIGN.md) · [App design](../guides/apps/acute-calc-572ae33c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Acute Calc Onboarding” for my current project. Read Shots ID 0018 in library/index/shots.json and inspect library/by-app/Acute Calc/shots/0018-acute-calc-onboarding/video.mp4. Review guides/shots/0018/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Acute Calc Onboarding” for my current project. Look up OpenUI reference 1428021235 in library/index/shots.json and inspect library/by-app/Acute Calc/shots/0018-acute-calc-onboarding/video.mp4. Review guides/references/1428021235/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The interaction begins with a calculator interface that smoothly transitions int
 
 </details>
 
-## Entry 0024
+<a id="entry-0024"></a>
+## Entry 1822927345
 
 **Globetrotter Onboarding**　 ·　 [Play video](../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0024/DESIGN.md) · [App design](../guides/apps/globetrotter-0f453403/DESIGN.md)
+[Design guide](../guides/references/1822927345/DESIGN.md) · [App design](../guides/apps/globetrotter-0f453403/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Globetrotter Onboarding” for my current project. Read Shots ID 0024 in library/index/shots.json and inspect library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/video.mp4. Review guides/shots/0024/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Globetrotter Onboarding” for my current project. Look up OpenUI reference 1822927345 in library/index/shots.json and inspect library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/video.mp4. Review guides/references/1822927345/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ During this onboarding step, the user is prompted to &#x27;prepare for landing b
 
 </details>
 
-## Entry 0025
+<a id="entry-0025"></a>
+## Entry 1188604555
 
 **Amie Custom Time Circular Slider**　 ·　 [Play video](../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4)　 ·　 2000 × 2000　 ·　 15.6 s
 
-[Design guide](../guides/shots/0025/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1188604555/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Custom Time Circular Slider” for my current project. Read Shots ID 0025 in library/index/shots.json and inspect library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4. Review guides/shots/0025/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Custom Time Circular Slider” for my current project. Look up OpenUI reference 1188604555 in library/index/shots.json and inspect library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4. Review guides/references/1188604555/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ When the user taps the custom option, a bottom sheet slides up to reveal a circu
 
 </details>
 
-## Entry 0028
+<a id="entry-0028"></a>
+## Entry 1094543957
 
 **Ather Splash**　 ·　 [Play video](../library/by-app/Ather/shots/0028-ather-splash/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/0028/DESIGN.md) · [App design](../guides/apps/ather-4c53ca8c/DESIGN.md)
+[Design guide](../guides/references/1094543957/DESIGN.md) · [App design](../guides/apps/ather-4c53ca8c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ather Splash” for my current project. Read Shots ID 0028 in library/index/shots.json and inspect library/by-app/Ather/shots/0028-ather-splash/video.mp4. Review guides/shots/0028/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ather Splash” for my current project. Look up OpenUI reference 1094543957 in library/index/shots.json and inspect library/by-app/Ather/shots/0028-ather-splash/video.mp4. Review guides/references/1094543957/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The interaction begins with a black splash screen featuring the white &#x27;ATHE
 
 </details>
 
-## Entry 0029
+<a id="entry-0029"></a>
+## Entry 1181002554
 
 **Ather Tutorial**　 ·　 [Play video](../library/by-app/Ather/shots/0029-ather-tutorial/video.mp4)　 ·　 2000 × 2000　 ·　 37.0 s
 
-[Design guide](../guides/shots/0029/DESIGN.md) · [App design](../guides/apps/ather-4c53ca8c/DESIGN.md)
+[Design guide](../guides/references/1181002554/DESIGN.md) · [App design](../guides/apps/ather-4c53ca8c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ather Tutorial” for my current project. Read Shots ID 0029 in library/index/shots.json and inspect library/by-app/Ather/shots/0029-ather-tutorial/video.mp4. Review guides/shots/0029/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ather Tutorial” for my current project. Look up OpenUI reference 1181002554 in library/index/shots.json and inspect library/by-app/Ather/shots/0029-ather-tutorial/video.mp4. Review guides/references/1181002554/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ This onboarding tutorial sequence guides users through the app&#x27;s key featur
 
 </details>
 
-## Entry 0031
+<a id="entry-0031"></a>
+## Entry 1475049737
 
 **ElevenLabs Reader Splash**　 ·　 [Play video](../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/0031/DESIGN.md) · [App design](../guides/apps/elevenreader-e0742d4c/DESIGN.md)
+[Design guide](../guides/references/1475049737/DESIGN.md) · [App design](../guides/apps/elevenreader-e0742d4c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ElevenLabs Reader Splash” for my current project. Read Shots ID 0031 in library/index/shots.json and inspect library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4. Review guides/shots/0031/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ElevenLabs Reader Splash” for my current project. Look up OpenUI reference 1475049737 in library/index/shots.json and inspect library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4. Review guides/references/1475049737/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The splash screen features a central, high-fidelity 3D sphere with an iridescent
 
 </details>
 
-## Entry 0032
+<a id="entry-0032"></a>
+## Entry 1116436457
 
 **Airbnb Setup Slider**　 ·　 [Play video](../library/by-app/Airbnb/shots/0032-airbnb-setup-slider/video.mp4)　 ·　 2000 × 2000　 ·　 14.4 s
 
-[Design guide](../guides/shots/0032/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1116436457/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Setup Slider” for my current project. Read Shots ID 0032 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0032-airbnb-setup-slider/video.mp4. Review guides/shots/0032/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Setup Slider” for my current project. Look up OpenUI reference 1116436457 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0032-airbnb-setup-slider/video.mp4. Review guides/references/1116436457/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ This interaction demonstrates a highly tactile pricing calculator. When the user
 
 </details>
 
-## Entry 0033
+<a id="entry-0033"></a>
+## Entry 1277228957
 
 **Airbnb Add Guests Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0033/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1277228957/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Add Guests Interaction” for my current project. Read Shots ID 0033 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/video.mp4. Review guides/shots/0033/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Add Guests Interaction” for my current project. Look up OpenUI reference 1277228957 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/video.mp4. Review guides/references/1277228957/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ In this guest selection screen, tapping the increment or decrement buttons dynam
 
 </details>
 
-## Entry 0034
+<a id="entry-0034"></a>
+## Entry 1974365890
 
 **Fold Empty State**　 ·　 [Play video](../library/by-app/Fold/shots/0034-fold-empty-state/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/0034/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1974365890/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Empty State” for my current project. Read Shots ID 0034 in library/index/shots.json and inspect library/by-app/Fold/shots/0034-fold-empty-state/video.mp4. Review guides/shots/0034/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Empty State” for my current project. Look up OpenUI reference 1974365890 in library/index/shots.json and inspect library/by-app/Fold/shots/0034-fold-empty-state/video.mp4. Review guides/references/1974365890/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ An idle mascot animation on an empty state screen indicating that the market is 
 
 </details>
 
-## Entry 0035
+<a id="entry-0035"></a>
+## Entry 1487948725
 
 **CRED Investment Slider**　 ·　 [Play video](../library/by-app/CRED/shots/0035-cred-investment-slider/video.mp4)　 ·　 1500 × 1500　 ·　 14.3 s
 
-[Design guide](../guides/shots/0035/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1487948725/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Investment Slider” for my current project. Read Shots ID 0035 in library/index/shots.json and inspect library/by-app/CRED/shots/0035-cred-investment-slider/video.mp4. Review guides/shots/0035/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Investment Slider” for my current project. Look up OpenUI reference 1487948725 in library/index/shots.json and inspect library/by-app/CRED/shots/0035-cred-investment-slider/video.mp4. Review guides/references/1487948725/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ This interaction showcases a premium investment slider where dragging the horizo
 
 </details>
 
-## Entry 0036
+<a id="entry-0036"></a>
+## Entry 1639757637
 
 **CRED Interest Selection**　 ·　 [Play video](../library/by-app/CRED/shots/0036-cred-interest-selection/video.mp4)　 ·　 1500 × 1500　 ·　 13.0 s
 
-[Design guide](../guides/shots/0036/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1639757637/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Interest Selection” for my current project. Read Shots ID 0036 in library/index/shots.json and inspect library/by-app/CRED/shots/0036-cred-interest-selection/video.mp4. Review guides/shots/0036/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Interest Selection” for my current project. Look up OpenUI reference 1639757637 in library/index/shots.json and inspect library/by-app/CRED/shots/0036-cred-interest-selection/video.mp4. Review guides/references/1639757637/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ In this investment plan selection screen, tapping on a plan card triggers a smoo
 
 </details>
 
-## Entry 0038
+<a id="entry-0038"></a>
+## Entry 1336985942
 
 **Dot Onboarding**　 ·　 [Play video](../library/by-app/Dot/shots/0038-dot-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 10.4 s
 
-[Design guide](../guides/shots/0038/DESIGN.md) · [App design](../guides/apps/dot-46856bf7/DESIGN.md)
+[Design guide](../guides/references/1336985942/DESIGN.md) · [App design](../guides/apps/dot-46856bf7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dot Onboarding” for my current project. Read Shots ID 0038 in library/index/shots.json and inspect library/by-app/Dot/shots/0038-dot-onboarding/video.mp4. Review guides/shots/0038/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dot Onboarding” for my current project. Look up OpenUI reference 1336985942 in library/index/shots.json and inspect library/by-app/Dot/shots/0038-dot-onboarding/video.mp4. Review guides/references/1336985942/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ Upon tapping the &#x27;Start your journey&#x27; button, the light gradient onboa
 
 </details>
 
-## Entry 0041
+<a id="entry-0041"></a>
+## Entry 1133383383
 
 **Any Distance Time Goal Slider**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0041-any-distance-time-goal-slider/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0041/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/references/1133383383/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance Time Goal Slider” for my current project. Read Shots ID 0041 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0041-any-distance-time-goal-slider/video.mp4. Review guides/shots/0041/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance Time Goal Slider” for my current project. Look up OpenUI reference 1133383383 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0041-any-distance-time-goal-slider/video.mp4. Review guides/references/1133383383/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ This interaction showcases a highly tactile time goal selector in a fitness trac
 
 </details>
 
-## Entry 0042
+<a id="entry-0042"></a>
+## Entry 1492232941
 
 **Airbnb Icons Countdown**　 ·　 [Play video](../library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0042/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1492232941/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Icons Countdown” for my current project. Read Shots ID 0042 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/video.mp4. Review guides/shots/0042/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Icons Countdown” for my current project. Look up OpenUI reference 1492232941 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/video.mp4. Review guides/references/1492232941/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ An overlay countdown timer on an Airbnb listing card features a smooth vertical 
 
 </details>
 
-## Entry 0051
+<a id="entry-0051"></a>
+## Entry 1732843645
 
 **Artifact Splash**　 ·　 [Play video](../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0051/DESIGN.md) · [App design](../guides/apps/artifact-aa778b50/DESIGN.md)
+[Design guide](../guides/references/1732843645/DESIGN.md) · [App design](../guides/apps/artifact-aa778b50/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Artifact Splash” for my current project. Read Shots ID 0051 in library/index/shots.json and inspect library/by-app/Artifact/shots/0051-artifact-splash/video.mp4. Review guides/shots/0051/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Artifact Splash” for my current project. Look up OpenUI reference 1732843645 in library/index/shots.json and inspect library/by-app/Artifact/shots/0051-artifact-splash/video.mp4. Review guides/references/1732843645/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ The pixelated asterisk logo on the Artifact onboarding screen continuously disin
 
 </details>
 
-## Entry 0052
+<a id="entry-0052"></a>
+## Entry 1369893032
 
 **ChatGPT Listening**　 ·　 [Play video](../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0052/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1369893032/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Listening” for my current project. Read Shots ID 0052 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4. Review guides/shots/0052/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Listening” for my current project. Look up OpenUI reference 1369893032 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4. Review guides/references/1369893032/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ Perception of Intelligence, Anticipation, Trust Building
 
 </details>
 
-## Entry 0057
+<a id="entry-0057"></a>
+## Entry 1932119436
 
 **1Password Watchtower Meter**　 ·　 [Play video](../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0057/DESIGN.md) · [App design](../guides/apps/1password-08bc4be4/DESIGN.md)
+[Design guide](../guides/references/1932119436/DESIGN.md) · [App design](../guides/apps/1password-08bc4be4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “1Password Watchtower Meter” for my current project. Read Shots ID 0057 in library/index/shots.json and inspect library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4. Review guides/shots/0057/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “1Password Watchtower Meter” for my current project. Look up OpenUI reference 1932119436 in library/index/shots.json and inspect library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4. Review guides/references/1932119436/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ Upon loading the Watchtower screen, the security score meter animates to life. A
 
 </details>
 
-## Entry 0059
+<a id="entry-0059"></a>
+## Entry 1779941604
 
 **Atoms Splash**　 ·　 [Play video](../library/by-app/Atoms/shots/0059-atoms-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0059/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md)
+[Design guide](../guides/references/1779941604/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atoms Splash” for my current project. Read Shots ID 0059 in library/index/shots.json and inspect library/by-app/Atoms/shots/0059-atoms-splash/video.mp4. Review guides/shots/0059/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atoms Splash” for my current project. Look up OpenUI reference 1779941604 in library/index/shots.json and inspect library/by-app/Atoms/shots/0059-atoms-splash/video.mp4. Review guides/references/1779941604/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ The full-screen orange splash screen scales down and morphs into a circular &#x2
 
 </details>
 
-## Entry 0062
+<a id="entry-0062"></a>
+## Entry 1423473300
 
 **Airbnb Switching Splash**　 ·　 [Play video](../library/by-app/Airbnb/shots/0062-airbnb-switching-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0062/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1423473300/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Switching Splash” for my current project. Read Shots ID 0062 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0062-airbnb-switching-splash/video.mp4. Review guides/shots/0062/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Switching Splash” for my current project. Look up OpenUI reference 1423473300 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0062-airbnb-switching-splash/video.mp4. Review guides/references/1423473300/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This transition occurs when switching modes within the Airbnb app (e.g., from ho
 
 </details>
 
-## Entry 0064
+<a id="entry-0064"></a>
+## Entry 1194659736
 
 **Arc Search Fidget Spinner**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0064-arc-search-fidget-spinner/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0064/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1194659736/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Fidget Spinner” for my current project. Read Shots ID 0064 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0064-arc-search-fidget-spinner/video.mp4. Review guides/shots/0064/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Fidget Spinner” for my current project. Look up OpenUI reference 1194659736 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0064-arc-search-fidget-spinner/video.mp4. Review guides/references/1194659736/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ On the empty home screen of Arc Search, the central &#x27;A&#x27; logo acts as a
 
 </details>
 
-## Entry 0065
+<a id="entry-0065"></a>
+## Entry 1690952624
 
 **Arc Search Summarize Interaction**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0065/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1690952624/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Summarize Interaction” for my current project. Read Shots ID 0065 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0065-arc-search-summarize-interaction/video.mp4. Review guides/shots/0065/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Summarize Interaction” for my current project. Look up OpenUI reference 1690952624 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0065-arc-search-summarize-interaction/video.mp4. Review guides/references/1690952624/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ When the user taps the &#x27;Summarize&#x27; button in Arc Search, the active we
 
 </details>
 
-## Entry 0066
+<a id="entry-0066"></a>
+## Entry 1635426817
 
 **BlueNote Small Sliders**　 ·　 [Play video](../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0066/DESIGN.md) · [App design](../guides/apps/bluenote-21b38447/DESIGN.md)
+[Design guide](../guides/references/1635426817/DESIGN.md) · [App design](../guides/apps/bluenote-21b38447/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BlueNote Small Sliders” for my current project. Read Shots ID 0066 in library/index/shots.json and inspect library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4. Review guides/shots/0066/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BlueNote Small Sliders” for my current project. Look up OpenUI reference 1635426817 in library/index/shots.json and inspect library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4. Review guides/references/1635426817/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

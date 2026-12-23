@@ -1,4 +1,4 @@
-# Shots 2030 · Duolingo Shocked Mascot Zero Mistakes Animation · Poster
+# Shots 1636241443 · Duolingo Shocked Mascot Zero Mistakes Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2030-duolingo-shocked-mascot-zero-mistakes-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2030 · Duolingo Shocked Mascot Zero Mistakes Animation](../../shots/2030/DESIGN.md)
+- Poster · [Shots 1636241443 · Duolingo Shocked Mascot Zero Mistakes Animation](../../references/1636241443/DESIGN.md)
 
 Following lesson completion, the Duolingo mascot drops in with an exaggerated shocked expression and floating jaw. The screen transitions to &#x27;0 mistakes!&#x27; celebratory copy while three stat cards (Total XP, Combo, Blazing speed) pop into view sequentially with bouncy spring physics, rolling up numbers before displaying the primary claim button.
 

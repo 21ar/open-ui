@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0433)
+[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1675788339)
 
-# Shots 0433 · Push Workout Count Up Animation
+# Shots 1675788339 · Push Workout Count Up Animation
 
 [<img src="../../../library/by-app/Push/shots/0433-push-workout-count-up-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Push/shots/0433-push-workout-count-up-animation/video.mp4)
 

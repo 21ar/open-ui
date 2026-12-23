@@ -1,4 +1,4 @@
-# Shots 2201 · Dayrise Onboarding Animation · Poster
+# Shots 1128074908 · Dayrise Onboarding Animation · Poster
 
 <img src="../../../library/by-app/Dayrise/shots/2201-dayrise-onboarding-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2201 · Dayrise Onboarding Animation](../../shots/2201/DESIGN.md)
+- Poster · [Shots 1128074908 · Dayrise Onboarding Animation](../../references/1128074908/DESIGN.md)
 
 A dark-mode onboarding tour demonstrates core app capabilities through simulated interactive widgets inside a bottom sheet card. As the user advances via the &#x27;Next&#x27; button, slides showcase animated micro-interactions: week date selection with inline stepper counters, staggered bar chart growth, and tap-triggered completion checkmarks. Tapping &#x27;Continue&#x27; on the final slide smoothly slides the modal downward to unveil the primary habit dashboard.
 

@@ -1,4 +1,4 @@
-# Shots 2131 · Circle Splash Bubbles Pop Interaction · Poster
+# Shots 1791067742 · Circle Splash Bubbles Pop Interaction · Poster
 
 <img src="../../../library/by-app/Circle/shots/2131-circle-splash-bubbles-pop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2131 · Circle Splash Bubbles Pop Interaction](../../shots/2131/DESIGN.md)
+- Poster · [Shots 1791067742 · Circle Splash Bubbles Pop Interaction](../../references/1791067742/DESIGN.md)
 
 On the splash screen of Circle, a cluster of circular user avatar bubbles and accompanying topic speech bubbles animates in an ongoing sequence. Avatars scale down and pop out of view while new profiles and contextual interest tags spring into existence, growing with subtle bounce and overshoot. The layout dynamically balances itself as items enter and exit, conveying a sense of active community and discussion before the user proceeds with onboarding.
 

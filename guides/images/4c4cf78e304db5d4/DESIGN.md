@@ -1,4 +1,4 @@
-# App Sites 062 · ui.sh Header Text Animation · Poster
+# App Sites 3068990068 · ui.sh Header Text Animation · Poster
 
 <img src="../../../library/by-app/ui.sh/appsites/062-ui.sh-header-text-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 062 · ui.sh Header Text Animation](../../appsites/062/DESIGN.md)
+- Poster · [App Sites 3068990068 · ui.sh Header Text Animation](../../references/3068990068/DESIGN.md)
 
 In the hero section of the landing page, the trailing portion of the primary headline dynamically types, pauses, backspaces, and retypes varying personas (&#x27;an interface designer&#x27;, &#x27;a frontend wizard&#x27;, &#x27;an accessibility expert&#x27;, &#x27;a design engineer.&#x27;). A terminal-style solid block cursor accompanies each keystroke and deletion, visually reinforcing the product&#x27;s command-line context.
 

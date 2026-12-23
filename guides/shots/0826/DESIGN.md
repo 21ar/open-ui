@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0826)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1155264053)
 
-# Shots 0826 · CRED Pop Challenge Intro Card Animation
+# Shots 1155264053 · CRED Pop Challenge Intro Card Animation
 
 [<img src="../../../library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/video.mp4)
 

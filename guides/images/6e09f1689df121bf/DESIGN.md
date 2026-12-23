@@ -1,4 +1,4 @@
-# Shots 1210 · Perplexity Voice Ask Anything Dot Pattern Interaction · Poster
+# Shots 1503147311 · Perplexity Voice Ask Anything Dot Pattern Interaction · Poster
 
 <img src="../../../library/by-app/Perplexity/shots/1210-perplexity-voice-ask-anything-dot-pattern-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1210 · Perplexity Voice Ask Anything Dot Pattern Interaction](../../shots/1210/DESIGN.md)
+- Poster · [Shots 1503147311 · Perplexity Voice Ask Anything Dot Pattern Interaction](../../references/1503147311/DESIGN.md)
 
 The interaction begins with a small, dense ring of black particles that expands into a swirling 3D sphere. As the voice assistant listens or processes, the particles morph fluidly into various three-dimensional shapes, including a horseshoe, a crescent, and a globe, before settling back into a stable sphere. The motion is organic and continuous, conveying active processing through complex particle physics.
 

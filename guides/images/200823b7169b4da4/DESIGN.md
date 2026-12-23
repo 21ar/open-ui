@@ -1,4 +1,4 @@
-# Shots 1028 · Swiggy 2025 Countdown Party Animation · Poster
+# Shots 1781546001 · Swiggy 2025 Countdown Party Animation · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/1028-swiggy-2025-countdown-party-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1028 · Swiggy 2025 Countdown Party Animation](../../shots/1028/DESIGN.md)
+- Poster · [Shots 1781546001 · Swiggy 2025 Countdown Party Animation](../../references/1781546001/DESIGN.md)
 
 On the home screen, the search bar placeholder text dynamically cycles through popular search terms using a vertical slide-up and fade transition. Simultaneously, the promotional &#x27;Countdown to 2025&#x27; banner plays an engaging idle animation where illustrated partygoers pop up, wave, and celebrate amidst glowing lights, creating a festive, high-energy atmosphere.
 

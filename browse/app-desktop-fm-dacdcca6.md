@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4"><img src="../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-desktop-fm-dacdcca6.md"><strong>Desktop FM</strong></a><br><a href="../browse/appsites.md#entry-043">Desktop FM 3D Disk Spin Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4"><img src="../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-desktop-fm-dacdcca6.md"><strong>Desktop FM</strong></a><br><a href="../browse/appsites.md#entry-3972163748">Desktop FM 3D Disk Spin Swipe Interaction</a></td></tr>
 </table>
 

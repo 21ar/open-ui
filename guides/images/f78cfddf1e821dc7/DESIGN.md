@@ -1,4 +1,4 @@
-# Shots 0620 · Breathwrk Player Slider Interaction · Poster
+# Shots 1133225410 · Breathwrk Player Slider Interaction · Poster
 
 <img src="../../../library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0620 · Breathwrk Player Slider Interaction](../../shots/0620/DESIGN.md)
+- Poster · [Shots 1133225410 · Breathwrk Player Slider Interaction](../../references/1133225410/DESIGN.md)
 
 In the Breathwrk player, dragging the progress slider lifts the current time indicator into a floating bubble above the track. As the user scrubs back and forth, the background gradient dynamically morphs and pulses, reflecting the breathing state (inhale, hold, exhale) at that specific timestamp. This provides immediate visual feedback of the session&#x27;s structure directly tied to the physical scrubbing gesture.
 

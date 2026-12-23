@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [StressWatch](../../apps/stresswatch-5ddade3a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0484)
+[Open UI](../../../README.md) · [StressWatch](../../apps/stresswatch-5ddade3a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1164259571)
 
-# Shots 0484 · StressWatch Pricing Offer Animation
+# Shots 1164259571 · StressWatch Pricing Offer Animation
 
 [<img src="../../../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4)
 

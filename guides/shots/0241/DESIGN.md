@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-0241)
+[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1294317020)
 
-# Shots 0241 · Tilt Permission Popup
+# Shots 1294317020 · Tilt Permission Popup
 
 [<img src="../../../library/by-app/Tilt/shots/0241-tilt-permission-popup/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tilt/shots/0241-tilt-permission-popup/video.mp4)
 

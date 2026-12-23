@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1848)
+[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1081295109)
 
-# Shots 1848 · Eimi Generating Card Preview Morph Pop Scale in Sheet Animation
+# Shots 1081295109 · Eimi Generating Card Preview Morph Pop Scale in Sheet Animation
 
 [<img src="../../../library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/video.mp4)
 

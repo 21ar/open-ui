@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1576)
+[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1441320184)
 
-# Shots 1576 · Walk the World Steps Count Up Text Animation
+# Shots 1441320184 · Walk the World Steps Count Up Text Animation
 
 [<img src="../../../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/video.mp4)
 

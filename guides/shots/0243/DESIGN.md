@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0243)
+[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1545445441)
 
-# Shots 0243 · Tilt Time Style
+# Shots 1545445441 · Tilt Time Style
 
 [<img src="../../../library/by-app/Tilt/shots/0243-tilt-time-style/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tilt/shots/0243-tilt-time-style/video.mp4)
 

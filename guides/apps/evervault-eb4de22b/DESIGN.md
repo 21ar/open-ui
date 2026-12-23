@@ -14,19 +14,19 @@
 
 ## Patterns to study
 
-### [Evervault Card Scan Animation](../../appsites/019/DESIGN.md)
+### [Evervault Card Scan Animation](../../references/3984005438/DESIGN.md)
 
 [<img src="../../../library/by-app/Evervault/appsites/019-evervault-card-scan-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Evervault/appsites/019-evervault-card-scan-animation/video.mp4)
 
 In the hero section of Evervault&#x27;s website, an animated payment card slides horizontally across a visual threshold. As the card moves rightward into the security field, its surface details dissolve into a grid of glowing encrypted characters and matrix particles, visually demonstrating data tokenization. A second card design enters sequentially in a seamless loop.
 
-### [Evervault Circular Slider Text Encryption Animation](../../appsites/020/DESIGN.md)
+### [Evervault Circular Slider Text Encryption Animation](../../references/3711165966/DESIGN.md)
 
 [<img src="../../../library/by-app/Evervault/appsites/020-evervault-circular-slider-text-encryption-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Evervault/appsites/020-evervault-circular-slider-text-encryption-animation/video.mp4)
 
 A hero illustration card showcasing data encryption where central text scrambles into encrypted strings and periodically resolves back to clear text (&#x27;Credentials&#x27;). Surrounding concentric circular letter rings rotate in alternating directions, visually embodying a modern digital cipher wheel.
 
-### [Evervault 3D Card Swirl and Spin Animation](../../appsites/021/DESIGN.md)
+### [Evervault 3D Card Swirl and Spin Animation](../../references/3115075445/DESIGN.md)
 
 [<img src="../../../library/by-app/Evervault/appsites/021-evervault-3d-card-swirl-and-spin-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Evervault/appsites/021-evervault-3d-card-swirl-and-spin-animation/video.mp4)
 
@@ -42,6 +42,6 @@ Frequently sampled colors across the clips include `#000412` `#09091F` `#040717`
 
 ## All examples
 
-- [App Sites 021 · Evervault 3D Card Swirl and Spin Animation](../../appsites/021/DESIGN.md) · [Video](../../../library/by-app/Evervault/appsites/021-evervault-3d-card-swirl-and-spin-animation/video.mp4)
-- [App Sites 020 · Evervault Circular Slider Text Encryption Animation](../../appsites/020/DESIGN.md) · [Video](../../../library/by-app/Evervault/appsites/020-evervault-circular-slider-text-encryption-animation/video.mp4)
-- [App Sites 019 · Evervault Card Scan Animation](../../appsites/019/DESIGN.md) · [Video](../../../library/by-app/Evervault/appsites/019-evervault-card-scan-animation/video.mp4)
+- [App Sites 3115075445 · Evervault 3D Card Swirl and Spin Animation](../../references/3115075445/DESIGN.md) · [Video](../../../library/by-app/Evervault/appsites/021-evervault-3d-card-swirl-and-spin-animation/video.mp4)
+- [App Sites 3711165966 · Evervault Circular Slider Text Encryption Animation](../../references/3711165966/DESIGN.md) · [Video](../../../library/by-app/Evervault/appsites/020-evervault-circular-slider-text-encryption-animation/video.mp4)
+- [App Sites 3984005438 · Evervault Card Scan Animation](../../references/3984005438/DESIGN.md) · [Video](../../../library/by-app/Evervault/appsites/019-evervault-card-scan-animation/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0914)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1539113219)
 
-# Shots 0914 · Blinkit Secret Santa Child Picker Animation
+# Shots 1539113219 · Blinkit Secret Santa Child Picker Animation
 
 [<img src="../../../library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1745 · Mirror Circle Pulse Loading Animation · Poster
+# Shots 1983913165 · Mirror Circle Pulse Loading Animation · Poster
 
 <img src="../../../library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1745 · Mirror Circle Pulse Loading Animation](../../shots/1745/DESIGN.md)
+- Poster · [Shots 1983913165 · Mirror Circle Pulse Loading Animation](../../references/1983913165/DESIGN.md)
 
 The interaction features a central white ring outline that gradually decreases in opacity until it is no longer visible. This subtle fade-out occurs while a static quote remains centered below the ring. The motion is slow and deliberate, creating a sense of calm and transition within a minimalist interface, likely representing a loading or processing state coming to an end.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0652)
+[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1654338123)
 
-# Shots 0652 · Craft Zoom Slider Interaction
+# Shots 1654338123 · Craft Zoom Slider Interaction
 
 [<img src="../../../library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/video.mp4)
 

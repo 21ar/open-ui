@@ -1,4 +1,4 @@
-# Shots 0767 · BlueNote Pro Icon Galaxy Animation in Sheet · Poster
+# Shots 1336288923 · BlueNote Pro Icon Galaxy Animation in Sheet · Poster
 
 <img src="../../../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0767 · BlueNote Pro Icon Galaxy Animation in Sheet](../../shots/0767/DESIGN.md)
+- Poster · [Shots 1336288923 · BlueNote Pro Icon Galaxy Animation in Sheet](../../references/1336288923/DESIGN.md)
 
 This interaction features a continuous, looping animation of four minimalist instrument icons (drums, guitar, keyboard, and microphone) orbiting in an elliptical path at the top of a subscription bottom sheet. To simulate depth, the icons scale up and reach full opacity as they swing into the foreground, then scale down and fade as they retreat into the background. The seamless loop serves as an engaging visual anchor for the premium feature description.
 

@@ -1,4 +1,4 @@
-# Shots 0788 · Google Docs Value Prop Full Screen Color Transition · Poster
+# Shots 1144936041 · Google Docs Value Prop Full Screen Color Transition · Poster
 
 <img src="../../../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0788 · Google Docs Value Prop Full Screen Color Transition](../../shots/0788/DESIGN.md)
+- Poster · [Shots 1144936041 · Google Docs Value Prop Full Screen Color Transition](../../references/1144936041/DESIGN.md)
 
 A multi-step onboarding carousel where each slide transition triggers a full-screen background color change. As the user navigates through the value propositions, the vibrant background color smoothly crossfades to a new hue (blue to green, green to teal, teal to orange). Simultaneously, the custom illustrations and descriptive text slide horizontally with a subtle parallax effect, creating a cohesive, immersive, and playful introduction to the app.
 

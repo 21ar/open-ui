@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Diem](../../apps/diem-7982b8cd/DESIGN.md)
-- Supporting image · [App Sites 065 · Diem Header Input Elements Animation](../../appsites/065/DESIGN.md)
+- Supporting image · [App Sites 3620163438 · Diem Header Input Elements Animation](../../references/3620163438/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

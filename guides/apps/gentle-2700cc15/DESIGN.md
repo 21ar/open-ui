@@ -8,6 +8,8 @@
 
 Gentle is a minimalist breathwork and meditation app for people who want to slow down and find stillness. Its interactions rely on horizontal swipes through looping geometric illustrations.
 
+**OpenUI reference:** 2155054831
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 19.22 s
@@ -16,11 +18,11 @@ Carousel (1) · Fade (1) · Idle Animation (1) · Illustration (1) · Orbit (1) 
 
 ## Input and response
 
-- [Shots 2092](../../shots/2092/DESIGN.md) · As the user swipes, the illustration, mode title, and subtitle transition smoothly with a slide and crossfade, while the pagination dots update their active index below.
+- [Shots 1234364481](../../references/1234364481/DESIGN.md) · As the user swipes, the illustration, mode title, and subtitle transition smoothly with a slide and crossfade, while the pagination dots update their active index below.
 
 ## Patterns to study
 
-### [Gentle Breathwork Selection Illustration Animation](../../shots/2092/DESIGN.md)
+### [Gentle Breathwork Selection Illustration Animation](../../references/1234364481/DESIGN.md)
 
 [<img src="../../../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/video.mp4)
 
@@ -37,4 +39,4 @@ Frequently sampled colors across the clips include `#000000` `#141414` `#070607`
 
 ## All examples
 
-- [Shots 2092 · Gentle Breathwork Selection Illustration Animation](../../shots/2092/DESIGN.md) · [Video](../../../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/video.mp4)
+- [Shots 1234364481 · Gentle Breathwork Selection Illustration Animation](../../references/1234364481/DESIGN.md) · [Video](../../../library/by-app/Gentle/shots/2092-gentle-breathwork-selection-illustration-animation/video.mp4)

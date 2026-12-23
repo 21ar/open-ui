@@ -1,4 +1,4 @@
-# Shots 1341 · Duolingo Chess Oscar Mascot Animation · Poster
+# Shots 1298270209 · Duolingo Chess Oscar Mascot Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1341-duolingo-chess-oscar-mascot-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1341 · Duolingo Chess Oscar Mascot Animation](../../shots/1341/DESIGN.md)
+- Poster · [Shots 1298270209 · Duolingo Chess Oscar Mascot Animation](../../references/1298270209/DESIGN.md)
 
 The Oscar character from Duolingo sits behind an isometric chessboard illustration. As an idle animation loop, the character tilts downward, lowers his brow into a concentrated scowl, and rests his hand on his chin in a thinking pose. Below the visual card, player statistics including matches, wins, and ELO are displayed with crisp badges.
 

@@ -4,7 +4,7 @@
 
 # Yume
 
-[Read DESIGN.md](../guides/apps/yume-eb6f93c9/DESIGN.md)
+**Reference 2441918721** · [Read DESIGN.md](../guides/references/2441918721/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-24.md#entry-1508">Yume 3D Book Scale In Slide Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-25.md#entry-1492">Yume Intro 3D Book Open Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-25.md#entry-1491">Yume 3D Book Scale Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1508-yume-3d-book-scale-in-slide-out-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-24.md#entry-1502617222">Yume 3D Book Scale In Slide Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-25.md#entry-1613790313">Yume Intro 3D Book Open Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4"><img src="../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-yume-eb6f93c9.md"><strong>Yume</strong></a><br><a href="../browse/shots-25.md#entry-1809100156">Yume 3D Book Scale Interaction</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-2163)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1993664812)
 
-# Shots 2163 · Plasma Card Activation PIN Entry Interaction
+# Shots 1993664812 · Plasma Card Activation PIN Entry Interaction
 
 [<img src="../../../library/by-app/Plasma/shots/2163-plasma-card-activation-pin-entry-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2163-plasma-card-activation-pin-entry-interaction/video.mp4)
 

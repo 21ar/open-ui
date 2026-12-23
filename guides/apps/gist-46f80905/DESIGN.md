@@ -8,6 +8,8 @@
 
 Gist is a productivity tool for readers to condense long articles using AI. The app features dynamic text assembly, sliding screen transitions, and springy tooltips.
 
+**OpenUI reference:** 2928003351
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.90 s
@@ -16,11 +18,11 @@ Color (1) · Fade (1) · Get Started (1) · Intro (1) · Onboarding (1) · Revea
 
 ## Input and response
 
-- [Shots 0116](../../shots/0116/DESIGN.md) · Finally, a contextual tooltip gently springs up from the bottom navigation bar, pointing directly to the Safari Share button to guide the user on how to activate the extension.
+- [Shots 1043615038](../../references/1043615038/DESIGN.md) · Finally, a contextual tooltip gently springs up from the bottom navigation bar, pointing directly to the Safari Share button to guide the user on how to activate the extension.
 
 ## Patterns to study
 
-### [Gist Onboarding](../../shots/0116/DESIGN.md)
+### [Gist Onboarding](../../references/1043615038/DESIGN.md)
 
 [<img src="../../../library/by-app/Gist/shots/0116-gist-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Gist/shots/0116-gist-onboarding/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#816EFC` `#7464DD` `#090715`
 
 ## All examples
 
-- [Shots 0116 · Gist Onboarding](../../shots/0116/DESIGN.md) · [Video](../../../library/by-app/Gist/shots/0116-gist-onboarding/video.mp4)
+- [Shots 1043615038 · Gist Onboarding](../../references/1043615038/DESIGN.md) · [Video](../../../library/by-app/Gist/shots/0116-gist-onboarding/video.mp4)

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [System](../../apps/system-bc0792d8/DESIGN.md)
-- Supporting image · [App Sites 082 · System Edge Scroll Distortion Interaction](../../appsites/082/DESIGN.md)
+- Supporting image · [App Sites 3888902502 · System Edge Scroll Distortion Interaction](../../references/3888902502/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

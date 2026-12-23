@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Speechify](../../apps/speechify-e748ffd0/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0503)
+[Open UI](../../../README.md) · [Speechify](../../apps/speechify-e748ffd0/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1084018176)
 
-# Shots 0503 · Speechify Add Document Sheet
+# Shots 1084018176 · Speechify Add Document Sheet
 
 [<img src="../../../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4)
 

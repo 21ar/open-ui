@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Currency](../../apps/currency-e070de22/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0763)
+[Open UI](../../../README.md) · [Currency](../../apps/currency-e070de22/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1428794780)
 
-# Shots 0763 · Currency Graph Animation
+# Shots 1428794780 · Currency Graph Animation
 
 [<img src="../../../library/by-app/Currency/shots/0763-currency-graph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4)
 

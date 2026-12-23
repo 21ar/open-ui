@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1085)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1985609122)
 
-# Shots 1085 · CRED Claw Rewards Interaction
+# Shots 1985609122 · CRED Claw Rewards Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1085-cred-claw-rewards-interaction/video.mp4)
 

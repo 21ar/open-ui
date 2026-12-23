@@ -1,4 +1,4 @@
-# Shots 1910 · JioHotstar Top Carousel Cards Scroll Interaction · Poster
+# Shots 1664650584 · JioHotstar Top Carousel Cards Scroll Interaction · Poster
 
 <img src="../../../library/by-app/JioHotstar/shots/1910-jiohotstar-top-carousel-cards-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1910 · JioHotstar Top Carousel Cards Scroll Interaction](../../shots/1910/DESIGN.md)
+- Poster · [Shots 1664650584 · JioHotstar Top Carousel Cards Scroll Interaction](../../references/1664650584/DESIGN.md)
 
 This interaction showcases a top featured carousel on a media streaming app. Swiping horizontally transitions between movie and show cards. The active card is centered, fully opaque, and scaled up, while the adjacent cards are scaled down, partially visible, and dimmed. During the swipe, cards smoothly slide, scale, and crossfade, snapping perfectly into place with a polished, fluid motion that emphasizes the selected content.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [WebHaptics](../../apps/webhaptics-7281a34c/DESIGN.md)
-- Supporting image · [App Sites 066 · WebHaptics Emoji Burst Interaction](../../appsites/066/DESIGN.md)
+- Supporting image · [App Sites 3984465446 · WebHaptics Emoji Burst Interaction](../../references/3984465446/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

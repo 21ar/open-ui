@@ -4,7 +4,7 @@
 
 # Lovi
 
-[Read DESIGN.md](../guides/apps/lovi-b3f343f5/DESIGN.md)
+**Reference 2997306391** · [Read DESIGN.md](../guides/references/2997306391/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4"><img src="../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lovi-b3f343f5.md"><strong>Lovi</strong></a><br><a href="../browse/shots-14.md#entry-1882">Lovi Splash Logo Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4"><img src="../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lovi-b3f343f5.md"><strong>Lovi</strong></a><br><a href="../browse/shots-14.md#entry-1925903246">Lovi Splash Logo Animation</a></td></tr>
 </table>
 

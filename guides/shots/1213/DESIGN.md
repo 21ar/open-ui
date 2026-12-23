@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1213)
+[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1056271344)
 
-# Shots 1213 · Sudoku Board Intro Animation
+# Shots 1056271344 · Sudoku Board Intro Animation
 
 [<img src="../../../library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/video.mp4)
 

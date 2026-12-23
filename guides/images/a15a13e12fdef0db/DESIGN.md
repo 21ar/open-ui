@@ -1,4 +1,4 @@
-# App Sites 058 · Cosmos Landing Section Scroll Interaction · Poster
+# App Sites 3832711057 · Cosmos Landing Section Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Cosmos/appsites/058-cosmos-landing-section-scroll-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 058 · Cosmos Landing Section Scroll Interaction](../../appsites/058/DESIGN.md)
+- Poster · [App Sites 3832711057 · Cosmos Landing Section Scroll Interaction](../../references/3832711057/DESIGN.md)
 
 A scrollytelling mobile landing page that presents a manifesto sequence. As the user scrolls, centered typographic statements fade and replace one another in place. Floating thumbnail images drift upward alongside copy, followed by blurred kinetic typography and an inline pill that rapidly cycles visual artifacts before landing on a final call to action.
 

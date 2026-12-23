@@ -8,6 +8,8 @@
 
 Shortcuts is a productivity app for creating personal automation flows. Its interactions feature continuous rotational wiggles on cards in edit mode.
 
+**OpenUI reference:** 2809291588
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 4.12 s
@@ -16,7 +18,7 @@ Apple (1) · Card (1) · Quick Actions (1) · Wiggle (1)
 
 ## Patterns to study
 
-### [Apple Shortcuts Select Wiggle](../../shots/0233/DESIGN.md)
+### [Apple Shortcuts Select Wiggle](../../references/1074063651/DESIGN.md)
 
 [<img src="../../../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/image-0.png" width="184" alt="Reference">](../../../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/video.mp4)
 
@@ -32,4 +34,4 @@ Frequently sampled colors across the clips include `#C1557B` `#4B9AB9` `#F4DEEA`
 
 ## All examples
 
-- [Shots 0233 · Apple Shortcuts Select Wiggle](../../shots/0233/DESIGN.md) · [Video](../../../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/video.mp4)
+- [Shots 1074063651 · Apple Shortcuts Select Wiggle](../../references/1074063651/DESIGN.md) · [Video](../../../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/video.mp4)

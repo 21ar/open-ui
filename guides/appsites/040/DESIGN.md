@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Super Random Studio](../../apps/super-random-studio-f9db84f2/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-040)
+[Open UI](../../../README.md) · [Super Random Studio](../../apps/super-random-studio-f9db84f2/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3875683105)
 
-# App Sites 040 · Super Random Studio Toggle Read Receipts Interaction
+# App Sites 3875683105 · Super Random Studio Toggle Read Receipts Interaction
 
 [<img src="../../../library/by-app/Super%20Random%20Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Super%20Random%20Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/video.mp4)
 

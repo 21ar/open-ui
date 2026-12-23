@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X Money](../../apps/x-money-2595a7e3/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-087)
+[Open UI](../../../README.md) · [X Money](../../apps/x-money-2595a7e3/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3294980213)
 
-# App Sites 087 · X Money Card Envelop Reveal Animation
+# App Sites 3294980213 · X Money Card Envelop Reveal Animation
 
 [<img src="../../../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/X%20Money/appsites/087-x-money-card-envelop-reveal-animation/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Calculator is a utility app for basic math, scientific calculations, and unit conversions. A context menu scales up with spring physics when switching between calculation modes.
 
+**OpenUI reference:** 2847761211
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.58 s
@@ -16,11 +18,11 @@ Apple (1) · Button (1) · Fade (1) · Grow (1) · Icon (1) · Menu (1) · Morph
 
 ## Input and response
 
-- [Shots 0885](../../shots/0885/DESIGN.md) · When the mode switcher button in the bottom-left corner is tapped, a context menu expands outward from the button&#x27;s location.
+- [Shots 1462222377](../../references/1462222377/DESIGN.md) · When the mode switcher button in the bottom-left corner is tapped, a context menu expands outward from the button&#x27;s location.
 
 ## Patterns to study
 
-### [Apple Calculator Switch Modes Menu Interaction](../../shots/0885/DESIGN.md)
+### [Apple Calculator Switch Modes Menu Interaction](../../references/1462222377/DESIGN.md)
 
 [<img src="../../../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000001` `#675443` `#202022`
 
 ## All examples
 
-- [Shots 0885 · Apple Calculator Switch Modes Menu Interaction](../../shots/0885/DESIGN.md) · [Video](../../../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4)
+- [Shots 1462222377 · Apple Calculator Switch Modes Menu Interaction](../../references/1462222377/DESIGN.md) · [Video](../../../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4)

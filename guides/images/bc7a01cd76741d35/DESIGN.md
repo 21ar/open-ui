@@ -1,4 +1,4 @@
-# Shots 0858 · Miles App Gestures Tooltip Animation in Sheets · Poster
+# Shots 1136704824 · Miles App Gestures Tooltip Animation in Sheets · Poster
 
 <img src="../../../library/by-app/Miles/shots/0858-miles-app-gestures-tooltip-animation-in-sheets/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0858 · Miles App Gestures Tooltip Animation in Sheets](../../shots/0858/DESIGN.md)
+- Poster · [Shots 1136704824 · Miles App Gestures Tooltip Animation in Sheets](../../references/1136704824/DESIGN.md)
 
 Upon tapping the &#x27;Done&#x27; button, the onboarding bottom sheet slides downwards off-screen, revealing the main activity tracking dashboard underneath. The transition is smooth and responsive, using natural easing to cleanly dismiss the setup helper card and transition the user directly into the active app state.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Habitastic](../../apps/habitastic-d0d8c2f7/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1667)
+[Open UI](../../../README.md) · [Habitastic](../../apps/habitastic-d0d8c2f7/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1038346365)
 
-# Shots 1667 · Habitastic Auto Carousel Swipe Interaction
+# Shots 1038346365 · Habitastic Auto Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4)
 

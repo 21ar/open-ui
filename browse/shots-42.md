@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-42.md#entry-0194">Not Boring Vibes Sleep Zoom</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0195-threads-new-thread-sheet/video.mp4"><img src="../library/by-app/Threads/shots/0195-threads-new-thread-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-42.md#entry-0195">Threads New Thread Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4"><img src="../library/by-app/Waze/shots/0197-waze-hazard-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waze-e8fdcb08.md"><strong>Waze</strong></a><br><a href="../browse/shots-42.md#entry-0197">Waze Hazard Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airchat/shots/0198-airchat-reply-sheet/video.mp4"><img src="../library/by-app/Airchat/shots/0198-airchat-reply-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airchat-511b8297.md"><strong>Airchat</strong></a><br><a href="../browse/shots-42.md#entry-0198">Airchat Reply Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Airchat/shots/0199-airchat-audio-view/video.mp4"><img src="../library/by-app/Airchat/shots/0199-airchat-audio-view/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airchat-511b8297.md"><strong>Airchat</strong></a><br><a href="../browse/shots-42.md#entry-0199">Airchat Audio View</a></td><td width="33%" valign="top"><a href="../library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4"><img src="../library/by-app/Posts/shots/0202-posts-swipe-tabs/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-posts-a0ca0c31.md"><strong>Posts</strong></a><br><a href="../browse/shots-42.md#entry-0202">Posts Swipe Tabs</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Play/shots/0203-play-page-settings-slider/video.mp4"><img src="../library/by-app/Play/shots/0203-play-page-settings-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-play-5d12bd53.md"><strong>Play</strong></a><br><a href="../browse/shots-42.md#entry-0203">Play Page Settings Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/video.mp4"><img src="../library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-42.md#entry-0204">Threads Logo Pull Down to Refresh</a></td><td width="33%" valign="top"><a href="../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4"><img src="../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-crouton-2964bdf3.md"><strong>Crouton</strong></a><br><a href="../browse/shots-42.md#entry-0205">Crouton Pick Meal Type Menu</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/video.mp4"><img src="../library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-42.md#entry-0206">Instagram Account Setup Step Complete</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/video.mp4"><img src="../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-42.md#entry-0207">Zero Break Your Fast Timer</a></td><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/video.mp4"><img src="../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-42.md#entry-0209">Mindllama Get Started Breath</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/video.mp4"><img src="../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-42.md#entry-0211">Mindllama Deep Breath</a></td><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/video.mp4"><img src="../library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-42.md#entry-0213">Supersonic Achievements Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0214-swiggy-splash/video.mp4"><img src="../library/by-app/Swiggy/shots/0214-swiggy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-42.md#entry-0214">Swiggy Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0215-cred-no-internet-snake-game/video.mp4"><img src="../library/by-app/CRED/shots/0215-cred-no-internet-snake-game/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-42.md#entry-0215">CRED No Internet Snake Game</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0216-cred-rewards-spin/video.mp4"><img src="../library/by-app/CRED/shots/0216-cred-rewards-spin/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-42.md#entry-0216">CRED Rewards Spin</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0217-cred-rewards-wheel/video.mp4"><img src="../library/by-app/CRED/shots/0217-cred-rewards-wheel/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-42.md#entry-0217">CRED Rewards Wheel</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0219-apple-music-sing/video.mp4"><img src="../library/by-app/Music/shots/0219-apple-music-sing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-42.md#entry-0219">Apple Music Sing</a></td><td width="33%" valign="top"><a href="../library/by-app/Wise/shots/0220-wise-splash-value-prop/video.mp4"><img src="../library/by-app/Wise/shots/0220-wise-splash-value-prop/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wise-a5b171d7.md"><strong>Wise</strong></a><br><a href="../browse/shots-42.md#entry-0220">Wise Splash Value Prop</a></td><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/0221-craft-insert-sheet/video.mp4"><img src="../library/by-app/Craft/shots/0221-craft-insert-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-42.md#entry-0221">Craft Insert Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/0222-craft-floating-menu/video.mp4"><img src="../library/by-app/Craft/shots/0222-craft-floating-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-42.md#entry-0222">Craft Floating Menu</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0224-brilliant-onboarding/video.mp4"><img src="../library/by-app/Brilliant/shots/0224-brilliant-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-42.md#entry-0224">Brilliant Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0225-arc-search-intro-splash-wink/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0225-arc-search-intro-splash-wink/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-42.md#entry-0225">Arc Search Intro Splash Wink</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-42.md#entry-1364507553">Not Boring Vibes Sleep Zoom</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0195-threads-new-thread-sheet/video.mp4"><img src="../library/by-app/Threads/shots/0195-threads-new-thread-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-42.md#entry-1181659079">Threads New Thread Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4"><img src="../library/by-app/Waze/shots/0197-waze-hazard-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waze-e8fdcb08.md"><strong>Waze</strong></a><br><a href="../browse/shots-42.md#entry-1812461573">Waze Hazard Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airchat/shots/0198-airchat-reply-sheet/video.mp4"><img src="../library/by-app/Airchat/shots/0198-airchat-reply-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airchat-511b8297.md"><strong>Airchat</strong></a><br><a href="../browse/shots-42.md#entry-1903852759">Airchat Reply Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Airchat/shots/0199-airchat-audio-view/video.mp4"><img src="../library/by-app/Airchat/shots/0199-airchat-audio-view/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airchat-511b8297.md"><strong>Airchat</strong></a><br><a href="../browse/shots-42.md#entry-1996783893">Airchat Audio View</a></td><td width="33%" valign="top"><a href="../library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4"><img src="../library/by-app/Posts/shots/0202-posts-swipe-tabs/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-posts-a0ca0c31.md"><strong>Posts</strong></a><br><a href="../browse/shots-42.md#entry-1656900372">Posts Swipe Tabs</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Play/shots/0203-play-page-settings-slider/video.mp4"><img src="../library/by-app/Play/shots/0203-play-page-settings-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-play-5d12bd53.md"><strong>Play</strong></a><br><a href="../browse/shots-42.md#entry-1467686379">Play Page Settings Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/video.mp4"><img src="../library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-42.md#entry-1544445861">Threads Logo Pull Down to Refresh</a></td><td width="33%" valign="top"><a href="../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4"><img src="../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-crouton-2964bdf3.md"><strong>Crouton</strong></a><br><a href="../browse/shots-42.md#entry-1925281100">Crouton Pick Meal Type Menu</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/video.mp4"><img src="../library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-42.md#entry-1764712813">Instagram Account Setup Step Complete</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/video.mp4"><img src="../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-42.md#entry-1748257577">Zero Break Your Fast Timer</a></td><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/video.mp4"><img src="../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-42.md#entry-1138816568">Mindllama Get Started Breath</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/video.mp4"><img src="../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-42.md#entry-1691445763">Mindllama Deep Breath</a></td><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/video.mp4"><img src="../library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-42.md#entry-1594871292">Supersonic Achievements Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0214-swiggy-splash/video.mp4"><img src="../library/by-app/Swiggy/shots/0214-swiggy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-42.md#entry-1031833567">Swiggy Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0215-cred-no-internet-snake-game/video.mp4"><img src="../library/by-app/CRED/shots/0215-cred-no-internet-snake-game/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-42.md#entry-1613344432">CRED No Internet Snake Game</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0216-cred-rewards-spin/video.mp4"><img src="../library/by-app/CRED/shots/0216-cred-rewards-spin/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-42.md#entry-1521514443">CRED Rewards Spin</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0217-cred-rewards-wheel/video.mp4"><img src="../library/by-app/CRED/shots/0217-cred-rewards-wheel/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-42.md#entry-1579220942">CRED Rewards Wheel</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0219-apple-music-sing/video.mp4"><img src="../library/by-app/Music/shots/0219-apple-music-sing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-42.md#entry-1087415773">Apple Music Sing</a></td><td width="33%" valign="top"><a href="../library/by-app/Wise/shots/0220-wise-splash-value-prop/video.mp4"><img src="../library/by-app/Wise/shots/0220-wise-splash-value-prop/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wise-a5b171d7.md"><strong>Wise</strong></a><br><a href="../browse/shots-42.md#entry-1295616074">Wise Splash Value Prop</a></td><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/0221-craft-insert-sheet/video.mp4"><img src="../library/by-app/Craft/shots/0221-craft-insert-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-42.md#entry-1541533203">Craft Insert Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/0222-craft-floating-menu/video.mp4"><img src="../library/by-app/Craft/shots/0222-craft-floating-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-42.md#entry-1418286611">Craft Floating Menu</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0224-brilliant-onboarding/video.mp4"><img src="../library/by-app/Brilliant/shots/0224-brilliant-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-42.md#entry-1810394584">Brilliant Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0225-arc-search-intro-splash-wink/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0225-arc-search-intro-splash-wink/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-42.md#entry-1321887258">Arc Search Intro Splash Wink</a></td></tr>
 </table>
 
 [1](shots.md)　 [39](shots-39.md)　 [40](shots-40.md)　 [41](shots-41.md)　 **42**　 [43](shots-43.md)　 [44](shots-44.md)　 [45](shots-45.md)　 [91](shots-91.md)
 
-## Entry 0194
+<a id="entry-0194"></a>
+## Entry 1364507553
 
 **Not Boring Vibes Sleep Zoom**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/0194/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/references/1364507553/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Sleep Zoom” for my current project. Read Shots ID 0194 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0194-not-boring-vibes-sleep-zoom/video.mp4. Review guides/shots/0194/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Sleep Zoom” for my current project. Look up OpenUI reference 1364507553 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0194-not-boring-vibes-sleep-zoom/video.mp4. Review guides/references/1364507553/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon triggering the sleep mode, the central textured orb rapidly scales up and e
 
 </details>
 
-## Entry 0195
+<a id="entry-0195"></a>
+## Entry 1181659079
 
 **Threads New Thread Sheet**　 ·　 [Play video](../library/by-app/Threads/shots/0195-threads-new-thread-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 10.9 s
 
-[Design guide](../guides/shots/0195/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1181659079/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads New Thread Sheet” for my current project. Read Shots ID 0195 in library/index/shots.json and inspect library/by-app/Threads/shots/0195-threads-new-thread-sheet/video.mp4. Review guides/shots/0195/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads New Thread Sheet” for my current project. Look up OpenUI reference 1181659079 in library/index/shots.json and inspect library/by-app/Threads/shots/0195-threads-new-thread-sheet/video.mp4. Review guides/references/1181659079/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ When the user taps the compose button, the &#x27;New thread&#x27; sheet slides u
 
 </details>
 
-## Entry 0197
+<a id="entry-0197"></a>
+## Entry 1812461573
 
 **Waze Hazard Sheet**　 ·　 [Play video](../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 10.3 s
 
-[Design guide](../guides/shots/0197/DESIGN.md) · [App design](../guides/apps/waze-e8fdcb08/DESIGN.md)
+[Design guide](../guides/references/1812461573/DESIGN.md) · [App design](../guides/apps/waze-e8fdcb08/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waze Hazard Sheet” for my current project. Read Shots ID 0197 in library/index/shots.json and inspect library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4. Review guides/shots/0197/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waze Hazard Sheet” for my current project. Look up OpenUI reference 1812461573 in library/index/shots.json and inspect library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4. Review guides/references/1812461573/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ When a user reports an incident, a bottom sheet slides up with a grid of illustr
 
 </details>
 
-## Entry 0198
+<a id="entry-0198"></a>
+## Entry 1903852759
 
 **Airchat Reply Sheet**　 ·　 [Play video](../library/by-app/Airchat/shots/0198-airchat-reply-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/0198/DESIGN.md) · [App design](../guides/apps/airchat-511b8297/DESIGN.md)
+[Design guide](../guides/references/1903852759/DESIGN.md) · [App design](../guides/apps/airchat-511b8297/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airchat Reply Sheet” for my current project. Read Shots ID 0198 in library/index/shots.json and inspect library/by-app/Airchat/shots/0198-airchat-reply-sheet/video.mp4. Review guides/shots/0198/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airchat Reply Sheet” for my current project. Look up OpenUI reference 1903852759 in library/index/shots.json and inspect library/by-app/Airchat/shots/0198-airchat-reply-sheet/video.mp4. Review guides/references/1903852759/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ When the user taps the reply icon on a post, a bottom sheet slides up from the b
 
 </details>
 
-## Entry 0199
+<a id="entry-0199"></a>
+## Entry 1996783893
 
 **Airchat Audio View**　 ·　 [Play video](../library/by-app/Airchat/shots/0199-airchat-audio-view/video.mp4)　 ·　 2000 × 2000　 ·　 16.5 s
 
-[Design guide](../guides/shots/0199/DESIGN.md) · [App design](../guides/apps/airchat-511b8297/DESIGN.md)
+[Design guide](../guides/references/1996783893/DESIGN.md) · [App design](../guides/apps/airchat-511b8297/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airchat Audio View” for my current project. Read Shots ID 0199 in library/index/shots.json and inspect library/by-app/Airchat/shots/0199-airchat-audio-view/video.mp4. Review guides/shots/0199/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airchat Audio View” for my current project. Look up OpenUI reference 1996783893 in library/index/shots.json and inspect library/by-app/Airchat/shots/0199-airchat-audio-view/video.mp4. Review guides/references/1996783893/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Tapping a feed card triggers a seamless morph transition into a full-screen audi
 
 </details>
 
-## Entry 0202
+<a id="entry-0202"></a>
+## Entry 1656900372
 
 **Posts Swipe Tabs**　 ·　 [Play video](../library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0202/DESIGN.md) · [App design](../guides/apps/posts-a0ca0c31/DESIGN.md)
+[Design guide](../guides/references/1656900372/DESIGN.md) · [App design](../guides/apps/posts-a0ca0c31/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Posts Swipe Tabs” for my current project. Read Shots ID 0202 in library/index/shots.json and inspect library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4. Review guides/shots/0202/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Posts Swipe Tabs” for my current project. Look up OpenUI reference 1656900372 in library/index/shots.json and inspect library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4. Review guides/references/1656900372/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ A horizontal swipe gesture navigates between three feed tabs: Highlights, Follow
 
 </details>
 
-## Entry 0203
+<a id="entry-0203"></a>
+## Entry 1467686379
 
 **Play Page Settings Slider**　 ·　 [Play video](../library/by-app/Play/shots/0203-play-page-settings-slider/video.mp4)　 ·　 2000 × 2000　 ·　 20.7 s
 
-[Design guide](../guides/shots/0203/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
+[Design guide](../guides/references/1467686379/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Play Page Settings Slider” for my current project. Read Shots ID 0203 in library/index/shots.json and inspect library/by-app/Play/shots/0203-play-page-settings-slider/video.mp4. Review guides/shots/0203/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Play Page Settings Slider” for my current project. Look up OpenUI reference 1467686379 in library/index/shots.json and inspect library/by-app/Play/shots/0203-play-page-settings-slider/video.mp4. Review guides/references/1467686379/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When the page settings panel is opened, it slides up from the bottom as a bottom
 
 </details>
 
-## Entry 0204
+<a id="entry-0204"></a>
+## Entry 1544445861
 
 **Threads Logo Pull Down to Refresh**　 ·　 [Play video](../library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0204/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1544445861/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Logo Pull Down to Refresh” for my current project. Read Shots ID 0204 in library/index/shots.json and inspect library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/video.mp4. Review guides/shots/0204/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Logo Pull Down to Refresh” for my current project. Look up OpenUI reference 1544445861 in library/index/shots.json and inspect library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/video.mp4. Review guides/references/1544445861/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This interaction reimagines the standard pull-to-refresh spinner by using the br
 
 </details>
 
-## Entry 0205
+<a id="entry-0205"></a>
+## Entry 1925281100
 
 **Crouton Pick Meal Type Menu**　 ·　 [Play video](../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0205/DESIGN.md) · [App design](../guides/apps/crouton-2964bdf3/DESIGN.md)
+[Design guide](../guides/references/1925281100/DESIGN.md) · [App design](../guides/apps/crouton-2964bdf3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Crouton Pick Meal Type Menu” for my current project. Read Shots ID 0205 in library/index/shots.json and inspect library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4. Review guides/shots/0205/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Crouton Pick Meal Type Menu” for my current project. Look up OpenUI reference 1925281100 in library/index/shots.json and inspect library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4. Review guides/references/1925281100/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ When the user taps the plus button on a meal plan day, a custom context menu app
 
 </details>
 
-## Entry 0206
+<a id="entry-0206"></a>
+## Entry 1764712813
 
 **Instagram Account Setup Step Complete**　 ·　 [Play video](../library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0206/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1764712813/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Account Setup Step Complete” for my current project. Read Shots ID 0206 in library/index/shots.json and inspect library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/video.mp4. Review guides/shots/0206/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Account Setup Step Complete” for my current project. Look up OpenUI reference 1764712813 in library/index/shots.json and inspect library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/video.mp4. Review guides/references/1764712813/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Upon completing a task, the user returns to the setup checklist. The progress te
 
 </details>
 
-## Entry 0207
+<a id="entry-0207"></a>
+## Entry 1748257577
 
 **Zero Break Your Fast Timer**　 ·　 [Play video](../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0207/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
+[Design guide](../guides/references/1748257577/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zero Break Your Fast Timer” for my current project. Read Shots ID 0207 in library/index/shots.json and inspect library/by-app/Zero/shots/0207-zero-break-your-fast-timer/video.mp4. Review guides/shots/0207/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zero Break Your Fast Timer” for my current project. Look up OpenUI reference 1748257577 in library/index/shots.json and inspect library/by-app/Zero/shots/0207-zero-break-your-fast-timer/video.mp4. Review guides/references/1748257577/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Upon tapping the &#x27;Break Your Fast&#x27; button, the circular timer morphs i
 
 </details>
 
-## Entry 0209
+<a id="entry-0209"></a>
+## Entry 1138816568
 
 **Mindllama Get Started Breath**　 ·　 [Play video](../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0209/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
+[Design guide](../guides/references/1138816568/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Get Started Breath” for my current project. Read Shots ID 0209 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/video.mp4. Review guides/shots/0209/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Get Started Breath” for my current project. Look up OpenUI reference 1138816568 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/video.mp4. Review guides/references/1138816568/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The onboarding screen features an auto-playing slideshow that showcases differen
 
 </details>
 
-## Entry 0211
+<a id="entry-0211"></a>
+## Entry 1691445763
 
 **Mindllama Deep Breath**　 ·　 [Play video](../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/video.mp4)　 ·　 2000 × 2000　 ·　 17.6 s
 
-[Design guide](../guides/shots/0211/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
+[Design guide](../guides/references/1691445763/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Deep Breath” for my current project. Read Shots ID 0211 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0211-mindllama-deep-breath/video.mp4. Review guides/shots/0211/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Deep Breath” for my current project. Look up OpenUI reference 1691445763 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0211-mindllama-deep-breath/video.mp4. Review guides/references/1691445763/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ The interaction begins with a tap on the &#x27;Take 1 breath&#x27; button, which
 
 </details>
 
-## Entry 0213
+<a id="entry-0213"></a>
+## Entry 1594871292
 
 **Supersonic Achievements Gyroscope**　 ·　 [Play video](../library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 28.2 s
 
-[Design guide](../guides/shots/0213/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
+[Design guide](../guides/references/1594871292/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Achievements Gyroscope” for my current project. Read Shots ID 0213 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/video.mp4. Review guides/shots/0213/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Achievements Gyroscope” for my current project. Look up OpenUI reference 1594871292 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0213-supersonic-achievements-gyroscope/video.mp4. Review guides/references/1594871292/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ Upon tapping an achievement card from the grid, it scales up dynamically into a 
 
 </details>
 
-## Entry 0214
+<a id="entry-0214"></a>
+## Entry 1031833567
 
 **Swiggy Splash**　 ·　 [Play video](../library/by-app/Swiggy/shots/0214-swiggy-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0214/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1031833567/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Splash” for my current project. Read Shots ID 0214 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0214-swiggy-splash/video.mp4. Review guides/shots/0214/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Splash” for my current project. Look up OpenUI reference 1031833567 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0214-swiggy-splash/video.mp4. Review guides/references/1031833567/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The interaction begins with a full-screen map centering on a pulsing location pi
 
 </details>
 
-## Entry 0215
+<a id="entry-0215"></a>
+## Entry 1613344432
 
 **CRED No Internet Snake Game**　 ·　 [Play video](../library/by-app/CRED/shots/0215-cred-no-internet-snake-game/video.mp4)　 ·　 2000 × 2000　 ·　 12.3 s
 
-[Design guide](../guides/shots/0215/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1613344432/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED No Internet Snake Game” for my current project. Read Shots ID 0215 in library/index/shots.json and inspect library/by-app/CRED/shots/0215-cred-no-internet-snake-game/video.mp4. Review guides/shots/0215/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED No Internet Snake Game” for my current project. Look up OpenUI reference 1613344432 in library/index/shots.json and inspect library/by-app/CRED/shots/0215-cred-no-internet-snake-game/video.mp4. Review guides/references/1613344432/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ When the app detects no internet connection, it displays a retro offline screen 
 
 </details>
 
-## Entry 0216
+<a id="entry-0216"></a>
+## Entry 1521514443
 
 **CRED Rewards Spin**　 ·　 [Play video](../library/by-app/CRED/shots/0216-cred-rewards-spin/video.mp4)　 ·　 2000 × 2000　 ·　 32.1 s
 
-[Design guide](../guides/shots/0216/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1521514443/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Rewards Spin” for my current project. Read Shots ID 0216 in library/index/shots.json and inspect library/by-app/CRED/shots/0216-cred-rewards-spin/video.mp4. Review guides/shots/0216/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Rewards Spin” for my current project. Look up OpenUI reference 1521514443 in library/index/shots.json and inspect library/by-app/CRED/shots/0216-cred-rewards-spin/video.mp4. Review guides/references/1521514443/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ The interaction begins with a tactile tap on a golden &#x27;Spin&#x27; button th
 
 </details>
 
-## Entry 0217
+<a id="entry-0217"></a>
+## Entry 1579220942
 
 **CRED Rewards Wheel**　 ·　 [Play video](../library/by-app/CRED/shots/0217-cred-rewards-wheel/video.mp4)　 ·　 2000 × 2000　 ·　 22.1 s
 
-[Design guide](../guides/shots/0217/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1579220942/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Rewards Wheel” for my current project. Read Shots ID 0217 in library/index/shots.json and inspect library/by-app/CRED/shots/0217-cred-rewards-wheel/video.mp4. Review guides/shots/0217/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Rewards Wheel” for my current project. Look up OpenUI reference 1579220942 in library/index/shots.json and inspect library/by-app/CRED/shots/0217-cred-rewards-wheel/video.mp4. Review guides/references/1579220942/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ Upon tapping the &#x27;Spin&#x27; button, a loading animation plays on the butto
 
 </details>
 
-## Entry 0219
+<a id="entry-0219"></a>
+## Entry 1087415773
 
 **Apple Music Sing**　 ·　 [Play video](../library/by-app/Music/shots/0219-apple-music-sing/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/0219/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1087415773/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Sing” for my current project. Read Shots ID 0219 in library/index/shots.json and inspect library/by-app/Music/shots/0219-apple-music-sing/video.mp4. Review guides/shots/0219/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Sing” for my current project. Look up OpenUI reference 1087415773 in library/index/shots.json and inspect library/by-app/Music/shots/0219-apple-music-sing/video.mp4. Review guides/references/1087415773/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ When the user taps the microphone icon in Apple Music Sing, the button smoothly 
 
 </details>
 
-## Entry 0220
+<a id="entry-0220"></a>
+## Entry 1295616074
 
 **Wise Splash Value Prop**　 ·　 [Play video](../library/by-app/Wise/shots/0220-wise-splash-value-prop/video.mp4)　 ·　 2000 × 2000　 ·　 28.4 s
 
-[Design guide](../guides/shots/0220/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/references/1295616074/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wise Splash Value Prop” for my current project. Read Shots ID 0220 in library/index/shots.json and inspect library/by-app/Wise/shots/0220-wise-splash-value-prop/video.mp4. Review guides/shots/0220/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wise Splash Value Prop” for my current project. Look up OpenUI reference 1295616074 in library/index/shots.json and inspect library/by-app/Wise/shots/0220-wise-splash-value-prop/video.mp4. Review guides/references/1295616074/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ Brand Recognition, Attention, Memorable
 
 </details>
 
-## Entry 0221
+<a id="entry-0221"></a>
+## Entry 1541533203
 
 **Craft Insert Sheet**　 ·　 [Play video](../library/by-app/Craft/shots/0221-craft-insert-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0221/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/references/1541533203/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Insert Sheet” for my current project. Read Shots ID 0221 in library/index/shots.json and inspect library/by-app/Craft/shots/0221-craft-insert-sheet/video.mp4. Review guides/shots/0221/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Insert Sheet” for my current project. Look up OpenUI reference 1541533203 in library/index/shots.json and inspect library/by-app/Craft/shots/0221-craft-insert-sheet/video.mp4. Review guides/references/1541533203/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ Tapping the insert button triggers a bottom sheet that slides up from the bottom
 
 </details>
 
-## Entry 0222
+<a id="entry-0222"></a>
+## Entry 1418286611
 
 **Craft Floating Menu**　 ·　 [Play video](../library/by-app/Craft/shots/0222-craft-floating-menu/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0222/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/references/1418286611/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Floating Menu” for my current project. Read Shots ID 0222 in library/index/shots.json and inspect library/by-app/Craft/shots/0222-craft-floating-menu/video.mp4. Review guides/shots/0222/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Floating Menu” for my current project. Look up OpenUI reference 1418286611 in library/index/shots.json and inspect library/by-app/Craft/shots/0222-craft-floating-menu/video.mp4. Review guides/references/1418286611/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ Tapping the central action button opens a bottom-aligned floating menu with a ba
 
 </details>
 
-## Entry 0224
+<a id="entry-0224"></a>
+## Entry 1810394584
 
 **Brilliant Onboarding**　 ·　 [Play video](../library/by-app/Brilliant/shots/0224-brilliant-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 29.3 s
 
-[Design guide](../guides/shots/0224/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1810394584/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Onboarding” for my current project. Read Shots ID 0224 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0224-brilliant-onboarding/video.mp4. Review guides/shots/0224/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Onboarding” for my current project. Look up OpenUI reference 1810394584 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0224-brilliant-onboarding/video.mp4. Review guides/references/1810394584/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ The flow starts with a splash screen where green fragments morph into the Brilli
 
 </details>
 
-## Entry 0225
+<a id="entry-0225"></a>
+## Entry 1321887258
 
 **Arc Search Intro Splash Wink**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0225-arc-search-intro-splash-wink/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0225/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1321887258/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Intro Splash Wink” for my current project. Read Shots ID 0225 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0225-arc-search-intro-splash-wink/video.mp4. Review guides/shots/0225/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Intro Splash Wink” for my current project. Look up OpenUI reference 1321887258 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0225-arc-search-intro-splash-wink/video.mp4. Review guides/references/1321887258/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

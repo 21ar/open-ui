@@ -1,4 +1,4 @@
-# Shots 1806 · Usage Value Prop Pop Carousel Scroll Interaction · Poster
+# Shots 1657627534 · Usage Value Prop Pop Carousel Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Usage/shots/1806-usage-value-prop-pop-carousel-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1806 · Usage Value Prop Pop Carousel Scroll Interaction](../../shots/1806/DESIGN.md)
+- Poster · [Shots 1657627534 · Usage Value Prop Pop Carousel Scroll Interaction](../../references/1657627534/DESIGN.md)
 
 The interaction begins on a splash screen where tapping the primary button shifts the app icon and title upward to reveal a feature carousel. Each subsequent tap on the button advances the carousel, sliding the current card to the left and bringing in the next one with a snappy, horizontal motion. A page indicator at the bottom updates with each transition. After the final feature card, a tap triggers a full-screen push transition where the entire onboarding view slides out to the left and the pricing screen slides in from the right.
 

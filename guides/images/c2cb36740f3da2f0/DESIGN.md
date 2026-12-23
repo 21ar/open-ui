@@ -1,4 +1,4 @@
-# Shots 0634 · Apple ECG Heart Animation to Graph · Poster
+# Shots 1005110291 · Apple ECG Heart Animation to Graph · Poster
 
 <img src="../../../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0634 · Apple ECG Heart Animation to Graph](../../shots/0634/DESIGN.md)
+- Poster · [Shots 1005110291 · Apple ECG Heart Animation to Graph](../../references/1005110291/DESIGN.md)
 
 The interaction begins with a fluid, swirling heart shape made of red particles, prompting the user to hold their finger on the crown. Once the hold is detected, the particles seamlessly morph and expand into a structured grid background. Instantly, a real-time ECG line graph begins drawing from left to right across the grid, accompanied by a countdown timer that ticks down the remaining seconds. The transition from organic, chaotic particles to a precise, medical-grade graph is smooth and reassuring.
 

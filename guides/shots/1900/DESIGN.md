@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Adidas](../../apps/adidas-a968db3c/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1900)
+[Open UI](../../../README.md) · [Adidas](../../apps/adidas-a968db3c/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1292658349)
 
-# Shots 1900 · Adidas Intro Story Video Interaction
+# Shots 1292658349 · Adidas Intro Story Video Interaction
 
 [<img src="../../../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Adidas/shots/1900-adidas-intro-story-video-interaction/video.mp4)
 

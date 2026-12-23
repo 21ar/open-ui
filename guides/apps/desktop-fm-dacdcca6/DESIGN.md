@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Desktop FM 3D Disk Spin Swipe Interaction](../../appsites/043/DESIGN.md)
+### [Desktop FM 3D Disk Spin Swipe Interaction](../../references/3972163748/DESIGN.md)
 
 [<img src="../../../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#ABB0B3` `#A8B0B2` `#A6ABAC`
 
 ## All examples
 
-- [App Sites 043 · Desktop FM 3D Disk Spin Swipe Interaction](../../appsites/043/DESIGN.md) · [Video](../../../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4)
+- [App Sites 3972163748 · Desktop FM 3D Disk Spin Swipe Interaction](../../references/3972163748/DESIGN.md) · [Video](../../../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4)

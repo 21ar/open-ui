@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1965)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1506067874)
 
-# Shots 1965 · Threads Music Lyrics Highlight Sync Animation
+# Shots 1506067874 · Threads Music Lyrics Highlight Sync Animation
 
 [<img src="../../../library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/video.mp4)
 

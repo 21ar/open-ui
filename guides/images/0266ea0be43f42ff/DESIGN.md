@@ -1,4 +1,4 @@
-# Shots 0570 · FocusPomo Gyroscope · Poster
+# Shots 1988532316 · FocusPomo Gyroscope · Poster
 
 <img src="../../../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0570 · FocusPomo Gyroscope](../../shots/0570/DESIGN.md)
+- Poster · [Shots 1988532316 · FocusPomo Gyroscope](../../references/1988532316/DESIGN.md)
 
 On the main focus timer screen, a pile of illustrated orange mascots rests at the bottom, surrounding the &#x27;Start Focus&#x27; button. When the device is tilted, a gyroscope-driven physics simulation triggers. The mascots roll, slide, tumble, and bounce off each other and the screen boundaries, responding dynamically to gravity. The movement is highly responsive, bouncy, and organic, turning a static timer screen into an interactive, playful playground.
 

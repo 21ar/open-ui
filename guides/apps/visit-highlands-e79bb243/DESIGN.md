@@ -14,7 +14,7 @@ Brand Identity (1) · Cream (1) · Editorial (1) · Green (1) · Icons (1) · Id
 
 ## Patterns to study
 
-### [Visit Highlands by Matey](../../motion/166/DESIGN.md)
+### [Visit Highlands by Matey](../../references/4939890815/DESIGN.md)
 
 [<img src="../../../library/by-app/Visit%20Highlands/motion/166-visit-highlands-by-matey/image-2.png" width="184" alt="Reference">](../../../library/by-app/Visit%20Highlands/motion/166-visit-highlands-by-matey/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#6A8586` `#24372C` `#2E3E31`
 
 ## All examples
 
-- [Motion 166 · Visit Highlands by Matey](../../motion/166/DESIGN.md) · [Video](../../../library/by-app/Visit%20Highlands/motion/166-visit-highlands-by-matey/video.mp4)
+- [Motion 4939890815 · Visit Highlands by Matey](../../references/4939890815/DESIGN.md) · [Video](../../../library/by-app/Visit%20Highlands/motion/166-visit-highlands-by-matey/video.mp4)

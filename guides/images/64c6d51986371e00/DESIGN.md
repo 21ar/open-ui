@@ -1,4 +1,4 @@
-# Shots 0728 · World App Worldcoin Graph Interaction · Poster
+# Shots 1824380596 · World App Worldcoin Graph Interaction · Poster
 
 <img src="../../../library/by-app/World%20App/shots/0728-world-app-worldcoin-graph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0728 · World App Worldcoin Graph Interaction](../../shots/0728/DESIGN.md)
+- Poster · [Shots 1824380596 · World App Worldcoin Graph Interaction](../../references/1824380596/DESIGN.md)
 
 This interaction demonstrates a highly responsive line graph scrubbing gesture. When the user drags their finger across the chart, a vertical line and tracking dot appear instantly, following the curve of the graph. A floating tooltip emerges above the dot, displaying the specific price and timestamp for that data point. Simultaneously, the main price label on the left updates in real-time to reflect the scrubbed value. The tooltip smoothly translates horizontally, scaling and fading out gracefully once the user releases their touch.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sesame](../../apps/sesame-4a371f0d/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1672)
+[Open UI](../../../README.md) · [Sesame](../../apps/sesame-4a371f0d/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1718203181)
 
-# Shots 1672 · Sesame Allow Location Permission Pulse Animation
+# Shots 1718203181 · Sesame Allow Location Permission Pulse Animation
 
 [<img src="../../../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4)
 

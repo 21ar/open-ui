@@ -1,4 +1,4 @@
-# Shots 1841 · Duolingo Offer Timer Fab Pop Animation · Poster
+# Shots 1030734787 · Duolingo Offer Timer Fab Pop Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1841 · Duolingo Offer Timer Fab Pop Animation](../../shots/1841/DESIGN.md)
+- Poster · [Shots 1030734787 · Duolingo Offer Timer Fab Pop Animation](../../references/1030734787/DESIGN.md)
 
 A promotional timer widget anchored to the bottom-left of the screen features a countdown timer and a small mascot. To draw attention without disrupting the user, the mascot subtly pulses up and down with a gentle squash-and-stretch motion. The countdown timer updates second-by-second in real-time. This ambient motion serves as a persistent but non-intrusive call-to-action for a limited-time offer.
 

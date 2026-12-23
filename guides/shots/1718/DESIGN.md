@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1718)
+[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1699436839)
 
-# Shots 1718 · Mymind Splash Intro Animation
+# Shots 1699436839 · Mymind Splash Intro Animation
 
 [<img src="../../../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/video.mp4)
 

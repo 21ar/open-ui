@@ -1,4 +1,4 @@
-# Shots 1511 · FOLO Splash · Poster
+# Shots 1067185484 · FOLO Splash · Poster
 
 <img src="../../../library/by-app/FOLO/shots/1511-folo-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1511 · FOLO Splash](../../shots/1511/DESIGN.md)
+- Poster · [Shots 1067185484 · FOLO Splash](../../references/1067185484/DESIGN.md)
 
 An app startup animation beginning with two pulsing blue loading dots centered on a white splash screen. The dots scale and morph into vibrant green, blue, and yellow geometric quarter-circles that spin, unfold, and assemble into the stylized logo text FOLO. Once the logo forms, dynamic subtitle text smoothly fades and transforms underneath.
 

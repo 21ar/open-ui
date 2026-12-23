@@ -1,4 +1,4 @@
-# Shots 1174 · Apple Playground Scroll Blur Scale Down Interaction · Poster
+# Shots 1150888246 · Apple Playground Scroll Blur Scale Down Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/1174-apple-playground-scroll-blur-scale-down-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1174 · Apple Playground Scroll Blur Scale Down Interaction](../../shots/1174/DESIGN.md)
+- Poster · [Shots 1150888246 · Apple Playground Scroll Blur Scale Down Interaction](../../references/1150888246/DESIGN.md)
 
 In Apple&#x27;s Image Playground, swiping horizontally switches between categories. Outgoing grid icons scale down, blur, and fade out, while incoming icons scale up, unblur, and fade in, creating a depth-based spatial transition.
 

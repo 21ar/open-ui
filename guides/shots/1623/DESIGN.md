@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1623)
+[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1827049989)
 
-# Shots 1623 · Cosmos Cluster Drag and Drop Interaction
+# Shots 1827049989 · Cosmos Cluster Drag and Drop Interaction
 
 [<img src="../../../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4)
 

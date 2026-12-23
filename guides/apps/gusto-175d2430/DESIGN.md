@@ -14,7 +14,7 @@ App (1) · Bold (1) · Custom Typeface (1) · Digital (1) · Finance (1) · Icon
 
 ## Patterns to study
 
-### [Gusto by Smith &amp; Diction](../../motion/083/DESIGN.md)
+### [Gusto by Smith &amp; Diction](../../references/4616690706/DESIGN.md)
 
 [<img src="../../../library/by-app/Gusto/motion/083-gusto-by-smith-diction/image-2.png" width="184" alt="Reference">](../../../library/by-app/Gusto/motion/083-gusto-by-smith-diction/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F3F3F3` `#050505` `#DF9894`
 
 ## All examples
 
-- [Motion 083 · Gusto by Smith &amp; Diction](../../motion/083/DESIGN.md) · [Video](../../../library/by-app/Gusto/motion/083-gusto-by-smith-diction/video.mp4)
+- [Motion 4616690706 · Gusto by Smith &amp; Diction](../../references/4616690706/DESIGN.md) · [Video](../../../library/by-app/Gusto/motion/083-gusto-by-smith-diction/video.mp4)

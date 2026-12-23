@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waymo](../../apps/waymo-ab3d54dd/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1503)
+[Open UI](../../../README.md) · [Waymo](../../apps/waymo-ab3d54dd/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1103703644)
 
-# Shots 1503 · Waymo Pulse Animation
+# Shots 1103703644 · Waymo Pulse Animation
 
 [<img src="../../../library/by-app/Waymo/shots/1503-waymo-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waymo/shots/1503-waymo-pulse-animation/video.mp4)
 

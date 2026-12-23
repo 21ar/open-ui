@@ -14,11 +14,11 @@ Advertising (1) · Black (1) · Blue (1) · Bold (1) · Colourful (1) · Digital
 
 ## Input and response
 
-- [Motion 058](../../motion/058/DESIGN.md) · Across various media touchpoints, including social stories, street signage, and promotional cards, the motion features synchronized horizontal carousels, continuous vertical marquee scrolls, and rhythmic frame-by-frame cuts.
+- [Motion 4717227383](../../references/4717227383/DESIGN.md) · Across various media touchpoints, including social stories, street signage, and promotional cards, the motion features synchronized horizontal carousels, continuous vertical marquee scrolls, and rhythmic frame-by-frame cuts.
 
 ## Patterns to study
 
-### [BIXI by Principal](../../motion/058/DESIGN.md)
+### [BIXI by Principal](../../references/4717227383/DESIGN.md)
 
 [<img src="../../../library/by-app/BIXI/motion/058-bixi-by-principal/image-2.png" width="184" alt="Reference">](../../../library/by-app/BIXI/motion/058-bixi-by-principal/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F3F3F3` `#F4F2F3` `#5E1710`
 
 ## All examples
 
-- [Motion 058 · BIXI by Principal](../../motion/058/DESIGN.md) · [Video](../../../library/by-app/BIXI/motion/058-bixi-by-principal/video.mp4)
+- [Motion 4717227383 · BIXI by Principal](../../references/4717227383/DESIGN.md) · [Video](../../../library/by-app/BIXI/motion/058-bixi-by-principal/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 0717 · Queue Podcast Detail Sheet · Poster
+# Shots 1653210219 · Queue Podcast Detail Sheet · Poster
 
 <img src="../../../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0717 · Queue Podcast Detail Sheet](../../shots/0717/DESIGN.md)
+- Poster · [Shots 1653210219 · Queue Podcast Detail Sheet](../../references/1653210219/DESIGN.md)
 
 This transition showcases the content loading state of a podcast detail bottom sheet. Starting from an empty white sheet, the elements animate in sequence. The prominent green square podcast artwork scales up and fades in with a gentle spring. Following a subtle stagger, the title, host information, description, subscribe button, and episode list fade and slide upward into their final positions. This staggered reveal creates a polished, premium feel that guides the user&#x27;s eye naturally down the page.
 

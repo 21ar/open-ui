@@ -1,4 +1,4 @@
-# Motion 027 · Brightfield by Justified Studio · Supporting image
+# Motion 4106820197 · Brightfield by Justified Studio · Supporting image
 
 <img src="../../../library/by-app/Brightfield/motion/027-brightfield-by-justified-studio/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 027 · Brightfield by Justified Studio](../../motion/027/DESIGN.md)
+- Supporting image · [Motion 4106820197 · Brightfield by Justified Studio](../../references/4106820197/DESIGN.md)
 
 Justified Studio builds Brightfield&#x27;s identity around a rounded isometric prism that rotates, duplicates, and morphs across multiple display styles. The reel demonstrates the geometry transitioning between flat solids, outlined wireframes, volumetric gradients, and animated UI tokens like a &#x27;Thinking...&#x27; badge, while the geometric &#x27;B&#x27; monogram locks up with a clean sans-serif wordmark across web interfaces and interactive systems.
 

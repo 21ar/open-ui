@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1223)
+[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1936985035)
 
-# Shots 1223 · CapWords Feature Sheet Card Pop Animation
+# Shots 1936985035 · CapWords Feature Sheet Card Pop Animation
 
 [<img src="../../../library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0668)
+[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1797267961)
 
-# Shots 0668 · Marathon Ratings Hold Swipe Interaction
+# Shots 1797267961 · Marathon Ratings Hold Swipe Interaction
 
 [<img src="../../../library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1748)
+[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1872124092)
 
-# Shots 1748 · Quartr Scrub Timeline Chapter Text Interaction
+# Shots 1872124092 · Quartr Scrub Timeline Chapter Text Interaction
 
 [<img src="../../../library/by-app/Quartr/shots/1748-quartr-scrub-timeline-chapter-text-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Quartr/shots/1748-quartr-scrub-timeline-chapter-text-interaction/video.mp4)
 

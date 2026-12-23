@@ -1,4 +1,4 @@
-# Shots 1172 · Telegram Devices Header Illustration Animation · Poster
+# Shots 1037939039 · Telegram Devices Header Illustration Animation · Poster
 
 <img src="../../../library/by-app/Telegram/shots/1172-telegram-devices-header-illustration-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1172 · Telegram Devices Header Illustration Animation](../../shots/1172/DESIGN.md)
+- Poster · [Shots 1037939039 · Telegram Devices Header Illustration Animation](../../references/1037939039/DESIGN.md)
 
 This micro-animation serves as a header illustration for the Telegram Devices setup screen. Upon loading, the laptop illustration&#x27;s screen transitions from displaying a static QR code to revealing an active chat window. The QR code fades out while colorful chat bubbles slide up and scale in with subtle spring physics, creating a delightful and informative loop that represents the successful linking of a desktop client.
 

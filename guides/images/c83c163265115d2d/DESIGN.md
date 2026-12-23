@@ -1,4 +1,4 @@
-# Shots 0813 · Airlearn Reward Scratch Confetti Animation · Poster
+# Shots 1425762318 · Airlearn Reward Scratch Confetti Animation · Poster
 
 <img src="../../../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0813 · Airlearn Reward Scratch Confetti Animation](../../shots/0813/DESIGN.md)
+- Poster · [Shots 1425762318 · Airlearn Reward Scratch Confetti Animation](../../references/1425762318/DESIGN.md)
 
 This reward reveal sequence begins with a teal scratch card featuring a cat mascot outline. As the scratch gesture is completed, the card morphs into a warm yellow background, revealing two golden coins. Simultaneously, colorful confetti bursts outward across the screen, accompanied by a celebratory chime. The text updates to display the unlocked coins, and a &#x27;Continue&#x27; button smoothly slides up from the bottom to guide the user forward.
 

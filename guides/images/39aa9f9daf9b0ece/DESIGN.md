@@ -1,4 +1,4 @@
-# Shots 1944 · CRED Pay with Face ID Animation · Poster
+# Shots 1636238134 · CRED Pay with Face ID Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/1944-cred-pay-with-face-id-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1944 · CRED Pay with Face ID Animation](../../shots/1944/DESIGN.md)
+- Poster · [Shots 1636238134 · CRED Pay with Face ID Animation](../../references/1636238134/DESIGN.md)
 
 This interaction features a looping preview animation inside an onboarding card on a payment scanner screen. The Face ID icon dynamically morphs into a stylized scanning square, then into a green success checkmark, before returning to its original state. Simultaneously, the search bar placeholder text at the bottom smoothly transitions from &#x27;pay to phone number&#x27; to &#x27;pay to UPI ID&#x27; using a vertical slide and fade ticker effect, maintaining a premium and dynamic feel.
 

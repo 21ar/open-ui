@@ -1,4 +1,4 @@
-# Shots 0402 · Loóna Setup Escapes Progress · Poster
+# Shots 1150809668 · Loóna Setup Escapes Progress · Poster
 
 <img src="../../../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0402 · Loóna Setup Escapes Progress](../../shots/0402/DESIGN.md)
+- Poster · [Shots 1150809668 · Loóna Setup Escapes Progress](../../references/1150809668/DESIGN.md)
 
 This onboarding setup screen features a series of stacked progress bars that load sequentially. When a step begins, its label shifts to an active state (e.g., &#x27;Adjusting color palette&#x27;) and a percentage counter fades in on the right. The purple progress bar fills smoothly. Upon reaching 100%, the percentage is replaced by a green checkmark that scales and fades in, while the label reverts to its static name. The next progress bar then immediately begins its loading sequence, creating a clear, satisfying sense of progression.
 

@@ -1,4 +1,4 @@
-# Shots 1555 · FocusFlight Onboarding Sequence Scale Back Interaction · Poster
+# Shots 1351666229 · FocusFlight Onboarding Sequence Scale Back Interaction · Poster
 
 <img src="../../../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1555 · FocusFlight Onboarding Sequence Scale Back Interaction](../../shots/1555/DESIGN.md)
+- Poster · [Shots 1351666229 · FocusFlight Onboarding Sequence Scale Back Interaction](../../references/1351666229/DESIGN.md)
 
 The onboarding flow for FocusFlight uses a consistent depth-based transition. When a user taps the primary action button, the current text content scales down and fades out, appearing to recede into the background. Simultaneously, the next set of text fades in. This creates a spatial narrative of moving deeper into the app&#x27;s concept. The final step features a more dramatic scale-back where the text disappears into a dark void, revealing a stylized map with drawing flight paths, reinforcing the flight metaphor.
 

@@ -1,4 +1,4 @@
-# Shots 0106 · Dropset Interval Slider Picker · Poster
+# Shots 1613903768 · Dropset Interval Slider Picker · Poster
 
 <img src="../../../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0106 · Dropset Interval Slider Picker](../../shots/0106/DESIGN.md)
+- Poster · [Shots 1613903768 · Dropset Interval Slider Picker](../../references/1613903768/DESIGN.md)
 
 In the Dropset workout setup screen, users configure interval parameters using vertical wheel pickers. Dragging or scrolling the numbers (Work, Rest, Intervals) triggers a smooth inertial scroll that snaps precisely to the selected value. As values change, the text summary at the top dynamically recalculates and updates the total duration with a subtle fade transition. The picker elements use opacity and scale attenuation to emphasize the active, selected value in the center, creating a tactile, physical feel.
 

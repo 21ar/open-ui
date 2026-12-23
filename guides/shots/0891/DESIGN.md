@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0891)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1594022341)
 
-# Shots 0891 · Apple Playground Generation Interaction
+# Shots 1594022341 · Apple Playground Generation Interaction
 
 [<img src="../../../library/by-app/Apple/shots/0891-apple-playground-generation-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0891-apple-playground-generation-interaction/video.mp4)
 

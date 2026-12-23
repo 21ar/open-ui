@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1594)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1916014710)
 
-# Shots 1594 · The Outsiders Get Started Text Animation
+# Shots 1916014710 · The Outsiders Get Started Text Animation
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1594-the-outsiders-get-started-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1594-the-outsiders-get-started-text-animation/video.mp4)
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/video.mp4"><img src="../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-jace-34ae6629.md"><strong>Jace</strong></a><br><a href="../browse/appsites-4.md#entry-070">Jace Thumbnail Hero Transition</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/video.mp4"><img src="../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-jace-34ae6629.md"><strong>Jace</strong></a><br><a href="../browse/appsites-4.md#entry-3404295549">Jace Thumbnail Hero Transition</a></td></tr>
 </table>
 

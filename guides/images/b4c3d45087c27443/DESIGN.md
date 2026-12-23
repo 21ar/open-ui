@@ -1,4 +1,4 @@
-# Shots 1803 · YouTube 2025 Recap Intro Animation · Poster
+# Shots 1944435821 · YouTube 2025 Recap Intro Animation · Poster
 
 <img src="../../../library/by-app/YouTube/shots/1803-youtube-2025-recap-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1803 · YouTube 2025 Recap Intro Animation](../../shots/1803/DESIGN.md)
+- Poster · [Shots 1944435821 · YouTube 2025 Recap Intro Animation](../../references/1944435821/DESIGN.md)
 
 This intro screen for YouTube&#x27;s yearly recap features a central 3D metallic balloon illustration of the year &#x27;2025&#x27; intertwined with a red YouTube play button balloon. The balloons exhibit a continuous, gentle floating and wiggling motion in 3D space, simulating helium balloons. Subtle star sparkles twinkle in the background, adding to the festive atmosphere. The entire 3D illustration periodically fades out and back in, creating a dynamic entry and exit cycle while the text and action buttons remain static.
 

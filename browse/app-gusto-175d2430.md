@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gusto/motion/083-gusto-by-smith-diction/video.mp4"><img src="../library/by-app/Gusto/motion/083-gusto-by-smith-diction/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-gusto-175d2430.md"><strong>Gusto</strong></a><br><a href="../browse/motion.md#entry-083">Gusto by Smith &amp; Diction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gusto/motion/083-gusto-by-smith-diction/video.mp4"><img src="../library/by-app/Gusto/motion/083-gusto-by-smith-diction/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-gusto-175d2430.md"><strong>Gusto</strong></a><br><a href="../browse/motion.md#entry-4616690706">Gusto by Smith &amp; Diction</a></td></tr>
 </table>
 

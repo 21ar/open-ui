@@ -14,7 +14,7 @@ Apparel (1) · Black (1) · Brand Identity (1) · Consumer Brands (1) · Food (1
 
 ## Patterns to study
 
-### [Konum by Velvele](../../motion/187/DESIGN.md)
+### [Konum by Velvele](../../references/4118233762/DESIGN.md)
 
 [<img src="../../../library/by-app/Konum/motion/187-konum-by-velvele/image-1.png" width="184" alt="Reference">](../../../library/by-app/Konum/motion/187-konum-by-velvele/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E7E7E7` `#E9E9E9` `#AB7A33`
 
 ## All examples
 
-- [Motion 187 · Konum by Velvele](../../motion/187/DESIGN.md) · [Video](../../../library/by-app/Konum/motion/187-konum-by-velvele/video.mp4)
+- [Motion 4118233762 · Konum by Velvele](../../references/4118233762/DESIGN.md) · [Video](../../../library/by-app/Konum/motion/187-konum-by-velvele/video.mp4)

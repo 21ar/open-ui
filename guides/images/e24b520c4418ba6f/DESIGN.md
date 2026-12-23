@@ -1,4 +1,4 @@
-# App Sites 054 · Dropbox Dash Carousel Swipe Morph Interaction · Poster
+# App Sites 3402375733 · Dropbox Dash Carousel Swipe Morph Interaction · Poster
 
 <img src="../../../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 054 · Dropbox Dash Carousel Swipe Morph Interaction](../../appsites/054/DESIGN.md)
+- Poster · [App Sites 3402375733 · Dropbox Dash Carousel Swipe Morph Interaction](../../references/3402375733/DESIGN.md)
 
 On the Dropbox Dash mobile web landing page, a horizontal carousel presents document previews (such as PDFs and vector files) anchored above a McLaren F1 technical illustration. As the user swipes across pagination points, cards fluidly slide, scale, and crossfade into position while locking indicators highlight key asset positions.
 

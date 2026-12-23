@@ -1,4 +1,4 @@
-# Shots 0389 · Endel Adjust Sound Pad Slider Interaction · Poster
+# Shots 1955223137 · Endel Adjust Sound Pad Slider Interaction · Poster
 
 <img src="../../../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0389 · Endel Adjust Sound Pad Slider Interaction](../../shots/0389/DESIGN.md)
+- Poster · [Shots 1955223137 · Endel Adjust Sound Pad Slider Interaction](../../references/1955223137/DESIGN.md)
 
 Tapping the &#x27;Tune Sound&#x27; option slides up a bottom sheet containing a 2D control pad. Dragging the circular puck across the pad (mapped to Dimmed/Bright and Dense/Sparse axes) dynamically morphs the background vector wave patterns. The waves compress, expand, and shift in real-time to visually represent the sound&#x27;s texture. The puck moves with a subtle, organic lag, and releasing it collapses the bottom sheet smoothly back into the main interface.
 

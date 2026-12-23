@@ -1,4 +1,4 @@
-# Motion 008 · Paul Smith by Limesharp · Poster
+# Motion 4097551162 · Paul Smith by Limesharp · Poster
 
 <img src="../../../library/by-app/Paul%20Smith/motion/008-paul-smith-by-limesharp/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 008 · Paul Smith by Limesharp](../../motion/008/DESIGN.md)
+- Poster · [Motion 4097551162 · Paul Smith by Limesharp](../../references/4097551162/DESIGN.md)
 
 The visual identity translates Paul Smith&#x27;s lifelong philatelic hobby into a brand loyalty club, anchored by perforated postage stamp silhouettes, colorful stacked cards, and eclectic typographic treatments. Motion cycles feature rapid stamp flip transitions, sliding multi-colored digital passes, kinetic typographic reveals, and brand guidelines documentation.
 

@@ -8,6 +8,8 @@
 
 Habitastic is a habit tracker shaped like a pocket book for people who want to build daily routines. The interface relies on horizontal scrolling timelines, page turn animations, and vertical text flips to let you check in and manage your schedule.
 
+**OpenUI reference:** 2588938360
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 12.08 s
@@ -16,26 +18,26 @@ Slide (4) · Badge (2) · Bottom Sheet (2) · Button (2) · Fade (2) · Flip (2)
 
 ## Input and response
 
-- [Shots 1666](../../shots/1666/DESIGN.md) · Triggered by a horizontal swipe or drag, the page lifts from the bottom-right corner, bending and casting a soft, dynamic drop shadow onto the page beneath it.
-- [Shots 1667](../../shots/1667/DESIGN.md) · Once loaded, the four horizontal rows of tags automatically scroll in alternating directions (left-to-right and right-to-left) at a constant, gentle speed.
-- [Shots 1743](../../shots/1743/DESIGN.md) · When the user changes the hour count using either the plus/minus buttons or the numeric keypad, the counter number animates with a vertical slide-and-fade transition.
-- [Shots 1827](../../shots/1827/DESIGN.md) · As the user drags or scrubs horizontally, the ruler slides smoothly with realistic momentum and deceleration.
+- [Shots 1948390343](../../references/1948390343/DESIGN.md) · Triggered by a horizontal swipe or drag, the page lifts from the bottom-right corner, bending and casting a soft, dynamic drop shadow onto the page beneath it.
+- [Shots 1038346365](../../references/1038346365/DESIGN.md) · Once loaded, the four horizontal rows of tags automatically scroll in alternating directions (left-to-right and right-to-left) at a constant, gentle speed.
+- [Shots 1986908826](../../references/1986908826/DESIGN.md) · When the user changes the hour count using either the plus/minus buttons or the numeric keypad, the counter number animates with a vertical slide-and-fade transition.
+- [Shots 1320137824](../../references/1320137824/DESIGN.md) · As the user drags or scrubs horizontally, the ruler slides smoothly with realistic momentum and deceleration.
 
 ## Patterns to study
 
-### [Habitastic Auto Carousel Swipe Interaction](../../shots/1667/DESIGN.md)
+### [Habitastic Auto Carousel Swipe Interaction](../../references/1038346365/DESIGN.md)
 
 [<img src="../../../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4)
 
 Upon opening the Add Habits screen, a grid of habit tags fades and slides up into view. Once loaded, the four horizontal rows of tags automatically scroll in alternating directions (left-to-right and right-to-left) at a constant, gentle speed. This infinite ticker animation dynamically displays a wide variety of habit suggestions without requiring manual user scrolling, creating an engaging and discovery-friendly onboarding experience.
 
-### [Habitastic Realistic Page Turn Onboarding Interaction](../../shots/1666/DESIGN.md)
+### [Habitastic Realistic Page Turn Onboarding Interaction](../../references/1948390343/DESIGN.md)
 
 [<img src="../../../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4)
 
 This onboarding flow uses a highly realistic 3D page-curl transition to mimic reading a physical book. Triggered by a horizontal swipe or drag, the page lifts from the bottom-right corner, bending and casting a soft, dynamic drop shadow onto the page beneath it. As the page flips, its backside is rendered with a mirrored, semi-translucent version of the front content. The movement responds fluidly to user input, allowing the page to be peeled back slowly or flipped quickly with natural physics and springy settling.
 
-### [Habitastic Daily Check in Timeline Scroll Interaction](../../shots/1827/DESIGN.md)
+### [Habitastic Daily Check in Timeline Scroll Interaction](../../references/1320137824/DESIGN.md)
 
 [<img src="../../../library/by-app/Habitastic/shots/1827-habitastic-daily-check-in-timeline-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Habitastic/shots/1827-habitastic-daily-check-in-timeline-scroll-interaction/video.mp4)
 
@@ -53,7 +55,7 @@ Frequently sampled colors across the clips include `#FDFDFD` `#EFEFEF` `#F7F7F7`
 
 ## All examples
 
-- [Shots 1827 · Habitastic Daily Check in Timeline Scroll Interaction](../../shots/1827/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1827-habitastic-daily-check-in-timeline-scroll-interaction/video.mp4)
-- [Shots 1743 · Habitastic Sleep Hours Counter Text Flip Interaction](../../shots/1743/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/video.mp4)
-- [Shots 1667 · Habitastic Auto Carousel Swipe Interaction](../../shots/1667/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4)
-- [Shots 1666 · Habitastic Realistic Page Turn Onboarding Interaction](../../shots/1666/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4)
+- [Shots 1320137824 · Habitastic Daily Check in Timeline Scroll Interaction](../../references/1320137824/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1827-habitastic-daily-check-in-timeline-scroll-interaction/video.mp4)
+- [Shots 1986908826 · Habitastic Sleep Hours Counter Text Flip Interaction](../../references/1986908826/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/video.mp4)
+- [Shots 1038346365 · Habitastic Auto Carousel Swipe Interaction](../../references/1038346365/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4)
+- [Shots 1948390343 · Habitastic Realistic Page Turn Onboarding Interaction](../../references/1948390343/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4)

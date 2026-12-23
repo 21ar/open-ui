@@ -2,5 +2,5 @@
 
 # Folder
 
-- Motion · [AgentMail by HEX](motion-7.md#entry-126)
-- Motion · [QT Hotels by Houston Group](motion-8.md#entry-013)
+- Motion · [AgentMail by HEX](motion-7.md#entry-4343041138)
+- Motion · [QT Hotels by Houston Group](motion-8.md#entry-4658381189)

@@ -1,4 +1,4 @@
-# Shots 1299 · Honk Chat Theme Picker Interaction · Poster
+# Shots 1982032524 · Honk Chat Theme Picker Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1299-honk-chat-theme-picker-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1299 · Honk Chat Theme Picker Interaction](../../shots/1299/DESIGN.md)
+- Poster · [Shots 1982032524 · Honk Chat Theme Picker Interaction](../../references/1982032524/DESIGN.md)
 
 Tapping a color swatch triggers a springy scale effect on the bubble. The preview card and text label crossfade to the new theme, while a soft ambient glow behind the device dynamically transitions to match the selected color palette.
 

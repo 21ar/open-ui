@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2038)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1837166765)
 
-# Shots 2038 · X Money Intro Sequence Animation
+# Shots 1837166765 · X Money Intro Sequence Animation
 
 [<img src="../../../library/by-app/X/shots/2038-x-money-intro-sequence-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/2038-x-money-intro-sequence-animation/video.mp4)
 

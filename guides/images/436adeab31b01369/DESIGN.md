@@ -1,4 +1,4 @@
-# Shots 0526 · MasterClass Value Prop Story Swipe · Poster
+# Shots 1892558489 · MasterClass Value Prop Story Swipe · Poster
 
 <img src="../../../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0526 · MasterClass Value Prop Story Swipe](../../shots/0526/DESIGN.md)
+- Poster · [Shots 1892558489 · MasterClass Value Prop Story Swipe](../../references/1892558489/DESIGN.md)
 
 An onboarding carousel showcasing MasterClass&#x27;s value propositions. Users swipe horizontally to transition between three distinct screens: a floating grid of instructor videos, a single mock video player card, and another grid of topic thumbnails. The transition uses a responsive, springy swipe gesture where the elements slide horizontally. The accompanying text descriptions and page indicator dots smoothly crossfade and transition to reflect the active slide, creating a premium and fluid introduction to the app.
 

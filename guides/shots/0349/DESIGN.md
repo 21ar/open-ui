@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0349)
+[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1922836257)
 
-# Shots 0349 · OK Video Zoom Slider
+# Shots 1922836257 · OK Video Zoom Slider
 
 [<img src="../../../library/by-app/OK%20Video/shots/0349-ok-video-zoom-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/OK%20Video/shots/0349-ok-video-zoom-slider/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BlueNote](../../apps/bluenote-21b38447/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0762)
+[Open UI](../../../README.md) · [BlueNote](../../apps/bluenote-21b38447/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1424941860)
 
-# Shots 0762 · BlueNote Review Sheet Stars Animation
+# Shots 1424941860 · BlueNote Review Sheet Stars Animation
 
 [<img src="../../../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4)
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/video.mp4"><img src="../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-blank-street-413e0226.md"><strong>Blank Street</strong></a><br><a href="../browse/motion-5.md#entry-182">Blank Street by Wolff Olins</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/video.mp4"><img src="../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-blank-street-413e0226.md"><strong>Blank Street</strong></a><br><a href="../browse/motion-5.md#entry-4057770435">Blank Street by Wolff Olins</a></td></tr>
 </table>
 

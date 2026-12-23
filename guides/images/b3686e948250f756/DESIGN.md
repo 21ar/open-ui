@@ -1,4 +1,4 @@
-# Shots 2172 · Bevel Intelligence Feature Cards Pop Animation · Poster
+# Shots 1207759160 · Bevel Intelligence Feature Cards Pop Animation · Poster
 
 <img src="../../../library/by-app/Bevel/shots/2172-bevel-intelligence-feature-cards-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2172 · Bevel Intelligence Feature Cards Pop Animation](../../shots/2172/DESIGN.md)
+- Poster · [Shots 1207759160 · Bevel Intelligence Feature Cards Pop Animation](../../references/1207759160/DESIGN.md)
 
 In this onboarding feature showcase, dark floating feature chips and pill cards pop into view sequentially with light spring physics. Icons and message bubbles appear at staggered intervals around a central title, creating a dynamic visual collection of AI capabilities before revealing a bottom description and action button.
 

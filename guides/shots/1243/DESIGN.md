@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [IntoWallet](../../apps/intowallet-10380f9e/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1243)
+[Open UI](../../../README.md) · [IntoWallet](../../apps/intowallet-10380f9e/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1949204855)
 
-# Shots 1243 · IntoWallet Onboarding Torch Focus Effect
+# Shots 1949204855 · IntoWallet Onboarding Torch Focus Effect
 
 [<img src="../../../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/image-0.png" width="260" alt="Reference">](../../../library/by-app/IntoWallet/shots/1243-intowallet-onboarding-torch-focus-effect/video.mp4)
 

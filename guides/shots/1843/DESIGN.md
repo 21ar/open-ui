@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Strava](../../apps/strava-c13d939b/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1843)
+[Open UI](../../../README.md) · [Strava](../../apps/strava-c13d939b/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1732845544)
 
-# Shots 1843 · Strava Save Activity Morph Path Animation
+# Shots 1732845544 · Strava Save Activity Morph Path Animation
 
 [<img src="../../../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/video.mp4)
 

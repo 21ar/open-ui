@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1598)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1732997221)
 
-# Shots 1598 · The Outsiders Readiness Bar Beam Pulse Animation
+# Shots 1732997221 · The Outsiders Readiness Bar Beam Pulse Animation
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1598-the-outsiders-readiness-bar-beam-pulse-animation/video.mp4)
 

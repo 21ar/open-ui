@@ -1,4 +1,4 @@
-# Shots 0057 · 1Password Watchtower Meter · Poster
+# Shots 1932119436 · 1Password Watchtower Meter · Poster
 
 <img src="../../../library/by-app/1Password/shots/0057-1password-watchtower-meter/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0057 · 1Password Watchtower Meter](../../shots/0057/DESIGN.md)
+- Poster · [Shots 1932119436 · 1Password Watchtower Meter](../../references/1932119436/DESIGN.md)
 
 Upon loading the Watchtower screen, the security score meter animates to life. A colorful gauge arc sweeps clockwise from red to green, representing the user&#x27;s security health. Simultaneously, the numerical score rapidly counts up from 0 to 1059 like a digital ticker. Once the final score is reached, the status text transitions from &#x27;CALCULATING...&#x27; to &#x27;FANTASTIC&#x27; with a subtle fade, providing a satisfying sense of security validation.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Saily](../../apps/saily-f1b8bf42/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1621)
+[Open UI](../../../README.md) · [Saily](../../apps/saily-f1b8bf42/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1113934150)
 
-# Shots 1621 · Saily Auto Topup Animation
+# Shots 1113934150 · Saily Auto Topup Animation
 
 [<img src="../../../library/by-app/Saily/shots/1621-saily-auto-topup-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0504 · Apple Widget Resizing Interaction · Poster
+# Shots 1501999678 · Apple Widget Resizing Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0504 · Apple Widget Resizing Interaction](../../shots/0504/DESIGN.md)
+- Poster · [Shots 1501999678 · Apple Widget Resizing Interaction](../../references/1501999678/DESIGN.md)
 
 This interaction demonstrates the iOS widget resizing behavior in edit mode. By dragging the curved handle in the bottom-right corner of a 2x2 Music widget, the user can dynamically scale it to a 2x4 medium widget and then a 4x4 large widget. As the container expands, the internal UI elements adapt fluidly: the album artwork scales up, text labels fade and slide into place, and new content sections (like &#x27;Recently Played&#x27; skeleton loaders) stagger-reveal from the bottom. The entire transition uses responsive spring physics, making the layout feel elastic and alive.
 

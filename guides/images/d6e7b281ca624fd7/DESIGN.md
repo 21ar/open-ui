@@ -1,4 +1,4 @@
-# Motion 123 · Inbox Monster by Verve · Poster
+# Motion 4010899628 · Inbox Monster by Verve · Poster
 
 <img src="../../../library/by-app/Inbox%20Monster/motion/123-an-iconic-identity-for-the-new-leaders-in-email-by-verve/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 123 · Inbox Monster by Verve](../../motion/123/DESIGN.md)
+- Poster · [Motion 4010899628 · Inbox Monster by Verve](../../references/4010899628/DESIGN.md)
 
 The identity centers on a crew of playful monster icons and thick display typography animated with punchy pops and rhythmic grid expansions. Merch mockups, outdoor billboards, and multiplying icon pattern grids create a high-energy brand world for email testing and deliverability.
 

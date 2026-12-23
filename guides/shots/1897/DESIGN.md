@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Adidas](../../apps/adidas-a968db3c/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1897)
+[Open UI](../../../README.md) · [Adidas](../../apps/adidas-a968db3c/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1333912452)
 
-# Shots 1897 · Adidas Onboarding Story Stepper Interaction
+# Shots 1333912452 · Adidas Onboarding Story Stepper Interaction
 
 [<img src="../../../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4)
 

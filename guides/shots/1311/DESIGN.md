@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1311)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1425225358)
 
-# Shots 1311 · Honk Rock-Paper-Scissors Game Emoji Drop Interaction
+# Shots 1425225358 · Honk Rock-Paper-Scissors Game Emoji Drop Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1311-honk-rock-paper-scissors-game-emoji-drop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1311-honk-rock-paper-scissors-game-emoji-drop-interaction/video.mp4)
 

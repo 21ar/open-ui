@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tayasui Sketches](../../apps/tayasui-sketches-1f5e37a6/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0345)
+[Open UI](../../../README.md) · [Tayasui Sketches](../../apps/tayasui-sketches-1f5e37a6/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1643190997)
 
-# Shots 0345 · Tayasui Sketches Intro
+# Shots 1643190997 · Tayasui Sketches Intro
 
 [<img src="../../../library/by-app/Tayasui%20Sketches/shots/0345-tayasui-sketches-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tayasui%20Sketches/shots/0345-tayasui-sketches-intro/video.mp4)
 

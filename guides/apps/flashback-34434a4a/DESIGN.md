@@ -8,6 +8,8 @@
 
 Flashback is a photo app that records physical changes over time by overlaying past pictures onto live camera grids. The interactions feature a swipe-to-tear gesture for deleting photos and a denim zipper animation that unzips downward to reveal the home screen.
 
+**OpenUI reference:** 2819753506
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 8.62 s
@@ -16,18 +18,18 @@ Blur (2) · Drag (2) · Reveal (2) · Skeuomorphic (2) · Slide (2) · Swipe (2)
 
 ## Input and response
 
-- [Shots 1875](../../shots/1875/DESIGN.md) · Users swipe across a polaroid photo to physically tear it.
-- [Shots 1880](../../shots/1880/DESIGN.md) · Dragging the zipper slider downward splits the denim fabric apart, revealing a vibrant blue onboarding screen underneath.
+- [Shots 1983327733](../../references/1983327733/DESIGN.md) · Users swipe across a polaroid photo to physically tear it.
+- [Shots 1089894401](../../references/1089894401/DESIGN.md) · Dragging the zipper slider downward splits the denim fabric apart, revealing a vibrant blue onboarding screen underneath.
 
 ## Patterns to study
 
-### [Flashback Swipe to Tear Image Delete Interaction](../../shots/1875/DESIGN.md)
+### [Flashback Swipe to Tear Image Delete Interaction](../../references/1983327733/DESIGN.md)
 
 [<img src="../../../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/video.mp4)
 
 Users swipe across a polaroid photo to physically tear it. Tearing the photo triggers a confirmation modal, which leads to a smooth transition to an empty state.
 
-### [Flashback Zip Unlock Splash Get Started Interaction](../../shots/1880/DESIGN.md)
+### [Flashback Zip Unlock Splash Get Started Interaction](../../references/1089894401/DESIGN.md)
 
 [<img src="../../../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#EEEEEE` `#545634` `#172A37`
 
 ## All examples
 
-- [Shots 1880 · Flashback Zip Unlock Splash Get Started Interaction](../../shots/1880/DESIGN.md) · [Video](../../../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/video.mp4)
-- [Shots 1875 · Flashback Swipe to Tear Image Delete Interaction](../../shots/1875/DESIGN.md) · [Video](../../../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/video.mp4)
+- [Shots 1089894401 · Flashback Zip Unlock Splash Get Started Interaction](../../references/1089894401/DESIGN.md) · [Video](../../../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/video.mp4)
+- [Shots 1983327733 · Flashback Swipe to Tear Image Delete Interaction](../../references/1983327733/DESIGN.md) · [Video](../../../library/by-app/Flashback/shots/1875-flashback-swipe-to-tear-image-delete-interaction/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2121)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1719717383)
 
-# Shots 2121 · CRED Printing Tickets Shuffle Interaction
+# Shots 1719717383 · CRED Printing Tickets Shuffle Interaction
 
 [<img src="../../../library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/video.mp4)
 

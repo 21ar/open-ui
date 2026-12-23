@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0082)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1275927688)
 
-# Shots 0082 · Gentler Streak Perceived Exertion Slider
+# Shots 1275927688 · Gentler Streak Perceived Exertion Slider
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0082-gentler-streak-perceived-exertion-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0082-gentler-streak-perceived-exertion-slider/video.mp4)
 

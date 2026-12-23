@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0562)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1082625596)
 
-# Shots 0562 · Lake Loading Animation
+# Shots 1082625596 · Lake Loading Animation
 
 [<img src="../../../library/by-app/Lake/shots/0562-lake-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/0562-lake-loading-animation/video.mp4)
 

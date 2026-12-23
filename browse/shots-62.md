@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-62.md#entry-0869">Unwind Session Finished Scene Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4"><img src="../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots-62.md#entry-0870">Tiimo Welcome Features Animation Across Devices</a></td><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4"><img src="../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots-62.md#entry-0871">Tiimo Circular Swipe to Finish Focus Timer</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/video.mp4"><img src="../library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-62.md#entry-0872">Bump Contacts Permission Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/video.mp4"><img src="../library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-0874">Duolingo Duo Get Ready Transform</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/video.mp4"><img src="../library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-0875">Duolingo Perfect Lesson Slow Clap</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-0892">Duolingo Lily Video Call Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-0877">Duolingo League Leaderboard Move Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-0878">Duolingo Max Reminder Bell Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/video.mp4"><img src="../library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-62.md#entry-0879">Apple Playground Generation Scale Transform</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-0880">Duolingo Hearts Vacuum Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-0881">Duolingo Duo Superhero Hover Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/video.mp4"><img src="../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-all-6a720856.md"><strong>All</strong></a><br><a href="../browse/shots-62.md#entry-0884">All Year In Review Story Swipes Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4"><img src="../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-calculator-16b6e0c6.md"><strong>Calculator</strong></a><br><a href="../browse/shots-62.md#entry-0885">Apple Calculator Switch Modes Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/video.mp4"><img src="../library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-62.md#entry-0886">Jupiter 3 in 1 Credit Card Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/video.mp4"><img src="../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-62.md#entry-0887">Fold Successful Payment Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-0893">Duolingo 5 in a Row Thunder Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-0900">Duolingo Check Steps Bounce Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4"><img src="../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unsplash-3dbf566e.md"><strong>Unsplash</strong></a><br><a href="../browse/shots-62.md#entry-0894">Unsplash Submit Confetti</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-62.md#entry-0895">Instagram Story Menu Expand Collapse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-62.md#entry-0896">Instagram Story Question Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-62.md#entry-0897">Instagram Story Grid Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-62.md#entry-0901">Blinkit Secret Santa Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/video.mp4"><img src="../library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-62.md#entry-0903">Reddit Recap Banana Loader Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/video.mp4"><img src="../library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-62.md#entry-1179015704">Unwind Session Finished Scene Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4"><img src="../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots-62.md#entry-1337030421">Tiimo Welcome Features Animation Across Devices</a></td><td width="33%" valign="top"><a href="../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4"><img src="../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tiimo-cbd74337.md"><strong>Tiimo</strong></a><br><a href="../browse/shots-62.md#entry-1661250810">Tiimo Circular Swipe to Finish Focus Timer</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/video.mp4"><img src="../library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-62.md#entry-1835860293">Bump Contacts Permission Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/video.mp4"><img src="../library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-1492078274">Duolingo Duo Get Ready Transform</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/video.mp4"><img src="../library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-1849957398">Duolingo Perfect Lesson Slow Clap</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-1240631637">Duolingo Lily Video Call Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-1916768710">Duolingo League Leaderboard Move Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-1297988172">Duolingo Max Reminder Bell Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/video.mp4"><img src="../library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-62.md#entry-1803058471">Apple Playground Generation Scale Transform</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-1022478324">Duolingo Hearts Vacuum Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-1613328035">Duolingo Duo Superhero Hover Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/video.mp4"><img src="../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-all-6a720856.md"><strong>All</strong></a><br><a href="../browse/shots-62.md#entry-1882315221">All Year In Review Story Swipes Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4"><img src="../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-calculator-16b6e0c6.md"><strong>Calculator</strong></a><br><a href="../browse/shots-62.md#entry-1462222377">Apple Calculator Switch Modes Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/video.mp4"><img src="../library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-62.md#entry-1335719668">Jupiter 3 in 1 Credit Card Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/video.mp4"><img src="../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-62.md#entry-1441611695">Fold Successful Payment Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-1601022019">Duolingo 5 in a Row Thunder Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-62.md#entry-1016003574">Duolingo Check Steps Bounce Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4"><img src="../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unsplash-3dbf566e.md"><strong>Unsplash</strong></a><br><a href="../browse/shots-62.md#entry-1983142825">Unsplash Submit Confetti</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-62.md#entry-1067221931">Instagram Story Menu Expand Collapse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-62.md#entry-1737610889">Instagram Story Question Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-62.md#entry-1879125417">Instagram Story Grid Menu Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-62.md#entry-1205092168">Blinkit Secret Santa Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/video.mp4"><img src="../library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-62.md#entry-1312293992">Reddit Recap Banana Loader Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [59](shots-59.md)　 [60](shots-60.md)　 [61](shots-61.md)　 **62**　 [63](shots-63.md)　 [64](shots-64.md)　 [65](shots-65.md)　 [91](shots-91.md)
 
-## Entry 0869
+<a id="entry-0869"></a>
+## Entry 1179015704
 
 **Unwind Session Finished Scene Animation**　 ·　 [Play video](../library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0869/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
+[Design guide](../guides/references/1179015704/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Session Finished Scene Animation” for my current project. Read Shots ID 0869 in library/index/shots.json and inspect library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/video.mp4. Review guides/shots/0869/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Session Finished Scene Animation” for my current project. Look up OpenUI reference 1179015704 in library/index/shots.json and inspect library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/video.mp4. Review guides/references/1179015704/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This screen demonstrates a serene transition at the end of a breathing session. 
 
 </details>
 
-## Entry 0870
+<a id="entry-0870"></a>
+## Entry 1337030421
 
 **Tiimo Welcome Features Animation Across Devices**　 ·　 [Play video](../library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4)　 ·　 2000 × 2000　 ·　 13.8 s
 
-[Design guide](../guides/shots/0870/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/references/1337030421/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Welcome Features Animation Across Devices” for my current project. Read Shots ID 0870 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4. Review guides/shots/0870/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Welcome Features Animation Across Devices” for my current project. Look up OpenUI reference 1337030421 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0870-tiimo-welcome-features-animation-across-devices/video.mp4. Review guides/references/1337030421/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The onboarding screen displays a static bottom area with call-to-action buttons 
 
 </details>
 
-## Entry 0871
+<a id="entry-0871"></a>
+## Entry 1661250810
 
 **Tiimo Circular Swipe to Finish Focus Timer**　 ·　 [Play video](../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0871/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
+[Design guide](../guides/references/1661250810/DESIGN.md) · [App design](../guides/apps/tiimo-cbd74337/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Circular Swipe to Finish Focus Timer” for my current project. Read Shots ID 0871 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4. Review guides/shots/0871/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tiimo Circular Swipe to Finish Focus Timer” for my current project. Look up OpenUI reference 1661250810 in library/index/shots.json and inspect library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4. Review guides/references/1661250810/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The user drags a checkmark handle clockwise along a circular progress ring to ma
 
 </details>
 
-## Entry 0872
+<a id="entry-0872"></a>
+## Entry 1835860293
 
 **Bump Contacts Permission Switch Interaction**　 ·　 [Play video](../library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0872/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/references/1835860293/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Contacts Permission Switch Interaction” for my current project. Read Shots ID 0872 in library/index/shots.json and inspect library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/video.mp4. Review guides/shots/0872/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Contacts Permission Switch Interaction” for my current project. Look up OpenUI reference 1835860293 in library/index/shots.json and inspect library/by-app/Bump/shots/0872-bump-contacts-permission-switch-interaction/video.mp4. Review guides/references/1835860293/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This interaction reimagines the standard, dry system permission toggle into a de
 
 </details>
 
-## Entry 0874
+<a id="entry-0874"></a>
+## Entry 1492078274
 
 **Duolingo Duo Get Ready Transform**　 ·　 [Play video](../library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0874/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1492078274/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Duo Get Ready Transform” for my current project. Read Shots ID 0874 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/video.mp4. Review guides/shots/0874/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Duo Get Ready Transform” for my current project. Look up OpenUI reference 1492078274 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/video.mp4. Review guides/references/1492078274/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ During an onboarding sequence, the screen transitions to focus on the Duolingo m
 
 </details>
 
-## Entry 0875
+<a id="entry-0875"></a>
+## Entry 1849957398
 
 **Duolingo Perfect Lesson Slow Clap**　 ·　 [Play video](../library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0875/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1849957398/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Perfect Lesson Slow Clap” for my current project. Read Shots ID 0875 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/video.mp4. Review guides/shots/0875/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Perfect Lesson Slow Clap” for my current project. Look up OpenUI reference 1849957398 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0875-duolingo-perfect-lesson-slow-clap/video.mp4. Review guides/references/1849957398/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Upon completing a perfect lesson, the screen triggers a highly dynamic reward se
 
 </details>
 
-## Entry 0892
+<a id="entry-0892"></a>
+## Entry 1240631637
 
 **Duolingo Lily Video Call Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0892/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1240631637/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Lily Video Call Interaction” for my current project. Read Shots ID 0892 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/video.mp4. Review guides/shots/0892/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Lily Video Call Interaction” for my current project. Look up OpenUI reference 1240631637 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/video.mp4. Review guides/references/1240631637/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction starts with an incoming call screen featuring an idle-animating 
 
 </details>
 
-## Entry 0877
+<a id="entry-0877"></a>
+## Entry 1916768710
 
 **Duolingo League Leaderboard Move Up Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/0877/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1916768710/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo League Leaderboard Move Up Animation” for my current project. Read Shots ID 0877 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/video.mp4. Review guides/shots/0877/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo League Leaderboard Move Up Animation” for my current project. Look up OpenUI reference 1916768710 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/video.mp4. Review guides/references/1916768710/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Upon loading the league screen, the user&#x27;s row (&#x27;Tiny&#x27;) is highli
 
 </details>
 
-## Entry 0878
+<a id="entry-0878"></a>
+## Entry 1297988172
 
 **Duolingo Max Reminder Bell Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0878/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1297988172/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Max Reminder Bell Animation” for my current project. Read Shots ID 0878 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/video.mp4. Review guides/shots/0878/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Max Reminder Bell Animation” for my current project. Look up OpenUI reference 1297988172 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0878-duolingo-max-reminder-bell-animation/video.mp4. Review guides/references/1297988172/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ On the trial reminder screen, a vampire-themed Duolingo mascot floats gently up 
 
 </details>
 
-## Entry 0879
+<a id="entry-0879"></a>
+## Entry 1803058471
 
 **Apple Playground Generation Scale Transform**　 ·　 [Play video](../library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0879/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1803058471/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Playground Generation Scale Transform” for my current project. Read Shots ID 0879 in library/index/shots.json and inspect library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/video.mp4. Review guides/shots/0879/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Playground Generation Scale Transform” for my current project. Look up OpenUI reference 1803058471 in library/index/shots.json and inspect library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/video.mp4. Review guides/references/1803058471/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ A spring-based transition in Apple&#x27;s Image Playground where tapping a float
 
 </details>
 
-## Entry 0880
+<a id="entry-0880"></a>
+## Entry 1022478324
 
 **Duolingo Hearts Vacuum Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0880/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1022478324/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Hearts Vacuum Animation” for my current project. Read Shots ID 0880 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/video.mp4. Review guides/shots/0880/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Hearts Vacuum Animation” for my current project. Look up OpenUI reference 1022478324 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0880-duolingo-hearts-vacuum-animation/video.mp4. Review guides/references/1022478324/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Upon selecting the correct answer, a heart icon is generated near the &#x27;New 
 
 </details>
 
-## Entry 0881
+<a id="entry-0881"></a>
+## Entry 1613328035
 
 **Duolingo Duo Superhero Hover Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/0881/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1613328035/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Duo Superhero Hover Animation” for my current project. Read Shots ID 0881 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/video.mp4. Review guides/shots/0881/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Duo Superhero Hover Animation” for my current project. Look up OpenUI reference 1613328035 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0881-duolingo-duo-superhero-hover-animation/video.mp4. Review guides/references/1613328035/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interaction begins with Duo, Duolingo&#x27;s mascot, dressed as a superhero 
 
 </details>
 
-## Entry 0884
+<a id="entry-0884"></a>
+## Entry 1882315221
 
 **All Year In Review Story Swipes Animation**　 ·　 [Play video](../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/video.mp4)　 ·　 2000 × 2000　 ·　 67.3 s
 
-[Design guide](../guides/shots/0884/DESIGN.md) · [App design](../guides/apps/all-6a720856/DESIGN.md)
+[Design guide](../guides/references/1882315221/DESIGN.md) · [App design](../guides/apps/all-6a720856/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “All Year In Review Story Swipes Animation” for my current project. Read Shots ID 0884 in library/index/shots.json and inspect library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/video.mp4. Review guides/shots/0884/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “All Year In Review Story Swipes Animation” for my current project. Look up OpenUI reference 1882315221 in library/index/shots.json and inspect library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/video.mp4. Review guides/references/1882315221/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This interaction showcases a personalized year-in-review story format. Users nav
 
 </details>
 
-## Entry 0885
+<a id="entry-0885"></a>
+## Entry 1462222377
 
 **Apple Calculator Switch Modes Menu Interaction**　 ·　 [Play video](../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0885/DESIGN.md) · [App design](../guides/apps/calculator-16b6e0c6/DESIGN.md)
+[Design guide](../guides/references/1462222377/DESIGN.md) · [App design](../guides/apps/calculator-16b6e0c6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Calculator Switch Modes Menu Interaction” for my current project. Read Shots ID 0885 in library/index/shots.json and inspect library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4. Review guides/shots/0885/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Calculator Switch Modes Menu Interaction” for my current project. Look up OpenUI reference 1462222377 in library/index/shots.json and inspect library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4. Review guides/references/1462222377/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ When the mode switcher button in the bottom-left corner is tapped, a context men
 
 </details>
 
-## Entry 0886
+<a id="entry-0886"></a>
+## Entry 1335719668
 
 **Jupiter 3 in 1 Credit Card Animation**　 ·　 [Play video](../library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0886/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
+[Design guide](../guides/references/1335719668/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter 3 in 1 Credit Card Animation” for my current project. Read Shots ID 0886 in library/index/shots.json and inspect library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/video.mp4. Review guides/shots/0886/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter 3 in 1 Credit Card Animation” for my current project. Look up OpenUI reference 1335719668 in library/index/shots.json and inspect library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/video.mp4. Review guides/references/1335719668/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ When the user taps different category icons (Shopping, Travel, Dining) at the bo
 
 </details>
 
-## Entry 0887
+<a id="entry-0887"></a>
+## Entry 1441611695
 
 **Fold Successful Payment Check Animation**　 ·　 [Play video](../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/0887/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1441611695/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Successful Payment Check Animation” for my current project. Read Shots ID 0887 in library/index/shots.json and inspect library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/video.mp4. Review guides/shots/0887/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Successful Payment Check Animation” for my current project. Look up OpenUI reference 1441611695 in library/index/shots.json and inspect library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/video.mp4. Review guides/references/1441611695/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ This success state animation begins with a central green badge where a checkmark
 
 </details>
 
-## Entry 0893
+<a id="entry-0893"></a>
+## Entry 1601022019
 
 **Duolingo 5 in a Row Thunder Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0893/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1601022019/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 5 in a Row Thunder Animation” for my current project. Read Shots ID 0893 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/video.mp4. Review guides/shots/0893/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 5 in a Row Thunder Animation” for my current project. Look up OpenUI reference 1601022019 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/video.mp4. Review guides/references/1601022019/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ Upon selecting the correct answer, a &#x27;5 IN A ROW&#x27; streak badge pops in
 
 </details>
 
-## Entry 0900
+<a id="entry-0900"></a>
+## Entry 1016003574
 
 **Duolingo Check Steps Bounce Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/0900/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1016003574/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Check Steps Bounce Interaction” for my current project. Read Shots ID 0900 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/video.mp4. Review guides/shots/0900/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Check Steps Bounce Interaction” for my current project. Look up OpenUI reference 1016003574 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0900-duolingo-check-steps-bounce-interaction/video.mp4. Review guides/references/1016003574/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ The interaction begins with the Duolingo mascot jumping across a series of circu
 
 </details>
 
-## Entry 0894
+<a id="entry-0894"></a>
+## Entry 1983142825
 
 **Unsplash Submit Confetti**　 ·　 [Play video](../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4)　 ·　 2000 × 2000　 ·　 12.1 s
 
-[Design guide](../guides/shots/0894/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
+[Design guide](../guides/references/1983142825/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unsplash Submit Confetti” for my current project. Read Shots ID 0894 in library/index/shots.json and inspect library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4. Review guides/shots/0894/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unsplash Submit Confetti” for my current project. Look up OpenUI reference 1983142825 in library/index/shots.json and inspect library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4. Review guides/references/1983142825/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Upon successfully submitting a photo, a success modal appears accompanied by col
 
 </details>
 
-## Entry 0895
+<a id="entry-0895"></a>
+## Entry 1067221931
 
 **Instagram Story Menu Expand Collapse Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0895/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1067221931/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Menu Expand Collapse Interaction” for my current project. Read Shots ID 0895 in library/index/shots.json and inspect library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/video.mp4. Review guides/shots/0895/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Menu Expand Collapse Interaction” for my current project. Look up OpenUI reference 1067221931 in library/index/shots.json and inspect library/by-app/Instagram/shots/0895-instagram-story-menu-expand-collapse-interaction/video.mp4. Review guides/references/1067221931/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ The interaction shows the Instagram Story camera sidebar menu collapsing from an
 
 </details>
 
-## Entry 0896
+<a id="entry-0896"></a>
+## Entry 1737610889
 
 **Instagram Story Question Slider Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/0896/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1737610889/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Question Slider Interaction” for my current project. Read Shots ID 0896 in library/index/shots.json and inspect library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/video.mp4. Review guides/shots/0896/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Question Slider Interaction” for my current project. Look up OpenUI reference 1737610889 in library/index/shots.json and inspect library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/video.mp4. Review guides/references/1737610889/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ This interaction features a question slider sticker. When the user drags or taps
 
 </details>
 
-## Entry 0897
+<a id="entry-0897"></a>
+## Entry 1879125417
 
 **Instagram Story Grid Menu Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0897/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1879125417/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Grid Menu Interaction” for my current project. Read Shots ID 0897 in library/index/shots.json and inspect library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/video.mp4. Review guides/shots/0897/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Story Grid Menu Interaction” for my current project. Look up OpenUI reference 1879125417 in library/index/shots.json and inspect library/by-app/Instagram/shots/0897-instagram-story-grid-menu-interaction/video.mp4. Review guides/references/1879125417/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ Tapping the grid icon in the camera sidebar expands a secondary menu showing six
 
 </details>
 
-## Entry 0901
+<a id="entry-0901"></a>
+## Entry 1205092168
 
 **Blinkit Secret Santa Intro Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0901/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1205092168/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Secret Santa Intro Animation” for my current project. Read Shots ID 0901 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/video.mp4. Review guides/shots/0901/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Secret Santa Intro Animation” for my current project. Look up OpenUI reference 1205092168 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0901-blinkit-secret-santa-intro-animation/video.mp4. Review guides/references/1205092168/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ Upon launching the Secret Santa feature, a playful intro sequence unfolds. A San
 
 </details>
 
-## Entry 0903
+<a id="entry-0903"></a>
+## Entry 1312293992
 
 **Reddit Recap Banana Loader Animation**　 ·　 [Play video](../library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/0903/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/references/1312293992/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Recap Banana Loader Animation” for my current project. Read Shots ID 0903 in library/index/shots.json and inspect library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/video.mp4. Review guides/shots/0903/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Recap Banana Loader Animation” for my current project. Look up OpenUI reference 1312293992 in library/index/shots.json and inspect library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/video.mp4. Review guides/references/1312293992/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

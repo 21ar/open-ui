@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1469)
+[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1439201877)
 
-# Shots 1469 · Slack Summarize Pill Pop Avatar Unread Count Morph Interaction
+# Shots 1439201877 · Slack Summarize Pill Pop Avatar Unread Count Morph Interaction
 
 [<img src="../../../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slack/shots/1469-slack-summarize-pill-pop-avatar-unread-count-morph-interaction/video.mp4)
 

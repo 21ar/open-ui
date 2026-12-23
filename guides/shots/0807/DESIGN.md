@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple Books](../../apps/apple-books-2a8541d6/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0807)
+[Open UI](../../../README.md) · [Apple Books](../../apps/apple-books-2a8541d6/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1313653372)
 
-# Shots 0807 · Apple Books Menu Pop Interaction
+# Shots 1313653372 · Apple Books Menu Pop Interaction
 
 [<img src="../../../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4)
 

@@ -14,7 +14,7 @@ Advertising (1) · Billboard (1) · Blue (1) · Bold (1) · Digital (1) · Food 
 
 ## Patterns to study
 
-### [Signor Fox by Boldly](../../motion/110/DESIGN.md)
+### [Signor Fox by Boldly](../../references/4865582458/DESIGN.md)
 
 [<img src="../../../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/image-2.png" width="184" alt="Reference">](../../../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F2E7E5` `#181D21` `#4D6581`
 
 ## All examples
 
-- [Motion 110 · Signor Fox by Boldly](../../motion/110/DESIGN.md) · [Video](../../../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/video.mp4)
+- [Motion 4865582458 · Signor Fox by Boldly](../../references/4865582458/DESIGN.md) · [Video](../../../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/video.mp4)

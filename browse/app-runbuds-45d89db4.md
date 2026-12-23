@@ -4,7 +4,7 @@
 
 # Runbuds
 
-[Read DESIGN.md](../guides/apps/runbuds-45d89db4/DESIGN.md)
+**Reference 2088214610** · [Read DESIGN.md](../guides/references/2088214610/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4"><img src="../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runbuds-45d89db4.md"><strong>Runbuds</strong></a><br><a href="../browse/shots-4.md#entry-1713">Runbuds App Icon Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/video.mp4"><img src="../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runbuds-45d89db4.md"><strong>Runbuds</strong></a><br><a href="../browse/shots-22.md#entry-1663">Runbuds Splash with Onboarding Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/video.mp4"><img src="../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runbuds-45d89db4.md"><strong>Runbuds</strong></a><br><a href="../browse/shots-4.md#entry-1031019737">Runbuds App Icon Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/video.mp4"><img src="../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runbuds-45d89db4.md"><strong>Runbuds</strong></a><br><a href="../browse/shots-22.md#entry-1789200185">Runbuds Splash with Onboarding Animation</a></td></tr>
 </table>
 

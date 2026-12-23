@@ -1,4 +1,4 @@
-# Shots 0454 · Sunlit Watch Gyroscope · Poster
+# Shots 1225061830 · Sunlit Watch Gyroscope · Poster
 
 <img src="../../../library/by-app/Sunlitt/shots/0454-sunlit-watch-gyroscope/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0454 · Sunlit Watch Gyroscope](../../shots/0454/DESIGN.md)
+- Poster · [Shots 1225061830 · Sunlit Watch Gyroscope](../../references/1225061830/DESIGN.md)
 
 The interaction showcases a sun-tracking watch face where tilting the device dynamically scrubs a sun icon along a circular arc. As the watch is tilted, the sun glides fluidly along its path, representing the sun&#x27;s position throughout the day. Concurrently, the background transitions from a deep night blue to a warm, sunlit orange gradient, and the location text at the bottom smoothly expands to reveal the full city name.
 

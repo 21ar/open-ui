@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2032)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1881943797)
 
-# Shots 2032 · Duolingo Lighting Mascot Score Increase Animation
+# Shots 1881943797 · Duolingo Lighting Mascot Score Increase Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2032-duolingo-lighting-mascot-score-increase-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2032-duolingo-lighting-mascot-score-increase-animation/video.mp4)
 

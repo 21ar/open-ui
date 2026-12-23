@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-0071)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1514408791)
 
-# Shots 0071 · Perplexity AI Audio Player
+# Shots 1514408791 · Perplexity AI Audio Player
 
 [<img src="../../../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/video.mp4)
 

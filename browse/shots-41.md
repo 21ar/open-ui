@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-0163">Not Boring Vibes Menu Fab</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-0164">Not Boring Vibes Boost Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-0165">Not Boring Vibes Presence Meter Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0166-how-we-feel-exercise-start-screen/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0166-how-we-feel-exercise-start-screen/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-41.md#entry-0166">How We Feel Exercise Start Screen</a></td><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0167-how-we-feel-check-in-card-flip/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0167-how-we-feel-check-in-card-flip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-41.md#entry-0167">How We Feel Check-in Card Flip</a></td><td width="33%" valign="top"><a href="../library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4"><img src="../library/by-app/Zerocam/shots/0168-zerocam-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zerocam-a87ffa21.md"><strong>Zerocam</strong></a><br><a href="../browse/shots-41.md#entry-0168">Zerocam Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0170-waterllama-pick-animals/video.mp4"><img src="../library/by-app/Waterllama/shots/0170-waterllama-pick-animals/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-0170">Waterllama Pick Animals</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0173-waterllama-setup-goal/video.mp4"><img src="../library/by-app/Waterllama/shots/0173-waterllama-setup-goal/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-0173">Waterllama Setup Goal</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/video.mp4"><img src="../library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-0174">Waterllama Recommended Goal</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0175-waterllama-goal-finished-celebration/video.mp4"><img src="../library/by-app/Waterllama/shots/0175-waterllama-goal-finished-celebration/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-0175">Waterllama Goal Finished Celebration</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0176-waterllama-goal-streak/video.mp4"><img src="../library/by-app/Waterllama/shots/0176-waterllama-goal-streak/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-0176">Waterllama Goal Streak</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/0179-zero-weight-slider/video.mp4"><img src="../library/by-app/Zero/shots/0179-zero-weight-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-41.md#entry-0179">Zero Weight Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/video.mp4"><img src="../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-41.md#entry-0181">CRED Claim Reward Chest Open</a></td><td width="33%" valign="top"><a href="../library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/video.mp4"><img src="../library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brainly-d5d012a7.md"><strong>Brainly</strong></a><br><a href="../browse/shots-41.md#entry-0182">Brainly Splash Expert Solution Story</a></td><td width="33%" valign="top"><a href="../library/by-app/Brainly/shots/0183-brainly-splash-live-expert-story/video.mp4"><img src="../library/by-app/Brainly/shots/0183-brainly-splash-live-expert-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brainly-d5d012a7.md"><strong>Brainly</strong></a><br><a href="../browse/shots-41.md#entry-0183">Brainly Splash Live Expert Story</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/video.mp4"><img src="../library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-41.md#entry-0184">CRED Claim Reward Slide Down</a></td><td width="33%" valign="top"><a href="../library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/video.mp4"><img src="../library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brainly-d5d012a7.md"><strong>Brainly</strong></a><br><a href="../browse/shots-41.md#entry-0185">Brainly Splash Scan to Solve Story</a></td><td width="33%" valign="top"><a href="../library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/video.mp4"><img src="../library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brainly-d5d012a7.md"><strong>Brainly</strong></a><br><a href="../browse/shots-41.md#entry-0186">Brainly Splash Community Help Story</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/video.mp4"><img src="../library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-41.md#entry-0187">Supersonic Set Goals Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0188-supersonic-steps-picker/video.mp4"><img src="../library/by-app/Supersonic/shots/0188-supersonic-steps-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-41.md#entry-0188">Supersonic Steps Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/video.mp4"><img src="../library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-41.md#entry-0189">Supersonic Set Reminder Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0190-supersonic-run-level-picker/video.mp4"><img src="../library/by-app/Supersonic/shots/0190-supersonic-run-level-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-41.md#entry-0190">Supersonic Run Level Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-0191">Not Boring Vibes Stops at Timer Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-0193">Not Boring Vibes Energy Swipe</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-1416921542">Not Boring Vibes Menu Fab</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-1006656907">Not Boring Vibes Boost Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-1783996583">Not Boring Vibes Presence Meter Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0166-how-we-feel-exercise-start-screen/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0166-how-we-feel-exercise-start-screen/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-41.md#entry-1489231911">How We Feel Exercise Start Screen</a></td><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0167-how-we-feel-check-in-card-flip/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0167-how-we-feel-check-in-card-flip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-41.md#entry-1652563780">How We Feel Check-in Card Flip</a></td><td width="33%" valign="top"><a href="../library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4"><img src="../library/by-app/Zerocam/shots/0168-zerocam-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zerocam-a87ffa21.md"><strong>Zerocam</strong></a><br><a href="../browse/shots-41.md#entry-1760634963">Zerocam Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0170-waterllama-pick-animals/video.mp4"><img src="../library/by-app/Waterllama/shots/0170-waterllama-pick-animals/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-1628485198">Waterllama Pick Animals</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0173-waterllama-setup-goal/video.mp4"><img src="../library/by-app/Waterllama/shots/0173-waterllama-setup-goal/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-1859582334">Waterllama Setup Goal</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/video.mp4"><img src="../library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-1895537174">Waterllama Recommended Goal</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0175-waterllama-goal-finished-celebration/video.mp4"><img src="../library/by-app/Waterllama/shots/0175-waterllama-goal-finished-celebration/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-1554777421">Waterllama Goal Finished Celebration</a></td><td width="33%" valign="top"><a href="../library/by-app/Waterllama/shots/0176-waterllama-goal-streak/video.mp4"><img src="../library/by-app/Waterllama/shots/0176-waterllama-goal-streak/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waterllama-d957c1ff.md"><strong>Waterllama</strong></a><br><a href="../browse/shots-41.md#entry-1440540466">Waterllama Goal Streak</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/0179-zero-weight-slider/video.mp4"><img src="../library/by-app/Zero/shots/0179-zero-weight-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-41.md#entry-1620188987">Zero Weight Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/video.mp4"><img src="../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-41.md#entry-1536197724">CRED Claim Reward Chest Open</a></td><td width="33%" valign="top"><a href="../library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/video.mp4"><img src="../library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brainly-d5d012a7.md"><strong>Brainly</strong></a><br><a href="../browse/shots-41.md#entry-1118894113">Brainly Splash Expert Solution Story</a></td><td width="33%" valign="top"><a href="../library/by-app/Brainly/shots/0183-brainly-splash-live-expert-story/video.mp4"><img src="../library/by-app/Brainly/shots/0183-brainly-splash-live-expert-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brainly-d5d012a7.md"><strong>Brainly</strong></a><br><a href="../browse/shots-41.md#entry-1282907712">Brainly Splash Live Expert Story</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/video.mp4"><img src="../library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-41.md#entry-1609547505">CRED Claim Reward Slide Down</a></td><td width="33%" valign="top"><a href="../library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/video.mp4"><img src="../library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brainly-d5d012a7.md"><strong>Brainly</strong></a><br><a href="../browse/shots-41.md#entry-1536120404">Brainly Splash Scan to Solve Story</a></td><td width="33%" valign="top"><a href="../library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/video.mp4"><img src="../library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brainly-d5d012a7.md"><strong>Brainly</strong></a><br><a href="../browse/shots-41.md#entry-1372731275">Brainly Splash Community Help Story</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/video.mp4"><img src="../library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-41.md#entry-1509960067">Supersonic Set Goals Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0188-supersonic-steps-picker/video.mp4"><img src="../library/by-app/Supersonic/shots/0188-supersonic-steps-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-41.md#entry-1193273854">Supersonic Steps Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/video.mp4"><img src="../library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-41.md#entry-1011466225">Supersonic Set Reminder Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0190-supersonic-run-level-picker/video.mp4"><img src="../library/by-app/Supersonic/shots/0190-supersonic-run-level-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-41.md#entry-1814184799">Supersonic Run Level Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-1903781410">Not Boring Vibes Stops at Timer Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-41.md#entry-1805767374">Not Boring Vibes Energy Swipe</a></td></tr>
 </table>
 
 [1](shots.md)　 [38](shots-38.md)　 [39](shots-39.md)　 [40](shots-40.md)　 **41**　 [42](shots-42.md)　 [43](shots-43.md)　 [44](shots-44.md)　 [91](shots-91.md)
 
-## Entry 0163
+<a id="entry-0163"></a>
+## Entry 1416921542
 
 **Not Boring Vibes Menu Fab**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/0163/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/references/1416921542/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Menu Fab” for my current project. Read Shots ID 0163 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4. Review guides/shots/0163/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Menu Fab” for my current project. Look up OpenUI reference 1416921542 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4. Review guides/references/1416921542/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon tapping the floating action button in the bottom right corner, the button d
 
 </details>
 
-## Entry 0164
+<a id="entry-0164"></a>
+## Entry 1006656907
 
 **Not Boring Vibes Boost Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0164/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/references/1006656907/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Boost Interaction” for my current project. Read Shots ID 0164 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0164-not-boring-vibes-boost-interaction/video.mp4. Review guides/shots/0164/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Boost Interaction” for my current project. Look up OpenUI reference 1006656907 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0164-not-boring-vibes-boost-interaction/video.mp4. Review guides/references/1006656907/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ In the Not Boring Vibes app, holding down the &#x27;PRESS&#x27; button triggers 
 
 </details>
 
-## Entry 0165
+<a id="entry-0165"></a>
+## Entry 1783996583
 
 **Not Boring Vibes Presence Meter Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0165/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/references/1783996583/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Presence Meter Interaction” for my current project. Read Shots ID 0165 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/video.mp4. Review guides/shots/0165/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Presence Meter Interaction” for my current project. Look up OpenUI reference 1783996583 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/video.mp4. Review guides/references/1783996583/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction demonstrates a seamless transition between different environmen
 
 </details>
 
-## Entry 0166
+<a id="entry-0166"></a>
+## Entry 1489231911
 
 **How We Feel Exercise Start Screen**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0166-how-we-feel-exercise-start-screen/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0166/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/references/1489231911/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Exercise Start Screen” for my current project. Read Shots ID 0166 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0166-how-we-feel-exercise-start-screen/video.mp4. Review guides/shots/0166/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Exercise Start Screen” for my current project. Look up OpenUI reference 1489231911 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0166-how-we-feel-exercise-start-screen/video.mp4. Review guides/references/1489231911/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon loading the exercise screen, a small central pink icon gently bursts and ex
 
 </details>
 
-## Entry 0167
+<a id="entry-0167"></a>
+## Entry 1652563780
 
 **How We Feel Check-in Card Flip**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0167-how-we-feel-check-in-card-flip/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0167/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/references/1652563780/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Check-in Card Flip” for my current project. Read Shots ID 0167 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0167-how-we-feel-check-in-card-flip/video.mp4. Review guides/shots/0167/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Check-in Card Flip” for my current project. Look up OpenUI reference 1652563780 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0167-how-we-feel-check-in-card-flip/video.mp4. Review guides/references/1652563780/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ When the user taps the card, it executes a realistic 3D horizontal flip. As the 
 
 </details>
 
-## Entry 0168
+<a id="entry-0168"></a>
+## Entry 1760634963
 
 **Zerocam Splash**　 ·　 [Play video](../library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0168/DESIGN.md) · [App design](../guides/apps/zerocam-a87ffa21/DESIGN.md)
+[Design guide](../guides/references/1760634963/DESIGN.md) · [App design](../guides/apps/zerocam-a87ffa21/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zerocam Splash” for my current project. Read Shots ID 0168 in library/index/shots.json and inspect library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4. Review guides/shots/0168/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zerocam Splash” for my current project. Look up OpenUI reference 1760634963 in library/index/shots.json and inspect library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4. Review guides/references/1760634963/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The splash screen begins with a black canvas featuring two subtle stars. Colorfu
 
 </details>
 
-## Entry 0170
+<a id="entry-0170"></a>
+## Entry 1628485198
 
 **Waterllama Pick Animals**　 ·　 [Play video](../library/by-app/Waterllama/shots/0170-waterllama-pick-animals/video.mp4)　 ·　 2000 × 2000　 ·　 17.6 s
 
-[Design guide](../guides/shots/0170/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/references/1628485198/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Pick Animals” for my current project. Read Shots ID 0170 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0170-waterllama-pick-animals/video.mp4. Review guides/shots/0170/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Pick Animals” for my current project. Look up OpenUI reference 1628485198 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0170-waterllama-pick-animals/video.mp4. Review guides/references/1628485198/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The onboarding flow begins with a splash screen logo that transitions into a pla
 
 </details>
 
-## Entry 0173
+<a id="entry-0173"></a>
+## Entry 1859582334
 
 **Waterllama Setup Goal**　 ·　 [Play video](../library/by-app/Waterllama/shots/0173-waterllama-setup-goal/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0173/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/references/1859582334/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Setup Goal” for my current project. Read Shots ID 0173 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0173-waterllama-setup-goal/video.mp4. Review guides/shots/0173/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Setup Goal” for my current project. Look up OpenUI reference 1859582334 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0173-waterllama-setup-goal/video.mp4. Review guides/references/1859582334/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ During the setup process, changing the hydration goal triggers a delightful tran
 
 </details>
 
-## Entry 0174
+<a id="entry-0174"></a>
+## Entry 1895537174
 
 **Waterllama Recommended Goal**　 ·　 [Play video](../library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/0174/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/references/1895537174/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Recommended Goal” for my current project. Read Shots ID 0174 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/video.mp4. Review guides/shots/0174/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Recommended Goal” for my current project. Look up OpenUI reference 1895537174 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/video.mp4. Review guides/references/1895537174/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Upon tapping the recommended goal card, a vibrant teal liquid wave rises from th
 
 </details>
 
-## Entry 0175
+<a id="entry-0175"></a>
+## Entry 1554777421
 
 **Waterllama Goal Finished Celebration**　 ·　 [Play video](../library/by-app/Waterllama/shots/0175-waterllama-goal-finished-celebration/video.mp4)　 ·　 2000 × 2000　 ·　 16.0 s
 
-[Design guide](../guides/shots/0175/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/references/1554777421/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Goal Finished Celebration” for my current project. Read Shots ID 0175 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0175-waterllama-goal-finished-celebration/video.mp4. Review guides/shots/0175/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Goal Finished Celebration” for my current project. Look up OpenUI reference 1554777421 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0175-waterllama-goal-finished-celebration/video.mp4. Review guides/references/1554777421/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Upon reaching the daily hydration goal, the app triggers a vibrant celebration. 
 
 </details>
 
-## Entry 0176
+<a id="entry-0176"></a>
+## Entry 1440540466
 
 **Waterllama Goal Streak**　 ·　 [Play video](../library/by-app/Waterllama/shots/0176-waterllama-goal-streak/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0176/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
+[Design guide](../guides/references/1440540466/DESIGN.md) · [App design](../guides/apps/waterllama-d957c1ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Goal Streak” for my current project. Read Shots ID 0176 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0176-waterllama-goal-streak/video.mp4. Review guides/shots/0176/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Waterllama Goal Streak” for my current project. Look up OpenUI reference 1440540466 in library/index/shots.json and inspect library/by-app/Waterllama/shots/0176-waterllama-goal-streak/video.mp4. Review guides/references/1440540466/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ When the user taps the circular &#x27;1 Day Streak&#x27; badge at the top of the
 
 </details>
 
-## Entry 0179
+<a id="entry-0179"></a>
+## Entry 1620188987
 
 **Zero Weight Slider**　 ·　 [Play video](../library/by-app/Zero/shots/0179-zero-weight-slider/video.mp4)　 ·　 2000 × 2000　 ·　 10.3 s
 
-[Design guide](../guides/shots/0179/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
+[Design guide](../guides/references/1620188987/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zero Weight Slider” for my current project. Read Shots ID 0179 in library/index/shots.json and inspect library/by-app/Zero/shots/0179-zero-weight-slider/video.mp4. Review guides/shots/0179/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zero Weight Slider” for my current project. Look up OpenUI reference 1620188987 in library/index/shots.json and inspect library/by-app/Zero/shots/0179-zero-weight-slider/video.mp4. Review guides/references/1620188987/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interaction begins with a transition from an informational screen to a weigh
 
 </details>
 
-## Entry 0181
+<a id="entry-0181"></a>
+## Entry 1536197724
 
 **CRED Claim Reward Chest Open**　 ·　 [Play video](../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/video.mp4)　 ·　 2000 × 2000　 ·　 11.7 s
 
-[Design guide](../guides/shots/0181/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1536197724/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Claim Reward Chest Open” for my current project. Read Shots ID 0181 in library/index/shots.json and inspect library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/video.mp4. Review guides/shots/0181/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Claim Reward Chest Open” for my current project. Look up OpenUI reference 1536197724 in library/index/shots.json and inspect library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/video.mp4. Review guides/references/1536197724/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ The interaction begins with a 3D reward chest on a dark interface. Upon tapping 
 
 </details>
 
-## Entry 0182
+<a id="entry-0182"></a>
+## Entry 1118894113
 
 **Brainly Splash Expert Solution Story**　 ·　 [Play video](../library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/0182/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
+[Design guide](../guides/references/1118894113/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brainly Splash Expert Solution Story” for my current project. Read Shots ID 0182 in library/index/shots.json and inspect library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/video.mp4. Review guides/shots/0182/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brainly Splash Expert Solution Story” for my current project. Look up OpenUI reference 1118894113 in library/index/shots.json and inspect library/by-app/Brainly/shots/0182-brainly-splash-expert-solution-story/video.mp4. Review guides/references/1118894113/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ On the onboarding screen of the Brainly app, the central illustration continuous
 
 </details>
 
-## Entry 0183
+<a id="entry-0183"></a>
+## Entry 1282907712
 
 **Brainly Splash Live Expert Story**　 ·　 [Play video](../library/by-app/Brainly/shots/0183-brainly-splash-live-expert-story/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0183/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
+[Design guide](../guides/references/1282907712/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brainly Splash Live Expert Story” for my current project. Read Shots ID 0183 in library/index/shots.json and inspect library/by-app/Brainly/shots/0183-brainly-splash-live-expert-story/video.mp4. Review guides/shots/0183/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brainly Splash Live Expert Story” for my current project. Look up OpenUI reference 1282907712 in library/index/shots.json and inspect library/by-app/Brainly/shots/0183-brainly-splash-live-expert-story/video.mp4. Review guides/references/1282907712/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ This onboarding sequence showcases an auto-playing story format. It starts with 
 
 </details>
 
-## Entry 0184
+<a id="entry-0184"></a>
+## Entry 1609547505
 
 **CRED Claim Reward Slide Down**　 ·　 [Play video](../library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/video.mp4)　 ·　 2000 × 2000　 ·　 8.2 s
 
-[Design guide](../guides/shots/0184/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1609547505/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Claim Reward Slide Down” for my current project. Read Shots ID 0184 in library/index/shots.json and inspect library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/video.mp4. Review guides/shots/0184/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Claim Reward Slide Down” for my current project. Look up OpenUI reference 1609547505 in library/index/shots.json and inspect library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/video.mp4. Review guides/references/1609547505/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ The user initiates a reward claim by dragging a circular branded button downward
 
 </details>
 
-## Entry 0185
+<a id="entry-0185"></a>
+## Entry 1536120404
 
 **Brainly Splash Scan to Solve Story**　 ·　 [Play video](../library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/0185/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
+[Design guide](../guides/references/1536120404/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brainly Splash Scan to Solve Story” for my current project. Read Shots ID 0185 in library/index/shots.json and inspect library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/video.mp4. Review guides/shots/0185/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brainly Splash Scan to Solve Story” for my current project. Look up OpenUI reference 1536120404 in library/index/shots.json and inspect library/by-app/Brainly/shots/0185-brainly-splash-scan-to-solve-story/video.mp4. Review guides/references/1536120404/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This onboarding animation uses a stylized smartphone illustration to demonstrate
 
 </details>
 
-## Entry 0186
+<a id="entry-0186"></a>
+## Entry 1372731275
 
 **Brainly Splash Community Help Story**　 ·　 [Play video](../library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0186/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
+[Design guide](../guides/references/1372731275/DESIGN.md) · [App design](../guides/apps/brainly-d5d012a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brainly Splash Community Help Story” for my current project. Read Shots ID 0186 in library/index/shots.json and inspect library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/video.mp4. Review guides/shots/0186/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brainly Splash Community Help Story” for my current project. Look up OpenUI reference 1372731275 in library/index/shots.json and inspect library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/video.mp4. Review guides/references/1372731275/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ This onboarding animation uses a timed sequence of playful illustrations to tell
 
 </details>
 
-## Entry 0187
+<a id="entry-0187"></a>
+## Entry 1509960067
 
 **Supersonic Set Goals Intro**　 ·　 [Play video](../library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0187/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
+[Design guide](../guides/references/1509960067/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Set Goals Intro” for my current project. Read Shots ID 0187 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/video.mp4. Review guides/shots/0187/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Set Goals Intro” for my current project. Look up OpenUI reference 1509960067 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0187-supersonic-set-goals-intro/video.mp4. Review guides/references/1509960067/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ An onboarding screen features a continuous, auto-scrolling list of user activiti
 
 </details>
 
-## Entry 0188
+<a id="entry-0188"></a>
+## Entry 1193273854
 
 **Supersonic Steps Picker**　 ·　 [Play video](../library/by-app/Supersonic/shots/0188-supersonic-steps-picker/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0188/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
+[Design guide](../guides/references/1193273854/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Steps Picker” for my current project. Read Shots ID 0188 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0188-supersonic-steps-picker/video.mp4. Review guides/shots/0188/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Steps Picker” for my current project. Look up OpenUI reference 1193273854 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0188-supersonic-steps-picker/video.mp4. Review guides/references/1193273854/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ When selecting a daily step goal, the tapped row transitions into an active stat
 
 </details>
 
-## Entry 0189
+<a id="entry-0189"></a>
+## Entry 1011466225
 
 **Supersonic Set Reminder Sheet**　 ·　 [Play video](../library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0189/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
+[Design guide](../guides/references/1011466225/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Set Reminder Sheet” for my current project. Read Shots ID 0189 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/video.mp4. Review guides/shots/0189/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Set Reminder Sheet” for my current project. Look up OpenUI reference 1011466225 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0189-supersonic-set-reminder-sheet/video.mp4. Review guides/references/1011466225/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ A bottom sheet prompt features a 3D bell illustration and text. After a brief de
 
 </details>
 
-## Entry 0190
+<a id="entry-0190"></a>
+## Entry 1814184799
 
 **Supersonic Run Level Picker**　 ·　 [Play video](../library/by-app/Supersonic/shots/0190-supersonic-run-level-picker/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0190/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
+[Design guide](../guides/references/1814184799/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Run Level Picker” for my current project. Read Shots ID 0190 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0190-supersonic-run-level-picker/video.mp4. Review guides/shots/0190/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Run Level Picker” for my current project. Look up OpenUI reference 1814184799 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0190-supersonic-run-level-picker/video.mp4. Review guides/references/1814184799/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This onboarding screen features a horizontal swipe gesture to select a running l
 
 </details>
 
-## Entry 0191
+<a id="entry-0191"></a>
+## Entry 1903781410
 
 **Not Boring Vibes Stops at Timer Slider**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/0191/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/references/1903781410/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Stops at Timer Slider” for my current project. Read Shots ID 0191 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/video.mp4. Review guides/shots/0191/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Stops at Timer Slider” for my current project. Look up OpenUI reference 1903781410 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/video.mp4. Review guides/references/1903781410/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ This interaction showcases a highly styled vertical wheel picker for setting a s
 
 </details>
 
-## Entry 0193
+<a id="entry-0193"></a>
+## Entry 1805767374
 
 **Not Boring Vibes Energy Swipe**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0193/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/references/1805767374/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Energy Swipe” for my current project. Read Shots ID 0193 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0193-not-boring-vibes-energy-swipe/video.mp4. Review guides/shots/0193/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Energy Swipe” for my current project. Look up OpenUI reference 1805767374 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0193-not-boring-vibes-energy-swipe/video.mp4. Review guides/references/1805767374/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0892)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1240631637)
 
-# Shots 0892 · Duolingo Lily Video Call Interaction
+# Shots 1240631637 · Duolingo Lily Video Call Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0892-duolingo-lily-video-call-interaction/video.mp4)
 

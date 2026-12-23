@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unwind](../../apps/unwind-2396add8/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0867)
+[Open UI](../../../README.md) · [Unwind](../../apps/unwind-2396add8/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1948395460)
 
-# Shots 0867 · Unwind Lotus Breathing Animation
+# Shots 1948395460 · Unwind Lotus Breathing Animation
 
 [<img src="../../../library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unwind/shots/0867-unwind-lotus-breathing-animation/video.mp4)
 

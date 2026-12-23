@@ -4,7 +4,7 @@
 
 # Apple TV
 
-[Read DESIGN.md](../guides/apps/apple-tv-4b1d5768/DESIGN.md)
+**Reference 2800399464** · [Read DESIGN.md](../guides/references/2800399464/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4"><img src="../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-tv-4b1d5768.md"><strong>Apple TV</strong></a><br><a href="../browse/shots-30.md#entry-1702">Apple TV Add to Watchlist Check Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/video.mp4"><img src="../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-tv-4b1d5768.md"><strong>Apple TV</strong></a><br><a href="../browse/shots-39.md#entry-0073">Apple TV Video Preview Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4"><img src="../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-tv-4b1d5768.md"><strong>Apple TV</strong></a><br><a href="../browse/shots-30.md#entry-1060580978">Apple TV Add to Watchlist Check Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/video.mp4"><img src="../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-tv-4b1d5768.md"><strong>Apple TV</strong></a><br><a href="../browse/shots-39.md#entry-1712892259">Apple TV Video Preview Interaction</a></td></tr>
 </table>
 

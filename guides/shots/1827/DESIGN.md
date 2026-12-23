@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Habitastic](../../apps/habitastic-d0d8c2f7/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1827)
+[Open UI](../../../README.md) · [Habitastic](../../apps/habitastic-d0d8c2f7/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1320137824)
 
-# Shots 1827 · Habitastic Daily Check in Timeline Scroll Interaction
+# Shots 1320137824 · Habitastic Daily Check in Timeline Scroll Interaction
 
 [<img src="../../../library/by-app/Habitastic/shots/1827-habitastic-daily-check-in-timeline-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Habitastic/shots/1827-habitastic-daily-check-in-timeline-scroll-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1131 · Instagram Long Press Reaction Interaction · Poster
+# Shots 1117357274 · Instagram Long Press Reaction Interaction · Poster
 
 <img src="../../../library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1131 · Instagram Long Press Reaction Interaction](../../shots/1131/DESIGN.md)
+- Poster · [Shots 1117357274 · Instagram Long Press Reaction Interaction](../../references/1117357274/DESIGN.md)
 
 Upon tapping the heart reaction in the long-press context menu, the menu quickly collapses and fades away. The selected heart emoji scales up and animates down onto the message bubble, while a playful stream of floating heart particles erupts from the bottom of the message, drifting upwards with a gentle sway before fading out. The background blur smoothly transitions back to the clear chat interface.
 

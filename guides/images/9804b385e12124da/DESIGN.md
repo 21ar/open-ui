@@ -1,4 +1,4 @@
-# Shots 1083 · Ultrahuman Present Unlock Animation · Poster
+# Shots 1536993623 · Ultrahuman Present Unlock Animation · Poster
 
 <img src="../../../library/by-app/Ultrahuman/shots/1083-ultrahuman-present-unlock-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1083 · Ultrahuman Present Unlock Animation](../../shots/1083/DESIGN.md)
+- Poster · [Shots 1536993623 · Ultrahuman Present Unlock Animation](../../references/1536993623/DESIGN.md)
 
 Upon unlocking a reward, a dark card containing a 3D animated reindeer scales up from the center with a subtle spring bounce. Floating snowflake particles drift around the card, while the 3D character performs a gentle idle breathing animation.
 

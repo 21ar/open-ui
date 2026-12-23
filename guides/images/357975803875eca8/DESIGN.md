@@ -1,4 +1,4 @@
-# Shots 0545 · Apple Camera Video Slide to Lock Interaction · Poster
+# Shots 1141332178 · Apple Camera Video Slide to Lock Interaction · Poster
 
 <img src="../../../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0545 · Apple Camera Video Slide to Lock Interaction](../../shots/0545/DESIGN.md)
+- Poster · [Shots 1141332178 · Apple Camera Video Slide to Lock Interaction](../../references/1141332178/DESIGN.md)
 
 When the user drags the red video shutter button to the right towards the lock icon, the button stretches horizontally with an elastic, liquid-like morph. Once it passes the threshold, it snaps into a square recording stop button inside a white ring, while a secondary white shutter button for taking photos during video capture scales and fades in from the right. Tapping the stop button smoothly collapses the UI back to its original circular state.
 

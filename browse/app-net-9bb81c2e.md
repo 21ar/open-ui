@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4"><img src="../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-net-9bb81c2e.md"><strong>Net</strong></a><br><a href="../browse/appsites.md#entry-032">Net Contextual Elements Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4"><img src="../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-net-9bb81c2e.md"><strong>Net</strong></a><br><a href="../browse/appsites.md#entry-3862826177">Net Contextual Elements Text Animation</a></td></tr>
 </table>
 

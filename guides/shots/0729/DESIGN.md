@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0729)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1610403064)
 
-# Shots 0729 · CRED Sending SMS Animation
+# Shots 1610403064 · CRED Sending SMS Animation
 
 [<img src="../../../library/by-app/CRED/shots/0729-cred-sending-sms-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0729-cred-sending-sms-animation/video.mp4)
 

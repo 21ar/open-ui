@@ -1,4 +1,4 @@
-# Shots 1765 · Methods Notifications Pop Animation · Poster
+# Shots 1323836442 · Methods Notifications Pop Animation · Poster
 
 <img src="../../../library/by-app/Methods/shots/1765-methods-notifications-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1765 · Methods Notifications Pop Animation](../../shots/1765/DESIGN.md)
+- Poster · [Shots 1323836442 · Methods Notifications Pop Animation](../../references/1323836442/DESIGN.md)
 
 During an onboarding sequence, a series of payout notifications appear one after another. Each card pops into view with a springy scale-up and fade-in animation, dynamically pushing the text content below it down. This staggered reveal simulates real-time earnings activity to build excitement and reinforce the user&#x27;s financial goal.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Melius](../../apps/melius-6927bfae/DESIGN.md)
-- Supporting image · [App Sites 080 · Melius Hero 3D Assets Explode Animation](../../appsites/080/DESIGN.md)
+- Supporting image · [App Sites 3162257272 · Melius Hero 3D Assets Explode Animation](../../references/3162257272/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

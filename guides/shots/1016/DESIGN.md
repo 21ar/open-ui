@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1016)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1196187111)
 
-# Shots 1016 · X 2025 Celebration Balloon Slide Animation
+# Shots 1196187111 · X 2025 Celebration Balloon Slide Animation
 
 [<img src="../../../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/video.mp4)
 

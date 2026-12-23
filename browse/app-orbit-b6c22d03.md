@@ -4,7 +4,7 @@
 
 # Orbit
 
-[Read DESIGN.md](../guides/apps/orbit-b6c22d03/DESIGN.md)
+**Reference 2478302898** · [Read DESIGN.md](../guides/references/2478302898/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4"><img src="../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-orbit-b6c22d03.md"><strong>Orbit</strong></a><br><a href="../browse/shots-15.md#entry-1834">Orbit Header Icons Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/video.mp4"><img src="../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-orbit-b6c22d03.md"><strong>Orbit</strong></a><br><a href="../browse/shots-34.md#entry-1833">Orbit Intro Icons Spin Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4"><img src="../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-orbit-b6c22d03.md"><strong>Orbit</strong></a><br><a href="../browse/shots-15.md#entry-1931009321">Orbit Header Icons Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/video.mp4"><img src="../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-orbit-b6c22d03.md"><strong>Orbit</strong></a><br><a href="../browse/shots-34.md#entry-1137768483">Orbit Intro Icons Spin Animation</a></td></tr>
 </table>
 

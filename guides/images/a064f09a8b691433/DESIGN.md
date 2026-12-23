@@ -1,4 +1,4 @@
-# Shots 0853 · Revolut Welcome Card Zoom In Animation · Poster
+# Shots 1779341267 · Revolut Welcome Card Zoom In Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/0853-revolut-welcome-card-zoom-in-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0853 · Revolut Welcome Card Zoom In Animation](../../shots/0853/DESIGN.md)
+- Poster · [Shots 1779341267 · Revolut Welcome Card Zoom In Animation](../../references/1779341267/DESIGN.md)
 
 Upon launching the onboarding screen, a giant yellow debit card zooms out from an extreme close-up, accompanied by radial speed lines. It quickly shrinks and rotates to settle into a central 3D illustration cluster featuring playful security and financial icons.
 

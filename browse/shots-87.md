@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4"><img src="../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alyx-b6e339d6.md"><strong>Alyx</strong></a><br><a href="../browse/shots-87.md#entry-1865">Alyx Limit Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-87.md#entry-1840">Duolingo Super Offer Fireworks Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/video.mp4"><img src="../library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shazam-dc3fb878.md"><strong>Shazam</strong></a><br><a href="../browse/shots-87.md#entry-1837">Shazam Button Pulse Background Gradient Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-87.md#entry-1836">ChatGPT Your Year Outro Cards Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/video.mp4"><img src="../library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-87.md#entry-1832">Retro Year in Photos Bubble Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/video.mp4"><img src="../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ben-journal-b920951f.md"><strong>Ben Journal</strong></a><br><a href="../browse/shots-87.md#entry-1813">Ben Journal Splash Elements Pop Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/video.mp4"><img src="../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hostelworld-a2c5e535.md"><strong>Hostelworld</strong></a><br><a href="../browse/shots-87.md#entry-1809">Hostelworld Notification Arrow Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/video.mp4"><img src="../library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hostelworld-a2c5e535.md"><strong>Hostelworld</strong></a><br><a href="../browse/shots-87.md#entry-1808">Hostelworld Splash Background Gradient Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-87.md#entry-1797">Duolingo Duo Pop from Mascot Head Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/video.mp4"><img src="../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tesseract-3f6996c2.md"><strong>Tesseract</strong></a><br><a href="../browse/shots-87.md#entry-1796">Tesseract 3D Swirl Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1795-duolingo-combo-5-thunder-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1795-duolingo-combo-5-thunder-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-87.md#entry-1795">Duolingo Combo 5 Thunder Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-87.md#entry-1791">Blinkit Secret Santa How to Play Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/video.mp4"><img src="../library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-87.md#entry-1785">Craft Swipe Left Right to Change Block Style Coachmark Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-87.md#entry-1768">Swiggy Saved in One Blck Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Qalta/shots/1760-qalta-category-slider-money-flip-toggle-expense-income-interaction/video.mp4"><img src="../library/by-app/Qalta/shots/1760-qalta-category-slider-money-flip-toggle-expense-income-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qalta-d739219a.md"><strong>Qalta</strong></a><br><a href="../browse/shots-87.md#entry-1760">Qalta Category Slider Money Flip Toggle Expense Income Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/video.mp4"><img src="../library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qalta-d739219a.md"><strong>Qalta</strong></a><br><a href="../browse/shots-87.md#entry-1759">Qalta Splash Icons Vacuum Pull Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/video.mp4"><img src="../library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qalta-d739219a.md"><strong>Qalta</strong></a><br><a href="../browse/shots-87.md#entry-1757">Qalta Intro Gradient Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/video.mp4"><img src="../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-habitastic-d0d8c2f7.md"><strong>Habitastic</strong></a><br><a href="../browse/shots-87.md#entry-1743">Habitastic Sleep Hours Counter Text Flip Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4"><img src="../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-insight-timer-13093953.md"><strong>Insight Timer</strong></a><br><a href="../browse/shots-87.md#entry-1714">Insight Timer Feeling Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/1708-corner-splash-intro-animation/video.mp4"><img src="../library/by-app/Corner/shots/1708-corner-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-87.md#entry-1708">Corner Splash Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Thru/shots/1685-thru-horizontal-scroll-to-walk-interaction/video.mp4"><img src="../library/by-app/Thru/shots/1685-thru-horizontal-scroll-to-walk-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-thru-330818f1.md"><strong>Thru</strong></a><br><a href="../browse/shots-87.md#entry-1685">Thru Horizontal Scroll to Walk Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-87.md#entry-1684">How We Feel Seasonal Snapshot Blobs Scale Color Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-87.md#entry-1674">Brilliant Koji Mascot Perfect Score Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/video.mp4"><img src="../library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-87.md#entry-1670">Alma Nutrition Score Progress Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4"><img src="../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alyx-b6e339d6.md"><strong>Alyx</strong></a><br><a href="../browse/shots-87.md#entry-1275814792">Alyx Limit Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-87.md#entry-1628590737">Duolingo Super Offer Fireworks Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/video.mp4"><img src="../library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shazam-dc3fb878.md"><strong>Shazam</strong></a><br><a href="../browse/shots-87.md#entry-1314039430">Shazam Button Pulse Background Gradient Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-87.md#entry-1818151741">ChatGPT Your Year Outro Cards Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/video.mp4"><img src="../library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-87.md#entry-1775416233">Retro Year in Photos Bubble Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/video.mp4"><img src="../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ben-journal-b920951f.md"><strong>Ben Journal</strong></a><br><a href="../browse/shots-87.md#entry-1634729193">Ben Journal Splash Elements Pop Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/video.mp4"><img src="../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hostelworld-a2c5e535.md"><strong>Hostelworld</strong></a><br><a href="../browse/shots-87.md#entry-1802647242">Hostelworld Notification Arrow Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/video.mp4"><img src="../library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hostelworld-a2c5e535.md"><strong>Hostelworld</strong></a><br><a href="../browse/shots-87.md#entry-1375984548">Hostelworld Splash Background Gradient Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-87.md#entry-1591731778">Duolingo Duo Pop from Mascot Head Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/video.mp4"><img src="../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tesseract-3f6996c2.md"><strong>Tesseract</strong></a><br><a href="../browse/shots-87.md#entry-1816402264">Tesseract 3D Swirl Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1795-duolingo-combo-5-thunder-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1795-duolingo-combo-5-thunder-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-87.md#entry-1984572948">Duolingo Combo 5 Thunder Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-87.md#entry-1326351220">Blinkit Secret Santa How to Play Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/video.mp4"><img src="../library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-87.md#entry-1786923277">Craft Swipe Left Right to Change Block Style Coachmark Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-87.md#entry-1214415606">Swiggy Saved in One Blck Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Qalta/shots/1760-qalta-category-slider-money-flip-toggle-expense-income-interaction/video.mp4"><img src="../library/by-app/Qalta/shots/1760-qalta-category-slider-money-flip-toggle-expense-income-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qalta-d739219a.md"><strong>Qalta</strong></a><br><a href="../browse/shots-87.md#entry-1222287268">Qalta Category Slider Money Flip Toggle Expense Income Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/video.mp4"><img src="../library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qalta-d739219a.md"><strong>Qalta</strong></a><br><a href="../browse/shots-87.md#entry-1852589406">Qalta Splash Icons Vacuum Pull Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/video.mp4"><img src="../library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qalta-d739219a.md"><strong>Qalta</strong></a><br><a href="../browse/shots-87.md#entry-1217758847">Qalta Intro Gradient Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/video.mp4"><img src="../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-habitastic-d0d8c2f7.md"><strong>Habitastic</strong></a><br><a href="../browse/shots-87.md#entry-1986908826">Habitastic Sleep Hours Counter Text Flip Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4"><img src="../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-insight-timer-13093953.md"><strong>Insight Timer</strong></a><br><a href="../browse/shots-87.md#entry-1427893408">Insight Timer Feeling Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/1708-corner-splash-intro-animation/video.mp4"><img src="../library/by-app/Corner/shots/1708-corner-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-87.md#entry-1140476141">Corner Splash Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Thru/shots/1685-thru-horizontal-scroll-to-walk-interaction/video.mp4"><img src="../library/by-app/Thru/shots/1685-thru-horizontal-scroll-to-walk-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-thru-330818f1.md"><strong>Thru</strong></a><br><a href="../browse/shots-87.md#entry-1949047396">Thru Horizontal Scroll to Walk Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-87.md#entry-1782483302">How We Feel Seasonal Snapshot Blobs Scale Color Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-87.md#entry-1455175304">Brilliant Koji Mascot Perfect Score Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/video.mp4"><img src="../library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-87.md#entry-1432322636">Alma Nutrition Score Progress Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [84](shots-84.md)　 [85](shots-85.md)　 [86](shots-86.md)　 **87**　 [88](shots-88.md)　 [89](shots-89.md)　 [90](shots-90.md)　 [91](shots-91.md)
 
-## Entry 1865
+<a id="entry-1865"></a>
+## Entry 1275814792
 
 **Alyx Limit Picker Interaction**　 ·　 [Play video](../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.3 s
 
-[Design guide](../guides/shots/1865/DESIGN.md) · [App design](../guides/apps/alyx-b6e339d6/DESIGN.md)
+[Design guide](../guides/references/1275814792/DESIGN.md) · [App design](../guides/apps/alyx-b6e339d6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alyx Limit Picker Interaction” for my current project. Read Shots ID 1865 in library/index/shots.json and inspect library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4. Review guides/shots/1865/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alyx Limit Picker Interaction” for my current project. Look up OpenUI reference 1275814792 in library/index/shots.json and inspect library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4. Review guides/references/1275814792/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This interaction showcases a caffeine limit picker during onboarding. Tapping pr
 
 </details>
 
-## Entry 1840
+<a id="entry-1840"></a>
+## Entry 1628590737
 
 **Duolingo Super Offer Fireworks Sheet Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/shots/1840/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1628590737/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Super Offer Fireworks Sheet Animation” for my current project. Read Shots ID 1840 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/video.mp4. Review guides/shots/1840/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Super Offer Fireworks Sheet Animation” for my current project. Look up OpenUI reference 1628590737 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/video.mp4. Review guides/references/1628590737/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ A promotional bottom sheet for Super Duolingo features subtle, looping firework-
 
 </details>
 
-## Entry 1837
+<a id="entry-1837"></a>
+## Entry 1314039430
 
 **Shazam Button Pulse Background Gradient Animation**　 ·　 [Play video](../library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/shots/1837/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
+[Design guide](../guides/references/1314039430/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shazam Button Pulse Background Gradient Animation” for my current project. Read Shots ID 1837 in library/index/shots.json and inspect library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/video.mp4. Review guides/shots/1837/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shazam Button Pulse Background Gradient Animation” for my current project. Look up OpenUI reference 1314039430 in library/index/shots.json and inspect library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/video.mp4. Review guides/references/1314039430/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ When the user taps to initiate Shazam, the dark background comes alive with a ri
 
 </details>
 
-## Entry 1836
+<a id="entry-1836"></a>
+## Entry 1818151741
 
 **ChatGPT Your Year Outro Cards Swipe Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.4 s
 
-[Design guide](../guides/shots/1836/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1818151741/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Your Year Outro Cards Swipe Interaction” for my current project. Read Shots ID 1836 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/video.mp4. Review guides/shots/1836/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Your Year Outro Cards Swipe Interaction” for my current project. Look up OpenUI reference 1818151741 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/1836-chatgpt-your-year-outro-cards-swipe-interaction/video.mp4. Review guides/references/1818151741/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ A horizontal carousel of cards at the bottom of a yearly recap screen is swiped 
 
 </details>
 
-## Entry 1832
+<a id="entry-1832"></a>
+## Entry 1775416233
 
 **Retro Year in Photos Bubble Drop Interaction**　 ·　 [Play video](../library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.9 s
 
-[Design guide](../guides/shots/1832/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/references/1775416233/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Year in Photos Bubble Drop Interaction” for my current project. Read Shots ID 1832 in library/index/shots.json and inspect library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/video.mp4. Review guides/shots/1832/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Year in Photos Bubble Drop Interaction” for my current project. Look up OpenUI reference 1775416233 in library/index/shots.json and inspect library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/video.mp4. Review guides/references/1775416233/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon tapping the recap card, a full-screen intro modal slides up. Circular photo
 
 </details>
 
-## Entry 1813
+<a id="entry-1813"></a>
+## Entry 1634729193
 
 **Ben Journal Splash Elements Pop Interaction**　 ·　 [Play video](../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 15.8 s
 
-[Design guide](../guides/shots/1813/DESIGN.md) · [App design](../guides/apps/ben-journal-b920951f/DESIGN.md)
+[Design guide](../guides/references/1634729193/DESIGN.md) · [App design](../guides/apps/ben-journal-b920951f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ben Journal Splash Elements Pop Interaction” for my current project. Read Shots ID 1813 in library/index/shots.json and inspect library/by-app/Ben Journal/shots/1813-ben-journal-splash-elements-pop-interaction/video.mp4. Review guides/shots/1813/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ben Journal Splash Elements Pop Interaction” for my current project. Look up OpenUI reference 1634729193 in library/index/shots.json and inspect library/by-app/Ben Journal/shots/1813-ben-journal-splash-elements-pop-interaction/video.mp4. Review guides/references/1634729193/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The onboarding flow begins with a dynamic splash screen where a logo, text, and 
 
 </details>
 
-## Entry 1809
+<a id="entry-1809"></a>
+## Entry 1802647242
 
 **Hostelworld Notification Arrow Pop Animation**　 ·　 [Play video](../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.7 s
 
-[Design guide](../guides/shots/1809/DESIGN.md) · [App design](../guides/apps/hostelworld-a2c5e535/DESIGN.md)
+[Design guide](../guides/references/1802647242/DESIGN.md) · [App design](../guides/apps/hostelworld-a2c5e535/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hostelworld Notification Arrow Pop Animation” for my current project. Read Shots ID 1809 in library/index/shots.json and inspect library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/video.mp4. Review guides/shots/1809/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hostelworld Notification Arrow Pop Animation” for my current project. Look up OpenUI reference 1802647242 in library/index/shots.json and inspect library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/video.mp4. Review guides/references/1802647242/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ On the notification permission onboarding screen, a playful hand-drawn white arr
 
 </details>
 
-## Entry 1808
+<a id="entry-1808"></a>
+## Entry 1375984548
 
 **Hostelworld Splash Background Gradient Animation**　 ·　 [Play video](../library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.5 s
 
-[Design guide](../guides/shots/1808/DESIGN.md) · [App design](../guides/apps/hostelworld-a2c5e535/DESIGN.md)
+[Design guide](../guides/references/1375984548/DESIGN.md) · [App design](../guides/apps/hostelworld-a2c5e535/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hostelworld Splash Background Gradient Animation” for my current project. Read Shots ID 1808 in library/index/shots.json and inspect library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/video.mp4. Review guides/shots/1808/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hostelworld Splash Background Gradient Animation” for my current project. Look up OpenUI reference 1375984548 in library/index/shots.json and inspect library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/video.mp4. Review guides/references/1375984548/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Upon launching the app, the splash screen displays a bold red background with th
 
 </details>
 
-## Entry 1797
+<a id="entry-1797"></a>
+## Entry 1591731778
 
 **Duolingo Duo Pop from Mascot Head Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.4 s
 
-[Design guide](../guides/shots/1797/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1591731778/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Duo Pop from Mascot Head Animation” for my current project. Read Shots ID 1797 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/video.mp4. Review guides/shots/1797/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Duo Pop from Mascot Head Animation” for my current project. Look up OpenUI reference 1591731778 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1797-duolingo-duo-pop-from-mascot-head-animation/video.mp4. Review guides/references/1591731778/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ When the user successfully completes a chess puzzle by dragging their knight to 
 
 </details>
 
-## Entry 1796
+<a id="entry-1796"></a>
+## Entry 1816402264
 
 **Tesseract 3D Swirl Scroll Interaction**　 ·　 [Play video](../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.1 s
 
-[Design guide](../guides/shots/1796/DESIGN.md) · [App design](../guides/apps/tesseract-3f6996c2/DESIGN.md)
+[Design guide](../guides/references/1816402264/DESIGN.md) · [App design](../guides/apps/tesseract-3f6996c2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tesseract 3D Swirl Scroll Interaction” for my current project. Read Shots ID 1796 in library/index/shots.json and inspect library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/video.mp4. Review guides/shots/1796/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tesseract 3D Swirl Scroll Interaction” for my current project. Look up OpenUI reference 1816402264 in library/index/shots.json and inspect library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/video.mp4. Review guides/references/1816402264/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This interaction features a series of overlapping monochromatic cards arranged i
 
 </details>
 
-## Entry 1795
+<a id="entry-1795"></a>
+## Entry 1984572948
 
 **Duolingo Combo 5 Thunder Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1795-duolingo-combo-5-thunder-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1795/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1984572948/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Combo 5 Thunder Mascot Animation” for my current project. Read Shots ID 1795 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1795-duolingo-combo-5-thunder-mascot-animation/video.mp4. Review guides/shots/1795/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Combo 5 Thunder Mascot Animation” for my current project. Look up OpenUI reference 1984572948 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1795-duolingo-combo-5-thunder-mascot-animation/video.mp4. Review guides/references/1984572948/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Upon completing a correct chess puzzle move, a multi-layered reward animation tr
 
 </details>
 
-## Entry 1791
+<a id="entry-1791"></a>
+## Entry 1326351220
 
 **Blinkit Secret Santa How to Play Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/video.mp4)　 ·　 2160 × 2160　 ·　 37.3 s
 
-[Design guide](../guides/shots/1791/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1326351220/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Secret Santa How to Play Animation” for my current project. Read Shots ID 1791 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/video.mp4. Review guides/shots/1791/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Secret Santa How to Play Animation” for my current project. Look up OpenUI reference 1326351220 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1791-blinkit-secret-santa-how-to-play-animation/video.mp4. Review guides/references/1326351220/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interaction begins when the user taps the &#x27;How to play?&#x27; button on
 
 </details>
 
-## Entry 1785
+<a id="entry-1785"></a>
+## Entry 1786923277
 
 **Craft Swipe Left Right to Change Block Style Coachmark Interaction**　 ·　 [Play video](../library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.2 s
 
-[Design guide](../guides/shots/1785/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/references/1786923277/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Swipe Left Right to Change Block Style Coachmark Interaction” for my current project. Read Shots ID 1785 in library/index/shots.json and inspect library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/video.mp4. Review guides/shots/1785/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Swipe Left Right to Change Block Style Coachmark Interaction” for my current project. Look up OpenUI reference 1786923277 in library/index/shots.json and inspect library/by-app/Craft/shots/1785-craft-swipe-left-right-to-change-block-style-coachmark-interaction/video.mp4. Review guides/references/1786923277/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This interaction guides users through block styling in Craft. Tapping the intera
 
 </details>
 
-## Entry 1768
+<a id="entry-1768"></a>
+## Entry 1214415606
 
 **Swiggy Saved in One Blck Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.8 s
 
-[Design guide](../guides/shots/1768/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1214415606/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Saved in One Blck Animation” for my current project. Read Shots ID 1768 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/video.mp4. Review guides/shots/1768/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Saved in One Blck Animation” for my current project. Look up OpenUI reference 1214415606 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1768-swiggy-saved-in-one-blck-animation/video.mp4. Review guides/references/1214415606/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ Upon loading the home screen, a prominent dark card features a skeuomorphic slot
 
 </details>
 
-## Entry 1760
+<a id="entry-1760"></a>
+## Entry 1222287268
 
 **Qalta Category Slider Money Flip Toggle Expense Income Interaction**　 ·　 [Play video](../library/by-app/Qalta/shots/1760-qalta-category-slider-money-flip-toggle-expense-income-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 28.6 s
 
-[Design guide](../guides/shots/1760/DESIGN.md) · [App design](../guides/apps/qalta-d739219a/DESIGN.md)
+[Design guide](../guides/references/1222287268/DESIGN.md) · [App design](../guides/apps/qalta-d739219a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qalta Category Slider Money Flip Toggle Expense Income Interaction” for my current project. Read Shots ID 1760 in library/index/shots.json and inspect library/by-app/Qalta/shots/1760-qalta-category-slider-money-flip-toggle-expense-income-interaction/video.mp4. Review guides/shots/1760/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qalta Category Slider Money Flip Toggle Expense Income Interaction” for my current project. Look up OpenUI reference 1222287268 in library/index/shots.json and inspect library/by-app/Qalta/shots/1760-qalta-category-slider-money-flip-toggle-expense-income-interaction/video.mp4. Review guides/references/1222287268/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ This interaction showcases a highly polished transaction entry flow. Key details
 
 </details>
 
-## Entry 1759
+<a id="entry-1759"></a>
+## Entry 1852589406
 
 **Qalta Splash Icons Vacuum Pull Animation**　 ·　 [Play video](../library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/video.mp4)　 ·　 2160 × 2160　 ·　 18.7 s
 
-[Design guide](../guides/shots/1759/DESIGN.md) · [App design](../guides/apps/qalta-d739219a/DESIGN.md)
+[Design guide](../guides/references/1852589406/DESIGN.md) · [App design](../guides/apps/qalta-d739219a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qalta Splash Icons Vacuum Pull Animation” for my current project. Read Shots ID 1759 in library/index/shots.json and inspect library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/video.mp4. Review guides/shots/1759/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qalta Splash Icons Vacuum Pull Animation” for my current project. Look up OpenUI reference 1852589406 in library/index/shots.json and inspect library/by-app/Qalta/shots/1759-qalta-splash-icons-vacuum-pull-animation/video.mp4. Review guides/references/1852589406/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ On the onboarding splash screen of the Qalta app, colorful category icons repres
 
 </details>
 
-## Entry 1757
+<a id="entry-1757"></a>
+## Entry 1217758847
 
 **Qalta Intro Gradient Background Animation**　 ·　 [Play video](../library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.2 s
 
-[Design guide](../guides/shots/1757/DESIGN.md) · [App design](../guides/apps/qalta-d739219a/DESIGN.md)
+[Design guide](../guides/references/1217758847/DESIGN.md) · [App design](../guides/apps/qalta-d739219a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qalta Intro Gradient Background Animation” for my current project. Read Shots ID 1757 in library/index/shots.json and inspect library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/video.mp4. Review guides/shots/1757/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qalta Intro Gradient Background Animation” for my current project. Look up OpenUI reference 1217758847 in library/index/shots.json and inspect library/by-app/Qalta/shots/1757-qalta-intro-gradient-background-animation/video.mp4. Review guides/references/1217758847/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ An elegant onboarding screen featuring a continuous, slow-shifting gradient back
 
 </details>
 
-## Entry 1743
+<a id="entry-1743"></a>
+## Entry 1986908826
 
 **Habitastic Sleep Hours Counter Text Flip Interaction**　 ·　 [Play video](../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/1743/DESIGN.md) · [App design](../guides/apps/habitastic-d0d8c2f7/DESIGN.md)
+[Design guide](../guides/references/1986908826/DESIGN.md) · [App design](../guides/apps/habitastic-d0d8c2f7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Habitastic Sleep Hours Counter Text Flip Interaction” for my current project. Read Shots ID 1743 in library/index/shots.json and inspect library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/video.mp4. Review guides/shots/1743/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Habitastic Sleep Hours Counter Text Flip Interaction” for my current project. Look up OpenUI reference 1986908826 in library/index/shots.json and inspect library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/video.mp4. Review guides/references/1986908826/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ When the user changes the hour count using either the plus/minus buttons or the 
 
 </details>
 
-## Entry 1714
+<a id="entry-1714"></a>
+## Entry 1427893408
 
 **Insight Timer Feeling Slider Interaction**　 ·　 [Play video](../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.8 s
 
-[Design guide](../guides/shots/1714/DESIGN.md) · [App design](../guides/apps/insight-timer-13093953/DESIGN.md)
+[Design guide](../guides/references/1427893408/DESIGN.md) · [App design](../guides/apps/insight-timer-13093953/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Insight Timer Feeling Slider Interaction” for my current project. Read Shots ID 1714 in library/index/shots.json and inspect library/by-app/Insight Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4. Review guides/shots/1714/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Insight Timer Feeling Slider Interaction” for my current project. Look up OpenUI reference 1427893408 in library/index/shots.json and inspect library/by-app/Insight Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4. Review guides/references/1427893408/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ In this meditation player interface, the user logs their post-session feeling us
 
 </details>
 
-## Entry 1708
+<a id="entry-1708"></a>
+## Entry 1140476141
 
 **Corner Splash Intro Animation**　 ·　 [Play video](../library/by-app/Corner/shots/1708-corner-splash-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 35.3 s
 
-[Design guide](../guides/shots/1708/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md)
+[Design guide](../guides/references/1140476141/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Corner Splash Intro Animation” for my current project. Read Shots ID 1708 in library/index/shots.json and inspect library/by-app/Corner/shots/1708-corner-splash-intro-animation/video.mp4. Review guides/shots/1708/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Corner Splash Intro Animation” for my current project. Look up OpenUI reference 1140476141 in library/index/shots.json and inspect library/by-app/Corner/shots/1708-corner-splash-intro-animation/video.mp4. Review guides/references/1140476141/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ The onboarding sequence begins with a 3D metallic balloon logo floating against 
 
 </details>
 
-## Entry 1685
+<a id="entry-1685"></a>
+## Entry 1949047396
 
 **Thru Horizontal Scroll to Walk Interaction**　 ·　 [Play video](../library/by-app/Thru/shots/1685-thru-horizontal-scroll-to-walk-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 14.9 s
 
-[Design guide](../guides/shots/1685/DESIGN.md) · [App design](../guides/apps/thru-330818f1/DESIGN.md)
+[Design guide](../guides/references/1949047396/DESIGN.md) · [App design](../guides/apps/thru-330818f1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Thru Horizontal Scroll to Walk Interaction” for my current project. Read Shots ID 1685 in library/index/shots.json and inspect library/by-app/Thru/shots/1685-thru-horizontal-scroll-to-walk-interaction/video.mp4. Review guides/shots/1685/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Thru Horizontal Scroll to Walk Interaction” for my current project. Look up OpenUI reference 1949047396 in library/index/shots.json and inspect library/by-app/Thru/shots/1685-thru-horizontal-scroll-to-walk-interaction/video.mp4. Review guides/references/1949047396/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ In this hiking tracker app, dragging or scrolling horizontally across the screen
 
 </details>
 
-## Entry 1684
+<a id="entry-1684"></a>
+## Entry 1782483302
 
 **How We Feel Seasonal Snapshot Blobs Scale Color Animation**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.1 s
 
-[Design guide](../guides/shots/1684/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/references/1782483302/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Seasonal Snapshot Blobs Scale Color Animation” for my current project. Read Shots ID 1684 in library/index/shots.json and inspect library/by-app/How We Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/video.mp4. Review guides/shots/1684/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Seasonal Snapshot Blobs Scale Color Animation” for my current project. Look up OpenUI reference 1782483302 in library/index/shots.json and inspect library/by-app/How We Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/video.mp4. Review guides/references/1782483302/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ A cluster of circular blobs continuously scales, pulses, and transitions through
 
 </details>
 
-## Entry 1674
+<a id="entry-1674"></a>
+## Entry 1455175304
 
 **Brilliant Koji Mascot Perfect Score Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.3 s
 
-[Design guide](../guides/shots/1674/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1455175304/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Mascot Perfect Score Animation” for my current project. Read Shots ID 1674 in library/index/shots.json and inspect library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/video.mp4. Review guides/shots/1674/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Mascot Perfect Score Animation” for my current project. Look up OpenUI reference 1455175304 in library/index/shots.json and inspect library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/video.mp4. Review guides/references/1455175304/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ Upon completing a task, a 3D green mascot and a blue dumbbell bounce playfully o
 
 </details>
 
-## Entry 1670
+<a id="entry-1670"></a>
+## Entry 1432322636
 
 **Alma Nutrition Score Progress Animation**　 ·　 [Play video](../library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.9 s
 
-[Design guide](../guides/shots/1670/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/references/1432322636/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Nutrition Score Progress Animation” for my current project. Read Shots ID 1670 in library/index/shots.json and inspect library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/video.mp4. Review guides/shots/1670/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Nutrition Score Progress Animation” for my current project. Look up OpenUI reference 1432322636 in library/index/shots.json and inspect library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/video.mp4. Review guides/references/1432322636/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

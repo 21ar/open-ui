@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Granola](../../apps/granola-a1e51dc8/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2063)
+[Open UI](../../../README.md) · [Granola](../../apps/granola-a1e51dc8/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1414948642)
 
-# Shots 2063 · Granola Intro Value Prop Slide Interaction
+# Shots 1414948642 · Granola Intro Value Prop Slide Interaction
 
 [<img src="../../../library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Granola/shots/2063-granola-intro-value-prop-slide-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Expensify](../../apps/expensify-33b2d6e0/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-047)
+[Open UI](../../../README.md) · [Expensify](../../apps/expensify-33b2d6e0/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4770034091)
 
-# Motion 047 · Expensify by The Collected Works
+# Motion 4770034091 · Expensify by The Collected Works
 
 [<img src="../../../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/image-2.png" width="260" alt="Reference">](../../../library/by-app/Expensify/motion/047-expensify-by-the-collected-works/video.mp4)
 

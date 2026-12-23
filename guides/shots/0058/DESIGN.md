@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Offsuit](../../apps/offsuit-b66f1589/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-0058)
+[Open UI](../../../README.md) · [Offsuit](../../apps/offsuit-b66f1589/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1196949270)
 
-# Shots 0058 · Offsuit Stake Buy In Slider
+# Shots 1196949270 · Offsuit Stake Buy In Slider
 
 [<img src="../../../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/video.mp4)
 

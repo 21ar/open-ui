@@ -4,7 +4,7 @@
 
 # Slash
 
-[Read DESIGN.md](../guides/apps/slash-a2c169fc/DESIGN.md)
+**Reference 2913726114** · [Read DESIGN.md](../guides/references/2913726114/DESIGN.md)
 
 
 ```text

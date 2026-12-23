@@ -1,4 +1,4 @@
-# Shots 1373 · Family Dynamic Tray Expand Contract Interaction · Poster
+# Shots 1205715542 · Family Dynamic Tray Expand Contract Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1373-family-dynamic-tray-expand-contract-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1373 · Family Dynamic Tray Expand Contract Interaction](../../shots/1373/DESIGN.md)
+- Poster · [Shots 1205715542 · Family Dynamic Tray Expand Contract Interaction](../../references/1205715542/DESIGN.md)
 
 This interaction showcases a highly fluid and nested modal/bottom-sheet system. Tapping a wiggling wallet icon opens a bottom sheet. Selecting &#x27;Edit Wallet&#x27; morphs this sheet into a centered input modal while the keyboard slides up. Further customization options (like choosing an emoji and background color) transition seamlessly through nested bottom sheets with springy physics. The background content remains dimmed and blurred, maintaining context. When saved, the modal smoothly contracts back, and the updated icon wiggles in its place on the main dashboard.
 

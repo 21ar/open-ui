@@ -1,4 +1,4 @@
-# Shots 0989 · Perplexity Hold Mic Tooltip Pulse Animation · Poster
+# Shots 1877890708 · Perplexity Hold Mic Tooltip Pulse Animation · Poster
 
 <img src="../../../library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0989 · Perplexity Hold Mic Tooltip Pulse Animation](../../shots/0989/DESIGN.md)
+- Poster · [Shots 1877890708 · Perplexity Hold Mic Tooltip Pulse Animation](../../references/1877890708/DESIGN.md)
 
 Upon entering the voice search interface, a soft, semi-transparent teal circle expands outward from the central microphone button. This pulsing animation repeats at regular intervals, acting as a subtle visual cue that pairs with the &#x27;Press and hold while speaking&#x27; tooltip to guide users toward the long-press interaction.
 

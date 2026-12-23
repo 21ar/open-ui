@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1729)
+[Open UI](../../../README.md) · [App Store](../../apps/app-store-c3e07342/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1076874718)
 
-# Shots 1729 · Apple App Store Awards 2025 Video Animation
+# Shots 1076874718 · Apple App Store Awards 2025 Video Animation
 
 [<img src="../../../library/by-app/App%20Store/shots/1729-apple-app-store-awards-2025-video-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/App%20Store/shots/1729-apple-app-store-awards-2025-video-animation/video.mp4)
 

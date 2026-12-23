@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Stripe](../../apps/stripe-4d08ec58/DESIGN.md)
-- Supporting image · [Motion 057 · Stripe by Play Studio](../../motion/057/DESIGN.md)
+- Supporting image · [Motion 4761887645 · Stripe by Play Studio](../../references/4761887645/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

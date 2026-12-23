@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mintlify](../../apps/mintlify-4b46859b/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-078)
+[Open UI](../../../README.md) · [Mintlify](../../apps/mintlify-4b46859b/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3753565459)
 
-# App Sites 078 · Mintlify Hero Background Pattern Animation
+# App Sites 3753565459 · Mintlify Hero Background Pattern Animation
 
 [<img src="../../../library/by-app/Mintlify/appsites/078-mintlify-hero-background-pattern-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Mintlify/appsites/078-mintlify-hero-background-pattern-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0193)
+[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1805767374)
 
-# Shots 0193 · Not Boring Vibes Energy Swipe
+# Shots 1805767374 · Not Boring Vibes Energy Swipe
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/video.mp4)
 

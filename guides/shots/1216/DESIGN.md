@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1216)
+[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1253728990)
 
-# Shots 1216 · Sudoku Daily Reminder Toggle Interaction
+# Shots 1253728990 · Sudoku Daily Reminder Toggle Interaction
 
 [<img src="../../../library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/video.mp4)
 

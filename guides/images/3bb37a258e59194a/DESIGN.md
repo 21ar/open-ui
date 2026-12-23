@@ -1,4 +1,4 @@
-# Shots 0991 · Slack Emoji Reaction Intro Sheet Animation · Poster
+# Shots 1844831699 · Slack Emoji Reaction Intro Sheet Animation · Poster
 
 <img src="../../../library/by-app/Slack/shots/0991-slack-emoji-reaction-intro-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0991 · Slack Emoji Reaction Intro Sheet Animation](../../shots/0991/DESIGN.md)
+- Poster · [Shots 1844831699 · Slack Emoji Reaction Intro Sheet Animation](../../references/1844831699/DESIGN.md)
 
 This onboarding bottom sheet features an animated vector illustration that visually explains how to react with emojis. The animation loops continuously: first, a block of text is highlighted, triggering an emoji picker to slide up from the bottom with a springy bounce. Multiple emojis are then selected in sequence, flying up and outward to attach themselves to the right side of the text lines, landing with a satisfying, elastic overshoot. The entire sequence uses exaggerated spring physics to feel playful and friendly, helping users intuitively grasp the feature before clicking the primary &#x27;Got it&#x27; button.
 

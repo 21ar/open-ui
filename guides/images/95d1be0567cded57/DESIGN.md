@@ -1,4 +1,4 @@
-# Shots 0419 · Mymind Onboarding Story · Poster
+# Shots 1669763065 · Mymind Onboarding Story · Poster
 
 <img src="../../../library/by-app/Mymind/shots/0419-mymind-onboarding-story/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0419 · Mymind Onboarding Story](../../shots/0419/DESIGN.md)
+- Poster · [Shots 1669763065 · Mymind Onboarding Story](../../references/1669763065/DESIGN.md)
 
 This onboarding flow uses a familiar story-like format to introduce key features of the mymind app. Each slide features a distinct pastel gradient background and elegant serif typography. As the user progresses, dynamic phone mockups, floating UI cards, and contextual tag callouts animate into view. The motion is characterized by smooth spring-loaded entries, staggered list reveals, and seamless transitions that demonstrate how the app automatically categorizes and saves content.
 

@@ -8,6 +8,8 @@
 
 FirstClub is a grocery app for users in India to order fresh fruits, vegetables, and daily essentials delivered in minutes. The onboarding uses automated progress bars inside buttons that sync with text and image transitions.
 
+**OpenUI reference:** 2020963318
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 12.80 s
@@ -16,17 +18,17 @@ Fade (2) · Logo (2) · Reveal (2) · Sequence (2) · Slide (2) · Text (2) · B
 
 ## Input and response
 
-- [Shots 1536](../../shots/1536/DESIGN.md) · Users can also manually swipe through the slides, which instantly updates the progress bar&#x27;s state.
+- [Shots 1618339023](../../references/1618339023/DESIGN.md) · Users can also manually swipe through the slides, which instantly updates the progress bar&#x27;s state.
 
 ## Patterns to study
 
-### [FirstClub Intro Button Progress Animation](../../shots/1536/DESIGN.md)
+### [FirstClub Intro Button Progress Animation](../../references/1618339023/DESIGN.md)
 
 [<img src="../../../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/video.mp4)
 
 This onboarding sequence utilizes a primary CTA button as a visual timer. A green progress bar fills the button&#x27;s background, acting as a trigger for sequential content updates in the main view. Each transition features staggered text reveals and product photography that slides into position. Users can also manually swipe through the slides, which instantly updates the progress bar&#x27;s state. The sequence concludes with a centered logo reveal.
 
-### [FirstClub Splash](../../shots/1575/DESIGN.md)
+### [FirstClub Splash](../../references/1405107526/DESIGN.md)
 
 [<img src="../../../library/by-app/FirstClub/shots/1575-firstclub-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/FirstClub/shots/1575-firstclub-splash/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#F9EFE1` `#163322` `#223325`
 
 ## All examples
 
-- [Shots 1575 · FirstClub Splash](../../shots/1575/DESIGN.md) · [Video](../../../library/by-app/FirstClub/shots/1575-firstclub-splash/video.mp4)
-- [Shots 1536 · FirstClub Intro Button Progress Animation](../../shots/1536/DESIGN.md) · [Video](../../../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/video.mp4)
+- [Shots 1405107526 · FirstClub Splash](../../references/1405107526/DESIGN.md) · [Video](../../../library/by-app/FirstClub/shots/1575-firstclub-splash/video.mp4)
+- [Shots 1618339023 · FirstClub Intro Button Progress Animation](../../references/1618339023/DESIGN.md) · [Video](../../../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/video.mp4)

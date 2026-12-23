@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0975)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1964119478)
 
-# Shots 0975 · Monopoly Go Tooltip Spotlight Animation
+# Shots 1964119478 · Monopoly Go Tooltip Spotlight Animation
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0975-monopoly-go-tooltip-spotlight-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0975-monopoly-go-tooltip-spotlight-animation/video.mp4)
 

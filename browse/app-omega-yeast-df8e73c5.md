@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/video.mp4"><img src="../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-omega-yeast-df8e73c5.md"><strong>Omega Yeast</strong></a><br><a href="../browse/motion-8.md#entry-107">Omega Yeast by Love and Money</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/video.mp4"><img src="../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-omega-yeast-df8e73c5.md"><strong>Omega Yeast</strong></a><br><a href="../browse/motion-8.md#entry-4894027840">Omega Yeast by Love and Money</a></td></tr>
 </table>
 

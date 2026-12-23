@@ -8,6 +8,8 @@
 
 FOLO is a finance app for tracking bank accounts, investments, and family wealth in real time. Its interface uses line art storytelling, dynamic typing text, and geometric loader dots that rotate into brand logos.
 
+**OpenUI reference:** 2975959618
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 10.89 s
@@ -16,17 +18,17 @@ Fade (2) · Intro (2) · Logo (2) · Reveal (2) · Sequence (2) · Splash (2) ·
 
 ## Input and response
 
-- [Shots 1513](../../shots/1513/DESIGN.md) · During the onboarding intro, a minimal line-art illustration of a hand holding a pinwheel animates as vibrant colors fill its petals step-by-step.
+- [Shots 1694931812](../../references/1694931812/DESIGN.md) · During the onboarding intro, a minimal line-art illustration of a hand holding a pinwheel animates as vibrant colors fill its petals step-by-step.
 
 ## Patterns to study
 
-### [FOLO Onboarding Text Animation](../../shots/1513/DESIGN.md)
+### [FOLO Onboarding Text Animation](../../references/1694931812/DESIGN.md)
 
 [<img src="../../../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4)
 
 During the onboarding intro, a minimal line-art illustration of a hand holding a pinwheel animates as vibrant colors fill its petals step-by-step. Additional line-art hands seamlessly appear to show the act of passing the pinwheel to another hand. Below the graphic, descriptive text types out key value propositions in sync with the illustration changes. Finally, the pinwheel illustration fades out into the colorful geometric FOLO brand logo and tagline.
 
-### [FOLO Splash](../../shots/1511/DESIGN.md)
+### [FOLO Splash](../../references/1067185484/DESIGN.md)
 
 [<img src="../../../library/by-app/FOLO/shots/1511-folo-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/FOLO/shots/1511-folo-splash/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFDFD` `#CDD5DC` `#EAEDEE`
 
 ## All examples
 
-- [Shots 1513 · FOLO Onboarding Text Animation](../../shots/1513/DESIGN.md) · [Video](../../../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4)
-- [Shots 1511 · FOLO Splash](../../shots/1511/DESIGN.md) · [Video](../../../library/by-app/FOLO/shots/1511-folo-splash/video.mp4)
+- [Shots 1694931812 · FOLO Onboarding Text Animation](../../references/1694931812/DESIGN.md) · [Video](../../../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4)
+- [Shots 1067185484 · FOLO Splash](../../references/1067185484/DESIGN.md) · [Video](../../../library/by-app/FOLO/shots/1511-folo-splash/video.mp4)

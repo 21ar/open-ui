@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tides](../../apps/tides-67e1eda0/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0637)
+[Open UI](../../../README.md) · [Tides](../../apps/tides-67e1eda0/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1669446509)
 
-# Shots 0637 · Apple Tides Raise Fall Scroll Interaction
+# Shots 1669446509 · Apple Tides Raise Fall Scroll Interaction
 
 [<img src="../../../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4)
 

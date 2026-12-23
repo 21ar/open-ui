@@ -1,4 +1,4 @@
-# Shots 0860 · Up Ahead Add Widget Tooltip Animation in Sheet · Poster
+# Shots 1216973363 · Up Ahead Add Widget Tooltip Animation in Sheet · Poster
 
 <img src="../../../library/by-app/Up%20Ahead/shots/0860-up-ahead-add-widget-tooltip-animation-in-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0860 · Up Ahead Add Widget Tooltip Animation in Sheet](../../shots/0860/DESIGN.md)
+- Poster · [Shots 1216973363 · Up Ahead Add Widget Tooltip Animation in Sheet](../../references/1216973363/DESIGN.md)
 
 This onboarding guide uses a simulated iOS Home Screen to walk users through adding and customizing a widget. As the user taps through the pagination, the guide animates through key system actions: icons wiggle in jiggle mode, a widget gallery slides up, a widget drops onto the screen with a subtle spring bounce, and a long-press reveals the edit widget context menu. The smooth transitions and realistic system animations make the setup process highly intuitive.
 

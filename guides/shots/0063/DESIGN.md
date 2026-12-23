@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-0063)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1769003978)
 
-# Shots 0063 · Uber Splash
+# Shots 1769003978 · Uber Splash
 
 [<img src="../../../library/by-app/Uber/shots/0063-uber-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/0063-uber-splash/video.mp4)
 

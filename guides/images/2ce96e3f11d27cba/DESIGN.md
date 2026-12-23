@@ -1,4 +1,4 @@
-# Shots 2040 · Duolingo Voice Speak Button Interaction · Poster
+# Shots 1126625936 · Duolingo Voice Speak Button Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2040-duolingo-voice-speak-button-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2040 · Duolingo Voice Speak Button Interaction](../../shots/2040/DESIGN.md)
+- Poster · [Shots 1126625936 · Duolingo Voice Speak Button Interaction](../../references/1126625936/DESIGN.md)
 
 During a Duolingo speaking exercise, tapping the microphone activates a dynamic blue waveform audio visualizer that pulses in real time with the user&#x27;s voice. Upon correct pronunciation, the active flashcard flips to green translated text with a subtle particle pop, then smoothly transitions to reveal the next card in the stack as the top combo progress bar advances. Once the stack is cleared, the completed cards collapse into a stacked summary list and a bright green success banner slides up from the bottom.
 

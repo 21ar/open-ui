@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Dough Eyes](../../apps/dough-eyes-1fa49011/DESIGN.md)
-- Supporting image · [Motion 098 · Dough Eyes by Love and Money](../../motion/098/DESIGN.md)
+- Supporting image · [Motion 4963435899 · Dough Eyes by Love and Money](../../references/4963435899/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

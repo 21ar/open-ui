@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Trackables](../../apps/trackables-836a09ee/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2068)
+[Open UI](../../../README.md) · [Trackables](../../apps/trackables-836a09ee/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1925098757)
 
-# Shots 2068 · Trackables Card Morph to Screen Interaction
+# Shots 1925098757 · Trackables Card Morph to Screen Interaction
 
 [<img src="../../../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Carrot is a weather app that delivers forecasts alongside personality options. The interactions feature springy multi-step sliders, staggered text reveals, and pulsing illustrations.
 
+**OpenUI reference:** 2856324798
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 7.43 s
@@ -16,23 +18,23 @@ Button (3) · Fade (3) · Grow (2) · Icon (2) · Logo (2) · Onboarding (2) · 
 
 ## Input and response
 
-- [Shots 0401](../../shots/0401/DESIGN.md) · In this onboarding screen, dragging the slider thumb across five discrete steps changes the assistant&#x27;s personality from Professional to Overkill.
+- [Shots 1889865617](../../references/1889865617/DESIGN.md) · In this onboarding screen, dragging the slider thumb across five discrete steps changes the assistant&#x27;s personality from Professional to Overkill.
 
 ## Patterns to study
 
-### [Carrot Intro](../../shots/0398/DESIGN.md)
+### [Carrot Intro](../../references/1615534528/DESIGN.md)
 
 [<img src="../../../library/by-app/Carrot/shots/0398-carrot-intro/image-0.png" width="184" alt="Reference">](../../../library/by-app/Carrot/shots/0398-carrot-intro/video.mp4)
 
 Upon launching the app, the central blue logo scales up with a springy overshoot while a white outer ring expands around it. Text elements fade and slide up sequentially, starting with a greeting, followed by a humorous introduction. Three loading dots pulse at the bottom before transitioning into a prominent blue &#x27;Continue&#x27; button that slides up from the bottom, followed by a final disclaimer text fading in.
 
-### [Carrot Personality Slider](../../shots/0401/DESIGN.md)
+### [Carrot Personality Slider](../../references/1889865617/DESIGN.md)
 
 [<img src="../../../library/by-app/Carrot/shots/0401-carrot-personality-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Carrot/shots/0401-carrot-personality-slider/video.mp4)
 
 In this onboarding screen, dragging the slider thumb across five discrete steps changes the assistant&#x27;s personality from Professional to Overkill. As the slider advances, a tooltip above snaps to position and updates its copy. Concurrently, additional configuration tags (Speech, Politics, Profanity) spring into view below the slider with a staggered, scale-up animation, visually signaling the unlocked features of each personality level.
 
-### [Carrot Pricing](../../shots/0399/DESIGN.md)
+### [Carrot Pricing](../../references/1749279104/DESIGN.md)
 
 [<img src="../../../library/by-app/Carrot/shots/0399-carrot-pricing/image-0.png" width="184" alt="Reference">](../../../library/by-app/Carrot/shots/0399-carrot-pricing/video.mp4)
 
@@ -50,6 +52,6 @@ Frequently sampled colors across the clips include `#000001` `#020002` `#020003`
 
 ## All examples
 
-- [Shots 0401 · Carrot Personality Slider](../../shots/0401/DESIGN.md) · [Video](../../../library/by-app/Carrot/shots/0401-carrot-personality-slider/video.mp4)
-- [Shots 0399 · Carrot Pricing](../../shots/0399/DESIGN.md) · [Video](../../../library/by-app/Carrot/shots/0399-carrot-pricing/video.mp4)
-- [Shots 0398 · Carrot Intro](../../shots/0398/DESIGN.md) · [Video](../../../library/by-app/Carrot/shots/0398-carrot-intro/video.mp4)
+- [Shots 1889865617 · Carrot Personality Slider](../../references/1889865617/DESIGN.md) · [Video](../../../library/by-app/Carrot/shots/0401-carrot-personality-slider/video.mp4)
+- [Shots 1749279104 · Carrot Pricing](../../references/1749279104/DESIGN.md) · [Video](../../../library/by-app/Carrot/shots/0399-carrot-pricing/video.mp4)
+- [Shots 1615534528 · Carrot Intro](../../references/1615534528/DESIGN.md) · [Video](../../../library/by-app/Carrot/shots/0398-carrot-intro/video.mp4)

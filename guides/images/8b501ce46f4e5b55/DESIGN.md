@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Shuffle](../../apps/shuffle-5b772b7b/DESIGN.md)
-- Supporting image · [Motion 087 · Shuffle by Roleplay](../../motion/087/DESIGN.md)
+- Supporting image · [Motion 4625766313 · Shuffle by Roleplay](../../references/4625766313/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

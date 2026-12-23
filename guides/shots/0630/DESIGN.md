@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0630)
+[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1481962510)
 
-# Shots 0630 · Emphasis Choose Focus Areas List Page Transition
+# Shots 1481962510 · Emphasis Choose Focus Areas List Page Transition
 
 [<img src="../../../library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Emphasis/shots/0630-emphasis-choose-focus-areas-list-page-transition/video.mp4)
 

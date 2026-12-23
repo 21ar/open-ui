@@ -1,4 +1,4 @@
-# Shots 1846 · Apple Wallet Autofill Apple Pay Intro Animation · Poster
+# Shots 1251567362 · Apple Wallet Autofill Apple Pay Intro Animation · Poster
 
 <img src="../../../library/by-app/Wallet/shots/1846-apple-wallet-autofill-apple-pay-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1846 · Apple Wallet Autofill Apple Pay Intro Animation](../../shots/1846/DESIGN.md)
+- Poster · [Shots 1251567362 · Apple Wallet Autofill Apple Pay Intro Animation](../../references/1251567362/DESIGN.md)
 
 This onboarding animation introduces Apple Pay integration for Safari autofill cards. It begins with three blurred card placeholders that fade and sharpen into distinct credit card representations. In a continuous, fluid sequence, these individual cards slide downward and stack neatly behind one another, morphing into stylized, solid-colored card shapes. Finally, this card stack collapses and scales down into a circular blue checkmark icon, with the checkmark drawing itself to completion. The transition elegantly visualizes the consolidation of multiple payment cards into a single secure system.
 

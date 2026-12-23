@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0325)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1262776232)
 
-# Shots 0325 · Amie Search Sheet
+# Shots 1262776232 · Amie Search Sheet
 
 [<img src="../../../library/by-app/Amie/shots/0325-amie-search-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0325-amie-search-sheet/video.mp4)
 

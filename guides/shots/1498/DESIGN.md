@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1498)
+[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1431087212)
 
-# Shots 1498 · Namma Yatri Payment Processing Spinner Train Loader Animation
+# Shots 1431087212 · Namma Yatri Payment Processing Spinner Train Loader Animation
 
 [<img src="../../../library/by-app/Namma%20Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Namma%20Yatri/shots/1498-namma-yatri-payment-processing-spinner-train-loader-animation/video.mp4)
 

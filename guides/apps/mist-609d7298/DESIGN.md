@@ -8,6 +8,8 @@
 
 Mist is an entertainment app featuring a retro computer interface with a digital mascot. The interactions rely on tactile dials, buttons, and switches that trigger instant text typing and screen glitches.
 
+**OpenUI reference:** 2659136638
+
 ## Interaction vocabulary
 
 10 distinct recordings · median clip length 8.73 s
@@ -16,26 +18,26 @@ Skeuomorphic (10) · Text (10) · Mascot (8) · Typing (8) · Button (7) · Soun
 
 ## Input and response
 
-- [Shots 0746](../../shots/0746/DESIGN.md) · Users navigate a pixelated menu by dragging a virtual purple joystick knob, which moves a selection arrow up and down with snappy, instant transitions.
-- [Shots 0748](../../shots/0748/DESIGN.md) · In this playful interaction, dragging the purple joystick-like knob directly controls the expression and distortion of a retro CRT mascot face.
-- [Shots 0749](../../shots/0749/DESIGN.md) · This interaction showcases a retro-themed interface where tapping colorful grid buttons triggers instant changes in a CRT-style display.
-- [Shots 0750](../../shots/0750/DESIGN.md) · When the user taps the green &#x27;Peace&#x27; button on the skeuomorphic control panel, the button depresses with a quick springy scale-down animation.
+- [Shots 1041393877](../../references/1041393877/DESIGN.md) · Users navigate a pixelated menu by dragging a virtual purple joystick knob, which moves a selection arrow up and down with snappy, instant transitions.
+- [Shots 1852978705](../../references/1852978705/DESIGN.md) · In this playful interaction, dragging the purple joystick-like knob directly controls the expression and distortion of a retro CRT mascot face.
+- [Shots 1971383590](../../references/1971383590/DESIGN.md) · This interaction showcases a retro-themed interface where tapping colorful grid buttons triggers instant changes in a CRT-style display.
+- [Shots 1301959726](../../references/1301959726/DESIGN.md) · When the user taps the green &#x27;Peace&#x27; button on the skeuomorphic control panel, the button depresses with a quick springy scale-down animation.
 
 ## Patterns to study
 
-### [Mist Loading Welcome Interaction](../../shots/0755/DESIGN.md)
+### [Mist Loading Welcome Interaction](../../references/1015444005/DESIGN.md)
 
 [<img src="../../../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/video.mp4)
 
 The interaction begins with a simulated CRT monitor displaying a horizontal, multi-colored signal bar and a typewriter-style text reveal that simulates a connection process. After a brief pause, the signal bar smoothly morphs and expands into a glowing, pixelated smiling face mascot. Simultaneously, a new block of text is typed out letter-by-letter, introducing the character. The entire sequence is framed within a tactile, physical-toy-inspired UI with colorful buttons and a retro aesthetic.
 
-### [Mist Settings Knob Interaction](../../shots/0746/DESIGN.md)
+### [Mist Settings Knob Interaction](../../references/1041393877/DESIGN.md)
 
 [<img src="../../../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/video.mp4)
 
 This interaction showcases a highly skeuomorphic, hardware-inspired settings interface. Users navigate a pixelated menu by dragging a virtual purple joystick knob, which moves a selection arrow up and down with snappy, instant transitions. Pressing the red physical button selects an option. When switching the skin from dark to light, the entire device frame, screen background, and button colors instantly swap to their light-mode counterparts, providing immediate visual feedback that matches the tactile, retro aesthetic.
 
-### [Mist Knob Interaction](../../shots/0748/DESIGN.md)
+### [Mist Knob Interaction](../../references/1852978705/DESIGN.md)
 
 [<img src="../../../library/by-app/Mist/shots/0748-mist-knob-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mist/shots/0748-mist-knob-interaction/video.mp4)
 
@@ -53,13 +55,13 @@ Frequently sampled colors across the clips include `#19191C` `#000001` `#E6EBF3`
 
 ## All examples
 
-- [Shots 0791 · Mist Knob and D-Pad Interaction](../../shots/0791/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0791-mist-knob-and-d-pad-interaction/video.mp4)
-- [Shots 0755 · Mist Loading Welcome Interaction](../../shots/0755/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/video.mp4)
-- [Shots 0754 · Mist Void Switch Interaction](../../shots/0754/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0754-mist-void-switch-interaction/video.mp4)
-- [Shots 0753 · Mist Messy Switch Interaction](../../shots/0753/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/video.mp4)
-- [Shots 0752 · Mist Joy Switch Interaction](../../shots/0752/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/video.mp4)
-- [Shots 0751 · Mist Angry Switch Interaction](../../shots/0751/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/video.mp4)
-- [Shots 0750 · Mist Peace Switch Interaction](../../shots/0750/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/video.mp4)
-- [Shots 0749 · Mist Rage Tap Interaction](../../shots/0749/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/video.mp4)
-- [Shots 0748 · Mist Knob Interaction](../../shots/0748/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0748-mist-knob-interaction/video.mp4)
-- [Shots 0746 · Mist Settings Knob Interaction](../../shots/0746/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/video.mp4)
+- [Shots 1724458687 · Mist Knob and D-Pad Interaction](../../references/1724458687/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0791-mist-knob-and-d-pad-interaction/video.mp4)
+- [Shots 1015444005 · Mist Loading Welcome Interaction](../../references/1015444005/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/video.mp4)
+- [Shots 1483671594 · Mist Void Switch Interaction](../../references/1483671594/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0754-mist-void-switch-interaction/video.mp4)
+- [Shots 1499201736 · Mist Messy Switch Interaction](../../references/1499201736/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/video.mp4)
+- [Shots 1396378584 · Mist Joy Switch Interaction](../../references/1396378584/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/video.mp4)
+- [Shots 1773018115 · Mist Angry Switch Interaction](../../references/1773018115/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/video.mp4)
+- [Shots 1301959726 · Mist Peace Switch Interaction](../../references/1301959726/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/video.mp4)
+- [Shots 1971383590 · Mist Rage Tap Interaction](../../references/1971383590/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/video.mp4)
+- [Shots 1852978705 · Mist Knob Interaction](../../references/1852978705/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0748-mist-knob-interaction/video.mp4)
+- [Shots 1041393877 · Mist Settings Knob Interaction](../../references/1041393877/DESIGN.md) · [Video](../../../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/video.mp4)

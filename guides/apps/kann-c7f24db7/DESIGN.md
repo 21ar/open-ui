@@ -8,6 +8,8 @@
 
 Kann is an education app for intermediate and advanced learners who want to master practical Japanese vocabulary. The interface features elastic tab indicators and subtle looping animations on character cards.
 
+**OpenUI reference:** 2197063693
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 10.38 s
@@ -16,17 +18,17 @@ Button (2) · Color (2) · Fade (2) · Badge (1) · Bounce (1) · Card (1) · Ge
 
 ## Input and response
 
-- [Shots 0998](../../shots/0998/DESIGN.md) · When the user taps different items in the floating bottom navigation bar, the active tab indicator (a dark circular capsule) slides horizontally to the new selection.
+- [Shots 1203630138](../../references/1203630138/DESIGN.md) · When the user taps different items in the floating bottom navigation bar, the active tab indicator (a dark circular capsule) slides horizontally to the new selection.
 
 ## Patterns to study
 
-### [Kann Track Progress Sparkle Animation](../../shots/0987/DESIGN.md)
+### [Kann Track Progress Sparkle Animation](../../references/1572990635/DESIGN.md)
 
 [<img src="../../../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4)
 
 On this onboarding screen, the character card for &#x27;ne&#x27; (ね) features a &#x27;Mastered&#x27; badge in the top-right corner, represented by an &#x27;M&#x27; and a tiny star. To draw attention to this progress milestone, the star icon undergoes a continuous, gentle idle animation where it rotates and scales up and down, creating a delicate sparkling effect. This micro-interaction adds a touch of gamified delight to the learning progress explanation.
 
-### [Kann Curvy Bottom Tab Interaction](../../shots/0998/DESIGN.md)
+### [Kann Curvy Bottom Tab Interaction](../../references/1203630138/DESIGN.md)
 
 [<img src="../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#ECEAEE` `#CBC9CC`
 
 ## All examples
 
-- [Shots 0998 · Kann Curvy Bottom Tab Interaction](../../shots/0998/DESIGN.md) · [Video](../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4)
-- [Shots 0987 · Kann Track Progress Sparkle Animation](../../shots/0987/DESIGN.md) · [Video](../../../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4)
+- [Shots 1203630138 · Kann Curvy Bottom Tab Interaction](../../references/1203630138/DESIGN.md) · [Video](../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4)
+- [Shots 1572990635 · Kann Track Progress Sparkle Animation](../../references/1572990635/DESIGN.md) · [Video](../../../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4)

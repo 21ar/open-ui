@@ -8,6 +8,8 @@
 
 Waze is a navigation app that helps drivers share live traffic updates and safety alerts. The interface uses bottom sheets that slide up and morph grid icons into horizontal carousels.
 
+**OpenUI reference:** 2499690048
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 8.35 s
@@ -16,18 +18,18 @@ Bottom Sheet (2) · Button (2) · Icon (2) · Illustration (2) · Map (2) · Mor
 
 ## Input and response
 
-- [Shots 0196](../../shots/0196/DESIGN.md) · The interaction begins with a tap on the map reporting button, which slides up a bottom sheet containing a grid of report categories.
-- [Shots 0197](../../shots/0197/DESIGN.md) · When a user reports an incident, a bottom sheet slides up with a grid of illustrated options.
+- [Shots 1435237620](../../references/1435237620/DESIGN.md) · The interaction begins with a tap on the map reporting button, which slides up a bottom sheet containing a grid of report categories.
+- [Shots 1812461573](../../references/1812461573/DESIGN.md) · When a user reports an incident, a bottom sheet slides up with a grid of illustrated options.
 
 ## Patterns to study
 
-### [Waze Hazard Sheet](../../shots/0197/DESIGN.md)
+### [Waze Hazard Sheet](../../references/1812461573/DESIGN.md)
 
 [<img src="../../../library/by-app/Waze/shots/0197-waze-hazard-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4)
 
 When a user reports an incident, a bottom sheet slides up with a grid of illustrated options. Tapping an option (like &#x27;Traffic&#x27; or &#x27;Police&#x27;) triggers a fluid transition: the selected icon morphs and slides to the first position of a horizontal list, while the other grid items fade out and sub-options slide in from the right. A blue checkmark badge dynamically moves between options with a springy animation as the user refines their selection, providing clear, delightful feedback before submission.
 
-### [Waze Roadside Help](../../shots/0196/DESIGN.md)
+### [Waze Roadside Help](../../references/1435237620/DESIGN.md)
 
 [<img src="../../../library/by-app/Waze/shots/0196-waze-roadside-help/image-0.png" width="184" alt="Reference">](../../../library/by-app/Waze/shots/0196-waze-roadside-help/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#1E1E20` `#222731` `#1D1F25`
 
 ## All examples
 
-- [Shots 0197 · Waze Hazard Sheet](../../shots/0197/DESIGN.md) · [Video](../../../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4)
-- [Shots 0196 · Waze Roadside Help](../../shots/0196/DESIGN.md) · [Video](../../../library/by-app/Waze/shots/0196-waze-roadside-help/video.mp4)
+- [Shots 1812461573 · Waze Hazard Sheet](../../references/1812461573/DESIGN.md) · [Video](../../../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4)
+- [Shots 1435237620 · Waze Roadside Help](../../references/1435237620/DESIGN.md) · [Video](../../../library/by-app/Waze/shots/0196-waze-roadside-help/video.mp4)

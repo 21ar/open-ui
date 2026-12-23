@@ -1,4 +1,4 @@
-# Shots 1409 · Duolingo Chess Perfect Score Massive Thunder Animation · Poster
+# Shots 1782137963 · Duolingo Chess Perfect Score Massive Thunder Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1409-duolingo-chess-perfect-score-massive-thunder-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1409 · Duolingo Chess Perfect Score Massive Thunder Animation](../../shots/1409/DESIGN.md)
+- Poster · [Shots 1782137963 · Duolingo Chess Perfect Score Massive Thunder Animation](../../references/1782137963/DESIGN.md)
 
 Upon completing a chess puzzle with a perfect score, the interface triggers a dramatic celebration sequence. A large yellow lightning bolt strikes vertically through the screen center, while a &#x27;PERFECT!&#x27; badge scales up with a bouncy spring effect above the progress bar. Simultaneously, a green success banner slides up from the bottom of the screen, and the mascot&#x27;s speech bubble updates with congratulatory text. The interaction uses high-contrast colors and layered animations to create a powerful sense of achievement.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1382)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1379546130)
 
-# Shots 1382 · Family Wallet Card Morph to Screen Transition
+# Shots 1379546130 · Family Wallet Card Morph to Screen Transition
 
 [<img src="../../../library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/video.mp4)
 

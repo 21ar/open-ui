@@ -8,6 +8,8 @@
 
 ACKO is a finance app for buying and managing insurance policies without paperwork. Its interface uses a 3D logo icon that pulses with depth on launch while typography reveals underneath.
 
+**OpenUI reference:** 2964627357
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.17 s
@@ -16,7 +18,7 @@ ACKO is a finance app for buying and managing insurance policies without paperwo
 
 ## Patterns to study
 
-### [ACKO Splash](../../shots/1525/DESIGN.md)
+### [ACKO Splash](../../references/1926306452/DESIGN.md)
 
 [<img src="../../../library/by-app/ACKO/shots/1525-acko-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/ACKO/shots/1525-acko-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#111114` `#121212` `#121214`
 
 ## All examples
 
-- [Shots 1525 · ACKO Splash](../../shots/1525/DESIGN.md) · [Video](../../../library/by-app/ACKO/shots/1525-acko-splash/video.mp4)
+- [Shots 1926306452 · ACKO Splash](../../references/1926306452/DESIGN.md) · [Video](../../../library/by-app/ACKO/shots/1525-acko-splash/video.mp4)

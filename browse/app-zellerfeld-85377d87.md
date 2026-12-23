@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/video.mp4"><img src="../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-zellerfeld-85377d87.md"><strong>Zellerfeld</strong></a><br><a href="../browse/motion-7.md#entry-147">Zellerfeld by Studio Dumbar</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/video.mp4"><img src="../library/by-app/Zellerfeld/motion/147-zellerfeld-by-dumbar/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-zellerfeld-85377d87.md"><strong>Zellerfeld</strong></a><br><a href="../browse/motion-7.md#entry-4694507714">Zellerfeld by Studio Dumbar</a></td></tr>
 </table>
 

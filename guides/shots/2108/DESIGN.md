@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2108)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1920758992)
 
-# Shots 2108 · Uber Search Border Highlight Animation
+# Shots 1920758992 · Uber Search Border Highlight Animation
 
 [<img src="../../../library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/2108-uber-search-border-highlight-animation/video.mp4)
 

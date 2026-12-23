@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0485)
+[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1835992150)
 
-# Shots 0485 · Ahead Quit the App Nudge
+# Shots 1835992150 · Ahead Quit the App Nudge
 
 [<img src="../../../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4)
 

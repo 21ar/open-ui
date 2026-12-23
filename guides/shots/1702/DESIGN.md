@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple TV](../../apps/apple-tv-4b1d5768/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1702)
+[Open UI](../../../README.md) · [Apple TV](../../apps/apple-tv-4b1d5768/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1060580978)
 
-# Shots 1702 · Apple TV Add to Watchlist Check Path Animation
+# Shots 1060580978 · Apple TV Add to Watchlist Check Path Animation
 
 [<img src="../../../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4)
 

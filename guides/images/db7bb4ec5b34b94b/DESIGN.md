@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Bluejay](../../apps/bluejay-2603111e/DESIGN.md)
-- Supporting image · [Motion 150 · Bluejay by Anagram London](../../motion/150/DESIGN.md)
+- Supporting image · [Motion 4604349911 · Bluejay by Anagram London](../../references/4604349911/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

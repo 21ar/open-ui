@@ -8,6 +8,8 @@
 
 Blood Oxygen measures oxygen saturation levels from the wrist using watch sensors to assess overall wellness. The interface features organic vein animations that transition into countdown timers and circular pulse results.
 
+**OpenUI reference:** 2444949528
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 24.83 s
@@ -16,11 +18,11 @@ Blood Oxygen measures oxygen saturation levels from the wrist using watch sensor
 
 ## Input and response
 
-- [Shots 0636](../../shots/0636/DESIGN.md) · The interaction begins with a tap on the &#x27;Start&#x27; button, which fades out along with the subtitle text.
+- [Shots 1487595089](../../references/1487595089/DESIGN.md) · The interaction begins with a tap on the &#x27;Start&#x27; button, which fades out along with the subtitle text.
 
 ## Patterns to study
 
-### [Apple Blood Oxygen Vein Animation](../../shots/0636/DESIGN.md)
+### [Apple Blood Oxygen Vein Animation](../../references/1487595089/DESIGN.md)
 
 [<img src="../../../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000000` `#000001` `#3C3C3C`
 
 ## All examples
 
-- [Shots 0636 · Apple Blood Oxygen Vein Animation](../../shots/0636/DESIGN.md) · [Video](../../../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4)
+- [Shots 1487595089 · Apple Blood Oxygen Vein Animation](../../references/1487595089/DESIGN.md) · [Video](../../../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4)

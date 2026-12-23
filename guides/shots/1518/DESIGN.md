@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Easlo Experiments](../../apps/easlo-experiments-5d1ebf8b/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1518)
+[Open UI](../../../README.md) · [Easlo Experiments](../../apps/easlo-experiments-5d1ebf8b/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1473447157)
 
-# Shots 1518 · Easlo Experiments Upgrade Sheet Text Animation
+# Shots 1473447157 · Easlo Experiments Upgrade Sheet Text Animation
 
 [<img src="../../../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/video.mp4)
 

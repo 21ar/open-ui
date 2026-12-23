@@ -4,7 +4,7 @@
 
 # Sesame
 
-[Read DESIGN.md](../guides/apps/sesame-4a371f0d/DESIGN.md)
+**Reference 2558920886** · [Read DESIGN.md](../guides/references/2558920886/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4"><img src="../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sesame-4a371f0d.md"><strong>Sesame</strong></a><br><a href="../browse/shots-30.md#entry-1672">Sesame Allow Location Permission Pulse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4"><img src="../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sesame-4a371f0d.md"><strong>Sesame</strong></a><br><a href="../browse/shots-30.md#entry-1718203181">Sesame Allow Location Permission Pulse Animation</a></td></tr>
 </table>
 

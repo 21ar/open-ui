@@ -1,4 +1,4 @@
-# Shots 2097 · Revolut Number of Transactions Interaction · Poster
+# Shots 1327194006 · Revolut Number of Transactions Interaction · Poster
 
 <img src="../../../library/by-app/Revolut/shots/2097-revolut-number-of-transactions-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2097 · Revolut Number of Transactions Interaction](../../shots/2097/DESIGN.md)
+- Poster · [Shots 1327194006 · Revolut Number of Transactions Interaction](../../references/1327194006/DESIGN.md)
 
 Tapping through a bottom numeric segmented control (1 through 5) updates the layout of an account interface preview. The active pill indicator slides and stretches across numeric tabs with bouncy spring physics. Simultaneously, the transaction list container inside the green card smoothly expands or shrinks, progressively revealing or hiding transaction rows with matching vertical sliding and height transitions.
 

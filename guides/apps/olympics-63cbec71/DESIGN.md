@@ -8,6 +8,8 @@
 
 Olympics is a sports app that provides live streaming, news, and behind-the-scenes access to games and athletes. The interface uses looping crossfade animations to transition between event branding and mascots.
 
+**OpenUI reference:** 2586565514
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 4.53 s
@@ -16,7 +18,7 @@ Fade (1) · Idle Animation (1) · Illustration (1) · Logo (1) · Mascot (1) · 
 
 ## Patterns to study
 
-### [Olympics Splash](../../shots/0136/DESIGN.md)
+### [Olympics Splash](../../references/1057007509/DESIGN.md)
 
 [<img src="../../../library/by-app/Olympics/shots/0136-olympics-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Olympics/shots/0136-olympics-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#EFEBE8` `#E9E6E9`
 
 ## All examples
 
-- [Shots 0136 · Olympics Splash](../../shots/0136/DESIGN.md) · [Video](../../../library/by-app/Olympics/shots/0136-olympics-splash/video.mp4)
+- [Shots 1057007509 · Olympics Splash](../../references/1057007509/DESIGN.md) · [Video](../../../library/by-app/Olympics/shots/0136-olympics-splash/video.mp4)

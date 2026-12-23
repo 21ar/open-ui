@@ -4,7 +4,7 @@
 
 # grug
 
-[Read DESIGN.md](../guides/apps/grug-a76435c0/DESIGN.md)
+**Reference 2215754398** · [Read DESIGN.md](../guides/references/2215754398/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4"><img src="../library/by-app/grug/shots/2016-grug-intro-text-type-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grug-a76435c0.md"><strong>grug</strong></a><br><a href="../browse/shots-83.md#entry-2016">grug Intro Text Type Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4"><img src="../library/by-app/grug/shots/2016-grug-intro-text-type-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grug-a76435c0.md"><strong>grug</strong></a><br><a href="../browse/shots-83.md#entry-1311235812">grug Intro Text Type Animation</a></td></tr>
 </table>
 

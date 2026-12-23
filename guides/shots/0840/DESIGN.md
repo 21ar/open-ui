@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0840)
+[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1405450282)
 
-# Shots 0840 · Google Chrome Drag Tabs to Arrange Interaction
+# Shots 1405450282 · Google Chrome Drag Tabs to Arrange Interaction
 
 [<img src="../../../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/video.mp4)
 

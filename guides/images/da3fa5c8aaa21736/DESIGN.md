@@ -1,4 +1,4 @@
-# Shots 0770 · District Logo Animation Splash · Poster
+# Shots 1439594492 · District Logo Animation Splash · Poster
 
 <img src="../../../library/by-app/District/shots/0770-district-logo-animation-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0770 · District Logo Animation Splash](../../shots/0770/DESIGN.md)
+- Poster · [Shots 1439594492 · District Logo Animation Splash](../../references/1439594492/DESIGN.md)
 
 Upon app launch, a stylized logo for &#x27;district&#x27; is drawn onto a black background using glowing blue and purple vector lines. The lines animate in with a technical, sketch-like precision, overlapping and intersecting to form the wordmark. Once fully assembled, the glowing logo briefly shines before smoothly fading out into the dark background, preparing the user for the main application interface.
 

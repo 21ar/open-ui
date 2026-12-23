@@ -1,4 +1,4 @@
-# App Sites 073 · [untitled] CD Spin Animation · Supporting image
+# App Sites 3706072162 · [untitled] CD Spin Animation · Supporting image
 
 <img src="../../../library/by-app/%5Buntitled%5D/appsites/073-untitled/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [App Sites 073 · [untitled] CD Spin Animation](../../appsites/073/DESIGN.md)
+- Supporting image · [App Sites 3706072162 · [untitled] CD Spin Animation](../../references/3706072162/DESIGN.md)
 
 A photorealistic compact disc graphic in the hero section loops an infinite 360-degree rotation. Iridescent magenta and purple highlights shift dynamically across the disc surface to create an authentic optical media sheen.
 

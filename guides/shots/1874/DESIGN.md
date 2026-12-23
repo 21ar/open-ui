@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1874)
+[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1283398976)
 
-# Shots 1874 · Smallcase Fetching Investments Loading Animation
+# Shots 1283398976 · Smallcase Fetching Investments Loading Animation
 
 [<img src="../../../library/by-app/Smallcase/shots/1874-smallcase-fetching-investments-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Smallcase/shots/1874-smallcase-fetching-investments-loading-animation/video.mp4)
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Sprint Valley](../../apps/sprint-valley-52a77803/DESIGN.md)
-- Supporting image · [Motion 004 · Sprint Valley by OHMY](../../motion/004/DESIGN.md)
+- Supporting image · [Motion 4117573274 · Sprint Valley by OHMY](../../references/4117573274/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

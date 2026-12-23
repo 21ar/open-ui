@@ -1,4 +1,4 @@
-# Shots 0152 · How We Feel Emotion Picker · Poster
+# Shots 1423619683 · How We Feel Emotion Picker · Poster
 
 <img src="../../../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0152 · How We Feel Emotion Picker](../../shots/0152/DESIGN.md)
+- Poster · [Shots 1423619683 · How We Feel Emotion Picker](../../references/1423619683/DESIGN.md)
 
 The How We Feel emotion picker uses fluid, physics-based motion to guide users through selecting their current mood. Users transition from a high-level four-quadrant view to dense, floating clusters of specific emotions. Tapping a quadrant triggers a dramatic zoom and scale transition, scattering the circles into an organic, drifting layout. Dragging or panning across these clusters causes the circles to wiggle, collide elastically, and drift with natural inertia, making the exploration of complex emotions feel tactile, playful, and deeply engaging.
 

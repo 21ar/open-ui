@@ -8,6 +8,8 @@
 
 Hostelworld is a travel app for booking hostels and meeting fellow travelers. The interface uses animated onboarding slideshows, hand drawn vector arrows, and springy tooltip transitions.
 
+**OpenUI reference:** 2628972281
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 4.23 s
@@ -16,24 +18,24 @@ Button (3) · Fade (3) · Onboarding (3) · Card (2) · Logo (2) · Reveal (2) �
 
 ## Input and response
 
-- [Shots 1804](../../shots/1804/DESIGN.md) · Finally, the sequence guides the user to the &#x27;Explore&#x27; tab, transitioning into a larger onboarding card prompting the user to sign up with a springy vertical reveal.
-- [Shots 1809](../../shots/1809/DESIGN.md) · This subtle, custom-drawn animation serves as a visual nudge, guiding the user&#x27;s eye to the primary action in a friendly and informal manner.
+- [Shots 1765511423](../../references/1765511423/DESIGN.md) · Finally, the sequence guides the user to the &#x27;Explore&#x27; tab, transitioning into a larger onboarding card prompting the user to sign up with a springy vertical reveal.
+- [Shots 1802647242](../../references/1802647242/DESIGN.md) · This subtle, custom-drawn animation serves as a visual nudge, guiding the user&#x27;s eye to the primary action in a friendly and informal manner.
 
 ## Patterns to study
 
-### [Hostelworld Value Prop Onboarding Animation](../../shots/1810/DESIGN.md)
+### [Hostelworld Value Prop Onboarding Animation](../../references/1255109628/DESIGN.md)
 
 [<img src="../../../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/video.mp4)
 
 This onboarding flow introduces Hostelworld&#x27;s social features. It transitions through a network of connecting traveler avatars, a floating hostel card surrounded by orbiting profiles, a cascading chat thread, and a simulated push notification. The sequence uses smooth, staggered slides and fades to create an engaging, playful rhythm.
 
-### [Hostelworld Bottom Tab Coachmark Interaction](../../shots/1804/DESIGN.md)
+### [Hostelworld Bottom Tab Coachmark Interaction](../../references/1765511423/DESIGN.md)
 
 [<img src="../../../library/by-app/Hostelworld/shots/1804-hostelworld-bottom-tab-coachmark-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Hostelworld/shots/1804-hostelworld-bottom-tab-coachmark-interaction/video.mp4)
 
 This interaction showcases an onboarding walkthrough sequence highlighting bottom tab bar features. The sequence begins with a tooltip anchored to the &#x27;Chat&#x27; tab. The first tooltip dismisses with a quick fade and slight downward slide, while a new tooltip springs up above the &#x27;Events&#x27; tab with a bouncy scale-up animation. Finally, the sequence guides the user to the &#x27;Explore&#x27; tab, transitioning into a larger onboarding card prompting the user to sign up with a springy vertical reveal.
 
-### [Hostelworld Splash Background Gradient Animation](../../shots/1808/DESIGN.md)
+### [Hostelworld Splash Background Gradient Animation](../../references/1375984548/DESIGN.md)
 
 [<img src="../../../library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/video.mp4)
 
@@ -51,7 +53,7 @@ Frequently sampled colors across the clips include `#D2277C` `#08080A` `#1A141D`
 
 ## All examples
 
-- [Shots 1810 · Hostelworld Value Prop Onboarding Animation](../../shots/1810/DESIGN.md) · [Video](../../../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/video.mp4)
-- [Shots 1809 · Hostelworld Notification Arrow Pop Animation](../../shots/1809/DESIGN.md) · [Video](../../../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/video.mp4)
-- [Shots 1808 · Hostelworld Splash Background Gradient Animation](../../shots/1808/DESIGN.md) · [Video](../../../library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/video.mp4)
-- [Shots 1804 · Hostelworld Bottom Tab Coachmark Interaction](../../shots/1804/DESIGN.md) · [Video](../../../library/by-app/Hostelworld/shots/1804-hostelworld-bottom-tab-coachmark-interaction/video.mp4)
+- [Shots 1255109628 · Hostelworld Value Prop Onboarding Animation](../../references/1255109628/DESIGN.md) · [Video](../../../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/video.mp4)
+- [Shots 1802647242 · Hostelworld Notification Arrow Pop Animation](../../references/1802647242/DESIGN.md) · [Video](../../../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/video.mp4)
+- [Shots 1375984548 · Hostelworld Splash Background Gradient Animation](../../references/1375984548/DESIGN.md) · [Video](../../../library/by-app/Hostelworld/shots/1808-hostelworld-splash-background-gradient-animation/video.mp4)
+- [Shots 1765511423 · Hostelworld Bottom Tab Coachmark Interaction](../../references/1765511423/DESIGN.md) · [Video](../../../library/by-app/Hostelworld/shots/1804-hostelworld-bottom-tab-coachmark-interaction/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2122)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1645839205)
 
-# Shots 2122 · CRED Ticket Pop on Slider Interaction
+# Shots 1645839205 · CRED Ticket Pop on Slider Interaction
 
 [<img src="../../../library/by-app/CRED/shots/2122-cred-ticket-pop-on-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/2122-cred-ticket-pop-on-slider-interaction/video.mp4)
 

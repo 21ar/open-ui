@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0662)
+[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1795140110)
 
-# Shots 0662 · Marathon Turn on Notifications Pop Up Interaction
+# Shots 1795140110 · Marathon Turn on Notifications Pop Up Interaction
 
 [<img src="../../../library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/video.mp4)
 

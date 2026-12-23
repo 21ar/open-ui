@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cash App](../../apps/cash-app-9bc737ce/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-061)
+[Open UI](../../../README.md) · [Cash App](../../apps/cash-app-9bc737ce/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4010567736)
 
-# Motion 061 · Cash App
+# Motion 4010567736 · Cash App
 
 [<img src="../../../library/by-app/Cash%20App/motion/061-cash-app/image-1.png" width="260" alt="Reference">](../../../library/by-app/Cash%20App/motion/061-cash-app/video.mp4)
 

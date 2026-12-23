@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0527)
+[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1926191954)
 
-# Shots 0527 · Outlook Select Multiple Animation
+# Shots 1926191954 · Outlook Select Multiple Animation
 
 [<img src="../../../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/video.mp4)
 

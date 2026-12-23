@@ -9,7 +9,7 @@
 ## Context
 
 - App or product icon · [Dropbox Dash](../../apps/dropbox-dash-738165f7/DESIGN.md)
-- Supporting image · [App Sites 055 · Dropbox Dash Scroll Animation](../../appsites/055/DESIGN.md)
-- Supporting image · [App Sites 054 · Dropbox Dash Carousel Swipe Morph Interaction](../../appsites/054/DESIGN.md)
+- Supporting image · [App Sites 3395662415 · Dropbox Dash Scroll Animation](../../references/3395662415/DESIGN.md)
+- Supporting image · [App Sites 3402375733 · Dropbox Dash Carousel Swipe Morph Interaction](../../references/3402375733/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

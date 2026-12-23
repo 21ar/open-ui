@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Riya](../../apps/riya-854dc4aa/DESIGN.md)
-- Supporting image · [Motion 178 · Riya by Bandit® Branding &amp; Design Project](../../motion/178/DESIGN.md)
+- Supporting image · [Motion 4333199570 · Riya by Bandit® Branding &amp; Design Project](../../references/4333199570/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

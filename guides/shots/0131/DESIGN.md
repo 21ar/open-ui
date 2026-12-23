@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Qatar Airways](../../apps/qatar-airways-ecd28592/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0131)
+[Open UI](../../../README.md) · [Qatar Airways](../../apps/qatar-airways-ecd28592/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1076046791)
 
-# Shots 0131 · Qatar Airways Home Cards Section
+# Shots 1076046791 · Qatar Airways Home Cards Section
 
 [<img src="../../../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/image-0.png" width="260" alt="Reference">](../../../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/video.mp4)
 

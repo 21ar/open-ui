@@ -1,4 +1,4 @@
-# Shots 0225 · Arc Search Intro Splash Wink · Poster
+# Shots 1321887258 · Arc Search Intro Splash Wink · Poster
 
 <img src="../../../library/by-app/Arc%20Search/shots/0225-arc-search-intro-splash-wink/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0225 · Arc Search Intro Splash Wink](../../shots/0225/DESIGN.md)
+- Poster · [Shots 1321887258 · Arc Search Intro Splash Wink](../../references/1321887258/DESIGN.md)
 
 The minimalist smiley face mascot on the Arc Search onboarding screen performs a subtle wink. The left eye line squashes down and pops back up, creating a playful idle animation that adds personality to the splash screen.
 

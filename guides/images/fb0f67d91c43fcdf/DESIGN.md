@@ -1,4 +1,4 @@
-# Shots 2106 · Aave Intro Value Prop 3D Clock Animation · Poster
+# Shots 1857852981 · Aave Intro Value Prop 3D Clock Animation · Poster
 
 <img src="../../../library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2106 · Aave Intro Value Prop 3D Clock Animation](../../shots/2106/DESIGN.md)
+- Poster · [Shots 1857852981 · Aave Intro Value Prop 3D Clock Animation](../../references/1857852981/DESIGN.md)
 
 This onboarding screen features a 3D clock illustration centered on a soft purple gradient background. The animation is a continuous idle loop where the inner dial ring and the clock hands rotate clockwise at constant speeds. While the outer casing of the clock remains stationary, the internal movement creates a sense of active time and financial utility, complementing the value proposition text below.
 

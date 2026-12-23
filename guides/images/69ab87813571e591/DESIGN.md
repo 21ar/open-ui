@@ -1,4 +1,4 @@
-# Shots 0908 · ChatGPT Export Button Fill Animation · Poster
+# Shots 1406669000 · ChatGPT Export Button Fill Animation · Poster
 
 <img src="../../../library/by-app/ChatGPT/shots/0908-chatgpt-export-button-fill-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0908 · ChatGPT Export Button Fill Animation](../../shots/0908/DESIGN.md)
+- Poster · [Shots 1406669000 · ChatGPT Export Button Fill Animation](../../references/1406669000/DESIGN.md)
 
 Upon tapping the &#x27;Share&#x27; button, the button transitions into an active loading state. The text changes from &#x27;Share&#x27; to &#x27;Exporting...&#x27; while a dark gray progress bar smoothly fills the button background from left to right. Simultaneously, the media controller&#x27;s pause button switches to a play icon, indicating the preview has stopped during the export process.
 

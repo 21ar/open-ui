@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Olympics](../../apps/olympics-63cbec71/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0136)
+[Open UI](../../../README.md) · [Olympics](../../apps/olympics-63cbec71/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1057007509)
 
-# Shots 0136 · Olympics Splash
+# Shots 1057007509 · Olympics Splash
 
 [<img src="../../../library/by-app/Olympics/shots/0136-olympics-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Olympics/shots/0136-olympics-splash/video.mp4)
 

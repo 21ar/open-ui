@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-2079)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1384130786)
 
-# Shots 2079 · Wabi Soothing Loading Fade Reveal Animation
+# Shots 1384130786 · Wabi Soothing Loading Fade Reveal Animation
 
 [<img src="../../../library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/video.mp4)
 

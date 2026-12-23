@@ -9,25 +9,26 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-91.md#entry-1905">Airbnb New Card Thumbnails Scale Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1842-duolingo-2026-offer-fireworks-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1842-duolingo-2026-offer-fireworks-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-91.md#entry-1842">Duolingo 2026 Offer Fireworks Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-91.md#entry-1826">Duolingo Like Feed Heart Pop Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/video.mp4"><img src="../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-91.md#entry-1781">Captions Intro Text Fade Typing Emoji Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-91.md#entry-1770">Duolingo Combo Thunder Mascot Fall Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1707-retro-add-widget-animation/video.mp4"><img src="../library/by-app/Retro/shots/1707-retro-add-widget-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-91.md#entry-1707">Retro Add Widget Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4"><img src="../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-e0c705d1.md"><strong>Walk</strong></a><br><a href="../browse/shots-91.md#entry-1682">Walk Intro Shoes Bounce Gyro Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/video.mp4"><img src="../library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-91.md#entry-1671">Alma Personalized Taste Pills Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4"><img src="../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-podcasts-46101b7e.md"><strong>Apple Podcasts</strong></a><br><a href="../browse/shots-91.md#entry-1652">Apple Podcasts Playback Speed Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/video.mp4"><img src="../library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-91.md#entry-1642">Threads Media Drag to Arrange Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/video.mp4"><img src="../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bop-d0d08781.md"><strong>Bop</strong></a><br><a href="../browse/shots-91.md#entry-1639">Bop Custom Music Instruments Drag and Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/video.mp4"><img src="../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strong-cf846870.md"><strong>Strong</strong></a><br><a href="../browse/shots-91.md#entry-1625">Strong Start Workout Sheet Slide Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-91.md#entry-1613">The Outsiders Sleep Stages Graph Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1611-the-outsiders-sleep-duration-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1611-the-outsiders-sleep-duration-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-91.md#entry-1611">The Outsiders Sleep Duration Graph Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1587-duolingo-match-complete-duo-skate-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1587-duolingo-match-complete-duo-skate-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-91.md#entry-1587">Duolingo Match Complete Duo Skate Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4"><img src="../library/by-app/Luma/shots/0117-luma-create-event-random-theme/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luma-c202f0fb.md"><strong>Luma</strong></a><br><a href="../browse/shots-91.md#entry-0117">Luma Create Event Random Theme</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/video.mp4"><img src="../library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-91.md#entry-0105">Netflix Gyroscope Card Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-91.md#entry-1297353004">Airbnb New Card Thumbnails Scale Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1842-duolingo-2026-offer-fireworks-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1842-duolingo-2026-offer-fireworks-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-91.md#entry-1017998737">Duolingo 2026 Offer Fireworks Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-91.md#entry-1331010684">Duolingo Like Feed Heart Pop Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/video.mp4"><img src="../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-captions-1201f5be.md"><strong>Captions</strong></a><br><a href="../browse/shots-91.md#entry-1666821788">Captions Intro Text Fade Typing Emoji Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-91.md#entry-1304053667">Duolingo Combo Thunder Mascot Fall Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1707-retro-add-widget-animation/video.mp4"><img src="../library/by-app/Retro/shots/1707-retro-add-widget-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-91.md#entry-1544459245">Retro Add Widget Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4"><img src="../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-e0c705d1.md"><strong>Walk</strong></a><br><a href="../browse/shots-91.md#entry-1501387041">Walk Intro Shoes Bounce Gyro Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/video.mp4"><img src="../library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-91.md#entry-1416197260">Alma Personalized Taste Pills Scale Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4"><img src="../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-podcasts-46101b7e.md"><strong>Apple Podcasts</strong></a><br><a href="../browse/shots-91.md#entry-1594240226">Apple Podcasts Playback Speed Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/video.mp4"><img src="../library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-91.md#entry-1404336794">Threads Media Drag to Arrange Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/video.mp4"><img src="../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bop-d0d08781.md"><strong>Bop</strong></a><br><a href="../browse/shots-91.md#entry-1526404840">Bop Custom Music Instruments Drag and Drop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/video.mp4"><img src="../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strong-cf846870.md"><strong>Strong</strong></a><br><a href="../browse/shots-91.md#entry-1509953338">Strong Start Workout Sheet Slide Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-91.md#entry-1685568125">The Outsiders Sleep Stages Graph Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1611-the-outsiders-sleep-duration-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1611-the-outsiders-sleep-duration-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-91.md#entry-1715803092">The Outsiders Sleep Duration Graph Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1587-duolingo-match-complete-duo-skate-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1587-duolingo-match-complete-duo-skate-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-91.md#entry-1008765459">Duolingo Match Complete Duo Skate Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4"><img src="../library/by-app/Luma/shots/0117-luma-create-event-random-theme/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luma-c202f0fb.md"><strong>Luma</strong></a><br><a href="../browse/shots-91.md#entry-1432511689">Luma Create Event Random Theme</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/video.mp4"><img src="../library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-91.md#entry-1567165270">Netflix Gyroscope Card Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [88](shots-88.md)　 [89](shots-89.md)　 [90](shots-90.md)　 **91**
 
-## Entry 1905
+<a id="entry-1905"></a>
+## Entry 1297353004
 
 **Airbnb New Card Thumbnails Scale Pop Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.0 s
 
-[Design guide](../guides/shots/1905/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1297353004/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb New Card Thumbnails Scale Pop Animation” for my current project. Read Shots ID 1905 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/video.mp4. Review guides/shots/1905/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb New Card Thumbnails Scale Pop Animation” for my current project. Look up OpenUI reference 1297353004 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1905-airbnb-new-card-thumbnails-scale-pop-animation/video.mp4. Review guides/references/1297353004/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -38,15 +39,16 @@ When the menu card loads, its placeholder state transitions to active content. T
 
 </details>
 
-## Entry 1842
+<a id="entry-1842"></a>
+## Entry 1017998737
 
 **Duolingo 2026 Offer Fireworks Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1842-duolingo-2026-offer-fireworks-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.9 s
 
-[Design guide](../guides/shots/1842/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1017998737/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 2026 Offer Fireworks Pop Animation” for my current project. Read Shots ID 1842 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1842-duolingo-2026-offer-fireworks-pop-animation/video.mp4. Review guides/shots/1842/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 2026 Offer Fireworks Pop Animation” for my current project. Look up OpenUI reference 1017998737 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1842-duolingo-2026-offer-fireworks-pop-animation/video.mp4. Review guides/references/1017998737/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -57,15 +59,16 @@ A promotional screen features a central mascot surrounded by stylized neon firew
 
 </details>
 
-## Entry 1826
+<a id="entry-1826"></a>
+## Entry 1331010684
 
 **Duolingo Like Feed Heart Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1826/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1331010684/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Like Feed Heart Pop Animation” for my current project. Read Shots ID 1826 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/video.mp4. Review guides/shots/1826/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Like Feed Heart Pop Animation” for my current project. Look up OpenUI reference 1331010684 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/video.mp4. Review guides/references/1331010684/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -76,15 +79,16 @@ When the user taps the already active feed tab icon (the pink heart) in the bott
 
 </details>
 
-## Entry 1781
+<a id="entry-1781"></a>
+## Entry 1666821788
 
 **Captions Intro Text Fade Typing Emoji Pop Animation**　 ·　 [Play video](../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 24.9 s
 
-[Design guide](../guides/shots/1781/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
+[Design guide](../guides/references/1666821788/DESIGN.md) · [App design](../guides/apps/captions-1201f5be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions Intro Text Fade Typing Emoji Pop Animation” for my current project. Read Shots ID 1781 in library/index/shots.json and inspect library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/video.mp4. Review guides/shots/1781/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Captions Intro Text Fade Typing Emoji Pop Animation” for my current project. Look up OpenUI reference 1666821788 in library/index/shots.json and inspect library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/video.mp4. Review guides/references/1666821788/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -95,15 +99,16 @@ The onboarding sequence begins with a series of smooth text crossfades that intr
 
 </details>
 
-## Entry 1770
+<a id="entry-1770"></a>
+## Entry 1304053667
 
 **Duolingo Combo Thunder Mascot Fall Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.1 s
 
-[Design guide](../guides/shots/1770/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1304053667/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Combo Thunder Mascot Fall Animation” for my current project. Read Shots ID 1770 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/video.mp4. Review guides/shots/1770/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Combo Thunder Mascot Fall Animation” for my current project. Look up OpenUI reference 1304053667 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1770-duolingo-combo-thunder-mascot-fall-animation/video.mp4. Review guides/references/1304053667/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -114,15 +119,16 @@ Upon successfully completing a chess puzzle, the mascot drops down from his spee
 
 </details>
 
-## Entry 1707
+<a id="entry-1707"></a>
+## Entry 1544459245
 
 **Retro Add Widget Animation**　 ·　 [Play video](../library/by-app/Retro/shots/1707-retro-add-widget-animation/video.mp4)　 ·　 2160 × 2160　 ·　 16.6 s
 
-[Design guide](../guides/shots/1707/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/references/1544459245/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Add Widget Animation” for my current project. Read Shots ID 1707 in library/index/shots.json and inspect library/by-app/Retro/shots/1707-retro-add-widget-animation/video.mp4. Review guides/shots/1707/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Add Widget Animation” for my current project. Look up OpenUI reference 1544459245 in library/index/shots.json and inspect library/by-app/Retro/shots/1707-retro-add-widget-animation/video.mp4. Review guides/references/1544459245/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -133,15 +139,16 @@ This onboarding walkthrough guides users through adding a home screen widget. It
 
 </details>
 
-## Entry 1682
+<a id="entry-1682"></a>
+## Entry 1501387041
 
 **Walk Intro Shoes Bounce Gyro Interaction**　 ·　 [Play video](../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.6 s
 
-[Design guide](../guides/shots/1682/DESIGN.md) · [App design](../guides/apps/walk-e0c705d1/DESIGN.md)
+[Design guide](../guides/references/1501387041/DESIGN.md) · [App design](../guides/apps/walk-e0c705d1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk Intro Shoes Bounce Gyro Interaction” for my current project. Read Shots ID 1682 in library/index/shots.json and inspect library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4. Review guides/shots/1682/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk Intro Shoes Bounce Gyro Interaction” for my current project. Look up OpenUI reference 1501387041 in library/index/shots.json and inspect library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4. Review guides/references/1501387041/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -152,15 +159,16 @@ The onboarding screen of the Walk app features an interactive physics simulation
 
 </details>
 
-## Entry 1671
+<a id="entry-1671"></a>
+## Entry 1416197260
 
 **Alma Personalized Taste Pills Scale Interaction**　 ·　 [Play video](../library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.3 s
 
-[Design guide](../guides/shots/1671/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/references/1416197260/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Personalized Taste Pills Scale Interaction” for my current project. Read Shots ID 1671 in library/index/shots.json and inspect library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/video.mp4. Review guides/shots/1671/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Personalized Taste Pills Scale Interaction” for my current project. Look up OpenUI reference 1416197260 in library/index/shots.json and inspect library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/video.mp4. Review guides/references/1416197260/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -171,15 +179,16 @@ Upon entering the personalization screen, a cluster of colorful, rounded dietary
 
 </details>
 
-## Entry 1652
+<a id="entry-1652"></a>
+## Entry 1594240226
 
 **Apple Podcasts Playback Speed Slider Interaction**　 ·　 [Play video](../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.7 s
 
-[Design guide](../guides/shots/1652/DESIGN.md) · [App design](../guides/apps/apple-podcasts-46101b7e/DESIGN.md)
+[Design guide](../guides/references/1594240226/DESIGN.md) · [App design](../guides/apps/apple-podcasts-46101b7e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Podcasts Playback Speed Slider Interaction” for my current project. Read Shots ID 1652 in library/index/shots.json and inspect library/by-app/Apple Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4. Review guides/shots/1652/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Podcasts Playback Speed Slider Interaction” for my current project. Look up OpenUI reference 1594240226 in library/index/shots.json and inspect library/by-app/Apple Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4. Review guides/references/1594240226/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -190,15 +199,16 @@ In Apple Podcasts, dragging the speed selector morphs a row of discrete speed bu
 
 </details>
 
-## Entry 1642
+<a id="entry-1642"></a>
+## Entry 1404336794
 
 **Threads Media Drag to Arrange Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.8 s
 
-[Design guide](../guides/shots/1642/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1404336794/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Media Drag to Arrange Interaction” for my current project. Read Shots ID 1642 in library/index/shots.json and inspect library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/video.mp4. Review guides/shots/1642/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Media Drag to Arrange Interaction” for my current project. Look up OpenUI reference 1404336794 in library/index/shots.json and inspect library/by-app/Threads/shots/1642-threads-media-drag-to-arrange-interaction/video.mp4. Review guides/references/1404336794/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -209,15 +219,16 @@ In the Threads composer, users can long-press and drag media cards to rearrange 
 
 </details>
 
-## Entry 1639
+<a id="entry-1639"></a>
+## Entry 1526404840
 
 **Bop Custom Music Instruments Drag and Drop Interaction**　 ·　 [Play video](../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 22.0 s
 
-[Design guide](../guides/shots/1639/DESIGN.md) · [App design](../guides/apps/bop-d0d08781/DESIGN.md)
+[Design guide](../guides/references/1526404840/DESIGN.md) · [App design](../guides/apps/bop-d0d08781/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bop Custom Music Instruments Drag and Drop Interaction” for my current project. Read Shots ID 1639 in library/index/shots.json and inspect library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/video.mp4. Review guides/shots/1639/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bop Custom Music Instruments Drag and Drop Interaction” for my current project. Look up OpenUI reference 1526404840 in library/index/shots.json and inspect library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/video.mp4. Review guides/references/1526404840/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -228,15 +239,16 @@ Users tap instrument slots to open a grid of options, then drag and drop their c
 
 </details>
 
-## Entry 1625
+<a id="entry-1625"></a>
+## Entry 1509953338
 
 **Strong Start Workout Sheet Slide Interaction**　 ·　 [Play video](../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/1625/DESIGN.md) · [App design](../guides/apps/strong-cf846870/DESIGN.md)
+[Design guide](../guides/references/1509953338/DESIGN.md) · [App design](../guides/apps/strong-cf846870/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Strong Start Workout Sheet Slide Interaction” for my current project. Read Shots ID 1625 in library/index/shots.json and inspect library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/video.mp4. Review guides/shots/1625/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Strong Start Workout Sheet Slide Interaction” for my current project. Look up OpenUI reference 1509953338 in library/index/shots.json and inspect library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/video.mp4. Review guides/references/1509953338/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -247,15 +259,16 @@ When the user taps the &#x27;Start Workout&#x27; button inside the &#x27;Legs&#x
 
 </details>
 
-## Entry 1613
+<a id="entry-1613"></a>
+## Entry 1685568125
 
 **The Outsiders Sleep Stages Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.3 s
 
-[Design guide](../guides/shots/1613/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1685568125/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Stages Graph Slide Interaction” for my current project. Read Shots ID 1613 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/video.mp4. Review guides/shots/1613/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Stages Graph Slide Interaction” for my current project. Look up OpenUI reference 1685568125 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/video.mp4. Review guides/references/1685568125/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -266,15 +279,16 @@ This interaction demonstrates a highly responsive horizontal scrubbing gesture o
 
 </details>
 
-## Entry 1611
+<a id="entry-1611"></a>
+## Entry 1715803092
 
 **The Outsiders Sleep Duration Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1611-the-outsiders-sleep-duration-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.9 s
 
-[Design guide](../guides/shots/1611/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1715803092/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Duration Graph Slide Interaction” for my current project. Read Shots ID 1611 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1611-the-outsiders-sleep-duration-graph-slide-interaction/video.mp4. Review guides/shots/1611/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Duration Graph Slide Interaction” for my current project. Look up OpenUI reference 1715803092 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1611-the-outsiders-sleep-duration-graph-slide-interaction/video.mp4. Review guides/references/1715803092/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -285,15 +299,16 @@ This interaction showcases a sleep duration bar graph where scrubbing horizontal
 
 </details>
 
-## Entry 1587
+<a id="entry-1587"></a>
+## Entry 1008765459
 
 **Duolingo Match Complete Duo Skate Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1587-duolingo-match-complete-duo-skate-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.6 s
 
-[Design guide](../guides/shots/1587/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1008765459/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Match Complete Duo Skate Animation” for my current project. Read Shots ID 1587 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1587-duolingo-match-complete-duo-skate-animation/video.mp4. Review guides/shots/1587/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Match Complete Duo Skate Animation” for my current project. Look up OpenUI reference 1008765459 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1587-duolingo-match-complete-duo-skate-animation/video.mp4. Review guides/references/1008765459/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -304,15 +319,16 @@ Upon completing a lesson, the screen transitions to a results page where Duo the
 
 </details>
 
-## Entry 0117
+<a id="entry-0117"></a>
+## Entry 1432511689
 
 **Luma Create Event Random Theme**　 ·　 [Play video](../library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0117/DESIGN.md) · [App design](../guides/apps/luma-c202f0fb/DESIGN.md)
+[Design guide](../guides/references/1432511689/DESIGN.md) · [App design](../guides/apps/luma-c202f0fb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luma Create Event Random Theme” for my current project. Read Shots ID 0117 in library/index/shots.json and inspect library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4. Review guides/shots/0117/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luma Create Event Random Theme” for my current project. Look up OpenUI reference 1432511689 in library/index/shots.json and inspect library/by-app/Luma/shots/0117-luma-create-event-random-theme/video.mp4. Review guides/references/1432511689/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -323,15 +339,16 @@ In the event creation screen, tapping the shuffle icon on the bottom-right corne
 
 </details>
 
-## Entry 0105
+<a id="entry-0105"></a>
+## Entry 1567165270
 
 **Netflix Gyroscope Card Interaction**　 ·　 [Play video](../library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0105/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/references/1567165270/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix Gyroscope Card Interaction” for my current project. Read Shots ID 0105 in library/index/shots.json and inspect library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/video.mp4. Review guides/shots/0105/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix Gyroscope Card Interaction” for my current project. Look up OpenUI reference 1567165270 in library/index/shots.json and inspect library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/video.mp4. Review guides/references/1567165270/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

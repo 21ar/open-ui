@@ -1,4 +1,4 @@
-# Shots 0956 · Remy AI Bedroom Tap Dots Interaction · Poster
+# Shots 1502531612 · Remy AI Bedroom Tap Dots Interaction · Poster
 
 <img src="../../../library/by-app/Remy%20AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0956 · Remy AI Bedroom Tap Dots Interaction](../../shots/0956/DESIGN.md)
+- Poster · [Shots 1502531612 · Remy AI Bedroom Tap Dots Interaction](../../references/1502531612/DESIGN.md)
 
 In this onboarding flow, users are presented with a dark, isometric illustration of a bedroom featuring pulsing glowing dots on key objects. Tapping a dot (such as the pillow) triggers a smooth slide-up animation of a bottom sheet containing details about the item. Simultaneously, the selected item is highlighted with a soft blue glow while the rest of the bedroom illustration dims to focus the user&#x27;s attention. The bottom sheet features a clear call-to-action button to confirm ownership of the item.
 

@@ -2,5 +2,5 @@
 
 # Edgy
 
-- Motion · [Skyline by Mude](motion-4.md#entry-024)
-- Motion · [Mews by Koto](motion-9.md#entry-011)
+- Motion · [Skyline by Mude](motion-4.md#entry-4384827615)
+- Motion · [Mews by Koto](motion-9.md#entry-4794935427)

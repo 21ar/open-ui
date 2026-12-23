@@ -8,6 +8,8 @@
 
 Patreon is an entertainment and membership app that connects creators with fans through exclusive posts, chats, and live streams. The navigation uses scale transitions to reveal login screens from the brand mark.
 
+**OpenUI reference:** 2861387126
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.92 s
@@ -16,7 +18,7 @@ Color (1) · Grow (1) · Logo (1) · Onboarding (1) · Reveal (1) · Splash (1) 
 
 ## Patterns to study
 
-### [Patreon Splash](../../shots/0135/DESIGN.md)
+### [Patreon Splash](../../references/1674567769/DESIGN.md)
 
 [<img src="../../../library/by-app/Patreon/shots/0135-patreon-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Patreon/shots/0135-patreon-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#FCFAFD` `#010002`
 
 ## All examples
 
-- [Shots 0135 · Patreon Splash](../../shots/0135/DESIGN.md) · [Video](../../../library/by-app/Patreon/shots/0135-patreon-splash/video.mp4)
+- [Shots 1674567769 · Patreon Splash](../../references/1674567769/DESIGN.md) · [Video](../../../library/by-app/Patreon/shots/0135-patreon-splash/video.mp4)

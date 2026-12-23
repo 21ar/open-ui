@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Portal](../../apps/portal-b55223c7/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-0972)
+[Open UI](../../../README.md) · [Portal](../../apps/portal-b55223c7/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1976965183)
 
-# Shots 0972 · Portal Splash
+# Shots 1976965183 · Portal Splash
 
 [<img src="../../../library/by-app/Portal/shots/0972-portal-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Portal/shots/0972-portal-splash/video.mp4)
 

@@ -14,7 +14,7 @@ Brand Identity (1) · Colourful (1) · Identity (1) · Logo (1) · Minimalist (1
 
 ## Patterns to study
 
-### [Teamtailor](../../motion/153/DESIGN.md)
+### [Teamtailor](../../references/4027755840/DESIGN.md)
 
 [<img src="../../../library/by-app/Teamtailor/motion/153-teamtailor/image-1.png" width="184" alt="Reference">](../../../library/by-app/Teamtailor/motion/153-teamtailor/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#C7B5C1` `#FFFFFF` `#D5A0BD`
 
 ## All examples
 
-- [Motion 153 · Teamtailor](../../motion/153/DESIGN.md) · [Video](../../../library/by-app/Teamtailor/motion/153-teamtailor/video.mp4)
+- [Motion 4027755840 · Teamtailor](../../references/4027755840/DESIGN.md) · [Video](../../../library/by-app/Teamtailor/motion/153-teamtailor/video.mp4)

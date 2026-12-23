@@ -1,4 +1,4 @@
-# Shots 1843 · Strava Save Activity Morph Path Animation · Poster
+# Shots 1732845544 · Strava Save Activity Morph Path Animation · Poster
 
 <img src="../../../library/by-app/Strava/shots/1843-strava-save-activity-morph-path-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1843 · Strava Save Activity Morph Path Animation](../../shots/1843/DESIGN.md)
+- Poster · [Shots 1732845544 · Strava Save Activity Morph Path Animation](../../references/1732845544/DESIGN.md)
 
 Upon tapping the &#x27;Save Activity&#x27; button, a vibrant orange GPS track path morphs and scales up rapidly to sweep across the viewport, transitioning the interface into a dark celebration screen. On this celebration screen, a stylized orange path continues to animate in the background behind a &#x27;Nice work!&#x27; message. The celebration screen then fades away to reveal the final activity details page, complete with a map and a subscription promo card that slides up from the bottom.
 

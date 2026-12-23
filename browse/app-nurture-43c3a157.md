@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Nurture/motion/148-nurture-by-under-after/video.mp4"><img src="../library/by-app/Nurture/motion/148-nurture-by-under-after/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-nurture-43c3a157.md"><strong>Nurture</strong></a><br><a href="../browse/motion-6.md#entry-148">Nurture by Under After</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Nurture/motion/148-nurture-by-under-after/video.mp4"><img src="../library/by-app/Nurture/motion/148-nurture-by-under-after/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-nurture-43c3a157.md"><strong>Nurture</strong></a><br><a href="../browse/motion-6.md#entry-4174531300">Nurture by Under After</a></td></tr>
 </table>
 

@@ -8,6 +8,8 @@
 
 Behance is a creative portfolio platform for discovering design projects and hiring freelance talent. Its interactions use collapsible headers that transform into interactive carousels to showcase featured work.
 
+**OpenUI reference:** 2064662588
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 14.55 s
@@ -16,11 +18,11 @@ Badge (1) · Card (1) · Carousel (1) · Featured (1) · Gallery (1) · Reveal (
 
 ## Input and response
 
-- [Shots 0328](../../shots/0328/DESIGN.md) · Upon scrolling down, the Behance profile banner collapses into a compact &#x27;Featured Projects&#x27; header.
+- [Shots 1593511360](../../references/1593511360/DESIGN.md) · Upon scrolling down, the Behance profile banner collapses into a compact &#x27;Featured Projects&#x27; header.
 
 ## Patterns to study
 
-### [Behance Profile Featured Projects](../../shots/0328/DESIGN.md)
+### [Behance Profile Featured Projects](../../references/1593511360/DESIGN.md)
 
 [<img src="../../../library/by-app/Behance/shots/0328-behance-profile-featured-projects/image-0.png" width="184" alt="Reference">](../../../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#BABEC1` `#2C47A4`
 
 ## All examples
 
-- [Shots 0328 · Behance Profile Featured Projects](../../shots/0328/DESIGN.md) · [Video](../../../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4)
+- [Shots 1593511360 · Behance Profile Featured Projects](../../references/1593511360/DESIGN.md) · [Video](../../../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4)

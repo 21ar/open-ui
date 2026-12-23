@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0988)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1189629914)
 
-# Shots 0988 · Brilliant Streak Charge Animation
+# Shots 1189629914 · Brilliant Streak Charge Animation
 
 [<img src="../../../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/video.mp4)
 

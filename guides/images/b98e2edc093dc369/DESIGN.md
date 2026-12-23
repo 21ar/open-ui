@@ -1,4 +1,4 @@
-# Shots 1395 · Family Wallet Creation Onboarding Sheets Morph Interaction · Poster
+# Shots 1989789294 · Family Wallet Creation Onboarding Sheets Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1395-family-wallet-creation-onboarding-sheets-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1395 · Family Wallet Creation Onboarding Sheets Morph Interaction](../../shots/1395/DESIGN.md)
+- Poster · [Shots 1989789294 · Family Wallet Creation Onboarding Sheets Morph Interaction](../../references/1989789294/DESIGN.md)
 
 The interaction guides the user through a crypto wallet setup. After agreeing to terms, a grid with pulsing particles visualizes the wallet creation process. A purple wallet card appears, which then morphs into a large, rounded-corner container for an educational onboarding sequence. This sequence uses smooth horizontal slides and fades for illustrations. Upon completion, the container morphs back into a card shape and executes a 3D flip to reveal the secret recovery phrase, followed by backup options that slide in with a staggered entrance.
 

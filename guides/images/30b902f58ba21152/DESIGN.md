@@ -1,4 +1,4 @@
-# Shots 2076 · Airbnb Tactile Tab Button Interaction · Poster
+# Shots 1382587954 · Airbnb Tactile Tab Button Interaction · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2076 · Airbnb Tactile Tab Button Interaction](../../shots/2076/DESIGN.md)
+- Poster · [Shots 1382587954 · Airbnb Tactile Tab Button Interaction](../../references/1382587954/DESIGN.md)
 
 This interaction demonstrates a responsive tab switching mechanism. Upon tapping a tab, the button scales down slightly to provide tactile feedback. The active state, indicated by a subtle border and light background highlight, shifts to the selected item. The content area below cuts instantly to skeleton loaders to indicate a loading state, followed by the actual content cards sliding and fading upward with a staggered timing for a polished feel.
 

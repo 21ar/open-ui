@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0951)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1563468654)
 
-# Shots 0951 · ShutEye Patent Award Graph Animation
+# Shots 1563468654 · ShutEye Patent Award Graph Animation
 
 [<img src="../../../library/by-app/ShutEye/shots/0951-shuteye-patent-award-graph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0951-shuteye-patent-award-graph-animation/video.mp4)
 

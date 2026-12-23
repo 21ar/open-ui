@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2025)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1973565171)
 
-# Shots 2025 · Duolingo Strong Mascot Perfect Lesson Animation
+# Shots 1973565171 · Duolingo Strong Mascot Perfect Lesson Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2025-duolingo-strong-mascot-perfect-lesson-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2025-duolingo-strong-mascot-perfect-lesson-animation/video.mp4)
 

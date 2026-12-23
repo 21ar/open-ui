@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/video.mp4"><img src="../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-study-snacks-ddc56215.md"><strong>Study Snacks</strong></a><br><a href="../browse/shots-45.md#entry-0294">Study Snacks Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0295-telegram-copy-link-toast/video.mp4"><img src="../library/by-app/Telegram/shots/0295-telegram-copy-link-toast/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-45.md#entry-0295">Telegram Copy Link Toast</a></td><td width="33%" valign="top"><a href="../library/by-app/Study%20Snacks/shots/0297-study-snacks-word-bubble-interaction/video.mp4"><img src="../library/by-app/Study%20Snacks/shots/0297-study-snacks-word-bubble-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-study-snacks-ddc56215.md"><strong>Study Snacks</strong></a><br><a href="../browse/shots-45.md#entry-0297">Study Snacks Word Bubble Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/video.mp4"><img src="../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-study-snacks-ddc56215.md"><strong>Study Snacks</strong></a><br><a href="../browse/shots-45.md#entry-0298">Study Snacks Well Done Confetti</a></td><td width="33%" valign="top"><a href="../library/by-app/Super/shots/0301-super-create-character-swipes/video.mp4"><img src="../library/by-app/Super/shots/0301-super-create-character-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-super-f6889fc9.md"><strong>Super</strong></a><br><a href="../browse/shots-45.md#entry-0301">Super Create Character Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/video.mp4"><img src="../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-super-f6889fc9.md"><strong>Super</strong></a><br><a href="../browse/shots-45.md#entry-0303">Super Story Slides Picker Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/video.mp4"><img src="../library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-45.md#entry-0305">Fold Accounts Discovered Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0306-fold-onboarding-cards/video.mp4"><img src="../library/by-app/Fold/shots/0306-fold-onboarding-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-45.md#entry-0306">Fold Onboarding Cards</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/video.mp4"><img src="../library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-45.md#entry-0307">Fold Slide to Connect Account Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4"><img src="../library/by-app/Asana/shots/0308-asana-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-0308">Asana Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4"><img src="../library/by-app/Asana/shots/0309-asana-task-done-unicorn/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-0309">Asana Task Done Unicorn</a></td><td width="33%" valign="top"><a href="../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4"><img src="../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-seatgeek-8aa6c4e6.md"><strong>SeatGeek</strong></a><br><a href="../browse/shots-45.md#entry-0310">SeatGeek Ticket and Section Picker</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4"><img src="../library/by-app/SeatGeek/shots/0311-seatgeek-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-seatgeek-8aa6c4e6.md"><strong>SeatGeek</strong></a><br><a href="../browse/shots-45.md#entry-0311">SeatGeek Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0312-supersonic-community-map/video.mp4"><img src="../library/by-app/Supersonic/shots/0312-supersonic-community-map/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-45.md#entry-0312">Supersonic Community Map</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4"><img src="../library/by-app/Slack/shots/0313-slack-intro-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-45.md#entry-0313">Slack Intro Onboarding</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4"><img src="../library/by-app/Slack/shots/0314-slack-intro-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-45.md#entry-0314">Slack Intro Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4"><img src="../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-0315">Asana Get Started Checkpoints</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0317-apple-messages-audio-interaction/video.mp4"><img src="../library/by-app/Messages/shots/0317-apple-messages-audio-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-45.md#entry-0317">Apple Messages Audio Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/video.mp4"><img src="../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-45.md#entry-0323">Amie List Accordion and Menu Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0324-amie-new-list-color-picker/video.mp4"><img src="../library/by-app/Amie/shots/0324-amie-new-list-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-45.md#entry-0324">Amie New List Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0325-amie-search-sheet/video.mp4"><img src="../library/by-app/Amie/shots/0325-amie-search-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-45.md#entry-0325">Amie Search Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/video.mp4"><img src="../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-45.md#entry-0326">Amie Calendar View Picker Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4"><img src="../library/by-app/Behance/shots/0328-behance-profile-featured-projects/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-behance-5659a8dc.md"><strong>Behance</strong></a><br><a href="../browse/shots-45.md#entry-0328">Behance Profile Featured Projects</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-45.md#entry-0332">Duolingo ABC Reaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/video.mp4"><img src="../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-study-snacks-ddc56215.md"><strong>Study Snacks</strong></a><br><a href="../browse/shots-45.md#entry-1338565100">Study Snacks Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0295-telegram-copy-link-toast/video.mp4"><img src="../library/by-app/Telegram/shots/0295-telegram-copy-link-toast/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-45.md#entry-1412971450">Telegram Copy Link Toast</a></td><td width="33%" valign="top"><a href="../library/by-app/Study%20Snacks/shots/0297-study-snacks-word-bubble-interaction/video.mp4"><img src="../library/by-app/Study%20Snacks/shots/0297-study-snacks-word-bubble-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-study-snacks-ddc56215.md"><strong>Study Snacks</strong></a><br><a href="../browse/shots-45.md#entry-1781442942">Study Snacks Word Bubble Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/video.mp4"><img src="../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-study-snacks-ddc56215.md"><strong>Study Snacks</strong></a><br><a href="../browse/shots-45.md#entry-1844401057">Study Snacks Well Done Confetti</a></td><td width="33%" valign="top"><a href="../library/by-app/Super/shots/0301-super-create-character-swipes/video.mp4"><img src="../library/by-app/Super/shots/0301-super-create-character-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-super-f6889fc9.md"><strong>Super</strong></a><br><a href="../browse/shots-45.md#entry-1871601956">Super Create Character Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/video.mp4"><img src="../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-super-f6889fc9.md"><strong>Super</strong></a><br><a href="../browse/shots-45.md#entry-1975280723">Super Story Slides Picker Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/video.mp4"><img src="../library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-45.md#entry-1515818233">Fold Accounts Discovered Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0306-fold-onboarding-cards/video.mp4"><img src="../library/by-app/Fold/shots/0306-fold-onboarding-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-45.md#entry-1059463866">Fold Onboarding Cards</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/video.mp4"><img src="../library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-45.md#entry-1043561399">Fold Slide to Connect Account Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4"><img src="../library/by-app/Asana/shots/0308-asana-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-1207462652">Asana Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4"><img src="../library/by-app/Asana/shots/0309-asana-task-done-unicorn/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-1799135501">Asana Task Done Unicorn</a></td><td width="33%" valign="top"><a href="../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4"><img src="../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-seatgeek-8aa6c4e6.md"><strong>SeatGeek</strong></a><br><a href="../browse/shots-45.md#entry-1782833425">SeatGeek Ticket and Section Picker</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4"><img src="../library/by-app/SeatGeek/shots/0311-seatgeek-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-seatgeek-8aa6c4e6.md"><strong>SeatGeek</strong></a><br><a href="../browse/shots-45.md#entry-1679535808">SeatGeek Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0312-supersonic-community-map/video.mp4"><img src="../library/by-app/Supersonic/shots/0312-supersonic-community-map/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-45.md#entry-1307199909">Supersonic Community Map</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4"><img src="../library/by-app/Slack/shots/0313-slack-intro-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-45.md#entry-1544608713">Slack Intro Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4"><img src="../library/by-app/Slack/shots/0314-slack-intro-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-45.md#entry-1741086154">Slack Intro Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4"><img src="../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-1872003996">Asana Get Started Checkpoints</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0317-apple-messages-audio-interaction/video.mp4"><img src="../library/by-app/Messages/shots/0317-apple-messages-audio-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-45.md#entry-1791171226">Apple Messages Audio Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/video.mp4"><img src="../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-45.md#entry-1317709420">Amie List Accordion and Menu Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0324-amie-new-list-color-picker/video.mp4"><img src="../library/by-app/Amie/shots/0324-amie-new-list-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-45.md#entry-1221792371">Amie New List Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0325-amie-search-sheet/video.mp4"><img src="../library/by-app/Amie/shots/0325-amie-search-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-45.md#entry-1262776232">Amie Search Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/video.mp4"><img src="../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-45.md#entry-1551272824">Amie Calendar View Picker Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4"><img src="../library/by-app/Behance/shots/0328-behance-profile-featured-projects/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-behance-5659a8dc.md"><strong>Behance</strong></a><br><a href="../browse/shots-45.md#entry-1593511360">Behance Profile Featured Projects</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-45.md#entry-1542722999">Duolingo ABC Reaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [42](shots-42.md)　 [43](shots-43.md)　 [44](shots-44.md)　 **45**　 [46](shots-46.md)　 [47](shots-47.md)　 [48](shots-48.md)　 [91](shots-91.md)
 
-## Entry 0294
+<a id="entry-0294"></a>
+## Entry 1338565100
 
 **Study Snacks Splash**　 ·　 [Play video](../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0294/DESIGN.md) · [App design](../guides/apps/study-snacks-ddc56215/DESIGN.md)
+[Design guide](../guides/references/1338565100/DESIGN.md) · [App design](../guides/apps/study-snacks-ddc56215/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Study Snacks Splash” for my current project. Read Shots ID 0294 in library/index/shots.json and inspect library/by-app/Study Snacks/shots/0294-study-snacks-splash/video.mp4. Review guides/shots/0294/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Study Snacks Splash” for my current project. Look up OpenUI reference 1338565100 in library/index/shots.json and inspect library/by-app/Study Snacks/shots/0294-study-snacks-splash/video.mp4. Review guides/references/1338565100/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon launching the app, the splash screen transitions from a dimmed state to a v
 
 </details>
 
-## Entry 0295
+<a id="entry-0295"></a>
+## Entry 1412971450
 
 **Telegram Copy Link Toast**　 ·　 [Play video](../library/by-app/Telegram/shots/0295-telegram-copy-link-toast/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0295/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1412971450/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Copy Link Toast” for my current project. Read Shots ID 0295 in library/index/shots.json and inspect library/by-app/Telegram/shots/0295-telegram-copy-link-toast/video.mp4. Review guides/shots/0295/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Copy Link Toast” for my current project. Look up OpenUI reference 1412971450 in library/index/shots.json and inspect library/by-app/Telegram/shots/0295-telegram-copy-link-toast/video.mp4. Review guides/references/1412971450/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Upon tapping &#x27;Copy Link&#x27; from the long-press context menu, the menu qu
 
 </details>
 
-## Entry 0297
+<a id="entry-0297"></a>
+## Entry 1781442942
 
 **Study Snacks Word Bubble Interaction**　 ·　 [Play video](../library/by-app/Study%20Snacks/shots/0297-study-snacks-word-bubble-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 19.9 s
 
-[Design guide](../guides/shots/0297/DESIGN.md) · [App design](../guides/apps/study-snacks-ddc56215/DESIGN.md)
+[Design guide](../guides/references/1781442942/DESIGN.md) · [App design](../guides/apps/study-snacks-ddc56215/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Study Snacks Word Bubble Interaction” for my current project. Read Shots ID 0297 in library/index/shots.json and inspect library/by-app/Study Snacks/shots/0297-study-snacks-word-bubble-interaction/video.mp4. Review guides/shots/0297/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Study Snacks Word Bubble Interaction” for my current project. Look up OpenUI reference 1781442942 in library/index/shots.json and inspect library/by-app/Study Snacks/shots/0297-study-snacks-word-bubble-interaction/video.mp4. Review guides/references/1781442942/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ A primary bubble drops from the top and bursts into multiple physics-enabled let
 
 </details>
 
-## Entry 0298
+<a id="entry-0298"></a>
+## Entry 1844401057
 
 **Study Snacks Well Done Confetti**　 ·　 [Play video](../library/by-app/Study%20Snacks/shots/0298-study-snacks-well-done-confetti/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/0298/DESIGN.md) · [App design](../guides/apps/study-snacks-ddc56215/DESIGN.md)
+[Design guide](../guides/references/1844401057/DESIGN.md) · [App design](../guides/apps/study-snacks-ddc56215/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Study Snacks Well Done Confetti” for my current project. Read Shots ID 0298 in library/index/shots.json and inspect library/by-app/Study Snacks/shots/0298-study-snacks-well-done-confetti/video.mp4. Review guides/shots/0298/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Study Snacks Well Done Confetti” for my current project. Look up OpenUI reference 1844401057 in library/index/shots.json and inspect library/by-app/Study Snacks/shots/0298-study-snacks-well-done-confetti/video.mp4. Review guides/references/1844401057/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon completing the final word-matching puzzle, a large purple checkmark badge s
 
 </details>
 
-## Entry 0301
+<a id="entry-0301"></a>
+## Entry 1871601956
 
 **Super Create Character Swipes**　 ·　 [Play video](../library/by-app/Super/shots/0301-super-create-character-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0301/DESIGN.md) · [App design](../guides/apps/super-f6889fc9/DESIGN.md)
+[Design guide](../guides/references/1871601956/DESIGN.md) · [App design](../guides/apps/super-f6889fc9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Super Create Character Swipes” for my current project. Read Shots ID 0301 in library/index/shots.json and inspect library/by-app/Super/shots/0301-super-create-character-swipes/video.mp4. Review guides/shots/0301/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Super Create Character Swipes” for my current project. Look up OpenUI reference 1871601956 in library/index/shots.json and inspect library/by-app/Super/shots/0301-super-create-character-swipes/video.mp4. Review guides/references/1871601956/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In this character creation screen, users swipe horizontally to cycle through cha
 
 </details>
 
-## Entry 0303
+<a id="entry-0303"></a>
+## Entry 1975280723
 
 **Super Story Slides Picker Sheet**　 ·　 [Play video](../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0303/DESIGN.md) · [App design](../guides/apps/super-f6889fc9/DESIGN.md)
+[Design guide](../guides/references/1975280723/DESIGN.md) · [App design](../guides/apps/super-f6889fc9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Super Story Slides Picker Sheet” for my current project. Read Shots ID 0303 in library/index/shots.json and inspect library/by-app/Super/shots/0303-super-story-slides-picker-sheet/video.mp4. Review guides/shots/0303/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Super Story Slides Picker Sheet” for my current project. Look up OpenUI reference 1975280723 in library/index/shots.json and inspect library/by-app/Super/shots/0303-super-story-slides-picker-sheet/video.mp4. Review guides/references/1975280723/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ When the user taps the grid icon, a bottom sheet slides up from the bottom of th
 
 </details>
 
-## Entry 0305
+<a id="entry-0305"></a>
+## Entry 1515818233
 
 **Fold Accounts Discovered Check Animation**　 ·　 [Play video](../library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0305/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1515818233/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Accounts Discovered Check Animation” for my current project. Read Shots ID 0305 in library/index/shots.json and inspect library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/video.mp4. Review guides/shots/0305/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Accounts Discovered Check Animation” for my current project. Look up OpenUI reference 1515818233 in library/index/shots.json and inspect library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/video.mp4. Review guides/references/1515818233/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ Reduces Frustration, Speed, Trust, Memorable
 
 </details>
 
-## Entry 0306
+<a id="entry-0306"></a>
+## Entry 1059463866
 
 **Fold Onboarding Cards**　 ·　 [Play video](../library/by-app/Fold/shots/0306-fold-onboarding-cards/video.mp4)　 ·　 2000 × 2000　 ·　 6.9 s
 
-[Design guide](../guides/shots/0306/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1059463866/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Onboarding Cards” for my current project. Read Shots ID 0306 in library/index/shots.json and inspect library/by-app/Fold/shots/0306-fold-onboarding-cards/video.mp4. Review guides/shots/0306/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Onboarding Cards” for my current project. Look up OpenUI reference 1059463866 in library/index/shots.json and inspect library/by-app/Fold/shots/0306-fold-onboarding-cards/video.mp4. Review guides/references/1059463866/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ An onboarding flow featuring a horizontal carousel of colorful cards. Swiping le
 
 </details>
 
-## Entry 0307
+<a id="entry-0307"></a>
+## Entry 1043561399
 
 **Fold Slide to Connect Account Interaction**　 ·　 [Play video](../library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0307/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1043561399/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Slide to Connect Account Interaction” for my current project. Read Shots ID 0307 in library/index/shots.json and inspect library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/video.mp4. Review guides/shots/0307/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Slide to Connect Account Interaction” for my current project. Look up OpenUI reference 1043561399 in library/index/shots.json and inspect library/by-app/Fold/shots/0307-fold-slide-to-connect-account-interaction/video.mp4. Review guides/references/1043561399/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ In this onboarding flow, users connect their discovered bank accounts using a &#
 
 </details>
 
-## Entry 0308
+<a id="entry-0308"></a>
+## Entry 1207462652
 
 **Asana Onboarding**　 ·　 [Play video](../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 13.4 s
 
-[Design guide](../guides/shots/0308/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
+[Design guide](../guides/references/1207462652/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Asana Onboarding” for my current project. Read Shots ID 0308 in library/index/shots.json and inspect library/by-app/Asana/shots/0308-asana-onboarding/video.mp4. Review guides/shots/0308/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Asana Onboarding” for my current project. Look up OpenUI reference 1207462652 in library/index/shots.json and inspect library/by-app/Asana/shots/0308-asana-onboarding/video.mp4. Review guides/references/1207462652/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ The onboarding flow guides users through Asana&#x27;s value propositions using a
 
 </details>
 
-## Entry 0309
+<a id="entry-0309"></a>
+## Entry 1799135501
 
 **Asana Task Done Unicorn**　 ·　 [Play video](../library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0309/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
+[Design guide](../guides/references/1799135501/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Asana Task Done Unicorn” for my current project. Read Shots ID 0309 in library/index/shots.json and inspect library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4. Review guides/shots/0309/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Asana Task Done Unicorn” for my current project. Look up OpenUI reference 1799135501 in library/index/shots.json and inspect library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4. Review guides/references/1799135501/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ Upon tapping the checkbox to complete a milestone task, a colorful unicorn masco
 
 </details>
 
-## Entry 0310
+<a id="entry-0310"></a>
+## Entry 1782833425
 
 **SeatGeek Ticket and Section Picker**　 ·　 [Play video](../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4)　 ·　 2000 × 2000　 ·　 12.2 s
 
-[Design guide](../guides/shots/0310/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md)
+[Design guide](../guides/references/1782833425/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “SeatGeek Ticket and Section Picker” for my current project. Read Shots ID 0310 in library/index/shots.json and inspect library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4. Review guides/shots/0310/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “SeatGeek Ticket and Section Picker” for my current project. Look up OpenUI reference 1782833425 in library/index/shots.json and inspect library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4. Review guides/references/1782833425/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ The interaction begins with a smooth transition from an event listing to a skele
 
 </details>
 
-## Entry 0311
+<a id="entry-0311"></a>
+## Entry 1679535808
 
 **SeatGeek Splash**　 ·　 [Play video](../library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0311/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md)
+[Design guide](../guides/references/1679535808/DESIGN.md) · [App design](../guides/apps/seatgeek-8aa6c4e6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “SeatGeek Splash” for my current project. Read Shots ID 0311 in library/index/shots.json and inspect library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4. Review guides/shots/0311/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “SeatGeek Splash” for my current project. Look up OpenUI reference 1679535808 in library/index/shots.json and inspect library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4. Review guides/references/1679535808/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ Upon app launch, the full-screen red splash screen with the SeatGeek logo smooth
 
 </details>
 
-## Entry 0312
+<a id="entry-0312"></a>
+## Entry 1307199909
 
 **Supersonic Community Map**　 ·　 [Play video](../library/by-app/Supersonic/shots/0312-supersonic-community-map/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/0312/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
+[Design guide](../guides/references/1307199909/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Community Map” for my current project. Read Shots ID 0312 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0312-supersonic-community-map/video.mp4. Review guides/shots/0312/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Community Map” for my current project. Look up OpenUI reference 1307199909 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0312-supersonic-community-map/video.mp4. Review guides/references/1307199909/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ The interaction demonstrates zooming in and out of a community map. When zooming
 
 </details>
 
-## Entry 0313
+<a id="entry-0313"></a>
+## Entry 1544608713
 
 **Slack Intro Onboarding**　 ·　 [Play video](../library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 19.1 s
 
-[Design guide](../guides/shots/0313/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/references/1544608713/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Intro Onboarding” for my current project. Read Shots ID 0313 in library/index/shots.json and inspect library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4. Review guides/shots/0313/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Intro Onboarding” for my current project. Look up OpenUI reference 1544608713 in library/index/shots.json and inspect library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4. Review guides/references/1544608713/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ This onboarding sequence introduces the app&#x27;s core value proposition throug
 
 </details>
 
-## Entry 0314
+<a id="entry-0314"></a>
+## Entry 1741086154
 
 **Slack Intro Splash**　 ·　 [Play video](../library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0314/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/references/1741086154/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Intro Splash” for my current project. Read Shots ID 0314 in library/index/shots.json and inspect library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4. Review guides/shots/0314/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Intro Splash” for my current project. Look up OpenUI reference 1741086154 in library/index/shots.json and inspect library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4. Review guides/references/1741086154/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ Upon transitioning from the initial splash state, the central Slack logo and a s
 
 </details>
 
-## Entry 0315
+<a id="entry-0315"></a>
+## Entry 1872003996
 
 **Asana Get Started Checkpoints**　 ·　 [Play video](../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4)　 ·　 2000 × 2000　 ·　 16.6 s
 
-[Design guide](../guides/shots/0315/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
+[Design guide](../guides/references/1872003996/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Asana Get Started Checkpoints” for my current project. Read Shots ID 0315 in library/index/shots.json and inspect library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4. Review guides/shots/0315/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Asana Get Started Checkpoints” for my current project. Look up OpenUI reference 1872003996 in library/index/shots.json and inspect library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4. Review guides/references/1872003996/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Upon completing the final onboarding task, a celebratory unicorn mascot flies ac
 
 </details>
 
-## Entry 0317
+<a id="entry-0317"></a>
+## Entry 1791171226
 
 **Apple Messages Audio Interaction**　 ·　 [Play video](../library/by-app/Messages/shots/0317-apple-messages-audio-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 19.2 s
 
-[Design guide](../guides/shots/0317/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1791171226/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Audio Interaction” for my current project. Read Shots ID 0317 in library/index/shots.json and inspect library/by-app/Messages/shots/0317-apple-messages-audio-interaction/video.mp4. Review guides/shots/0317/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Audio Interaction” for my current project. Look up OpenUI reference 1791171226 in library/index/shots.json and inspect library/by-app/Messages/shots/0317-apple-messages-audio-interaction/video.mp4. Review guides/references/1791171226/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ The interaction begins with a tap on the plus button, which smoothly slides up a
 
 </details>
 
-## Entry 0323
+<a id="entry-0323"></a>
+## Entry 1317709420
 
 **Amie List Accordion and Menu Sheet**　 ·　 [Play video](../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0323/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1317709420/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie List Accordion and Menu Sheet” for my current project. Read Shots ID 0323 in library/index/shots.json and inspect library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/video.mp4. Review guides/shots/0323/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie List Accordion and Menu Sheet” for my current project. Look up OpenUI reference 1317709420 in library/index/shots.json and inspect library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/video.mp4. Review guides/references/1317709420/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ The interaction begins with a tap on the list header dropdown, which smoothly ex
 
 </details>
 
-## Entry 0324
+<a id="entry-0324"></a>
+## Entry 1221792371
 
 **Amie New List Color Picker**　 ·　 [Play video](../library/by-app/Amie/shots/0324-amie-new-list-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0324/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1221792371/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie New List Color Picker” for my current project. Read Shots ID 0324 in library/index/shots.json and inspect library/by-app/Amie/shots/0324-amie-new-list-color-picker/video.mp4. Review guides/shots/0324/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie New List Color Picker” for my current project. Look up OpenUI reference 1221792371 in library/index/shots.json and inspect library/by-app/Amie/shots/0324-amie-new-list-color-picker/video.mp4. Review guides/references/1221792371/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ When creating a new list in Amie, tapping a color from the horizontal picker tri
 
 </details>
 
-## Entry 0325
+<a id="entry-0325"></a>
+## Entry 1262776232
 
 **Amie Search Sheet**　 ·　 [Play video](../library/by-app/Amie/shots/0325-amie-search-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0325/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1262776232/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Search Sheet” for my current project. Read Shots ID 0325 in library/index/shots.json and inspect library/by-app/Amie/shots/0325-amie-search-sheet/video.mp4. Review guides/shots/0325/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Search Sheet” for my current project. Look up OpenUI reference 1262776232 in library/index/shots.json and inspect library/by-app/Amie/shots/0325-amie-search-sheet/video.mp4. Review guides/references/1262776232/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ When the search icon in the bottom navigation bar is tapped, a search sheet swif
 
 </details>
 
-## Entry 0326
+<a id="entry-0326"></a>
+## Entry 1551272824
 
 **Amie Calendar View Picker Sheet**　 ·　 [Play video](../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0326/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1551272824/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Calendar View Picker Sheet” for my current project. Read Shots ID 0326 in library/index/shots.json and inspect library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/video.mp4. Review guides/shots/0326/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Calendar View Picker Sheet” for my current project. Look up OpenUI reference 1551272824 in library/index/shots.json and inspect library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/video.mp4. Review guides/references/1551272824/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ The interaction begins with a bottom sheet being pulled up to reveal additional 
 
 </details>
 
-## Entry 0328
+<a id="entry-0328"></a>
+## Entry 1593511360
 
 **Behance Profile Featured Projects**　 ·　 [Play video](../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4)　 ·　 2000 × 2000　 ·　 14.6 s
 
-[Design guide](../guides/shots/0328/DESIGN.md) · [App design](../guides/apps/behance-5659a8dc/DESIGN.md)
+[Design guide](../guides/references/1593511360/DESIGN.md) · [App design](../guides/apps/behance-5659a8dc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Behance Profile Featured Projects” for my current project. Read Shots ID 0328 in library/index/shots.json and inspect library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4. Review guides/shots/0328/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Behance Profile Featured Projects” for my current project. Look up OpenUI reference 1593511360 in library/index/shots.json and inspect library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4. Review guides/references/1593511360/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ Upon scrolling down, the Behance profile banner collapses into a compact &#x27;F
 
 </details>
 
-## Entry 0332
+<a id="entry-0332"></a>
+## Entry 1542722999
 
 **Duolingo ABC Reaction**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0332/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/references/1542722999/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Reaction” for my current project. Read Shots ID 0332 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0332-duolingo-abc-reaction/video.mp4. Review guides/shots/0332/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Reaction” for my current project. Look up OpenUI reference 1542722999 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0332-duolingo-abc-reaction/video.mp4. Review guides/references/1542722999/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

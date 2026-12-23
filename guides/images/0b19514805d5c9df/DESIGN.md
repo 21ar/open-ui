@@ -1,4 +1,4 @@
-# Shots 0420 · Mymind Share Sheet Interstitial Nudge · Poster
+# Shots 1195437320 · Mymind Share Sheet Interstitial Nudge · Poster
 
 <img src="../../../library/by-app/Mymind/shots/0420-mymind-share-sheet-interstitial-nudge/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0420 · Mymind Share Sheet Interstitial Nudge](../../shots/0420/DESIGN.md)
+- Poster · [Shots 1195437320 · Mymind Share Sheet Interstitial Nudge](../../references/1195437320/DESIGN.md)
 
 When the user taps the mymind icon in the iOS share sheet, a full-screen interstitial smoothly overlays the screen. The background features a rich, warm orange-red gradient with a heavy blur that obscures the underlying share sheet. A success message and an &#x27;+ Add Details&#x27; button fade and scale up gently into view. The gradient background exhibits a subtle, organic shifting animation, creating a premium and tactile confirmation experience before returning the user to their original context.
 

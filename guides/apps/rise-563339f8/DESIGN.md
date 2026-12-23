@@ -8,6 +8,8 @@
 
 Rise is a sleep tracker and energy monitor built for people who want to improve their daily rest and habits. The onboarding flow uses continuous line morphing to shift between lists and icons.
 
+**OpenUI reference:** 2307128691
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 13.83 s
@@ -16,11 +18,11 @@ Button (1) · Draw (1) · Fade (1) · Get Started (1) · Illustration (1) · Mor
 
 ## Input and response
 
-- [Shots 0133](../../shots/0133/DESIGN.md) · Text elements fade in and out in sync with the line&#x27;s transformations, while a solid purple &#x27;Next&#x27; button slides up from the bottom to guide the user through each step of the story.
+- [Shots 1105802916](../../references/1105802916/DESIGN.md) · Text elements fade in and out in sync with the line&#x27;s transformations, while a solid purple &#x27;Next&#x27; button slides up from the bottom to guide the user through each step of the story.
 
 ## Patterns to study
 
-### [Rise Splash](../../shots/0133/DESIGN.md)
+### [Rise Splash](../../references/1105802916/DESIGN.md)
 
 [<img src="../../../library/by-app/Rise/shots/0133-rise-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Rise/shots/0133-rise-splash/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000001` `#060308` `#020004`
 
 ## All examples
 
-- [Shots 0133 · Rise Splash](../../shots/0133/DESIGN.md) · [Video](../../../library/by-app/Rise/shots/0133-rise-splash/video.mp4)
+- [Shots 1105802916 · Rise Splash](../../references/1105802916/DESIGN.md) · [Video](../../../library/by-app/Rise/shots/0133-rise-splash/video.mp4)

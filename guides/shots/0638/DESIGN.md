@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stocks](../../apps/stocks-a037c2c3/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0638)
+[Open UI](../../../README.md) · [Stocks](../../apps/stocks-a037c2c3/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1120396082)
 
-# Shots 0638 · Apple Stocks Watch Graph Animation
+# Shots 1120396082 · Apple Stocks Watch Graph Animation
 
 [<img src="../../../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/video.mp4)
 

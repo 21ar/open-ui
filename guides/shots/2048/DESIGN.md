@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-2048)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1576687178)
 
-# Shots 2048 · Duolingo XP Gained Fab Pop Animation
+# Shots 1576687178 · Duolingo XP Gained Fab Pop Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/video.mp4)
 

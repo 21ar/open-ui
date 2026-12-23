@@ -14,7 +14,7 @@ Black (1) · Digital (1) · Geometric (1) · Identity (1) · Linework (1) · Log
 
 ## Patterns to study
 
-### [Replit by Oddfellows](../../motion/040/DESIGN.md)
+### [Replit by Oddfellows](../../references/4740856235/DESIGN.md)
 
 [<img src="../../../library/by-app/Replit/motion/040-replit-by-oddfellows/image-2.png" width="184" alt="Reference">](../../../library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#171717` `#FAF7F1` `#FAF7F3`
 
 ## All examples
 
-- [Motion 040 · Replit by Oddfellows](../../motion/040/DESIGN.md) · [Video](../../../library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4)
+- [Motion 4740856235 · Replit by Oddfellows](../../references/4740856235/DESIGN.md) · [Video](../../../library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4)

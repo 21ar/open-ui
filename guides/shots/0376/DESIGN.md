@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0376)
+[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1847336164)
 
-# Shots 0376 · Push Permission Sheet
+# Shots 1847336164 · Push Permission Sheet
 
 [<img src="../../../library/by-app/Push/shots/0376-push-permission-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Push/shots/0376-push-permission-sheet/video.mp4)
 

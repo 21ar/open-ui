@@ -8,6 +8,8 @@
 
 Nominazer is a productivity app for generating and organizing names. Its interface features vertical swipe gestures to save or discard items, paired with snappy typing animations.
 
+**OpenUI reference:** 2519321706
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 52.73 s
@@ -16,11 +18,11 @@ Bottom Sheet (1) · Card (1) · Card Stack (1) · Counter (1) · Delete (1) · D
 
 ## Input and response
 
-- [Shots 0471](../../shots/0471/DESIGN.md) · The interaction centers on a tri-colored split screen where users swipe up to save a generated name (teal zone) or swipe down to discard it (pink zone).
+- [Shots 1600367286](../../references/1600367286/DESIGN.md) · The interaction centers on a tri-colored split screen where users swipe up to save a generated name (teal zone) or swipe down to discard it (pink zone).
 
 ## Patterns to study
 
-### [Nominazer Names Swipe Interaction](../../shots/0471/DESIGN.md)
+### [Nominazer Names Swipe Interaction](../../references/1600367286/DESIGN.md)
 
 [<img src="../../../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FC8391` `#4BBBBC` `#E8F1F4`
 
 ## All examples
 
-- [Shots 0471 · Nominazer Names Swipe Interaction](../../shots/0471/DESIGN.md) · [Video](../../../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4)
+- [Shots 1600367286 · Nominazer Names Swipe Interaction](../../references/1600367286/DESIGN.md) · [Video](../../../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4)

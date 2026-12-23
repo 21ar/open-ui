@@ -1,4 +1,4 @@
-# Shots 1108 · Revolut Graph Glow Drag Interaction · Poster
+# Shots 1667894422 · Revolut Graph Glow Drag Interaction · Poster
 
 <img src="../../../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1108 · Revolut Graph Glow Drag Interaction](../../shots/1108/DESIGN.md)
+- Poster · [Shots 1667894422 · Revolut Graph Glow Drag Interaction](../../references/1667894422/DESIGN.md)
 
 This interaction showcases a premium data-exploration experience on a financial chart. As the user drags their finger across the line graph, a vertical indicator line and a glowing intersection dot track the movement. The dot glides smoothly along the graph&#x27;s path, casting a soft radial glow. Simultaneously, the main price text acts as a rapid counter, updating instantly alongside the timestamp. The visual theme dynamically shifts: when the selected data point represents a positive gain, the glow and text accent green; when it dips into a loss, they seamlessly transition to red. Switching between timeframes morphs the graph line smoothly with a springy transition.
 

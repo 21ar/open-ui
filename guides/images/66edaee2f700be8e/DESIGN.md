@@ -1,4 +1,4 @@
-# App Sites 014 · Sequence Polaroid Photos Expand Interaction · Poster
+# App Sites 3141988644 · Sequence Polaroid Photos Expand Interaction · Poster
 
 <img src="../../../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 014 · Sequence Polaroid Photos Expand Interaction](../../appsites/014/DESIGN.md)
+- Poster · [App Sites 3141988644 · Sequence Polaroid Photos Expand Interaction](../../references/3141988644/DESIGN.md)
 
 As the user scrolls down the page, individual polaroid-style photos scattered vertically across the screen move and rotate to converge into a tightly grouped stack. The animation is scroll-linked, scrubbed frame-by-frame with page scrolling, giving a tactile feel as team photos collapse neatly above the text section.
 

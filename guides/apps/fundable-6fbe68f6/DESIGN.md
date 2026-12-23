@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Fundable Header Logos Reveal Spin Animation](../../appsites/059/DESIGN.md)
+### [Fundable Header Logos Reveal Spin Animation](../../references/3780109292/DESIGN.md)
 
 [<img src="../../../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#DDE244` `#AAAA38` `#D9E244`
 
 ## All examples
 
-- [App Sites 059 · Fundable Header Logos Reveal Spin Animation](../../appsites/059/DESIGN.md) · [Video](../../../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/video.mp4)
+- [App Sites 3780109292 · Fundable Header Logos Reveal Spin Animation](../../references/3780109292/DESIGN.md) · [Video](../../../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 0502 · Sunlit Watch Dial Scroll · Poster
+# Shots 1960830538 · Sunlit Watch Dial Scroll · Poster
 
 <img src="../../../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0502 · Sunlit Watch Dial Scroll](../../shots/0502/DESIGN.md)
+- Poster · [Shots 1960830538 · Sunlit Watch Dial Scroll](../../references/1960830538/DESIGN.md)
 
 This interaction showcases a watchOS interface where scrolling or scrubbing through time dynamically updates the UI. As the time changes, the background color morphs from deep night blue to vibrant daylight yellows and warm sunset oranges. Simultaneously, a sun icon glides along an illuminated arc, rotating and casting a soft glow, while the digital time badge updates in real-time to reflect the selected hour.
 

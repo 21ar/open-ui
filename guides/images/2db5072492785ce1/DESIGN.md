@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [fatty15](../../apps/fatty15-cd8579c1/DESIGN.md)
-- Supporting image · [Motion 099 · fatty15 by Design Dept®](../../motion/099/DESIGN.md)
+- Supporting image · [Motion 4210458294 · fatty15 by Design Dept®](../../references/4210458294/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

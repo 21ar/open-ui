@@ -1,4 +1,4 @@
-# Shots 1271 · Dunzo Splash · Poster
+# Shots 1466999630 · Dunzo Splash · Poster
 
 <img src="../../../library/by-app/Dunzo/shots/1271-dunzo-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1271 · Dunzo Splash](../../shots/1271/DESIGN.md)
+- Poster · [Shots 1466999630 · Dunzo Splash](../../references/1466999630/DESIGN.md)
 
 Upon launching the app, a dark splash screen displays the central green Dunzo logo. Four hand-drawn style grocery illustrations, a milk carton, a carrot, an apple, and a banana, orbit slowly around the logo in a circular path. The central logo subtly pulses in scale, while tiny green particle dots float and rotate in the background, creating a dynamic and engaging waiting experience.
 

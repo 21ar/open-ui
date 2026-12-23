@@ -8,6 +8,8 @@
 
 FitWoody acts as a daily recovery coach using Apple Watch data to track sleep and readiness scores. The app features sequential checklist items that slide into view and health icons that scale up with springy circular animations during onboarding.
 
+**OpenUI reference:** 2231819109
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 3.23 s
@@ -16,13 +18,13 @@ Icon (2) · Loading (2) · Onboarding (2) · Setup (2) · Stagger (2) · Fade (1
 
 ## Patterns to study
 
-### [FitWoody Analysis Icon Scale Pulse Circular Rotation Animation](../../shots/1675/DESIGN.md)
+### [FitWoody Analysis Icon Scale Pulse Circular Rotation Animation](../../references/1519686965/DESIGN.md)
 
 [<img src="../../../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/video.mp4)
 
 Upon entering the analysis screen, a circular network of health icons animates in. The icons scale up sequentially with a springy bounce along a dotted circular path, pulsing gently to indicate data preparation.
 
-### [FitWoody Onboarding Progress Text Slide In Animation](../../shots/1673/DESIGN.md)
+### [FitWoody Onboarding Progress Text Slide In Animation](../../references/1502536767/DESIGN.md)
 
 [<img src="../../../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#FDFBFC` `#FCFAFB` `#F7F4F4`
 
 ## All examples
 
-- [Shots 1675 · FitWoody Analysis Icon Scale Pulse Circular Rotation Animation](../../shots/1675/DESIGN.md) · [Video](../../../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/video.mp4)
-- [Shots 1673 · FitWoody Onboarding Progress Text Slide In Animation](../../shots/1673/DESIGN.md) · [Video](../../../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/video.mp4)
+- [Shots 1519686965 · FitWoody Analysis Icon Scale Pulse Circular Rotation Animation](../../references/1519686965/DESIGN.md) · [Video](../../../library/by-app/FitWoody/shots/1675-fitwoody-analysis-icon-scale-pulse-circular-rotation-animation/video.mp4)
+- [Shots 1502536767 · FitWoody Onboarding Progress Text Slide In Animation](../../references/1502536767/DESIGN.md) · [Video](../../../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/video.mp4)

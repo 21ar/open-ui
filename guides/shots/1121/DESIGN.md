@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1121)
+[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1170339370)
 
-# Shots 1121 · Stompers Pack Tear and Pick Interaction
+# Shots 1170339370 · Stompers Pack Tear and Pick Interaction
 
 [<img src="../../../library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stompers/shots/1121-stompers-pack-tear-and-pick-interaction/video.mp4)
 

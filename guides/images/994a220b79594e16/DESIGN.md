@@ -1,4 +1,4 @@
-# Shots 1382 · Family Wallet Card Morph to Screen Transition · Poster
+# Shots 1379546130 · Family Wallet Card Morph to Screen Transition · Poster
 
 <img src="../../../library/by-app/Family/shots/1382-family-wallet-card-morph-to-screen-transition/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1382 · Family Wallet Card Morph to Screen Transition](../../shots/1382/DESIGN.md)
+- Poster · [Shots 1379546130 · Family Wallet Card Morph to Screen Transition](../../references/1379546130/DESIGN.md)
 
 Tapping the overflow menu on a wallet card triggers a shared element morph transition, expanding the card into a top banner while options slide up below. Tapping the close button collapses the view back into its precise card position on the grid with organic spring physics. Subsequently, tapping the card body transitions directly into the wallet token balance view.
 

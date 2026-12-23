@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [TheCookies](../../apps/thecookies-ec71ff0b/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-095)
+[Open UI](../../../README.md) · [TheCookies](../../apps/thecookies-ec71ff0b/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4416080441)
 
-# Motion 095 · TheCookies by Reliquia Studio
+# Motion 4416080441 · TheCookies by Reliquia Studio
 
 [<img src="../../../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/video.mp4)
 

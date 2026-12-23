@@ -1,4 +1,4 @@
-# Shots 1295 · Honk Find Someone Profile Stats Carousel Interaction · Poster
+# Shots 1063065938 · Honk Find Someone Profile Stats Carousel Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1295-honk-find-someone-profile-stats-carousel-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1295 · Honk Find Someone Profile Stats Carousel Interaction](../../shots/1295/DESIGN.md)
+- Poster · [Shots 1063065938 · Honk Find Someone Profile Stats Carousel Interaction](../../references/1063065938/DESIGN.md)
 
 Upon tapping the &#x27;Find&#x27; button, a searching screen with floating particles and shifting gradients appears. Once a match is found, the user&#x27;s avatar scales up, surrounded by a circular countdown timer. Simultaneously, a purple card slides up from the bottom, automatically cycling through the match&#x27;s profile stats (bio, join date, interests, location) via a horizontal sliding carousel. When the timer completes, the screen transitions smoothly into the active chat interface.
 

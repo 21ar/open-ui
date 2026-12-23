@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Coinbase by Koto](../../motion/073/DESIGN.md)
+### [Coinbase by Koto](../../references/4624788832/DESIGN.md)
 
 [<img src="../../../library/by-app/Coinbase/motion/073-coinbase-by-koto/image-2.png" width="184" alt="Reference">](../../../library/by-app/Coinbase/motion/073-coinbase-by-koto/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#06090B` `#060909` `#0452F7`
 
 ## All examples
 
-- [Motion 073 · Coinbase by Koto](../../motion/073/DESIGN.md) · [Video](../../../library/by-app/Coinbase/motion/073-coinbase-by-koto/video.mp4)
+- [Motion 4624788832 · Coinbase by Koto](../../references/4624788832/DESIGN.md) · [Video](../../../library/by-app/Coinbase/motion/073-coinbase-by-koto/video.mp4)

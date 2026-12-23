@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1697)
+[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1373445134)
 
-# Shots 1697 · Namma Yatri Book Cab 3D Animation
+# Shots 1373445134 · Namma Yatri Book Cab 3D Animation
 
 [<img src="../../../library/by-app/Namma%20Yatri/shots/1697-namma-yatri-book-cab-3d-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Namma%20Yatri/shots/1697-namma-yatri-book-cab-3d-animation/video.mp4)
 

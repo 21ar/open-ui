@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stuff](../../apps/stuff-226d042d/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0800)
+[Open UI](../../../README.md) · [Stuff](../../apps/stuff-226d042d/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1571425841)
 
-# Shots 0800 · Stuff Intro Animated Checkbox
+# Shots 1571425841 · Stuff Intro Animated Checkbox
 
 [<img src="../../../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stuff/shots/0800-stuff-intro-animated-checkbox/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-2066)
+[Open UI](../../../README.md) · [Recollect](../../apps/recollect-10215d76/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1595844694)
 
-# Shots 2066 · Recollect Value Prop Morph Interaction
+# Shots 1595844694 · Recollect Value Prop Morph Interaction
 
 [<img src="../../../library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/video.mp4)
 

@@ -14,7 +14,7 @@ Cream (1) · Custom Typeface (1) · Food (1) · Identity (1) · Logo (1) · Oran
 
 ## Patterns to study
 
-### [Dough Eyes by Love and Money](../../motion/098/DESIGN.md)
+### [Dough Eyes by Love and Money](../../references/4963435899/DESIGN.md)
 
 [<img src="../../../library/by-app/Dough%20Eyes/motion/098-dough-eyes-by-loveandmoney/image-2.png" width="184" alt="Reference">](../../../library/by-app/Dough%20Eyes/motion/098-dough-eyes-by-loveandmoney/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#D43B2B` `#E9B494` `#916049`
 
 ## All examples
 
-- [Motion 098 · Dough Eyes by Love and Money](../../motion/098/DESIGN.md) · [Video](../../../library/by-app/Dough%20Eyes/motion/098-dough-eyes-by-loveandmoney/video.mp4)
+- [Motion 4963435899 · Dough Eyes by Love and Money](../../references/4963435899/DESIGN.md) · [Video](../../../library/by-app/Dough%20Eyes/motion/098-dough-eyes-by-loveandmoney/video.mp4)

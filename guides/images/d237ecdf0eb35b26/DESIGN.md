@@ -1,4 +1,4 @@
-# Shots 0438 · Telegram Pull Up to Jump Channel Interaction · Poster
+# Shots 1031079627 · Telegram Pull Up to Jump Channel Interaction · Poster
 
 <img src="../../../library/by-app/Telegram/shots/0438-telegram-pull-up-to-jump-channel-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0438 · Telegram Pull Up to Jump Channel Interaction](../../shots/0438/DESIGN.md)
+- Poster · [Shots 1031079627 · Telegram Pull Up to Jump Channel Interaction](../../references/1031079627/DESIGN.md)
 
 When a user reaches the bottom of a Telegram channel and continues to drag upwards, an overscroll interaction is triggered. A green drawer slides up from the bottom of the screen, revealing a circular badge with an upward-pointing arrow. As the user pulls further, the arrow morphs into the avatar of the next unread channel, accompanied by its name and unread count, while the instructional text updates dynamically. Releasing the drag triggers a smooth slide transition that dismisses the current channel and loads the next unread channel.
 

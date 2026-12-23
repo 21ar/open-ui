@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-0001)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1732543552)
 
-# Shots 0001 · Airbnb Slider
+# Shots 1732543552 · Airbnb Slider
 
 [<img src="../../../library/by-app/Airbnb/shots/0001-airbnb-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/0001-airbnb-slider/video.mp4)
 

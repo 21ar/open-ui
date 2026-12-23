@@ -1,4 +1,4 @@
-# Shots 1248 · Edits Stickies Fab Morph Interaction · Poster
+# Shots 1044706821 · Edits Stickies Fab Morph Interaction · Poster
 
 <img src="../../../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1248 · Edits Stickies Fab Morph Interaction](../../shots/1248/DESIGN.md)
+- Poster · [Shots 1044706821 · Edits Stickies Fab Morph Interaction](../../references/1044706821/DESIGN.md)
 
 Tapping the bottom-right floating action button triggers a morphing transition that expands the button into a centered sticky note card. Simultaneously, the background dims and the system keyboard slides up. Tapping the top-right color icon cycles the card&#x27;s background color with a quick, clean transition.
 

@@ -1,4 +1,4 @@
-# Shots 1226 · CapWords Snap Mask Interaction · Poster
+# Shots 1123114046 · CapWords Snap Mask Interaction · Poster
 
 <img src="../../../library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1226 · CapWords Snap Mask Interaction](../../shots/1226/DESIGN.md)
+- Poster · [Shots 1123114046 · CapWords Snap Mask Interaction](../../references/1123114046/DESIGN.md)
 
 Upon tapping the shutter button, the camera interface transitions into a selection state. A bottom sheet containing action buttons slides up from the bottom with a smooth spring. Simultaneously, a gold particle-dust scanning effect sweeps from the bottom of the ice cream cone to the top, leaving a clean mask outline around the object. The background subtly dims to focus attention on the isolated subject.
 

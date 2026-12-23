@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0843)
+[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1023799728)
 
-# Shots 0843 · MD Vinyl Widgets Carousel Animation
+# Shots 1023799728 · MD Vinyl Widgets Carousel Animation
 
 [<img src="../../../library/by-app/MD%20Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Vinyl/shots/0843-md-vinyl-widgets-carousel-animation/video.mp4)
 

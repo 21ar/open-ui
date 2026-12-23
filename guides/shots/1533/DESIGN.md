@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1533)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1540973130)
 
-# Shots 1533 · Apple Photographic Styles Carousel Swipe Interaction
+# Shots 1540973130 · Apple Photographic Styles Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/1533-apple-photographic-styles-carousel-swipe-interaction/video.mp4)
 

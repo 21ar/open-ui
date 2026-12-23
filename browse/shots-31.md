@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/video.mp4"><img src="../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-firstclub-6f450057.md"><strong>FirstClub</strong></a><br><a href="../browse/shots-31.md#entry-1536">FirstClub Intro Button Progress Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4"><img src="../library/by-app/OpenTable/shots/1534-opentable-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opentable-1b1d779e.md"><strong>OpenTable</strong></a><br><a href="../browse/shots-31.md#entry-1534">OpenTable Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4"><img src="../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tide-guide-26e292d2.md"><strong>Tide Guide</strong></a><br><a href="../browse/shots-31.md#entry-1531">Tide Guide Pricing Sheet Value Prop Slide Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4"><img src="../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cassette-a0138b1e.md"><strong>Cassette</strong></a><br><a href="../browse/shots-31.md#entry-1529">Cassette Pick VHS Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/video.mp4"><img src="../library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-31.md#entry-1527">Instagram Hold Drag Gesture Tooltip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/video.mp4"><img src="../library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-discord-bccc14ee.md"><strong>Discord</strong></a><br><a href="../browse/shots-31.md#entry-1198">Discord Allow Notifications Hand Tooltip Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/video.mp4"><img src="../library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-polaroid-31795d24.md"><strong>Polaroid</strong></a><br><a href="../browse/shots-31.md#entry-1175">Polaroid Select Film Double Navigation Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Weather/shots/0110-not-boring-weather-temperature-slider/video.mp4"><img src="../library/by-app/Not%20Boring%20Weather/shots/0110-not-boring-weather-temperature-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-weather-9a3b2e9f.md"><strong>Not Boring Weather</strong></a><br><a href="../browse/shots-31.md#entry-0110">Not Boring Weather Temperature Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-31.md#entry-0995">Gentler Streak Activity Recap Days Showed Up</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-31.md#entry-0993">Gentler Streak Activity Recap Fuel Burnt</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-31.md#entry-0984">Brilliant Koji Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0942-shuteye-program-value-prop-cards-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0942-shuteye-program-value-prop-cards-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-31.md#entry-0942">ShutEye Program Value Prop Cards Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0918-apple-messages-send-with-love-animation/video.mp4"><img src="../library/by-app/Messages/shots/0918-apple-messages-send-with-love-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-31.md#entry-0918">Apple Messages Send With Love Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-0915">Fitness Wrapped Into Circle Icon Formation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-0909">Fitness Wrapped Steps Count Up Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-0906">Fitness Wrapped Minutes Count Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/video.mp4"><img src="../library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-31.md#entry-0902">Reddit Recap Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-31.md#entry-0876">Duolingo Button Tactile Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-31.md#entry-0852">Revolut Welcome Personalized 3D Card Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/video.mp4"><img src="../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-31.md#entry-0840">Google Chrome Drag Tabs to Arrange Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-31.md#entry-0822">Apple Swipe Up to Delete Wallpaper Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/video.mp4"><img src="../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unsplash-3dbf566e.md"><strong>Unsplash</strong></a><br><a href="../browse/shots-31.md#entry-0802">Unsplash Long Press Download Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Daze/shots/0761-daze-intro-animation/video.mp4"><img src="../library/by-app/Daze/shots/0761-daze-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-daze-d2612687.md"><strong>Daze</strong></a><br><a href="../browse/shots-31.md#entry-0761">Daze Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ClearPro/shots/0085-clearpro-splash/video.mp4"><img src="../library/by-app/ClearPro/shots/0085-clearpro-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clearpro-e58c15a0.md"><strong>ClearPro</strong></a><br><a href="../browse/shots-31.md#entry-0085">ClearPro Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/video.mp4"><img src="../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-firstclub-6f450057.md"><strong>FirstClub</strong></a><br><a href="../browse/shots-31.md#entry-1618339023">FirstClub Intro Button Progress Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4"><img src="../library/by-app/OpenTable/shots/1534-opentable-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opentable-1b1d779e.md"><strong>OpenTable</strong></a><br><a href="../browse/shots-31.md#entry-1479657722">OpenTable Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4"><img src="../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tide-guide-26e292d2.md"><strong>Tide Guide</strong></a><br><a href="../browse/shots-31.md#entry-1822296839">Tide Guide Pricing Sheet Value Prop Slide Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4"><img src="../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cassette-a0138b1e.md"><strong>Cassette</strong></a><br><a href="../browse/shots-31.md#entry-1936996608">Cassette Pick VHS Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/video.mp4"><img src="../library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-31.md#entry-1332260464">Instagram Hold Drag Gesture Tooltip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/video.mp4"><img src="../library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-discord-bccc14ee.md"><strong>Discord</strong></a><br><a href="../browse/shots-31.md#entry-1660674655">Discord Allow Notifications Hand Tooltip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/video.mp4"><img src="../library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-polaroid-31795d24.md"><strong>Polaroid</strong></a><br><a href="../browse/shots-31.md#entry-1854872507">Polaroid Select Film Double Navigation Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Weather/shots/0110-not-boring-weather-temperature-slider/video.mp4"><img src="../library/by-app/Not%20Boring%20Weather/shots/0110-not-boring-weather-temperature-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-weather-9a3b2e9f.md"><strong>Not Boring Weather</strong></a><br><a href="../browse/shots-31.md#entry-1672866322">Not Boring Weather Temperature Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-31.md#entry-1728613595">Gentler Streak Activity Recap Days Showed Up</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-31.md#entry-1490828040">Gentler Streak Activity Recap Fuel Burnt</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/video.mp4"><img src="../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-31.md#entry-1934970719">Brilliant Koji Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0942-shuteye-program-value-prop-cards-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0942-shuteye-program-value-prop-cards-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-31.md#entry-1950878170">ShutEye Program Value Prop Cards Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0918-apple-messages-send-with-love-animation/video.mp4"><img src="../library/by-app/Messages/shots/0918-apple-messages-send-with-love-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-31.md#entry-1010327586">Apple Messages Send With Love Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-1311617203">Fitness Wrapped Into Circle Icon Formation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-1411828184">Fitness Wrapped Steps Count Up Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4"><img src="../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-wrapped-af42c040.md"><strong>Fitness Wrapped</strong></a><br><a href="../browse/shots-31.md#entry-1401802095">Fitness Wrapped Minutes Count Up Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/video.mp4"><img src="../library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-31.md#entry-1974009319">Reddit Recap Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-31.md#entry-1737040752">Duolingo Button Tactile Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-31.md#entry-1670310540">Revolut Welcome Personalized 3D Card Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/video.mp4"><img src="../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-31.md#entry-1405450282">Google Chrome Drag Tabs to Arrange Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-31.md#entry-1632610313">Apple Swipe Up to Delete Wallpaper Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/video.mp4"><img src="../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unsplash-3dbf566e.md"><strong>Unsplash</strong></a><br><a href="../browse/shots-31.md#entry-1928029188">Unsplash Long Press Download Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Daze/shots/0761-daze-intro-animation/video.mp4"><img src="../library/by-app/Daze/shots/0761-daze-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-daze-d2612687.md"><strong>Daze</strong></a><br><a href="../browse/shots-31.md#entry-1797777527">Daze Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ClearPro/shots/0085-clearpro-splash/video.mp4"><img src="../library/by-app/ClearPro/shots/0085-clearpro-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clearpro-e58c15a0.md"><strong>ClearPro</strong></a><br><a href="../browse/shots-31.md#entry-1237294897">ClearPro Splash</a></td></tr>
 </table>
 
 [1](shots.md)　 [28](shots-28.md)　 [29](shots-29.md)　 [30](shots-30.md)　 **31**　 [32](shots-32.md)　 [33](shots-33.md)　 [34](shots-34.md)　 [91](shots-91.md)
 
-## Entry 1536
+<a id="entry-1536"></a>
+## Entry 1618339023
 
 **FirstClub Intro Button Progress Animation**　 ·　 [Play video](../library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/video.mp4)　 ·　 2000 × 2000　 ·　 22.1 s
 
-[Design guide](../guides/shots/1536/DESIGN.md) · [App design](../guides/apps/firstclub-6f450057/DESIGN.md)
+[Design guide](../guides/references/1618339023/DESIGN.md) · [App design](../guides/apps/firstclub-6f450057/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FirstClub Intro Button Progress Animation” for my current project. Read Shots ID 1536 in library/index/shots.json and inspect library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/video.mp4. Review guides/shots/1536/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FirstClub Intro Button Progress Animation” for my current project. Look up OpenUI reference 1618339023 in library/index/shots.json and inspect library/by-app/FirstClub/shots/1536-firstclub-intro-button-progress-animation/video.mp4. Review guides/references/1618339023/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This onboarding sequence utilizes a primary CTA button as a visual timer. A gree
 
 </details>
 
-## Entry 1534
+<a id="entry-1534"></a>
+## Entry 1479657722
 
 **OpenTable Splash**　 ·　 [Play video](../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.7 s
 
-[Design guide](../guides/shots/1534/DESIGN.md) · [App design](../guides/apps/opentable-1b1d779e/DESIGN.md)
+[Design guide](../guides/references/1479657722/DESIGN.md) · [App design](../guides/apps/opentable-1b1d779e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenTable Splash” for my current project. Read Shots ID 1534 in library/index/shots.json and inspect library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4. Review guides/shots/1534/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenTable Splash” for my current project. Look up OpenUI reference 1479657722 in library/index/shots.json and inspect library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4. Review guides/references/1479657722/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The app opens with a solid red splash screen featuring the white OpenTable logo.
 
 </details>
 
-## Entry 1531
+<a id="entry-1531"></a>
+## Entry 1822296839
 
 **Tide Guide Pricing Sheet Value Prop Slide Interaction**　 ·　 [Play video](../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/1531/DESIGN.md) · [App design](../guides/apps/tide-guide-26e292d2/DESIGN.md)
+[Design guide](../guides/references/1822296839/DESIGN.md) · [App design](../guides/apps/tide-guide-26e292d2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tide Guide Pricing Sheet Value Prop Slide Interaction” for my current project. Read Shots ID 1531 in library/index/shots.json and inspect library/by-app/Tide Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4. Review guides/shots/1531/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tide Guide Pricing Sheet Value Prop Slide Interaction” for my current project. Look up OpenUI reference 1822296839 in library/index/shots.json and inspect library/by-app/Tide Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4. Review guides/references/1822296839/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction features a horizontal carousel within a subscription pricing sh
 
 </details>
 
-## Entry 1529
+<a id="entry-1529"></a>
+## Entry 1936996608
 
 **Cassette Pick VHS Slide Interaction**　 ·　 [Play video](../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/1529/DESIGN.md) · [App design](../guides/apps/cassette-a0138b1e/DESIGN.md)
+[Design guide](../guides/references/1936996608/DESIGN.md) · [App design](../guides/apps/cassette-a0138b1e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cassette Pick VHS Slide Interaction” for my current project. Read Shots ID 1529 in library/index/shots.json and inspect library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4. Review guides/shots/1529/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cassette Pick VHS Slide Interaction” for my current project. Look up OpenUI reference 1936996608 in library/index/shots.json and inspect library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4. Review guides/references/1936996608/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ When a user taps a VHS tape card from the grid, the card animates upwards, rotat
 
 </details>
 
-## Entry 1527
+<a id="entry-1527"></a>
+## Entry 1332260464
 
 **Instagram Hold Drag Gesture Tooltip Animation**　 ·　 [Play video](../library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 13.2 s
 
-[Design guide](../guides/shots/1527/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1332260464/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Hold Drag Gesture Tooltip Animation” for my current project. Read Shots ID 1527 in library/index/shots.json and inspect library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/video.mp4. Review guides/shots/1527/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Hold Drag Gesture Tooltip Animation” for my current project. Look up OpenUI reference 1332260464 in library/index/shots.json and inspect library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/video.mp4. Review guides/references/1332260464/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ An educational gesture tooltip displays a animated hand icon demonstrating verti
 
 </details>
 
-## Entry 1198
+<a id="entry-1198"></a>
+## Entry 1660674655
 
 **Discord Allow Notifications Hand Tooltip Animation**　 ·　 [Play video](../library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1198/DESIGN.md) · [App design](../guides/apps/discord-bccc14ee/DESIGN.md)
+[Design guide](../guides/references/1660674655/DESIGN.md) · [App design](../guides/apps/discord-bccc14ee/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Discord Allow Notifications Hand Tooltip Animation” for my current project. Read Shots ID 1198 in library/index/shots.json and inspect library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/video.mp4. Review guides/shots/1198/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Discord Allow Notifications Hand Tooltip Animation” for my current project. Look up OpenUI reference 1660674655 in library/index/shots.json and inspect library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/video.mp4. Review guides/references/1660674655/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction features a playful, looping idle animation designed to guide us
 
 </details>
 
-## Entry 1175
+<a id="entry-1175"></a>
+## Entry 1854872507
 
 **Polaroid Select Film Double Navigation Interaction**　 ·　 [Play video](../library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1175/DESIGN.md) · [App design](../guides/apps/polaroid-31795d24/DESIGN.md)
+[Design guide](../guides/references/1854872507/DESIGN.md) · [App design](../guides/apps/polaroid-31795d24/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Polaroid Select Film Double Navigation Interaction” for my current project. Read Shots ID 1175 in library/index/shots.json and inspect library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/video.mp4. Review guides/shots/1175/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Polaroid Select Film Double Navigation Interaction” for my current project. Look up OpenUI reference 1854872507 in library/index/shots.json and inspect library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/video.mp4. Review guides/references/1854872507/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ This interaction showcases a horizontal text picker for selecting film layouts (
 
 </details>
 
-## Entry 0110
+<a id="entry-0110"></a>
+## Entry 1672866322
 
 **Not Boring Weather Temperature Slider**　 ·　 [Play video](../library/by-app/Not%20Boring%20Weather/shots/0110-not-boring-weather-temperature-slider/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0110/DESIGN.md) · [App design](../guides/apps/not-boring-weather-9a3b2e9f/DESIGN.md)
+[Design guide](../guides/references/1672866322/DESIGN.md) · [App design](../guides/apps/not-boring-weather-9a3b2e9f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Weather Temperature Slider” for my current project. Read Shots ID 0110 in library/index/shots.json and inspect library/by-app/Not Boring Weather/shots/0110-not-boring-weather-temperature-slider/video.mp4. Review guides/shots/0110/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Weather Temperature Slider” for my current project. Look up OpenUI reference 1672866322 in library/index/shots.json and inspect library/by-app/Not Boring Weather/shots/0110-not-boring-weather-temperature-slider/video.mp4. Review guides/references/1672866322/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This interaction showcases the temperature scrubbing experience in the Not Borin
 
 </details>
 
-## Entry 0995
+<a id="entry-0995"></a>
+## Entry 1728613595
 
 **Gentler Streak Activity Recap Days Showed Up**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0995/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1728613595/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Days Showed Up” for my current project. Read Shots ID 0995 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/video.mp4. Review guides/shots/0995/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Days Showed Up” for my current project. Look up OpenUI reference 1728613595 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0995-gentler-streak-activity-recap-days-showed-up/video.mp4. Review guides/references/1728613595/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The interaction begins with a blank story template that quickly populates with f
 
 </details>
 
-## Entry 0993
+<a id="entry-0993"></a>
+## Entry 1490828040
 
 **Gentler Streak Activity Recap Fuel Burnt**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0993/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1490828040/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Fuel Burnt” for my current project. Read Shots ID 0993 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/video.mp4. Review guides/shots/0993/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Recap Fuel Burnt” for my current project. Look up OpenUI reference 1490828040 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0993-gentler-streak-activity-recap-fuel-burnt/video.mp4. Review guides/references/1490828040/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This interaction showcases a year-end activity recap sequence. Tapping advances 
 
 </details>
 
-## Entry 0984
+<a id="entry-0984"></a>
+## Entry 1934970719
 
 **Brilliant Koji Intro Animation**　 ·　 [Play video](../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/0984/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1934970719/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Intro Animation” for my current project. Read Shots ID 0984 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/video.mp4. Review guides/shots/0984/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Koji Intro Animation” for my current project. Look up OpenUI reference 1934970719 in library/index/shots.json and inspect library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/video.mp4. Review guides/references/1934970719/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The onboarding flow begins with four green dots falling into a dark puddle, whic
 
 </details>
 
-## Entry 0942
+<a id="entry-0942"></a>
+## Entry 1950878170
 
 **ShutEye Program Value Prop Cards Animation**　 ·　 [Play video](../library/by-app/ShutEye/shots/0942-shuteye-program-value-prop-cards-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.1 s
 
-[Design guide](../guides/shots/0942/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1950878170/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Program Value Prop Cards Animation” for my current project. Read Shots ID 0942 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0942-shuteye-program-value-prop-cards-animation/video.mp4. Review guides/shots/0942/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Program Value Prop Cards Animation” for my current project. Look up OpenUI reference 1950878170 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0942-shuteye-program-value-prop-cards-animation/video.mp4. Review guides/references/1950878170/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interaction begins with a seamless transition from a dark splash screen wher
 
 </details>
 
-## Entry 0918
+<a id="entry-0918"></a>
+## Entry 1010327586
 
 **Apple Messages Send With Love Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0918-apple-messages-send-with-love-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0918/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1010327586/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Love Animation” for my current project. Read Shots ID 0918 in library/index/shots.json and inspect library/by-app/Messages/shots/0918-apple-messages-send-with-love-animation/video.mp4. Review guides/shots/0918/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Love Animation” for my current project. Look up OpenUI reference 1010327586 in library/index/shots.json and inspect library/by-app/Messages/shots/0918-apple-messages-send-with-love-animation/video.mp4. Review guides/references/1010327586/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This full-screen message effect in Apple Messages triggers a massive 3D heart th
 
 </details>
 
-## Entry 0915
+<a id="entry-0915"></a>
+## Entry 1311617203
 
 **Fitness Wrapped Into Circle Icon Formation Animation**　 ·　 [Play video](../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0915/DESIGN.md) · [App design](../guides/apps/fitness-wrapped-af42c040/DESIGN.md)
+[Design guide](../guides/references/1311617203/DESIGN.md) · [App design](../guides/apps/fitness-wrapped-af42c040/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fitness Wrapped Into Circle Icon Formation Animation” for my current project. Read Shots ID 0915 in library/index/shots.json and inspect library/by-app/Fitness Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4. Review guides/shots/0915/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fitness Wrapped Into Circle Icon Formation Animation” for my current project. Look up OpenUI reference 1311617203 in library/index/shots.json and inspect library/by-app/Fitness Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4. Review guides/references/1311617203/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ Trust, Engagement
 
 </details>
 
-## Entry 0909
+<a id="entry-0909"></a>
+## Entry 1411828184
 
 **Fitness Wrapped Steps Count Up Animation**　 ·　 [Play video](../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0909/DESIGN.md) · [App design](../guides/apps/fitness-wrapped-af42c040/DESIGN.md)
+[Design guide](../guides/references/1411828184/DESIGN.md) · [App design](../guides/apps/fitness-wrapped-af42c040/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fitness Wrapped Steps Count Up Animation” for my current project. Read Shots ID 0909 in library/index/shots.json and inspect library/by-app/Fitness Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4. Review guides/shots/0909/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fitness Wrapped Steps Count Up Animation” for my current project. Look up OpenUI reference 1411828184 in library/index/shots.json and inspect library/by-app/Fitness Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4. Review guides/references/1411828184/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ Upon loading, a large step counter rapidly cycles through numbers with a heavy v
 
 </details>
 
-## Entry 0906
+<a id="entry-0906"></a>
+## Entry 1401802095
 
 **Fitness Wrapped Minutes Count Up Animation**　 ·　 [Play video](../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0906/DESIGN.md) · [App design](../guides/apps/fitness-wrapped-af42c040/DESIGN.md)
+[Design guide](../guides/references/1401802095/DESIGN.md) · [App design](../guides/apps/fitness-wrapped-af42c040/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fitness Wrapped Minutes Count Up Animation” for my current project. Read Shots ID 0906 in library/index/shots.json and inspect library/by-app/Fitness Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4. Review guides/shots/0906/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fitness Wrapped Minutes Count Up Animation” for my current project. Look up OpenUI reference 1401802095 in library/index/shots.json and inspect library/by-app/Fitness Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4. Review guides/references/1401802095/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ This interaction showcases a fitness recap story screen where a major statistic 
 
 </details>
 
-## Entry 0902
+<a id="entry-0902"></a>
+## Entry 1974009319
 
 **Reddit Recap Story Interaction**　 ·　 [Play video](../library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 20.5 s
 
-[Design guide](../guides/shots/0902/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/references/1974009319/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Recap Story Interaction” for my current project. Read Shots ID 0902 in library/index/shots.json and inspect library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/video.mp4. Review guides/shots/0902/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Recap Story Interaction” for my current project. Look up OpenUI reference 1974009319 in library/index/shots.json and inspect library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/video.mp4. Review guides/references/1974009319/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ This interaction showcases the Reddit Recap experience, utilizing a story format
 
 </details>
 
-## Entry 0876
+<a id="entry-0876"></a>
+## Entry 1737040752
 
 **Duolingo Button Tactile Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0876/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1737040752/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Button Tactile Interaction” for my current project. Read Shots ID 0876 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/video.mp4. Review guides/shots/0876/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Button Tactile Interaction” for my current project. Look up OpenUI reference 1737040752 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0876-duolingo-button-tactile-interaction/video.mp4. Review guides/references/1737040752/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ When the user taps the Keep Learning button, it physically compresses downwards,
 
 </details>
 
-## Entry 0852
+<a id="entry-0852"></a>
+## Entry 1670310540
 
 **Revolut Welcome Personalized 3D Card Flip Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0852/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1670310540/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Personalized 3D Card Flip Animation” for my current project. Read Shots ID 0852 in library/index/shots.json and inspect library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/video.mp4. Review guides/shots/0852/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Welcome Personalized 3D Card Flip Animation” for my current project. Look up OpenUI reference 1670310540 in library/index/shots.json and inspect library/by-app/Revolut/shots/0852-revolut-welcome-personalized-3d-card-flip-animation/video.mp4. Review guides/references/1670310540/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ On the Revolut &lt;18 welcome screen, a yellow card is displayed in a 3D perspec
 
 </details>
 
-## Entry 0840
+<a id="entry-0840"></a>
+## Entry 1405450282
 
 **Google Chrome Drag Tabs to Arrange Interaction**　 ·　 [Play video](../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0840/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1405450282/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Drag Tabs to Arrange Interaction” for my current project. Read Shots ID 0840 in library/index/shots.json and inspect library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/video.mp4. Review guides/shots/0840/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Drag Tabs to Arrange Interaction” for my current project. Look up OpenUI reference 1405450282 in library/index/shots.json and inspect library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/video.mp4. Review guides/references/1405450282/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ In Google Chrome&#x27;s tab switcher, users can long-press and drag a tab card t
 
 </details>
 
-## Entry 0822
+<a id="entry-0822"></a>
+## Entry 1632610313
 
 **Apple Swipe Up to Delete Wallpaper Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0822/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1632610313/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Swipe Up to Delete Wallpaper Interaction” for my current project. Read Shots ID 0822 in library/index/shots.json and inspect library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/video.mp4. Review guides/shots/0822/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Swipe Up to Delete Wallpaper Interaction” for my current project. Look up OpenUI reference 1632610313 in library/index/shots.json and inspect library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/video.mp4. Review guides/references/1632610313/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ In the iOS Lock Screen customization gallery, users can swipe up on a wallpaper 
 
 </details>
 
-## Entry 0802
+<a id="entry-0802"></a>
+## Entry 1928029188
 
 **Unsplash Long Press Download Interaction**　 ·　 [Play video](../library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0802/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
+[Design guide](../guides/references/1928029188/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unsplash Long Press Download Interaction” for my current project. Read Shots ID 0802 in library/index/shots.json and inspect library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/video.mp4. Review guides/shots/0802/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unsplash Long Press Download Interaction” for my current project. Look up OpenUI reference 1928029188 in library/index/shots.json and inspect library/by-app/Unsplash/shots/0802-unsplash-long-press-download-interaction/video.mp4. Review guides/references/1928029188/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ When a user long-presses an image to reveal quick actions and then drags their f
 
 </details>
 
-## Entry 0761
+<a id="entry-0761"></a>
+## Entry 1797777527
 
 **Daze Intro Animation**　 ·　 [Play video](../library/by-app/Daze/shots/0761-daze-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.8 s
 
-[Design guide](../guides/shots/0761/DESIGN.md) · [App design](../guides/apps/daze-d2612687/DESIGN.md)
+[Design guide](../guides/references/1797777527/DESIGN.md) · [App design](../guides/apps/daze-d2612687/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Daze Intro Animation” for my current project. Read Shots ID 0761 in library/index/shots.json and inspect library/by-app/Daze/shots/0761-daze-intro-animation/video.mp4. Review guides/shots/0761/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Daze Intro Animation” for my current project. Look up OpenUI reference 1797777527 in library/index/shots.json and inspect library/by-app/Daze/shots/0761-daze-intro-animation/video.mp4. Review guides/references/1797777527/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ The onboarding sequence begins with a parallax zoom through a blue sky filled wi
 
 </details>
 
-## Entry 0085
+<a id="entry-0085"></a>
+## Entry 1237294897
 
 **ClearPro Splash**　 ·　 [Play video](../library/by-app/ClearPro/shots/0085-clearpro-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/0085/DESIGN.md) · [App design](../guides/apps/clearpro-e58c15a0/DESIGN.md)
+[Design guide](../guides/references/1237294897/DESIGN.md) · [App design](../guides/apps/clearpro-e58c15a0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ClearPro Splash” for my current project. Read Shots ID 0085 in library/index/shots.json and inspect library/by-app/ClearPro/shots/0085-clearpro-splash/video.mp4. Review guides/shots/0085/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ClearPro Splash” for my current project. Look up OpenUI reference 1237294897 in library/index/shots.json and inspect library/by-app/ClearPro/shots/0085-clearpro-splash/video.mp4. Review guides/references/1237294897/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Behance](../../apps/behance-5659a8dc/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0328)
+[Open UI](../../../README.md) · [Behance](../../apps/behance-5659a8dc/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1593511360)
 
-# Shots 0328 · Behance Profile Featured Projects
+# Shots 1593511360 · Behance Profile Featured Projects
 
 [<img src="../../../library/by-app/Behance/shots/0328-behance-profile-featured-projects/image-0.png" width="260" alt="Reference">](../../../library/by-app/Behance/shots/0328-behance-profile-featured-projects/video.mp4)
 

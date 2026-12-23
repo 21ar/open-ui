@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Mailchimp](../../apps/mailchimp-af789924/DESIGN.md)
-- Supporting image · [Motion 069 · Mailchimp by COLLINS](../../motion/069/DESIGN.md)
+- Supporting image · [Motion 4039433258 · Mailchimp by COLLINS](../../references/4039433258/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

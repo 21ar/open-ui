@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0917)
+[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1151514968)
 
-# Shots 0917 · Apple Messages Send With Balloons Animation
+# Shots 1151514968 · Apple Messages Send With Balloons Animation
 
 [<img src="../../../library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/video.mp4)
 

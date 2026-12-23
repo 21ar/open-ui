@@ -8,6 +8,8 @@
 
 Sesame is a productivity app. The interactions feature pulsing circular buttons that expand into permission prompts.
 
+**OpenUI reference:** 2558920886
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 12.30 s
@@ -16,11 +18,11 @@ Button (1) · Fade (1) · Grow (1) · Icon (1) · Morph (1) · Onboarding (1) ·
 
 ## Input and response
 
-- [Shots 1672](../../shots/1672/DESIGN.md) · On the location permission onboarding screen, a small circular button at the bottom displays a pulsing location icon to draw the user&#x27;s attention.
+- [Shots 1718203181](../../references/1718203181/DESIGN.md) · On the location permission onboarding screen, a small circular button at the bottom displays a pulsing location icon to draw the user&#x27;s attention.
 
 ## Patterns to study
 
-### [Sesame Allow Location Permission Pulse Animation](../../shots/1672/DESIGN.md)
+### [Sesame Allow Location Permission Pulse Animation](../../references/1718203181/DESIGN.md)
 
 [<img src="../../../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#D4D9C7` `#DFE4D7` `#C8CFBA`
 
 ## All examples
 
-- [Shots 1672 · Sesame Allow Location Permission Pulse Animation](../../shots/1672/DESIGN.md) · [Video](../../../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4)
+- [Shots 1718203181 · Sesame Allow Location Permission Pulse Animation](../../references/1718203181/DESIGN.md) · [Video](../../../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [How We Feel](../../apps/how-we-feel-770f4fc5/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1665)
+[Open UI](../../../README.md) · [How We Feel](../../apps/how-we-feel-770f4fc5/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1010768750)
 
-# Shots 1665 · How We Feel Story Burn Fire Animation
+# Shots 1010768750 · How We Feel Story Burn Fire Animation
 
 [<img src="../../../library/by-app/How%20We%20Feel/shots/1665-how-we-feel-story-burn-fire-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/How%20We%20Feel/shots/1665-how-we-feel-story-burn-fire-animation/video.mp4)
 

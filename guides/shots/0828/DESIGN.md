@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0828)
+[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1181087494)
 
-# Shots 0828 · Pokémon TCG Pocket Cards Acquired Drop Animation
+# Shots 1181087494 · Pokémon TCG Pocket Cards Acquired Drop Animation
 
 [<img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/video.mp4)
 

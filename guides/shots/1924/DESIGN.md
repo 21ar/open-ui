@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [TikTok](../../apps/tiktok-fc49f156/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1924)
+[Open UI](../../../README.md) · [TikTok](../../apps/tiktok-fc49f156/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1239188783)
 
-# Shots 1924 · TikTok Swipe Up Coach Mark Interaction
+# Shots 1239188783 · TikTok Swipe Up Coach Mark Interaction
 
 [<img src="../../../library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/TikTok/shots/1924-tiktok-swipe-up-coach-mark-interaction/video.mp4)
 

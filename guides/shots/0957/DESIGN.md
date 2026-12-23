@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0957)
+[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1476611010)
 
-# Shots 0957 · Remy AI Chat Interaction
+# Shots 1476611010 · Remy AI Chat Interaction
 
 [<img src="../../../library/by-app/Remy%20AI/shots/0957-remy-ai-chat-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Remy%20AI/shots/0957-remy-ai-chat-interaction/video.mp4)
 

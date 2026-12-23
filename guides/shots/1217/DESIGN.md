@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1217)
+[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1876701575)
 
-# Shots 1217 · CapWords Intro Dots Animation
+# Shots 1876701575 · CapWords Intro Dots Animation
 
 [<img src="../../../library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/video.mp4)
 

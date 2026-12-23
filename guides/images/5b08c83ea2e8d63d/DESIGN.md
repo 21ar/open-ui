@@ -1,4 +1,4 @@
-# Shots 2068 · Trackables Card Morph to Screen Interaction · Poster
+# Shots 1925098757 · Trackables Card Morph to Screen Interaction · Poster
 
 <img src="../../../library/by-app/Trackables/shots/2068-trackables-card-morph-to-screen-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2068 · Trackables Card Morph to Screen Interaction](../../shots/2068/DESIGN.md)
+- Poster · [Shots 1925098757 · Trackables Card Morph to Screen Interaction](../../references/1925098757/DESIGN.md)
 
 From a dark-mode health dashboard grid, tapping any metric card smoothly expands its container bounds and corner radius to fill the screen as a detailed view. Elements such as charts, icons, and hero metrics smoothly crossfade and reposition from their preview positions to their full-screen layouts. Tapping the back button reverses the animation, shrinking the full screen gracefully back into its respective card position in the grid with fluid spring physics.
 

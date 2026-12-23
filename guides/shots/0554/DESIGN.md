@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0554)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1628931021)
 
-# Shots 0554 · Family Backup Confetti Animation
+# Shots 1628931021 · Family Backup Confetti Animation
 
 [<img src="../../../library/by-app/Family/shots/0554-family-backup-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0554-family-backup-confetti-animation/video.mp4)
 

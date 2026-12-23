@@ -1,4 +1,4 @@
-# Shots 0863 · Unwind Scenery Breathing Animation · Poster
+# Shots 1158594838 · Unwind Scenery Breathing Animation · Poster
 
 <img src="../../../library/by-app/Unwind/shots/0863-unwind-scenery-breathing-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0863 · Unwind Scenery Breathing Animation](../../shots/0863/DESIGN.md)
+- Poster · [Shots 1158594838 · Unwind Scenery Breathing Animation](../../references/1158594838/DESIGN.md)
 
 The interface features a stylized landscape with a sailboat floating on water against layered mountains. The entire illustration undergoes a continuous, slow, rhythmic pulsing motion. The sailboat gently bobs up and down, while the mountain layers expand and contract slightly, mimicking the natural pace of inhalation and exhalation. This looping idle animation serves as a calming visual guide for breathing exercises.
 

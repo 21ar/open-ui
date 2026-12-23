@@ -4,7 +4,7 @@
 
 # Google Assistant
 
-[Read DESIGN.md](../guides/apps/google-assistant-b5fd110e/DESIGN.md)
+**Reference 2430972635** · [Read DESIGN.md](../guides/references/2430972635/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/video.mp4"><img src="../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-assistant-b5fd110e.md"><strong>Google Assistant</strong></a><br><a href="../browse/shots-19.md#entry-0344">Google Assistant Mic Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/video.mp4"><img src="../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-assistant-b5fd110e.md"><strong>Google Assistant</strong></a><br><a href="../browse/shots-19.md#entry-1180137445">Google Assistant Mic Animation</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Motion 056 · Premier League by Nomad Studio · Poster
+# Motion 4619533048 · Premier League by Nomad Studio · Poster
 
 <img src="../../../library/by-app/Premier%20League/motion/056-premier-league-by-nomad-studio/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 056 · Premier League by Nomad Studio](../../motion/056/DESIGN.md)
+- Poster · [Motion 4619533048 · Premier League by Nomad Studio](../../references/4619533048/DESIGN.md)
 
 Nomad Studio&#x27;s visual identity for the Premier League centers on the angular lion crest and sharp, dynamic chevron field graphics cut in bold contrasting color pairs, magenta on orange, dark navy on electric mint, and stark monochrome black and white. The identity drives a modular digital ecosystem, appearing as animated broadcast lower thirds, Fantasy Premier League team sheets, kinetic typography cards, and high-impact vertical social stories. Motion throughout the system is sharp and rhythmic, using hard cuts, geometric mask sweeps, and fast logo morphs to deliver broadcast-level punch without losing brand recognition.
 

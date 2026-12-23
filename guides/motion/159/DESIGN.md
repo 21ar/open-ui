@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CardNexus](../../apps/cardnexus-d6ef4597/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-159)
+[Open UI](../../../README.md) · [CardNexus](../../apps/cardnexus-d6ef4597/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4665060611)
 
-# Motion 159 · CardNexus by Call Me Lord
+# Motion 4665060611 · CardNexus by Call Me Lord
 
 [<img src="../../../library/by-app/CardNexus/motion/159-cardnexus-by-call-me-lord/image-2.png" width="260" alt="Reference">](../../../library/by-app/CardNexus/motion/159-cardnexus-by-call-me-lord/video.mp4)
 

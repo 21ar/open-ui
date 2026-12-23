@@ -1,4 +1,4 @@
-# Shots 1465 · Wolt Timer Sheet to Map Zoom Interaction · Poster
+# Shots 1661323237 · Wolt Timer Sheet to Map Zoom Interaction · Poster
 
 <img src="../../../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1465 · Wolt Timer Sheet to Map Zoom Interaction](../../shots/1465/DESIGN.md)
+- Poster · [Shots 1661323237 · Wolt Timer Sheet to Map Zoom Interaction](../../references/1661323237/DESIGN.md)
 
 When closing the order status bottom sheet, the sheet slides downward and fades away while a top status toast slides down into place. Simultaneously, the camera view on the interactive map smoothly zooms out and pans to expose the courier location and active route.
 

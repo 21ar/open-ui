@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0065)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1690952624)
 
-# Shots 0065 · Arc Search Summarize Interaction
+# Shots 1690952624 · Arc Search Summarize Interaction
 
 [<img src="../../../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/video.mp4)
 

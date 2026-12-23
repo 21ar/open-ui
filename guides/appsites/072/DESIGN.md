@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cora Computer](../../apps/cora-computer-4a485083/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-072)
+[Open UI](../../../README.md) · [Cora Computer](../../apps/cora-computer-4a485083/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3009228742)
 
-# App Sites 072 · Cora Computer Envelop Scroll Interaction
+# App Sites 3009228742 · Cora Computer Envelop Scroll Interaction
 
 [<img src="../../../library/by-app/Cora%20Computer/appsites/072-cora-computer/image-1.png" width="260" alt="Reference">](../../../library/by-app/Cora%20Computer/appsites/072-cora-computer/video.mp4)
 

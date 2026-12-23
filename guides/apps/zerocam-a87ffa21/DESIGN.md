@@ -8,6 +8,8 @@
 
 Zerocam is a photo and video app that takes natural pictures without filters or computational processing. The onboarding flow features a continuous 3D wireframe phone rotation and neon line drawing animations.
 
+**OpenUI reference:** 2352937945
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 5.30 s
@@ -16,13 +18,13 @@ Onboarding (2) · 3D (1) · Draw (1) · Fade (1) · Idle Animation (1) · Illust
 
 ## Patterns to study
 
-### [Zerocam Splash](../../shots/0168/DESIGN.md)
+### [Zerocam Splash](../../references/1760634963/DESIGN.md)
 
 [<img src="../../../library/by-app/Zerocam/shots/0168-zerocam-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4)
 
 The splash screen begins with a black canvas featuring two subtle stars. Colorful neon strokes in red, pink, blue, and yellow rapidly draw in, swirling to outline an abstract camera lens. These strokes quickly collapse and morph into a solid, rounded yellow pill. The pill then flattens and fades away as the minimalist onboarding text smoothly fades in from the center.
 
-### [Zerocam Permissions](../../shots/0169/DESIGN.md)
+### [Zerocam Permissions](../../references/1748364597/DESIGN.md)
 
 [<img src="../../../library/by-app/Zerocam/shots/0169-zerocam-permissions/image-0.png" width="184" alt="Reference">](../../../library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#010002` `#040104` `#030003`
 
 ## All examples
 
-- [Shots 0169 · Zerocam Permissions](../../shots/0169/DESIGN.md) · [Video](../../../library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4)
-- [Shots 0168 · Zerocam Splash](../../shots/0168/DESIGN.md) · [Video](../../../library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4)
+- [Shots 1748364597 · Zerocam Permissions](../../references/1748364597/DESIGN.md) · [Video](../../../library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4)
+- [Shots 1760634963 · Zerocam Splash](../../references/1760634963/DESIGN.md) · [Video](../../../library/by-app/Zerocam/shots/0168-zerocam-splash/video.mp4)

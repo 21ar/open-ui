@@ -1,4 +1,4 @@
-# Shots 1195 · Superlist Onboarding Cards Spin Animation · Poster
+# Shots 1363031895 · Superlist Onboarding Cards Spin Animation · Poster
 
 <img src="../../../library/by-app/Superlist/shots/1195-superlist-onboarding-cards-spin-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1195 · Superlist Onboarding Cards Spin Animation](../../shots/1195/DESIGN.md)
+- Poster · [Shots 1363031895 · Superlist Onboarding Cards Spin Animation](../../references/1363031895/DESIGN.md)
 
 Upon launching the onboarding screen, a series of task cards dynamically fan out from behind a central portrait card. The cards spin in a circular orbit, rotating individually, before snapping back and collapsing behind the avatar. Immediately following this playful animation, the avatar card shifts upward to make room for a bottom sheet containing social sign-in options that slides up from the bottom of the screen.
 

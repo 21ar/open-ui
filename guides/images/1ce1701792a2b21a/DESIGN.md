@@ -1,4 +1,4 @@
-# Shots 0613 · Captions Pricing Tabs Theme Change · Poster
+# Shots 1325396932 · Captions Pricing Tabs Theme Change · Poster
 
 <img src="../../../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0613 · Captions Pricing Tabs Theme Change](../../shots/0613/DESIGN.md)
+- Poster · [Shots 1325396932 · Captions Pricing Tabs Theme Change](../../references/1325396932/DESIGN.md)
 
 When switching between pricing tiers (PRO, MAX, and SCALE), the entire screen&#x27;s theme color dynamically transitions. Tapping a tab triggers a smooth sliding selector pill, while the accent colors of the primary button, background glow, badges, and text highlights morph simultaneously. The content within the pricing card crossfades and slides horizontally, creating a highly polished and distinct visual identity for each subscription tier.
 

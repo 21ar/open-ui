@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1056)
+[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1143156941)
 
-# Shots 1056 · WhatsApp Communities Intro Animation
+# Shots 1143156941 · WhatsApp Communities Intro Animation
 
 [<img src="../../../library/by-app/WhatsApp/shots/1056-whatsapp-communities-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/WhatsApp/shots/1056-whatsapp-communities-intro-animation/video.mp4)
 

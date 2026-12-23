@@ -1,4 +1,4 @@
-# Shots 1621 · Saily Auto Topup Animation · Poster
+# Shots 1113934150 · Saily Auto Topup Animation · Poster
 
 <img src="../../../library/by-app/Saily/shots/1621-saily-auto-topup-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1621 · Saily Auto Topup Animation](../../shots/1621/DESIGN.md)
+- Poster · [Shots 1113934150 · Saily Auto Topup Animation](../../references/1113934150/DESIGN.md)
 
 This looping demonstration visualizes the auto top-up feature. The data on a virtual card drains from 10GB to 0GB, causing the progress bar to empty. Once empty, a &#x27;+10GB&#x27; badge emerges with springy physics, floating upwards and transforming into a checkmark. Simultaneously, the progress bar refills and the counter resets to 10GB, reassuring users of seamless connectivity.
 

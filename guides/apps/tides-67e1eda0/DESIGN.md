@@ -8,6 +8,8 @@
 
 Tides helps people plan ocean beach activities by checking hourly tidal conditions and weather forecasts. The watch app features a scroll interaction that scrubs through time while updating background gradients and graph data.
 
+**OpenUI reference:** 2211439355
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 18.15 s
@@ -16,11 +18,11 @@ Apple (1) · Color (1) · Graph (1) · Scroll (1) · Scrub (1) · Text (1) · We
 
 ## Input and response
 
-- [Shots 0637](../../shots/0637/DESIGN.md) · A watchOS tide tracker where scrolling scrubs a circular indicator along a wave graph.
+- [Shots 1669446509](../../references/1669446509/DESIGN.md) · A watchOS tide tracker where scrolling scrubs a circular indicator along a wave graph.
 
 ## Patterns to study
 
-### [Apple Tides Raise Fall Scroll Interaction](../../shots/0637/DESIGN.md)
+### [Apple Tides Raise Fall Scroll Interaction](../../references/1669446509/DESIGN.md)
 
 [<img src="../../../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#19346F` `#0D1131` `#0E2658`
 
 ## All examples
 
-- [Shots 0637 · Apple Tides Raise Fall Scroll Interaction](../../shots/0637/DESIGN.md) · [Video](../../../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4)
+- [Shots 1669446509 · Apple Tides Raise Fall Scroll Interaction](../../references/1669446509/DESIGN.md) · [Video](../../../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4)

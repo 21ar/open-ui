@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Lightspark Hero Assets Slide Scale Blur Interaction](../../appsites/083/DESIGN.md)
+### [Lightspark Hero Assets Slide Scale Blur Interaction](../../references/3109309627/DESIGN.md)
 
 [<img src="../../../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F4F4F4` `#F4F4F3` `#D5D6D7`
 
 ## All examples
 
-- [App Sites 083 · Lightspark Hero Assets Slide Scale Blur Interaction](../../appsites/083/DESIGN.md) · [Video](../../../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/video.mp4)
+- [App Sites 3109309627 · Lightspark Hero Assets Slide Scale Blur Interaction](../../references/3109309627/DESIGN.md) · [Video](../../../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/video.mp4)

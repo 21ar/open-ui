@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0771)
+[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1356051359)
 
-# Shots 0771 · Google Gemini Logo Drop Animation
+# Shots 1356051359 · Google Gemini Logo Drop Animation
 
 [<img src="../../../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ather](../../apps/ather-4c53ca8c/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0028)
+[Open UI](../../../README.md) · [Ather](../../apps/ather-4c53ca8c/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1094543957)
 
-# Shots 0028 · Ather Splash
+# Shots 1094543957 · Ather Splash
 
 [<img src="../../../library/by-app/Ather/shots/0028-ather-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ather/shots/0028-ather-splash/video.mp4)
 

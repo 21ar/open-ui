@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1908)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1814000077)
 
-# Shots 1908 · CRED Money Internal Navigation Bottom Bar Interaction
+# Shots 1814000077 · CRED Money Internal Navigation Bottom Bar Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1908-cred-money-internal-navigation-bottom-bar-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1908-cred-money-internal-navigation-bottom-bar-interaction/video.mp4)
 

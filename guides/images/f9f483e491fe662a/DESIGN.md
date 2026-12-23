@@ -1,4 +1,4 @@
-# Shots 0725 · Queue Podcast Detail Sheet Scroll · Poster
+# Shots 1411541574 · Queue Podcast Detail Sheet Scroll · Poster
 
 <img src="../../../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0725 · Queue Podcast Detail Sheet Scroll](../../shots/0725/DESIGN.md)
+- Poster · [Shots 1411541574 · Queue Podcast Detail Sheet Scroll](../../references/1411541574/DESIGN.md)
 
 This interaction demonstrates a bottom sheet in-app browser displaying a podcast website. As the user scrolls through the page, the header containing the logo and navigation tabs remains sticky at the top of the sheet. Tapping the tabs transitions the content smoothly, and tapping the &#x27;Done&#x27; button triggers a fluid slide-down animation that dismisses the sheet to reveal the native podcast detail view underneath.
 

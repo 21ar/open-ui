@@ -1,4 +1,4 @@
-# Shots 0255 · Product Hunt Pulse Story · Poster
+# Shots 1308847363 · Product Hunt Pulse Story · Poster
 
 <img src="../../../library/by-app/Product%20Hunt/shots/0255-product-hunt-pulse-story/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0255 · Product Hunt Pulse Story](../../shots/0255/DESIGN.md)
+- Poster · [Shots 1308847363 · Product Hunt Pulse Story](../../references/1308847363/DESIGN.md)
 
 The interaction begins with a tap on a featured story card, triggering a loading state. This transitions into an intro sequence where a red square morphs into the Product Hunt logo, followed by a massive zoom-in transition that masks the screen. A grid of top launch icons then staggers into view with a playful spring effect. The user can then swipe horizontally through individual product cards, which feature auto-scrolling screenshot carousels, upvote buttons, and smooth horizontal slide transitions between products.
 

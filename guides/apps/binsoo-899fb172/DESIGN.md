@@ -8,6 +8,8 @@
 
 Binsoo is a photo editor for iPhone users to apply filters and adjust image parameters. The interactions feature three dimensional camera rotations and scale transitions between icons and photos.
 
+**OpenUI reference:** 2390465937
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 14.43 s
@@ -16,17 +18,17 @@ Binsoo is a photo editor for iPhone users to apply filters and adjust image para
 
 ## Input and response
 
-- [Shots 2022](../../shots/2022/DESIGN.md) · In this camera filter interface, users switch between presets by tapping icons in a bottom navigation bar.
+- [Shots 1907824407](../../references/1907824407/DESIGN.md) · In this camera filter interface, users switch between presets by tapping icons in a bottom navigation bar.
 
 ## Patterns to study
 
-### [Binsoo Filter 3D Camera Images Spin Interaction](../../shots/2022/DESIGN.md)
+### [Binsoo Filter 3D Camera Images Spin Interaction](../../references/1907824407/DESIGN.md)
 
 [<img src="../../../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/video.mp4)
 
 In this camera filter interface, users switch between presets by tapping icons in a bottom navigation bar. Each preset is visualized by a high-fidelity 3D camera model surrounded by orbiting polaroid photos. When a selection is made, the active camera and photos scale down and fade out, while the new set scales up from the center, spinning into position with a springy settle. The transition includes a subtle stagger between the camera model and the surrounding photos, enhancing the depth of the 3D space.
 
-### [Binsoo 3D Camera Spin Interaction](../../shots/2023/DESIGN.md)
+### [Binsoo 3D Camera Spin Interaction](../../references/1630156196/DESIGN.md)
 
 [<img src="../../../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#0D0D0D` `#130D14` `#130D13`
 
 ## All examples
 
-- [Shots 2023 · Binsoo 3D Camera Spin Interaction](../../shots/2023/DESIGN.md) · [Video](../../../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/video.mp4)
-- [Shots 2022 · Binsoo Filter 3D Camera Images Spin Interaction](../../shots/2022/DESIGN.md) · [Video](../../../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/video.mp4)
+- [Shots 1630156196 · Binsoo 3D Camera Spin Interaction](../../references/1630156196/DESIGN.md) · [Video](../../../library/by-app/Binsoo/shots/2023-binsoo-3d-camera-spin-interaction/video.mp4)
+- [Shots 1907824407 · Binsoo Filter 3D Camera Images Spin Interaction](../../references/1907824407/DESIGN.md) · [Video](../../../library/by-app/Binsoo/shots/2022-binsoo-filter-3d-camera-images-spin-interaction/video.mp4)

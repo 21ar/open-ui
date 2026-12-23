@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0962)
+[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1281056453)
 
-# Shots 0962 · Remy AI Sleep Quality Time Bar Animation
+# Shots 1281056453 · Remy AI Sleep Quality Time Bar Animation
 
 [<img src="../../../library/by-app/Remy%20AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Remy%20AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/video.mp4)
 

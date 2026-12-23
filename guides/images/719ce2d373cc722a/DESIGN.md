@@ -1,4 +1,4 @@
-# Motion 042 · Reactor by Lovework Studio · Poster
+# Motion 4898517958 · Reactor by Lovework Studio · Poster
 
 <img src="../../../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 042 · Reactor by Lovework Studio](../../motion/042/DESIGN.md)
+- Poster · [Motion 4898517958 · Reactor by Lovework Studio](../../references/4898517958/DESIGN.md)
 
 Reactor is built around a heavy squared archway monogram that oscillates between an enigmatic brandmark, ancient geoglyphs carved into desert sand, and stamped industrial materials. Kinetic cuts sync typography like &#x27;Break physics / Build worlds&#x27; with atmospheric sci-fi environments in muted olive, ultraviolet, and earthen tones, translating the identity seamlessly from physical fossil-like imprints to digital social templates and editorial interfaces.
 

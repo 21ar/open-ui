@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0504)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1501999678)
 
-# Shots 0504 · Apple Widget Resizing Interaction
+# Shots 1501999678 · Apple Widget Resizing Interaction
 
 [<img src="../../../library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0504-apple-widget-resizing-interaction/video.mp4)
 

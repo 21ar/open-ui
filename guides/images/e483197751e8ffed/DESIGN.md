@@ -1,4 +1,4 @@
-# Shots 0439 · YouTube Music Tab Switch Background · Poster
+# Shots 1311556708 · YouTube Music Tab Switch Background · Poster
 
 <img src="../../../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0439 · YouTube Music Tab Switch Background](../../shots/0439/DESIGN.md)
+- Poster · [Shots 1311556708 · YouTube Music Tab Switch Background](../../references/1311556708/DESIGN.md)
 
 In YouTube Music, tapping different mood filter chips at the top of the screen triggers a fluid background color transition. The background gradient smoothly shifts to a hue that represents the selected mood, while the content below crossfades to display the corresponding playlist recommendations. The horizontal tab bar itself auto-scrolls to center the selected chip if it is near the edge, ensuring a seamless and immersive browsing experience.
 

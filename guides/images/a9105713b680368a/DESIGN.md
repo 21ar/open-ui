@@ -1,4 +1,4 @@
-# Shots 1048 · Stompers Live Text Flip Animation · Poster
+# Shots 1748393338 · Stompers Live Text Flip Animation · Poster
 
 <img src="../../../library/by-app/Stompers/shots/1048-stompers-live-text-flip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1048 · Stompers Live Text Flip Animation](../../shots/1048/DESIGN.md)
+- Poster · [Shots 1748393338 · Stompers Live Text Flip Animation](../../references/1748393338/DESIGN.md)
 
 In this step-tracking interface, the main daily step counter dynamically updates as new steps are recorded. Instead of a simple crossfade or instant change, the individual digits that change perform a vertical rolling animation (ticker style), sliding up or down to reveal the new numbers. This mechanical odometer-like transition is highly responsive, visualizes progress incrementally, and is paired with a secondary range badge that slides to match the updated step count.
 

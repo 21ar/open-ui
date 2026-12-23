@@ -1,4 +1,4 @@
-# Shots 0658 · Swiggy Location Unavailable Empty Animation · Poster
+# Shots 1885676770 · Swiggy Location Unavailable Empty Animation · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0658 · Swiggy Location Unavailable Empty Animation](../../shots/0658/DESIGN.md)
+- Poster · [Shots 1885676770 · Swiggy Location Unavailable Empty Animation](../../references/1885676770/DESIGN.md)
 
 An empathetic and delightful empty state animation featuring a burger mascot on wheels. When a user&#x27;s location is unavailable, the screen displays a trio of burger characters. The central burger mascot blinks, shifts its eyes with a disappointed expression, and subtly rocks back and forth on its wheels in a continuous loop. This micro-interaction softens the friction of service unavailability through character-driven storytelling.
 

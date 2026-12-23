@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Meshing](../../apps/meshing-db29eafe/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0487)
+[Open UI](../../../README.md) · [Meshing](../../apps/meshing-db29eafe/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1691481741)
 
-# Shots 0487 · Meshing Splash Animation
+# Shots 1691481741 · Meshing Splash Animation
 
 [<img src="../../../library/by-app/Meshing/shots/0487-meshing-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Meshing/shots/0487-meshing-splash-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Five Cents](../../apps/five-cents-b08a19b4/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0027)
+[Open UI](../../../README.md) · [Five Cents](../../apps/five-cents-b08a19b4/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1185390660)
 
-# Shots 0027 · Five Cents Pull to Add Interaction
+# Shots 1185390660 · Five Cents Pull to Add Interaction
 
 [<img src="../../../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/video.mp4)
 

@@ -14,7 +14,7 @@ Black (1) · Blue (1) · Colourful (1) · Cream (1) · Identity (1) · Minimalis
 
 ## Patterns to study
 
-### [Sunday by Standard Projects](../../motion/022/DESIGN.md)
+### [Sunday by Standard Projects](../../references/4787613350/DESIGN.md)
 
 [<img src="../../../library/by-app/Sunday/motion/022-sunday-by-standard-projects/image-2.png" width="184" alt="Reference">](../../../library/by-app/Sunday/motion/022-sunday-by-standard-projects/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#F3F2E5` `#ECE8BC`
 
 ## All examples
 
-- [Motion 022 · Sunday by Standard Projects](../../motion/022/DESIGN.md) · [Video](../../../library/by-app/Sunday/motion/022-sunday-by-standard-projects/video.mp4)
+- [Motion 4787613350 · Sunday by Standard Projects](../../references/4787613350/DESIGN.md) · [Video](../../../library/by-app/Sunday/motion/022-sunday-by-standard-projects/video.mp4)

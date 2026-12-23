@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/video.mp4"><img src="../library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-26.md#entry-1455">Uber Ride Verified Tick in Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4"><img src="../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-substack-00f8a2c2.md"><strong>Substack</strong></a><br><a href="../browse/shots-26.md#entry-1454">Substack Enable Notification Video in Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-26.md#entry-1453">Revolut Coin Roll Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/video.mp4"><img src="../library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-26.md#entry-1452">Perplexity Plan Tab Switcher Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/VEED/shots/1451-veed-splash/video.mp4"><img src="../library/by-app/VEED/shots/1451-veed-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-veed-6d726ca0.md"><strong>VEED</strong></a><br><a href="../browse/shots-26.md#entry-1451">VEED Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/video.mp4"><img src="../library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-26.md#entry-1450">Airbnb Services Empty State Tab Transistion</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/video.mp4"><img src="../library/by-app/Google%20Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-maps-40cd7fa7.md"><strong>Google Maps</strong></a><br><a href="../browse/shots-26.md#entry-1449">Google Maps Live View AR Gyroscope Directions Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0147-monopoly-go-color-wheel-spin/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0147-monopoly-go-color-wheel-spin/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-26.md#entry-0147">Monopoly Go Color Wheel Spin</a></td><td width="33%" valign="top"><a href="../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4"><img src="../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ahead-f7792d30.md"><strong>Ahead</strong></a><br><a href="../browse/shots-26.md#entry-0145">Ahead Analyzing Profile</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4"><img src="../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-play-5d12bd53.md"><strong>Play</strong></a><br><a href="../browse/shots-26.md#entry-1446">Play Editor Welcome Gesture Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/video.mp4"><img src="../library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-26.md#entry-1445">CRED Join Group Level Slider Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-26.md#entry-1444">Namma Yatri Value Prop Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Wise/shots/1442-wise-number-input-interaction/video.mp4"><img src="../library/by-app/Wise/shots/1442-wise-number-input-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wise-a5b171d7.md"><strong>Wise</strong></a><br><a href="../browse/shots-26.md#entry-1442">Wise Number Input Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1440">Duolingo Set New Streak Goal Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-26.md#entry-1439">CRED Jackpot Spin Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/video.mp4"><img src="../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-26.md#entry-1438">Google Photos Infinite Wiggly Circular Progress</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1436-cred-all-in-jackpot-spin-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1436-cred-all-in-jackpot-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-26.md#entry-1436">CRED All in Jackpot Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1435">Duolingo Move up the Leaderboard to Sliver Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1434-duolingo-8-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1434-duolingo-8-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1434">Duolingo 8 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1433">Duolingo Quest Points and Gems Trail Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1432-duolingo-lose-access-cry-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1432-duolingo-lose-access-cry-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1432">Duolingo Lose Access Cry Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1431-duolingo-welcome-to-super-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1431-duolingo-welcome-to-super-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1431">Duolingo Welcome to Super Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1430">Duolingo How to Add Widget Gesture Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1429-duolingo-super-splash-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1429-duolingo-super-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1429">Duolingo Super Splash Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/video.mp4"><img src="../library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uber-f1905b7e.md"><strong>Uber</strong></a><br><a href="../browse/shots-26.md#entry-1778985105">Uber Ride Verified Tick in Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4"><img src="../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-substack-00f8a2c2.md"><strong>Substack</strong></a><br><a href="../browse/shots-26.md#entry-1401241368">Substack Enable Notification Video in Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/video.mp4"><img src="../library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-26.md#entry-1340250098">Revolut Coin Roll Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/video.mp4"><img src="../library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-perplexity-585f8713.md"><strong>Perplexity</strong></a><br><a href="../browse/shots-26.md#entry-1188853640">Perplexity Plan Tab Switcher Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/VEED/shots/1451-veed-splash/video.mp4"><img src="../library/by-app/VEED/shots/1451-veed-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-veed-6d726ca0.md"><strong>VEED</strong></a><br><a href="../browse/shots-26.md#entry-1643064986">VEED Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/video.mp4"><img src="../library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-26.md#entry-1854314348">Airbnb Services Empty State Tab Transistion</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/video.mp4"><img src="../library/by-app/Google%20Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-maps-40cd7fa7.md"><strong>Google Maps</strong></a><br><a href="../browse/shots-26.md#entry-1523400702">Google Maps Live View AR Gyroscope Directions Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0147-monopoly-go-color-wheel-spin/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0147-monopoly-go-color-wheel-spin/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-26.md#entry-1201088943">Monopoly Go Color Wheel Spin</a></td><td width="33%" valign="top"><a href="../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4"><img src="../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ahead-f7792d30.md"><strong>Ahead</strong></a><br><a href="../browse/shots-26.md#entry-1322221437">Ahead Analyzing Profile</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4"><img src="../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-play-5d12bd53.md"><strong>Play</strong></a><br><a href="../browse/shots-26.md#entry-1285734569">Play Editor Welcome Gesture Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/video.mp4"><img src="../library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-26.md#entry-1374894084">CRED Join Group Level Slider Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Namma%20Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/video.mp4"><img src="../library/by-app/Namma%20Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-namma-yatri-139f1c4f.md"><strong>Namma Yatri</strong></a><br><a href="../browse/shots-26.md#entry-1364284640">Namma Yatri Value Prop Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Wise/shots/1442-wise-number-input-interaction/video.mp4"><img src="../library/by-app/Wise/shots/1442-wise-number-input-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wise-a5b171d7.md"><strong>Wise</strong></a><br><a href="../browse/shots-26.md#entry-1806648599">Wise Number Input Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1940928114">Duolingo Set New Streak Goal Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-26.md#entry-1203570100">CRED Jackpot Spin Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/video.mp4"><img src="../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-26.md#entry-1230323638">Google Photos Infinite Wiggly Circular Progress</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1436-cred-all-in-jackpot-spin-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1436-cred-all-in-jackpot-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-26.md#entry-1549141014">CRED All in Jackpot Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1052382399">Duolingo Move up the Leaderboard to Sliver Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1434-duolingo-8-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1434-duolingo-8-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1623661529">Duolingo 8 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1632153786">Duolingo Quest Points and Gems Trail Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1432-duolingo-lose-access-cry-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1432-duolingo-lose-access-cry-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1433839678">Duolingo Lose Access Cry Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1431-duolingo-welcome-to-super-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1431-duolingo-welcome-to-super-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1601166748">Duolingo Welcome to Super Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1369993358">Duolingo How to Add Widget Gesture Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1429-duolingo-super-splash-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1429-duolingo-super-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-26.md#entry-1343038678">Duolingo Super Splash Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [23](shots-23.md)　 [24](shots-24.md)　 [25](shots-25.md)　 **26**　 [27](shots-27.md)　 [28](shots-28.md)　 [29](shots-29.md)　 [91](shots-91.md)
 
-## Entry 1455
+<a id="entry-1455"></a>
+## Entry 1778985105
 
 **Uber Ride Verified Tick in Sheet Animation**　 ·　 [Play video](../library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/1455/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
+[Design guide](../guides/references/1778985105/DESIGN.md) · [App design](../guides/apps/uber-f1905b7e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Ride Verified Tick in Sheet Animation” for my current project. Read Shots ID 1455 in library/index/shots.json and inspect library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/video.mp4. Review guides/shots/1455/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Uber Ride Verified Tick in Sheet Animation” for my current project. Look up OpenUI reference 1778985105 in library/index/shots.json and inspect library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/video.mp4. Review guides/references/1778985105/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon PIN verification confirmation triggered by a system event, the 3x3 dot matr
 
 </details>
 
-## Entry 1454
+<a id="entry-1454"></a>
+## Entry 1401241368
 
 **Substack Enable Notification Video in Sheet**　 ·　 [Play video](../library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 15.9 s
 
-[Design guide](../guides/shots/1454/DESIGN.md) · [App design](../guides/apps/substack-00f8a2c2/DESIGN.md)
+[Design guide](../guides/references/1401241368/DESIGN.md) · [App design](../guides/apps/substack-00f8a2c2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Substack Enable Notification Video in Sheet” for my current project. Read Shots ID 1454 in library/index/shots.json and inspect library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4. Review guides/shots/1454/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Substack Enable Notification Video in Sheet” for my current project. Look up OpenUI reference 1401241368 in library/index/shots.json and inspect library/by-app/Substack/shots/1454-substack-enable-notification-video-in-sheet/video.mp4. Review guides/references/1401241368/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ A bottom sheet modal presents a notification request titled Don&#x27;t miss anyt
 
 </details>
 
-## Entry 1453
+<a id="entry-1453"></a>
+## Entry 1340250098
 
 **Revolut Coin Roll Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/1453/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1340250098/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Coin Roll Animation” for my current project. Read Shots ID 1453 in library/index/shots.json and inspect library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/video.mp4. Review guides/shots/1453/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Coin Roll Animation” for my current project. Look up OpenUI reference 1340250098 in library/index/shots.json and inspect library/by-app/Revolut/shots/1453-revolut-coin-roll-animation/video.mp4. Review guides/references/1340250098/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Upon viewing the promotion card, an automated 3D animation plays within the hero
 
 </details>
 
-## Entry 1452
+<a id="entry-1452"></a>
+## Entry 1188853640
 
 **Perplexity Plan Tab Switcher Interaction**　 ·　 [Play video](../library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/1452/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
+[Design guide](../guides/references/1188853640/DESIGN.md) · [App design](../guides/apps/perplexity-585f8713/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Plan Tab Switcher Interaction” for my current project. Read Shots ID 1452 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/video.mp4. Review guides/shots/1452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Perplexity Plan Tab Switcher Interaction” for my current project. Look up OpenUI reference 1188853640 in library/index/shots.json and inspect library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/video.mp4. Review guides/references/1188853640/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Tapping between the tier options in the plan selection sheet smoothly animates a
 
 </details>
 
-## Entry 1451
+<a id="entry-1451"></a>
+## Entry 1643064986
 
 **VEED Splash**　 ·　 [Play video](../library/by-app/VEED/shots/1451-veed-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1451/DESIGN.md) · [App design](../guides/apps/veed-6d726ca0/DESIGN.md)
+[Design guide](../guides/references/1643064986/DESIGN.md) · [App design](../guides/apps/veed-6d726ca0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “VEED Splash” for my current project. Read Shots ID 1451 in library/index/shots.json and inspect library/by-app/VEED/shots/1451-veed-splash/video.mp4. Review guides/shots/1451/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “VEED Splash” for my current project. Look up OpenUI reference 1643064986 in library/index/shots.json and inspect library/by-app/VEED/shots/1451-veed-splash/video.mp4. Review guides/references/1643064986/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ On app launch, a centered white &#x27;V&#x27; monogram sits against a vibrant pu
 
 </details>
 
-## Entry 1450
+<a id="entry-1450"></a>
+## Entry 1854314348
 
 **Airbnb Services Empty State Tab Transistion**　 ·　 [Play video](../library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/video.mp4)　 ·　 2000 × 2000　 ·　 13.6 s
 
-[Design guide](../guides/shots/1450/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1854314348/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Services Empty State Tab Transistion” for my current project. Read Shots ID 1450 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/video.mp4. Review guides/shots/1450/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Services Empty State Tab Transistion” for my current project. Look up OpenUI reference 1854314348 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/video.mp4. Review guides/references/1854314348/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ When switching between service categories in the horizontal carousel, each zero-
 
 </details>
 
-## Entry 1449
+<a id="entry-1449"></a>
+## Entry 1523400702
 
 **Google Maps Live View AR Gyroscope Directions Interaction**　 ·　 [Play video](../library/by-app/Google%20Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 25.3 s
 
-[Design guide](../guides/shots/1449/DESIGN.md) · [App design](../guides/apps/google-maps-40cd7fa7/DESIGN.md)
+[Design guide](../guides/references/1523400702/DESIGN.md) · [App design](../guides/apps/google-maps-40cd7fa7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Maps Live View AR Gyroscope Directions Interaction” for my current project. Read Shots ID 1449 in library/index/shots.json and inspect library/by-app/Google Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/video.mp4. Review guides/shots/1449/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Maps Live View AR Gyroscope Directions Interaction” for my current project. Look up OpenUI reference 1523400702 in library/index/shots.json and inspect library/by-app/Google Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/video.mp4. Review guides/references/1523400702/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction begins with a scanning screen featuring a stylized 3D hand holdi
 
 </details>
 
-## Entry 0147
+<a id="entry-0147"></a>
+## Entry 1201088943
 
 **Monopoly Go Color Wheel Spin**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0147-monopoly-go-color-wheel-spin/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/0147/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1201088943/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Color Wheel Spin” for my current project. Read Shots ID 0147 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0147-monopoly-go-color-wheel-spin/video.mp4. Review guides/shots/0147/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Color Wheel Spin” for my current project. Look up OpenUI reference 1201088943 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0147-monopoly-go-color-wheel-spin/video.mp4. Review guides/references/1201088943/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ Motivation, Retention, Sense of progress
 
 </details>
 
-## Entry 0145
+<a id="entry-0145"></a>
+## Entry 1322221437
 
 **Ahead Analyzing Profile**　 ·　 [Play video](../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0145/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
+[Design guide](../guides/references/1322221437/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ahead Analyzing Profile” for my current project. Read Shots ID 0145 in library/index/shots.json and inspect library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4. Review guides/shots/0145/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ahead Analyzing Profile” for my current project. Look up OpenUI reference 1322221437 in library/index/shots.json and inspect library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4. Review guides/references/1322221437/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ The interaction begins with a loading screen where three progress bars (&#x27;Pr
 
 </details>
 
-## Entry 1446
+<a id="entry-1446"></a>
+## Entry 1285734569
 
 **Play Editor Welcome Gesture Animation**　 ·　 [Play video](../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4)　 ·　 2000 × 2000　 ·　 14.0 s
 
-[Design guide](../guides/shots/1446/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
+[Design guide](../guides/references/1285734569/DESIGN.md) · [App design](../guides/apps/play-5d12bd53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Play Editor Welcome Gesture Animation” for my current project. Read Shots ID 1446 in library/index/shots.json and inspect library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4. Review guides/shots/1446/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Play Editor Welcome Gesture Animation” for my current project. Look up OpenUI reference 1285734569 in library/index/shots.json and inspect library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4. Review guides/references/1285734569/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ This onboarding sequence uses an animated illustration to teach users how to nav
 
 </details>
 
-## Entry 1445
+<a id="entry-1445"></a>
+## Entry 1374894084
 
 **CRED Join Group Level Slider Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/1445/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1374894084/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Join Group Level Slider Animation” for my current project. Read Shots ID 1445 in library/index/shots.json and inspect library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/video.mp4. Review guides/shots/1445/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Join Group Level Slider Animation” for my current project. Look up OpenUI reference 1374894084 in library/index/shots.json and inspect library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/video.mp4. Review guides/references/1374894084/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This interaction showcases a gamified progress bar within a promotional card. Th
 
 </details>
 
-## Entry 1444
+<a id="entry-1444"></a>
+## Entry 1364284640
 
 **Namma Yatri Value Prop Swipe Interaction**　 ·　 [Play video](../library/by-app/Namma%20Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/1444/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
+[Design guide](../guides/references/1364284640/DESIGN.md) · [App design](../guides/apps/namma-yatri-139f1c4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Value Prop Swipe Interaction” for my current project. Read Shots ID 1444 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/video.mp4. Review guides/shots/1444/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Namma Yatri Value Prop Swipe Interaction” for my current project. Look up OpenUI reference 1364284640 in library/index/shots.json and inspect library/by-app/Namma Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/video.mp4. Review guides/references/1364284640/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ An onboarding walk-through feature that introduces key app value propositions us
 
 </details>
 
-## Entry 1442
+<a id="entry-1442"></a>
+## Entry 1806648599
 
 **Wise Number Input Interaction**　 ·　 [Play video](../library/by-app/Wise/shots/1442-wise-number-input-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 25.8 s
 
-[Design guide](../guides/shots/1442/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
+[Design guide](../guides/references/1806648599/DESIGN.md) · [App design](../guides/apps/wise-a5b171d7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wise Number Input Interaction” for my current project. Read Shots ID 1442 in library/index/shots.json and inspect library/by-app/Wise/shots/1442-wise-number-input-interaction/video.mp4. Review guides/shots/1442/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wise Number Input Interaction” for my current project. Look up OpenUI reference 1806648599 in library/index/shots.json and inspect library/by-app/Wise/shots/1442-wise-number-input-interaction/video.mp4. Review guides/references/1806648599/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ As digits are typed into the transfer amount field via the numeric keypad, the n
 
 </details>
 
-## Entry 1440
+<a id="entry-1440"></a>
+## Entry 1940928114
 
 **Duolingo Set New Streak Goal Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/1440/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1940928114/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Set New Streak Goal Interaction” for my current project. Read Shots ID 1440 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/video.mp4. Review guides/shots/1440/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Set New Streak Goal Interaction” for my current project. Look up OpenUI reference 1940928114 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1440-duolingo-set-new-streak-goal-interaction/video.mp4. Review guides/references/1940928114/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ A streak goal update screen in Duolingo. After completing a streak goal, a gem a
 
 </details>
 
-## Entry 1439
+<a id="entry-1439"></a>
+## Entry 1203570100
 
 **CRED Jackpot Spin Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.4 s
 
-[Design guide](../guides/shots/1439/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1203570100/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Jackpot Spin Interaction” for my current project. Read Shots ID 1439 in library/index/shots.json and inspect library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/video.mp4. Review guides/shots/1439/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Jackpot Spin Interaction” for my current project. Look up OpenUI reference 1203570100 in library/index/shots.json and inspect library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/video.mp4. Review guides/references/1203570100/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ Tapping the Spin button triggers a 3D skeuomorphic slot machine reel animation. 
 
 </details>
 
-## Entry 1438
+<a id="entry-1438"></a>
+## Entry 1230323638
 
 **Google Photos Infinite Wiggly Circular Progress**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/1438/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/references/1230323638/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Photos Infinite Wiggly Circular Progress” for my current project. Read Shots ID 1438 in library/index/shots.json and inspect library/by-app/Google Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/video.mp4. Review guides/shots/1438/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Photos Infinite Wiggly Circular Progress” for my current project. Look up OpenUI reference 1230323638 in library/index/shots.json and inspect library/by-app/Google Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/video.mp4. Review guides/references/1230323638/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ A circular loading indicator that combines continuous rotation with a fluid, org
 
 </details>
 
-## Entry 1436
+<a id="entry-1436"></a>
+## Entry 1549141014
 
 **CRED All in Jackpot Spin Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1436-cred-all-in-jackpot-spin-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1436/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1549141014/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED All in Jackpot Spin Interaction” for my current project. Read Shots ID 1436 in library/index/shots.json and inspect library/by-app/CRED/shots/1436-cred-all-in-jackpot-spin-interaction/video.mp4. Review guides/shots/1436/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED All in Jackpot Spin Interaction” for my current project. Look up OpenUI reference 1549141014 in library/index/shots.json and inspect library/by-app/CRED/shots/1436-cred-all-in-jackpot-spin-interaction/video.mp4. Review guides/references/1549141014/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Tapping the main button initiates a 3D slot machine reel spin animation inside a
 
 </details>
 
-## Entry 1435
+<a id="entry-1435"></a>
+## Entry 1052382399
 
 **Duolingo Move up the Leaderboard to Sliver Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1435/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1052382399/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Move up the Leaderboard to Sliver Animation” for my current project. Read Shots ID 1435 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/video.mp4. Review guides/shots/1435/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Move up the Leaderboard to Sliver Animation” for my current project. Look up OpenUI reference 1052382399 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1435-duolingo-move-up-the-leaderboard-to-sliver-animation/video.mp4. Review guides/references/1052382399/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ Upon viewing rank progression, the user&#x27;s profile item smoothly animates fr
 
 </details>
 
-## Entry 1434
+<a id="entry-1434"></a>
+## Entry 1623661529
 
 **Duolingo 8 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1434-duolingo-8-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/1434/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1623661529/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 8 Day Streak Animation” for my current project. Read Shots ID 1434 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1434-duolingo-8-day-streak-animation/video.mp4. Review guides/shots/1434/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 8 Day Streak Animation” for my current project. Look up OpenUI reference 1623661529 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1434-duolingo-8-day-streak-animation/video.mp4. Review guides/references/1623661529/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ The interaction begins with a dormant streak icon that ignites through a spinnin
 
 </details>
 
-## Entry 1433
+<a id="entry-1433"></a>
+## Entry 1632153786
 
 **Duolingo Quest Points and Gems Trail Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/1433/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1632153786/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Quest Points and Gems Trail Animation” for my current project. Read Shots ID 1433 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/video.mp4. Review guides/shots/1433/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Quest Points and Gems Trail Animation” for my current project. Look up OpenUI reference 1632153786 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/video.mp4. Review guides/references/1632153786/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This interaction celebrates quest completion through a multi-layered motion sequ
 
 </details>
 
-## Entry 1432
+<a id="entry-1432"></a>
+## Entry 1433839678
 
 **Duolingo Lose Access Cry Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1432-duolingo-lose-access-cry-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/1432/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1433839678/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Lose Access Cry Animation” for my current project. Read Shots ID 1432 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1432-duolingo-lose-access-cry-animation/video.mp4. Review guides/shots/1432/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Lose Access Cry Animation” for my current project. Look up OpenUI reference 1433839678 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1432-duolingo-lose-access-cry-animation/video.mp4. Review guides/references/1433839678/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ In the Duolingo account management screen, a top subscription warning card featu
 
 </details>
 
-## Entry 1431
+<a id="entry-1431"></a>
+## Entry 1601166748
 
 **Duolingo Welcome to Super Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1431-duolingo-welcome-to-super-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.8 s
 
-[Design guide](../guides/shots/1431/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1601166748/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Welcome to Super Animation” for my current project. Read Shots ID 1431 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1431-duolingo-welcome-to-super-animation/video.mp4. Review guides/shots/1431/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Welcome to Super Animation” for my current project. Look up OpenUI reference 1601166748 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1431-duolingo-welcome-to-super-animation/video.mp4. Review guides/references/1601166748/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ The animation begins with the standard green Duo mascot centered in a white blob
 
 </details>
 
-## Entry 1430
+<a id="entry-1430"></a>
+## Entry 1369993358
 
 **Duolingo How to Add Widget Gesture Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/video.mp4)　 ·　 2000 × 2000　 ·　 25.6 s
 
-[Design guide](../guides/shots/1430/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1369993358/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo How to Add Widget Gesture Animation” for my current project. Read Shots ID 1430 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/video.mp4. Review guides/shots/1430/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo How to Add Widget Gesture Animation” for my current project. Look up OpenUI reference 1369993358 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/video.mp4. Review guides/references/1369993358/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ An onboarding tutorial sequence that visually demonstrates how to add a widget t
 
 </details>
 
-## Entry 1429
+<a id="entry-1429"></a>
+## Entry 1343038678
 
 **Duolingo Super Splash Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1429-duolingo-super-splash-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/1429/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1343038678/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Super Splash Animation” for my current project. Read Shots ID 1429 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1429-duolingo-super-splash-animation/video.mp4. Review guides/shots/1429/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Super Splash Animation” for my current project. Look up OpenUI reference 1343038678 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1429-duolingo-super-splash-animation/video.mp4. Review guides/references/1343038678/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

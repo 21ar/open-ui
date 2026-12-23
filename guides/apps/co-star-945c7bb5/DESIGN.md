@@ -8,6 +8,8 @@
 
 CoStar is an astrology app that generates personalized daily horoscopes and compares natal charts with friends. The interactions feature high-energy globe zoom transitions and meditative morphing shape loaders.
 
+**OpenUI reference:** 2006830988
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 7.10 s
@@ -16,23 +18,23 @@ Morph (3) · Sequence (3) · 3D (2) · Blur (2) · Fade (2) · Idle Animation (2
 
 ## Input and response
 
-- [Shots 1844](../../shots/1844/DESIGN.md) · Tapping the primary action button triggers a rapid, cinematic zoom-out sequence that scales from a street-level city view to a full view of Earth in space.
+- [Shots 1532317892](../../references/1532317892/DESIGN.md) · Tapping the primary action button triggers a rapid, cinematic zoom-out sequence that scales from a street-level city view to a full view of Earth in space.
 
 ## Patterns to study
 
-### [Co-Star Globe Zoom Out Animation](../../shots/1844/DESIGN.md)
+### [Co-Star Globe Zoom Out Animation](../../references/1532317892/DESIGN.md)
 
 [<img src="../../../library/by-app/Co%E2%80%93Star/shots/1844-co-star-globe-zoom-out-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Co%E2%80%93Star/shots/1844-co-star-globe-zoom-out-animation/video.mp4)
 
 Tapping the primary action button triggers a rapid, cinematic zoom-out sequence that scales from a street-level city view to a full view of Earth in space. The transition uses high-velocity motion blur and a series of rapid video cuts to simulate a massive change in perspective. Once the zoom reaches the global scale, the screen fades into a text-heavy layout where the globe remains as a static icon, providing a visual anchor for the new content.
 
-### [Co-Star App Launch Loading Animation](../../shots/1568/DESIGN.md)
+### [Co-Star App Launch Loading Animation](../../references/1979787957/DESIGN.md)
 
 [<img src="../../../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/video.mp4)
 
 Upon launching the app, a centered monochrome 3D sculpture continually morphs, twists, and rotates through fluid geometric and organic forms against a deep dark background. The animation serves as an artistic loading state, replacing traditional spinners or progress bars with a mesmerizing visual sequence.
 
-### [Co-Star Loading Animation](../../shots/1082/DESIGN.md)
+### [Co-Star Loading Animation](../../references/1442910542/DESIGN.md)
 
 [<img src="../../../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/video.mp4)
 
@@ -50,6 +52,6 @@ Frequently sampled colors across the clips include `#F5F3F6` `#121212` `#E6E4E7`
 
 ## All examples
 
-- [Shots 1844 · Co-Star Globe Zoom Out Animation](../../shots/1844/DESIGN.md) · [Video](../../../library/by-app/Co%E2%80%93Star/shots/1844-co-star-globe-zoom-out-animation/video.mp4)
-- [Shots 1568 · Co-Star App Launch Loading Animation](../../shots/1568/DESIGN.md) · [Video](../../../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/video.mp4)
-- [Shots 1082 · Co-Star Loading Animation](../../shots/1082/DESIGN.md) · [Video](../../../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/video.mp4)
+- [Shots 1532317892 · Co-Star Globe Zoom Out Animation](../../references/1532317892/DESIGN.md) · [Video](../../../library/by-app/Co%E2%80%93Star/shots/1844-co-star-globe-zoom-out-animation/video.mp4)
+- [Shots 1979787957 · Co-Star App Launch Loading Animation](../../references/1979787957/DESIGN.md) · [Video](../../../library/by-app/Co%E2%80%93Star/shots/1568-co-star-app-launch-loading-animation/video.mp4)
+- [Shots 1442910542 · Co-Star Loading Animation](../../references/1442910542/DESIGN.md) · [Video](../../../library/by-app/Co%E2%80%93Star/shots/1082-co-star-loading-animation/video.mp4)

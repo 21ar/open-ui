@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1185)
+[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1756800445)
 
-# Shots 1185 · Polaroid Aperture Semi Circular Slider Swipe Interaction
+# Shots 1756800445 · Polaroid Aperture Semi Circular Slider Swipe Interaction
 
 [<img src="../../../library/by-app/Polaroid/shots/1185-polaroid-aperture-semi-circular-slider-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Polaroid/shots/1185-polaroid-aperture-semi-circular-slider-swipe-interaction/video.mp4)
 

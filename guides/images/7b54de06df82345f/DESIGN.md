@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [Rovex](../../apps/rovex-e6a584f9/DESIGN.md)
-- Supporting image · [Motion 171 · Rovex by Red Antler](../../motion/171/DESIGN.md)
+- Supporting image · [Motion 4475554448 · Rovex by Red Antler](../../references/4475554448/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

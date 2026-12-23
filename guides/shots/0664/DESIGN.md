@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0664)
+[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1078248251)
 
-# Shots 0664 · Marathon Splash to Sign In Sheet
+# Shots 1078248251 · Marathon Splash to Sign In Sheet
 
 [<img src="../../../library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/video.mp4)
 

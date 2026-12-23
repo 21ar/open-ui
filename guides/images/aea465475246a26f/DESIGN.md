@@ -1,4 +1,4 @@
-# Shots 2021 · Recollect Logo Morph to Features Animation · Poster
+# Shots 1408456696 · Recollect Logo Morph to Features Animation · Poster
 
 <img src="../../../library/by-app/Recollect/shots/2021-recollect-logo-morph-to-features-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2021 · Recollect Logo Morph to Features Animation](../../shots/2021/DESIGN.md)
+- Poster · [Shots 1408456696 · Recollect Logo Morph to Features Animation](../../references/1408456696/DESIGN.md)
 
 The animation begins with the Recollect icon mark centered on a dark screen. The vertical mark expands and emits a vibrant pink-purple glow, morphing into an interactive search bar input. Placeholder text dynamically updates (&#x27;Search anything..&#x27;, &#x27;Search design&#x27;, &#x27;Search illustration&#x27;, &#x27;Search typography&#x27;) as a staggered flow of colorful image cards scrolls vertically behind the search prompt. At the end of the feature showcase, the background cards fade away and the search prompt collapses back into the minimalist logo mark.
 

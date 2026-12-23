@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Toss](../../apps/toss-94a4ce7d/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1692)
+[Open UI](../../../README.md) · [Toss](../../apps/toss-94a4ce7d/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1192965054)
 
-# Shots 1692 · Toss 3D Face ID Morph Animation
+# Shots 1192965054 · Toss 3D Face ID Morph Animation
 
 [<img src="../../../library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/video.mp4)
 

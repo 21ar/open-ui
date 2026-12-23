@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1384)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1910437460)
 
-# Shots 1384 · Family Collectibles Portraits Scale Down to Screen Interaction
+# Shots 1910437460 · Family Collectibles Portraits Scale Down to Screen Interaction
 
 [<img src="../../../library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/video.mp4)
 

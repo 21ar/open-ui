@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1400)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1433455302)
 
-# Shots 1400 · Duolingo Friends Congratulated Sheet Animation
+# Shots 1433455302 · Duolingo Friends Congratulated Sheet Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/video.mp4)
 

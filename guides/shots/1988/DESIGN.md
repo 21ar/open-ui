@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1988)
+[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1937919535)
 
-# Shots 1988 · BurnBar Glass Fill Up Animation
+# Shots 1937919535 · BurnBar Glass Fill Up Animation
 
 [<img src="../../../library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/video.mp4)
 

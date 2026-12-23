@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1433)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1632153786)
 
-# Shots 1433 · Duolingo Quest Points and Gems Trail Animation
+# Shots 1632153786 · Duolingo Quest Points and Gems Trail Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1433-duolingo-quest-points-and-gems-trail-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1832 · Retro Year in Photos Bubble Drop Interaction · Poster
+# Shots 1775416233 · Retro Year in Photos Bubble Drop Interaction · Poster
 
 <img src="../../../library/by-app/Retro/shots/1832-retro-year-in-photos-bubble-drop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1832 · Retro Year in Photos Bubble Drop Interaction](../../shots/1832/DESIGN.md)
+- Poster · [Shots 1775416233 · Retro Year in Photos Bubble Drop Interaction](../../references/1775416233/DESIGN.md)
 
 Upon tapping the recap card, a full-screen intro modal slides up. Circular photo bubbles cascade from the top of the screen, colliding and settling into a pile at the bottom using realistic gravity physics. As the user tilts the device, the gyroscope trigger causes the bubbles to dynamically roll, bounce, and shift left and right, creating an engaging, tactile playground before they generate their recap.
 

@@ -1,4 +1,4 @@
-# Shots 1000 · Gentler Streak Activity Recap Intro · Poster
+# Shots 1116199782 · Gentler Streak Activity Recap Intro · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/1000-gentler-streak-activity-recap-intro/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1000 · Gentler Streak Activity Recap Intro](../../shots/1000/DESIGN.md)
+- Poster · [Shots 1116199782 · Gentler Streak Activity Recap Intro](../../references/1116199782/DESIGN.md)
 
 Tapping the primary button fades out the intro screen. A story-style progress bar appears at the top as text blocks fade and slide up sequentially, followed by a tilted green banner sliding up from the bottom.
 

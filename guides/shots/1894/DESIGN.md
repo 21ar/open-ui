@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sarvam](../../apps/sarvam-d933135d/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1894)
+[Open UI](../../../README.md) · [Sarvam](../../apps/sarvam-d933135d/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1763649636)
 
-# Shots 1894 · Sarvam Indus Splash Zoom Animation
+# Shots 1763649636 · Sarvam Indus Splash Zoom Animation
 
 [<img src="../../../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sarvam/shots/1894-sarvam-indus-splash-zoom-animation/video.mp4)
 

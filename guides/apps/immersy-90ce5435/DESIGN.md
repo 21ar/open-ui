@@ -14,7 +14,7 @@ Apparel (1) · Brand Identity (1) · Custom Typeface (1) · Identity (1) · Illu
 
 ## Patterns to study
 
-### [Immersy by Revelatio](../../motion/131/DESIGN.md)
+### [Immersy by Revelatio](../../references/4407517763/DESIGN.md)
 
 [<img src="../../../library/by-app/Immersy/motion/131-immersy-by-revelatio/image-1.png" width="184" alt="Reference">](../../../library/by-app/Immersy/motion/131-immersy-by-revelatio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#7944B3` `#FDFCFD` `#D8D1D4`
 
 ## All examples
 
-- [Motion 131 · Immersy by Revelatio](../../motion/131/DESIGN.md) · [Video](../../../library/by-app/Immersy/motion/131-immersy-by-revelatio/video.mp4)
+- [Motion 4407517763 · Immersy by Revelatio](../../references/4407517763/DESIGN.md) · [Video](../../../library/by-app/Immersy/motion/131-immersy-by-revelatio/video.mp4)

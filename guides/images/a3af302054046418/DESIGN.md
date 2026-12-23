@@ -1,4 +1,4 @@
-# Shots 1404 · Duolingo Chess Section Complete Interaction · Poster
+# Shots 1745892282 · Duolingo Chess Section Complete Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1404 · Duolingo Chess Section Complete Interaction](../../shots/1404/DESIGN.md)
+- Poster · [Shots 1745892282 · Duolingo Chess Section Complete Interaction](../../references/1745892282/DESIGN.md)
 
 Upon completing the final lesson of a section in Duolingo Chess, the inline progress bar fills with a bouncy spring effect while the section mascot animates with excitement. Once filled, the app automatically scrolls the completed section off-screen to transition focus onto the next section card while updating the top navigation bar&#x27;s progress tracker.
 

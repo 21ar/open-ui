@@ -1,4 +1,4 @@
-# Shots 1250 · Edits Discard Menu Interaction · Poster
+# Shots 1138814873 · Edits Discard Menu Interaction · Poster
 
 <img src="../../../library/by-app/Edits/shots/1250-edits-discard-menu-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1250 · Edits Discard Menu Interaction](../../shots/1250/DESIGN.md)
+- Poster · [Shots 1138814873 · Edits Discard Menu Interaction](../../references/1138814873/DESIGN.md)
 
 Tapping the close button reveals a contextual discard menu. The menu scales up and slides slightly with a springy overshoot, while the original button scales down. This transition provides clear confirmation before destructive actions.
 

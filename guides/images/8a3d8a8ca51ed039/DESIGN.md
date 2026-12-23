@@ -1,4 +1,4 @@
-# Shots 0766 · CRED Wallet Card Morph · Poster
+# Shots 1471417131 · CRED Wallet Card Morph · Poster
 
 <img src="../../../library/by-app/CRED/shots/0766-cred-wallet-card-morph/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0766 · CRED Wallet Card Morph](../../shots/0766/DESIGN.md)
+- Poster · [Shots 1471417131 · CRED Wallet Card Morph](../../references/1471417131/DESIGN.md)
 
 Upon successful FaceID authentication indicated by a pulsing green checkmark at the top, the main feature card transitions through a high-fidelity 3D sequence. It starts with a rotating carbon-fiber card, crossfades to an &#x27;unlocked access&#x27; text announcement, and morphs into a 3D animation of a metal card sliding smoothly into a leather wallet sleeve. Simultaneously, a promotional ticker slides horizontally along the top banner.
 

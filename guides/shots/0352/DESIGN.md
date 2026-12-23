@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0352)
+[Open UI](../../../README.md) · [OK Video](../../apps/ok-video-979fe3d2/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1312816386)
 
-# Shots 0352 · OK Video Timer Action
+# Shots 1312816386 · OK Video Timer Action
 
 [<img src="../../../library/by-app/OK%20Video/shots/0352-ok-video-timer-action/image-0.png" width="260" alt="Reference">](../../../library/by-app/OK%20Video/shots/0352-ok-video-timer-action/video.mp4)
 

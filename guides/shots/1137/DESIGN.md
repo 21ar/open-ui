@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1137)
+[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1848189585)
 
-# Shots 1137 · Unfold Splash
+# Shots 1848189585 · Unfold Splash
 
 [<img src="../../../library/by-app/Unfold/shots/1137-unfold-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unfold/shots/1137-unfold-splash/video.mp4)
 

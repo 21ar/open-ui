@@ -1,4 +1,4 @@
-# Motion 155 · Poncho by Helms Workshop · Supporting image
+# Motion 4877977718 · Poncho by Helms Workshop · Supporting image
 
 <img src="../../../library/by-app/Poncho/motion/155-poncho-by-helms-workshop/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 155 · Poncho by Helms Workshop](../../motion/155/DESIGN.md)
+- Supporting image · [Motion 4877977718 · Poncho by Helms Workshop](../../references/4877977718/DESIGN.md)
 
 The identity centers on a heavy, condensed sans-serif wordmark, revealed through an animated blueprint view that traces its vector points and bezier curves. This technical construction is juxtaposed with tactile, nature-inspired backgrounds, wood grain, rippling water, and cracked earth, that serve as canvases for punchy, adventure-driven copy. The motion is defined by synchronized, rhythmic cuts that cycle through color swatches and environmental textures, reinforcing the brand&#x27;s durable, utilitarian aesthetic.
 

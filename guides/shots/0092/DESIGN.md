@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-0092)
+[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1517384865)
 
-# Shots 0092 · Timepage Color Picker Interaction
+# Shots 1517384865 · Timepage Color Picker Interaction
 
 [<img src="../../../library/by-app/Timepage/shots/0092-timepage-color-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Timepage/shots/0092-timepage-color-picker-interaction/video.mp4)
 

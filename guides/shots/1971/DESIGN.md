@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1971)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1147475228)
 
-# Shots 1971 · CRED Gold Coin Invite Card Flip Animation
+# Shots 1147475228 · CRED Gold Coin Invite Card Flip Animation
 
 [<img src="../../../library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1971-cred-gold-coin-invite-card-flip-animation/video.mp4)
 

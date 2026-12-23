@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 062](../../appsites/062/DESIGN.md) · A terminal-style solid block cursor accompanies each keystroke and deletion, visually reinforcing the product&#x27;s command-line context.
+- [App Sites 3068990068](../../references/3068990068/DESIGN.md) · A terminal-style solid block cursor accompanies each keystroke and deletion, visually reinforcing the product&#x27;s command-line context.
 
 ## Patterns to study
 
-### [ui.sh Header Text Animation](../../appsites/062/DESIGN.md)
+### [ui.sh Header Text Animation](../../references/3068990068/DESIGN.md)
 
 [<img src="../../../library/by-app/ui.sh/appsites/062-ui.sh-header-text-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/ui.sh/appsites/062-ui.sh-header-text-animation/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FCFCFC` `#DDDED7`
 
 ## All examples
 
-- [App Sites 062 · ui.sh Header Text Animation](../../appsites/062/DESIGN.md) · [Video](../../../library/by-app/ui.sh/appsites/062-ui.sh-header-text-animation/video.mp4)
+- [App Sites 3068990068 · ui.sh Header Text Animation](../../references/3068990068/DESIGN.md) · [Video](../../../library/by-app/ui.sh/appsites/062-ui.sh-header-text-animation/video.mp4)

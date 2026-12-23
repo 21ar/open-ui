@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0421)
+[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1018001810)
 
-# Shots 0421 · Mymind Spaces Color Picker
+# Shots 1018001810 · Mymind Spaces Color Picker
 
 [<img src="../../../library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mymind/shots/0421-mymind-spaces-color-picker/video.mp4)
 

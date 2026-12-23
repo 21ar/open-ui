@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Immersy](../../apps/immersy-90ce5435/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-131)
+[Open UI](../../../README.md) · [Immersy](../../apps/immersy-90ce5435/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4407517763)
 
-# Motion 131 · Immersy by Revelatio
+# Motion 4407517763 · Immersy by Revelatio
 
 [<img src="../../../library/by-app/Immersy/motion/131-immersy-by-revelatio/image-1.png" width="260" alt="Reference">](../../../library/by-app/Immersy/motion/131-immersy-by-revelatio/video.mp4)
 

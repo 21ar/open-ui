@@ -1,4 +1,4 @@
-# Shots 0606 · Spotify Speed Slider Interaction · Poster
+# Shots 1868520227 · Spotify Speed Slider Interaction · Poster
 
 <img src="../../../library/by-app/Spotify/shots/0606-spotify-speed-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0606 · Spotify Speed Slider Interaction](../../shots/0606/DESIGN.md)
+- Poster · [Shots 1868520227 · Spotify Speed Slider Interaction](../../references/1868520227/DESIGN.md)
 
 When the user taps the playback speed button, a bottom sheet slides up to reveal a custom ruler-style speed slider. Dragging horizontally scrubs through speed increments with the ruler ticks sliding dynamically, while the main speed readout updates in real-time, changing to Spotify&#x27;s signature green when modified. Quick-select buttons at the bottom allow the user to instantly snap to common speeds, triggering a swift horizontal slide of the ruler to the new position. Dismissing the menu slides the bottom sheet back down.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0851)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1485295355)
 
-# Shots 0851 · Revolut Welcome Grow Savings Plant Animation
+# Shots 1485295355 · Revolut Welcome Grow Savings Plant Animation
 
 [<img src="../../../library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/0851-revolut-welcome-grow-savings-plant-animation/video.mp4)
 

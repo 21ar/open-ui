@@ -8,6 +8,8 @@
 
 CMRA is a photo and video app that offers a simple camera interface with manual controls for enthusiasts. The app features a 3D flipping app icon animation inside an onboarding bottom sheet modal.
 
+**OpenUI reference:** 2175070513
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.63 s
@@ -16,7 +18,7 @@ CMRA is a photo and video app that offers a simple camera interface with manual 
 
 ## Patterns to study
 
-### [CMRA Bottom Sheet Logo Variant Flip Interaction](../../shots/2185/DESIGN.md)
+### [CMRA Bottom Sheet Logo Variant Flip Interaction](../../references/1376132590/DESIGN.md)
 
 [<img src="../../../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#181818` `#030303` `#191919`
 
 ## All examples
 
-- [Shots 2185 · CMRA Bottom Sheet Logo Variant Flip Interaction](../../shots/2185/DESIGN.md) · [Video](../../../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/video.mp4)
+- [Shots 1376132590 · CMRA Bottom Sheet Logo Variant Flip Interaction](../../references/1376132590/DESIGN.md) · [Video](../../../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/video.mp4)

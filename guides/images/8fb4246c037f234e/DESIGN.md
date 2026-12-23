@@ -1,4 +1,4 @@
-# Shots 1830 · Instagram Story Multiple Captions Spin Animation · Poster
+# Shots 1935681941 · Instagram Story Multiple Captions Spin Animation · Poster
 
 <img src="../../../library/by-app/Instagram/shots/1830-instagram-story-multiple-captions-spin-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1830 · Instagram Story Multiple Captions Spin Animation](../../shots/1830/DESIGN.md)
+- Poster · [Shots 1935681941 · Instagram Story Multiple Captions Spin Animation](../../references/1935681941/DESIGN.md)
 
 In an Instagram story, a reaction bubble containing an avatar and text cycles through multiple user comments. The transition uses a 3D flip animation where the bubble rotates 180 degrees around its horizontal axis to reveal the next comment. This perspective-based rotation creates a tactile feel, as if a physical card is being flipped over to show a new side, keeping the interface dynamic without occupying more space.
 

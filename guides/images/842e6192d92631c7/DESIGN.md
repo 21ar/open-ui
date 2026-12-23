@@ -1,4 +1,4 @@
-# App Sites 083 · Lightspark Hero Assets Slide Scale Blur Interaction · Poster
+# App Sites 3109309627 · Lightspark Hero Assets Slide Scale Blur Interaction · Poster
 
 <img src="../../../library/by-app/Lightspark/appsites/083-lightspark-hero-assets-slide-scale-blur-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 083 · Lightspark Hero Assets Slide Scale Blur Interaction](../../appsites/083/DESIGN.md)
+- Poster · [App Sites 3109309627 · Lightspark Hero Assets Slide Scale Blur Interaction](../../references/3109309627/DESIGN.md)
 
 On the Lightspark mobile site hero section, a grid of product UI component cards slides smoothly across a floating layout. As cards move into the central focal area, they scale up and shift from heavily blurred glassmorphic cards into crisp, high-contrast focus. Surrounding cards concurrently blur, scale down, and drift outward, creating a cinematic depth-of-field effect above the static headline and CTA controls. Below the hero text, a continuous logo marquee glides horizontally.
 

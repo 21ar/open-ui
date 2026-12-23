@@ -1,4 +1,4 @@
-# Shots 0973 · Portal White Noise Swipe Interaction · Poster
+# Shots 1163484050 · Portal White Noise Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Portal/shots/0973-portal-white-noise-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0973 · Portal White Noise Swipe Interaction](../../shots/0973/DESIGN.md)
+- Poster · [Shots 1163484050 · Portal White Noise Swipe Interaction](../../references/1163484050/DESIGN.md)
 
 Users swipe horizontally to cycle through ambient soundscapes. The active portal, framed in a glowing circle, slides off-screen while the next slides in with subtle spring physics. Accompanying text labels fade out and in, while the bottom controls and earth background remain anchored, creating a deep, layered sense of space.
 

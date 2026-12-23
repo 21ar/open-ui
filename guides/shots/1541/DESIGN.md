@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1541)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1211154797)
 
-# Shots 1541 · Grok Pull Down to Go Back Interaction
+# Shots 1211154797 · Grok Pull Down to Go Back Interaction
 
 [<img src="../../../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1541-grok-pull-down-to-go-back-interaction/video.mp4)
 

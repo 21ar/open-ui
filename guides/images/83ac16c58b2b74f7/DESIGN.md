@@ -1,4 +1,4 @@
-# Shots 1474 · Fuse Intro Value Prop Cycle Animation · Poster
+# Shots 1333758931 · Fuse Intro Value Prop Cycle Animation · Poster
 
 <img src="../../../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1474 · Fuse Intro Value Prop Cycle Animation](../../shots/1474/DESIGN.md)
+- Poster · [Shots 1333758931 · Fuse Intro Value Prop Cycle Animation](../../references/1333758931/DESIGN.md)
 
 On the onboarding screen, an automatic vertical ticker cycles through core financial actions (Spend, Earn, Save, Pay, Invest). As each action scrolls into the center focal position, its typography scales up to full opacity and color while a vibrant paired icon animates into view. Inactive items above and below remain smaller and semi-transparent, smoothly sliding upward in an automated looping cadence.
 

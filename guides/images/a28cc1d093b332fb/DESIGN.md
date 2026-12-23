@@ -1,4 +1,4 @@
-# Shots 2029 · Duolingo Yelling Mascot Perfect Lesson Animation · Poster
+# Shots 1754944257 · Duolingo Yelling Mascot Perfect Lesson Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2029-duolingo-yelling-mascot-perfect-lesson-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2029 · Duolingo Yelling Mascot Perfect Lesson Animation](../../shots/2029/DESIGN.md)
+- Poster · [Shots 1754944257 · Duolingo Yelling Mascot Perfect Lesson Animation](../../references/1754944257/DESIGN.md)
 
 Upon completing a perfect lesson, Duo the owl animates with an explosive celebration before settling into a cheering pose. Stat cards for combo, accuracy, and speed stagger in sequentially from left to right with springy pops, anchored by a bottom CTA.
 

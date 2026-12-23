@@ -1,4 +1,4 @@
-# Shots 2046 · ZEE5 Splash FIFA Logo Morph Animation · Poster
+# Shots 1437135911 · ZEE5 Splash FIFA Logo Morph Animation · Poster
 
 <img src="../../../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2046 · ZEE5 Splash FIFA Logo Morph Animation](../../shots/2046/DESIGN.md)
+- Poster · [Shots 1437135911 · ZEE5 Splash FIFA Logo Morph Animation](../../references/1437135911/DESIGN.md)
 
 The sequence begins with a high-energy digital glitch effect composed of vibrant colored blocks that resolve into the FIFA World Cup 26 logo. This logo then crossfades into the Z5 brand mark. As the Z5 logo appears, a subtle horizontal light sweep or glow effect passes across the text, adding a premium finish to the transition.
 

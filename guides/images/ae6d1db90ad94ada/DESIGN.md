@@ -1,4 +1,4 @@
-# Motion 129 · Dessn by HEX · Poster
+# Motion 4227035022 · Dessn by HEX · Poster
 
 <img src="../../../library/by-app/Dessn/motion/129-dessn-by-hex/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 129 · Dessn by HEX](../../motion/129/DESIGN.md)
+- Poster · [Motion 4227035022 · Dessn by HEX](../../references/4227035022/DESIGN.md)
 
 Dessn&#x27;s visual system centers around a minimalist continuous line logo offset by rich, colorful floral pattern work and expressive serif typography. Across the showcase, motion reveals tactile application: book jackets flip to introduce new artwork, digital prompt bars cycle through text prompts, and wax-sealed envelopes turn in subtle 3D space.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0242)
+[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1158509758)
 
-# Shots 0242 · Tilt 3D App Icon Gyroscope
+# Shots 1158509758 · Tilt 3D App Icon Gyroscope
 
 [<img src="../../../library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tilt/shots/0242-tilt-3d-app-icon-gyroscope/video.mp4)
 

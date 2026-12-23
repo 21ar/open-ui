@@ -8,6 +8,8 @@
 
 Bears Gratitude is a health and fitness app that helps users write daily gratitude entries and build self-care habits with hand-drawn art. The interface uses tap-driven card transitions paired with background color shifts.
 
+**OpenUI reference:** 2874516876
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.93 s
@@ -16,11 +18,11 @@ Button (1) · Card (1) · Carousel (1) · Color (1) · Slide (1) · Spring Physi
 
 ## Input and response
 
-- [Shots 0134](../../shots/0134/DESIGN.md) · In this journaling app, tapping the left or right side of the screen navigates between daily entry cards.
+- [Shots 1892988982](../../references/1892988982/DESIGN.md) · In this journaling app, tapping the left or right side of the screen navigates between daily entry cards.
 
 ## Patterns to study
 
-### [Bears Gratitude Tap Left Right Tips](../../shots/0134/DESIGN.md)
+### [Bears Gratitude Tap Left Right Tips](../../references/1892988982/DESIGN.md)
 
 [<img src="../../../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/image-0.png" width="184" alt="Reference">](../../../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#473FFB` `#5047FA` `#D7BEFB`
 
 ## All examples
 
-- [Shots 0134 · Bears Gratitude Tap Left Right Tips](../../shots/0134/DESIGN.md) · [Video](../../../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4)
+- [Shots 1892988982 · Bears Gratitude Tap Left Right Tips](../../references/1892988982/DESIGN.md) · [Video](../../../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4)

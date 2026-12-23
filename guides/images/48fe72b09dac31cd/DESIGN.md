@@ -1,4 +1,4 @@
-# Shots 1674 · Brilliant Koji Mascot Perfect Score Animation · Poster
+# Shots 1455175304 · Brilliant Koji Mascot Perfect Score Animation · Poster
 
 <img src="../../../library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1674 · Brilliant Koji Mascot Perfect Score Animation](../../shots/1674/DESIGN.md)
+- Poster · [Shots 1455175304 · Brilliant Koji Mascot Perfect Score Animation](../../references/1455175304/DESIGN.md)
 
 Upon completing a task, a 3D green mascot and a blue dumbbell bounce playfully onto a platform. Simultaneously, a success message and XP counter slide up from the bottom of the screen. The XP counter rapidly ticks up from 0 to 55 with a springy bounce. Once settled, the 3D mascot and dumbbell enter a continuous, gentle orbiting idle animation, maintaining visual engagement.
 

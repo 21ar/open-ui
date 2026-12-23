@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Coda by Koto](../../motion/038/DESIGN.md)
+### [Coda by Koto](../../references/4460941963/DESIGN.md)
 
 [<img src="../../../library/by-app/Coda/motion/038-coda-by-koto/image-2.png" width="184" alt="Reference">](../../../library/by-app/Coda/motion/038-coda-by-koto/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#002CFC` `#B5CEE6` `#234961`
 
 ## All examples
 
-- [Motion 038 · Coda by Koto](../../motion/038/DESIGN.md) · [Video](../../../library/by-app/Coda/motion/038-coda-by-koto/video.mp4)
+- [Motion 4460941963 · Coda by Koto](../../references/4460941963/DESIGN.md) · [Video](../../../library/by-app/Coda/motion/038-coda-by-koto/video.mp4)

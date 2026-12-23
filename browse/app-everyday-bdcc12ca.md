@@ -4,7 +4,7 @@
 
 # Everyday
 
-[Read DESIGN.md](../guides/apps/everyday-bdcc12ca/DESIGN.md)
+**Reference 2265903884** · [Read DESIGN.md](../guides/references/2265903884/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4"><img src="../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-everyday-bdcc12ca.md"><strong>Everyday</strong></a><br><a href="../browse/shots-20.md#entry-2052">Everyday Splash Intro Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4"><img src="../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-everyday-bdcc12ca.md"><strong>Everyday</strong></a><br><a href="../browse/shots-20.md#entry-1047879152">Everyday Splash Intro Animation</a></td></tr>
 </table>
 

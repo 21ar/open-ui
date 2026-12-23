@@ -8,6 +8,8 @@
 
 Dice helps users discover live shows, club nights, and festivals, and buy tickets without hidden fees.
 
+**OpenUI reference:** 2676368899
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.00 s
@@ -16,7 +18,7 @@ Idle Animation (1) · Illustration (1) · Logo (1) · Mascot (1) · Splash (1)
 
 ## Patterns to study
 
-### [Dice Splash](../../shots/0144/DESIGN.md)
+### [Dice Splash](../../references/1593237980/DESIGN.md)
 
 [<img src="../../../library/by-app/Dice/shots/0144-dice-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Dice/shots/0144-dice-splash/video.mp4)
 
@@ -32,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#111011` `#DEDBDF`
 
 ## All examples
 
-- [Shots 0144 · Dice Splash](../../shots/0144/DESIGN.md) · [Video](../../../library/by-app/Dice/shots/0144-dice-splash/video.mp4)
+- [Shots 1593237980 · Dice Splash](../../references/1593237980/DESIGN.md) · [Video](../../../library/by-app/Dice/shots/0144-dice-splash/video.mp4)

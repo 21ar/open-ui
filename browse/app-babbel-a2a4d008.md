@@ -4,7 +4,7 @@
 
 # Babbel
 
-[Read DESIGN.md](../guides/apps/babbel-a2a4d008/DESIGN.md)
+**Reference 2381023694** · [Read DESIGN.md](../guides/references/2381023694/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4"><img src="../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-babbel-a2a4d008.md"><strong>Babbel</strong></a><br><a href="../browse/shots-8.md#entry-0234">Babbel Find Level Quiz</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4"><img src="../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-babbel-a2a4d008.md"><strong>Babbel</strong></a><br><a href="../browse/shots-8.md#entry-1155399520">Babbel Find Level Quiz</a></td></tr>
 </table>
 

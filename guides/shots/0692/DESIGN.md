@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0692)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1889665039)
 
-# Shots 0692 · Duolingo Practice Complete Strong
+# Shots 1889665039 · Duolingo Practice Complete Strong
 
 [<img src="../../../library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/video.mp4)
 

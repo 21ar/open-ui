@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Hinge](../../apps/hinge-e58bb795/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1695)
+[Open UI](../../../README.md) · [Hinge](../../apps/hinge-e58bb795/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1304638179)
 
-# Shots 1695 · Hinge Intro Background Video
+# Shots 1304638179 · Hinge Intro Background Video
 
 [<img src="../../../library/by-app/Hinge/shots/1695-hinge-intro-background-video/image-0.png" width="260" alt="Reference">](../../../library/by-app/Hinge/shots/1695-hinge-intro-background-video/video.mp4)
 

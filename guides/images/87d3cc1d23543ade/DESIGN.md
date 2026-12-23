@@ -1,4 +1,4 @@
-# Shots 0277 · Duolingo Math Slider · Poster
+# Shots 1857928936 · Duolingo Math Slider · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0277-duolingo-math-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0277 · Duolingo Math Slider](../../shots/0277/DESIGN.md)
+- Poster · [Shots 1857928936 · Duolingo Math Slider](../../references/1857928936/DESIGN.md)
 
 The interaction begins with a user dragging a custom pointer-shaped slider along a horizontal axis to estimate the answer to a multiplication problem. As the slider moves, the input field updates in real-time. Upon tapping the green check button, an incorrect answer triggers a red error state. The heart icon in the top right corner wiggles, pulses, and decrements from 5 to 4. Simultaneously, a bottom sheet slides up from the bottom of the screen with a springy transition, displaying an educational tip with staggered, pulsing heart icons.
 

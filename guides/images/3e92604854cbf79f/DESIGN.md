@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Carnilove](../../apps/carnilove-515b5abb/DESIGN.md)
-- Supporting image · [Motion 092 · Carnilove by Ashfall Studio](../../motion/092/DESIGN.md)
+- Supporting image · [Motion 4495431503 · Carnilove by Ashfall Studio](../../references/4495431503/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

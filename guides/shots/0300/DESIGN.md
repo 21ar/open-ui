@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-0300)
+[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1191720531)
 
-# Shots 0300 · Supersonic Hold to Stop Interaction
+# Shots 1191720531 · Supersonic Hold to Stop Interaction
 
 [<img src="../../../library/by-app/Supersonic/shots/0300-supersonic-hold-to-stop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Supersonic/shots/0300-supersonic-hold-to-stop-interaction/video.mp4)
 

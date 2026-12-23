@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1149)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1974611190)
 
-# Shots 1149 · CRED Retrieving Credit Score Animation
+# Shots 1974611190 · CRED Retrieving Credit Score Animation
 
 [<img src="../../../library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1149-cred-retrieving-credit-score-animation/video.mp4)
 

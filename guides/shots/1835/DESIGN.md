@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wallet](../../apps/wallet-b60862f4/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1835)
+[Open UI](../../../README.md) · [Wallet](../../apps/wallet-b60862f4/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1888712259)
 
-# Shots 1835 · Apple Wallet Autofill Intro Animation
+# Shots 1888712259 · Apple Wallet Autofill Intro Animation
 
 [<img src="../../../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/video.mp4)
 

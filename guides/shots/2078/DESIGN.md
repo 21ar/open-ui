@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-2078)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1851460984)
 
-# Shots 2078 · X Money Virtual Card Morph Slide Up Interaction
+# Shots 1851460984 · X Money Virtual Card Morph Slide Up Interaction
 
 [<img src="../../../library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/2078-x-money-virtual-card-morph-slide-up-interaction/video.mp4)
 

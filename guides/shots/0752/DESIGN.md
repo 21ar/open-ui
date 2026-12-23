@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0752)
+[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1396378584)
 
-# Shots 0752 · Mist Joy Switch Interaction
+# Shots 1396378584 · Mist Joy Switch Interaction
 
 [<img src="../../../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/video.mp4)
 

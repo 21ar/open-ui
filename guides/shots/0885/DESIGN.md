@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Calculator](../../apps/calculator-16b6e0c6/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0885)
+[Open UI](../../../README.md) · [Calculator](../../apps/calculator-16b6e0c6/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1462222377)
 
-# Shots 0885 · Apple Calculator Switch Modes Menu Interaction
+# Shots 1462222377 · Apple Calculator Switch Modes Menu Interaction
 
 [<img src="../../../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4)
 

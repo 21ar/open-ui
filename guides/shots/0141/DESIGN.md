@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-0141)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1278536886)
 
-# Shots 0141 · Retro Get Started
+# Shots 1278536886 · Retro Get Started
 
 [<img src="../../../library/by-app/Retro/shots/0141-retro-get-started/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/0141-retro-get-started/video.mp4)
 

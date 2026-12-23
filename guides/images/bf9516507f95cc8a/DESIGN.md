@@ -1,4 +1,4 @@
-# Shots 0559 · Lake Scribble Selection Effect · Poster
+# Shots 1115587033 · Lake Scribble Selection Effect · Poster
 
 <img src="../../../library/by-app/Lake/shots/0559-lake-scribble-selection-effect/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0559 · Lake Scribble Selection Effect](../../shots/0559/DESIGN.md)
+- Poster · [Shots 1115587033 · Lake Scribble Selection Effect](../../references/1115587033/DESIGN.md)
 
 On the onboarding screen of the Lake coloring app, tapping a selection button triggers a delightful selection state. Instead of a standard solid color fill, a multi-colored, textured scribble animation draws itself inside the button&#x27;s boundary, mimicking a hand-drawn coloring effect. This tactile feedback reinforces the app&#x27;s artistic theme and makes a routine survey question feel engaging and brand-aligned.
 

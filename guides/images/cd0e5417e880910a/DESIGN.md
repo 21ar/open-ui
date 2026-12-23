@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Moonfire](../../apps/moonfire-4b826047/DESIGN.md)
-- Supporting image · [App Sites 071 · Moonfire Hero Radar Illustration Animation](../../appsites/071/DESIGN.md)
+- Supporting image · [App Sites 3419956835 · Moonfire Hero Radar Illustration Animation](../../references/3419956835/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

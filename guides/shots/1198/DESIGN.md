@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Discord](../../apps/discord-bccc14ee/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1198)
+[Open UI](../../../README.md) · [Discord](../../apps/discord-bccc14ee/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1660674655)
 
-# Shots 1198 · Discord Allow Notifications Hand Tooltip Animation
+# Shots 1660674655 · Discord Allow Notifications Hand Tooltip Animation
 
 [<img src="../../../library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Discord/shots/1198-discord-allow-notifications-hand-tooltip-animation/video.mp4)
 

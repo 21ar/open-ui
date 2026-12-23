@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Barq/motion/096-barq-by-bond/video.mp4"><img src="../library/by-app/Barq/motion/096-barq-by-bond/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-barq-e667b6e8.md"><strong>Barq</strong></a><br><a href="../browse/motion.md#entry-096">Barq by This Is Bond</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Barq/motion/096-barq-by-bond/video.mp4"><img src="../library/by-app/Barq/motion/096-barq-by-bond/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-barq-e667b6e8.md"><strong>Barq</strong></a><br><a href="../browse/motion.md#entry-4261609663">Barq by This Is Bond</a></td></tr>
 </table>
 

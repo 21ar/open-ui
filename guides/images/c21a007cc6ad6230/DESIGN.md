@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [X Money](../../apps/x-money-2595a7e3/DESIGN.md)
-- Supporting image · [App Sites 087 · X Money Card Envelop Reveal Animation](../../appsites/087/DESIGN.md)
+- Supporting image · [App Sites 3294980213 · X Money Card Envelop Reveal Animation](../../references/3294980213/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Habits](../../apps/not-boring-habits-e22db8d3/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1010)
+[Open UI](../../../README.md) · [Not Boring Habits](../../apps/not-boring-habits-e22db8d3/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1821026793)
 
-# Shots 1010 · Not Boring Habits Long Press Mark Habit Interaction
+# Shots 1821026793 · Not Boring Habits Long Press Mark Habit Interaction
 
 [<img src="../../../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0543)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1345970641)
 
-# Shots 0543 · Zomato Bottom Sticky Discount Confetti
+# Shots 1345970641 · Zomato Bottom Sticky Discount Confetti
 
 [<img src="../../../library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/video.mp4)
 

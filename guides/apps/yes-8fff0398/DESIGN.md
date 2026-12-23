@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [YES by We Want More Studio](../../motion/193/DESIGN.md)
+### [YES by We Want More Studio](../../references/4729671159/DESIGN.md)
 
 [<img src="../../../library/by-app/YES/motion/193-yes-by-we-want-more-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/YES/motion/193-yes-by-we-want-more-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#D2CCD7` `#FBFAFD` `#D3CCDA`
 
 ## All examples
 
-- [Motion 193 · YES by We Want More Studio](../../motion/193/DESIGN.md) · [Video](../../../library/by-app/YES/motion/193-yes-by-we-want-more-studio/video.mp4)
+- [Motion 4729671159 · YES by We Want More Studio](../../references/4729671159/DESIGN.md) · [Video](../../../library/by-app/YES/motion/193-yes-by-we-want-more-studio/video.mp4)

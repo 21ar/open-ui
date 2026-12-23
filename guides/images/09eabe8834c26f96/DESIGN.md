@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Summ](../../apps/summ-ca8731ff/DESIGN.md)
-- Supporting image · [Motion 025 · Summ by Accompany](../../motion/025/DESIGN.md)
+- Supporting image · [Motion 4257789340 · Summ by Accompany](../../references/4257789340/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

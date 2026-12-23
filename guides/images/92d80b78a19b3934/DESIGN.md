@@ -1,4 +1,4 @@
-# Shots 1012 · Not Boring Habits Reward Unlock Animation · Poster
+# Shots 1114170351 · Not Boring Habits Reward Unlock Animation · Poster
 
 <img src="../../../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1012 · Not Boring Habits Reward Unlock Animation](../../shots/1012/DESIGN.md)
+- Poster · [Shots 1114170351 · Not Boring Habits Reward Unlock Animation](../../references/1114170351/DESIGN.md)
 
 Upon tapping a completed calendar day, the bottom calendar row slides down and fades out to clear the screen. Simultaneously, a title and descriptive quote fade in and slide down from the top of the viewport. The central 3D golden object, initially an abstract base, splits apart, rotates, and morphs into a completed trophy cup. The transition uses fluid 3D rendering and spring-like physics for the accompanying text elements, creating a highly polished, premium gamified reward experience.
 

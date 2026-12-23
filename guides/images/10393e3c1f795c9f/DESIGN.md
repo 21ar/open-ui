@@ -1,4 +1,4 @@
-# Shots 0397 · Talky Swipes Tutorial · Poster
+# Shots 1935755279 · Talky Swipes Tutorial · Poster
 
 <img src="../../../library/by-app/Talky/shots/0397-talky-swipes-tutorial/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0397 · Talky Swipes Tutorial](../../shots/0397/DESIGN.md)
+- Poster · [Shots 1935755279 · Talky Swipes Tutorial](../../references/1935755279/DESIGN.md)
 
 This interaction demonstrates a card-deck tutorial where users learn to swipe left or right. As each card is dragged, it rotates dynamically based on the drag direction. Flinging the card sends it flying off-screen with a natural fade and rotation, while the card underneath scales up smoothly to take its place. The progress indicator at the top updates sequentially, and completing the deck seamlessly transitions into the main interface.
 

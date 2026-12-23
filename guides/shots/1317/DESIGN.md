@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1317)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1566407471)
 
-# Shots 1317 · Honk Chat Bubble Dynamic Resize Back and Forth Interaction
+# Shots 1566407471 · Honk Chat Bubble Dynamic Resize Back and Forth Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1317-honk-chat-bubble-dynamic-resize-back-and-forth-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Open](../../apps/open-cf9b7706/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0464)
+[Open UI](../../../README.md) · [Open](../../apps/open-cf9b7706/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1578634156)
 
-# Shots 0464 · Open Splash
+# Shots 1578634156 · Open Splash
 
 [<img src="../../../library/by-app/Open/shots/0464-open-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Open/shots/0464-open-splash/video.mp4)
 

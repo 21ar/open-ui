@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-0075)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1219988075)
 
-# Shots 0075 · Telegram Add Phone State
+# Shots 1219988075 · Telegram Add Phone State
 
 [<img src="../../../library/by-app/Telegram/shots/0075-telegram-add-phone-state/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0075-telegram-add-phone-state/video.mp4)
 

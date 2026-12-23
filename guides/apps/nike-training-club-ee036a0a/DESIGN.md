@@ -8,6 +8,8 @@
 
 Nike Training Club offers free workouts, expert programming, and coaching for all fitness levels. The interface features a full-screen expansion that reveals 3D achievement badges with staggered text and entry buttons.
 
+**OpenUI reference:** 2032155085
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.67 s
@@ -16,11 +18,11 @@ Nike Training Club offers free workouts, expert programming, and coaching for al
 
 ## Input and response
 
-- [Shots 0378](../../shots/0378/DESIGN.md) · When the user taps an achievement badge card, it transitions into a full-screen showcase.
+- [Shots 1432064677](../../references/1432064677/DESIGN.md) · When the user taps an achievement badge card, it transitions into a full-screen showcase.
 
 ## Patterns to study
 
-### [Nike Training Club Achievement Badge Showcase](../../shots/0378/DESIGN.md)
+### [Nike Training Club Achievement Badge Showcase](../../references/1432064677/DESIGN.md)
 
 [<img src="../../../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/image-0.png" width="184" alt="Reference">](../../../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#ECEAEE` `#C5C5C9`
 
 ## All examples
 
-- [Shots 0378 · Nike Training Club Achievement Badge Showcase](../../shots/0378/DESIGN.md) · [Video](../../../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4)
+- [Shots 1432064677 · Nike Training Club Achievement Badge Showcase](../../references/1432064677/DESIGN.md) · [Video](../../../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4)

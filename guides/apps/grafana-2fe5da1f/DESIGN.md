@@ -14,7 +14,7 @@ Black (1) · Blue (1) · Colourful (1) · Digital (1) · Geometric (1) · Green 
 
 ## Patterns to study
 
-### [Grafana by HEX](../../motion/007/DESIGN.md)
+### [Grafana by HEX](../../references/4515687631/DESIGN.md)
 
 [<img src="../../../library/by-app/Grafana/motion/007-grafana-by-hex/image-2.png" width="184" alt="Reference">](../../../library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#121212` `#131313` `#F0E9E6`
 
 ## All examples
 
-- [Motion 007 · Grafana by HEX](../../motion/007/DESIGN.md) · [Video](../../../library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4)
+- [Motion 4515687631 · Grafana by HEX](../../references/4515687631/DESIGN.md) · [Video](../../../library/by-app/Grafana/motion/007-grafana-by-hex/video.mp4)

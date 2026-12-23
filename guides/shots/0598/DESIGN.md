@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lemo FM](../../apps/lemo-fm-e17be756/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0598)
+[Open UI](../../../README.md) · [Lemo FM](../../apps/lemo-fm-e17be756/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1889186855)
 
-# Shots 0598 · Lemo FM Swipe Tooltip Interaction
+# Shots 1889186855 · Lemo FM Swipe Tooltip Interaction
 
 [<img src="../../../library/by-app/Lemo%20FM/shots/0598-lemo-fm-swipe-tooltip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lemo%20FM/shots/0598-lemo-fm-swipe-tooltip-interaction/video.mp4)
 

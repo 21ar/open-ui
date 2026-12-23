@@ -1,4 +1,4 @@
-# Shots 1200 · Coinbase Wallet Onboarding Assets Animation · Poster
+# Shots 1885252925 · Coinbase Wallet Onboarding Assets Animation · Poster
 
 <img src="../../../library/by-app/Coinbase%20Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1200 · Coinbase Wallet Onboarding Assets Animation](../../shots/1200/DESIGN.md)
+- Poster · [Shots 1885252925 · Coinbase Wallet Onboarding Assets Animation](../../references/1885252925/DESIGN.md)
 
 This onboarding sequence for Coinbase Wallet uses a series of beautifully timed, auto-playing vector animations to explain the concept of readable usernames. It starts with a central wallet illustration surrounded by an orbiting ring of crypto and profile icons. The scene then transitions seamlessly: the wallet morphs, and a hexadecimal address box appears, showing arrows pointing down to a simplified username badge. To emphasize the &#x27;easy to remember&#x27; benefit, a block of complex, multi-line hex code dynamically collapses and morphs into a vibrant &#x27;Hello my name is superjane&#x27; name tag. The animations use smooth easing, scaling, and morphing transitions to make abstract technical concepts feel friendly and accessible.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0539)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1923849142)
 
-# Shots 0539 · Duolingo Splash to Super Transition
+# Shots 1923849142 · Duolingo Splash to Super Transition
 
 [<img src="../../../library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/video.mp4)
 

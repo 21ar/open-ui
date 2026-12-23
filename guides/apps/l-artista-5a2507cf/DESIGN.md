@@ -14,7 +14,7 @@ Apparel (1) · Black (1) · Bold (1) · Box (1) · Digital (1) · Editorial (1) 
 
 ## Patterns to study
 
-### [L’Artista by Hochburg](../../motion/122/DESIGN.md)
+### [L’Artista by Hochburg](../../references/4949303846/DESIGN.md)
 
 [<img src="../../../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/image-2.png" width="184" alt="Reference">](../../../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F0EEE8` `#4A1412` `#E8544E`
 
 ## All examples
 
-- [Motion 122 · L’Artista by Hochburg](../../motion/122/DESIGN.md) · [Video](../../../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/video.mp4)
+- [Motion 4949303846 · L’Artista by Hochburg](../../references/4949303846/DESIGN.md) · [Video](../../../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/video.mp4)

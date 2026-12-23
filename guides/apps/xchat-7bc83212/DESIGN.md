@@ -8,6 +8,8 @@
 
 XChat brings people together through real time communication and social interactions. Tapping the onboarding screen cycles the 3D logo and sign in button through different color themes.
 
+**OpenUI reference:** 2312095119
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.82 s
@@ -16,11 +18,11 @@ XChat brings people together through real time communication and social interact
 
 ## Input and response
 
-- [Shots 1961](../../shots/1961/DESIGN.md) · On the onboarding screen of XChat, tapping triggers a synchronized color transition.
+- [Shots 1373111596](../../references/1373111596/DESIGN.md) · On the onboarding screen of XChat, tapping triggers a synchronized color transition.
 
 ## Patterns to study
 
-### [XChat Logo Color Change on Tap Interaction](../../shots/1961/DESIGN.md)
+### [XChat Logo Color Change on Tap Interaction](../../references/1373111596/DESIGN.md)
 
 [<img src="../../../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000000` `#101010` `#070707`
 
 ## All examples
 
-- [Shots 1961 · XChat Logo Color Change on Tap Interaction](../../shots/1961/DESIGN.md) · [Video](../../../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4)
+- [Shots 1373111596 · XChat Logo Color Change on Tap Interaction](../../references/1373111596/DESIGN.md) · [Video](../../../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4)

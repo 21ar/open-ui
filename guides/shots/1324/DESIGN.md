@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1324)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1613228360)
 
-# Shots 1324 · Honk Chat Typing Interaction
+# Shots 1613228360 · Honk Chat Typing Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1324-honk-chat-typing-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1324-honk-chat-typing-interaction/video.mp4)
 

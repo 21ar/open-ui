@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Moonlitt](../../apps/moonlitt-028c01fa/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1173)
+[Open UI](../../../README.md) · [Moonlitt](../../apps/moonlitt-028c01fa/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1960639940)
 
-# Shots 1173 · Moonlitt Time Scroll Interaction
+# Shots 1960639940 · Moonlitt Time Scroll Interaction
 
 [<img src="../../../library/by-app/Moonlitt/shots/1173-moonlitt-time-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Moonlitt/shots/1173-moonlitt-time-scroll-interaction/video.mp4)
 

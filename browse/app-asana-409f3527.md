@@ -4,7 +4,7 @@
 
 # Asana
 
-[Read DESIGN.md](../guides/apps/asana-409f3527/DESIGN.md)
+**Reference 2064962586** · [Read DESIGN.md](../guides/references/2064962586/DESIGN.md)
 
 
 ```text
@@ -12,7 +12,7 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4"><img src="../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-46.md#entry-0362">Asana Animated Emoji in Comments</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4"><img src="../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-0315">Asana Get Started Checkpoints</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4"><img src="../library/by-app/Asana/shots/0309-asana-task-done-unicorn/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-0309">Asana Task Done Unicorn</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4"><img src="../library/by-app/Asana/shots/0308-asana-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-0308">Asana Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4"><img src="../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-46.md#entry-1394493437">Asana Animated Emoji in Comments</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4"><img src="../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-1872003996">Asana Get Started Checkpoints</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4"><img src="../library/by-app/Asana/shots/0309-asana-task-done-unicorn/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-1799135501">Asana Task Done Unicorn</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4"><img src="../library/by-app/Asana/shots/0308-asana-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-45.md#entry-1207462652">Asana Onboarding</a></td></tr>
 </table>
 

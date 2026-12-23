@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1089)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1823118132)
 
-# Shots 1089 · Zomato Swipe Full Screen Tooltip
+# Shots 1823118132 · Zomato Swipe Full Screen Tooltip
 
 [<img src="../../../library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/1089-zomato-swipe-full-screen-tooltip/video.mp4)
 

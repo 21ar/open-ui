@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0372)
+[Open UI](../../../README.md) · [Push](../../apps/push-8f7f57b5/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1086037407)
 
-# Shots 0372 · Push Tab Switch Swipe Up Interaction
+# Shots 1086037407 · Push Tab Switch Swipe Up Interaction
 
 [<img src="../../../library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Push/shots/0372-push-tab-switch-swipe-up-interaction/video.mp4)
 

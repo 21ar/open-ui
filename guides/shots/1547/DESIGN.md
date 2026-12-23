@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Hoppy](../../apps/hoppy-fa904a1a/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1547)
+[Open UI](../../../README.md) · [Hoppy](../../apps/hoppy-fa904a1a/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1104241201)
 
-# Shots 1547 · Hoppy Splash
+# Shots 1104241201 · Hoppy Splash
 
 [<img src="../../../library/by-app/Hoppy/shots/1547-hoppy-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4)
 

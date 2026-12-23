@@ -1,4 +1,4 @@
-# Shots 1279 · WhatsApp Camera Sheet Illustration Morph Animation · Poster
+# Shots 1810984113 · WhatsApp Camera Sheet Illustration Morph Animation · Poster
 
 <img src="../../../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1279 · WhatsApp Camera Sheet Illustration Morph Animation](../../shots/1279/DESIGN.md)
+- Poster · [Shots 1810984113 · WhatsApp Camera Sheet Illustration Morph Animation](../../references/1810984113/DESIGN.md)
 
 When the &#x27;Use camera effects&#x27; bottom sheet is presented, the header illustration plays a continuous, delightful loop. It begins as a classic camera icon inside a device frame, then fluidly morphs its vector paths: the lens expands into a smiling face, and cartoon hands emerge from the sides. This transition uses spring physics to give the character a bouncy, organic feel, visually communicating how the camera tracks faces and hands. The animation loops seamlessly back to the camera icon, maintaining a playful and reassuring tone for a privacy-sensitive permission request.
 

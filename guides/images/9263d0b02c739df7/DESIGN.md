@@ -1,4 +1,4 @@
-# Shots 0018 · Acute Calc Onboarding · Poster
+# Shots 1428021235 · Acute Calc Onboarding · Poster
 
 <img src="../../../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0018 · Acute Calc Onboarding](../../shots/0018/DESIGN.md)
+- Poster · [Shots 1428021235 · Acute Calc Onboarding](../../references/1428021235/DESIGN.md)
 
 The interaction begins with a calculator interface that smoothly transitions into an onboarding welcome overlay. The overlay uses a blurred, colorful background with floating star elements. Tapping &#x27;Get Started&#x27; slides in a &#x27;Quick Setup&#x27; screen. Here, users can horizontally scroll through a theme picker. As different themes are selected, the app&#x27;s primary buttons and accent colors dynamically update to preview the selected theme, showcasing a highly responsive and playful setup experience.
 

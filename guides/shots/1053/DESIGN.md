@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tinder](../../apps/tinder-2998223d/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1053)
+[Open UI](../../../README.md) · [Tinder](../../apps/tinder-2998223d/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1615522117)
 
-# Shots 1053 · Tinder Splash
+# Shots 1615522117 · Tinder Splash
 
 [<img src="../../../library/by-app/Tinder/shots/1053-tinder-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tinder/shots/1053-tinder-splash/video.mp4)
 

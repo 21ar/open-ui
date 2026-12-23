@@ -14,7 +14,7 @@ Black (1) · Digital (1) · Editorial (1) · Geometric (1) · Grey (1) · Handdr
 
 ## Patterns to study
 
-### [Anthropic by Geist](../../motion/053/DESIGN.md)
+### [Anthropic by Geist](../../references/4850881372/DESIGN.md)
 
 [<img src="../../../library/by-app/Anthropic/motion/053-anthropic-by-geist/image-2.png" width="184" alt="Reference">](../../../library/by-app/Anthropic/motion/053-anthropic-by-geist/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#EEEEE9` `#F9F8F7` `#A16550`
 
 ## All examples
 
-- [Motion 053 · Anthropic by Geist](../../motion/053/DESIGN.md) · [Video](../../../library/by-app/Anthropic/motion/053-anthropic-by-geist/video.mp4)
+- [Motion 4850881372 · Anthropic by Geist](../../references/4850881372/DESIGN.md) · [Video](../../../library/by-app/Anthropic/motion/053-anthropic-by-geist/video.mp4)

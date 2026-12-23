@@ -8,6 +8,8 @@
 
 Atlys is a travel app that helps people apply for and secure visas. Its interactions use animated progress paths, 3D coin spins, and scroll-driven onboarding stories.
 
+**OpenUI reference:** 2182428601
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 19.57 s
@@ -16,25 +18,25 @@ Reveal (4) · Sequence (4) · 3D (3) · Bottom Sheet (3) · Button (3) · Fade (
 
 ## Input and response
 
-- [Shots 1717](../../shots/1717/DESIGN.md) · This onboarding sequence uses scroll-driven (scrubbed) 3D animations to tell a premium brand story.
-- [Shots 1746](../../shots/1746/DESIGN.md) · As the animation progresses, the screen automatically scrolls to keep the active drawing tip in view.
-- [Shots 2065](../../shots/2065/DESIGN.md) · Tapping the bottom &#x27;Continue&#x27; button initiates a clean bottom sheet slide-in containing mobile and social sign-in inputs.
+- [Shots 1101046437](../../references/1101046437/DESIGN.md) · This onboarding sequence uses scroll-driven (scrubbed) 3D animations to tell a premium brand story.
+- [Shots 1487478210](../../references/1487478210/DESIGN.md) · As the animation progresses, the screen automatically scrolls to keep the active drawing tip in view.
+- [Shots 1099046042](../../references/1099046042/DESIGN.md) · Tapping the bottom &#x27;Continue&#x27; button initiates a clean bottom sheet slide-in containing mobile and social sign-in inputs.
 
 ## Patterns to study
 
-### [Atlys AI Feature Intro Animation Sequence](../../shots/2065/DESIGN.md)
+### [Atlys AI Feature Intro Animation Sequence](../../references/1099046042/DESIGN.md)
 
 [<img src="../../../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/image-0.png" width="184" alt="Reference">](../../../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/video.mp4)
 
 An introductory onboarding sequence presents the app&#x27;s expanded AI travel agent capabilities over a fluid concentric ripple background. Icons seamlessly morph from the legacy logo to an airplane, compass, and multi-colored orbiting arcs that condense into the new AI symbol. Dynamic typewriter text showcases search queries (&#x27;Search anything&#x27;, &#x27;Search visa&#x27;, &#x27;Search itinerary&#x27;) accompanied by floating contextual cards and 3D country flag spheres. Tapping the bottom &#x27;Continue&#x27; button initiates a clean bottom sheet slide-in containing mobile and social sign-in inputs.
 
-### [Atlys Infinity Scroll Story Animation](../../shots/1717/DESIGN.md)
+### [Atlys Infinity Scroll Story Animation](../../references/1101046437/DESIGN.md)
 
 [<img src="../../../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/video.mp4)
 
 This onboarding sequence uses scroll-driven (scrubbed) 3D animations to tell a premium brand story. As the user scrolls, a highly detailed 3D passport model scales up and opens its pages, revealing realistic visa stamps that flip in sequence. Continuing the scroll rotates the passport out of view and introduces a golden visa card, followed by a dynamic carousel of various international passports rotating in 3D space. The sequence concludes by transitioning into a clean invite-code entry screen, seamlessly bridging interactive storytelling with functional onboarding.
 
-### [Atlys Roadmap Path Animation](../../shots/1746/DESIGN.md)
+### [Atlys Roadmap Path Animation](../../references/1487478210/DESIGN.md)
 
 [<img src="../../../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/video.mp4)
 
@@ -52,7 +54,7 @@ Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#EAEAEC`
 
 ## All examples
 
-- [Shots 2065 · Atlys AI Feature Intro Animation Sequence](../../shots/2065/DESIGN.md) · [Video](../../../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/video.mp4)
-- [Shots 1817 · Atlys Rewards 3D Coin Spin Animation](../../shots/1817/DESIGN.md) · [Video](../../../library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/video.mp4)
-- [Shots 1746 · Atlys Roadmap Path Animation](../../shots/1746/DESIGN.md) · [Video](../../../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/video.mp4)
-- [Shots 1717 · Atlys Infinity Scroll Story Animation](../../shots/1717/DESIGN.md) · [Video](../../../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/video.mp4)
+- [Shots 1099046042 · Atlys AI Feature Intro Animation Sequence](../../references/1099046042/DESIGN.md) · [Video](../../../library/by-app/Atlys/shots/2065-atlys-ai-feature-intro-animation-sequence/video.mp4)
+- [Shots 1067238520 · Atlys Rewards 3D Coin Spin Animation](../../references/1067238520/DESIGN.md) · [Video](../../../library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/video.mp4)
+- [Shots 1487478210 · Atlys Roadmap Path Animation](../../references/1487478210/DESIGN.md) · [Video](../../../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/video.mp4)
+- [Shots 1101046437 · Atlys Infinity Scroll Story Animation](../../references/1101046437/DESIGN.md) · [Video](../../../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/video.mp4)

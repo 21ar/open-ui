@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1618)
+[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1622896589)
 
-# Shots 1618 · Slack Channel Options Morph Interaction
+# Shots 1622896589 · Slack Channel Options Morph Interaction
 
 [<img src="../../../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slack/shots/1618-slack-channel-options-morph-interaction/video.mp4)
 

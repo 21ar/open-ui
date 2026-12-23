@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Rivian](../../apps/rivian-5087aa0e/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-030)
+[Open UI](../../../README.md) · [Rivian](../../apps/rivian-5087aa0e/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3087329480)
 
-# App Sites 030 · Rivian Modes Swipe Morph to Scenes Interaction
+# App Sites 3087329480 · Rivian Modes Swipe Morph to Scenes Interaction
 
 [<img src="../../../library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Rivian/appsites/030-rivian-modes-swipe-morph-to-scenes-interaction/video.mp4)
 

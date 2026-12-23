@@ -1,4 +1,4 @@
-# Shots 1066 · Five Cents Expense Swipe Interaction Pie Animation · Poster
+# Shots 1106693964 · Five Cents Expense Swipe Interaction Pie Animation · Poster
 
 <img src="../../../library/by-app/Five%20Cents/shots/1066-five-cents-expense-swipe-interaction-pie-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1066 · Five Cents Expense Swipe Interaction Pie Animation](../../shots/1066/DESIGN.md)
+- Poster · [Shots 1106693964 · Five Cents Expense Swipe Interaction Pie Animation](../../references/1106693964/DESIGN.md)
 
 Swiping horizontally on the main card area transitions between monthly expense reports. The central donut chart smoothly morphs its colored segments to reflect the new budget distribution. Simultaneously, the total amount and month text crossfade with a subtle vertical slide. Below the chart, the expense category list items animate dynamically, fading and sliding vertically into their new positions with a staggered, springy motion that feels highly responsive.
 

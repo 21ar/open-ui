@@ -1,4 +1,4 @@
-# Shots 0970 · Pinterest Shared Sheet Swipe Interaction · Poster
+# Shots 1937503809 · Pinterest Shared Sheet Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0970 · Pinterest Shared Sheet Swipe Interaction](../../shots/0970/DESIGN.md)
+- Poster · [Shots 1937503809 · Pinterest Shared Sheet Swipe Interaction](../../references/1937503809/DESIGN.md)
 
 This interaction showcases Pinterest&#x27;s visual search results. Tapping the visual search icon triggers a bottom sheet containing a focused product card and a &#x27;Shop similar&#x27; grid. Swiping horizontally on the main card smoothly slides it out of frame while bringing in the next visual match (e.g., transitioning from a gold star to a green butterfly). As the card snaps into place with a subtle spring, the grid of similar items below staggers and fades in with updated content, providing a highly responsive and tactile browsing experience.
 

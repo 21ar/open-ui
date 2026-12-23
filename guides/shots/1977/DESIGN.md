@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1977)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1784350657)
 
-# Shots 1977 · ChatGPT Intelligence Picker Long Press Slider Interaction
+# Shots 1784350657 · ChatGPT Intelligence Picker Long Press Slider Interaction
 
 [<img src="../../../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/video.mp4)
 

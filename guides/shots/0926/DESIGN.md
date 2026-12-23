@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0926)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1371176906)
 
-# Shots 0926 · Apple Apps Wiggle Animation
+# Shots 1371176906 · Apple Apps Wiggle Animation
 
 [<img src="../../../library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/video.mp4)
 

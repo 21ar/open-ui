@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Avenga by Studio Najbrt](../../motion/012/DESIGN.md)
+### [Avenga by Studio Najbrt](../../references/4934683707/DESIGN.md)
 
 [<img src="../../../library/by-app/Avenga/motion/012-avenga-by-studio-najbrt/image-2.png" width="184" alt="Reference">](../../../library/by-app/Avenga/motion/012-avenga-by-studio-najbrt/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#DED9CC` `#DED9CF` `#AA3626`
 
 ## All examples
 
-- [Motion 012 · Avenga by Studio Najbrt](../../motion/012/DESIGN.md) · [Video](../../../library/by-app/Avenga/motion/012-avenga-by-studio-najbrt/video.mp4)
+- [Motion 4934683707 · Avenga by Studio Najbrt](../../references/4934683707/DESIGN.md) · [Video](../../../library/by-app/Avenga/motion/012-avenga-by-studio-najbrt/video.mp4)

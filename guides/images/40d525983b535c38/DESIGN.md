@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Reset](../../apps/reset-44c57abd/DESIGN.md)
-- Supporting image · [Motion 090 · Reset by Studio Kiln](../../motion/090/DESIGN.md)
+- Supporting image · [Motion 4013800047 · Reset by Studio Kiln](../../references/4013800047/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

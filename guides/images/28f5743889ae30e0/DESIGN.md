@@ -1,4 +1,4 @@
-# Shots 1872 · Dtd Sounds Focus End Print Receipt Animation · Poster
+# Shots 1324801993 · Dtd Sounds Focus End Print Receipt Animation · Poster
 
 <img src="../../../library/by-app/Dtd%20Sounds/shots/1872-dtd-sounds-focus-end-print-receipt-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1872 · Dtd Sounds Focus End Print Receipt Animation](../../shots/1872/DESIGN.md)
+- Poster · [Shots 1324801993 · Dtd Sounds Focus End Print Receipt Animation](../../references/1324801993/DESIGN.md)
 
 Upon timer completion, the card morphs into a success state. A blue receipt then prints out from the card, accompanied by a wiggling printer head graphic and mechanical sound effects. Tapping the receipt transitions it into a full-screen shareable card.
 

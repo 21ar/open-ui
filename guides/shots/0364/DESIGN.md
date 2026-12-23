@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0364)
+[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1654998547)
 
-# Shots 0364 · Shop Orders Animated Empty Screen
+# Shots 1654998547 · Shop Orders Animated Empty Screen
 
 [<img src="../../../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/video.mp4)
 

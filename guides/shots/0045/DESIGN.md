@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-0045)
+[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1051048809)
 
-# Shots 0045 · Must Leaderboard Sheet
+# Shots 1051048809 · Must Leaderboard Sheet
 
 [<img src="../../../library/by-app/Must/shots/0045-must-leaderboard-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Must/shots/0045-must-leaderboard-sheet/video.mp4)
 

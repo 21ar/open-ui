@@ -8,6 +8,8 @@
 
 Comet is an AI browser and personal assistant designed to help users search, shop, and manage tasks across the web. The app uses a cosmic splash screen to transition from a logo reveal directly into the main onboarding flow.
 
+**OpenUI reference:** 2855015190
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 13.53 s
@@ -16,7 +18,7 @@ Blur (1) · Button (1) · Draw (1) · Fade (1) · Intro (1) · Logo (1) · Onboa
 
 ## Patterns to study
 
-### [Comet Splash Logo Animation](../../shots/1927/DESIGN.md)
+### [Comet Splash Logo Animation](../../references/1847179417/DESIGN.md)
 
 [<img src="../../../library/by-app/Comet/shots/1927-comet-splash-logo-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#111718` `#131618` `#141719`
 
 ## All examples
 
-- [Shots 1927 · Comet Splash Logo Animation](../../shots/1927/DESIGN.md) · [Video](../../../library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4)
+- [Shots 1847179417 · Comet Splash Logo Animation](../../references/1847179417/DESIGN.md) · [Video](../../../library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4)

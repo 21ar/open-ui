@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [The Steve Jobs Archive](../../apps/the-steve-jobs-archive-b1dbf1a7/DESIGN.md)
-- Supporting image · [App Sites 063 · The Steve Jobs Archive Chapter Scroll Zoom Interaction](../../appsites/063/DESIGN.md)
+- Supporting image · [App Sites 3356728670 · The Steve Jobs Archive Chapter Scroll Zoom Interaction](../../references/3356728670/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

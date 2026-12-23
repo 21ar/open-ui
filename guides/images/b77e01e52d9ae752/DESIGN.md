@@ -1,4 +1,4 @@
-# Shots 0807 · Apple Books Menu Pop Interaction · Poster
+# Shots 1313653372 · Apple Books Menu Pop Interaction · Poster
 
 <img src="../../../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0807 · Apple Books Menu Pop Interaction](../../shots/0807/DESIGN.md)
+- Poster · [Shots 1313653372 · Apple Books Menu Pop Interaction](../../references/1313653372/DESIGN.md)
 
 When the menu is closed, the multi-layered stacked menu items collapse, shrink, and fade away simultaneously. They gracefully morph and translate towards the bottom-right corner, condensing into a single, compact circular menu icon. The transition is incredibly smooth, utilizing a spring-like easing that makes the complex menu feel lightweight and responsive.
 

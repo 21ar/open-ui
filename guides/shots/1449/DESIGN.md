@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Maps](../../apps/google-maps-40cd7fa7/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1449)
+[Open UI](../../../README.md) · [Google Maps](../../apps/google-maps-40cd7fa7/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1523400702)
 
-# Shots 1449 · Google Maps Live View AR Gyroscope Directions Interaction
+# Shots 1523400702 · Google Maps Live View AR Gyroscope Directions Interaction
 
 [<img src="../../../library/by-app/Google%20Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Maps/shots/1449-google-maps-live-view-ar-gyroscope-directions-interaction/video.mp4)
 

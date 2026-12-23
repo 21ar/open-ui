@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2103)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1711826430)
 
-# Shots 2103 · Uber Loading Animation
+# Shots 1711826430 · Uber Loading Animation
 
 [<img src="../../../library/by-app/Uber/shots/2103-uber-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/2103-uber-loading-animation/video.mp4)
 

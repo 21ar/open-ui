@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0498)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1673958614)
 
-# Shots 0498 · Fold Widget Into Vertical Story Swipe
+# Shots 1673958614 · Fold Widget Into Vertical Story Swipe
 
 [<img src="../../../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/video.mp4)
 

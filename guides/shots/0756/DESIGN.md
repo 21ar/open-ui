@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0756)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1133334259)
 
-# Shots 0756 · Duolingo Welcome Back Animation
+# Shots 1133334259 · Duolingo Welcome Back Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/video.mp4)
 

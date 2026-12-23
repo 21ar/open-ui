@@ -1,4 +1,4 @@
-# Shots 1362 · Family Contextual Continuity Sheet Morph Interaction · Poster
+# Shots 1281629461 · Family Contextual Continuity Sheet Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1362-family-contextual-continuity-sheet-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1362 · Family Contextual Continuity Sheet Morph Interaction](../../shots/1362/DESIGN.md)
+- Poster · [Shots 1281629461 · Family Contextual Continuity Sheet Morph Interaction](../../references/1281629461/DESIGN.md)
 
 Tapping &#x27;Continue&#x27; on the token swap screen dismisses the numeric keypad and brings up a guided approval flow. The container dynamically resizes between steps with spring physics, crossfading educational copy and animated token icons before smoothly morphing into the final &#x27;Allow Access&#x27; confirmation sheet.
 

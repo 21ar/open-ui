@@ -1,4 +1,4 @@
-# Shots 0546 · Phantom Wallet Creation Successful Animation · Poster
+# Shots 1122319340 · Phantom Wallet Creation Successful Animation · Poster
 
 <img src="../../../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0546 · Phantom Wallet Creation Successful Animation](../../shots/0546/DESIGN.md)
+- Poster · [Shots 1122319340 · Phantom Wallet Creation Successful Animation](../../references/1122319340/DESIGN.md)
 
 Upon completing the wallet creation process, the success screen displays a central ghost mascot surrounded by colorful abstract shapes. These shapes quickly scale down and disperse outwards in a radial explosion pattern, fading into the dark background. The mascot remains in the center with a subtle floating animation, creating a clean and celebratory final state before the user taps Get Started.
 

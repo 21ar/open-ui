@@ -1,4 +1,4 @@
-# Shots 0565 · FocusPomo Stopwatch Slider · Poster
+# Shots 1256177599 · FocusPomo Stopwatch Slider · Poster
 
 <img src="../../../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0565 · FocusPomo Stopwatch Slider](../../shots/0565/DESIGN.md)
+- Poster · [Shots 1256177599 · FocusPomo Stopwatch Slider](../../references/1256177599/DESIGN.md)
 
 This interaction demonstrates a delightful horizontal timer picker. As the user scrubs through the ruler slider, the tomato mascot positioned above dynamically scales (grows and shrinks) and changes its facial expression to reflect the chosen duration (e.g., a tiny sprout for short times, a fully grown smiling tomato for longer durations). The slider features tactile snapping behavior, and switching to stopwatch mode slides the mascot away to reveal an explanatory text card.
 

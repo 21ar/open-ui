@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1486)
+[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1870886437)
 
-# Shots 1486 · Reddit Pull to Refresh Mascot Run Animation
+# Shots 1870886437 · Reddit Pull to Refresh Mascot Run Animation
 
 [<img src="../../../library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Reddit/shots/1486-reddit-pull-to-refresh-mascot-run-animation/video.mp4)
 

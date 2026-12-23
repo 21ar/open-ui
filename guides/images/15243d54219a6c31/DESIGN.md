@@ -1,4 +1,4 @@
-# App Sites 056 · Shop 3D Illustration Timed Carousel Interaction · Supporting image
+# App Sites 3706077884 · Shop 3D Illustration Timed Carousel Interaction · Supporting image
 
 <img src="../../../library/by-app/Shop/appsites/056-shop-3d-illustration-timed-carousel-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [App Sites 056 · Shop 3D Illustration Timed Carousel Interaction](../../appsites/056/DESIGN.md)
+- Supporting image · [App Sites 3706077884 · Shop 3D Illustration Timed Carousel Interaction](../../references/3706077884/DESIGN.md)
 
 On the Shop landing page, 3D product visual collages automatically cycle through various shopping categories such as fashion, beauty, accessories, home goods, and kitchenware. Each transition smoothly fades and scales out the current image set while bringing the next collection into view. Simultaneously, an animated pill-shaped pagination indicator glides horizontally across the dot track to indicate current slide progress.
 

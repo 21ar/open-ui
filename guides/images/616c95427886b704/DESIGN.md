@@ -1,4 +1,4 @@
-# Shots 1272 · Particle News Onboarding Carousel Dots Animation · Poster
+# Shots 1427013010 · Particle News Onboarding Carousel Dots Animation · Poster
 
 <img src="../../../library/by-app/Particle%20News/shots/1272-particle-news-onboarding-carousel-dots-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1272 · Particle News Onboarding Carousel Dots Animation](../../shots/1272/DESIGN.md)
+- Poster · [Shots 1427013010 · Particle News Onboarding Carousel Dots Animation](../../references/1427013010/DESIGN.md)
 
 This onboarding sequence showcases a highly interactive carousel where each slide transition is driven by a swipe gesture. Instead of standard slide-out transitions, the central vector illustrations morph fluidly into one another, with elements scaling, fading, and rearranging in sync with the user&#x27;s drag. A background of floating particles shifts density and position to match the theme of each slide, while the page indicator dots at the bottom smoothly transition their active state. Swiping backward reverses the morphing animations perfectly, providing a cohesive and premium tactile experience.
 

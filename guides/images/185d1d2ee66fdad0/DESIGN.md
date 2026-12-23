@@ -1,4 +1,4 @@
-# Shots 0384 · GrowPal Stats Animation · Poster
+# Shots 1549678505 · GrowPal Stats Animation · Poster
 
 <img src="../../../library/by-app/GrowPal/shots/0384-growpal-stats-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0384 · GrowPal Stats Animation](../../shots/0384/DESIGN.md)
+- Poster · [Shots 1549678505 · GrowPal Stats Animation](../../references/1549678505/DESIGN.md)
 
 When the user taps between the Week, Month, and Year tabs, the dashboard transitions fluidly. The main visualization morphs: the weekly circular progress ring fades out, replaced by monthly and yearly bar charts that grow dynamically from the bottom up. Simultaneously, the numerical statistics count up rapidly, and the detailed breakdown cards below slide up into place with a subtle, staggered fade-in animation, creating a polished and responsive data-loading experience.
 

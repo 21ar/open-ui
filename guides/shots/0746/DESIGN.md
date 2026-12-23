@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0746)
+[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1041393877)
 
-# Shots 0746 · Mist Settings Knob Interaction
+# Shots 1041393877 · Mist Settings Knob Interaction
 
 [<img src="../../../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/video.mp4)
 

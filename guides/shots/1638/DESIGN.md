@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Longevity Deck](../../apps/longevity-deck-e9016a78/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1638)
+[Open UI](../../../README.md) · [Longevity Deck](../../apps/longevity-deck-e9016a78/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1358077458)
 
-# Shots 1638 · Longevity Deck Swipe Cards Down Stack Interaction
+# Shots 1358077458 · Longevity Deck Swipe Cards Down Stack Interaction
 
 [<img src="../../../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/video.mp4)
 

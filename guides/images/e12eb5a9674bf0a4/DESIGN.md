@@ -1,4 +1,4 @@
-# Shots 1235 · Abode Invite Friends Pop Animation · Poster
+# Shots 1138185379 · Abode Invite Friends Pop Animation · Poster
 
 <img src="../../../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1235 · Abode Invite Friends Pop Animation](../../shots/1235/DESIGN.md)
+- Poster · [Shots 1138185379 · Abode Invite Friends Pop Animation](../../references/1138185379/DESIGN.md)
 
 Upon transitioning, a bottom sheet slides up from the bottom of the screen. Inside, the content enters using a highly coordinated, staggered spring sequence. First, the main illustration scales up with a bouncy overshoot. This is immediately followed by the title and description text fading and sliding upward. Finally, the copy-link input field and the primary action button spring into place from below, completing a lively and welcoming onboarding step.
 

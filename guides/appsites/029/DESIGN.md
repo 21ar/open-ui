@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Charmin Kumar Vemula](../../apps/charmin-kumar-vemula-90ccc270/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-029)
+[Open UI](../../../README.md) · [Charmin Kumar Vemula](../../apps/charmin-kumar-vemula-90ccc270/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3699268235)
 
-# App Sites 029 · Charmin Kumar Vemula 3D Card Stack Swipe Interaction
+# App Sites 3699268235 · Charmin Kumar Vemula 3D Card Stack Swipe Interaction
 
 [<img src="../../../library/by-app/Charmin%20Kumar%20Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Charmin%20Kumar%20Vemula/appsites/029-charmin-kumar-vemula-3d-card-stack-swipe-interaction/video.mp4)
 

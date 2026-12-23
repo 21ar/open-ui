@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1815)
+[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1591455220)
 
-# Shots 1815 · Ben Journal Weather Toggle Background Animation
+# Shots 1591455220 · Ben Journal Weather Toggle Background Animation
 
 [<img src="../../../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/video.mp4)
 

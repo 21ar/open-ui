@@ -1,4 +1,4 @@
-# Shots 0749 · Mist Rage Tap Interaction · Poster
+# Shots 1971383590 · Mist Rage Tap Interaction · Poster
 
 <img src="../../../library/by-app/Mist/shots/0749-mist-rage-tap-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0749 · Mist Rage Tap Interaction](../../shots/0749/DESIGN.md)
+- Poster · [Shots 1971383590 · Mist Rage Tap Interaction](../../references/1971383590/DESIGN.md)
 
 This interaction showcases a retro-themed interface where tapping colorful grid buttons triggers instant changes in a CRT-style display. Each tap changes the pixel-art mascot&#x27;s facial expression (such as heart eyes, a sad face, or a happy grin) accompanied by typewriter-style text typing out quirky dialogue at the bottom of the screen. The transitions are instantaneous and stylized with scanlines, mimicking vintage hardware, while retro sound effects play in sync with each tap.
 

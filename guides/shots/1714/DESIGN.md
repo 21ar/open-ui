@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Insight Timer](../../apps/insight-timer-13093953/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1714)
+[Open UI](../../../README.md) · [Insight Timer](../../apps/insight-timer-13093953/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1427893408)
 
-# Shots 1714 · Insight Timer Feeling Slider Interaction
+# Shots 1427893408 · Insight Timer Feeling Slider Interaction
 
 [<img src="../../../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Insight%20Timer/shots/1714-insight-timer-feeling-slider-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0814)
+[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1148892999)
 
-# Shots 0814 · Airlearn Words Learned Confetti Animation
+# Shots 1148892999 · Airlearn Words Learned Confetti Animation
 
 [<img src="../../../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/video.mp4)
 

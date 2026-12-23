@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2149)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1647747428)
 
-# Shots 2149 · Plasma Feature Onboarding Value Props Swipe Interaction
+# Shots 1647747428 · Plasma Feature Onboarding Value Props Swipe Interaction
 
 [<img src="../../../library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/video.mp4)
 

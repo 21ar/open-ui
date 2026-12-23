@@ -1,4 +1,4 @@
-# Shots 0186 · Brainly Splash Community Help Story · Poster
+# Shots 1372731275 · Brainly Splash Community Help Story · Poster
 
 <img src="../../../library/by-app/Brainly/shots/0186-brainly-splash-community-help-story/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0186 · Brainly Splash Community Help Story](../../shots/0186/DESIGN.md)
+- Poster · [Shots 1372731275 · Brainly Splash Community Help Story](../../references/1372731275/DESIGN.md)
 
 This onboarding animation uses a timed sequence of playful illustrations to tell a story. It begins with a confused student asking a question, which transitions into another student answering, and finally morphs into a global community globe. The elements within each scene enter with a staggered, springy scale-up and fade-in, creating a lively and engaging narrative flow without requiring user interaction.
 

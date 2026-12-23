@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1080)
+[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1453362939)
 
-# Shots 1080 · Ultrahuman Hardware Scan Connecting Animation
+# Shots 1453362939 · Ultrahuman Hardware Scan Connecting Animation
 
 [<img src="../../../library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1080-ultrahuman-hardware-scan-connecting-animation/video.mp4)
 

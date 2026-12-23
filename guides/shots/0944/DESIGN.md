@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0944)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1456807895)
 
-# Shots 0944 · ShutEye Sleep Report Creation Animation
+# Shots 1456807895 · ShutEye Sleep Report Creation Animation
 
 [<img src="../../../library/by-app/ShutEye/shots/0944-shuteye-sleep-report-creation-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0944-shuteye-sleep-report-creation-animation/video.mp4)
 

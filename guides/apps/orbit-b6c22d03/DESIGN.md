@@ -8,6 +8,8 @@
 
 Orbit is a subscription manager app that helps users track recurring expenses and import bank statements. It uses spin animations triggered by tapping central illustrations and slide-up reveals for welcome content.
 
+**OpenUI reference:** 2478302898
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 9.27 s
@@ -16,17 +18,17 @@ Glow (2) · Icon (2) · Idle Animation (2) · Logo (2) · Orbit (2) · Reveal (2
 
 ## Input and response
 
-- [Shots 1834](../../shots/1834/DESIGN.md) · When the user taps the central solar system illustration, the surrounding colored circular nodes (representing different subscription categories) spin rapidly around the central planet.
+- [Shots 1931009321](../../references/1931009321/DESIGN.md) · When the user taps the central solar system illustration, the surrounding colored circular nodes (representing different subscription categories) spin rapidly around the central planet.
 
 ## Patterns to study
 
-### [Orbit Intro Icons Spin Animation](../../shots/1833/DESIGN.md)
+### [Orbit Intro Icons Spin Animation](../../references/1137768483/DESIGN.md)
 
 [<img src="../../../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/video.mp4)
 
 The animation begins with a collection of popular service icons rotating in a circular orbit around an invisible center, creating a sense of a personal ecosystem. Shortly after, the main onboarding content, the app logo, a welcome headline, descriptive text, and a call-to-action button, slides up from the bottom of the screen. The slide-up transition is fluid and uses a subtle stagger, where the logo appears first followed by the text and button. The background features a dark, cosmic theme with faint stars and a soft purple glow that complements the orbital motion.
 
-### [Orbit Header Icons Spin Animation](../../shots/1834/DESIGN.md)
+### [Orbit Header Icons Spin Animation](../../references/1931009321/DESIGN.md)
 
 [<img src="../../../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#090510` `#11081F` `#13101D`
 
 ## All examples
 
-- [Shots 1834 · Orbit Header Icons Spin Animation](../../shots/1834/DESIGN.md) · [Video](../../../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4)
-- [Shots 1833 · Orbit Intro Icons Spin Animation](../../shots/1833/DESIGN.md) · [Video](../../../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/video.mp4)
+- [Shots 1931009321 · Orbit Header Icons Spin Animation](../../references/1931009321/DESIGN.md) · [Video](../../../library/by-app/Orbit/shots/1834-orbit-header-icons-spin-animation/video.mp4)
+- [Shots 1137768483 · Orbit Intro Icons Spin Animation](../../references/1137768483/DESIGN.md) · [Video](../../../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/video.mp4)

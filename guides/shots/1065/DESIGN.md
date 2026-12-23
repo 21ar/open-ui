@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1065)
+[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1585131760)
 
-# Shots 1065 · Wise Pull to Refresh Pattern Animation
+# Shots 1585131760 · Wise Pull to Refresh Pattern Animation
 
 [<img src="../../../library/by-app/Wise/shots/1065-wise-pull-to-refresh-pattern-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wise/shots/1065-wise-pull-to-refresh-pattern-animation/video.mp4)
 

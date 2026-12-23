@@ -1,4 +1,4 @@
-# Shots 1266 · Airbnb Guest Favorite Icon Animation · Poster
+# Shots 1398554164 · Airbnb Guest Favorite Icon Animation · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1266 · Airbnb Guest Favorite Icon Animation](../../shots/1266/DESIGN.md)
+- Poster · [Shots 1398554164 · Airbnb Guest Favorite Icon Animation](../../references/1398554164/DESIGN.md)
 
 Upon loading the listing details page, the &#x27;Guest favorite&#x27; badge animates to draw the user&#x27;s eye to this key trust indicator. The gold laurel wreaths scale up and rotate outward with a subtle springy overshoot. This is immediately followed by a staggered fade-in of the &#x27;Guest favorite&#x27; text, which slides slightly upward into its final position. The animation is highly polished, utilizing subtle delays and smooth easing to feel premium and celebratory without being distracting.
 

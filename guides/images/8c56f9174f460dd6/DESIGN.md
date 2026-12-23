@@ -1,4 +1,4 @@
-# Shots 0803 · CRED Pop Challenge Wrong Pop Tooltip · Poster
+# Shots 1126826291 · CRED Pop Challenge Wrong Pop Tooltip · Poster
 
 <img src="../../../library/by-app/CRED/shots/0803-cred-pop-challenge-wrong-pop-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0803 · CRED Pop Challenge Wrong Pop Tooltip](../../shots/0803/DESIGN.md)
+- Poster · [Shots 1126826291 · CRED Pop Challenge Wrong Pop Tooltip](../../references/1126826291/DESIGN.md)
 
 During the gameplay of the CRED Pop Challenge, tapping an incorrect object triggers an educational onboarding tooltip. The gameplay instantly pauses, and a dark semi-transparent overlay fades in to focus attention. Simultaneously, a rectangular tooltip banner slides down from the top of the screen, and a prominent hand cursor illustration scales and fades in, pointing directly at the incorrect object to guide the user&#x27;s next action.
 

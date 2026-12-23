@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1876)
+[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1212567141)
 
-# Shots 1876 · Google Gemini Loader Animation
+# Shots 1212567141 · Google Gemini Loader Animation
 
 [<img src="../../../library/by-app/Google%20Gemini/shots/1876-google-gemini-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Gemini/shots/1876-google-gemini-loader-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1242 · Abode Tap to Create Interaction · Poster
+# Shots 1794444263 · Abode Tap to Create Interaction · Poster
 
 <img src="../../../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1242 · Abode Tap to Create Interaction](../../shots/1242/DESIGN.md)
+- Poster · [Shots 1794444263 · Abode Tap to Create Interaction](../../references/1794444263/DESIGN.md)
 
 A multi-tap onboarding flow featuring a blue mascot. Tapping the mascot triggers an elastic scale-up animation that fills the screen. On the first tap, it shrinks back down with updated copy. On the second tap, it expands fully to transition into the next setup screen, revealing floating name cards.
 

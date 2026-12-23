@@ -1,4 +1,4 @@
-# App Sites 033 · Cash App Canvas Scroll Interaction · Poster
+# App Sites 3197234573 · Cash App Canvas Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 033 · Cash App Canvas Scroll Interaction](../../appsites/033/DESIGN.md)
+- Poster · [App Sites 3197234573 · Cash App Canvas Scroll Interaction](../../references/3197234573/DESIGN.md)
 
 On Cash App&#x27;s brand website (design.cash.app), scrolling through the page seamlessly translates a rich grid of mixed-media brand assets, icons, interactive widgets, and artwork up and down the screen. The movement is directly scroll-linked, maintaining smooth momentum as tiles stream past while a persistent header title remains pinned at the top.
 

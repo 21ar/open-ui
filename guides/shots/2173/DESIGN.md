@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2173)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1310750876)
 
-# Shots 2173 · Arc Search Sign Up On Computer Smiley Animation
+# Shots 1310750876 · Arc Search Sign Up On Computer Smiley Animation
 
 [<img src="../../../library/by-app/Arc%20Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/video.mp4)
 

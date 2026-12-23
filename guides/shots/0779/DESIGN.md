@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Persist](../../apps/persist-e481064d/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0779)
+[Open UI](../../../README.md) · [Persist](../../apps/persist-e481064d/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1572422721)
 
-# Shots 0779 · Persist Rest Day Empty State Dog Chilling Animation
+# Shots 1572422721 · Persist Rest Day Empty State Dog Chilling Animation
 
 [<img src="../../../library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/video.mp4)
 

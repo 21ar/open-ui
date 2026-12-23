@@ -4,7 +4,7 @@
 
 # Trip Way
 
-[Read DESIGN.md](../guides/apps/trip-way-d7887dc4/DESIGN.md)
+**Reference 2932207849** · [Read DESIGN.md](../guides/references/2932207849/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trip-way-d7887dc4.md"><strong>Trip Way</strong></a><br><a href="../browse/shots-81.md#entry-1610">Trip Way Pricing Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trip-way-d7887dc4.md"><strong>Trip Way</strong></a><br><a href="../browse/shots-77.md#entry-1604">Trip Way Intro Carousel Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trip-way-d7887dc4.md"><strong>Trip Way</strong></a><br><a href="../browse/shots-81.md#entry-1104088009">Trip Way Pricing Carousel Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trip-way-d7887dc4.md"><strong>Trip Way</strong></a><br><a href="../browse/shots-77.md#entry-1702434913">Trip Way Intro Carousel Swipe Interaction</a></td></tr>
 </table>
 

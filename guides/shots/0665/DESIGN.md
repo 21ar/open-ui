@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0665)
+[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1688284007)
 
-# Shots 0665 · Marathon Find Friends Circular Avatars Animation
+# Shots 1688284007 · Marathon Find Friends Circular Avatars Animation
 
 [<img src="../../../library/by-app/Marathon/shots/0665-marathon-find-friends-circular-avatars-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Marathon/shots/0665-marathon-find-friends-circular-avatars-animation/video.mp4)
 

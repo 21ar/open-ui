@@ -1,4 +1,4 @@
-# Shots 1513 · FOLO Onboarding Text Animation · Poster
+# Shots 1694931812 · FOLO Onboarding Text Animation · Poster
 
 <img src="../../../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1513 · FOLO Onboarding Text Animation](../../shots/1513/DESIGN.md)
+- Poster · [Shots 1694931812 · FOLO Onboarding Text Animation](../../references/1694931812/DESIGN.md)
 
 During the onboarding intro, a minimal line-art illustration of a hand holding a pinwheel animates as vibrant colors fill its petals step-by-step. Additional line-art hands seamlessly appear to show the act of passing the pinwheel to another hand. Below the graphic, descriptive text types out key value propositions in sync with the illustration changes. Finally, the pinwheel illustration fades out into the colorful geometric FOLO brand logo and tagline.
 

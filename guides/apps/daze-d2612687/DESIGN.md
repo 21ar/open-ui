@@ -8,6 +8,8 @@
 
 Daze is a freeform social messaging app for friends to chat and get creative. The interface uses playful multi-stage transitions and dynamic collage previews.
 
+**OpenUI reference:** 2809618030
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 15.80 s
@@ -16,7 +18,7 @@ Button (1) · Chat (1) · Fade (1) · Get Started (1) · Grow (1) · Illustratio
 
 ## Patterns to study
 
-### [Daze Intro Animation](../../shots/0761/DESIGN.md)
+### [Daze Intro Animation](../../references/1797777527/DESIGN.md)
 
 [<img src="../../../library/by-app/Daze/shots/0761-daze-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Daze/shots/0761-daze-intro-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#9EB6DB` `#21397C` `#334F91`
 
 ## All examples
 
-- [Shots 0761 · Daze Intro Animation](../../shots/0761/DESIGN.md) · [Video](../../../library/by-app/Daze/shots/0761-daze-intro-animation/video.mp4)
+- [Shots 1797777527 · Daze Intro Animation](../../references/1797777527/DESIGN.md) · [Video](../../../library/by-app/Daze/shots/0761-daze-intro-animation/video.mp4)

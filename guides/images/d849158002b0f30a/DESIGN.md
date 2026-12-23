@@ -1,4 +1,4 @@
-# Shots 0003 · Apple AI Photos · Poster
+# Shots 1391814329 · Apple AI Photos · Poster
 
 <img src="../../../library/by-app/Photos/shots/0003-apple-ai-photos/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0003 · Apple AI Photos](../../shots/0003/DESIGN.md)
+- Poster · [Shots 1391814329 · Apple AI Photos](../../references/1391814329/DESIGN.md)
 
 Upon submitting a text prompt, the keyboard retracts and the interface blurs before a grid of photos dynamically scales up from the center. As the AI processes the prompt, colorful ambient light glows behind the photo cluster while relevant metadata tags and categories float up and fade in and out. Finally, the entire grid zooms in rapidly, transitioning seamlessly into a full-screen video playback with a stylized title card.
 

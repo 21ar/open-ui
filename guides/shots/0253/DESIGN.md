@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0253)
+[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1403593023)
 
-# Shots 0253 · Bump Splash
+# Shots 1403593023 · Bump Splash
 
 [<img src="../../../library/by-app/Bump/shots/0253-bump-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bump/shots/0253-bump-splash/video.mp4)
 

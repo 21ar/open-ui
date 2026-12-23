@@ -4,7 +4,7 @@
 
 # FOLO
 
-[Read DESIGN.md](../guides/apps/folo-ba54d580/DESIGN.md)
+**Reference 2975959618** · [Read DESIGN.md](../guides/references/2975959618/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4"><img src="../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-folo-ba54d580.md"><strong>FOLO</strong></a><br><a href="../browse/shots-24.md#entry-1513">FOLO Onboarding Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/FOLO/shots/1511-folo-splash/video.mp4"><img src="../library/by-app/FOLO/shots/1511-folo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-folo-ba54d580.md"><strong>FOLO</strong></a><br><a href="../browse/shots-24.md#entry-1511">FOLO Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/video.mp4"><img src="../library/by-app/FOLO/shots/1513-folo-onboarding-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-folo-ba54d580.md"><strong>FOLO</strong></a><br><a href="../browse/shots-24.md#entry-1694931812">FOLO Onboarding Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/FOLO/shots/1511-folo-splash/video.mp4"><img src="../library/by-app/FOLO/shots/1511-folo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-folo-ba54d580.md"><strong>FOLO</strong></a><br><a href="../browse/shots-24.md#entry-1067185484">FOLO Splash</a></td></tr>
 </table>
 

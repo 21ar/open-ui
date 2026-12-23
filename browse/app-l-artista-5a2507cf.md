@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/video.mp4"><img src="../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-l-artista-5a2507cf.md"><strong>L’Artista</strong></a><br><a href="../browse/motion-8.md#entry-122">L’Artista by Hochburg</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/video.mp4"><img src="../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-l-artista-5a2507cf.md"><strong>L’Artista</strong></a><br><a href="../browse/motion-8.md#entry-4949303846">L’Artista by Hochburg</a></td></tr>
 </table>
 

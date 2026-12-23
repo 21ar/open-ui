@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Eclipse Space](../../apps/eclipse-space-ee44df99/DESIGN.md)
-- Supporting image · [Motion 156 · Eclipse Space by Omoi](../../motion/156/DESIGN.md)
+- Supporting image · [Motion 4902206891 · Eclipse Space by Omoi](../../references/4902206891/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

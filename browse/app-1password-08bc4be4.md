@@ -4,7 +4,7 @@
 
 # 1Password
 
-[Read DESIGN.md](../guides/apps/1password-08bc4be4/DESIGN.md)
+**Reference 2251575870** · [Read DESIGN.md](../guides/references/2251575870/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4"><img src="../library/by-app/1Password/shots/0057-1password-watchtower-meter/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-1password-08bc4be4.md"><strong>1Password</strong></a><br><a href="../browse/shots-38.md#entry-0057">1Password Watchtower Meter</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4"><img src="../library/by-app/1Password/shots/0057-1password-watchtower-meter/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-1password-08bc4be4.md"><strong>1Password</strong></a><br><a href="../browse/shots-38.md#entry-1932119436">1Password Watchtower Meter</a></td></tr>
 </table>
 

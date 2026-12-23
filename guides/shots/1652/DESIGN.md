@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple Podcasts](../../apps/apple-podcasts-46101b7e/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1652)
+[Open UI](../../../README.md) · [Apple Podcasts](../../apps/apple-podcasts-46101b7e/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1594240226)
 
-# Shots 1652 · Apple Podcasts Playback Speed Slider Interaction
+# Shots 1594240226 · Apple Podcasts Playback Speed Slider Interaction
 
 [<img src="../../../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple%20Podcasts/shots/1652-apple-podcasts-playback-speed-slider-interaction/video.mp4)
 

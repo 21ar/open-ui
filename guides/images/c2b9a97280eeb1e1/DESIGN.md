@@ -1,4 +1,4 @@
-# Shots 1455 · Uber Ride Verified Tick in Sheet Animation · Poster
+# Shots 1778985105 · Uber Ride Verified Tick in Sheet Animation · Poster
 
 <img src="../../../library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1455 · Uber Ride Verified Tick in Sheet Animation](../../shots/1455/DESIGN.md)
+- Poster · [Shots 1778985105 · Uber Ride Verified Tick in Sheet Animation](../../references/1778985105/DESIGN.md)
 
 Upon PIN verification confirmation triggered by a system event, the 3x3 dot matrix illustration on the phone screen rearranges into a checkmark shape. The container then transitions into a solid blue card featuring a prominent white shield badge with a blue checkmark, reinforcing successful ride verification before the user confirms via the primary CTA.
 

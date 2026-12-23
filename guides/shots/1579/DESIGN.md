@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1579)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1011564941)
 
-# Shots 1579 · The Outsiders Progress Graph Color Change Interaction
+# Shots 1011564941 · The Outsiders Progress Graph Color Change Interaction
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/video.mp4)
 

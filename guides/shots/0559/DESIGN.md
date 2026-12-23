@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0559)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1115587033)
 
-# Shots 0559 · Lake Scribble Selection Effect
+# Shots 1115587033 · Lake Scribble Selection Effect
 
 [<img src="../../../library/by-app/Lake/shots/0559-lake-scribble-selection-effect/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/0559-lake-scribble-selection-effect/video.mp4)
 

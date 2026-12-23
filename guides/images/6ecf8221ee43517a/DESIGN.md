@@ -1,4 +1,4 @@
-# Shots 1970 · Pool Duck Mascot Gyro Floating Interaction · Poster
+# Shots 1041843802 · Pool Duck Mascot Gyro Floating Interaction · Poster
 
 <img src="../../../library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1970 · Pool Duck Mascot Gyro Floating Interaction](../../shots/1970/DESIGN.md)
+- Poster · [Shots 1041843802 · Pool Duck Mascot Gyro Floating Interaction](../../references/1041843802/DESIGN.md)
 
 On an invite code passcode screen, a 3D rubber duck floatie mascot drifts across a caustic pool water background. Driven by device motion and simulated inertia, the duck glides smoothly along the perimeter, floating around numeric keypads and turning with gentle momentum. This interactive detail turns a standard authentication step into an engaging, memorable experience.
 

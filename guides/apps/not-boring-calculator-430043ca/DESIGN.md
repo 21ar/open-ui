@@ -8,6 +8,8 @@
 
 Not Boring Calculator is a daily math tool designed to bring fun back to calculation. The interface features tactile 3D numbers that spring, bounce, and scale upon every tap.
 
+**OpenUI reference:** 2852189466
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 13.75 s
@@ -16,11 +18,11 @@ Not Boring Calculator is a daily math tool designed to bring fun back to calcula
 
 ## Input and response
 
-- [Shots 0287](../../shots/0287/DESIGN.md) · When the user taps buttons on the keypad, the numbers on the screen animate with dramatic 3D depth, heavy drop shadows, and elastic spring physics.
+- [Shots 1858910455](../../references/1858910455/DESIGN.md) · When the user taps buttons on the keypad, the numbers on the screen animate with dramatic 3D depth, heavy drop shadows, and elastic spring physics.
 
 ## Patterns to study
 
-### [Not Boring Calculator Interaction](../../shots/0287/DESIGN.md)
+### [Not Boring Calculator Interaction](../../references/1858910455/DESIGN.md)
 
 [<img src="../../../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#171317` `#1A181A` `#0A0509`
 
 ## All examples
 
-- [Shots 0287 · Not Boring Calculator Interaction](../../shots/0287/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/video.mp4)
+- [Shots 1858910455 · Not Boring Calculator Interaction](../../references/1858910455/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/video.mp4)

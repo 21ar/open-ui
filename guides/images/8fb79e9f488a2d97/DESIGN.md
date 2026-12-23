@@ -1,4 +1,4 @@
-# Shots 2163 · Plasma Card Activation PIN Entry Interaction · Poster
+# Shots 1993664812 · Plasma Card Activation PIN Entry Interaction · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2163-plasma-card-activation-pin-entry-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2163 · Plasma Card Activation PIN Entry Interaction](../../shots/2163/DESIGN.md)
+- Poster · [Shots 1993664812 · Plasma Card Activation PIN Entry Interaction](../../references/1993664812/DESIGN.md)
 
 Tapping the &#x27;Activate card&#x27; CTA button triggers a spatial transition where the flat card representation pivots into a 3D card view. The screen transitions into an activation step prompting for the last four digits, accompanied by a numeric keypad. Entering the required digits advances the flow smoothly to the PIN setup step with responsive text fields and continuous 3D card reorientation.
 

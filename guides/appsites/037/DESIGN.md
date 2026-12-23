@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cash App](../../apps/cash-app-9bc737ce/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-037)
+[Open UI](../../../README.md) · [Cash App](../../apps/cash-app-9bc737ce/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3213771819)
 
-# App Sites 037 · Cash App 3D Card Spin on Scroll Interaction
+# App Sites 3213771819 · Cash App 3D Card Spin on Scroll Interaction
 
 [<img src="../../../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4)
 

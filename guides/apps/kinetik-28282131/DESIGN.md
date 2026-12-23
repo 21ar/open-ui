@@ -14,7 +14,7 @@ App (1) · Billboard (1) · Black (1) · Digital (1) · Editorial (1) · Green (
 
 ## Patterns to study
 
-### [Kinetik by Afternow](../../motion/093/DESIGN.md)
+### [Kinetik by Afternow](../../references/4678920310/DESIGN.md)
 
 [<img src="../../../library/by-app/Kinetik/motion/093-kinetik-by-afternow/image-2.png" width="184" alt="Reference">](../../../library/by-app/Kinetik/motion/093-kinetik-by-afternow/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#5B5B55` `#EDF0EE` `#C6BBC3`
 
 ## All examples
 
-- [Motion 093 · Kinetik by Afternow](../../motion/093/DESIGN.md) · [Video](../../../library/by-app/Kinetik/motion/093-kinetik-by-afternow/video.mp4)
+- [Motion 4678920310 · Kinetik by Afternow](../../references/4678920310/DESIGN.md) · [Video](../../../library/by-app/Kinetik/motion/093-kinetik-by-afternow/video.mp4)

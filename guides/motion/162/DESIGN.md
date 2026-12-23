@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ample](../../apps/ample-24ae63f4/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-162)
+[Open UI](../../../README.md) · [Ample](../../apps/ample-24ae63f4/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4865287028)
 
-# Motion 162 · Ample by Fiasco
+# Motion 4865287028 · Ample by Fiasco
 
 [<img src="../../../library/by-app/Ample/motion/162-ample-by-fiasco/image-2.png" width="260" alt="Reference">](../../../library/by-app/Ample/motion/162-ample-by-fiasco/video.mp4)
 

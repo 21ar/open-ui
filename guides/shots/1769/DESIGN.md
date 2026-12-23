@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1769)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1121011513)
 
-# Shots 1769 · Blinkit Light Dark Mode Toggle Pulse Animation
+# Shots 1121011513 · Blinkit Light Dark Mode Toggle Pulse Animation
 
 [<img src="../../../library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/video.mp4)
 

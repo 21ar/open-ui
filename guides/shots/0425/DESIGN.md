@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ladder](../../apps/ladder-0bf3d1de/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0425)
+[Open UI](../../../README.md) · [Ladder](../../apps/ladder-0bf3d1de/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1640483822)
 
-# Shots 0425 · Ladder Send Cheers Interaction
+# Shots 1640483822 · Ladder Send Cheers Interaction
 
 [<img src="../../../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ladder/shots/0425-ladder-send-cheers-interaction/video.mp4)
 

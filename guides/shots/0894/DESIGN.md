@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unsplash](../../apps/unsplash-3dbf566e/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0894)
+[Open UI](../../../README.md) · [Unsplash](../../apps/unsplash-3dbf566e/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1983142825)
 
-# Shots 0894 · Unsplash Submit Confetti
+# Shots 1983142825 · Unsplash Submit Confetti
 
 [<img src="../../../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/video.mp4)
 

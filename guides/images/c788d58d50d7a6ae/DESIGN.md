@@ -1,4 +1,4 @@
-# Shots 0368 · Balance Creating Program Animation · Poster
+# Shots 1316790325 · Balance Creating Program Animation · Poster
 
 <img src="../../../library/by-app/Balance/shots/0368-balance-creating-program-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0368 · Balance Creating Program Animation](../../shots/0368/DESIGN.md)
+- Poster · [Shots 1316790325 · Balance Creating Program Animation](../../references/1316790325/DESIGN.md)
 
 This onboarding animation guides the user through the final steps of program generation. It features a central avatar icon surrounded by orbiting, colorful pastel dots. As the system processes different user attributes (goals, preferences, age), the text dynamically updates with colored highlights, and the avatar&#x27;s background color morphs to match. The camera smoothly zooms in during this sequence. Once complete, the dots converge, the camera zooms back out, and the final &#x27;Your program is ready&#x27; state is revealed, accompanied by a slide-up animation of the primary action buttons.
 

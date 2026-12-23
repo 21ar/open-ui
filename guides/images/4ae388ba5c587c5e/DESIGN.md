@@ -1,4 +1,4 @@
-# Shots 1346 · Duolingo Mini Match Complete Circular Path Animation · Poster
+# Shots 1004712196 · Duolingo Mini Match Complete Circular Path Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1346-duolingo-mini-match-complete-circular-path-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1346 · Duolingo Mini Match Complete Circular Path Animation](../../shots/1346/DESIGN.md)
+- Poster · [Shots 1004712196 · Duolingo Mini Match Complete Circular Path Animation](../../references/1004712196/DESIGN.md)
 
 A post-game completion recap screen displays user progress with dynamic visual feedback. A central circular stroke draws clockwise in vibrant yellow while an internal number counter rapidly ticks upwards. As the progress arc reaches specific milestones along its track, star badges scale up with a springy bounce animation. Below the central ring, colorful stat cards for Total XP, Gained, and Lost sequentially pop into view with spring physics.
 

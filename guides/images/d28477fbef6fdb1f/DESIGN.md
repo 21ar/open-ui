@@ -1,4 +1,4 @@
-# Shots 0302 · Super Story Download Progress · Poster
+# Shots 1803585588 · Super Story Download Progress · Poster
 
 <img src="../../../library/by-app/Super/shots/0302-super-story-download-progress/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0302 · Super Story Download Progress](../../shots/0302/DESIGN.md)
+- Poster · [Shots 1803585588 · Super Story Download Progress](../../references/1803585588/DESIGN.md)
 
 The interaction begins on a grid of vibrant story cards. Tapping a card initiates a download, displaying a circular progress ring with a central cancel button. As the download completes, the progress ring fills, and the cancel icon smoothly transitions into a checkmark before fading away. Tapping a fully downloaded card triggers a delightful transition where the card&#x27;s artwork is masked into a circle, zooms in rapidly to fill the screen, and seamlessly opens the interactive story player.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1993)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1807474958)
 
-# Shots 1993 · District Best Seats Feature Intro Animation
+# Shots 1807474958 · District Best Seats Feature Intro Animation
 
 [<img src="../../../library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/video.mp4)
 

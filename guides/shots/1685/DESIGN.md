@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Thru](../../apps/thru-330818f1/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1685)
+[Open UI](../../../README.md) · [Thru](../../apps/thru-330818f1/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1949047396)
 
-# Shots 1685 · Thru Horizontal Scroll to Walk Interaction
+# Shots 1949047396 · Thru Horizontal Scroll to Walk Interaction
 
 [<img src="../../../library/by-app/Thru/shots/1685-thru-horizontal-scroll-to-walk-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Thru/shots/1685-thru-horizontal-scroll-to-walk-interaction/video.mp4)
 

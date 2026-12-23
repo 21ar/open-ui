@@ -9,20 +9,21 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4"><img src="../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropbox-dash-738165f7.md"><strong>Dropbox Dash</strong></a><br><a href="../browse/appsites-5.md#entry-054">Dropbox Dash Carousel Swipe Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4"><img src="../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-stripe-sessions-1efa68a2.md"><strong>Stripe Sessions</strong></a><br><a href="../browse/appsites-5.md#entry-053">Stripe Sessions Speakers Card Swipe Tilt Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/video.mp4"><img src="../library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-5.md#entry-096">Apple HomeView Zoom Scroll Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4"><img src="../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropbox-dash-738165f7.md"><strong>Dropbox Dash</strong></a><br><a href="../browse/appsites-5.md#entry-3402375733">Dropbox Dash Carousel Swipe Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4"><img src="../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-stripe-sessions-1efa68a2.md"><strong>Stripe Sessions</strong></a><br><a href="../browse/appsites-5.md#entry-3248833128">Stripe Sessions Speakers Card Swipe Tilt Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/video.mp4"><img src="../library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/appsites-5.md#entry-3083886282">Apple HomeView Zoom Scroll Interaction</a></td></tr>
 </table>
 
 [1](appsites.md)　 [2](appsites-2.md)　 [3](appsites-3.md)　 [4](appsites-4.md)　 **5**
 
-## Entry 054
+<a id="entry-054"></a>
+## Entry 3402375733
 
 **Dropbox Dash Carousel Swipe Morph Interaction**　 ·　 [Play video](../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/appsites/054/DESIGN.md) · [App design](../guides/apps/dropbox-dash-738165f7/DESIGN.md)
+[Design guide](../guides/references/3402375733/DESIGN.md) · [App design](../guides/apps/dropbox-dash-738165f7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropbox Dash Carousel Swipe Morph Interaction” for my current project. Read App Sites ID 054 in library/index/appsites.json and inspect library/by-app/Dropbox Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4. Review guides/appsites/054/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropbox Dash Carousel Swipe Morph Interaction” for my current project. Look up OpenUI reference 3402375733 in library/index/appsites.json and inspect library/by-app/Dropbox Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4. Review guides/references/3402375733/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -33,15 +34,16 @@ On the Dropbox Dash mobile web landing page, a horizontal carousel presents docu
 
 </details>
 
-## Entry 053
+<a id="entry-053"></a>
+## Entry 3248833128
 
 **Stripe Sessions Speakers Card Swipe Tilt Interaction**　 ·　 [Play video](../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.3 s
 
-[Design guide](../guides/appsites/053/DESIGN.md) · [App design](../guides/apps/stripe-sessions-1efa68a2/DESIGN.md)
+[Design guide](../guides/references/3248833128/DESIGN.md) · [App design](../guides/apps/stripe-sessions-1efa68a2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stripe Sessions Speakers Card Swipe Tilt Interaction” for my current project. Read App Sites ID 053 in library/index/appsites.json and inspect library/by-app/Stripe Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4. Review guides/appsites/053/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Stripe Sessions Speakers Card Swipe Tilt Interaction” for my current project. Look up OpenUI reference 3248833128 in library/index/appsites.json and inspect library/by-app/Stripe Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4. Review guides/references/3248833128/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -52,15 +54,16 @@ On the Stripe Sessions website mobile viewport, browsing the featured speaker se
 
 </details>
 
-## Entry 096
+<a id="entry-096"></a>
+## Entry 3083886282
 
 **Apple HomeView Zoom Scroll Interaction**　 ·　 [Play video](../library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/appsites/096/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/3083886282/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple HomeView Zoom Scroll Interaction” for my current project. Read App Sites ID 096 in library/index/appsites.json and inspect library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/video.mp4. Review guides/appsites/096/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple HomeView Zoom Scroll Interaction” for my current project. Look up OpenUI reference 3083886282 in library/index/appsites.json and inspect library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/video.mp4. Review guides/references/3083886282/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

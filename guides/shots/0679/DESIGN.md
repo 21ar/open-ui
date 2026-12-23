@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bear](../../apps/bear-7b9f56b4/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0679)
+[Open UI](../../../README.md) · [Bear](../../apps/bear-7b9f56b4/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1841361384)
 
-# Shots 0679 · Bear Pull Down to Search Interaction
+# Shots 1841361384 · Bear Pull Down to Search Interaction
 
 [<img src="../../../library/by-app/Bear/shots/0679-bear-pull-down-to-search-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bear/shots/0679-bear-pull-down-to-search-interaction/video.mp4)
 

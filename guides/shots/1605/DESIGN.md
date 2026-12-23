@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Particle News](../../apps/particle-news-7810f6e5/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1605)
+[Open UI](../../../README.md) · [Particle News](../../apps/particle-news-7810f6e5/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1073134329)
 
-# Shots 1605 · Particle News Step Check Animation
+# Shots 1073134329 · Particle News Step Check Animation
 
 [<img src="../../../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1739)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1218794074)
 
-# Shots 1739 · Spotify 2025 Wrapped Intro Animation
+# Shots 1218794074 · Spotify 2025 Wrapped Intro Animation
 
 [<img src="../../../library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1739-spotify-2025-wrapped-intro-animation/video.mp4)
 

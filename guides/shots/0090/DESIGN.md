@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0090)
+[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1728016180)
 
-# Shots 0090 · Timepage Slide to Calendar View
+# Shots 1728016180 · Timepage Slide to Calendar View
 
 [<img src="../../../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/image-0.png" width="260" alt="Reference">](../../../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4)
 

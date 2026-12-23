@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Snapseed](../../apps/snapseed-3cad0e0d/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1421)
+[Open UI](../../../README.md) · [Snapseed](../../apps/snapseed-3cad0e0d/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1502168449)
 
-# Shots 1421 · Snapseed Grid Toggle Interaction
+# Shots 1502168449 · Snapseed Grid Toggle Interaction
 
 [<img src="../../../library/by-app/Snapseed/shots/1421-snapseed-grid-toggle-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Snapseed/shots/1421-snapseed-grid-toggle-interaction/video.mp4)
 

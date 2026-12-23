@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0628)
+[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1887528965)
 
-# Shots 0628 · Emphasis Get Started Splash Animation
+# Shots 1887528965 · Emphasis Get Started Splash Animation
 
 [<img src="../../../library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2099)
+[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1648729689)
 
-# Shots 2099 · Netflix Poster Reflection on Bottom Tabs Interaction
+# Shots 1648729689 · Netflix Poster Reflection on Bottom Tabs Interaction
 
 [<img src="../../../library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Netflix/shots/2099-netflix-poster-reflection-on-bottom-tabs-interaction/video.mp4)
 

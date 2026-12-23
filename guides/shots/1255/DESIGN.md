@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1255)
+[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1408119370)
 
-# Shots 1255 · Finma Transactions Sorting Onboarding Animation
+# Shots 1408119370 · Finma Transactions Sorting Onboarding Animation
 
 [<img src="../../../library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/video.mp4)
 

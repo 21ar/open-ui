@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gleam](../../apps/gleam-cd468d68/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1472)
+[Open UI](../../../README.md) · [Gleam](../../apps/gleam-cd468d68/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1041977395)
 
-# Shots 1472 · Gleam Confetti Pop Animation
+# Shots 1041977395 · Gleam Confetti Pop Animation
 
 [<img src="../../../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/video.mp4)
 

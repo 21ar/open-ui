@@ -1,4 +1,4 @@
-# Shots 1229 · Starbucks Splash · Poster
+# Shots 1578464168 · Starbucks Splash · Poster
 
 <img src="../../../library/by-app/Starbucks/shots/1229-starbucks-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1229 · Starbucks Splash](../../shots/1229/DESIGN.md)
+- Poster · [Shots 1578464168 · Starbucks Splash](../../references/1578464168/DESIGN.md)
 
 Upon launching the app, a dark green botanical background is presented. The central Starbucks Siren logo smoothly scales up and fades into view. This is followed by a staggered reveal of surrounding brand illustrations, including floating leaves, twinkling stars, and a delicate butterfly that flutters across the screen from the top-left. Finally, the STARBUCKS wordmark fades in below the logo, completing a rich, organic brand introduction.
 

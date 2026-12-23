@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-0340)
+[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1624353654)
 
-# Shots 0340 · Must Movie Collection
+# Shots 1624353654 · Must Movie Collection
 
 [<img src="../../../library/by-app/Must/shots/0340-must-movie-collection/image-0.png" width="260" alt="Reference">](../../../library/by-app/Must/shots/0340-must-movie-collection/video.mp4)
 

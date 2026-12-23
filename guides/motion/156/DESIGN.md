@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Eclipse Space](../../apps/eclipse-space-ee44df99/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-156)
+[Open UI](../../../README.md) · [Eclipse Space](../../apps/eclipse-space-ee44df99/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4902206891)
 
-# Motion 156 · Eclipse Space by Omoi
+# Motion 4902206891 · Eclipse Space by Omoi
 
 [<img src="../../../library/by-app/Eclipse%20Space/motion/156-eclipse-space-by-omoi/image-2.png" width="260" alt="Reference">](../../../library/by-app/Eclipse%20Space/motion/156-eclipse-space-by-omoi/video.mp4)
 

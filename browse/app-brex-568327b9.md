@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Brex/motion/068-brex-by-studio-freight/video.mp4"><img src="../library/by-app/Brex/motion/068-brex-by-studio-freight/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-brex-568327b9.md"><strong>Brex</strong></a><br><a href="../browse/motion-2.md#entry-068">Brex by Studio Freight</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Brex/motion/068-brex-by-studio-freight/video.mp4"><img src="../library/by-app/Brex/motion/068-brex-by-studio-freight/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-brex-568327b9.md"><strong>Brex</strong></a><br><a href="../browse/motion-2.md#entry-4681734766">Brex by Studio Freight</a></td></tr>
 </table>
 

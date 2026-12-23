@@ -8,6 +8,8 @@
 
 Weather is a forecasting app by Apple for users who track temperature, rain, and wind conditions. The interface uses three-dimensional card flips, watchOS crown scrolling, and interactive sliders that update photorealistic illustrations.
 
+**OpenUI reference:** 2543329453
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 15.00 s
@@ -16,25 +18,25 @@ Apple (3) · Weather (3) · Blur (2) · Color (2) · Fade (2) · Scrub (2) · Sl
 
 ## Input and response
 
-- [Shots 0004](../../shots/0004/DESIGN.md) · Dragging or scrubbing along the horizontal timeline dynamically rotates the shadow on the moon illustration to reflect the phase.
-- [Shots 0436](../../shots/0436/DESIGN.md) · Tapping on a weather metric (like temperature, wind, or UV index) smoothly morphs the screen into a detailed view centered around a circular 12-hour dial.
-- [Shots 0928](../../shots/0928/DESIGN.md) · When the user taps the Weather widget in edit mode, the widget performs a smooth 3D vertical flip to reveal its configuration settings.
+- [Shots 1643552887](../../references/1643552887/DESIGN.md) · Dragging or scrubbing along the horizontal timeline dynamically rotates the shadow on the moon illustration to reflect the phase.
+- [Shots 1109437125](../../references/1109437125/DESIGN.md) · Tapping on a weather metric (like temperature, wind, or UV index) smoothly morphs the screen into a detailed view centered around a circular 12-hour dial.
+- [Shots 1780253368](../../references/1780253368/DESIGN.md) · When the user taps the Weather widget in edit mode, the widget performs a smooth 3D vertical flip to reveal its configuration settings.
 
 ## Patterns to study
 
-### [Apple Weather Watch Scroll](../../shots/0436/DESIGN.md)
+### [Apple Weather Watch Scroll](../../references/1109437125/DESIGN.md)
 
 [<img src="../../../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/image-0.png" width="184" alt="Reference">](../../../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4)
 
 This interaction showcases the watchOS Weather app&#x27;s navigation model. Tapping on a weather metric (like temperature, wind, or UV index) smoothly morphs the screen into a detailed view centered around a circular 12-hour dial. Scrolling (simulating the Digital Crown) scrubs through hourly data or pushes the dial out of view to slide in a vertical list of daily forecasts. The transitions utilize elegant crossfades, subtle scale changes, and vertical sliding, maintaining spatial consistency as elements transform.
 
-### [Apple Weather Moon Slider](../../shots/0004/DESIGN.md)
+### [Apple Weather Moon Slider](../../references/1643552887/DESIGN.md)
 
 [<img src="../../../library/by-app/Weather/shots/0004-apple-weather-moon-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Weather/shots/0004-apple-weather-moon-slider/video.mp4)
 
 This interaction showcases the moon phase detail view in Apple Weather. Dragging or scrubbing along the horizontal timeline dynamically rotates the shadow on the moon illustration to reflect the phase. Simultaneously, the numerical values below (illumination, moonrise, moonset, distance) update in real-time, and a circular highlight smoothly transitions across the calendar grid at the bottom to match the selected date. The interaction is highly responsive, providing immediate visual feedback that makes exploring astronomical data feel tactile and intuitive.
 
-### [Apple Weather Widget Forecast Location Flip Interaction](../../shots/0928/DESIGN.md)
+### [Apple Weather Widget Forecast Location Flip Interaction](../../references/1780253368/DESIGN.md)
 
 [<img src="../../../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#000001` `#171519` `#3A393C`
 
 ## All examples
 
-- [Shots 0928 · Apple Weather Widget Forecast Location Flip Interaction](../../shots/0928/DESIGN.md) · [Video](../../../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4)
-- [Shots 0436 · Apple Weather Watch Scroll](../../shots/0436/DESIGN.md) · [Video](../../../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4)
-- [Shots 0004 · Apple Weather Moon Slider](../../shots/0004/DESIGN.md) · [Video](../../../library/by-app/Weather/shots/0004-apple-weather-moon-slider/video.mp4)
+- [Shots 1780253368 · Apple Weather Widget Forecast Location Flip Interaction](../../references/1780253368/DESIGN.md) · [Video](../../../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4)
+- [Shots 1109437125 · Apple Weather Watch Scroll](../../references/1109437125/DESIGN.md) · [Video](../../../library/by-app/Weather/shots/0436-apple-weather-watch-scroll/video.mp4)
+- [Shots 1643552887 · Apple Weather Moon Slider](../../references/1643552887/DESIGN.md) · [Video](../../../library/by-app/Weather/shots/0004-apple-weather-moon-slider/video.mp4)

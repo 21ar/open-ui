@@ -8,6 +8,8 @@
 
 Halide Mark II is a pro camera app for photographers. The interactions feature tactile 3D page-flip transitions.
 
+**OpenUI reference:** 2819076396
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 11.92 s
@@ -16,7 +18,7 @@ Halide Mark II is a pro camera app for photographers. The interactions feature t
 
 ## Patterns to study
 
-### [Halide Page Flip Onboarding](../../shots/0247/DESIGN.md)
+### [Halide Page Flip Onboarding](../../references/1233510147/DESIGN.md)
 
 [<img src="../../../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#110C0F` `#0B060A` `#643B01`
 
 ## All examples
 
-- [Shots 0247 · Halide Page Flip Onboarding](../../shots/0247/DESIGN.md) · [Video](../../../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/video.mp4)
+- [Shots 1233510147 · Halide Page Flip Onboarding](../../references/1233510147/DESIGN.md) · [Video](../../../library/by-app/Halide%20Mark%20II/shots/0247-halide-page-flip-onboarding/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0516)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1590352975)
 
-# Shots 0516 · [untitled] Link Sharing Sheet
+# Shots 1590352975 · [untitled] Link Sharing Sheet
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0516-untitled-link-sharing-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0516-untitled-link-sharing-sheet/video.mp4)
 

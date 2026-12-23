@@ -8,6 +8,8 @@
 
 Longevity Deck is a health and fitness app for tracking science backed wellness protocols on a timeline. The interface uses a card stack where downward swipes collect items into a bottom deck.
 
+**OpenUI reference:** 2876286463
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 13.17 s
@@ -16,11 +18,11 @@ Badge (1) · Bounce (1) · Card (1) · Card Stack (1) · Color (1) · Counter (1
 
 ## Input and response
 
-- [Shots 1638](../../shots/1638/DESIGN.md) · The next card in the stack smoothly scales up and settles into the foreground, ready for the next swipe.
+- [Shots 1358077458](../../references/1358077458/DESIGN.md) · The next card in the stack smoothly scales up and settles into the foreground, ready for the next swipe.
 
 ## Patterns to study
 
-### [Longevity Deck Swipe Cards Down Stack Interaction](../../shots/1638/DESIGN.md)
+### [Longevity Deck Swipe Cards Down Stack Interaction](../../references/1358077458/DESIGN.md)
 
 [<img src="../../../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#161616` `#275ED1` `#1C1D21`
 
 ## All examples
 
-- [Shots 1638 · Longevity Deck Swipe Cards Down Stack Interaction](../../shots/1638/DESIGN.md) · [Video](../../../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/video.mp4)
+- [Shots 1358077458 · Longevity Deck Swipe Cards Down Stack Interaction](../../references/1358077458/DESIGN.md) · [Video](../../../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/video.mp4)

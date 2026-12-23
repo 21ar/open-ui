@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-062)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4895275386)
 
-# Motion 062 · Wabi by Studio Dumbar
+# Motion 4895275386 · Wabi by Studio Dumbar
 
 [<img src="../../../library/by-app/Wabi/motion/062-wabi-by-studiodumbar/image-2.png" width="260" alt="Reference">](../../../library/by-app/Wabi/motion/062-wabi-by-studiodumbar/video.mp4)
 

@@ -4,7 +4,7 @@
 
 # Tides
 
-[Read DESIGN.md](../guides/apps/tides-67e1eda0/DESIGN.md)
+**Reference 2211439355** · [Read DESIGN.md](../guides/references/2211439355/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4"><img src="../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tides-67e1eda0.md"><strong>Tides</strong></a><br><a href="../browse/shots-55.md#entry-0637">Apple Tides Raise Fall Scroll Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4"><img src="../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tides-67e1eda0.md"><strong>Tides</strong></a><br><a href="../browse/shots-55.md#entry-1669446509">Apple Tides Raise Fall Scroll Interaction</a></td></tr>
 </table>
 

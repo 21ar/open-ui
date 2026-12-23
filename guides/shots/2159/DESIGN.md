@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-2159)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1877664247)
 
-# Shots 2159 · Duolingo Year in Review Grand Finale Swipe Reveal Animation
+# Shots 1877664247 · Duolingo Year in Review Grand Finale Swipe Reveal Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2159-duolingo-year-in-review-grand-finale-swipe-reveal-animation/video.mp4)
 

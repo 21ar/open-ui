@@ -8,6 +8,8 @@
 
 Wolt is an on-demand delivery app for ordering meals, groceries, and retail goods from local businesses. The order tracking screens link overlays directly to spatial views. Dragging away a timer sheet zooms the live map out to reveal the courier route, while tapping the order clock reveals a playful three-dimensional coin toss.
 
+**OpenUI reference:** 2178091536
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 18.00 s
@@ -16,17 +18,17 @@ Wolt is an on-demand delivery app for ordering meals, groceries, and retail good
 
 ## Input and response
 
-- [Shots 1468](../../shots/1468/DESIGN.md) · Tapping the circular order progress timer triggers playful bursts of food particles.
+- [Shots 1333551306](../../references/1333551306/DESIGN.md) · Tapping the circular order progress timer triggers playful bursts of food particles.
 
 ## Patterns to study
 
-### [Wolt Circular Timer Tap 3D Coin Flip Game Interaction](../../shots/1468/DESIGN.md)
+### [Wolt Circular Timer Tap 3D Coin Flip Game Interaction](../../references/1333551306/DESIGN.md)
 
 [<img src="../../../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/video.mp4)
 
 Tapping the circular order progress timer triggers playful bursts of food particles. Rapid tapping triggers a smooth transition where a 3D coin flips open into a full-screen tapping mini-game. During gameplay, rapid taps on the coin spawn energetic food, star, and heart particles while updating a live counter against a countdown timer.
 
-### [Wolt Timer Sheet to Map Zoom Interaction](../../shots/1465/DESIGN.md)
+### [Wolt Timer Sheet to Map Zoom Interaction](../../references/1661323237/DESIGN.md)
 
 [<img src="../../../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#03BAE6` `#C5D4B9`
 
 ## All examples
 
-- [Shots 1468 · Wolt Circular Timer Tap 3D Coin Flip Game Interaction](../../shots/1468/DESIGN.md) · [Video](../../../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/video.mp4)
-- [Shots 1465 · Wolt Timer Sheet to Map Zoom Interaction](../../shots/1465/DESIGN.md) · [Video](../../../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/video.mp4)
+- [Shots 1333551306 · Wolt Circular Timer Tap 3D Coin Flip Game Interaction](../../references/1333551306/DESIGN.md) · [Video](../../../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/video.mp4)
+- [Shots 1661323237 · Wolt Timer Sheet to Map Zoom Interaction](../../references/1661323237/DESIGN.md) · [Video](../../../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/video.mp4)

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Maison Hertig](../../apps/maison-hertig-92ea02ed/DESIGN.md)
-- Supporting image · [Motion 111 · Maison Hertig by FF studio](../../motion/111/DESIGN.md)
+- Supporting image · [Motion 4503151329 · Maison Hertig by FF studio](../../references/4503151329/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Reci/motion/088-reci-by-ob-studio/video.mp4"><img src="../library/by-app/Reci/motion/088-reci-by-ob-studio/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-reci-dc9ba614.md"><strong>Reci</strong></a><br><a href="../browse/motion.md#entry-088">Reci by OB Studio</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Reci/motion/088-reci-by-ob-studio/video.mp4"><img src="../library/by-app/Reci/motion/088-reci-by-ob-studio/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-reci-dc9ba614.md"><strong>Reci</strong></a><br><a href="../browse/motion.md#entry-4722148460">Reci by OB Studio</a></td></tr>
 </table>
 

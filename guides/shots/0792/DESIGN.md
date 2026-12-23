@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slate](../../apps/slate-26d7b218/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0792)
+[Open UI](../../../README.md) · [Slate](../../apps/slate-26d7b218/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1054260540)
 
-# Shots 0792 · Slate Interactive Onboarding
+# Shots 1054260540 · Slate Interactive Onboarding
 
 [<img src="../../../library/by-app/Slate/shots/0792-slate-interactive-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slate/shots/0792-slate-interactive-onboarding/video.mp4)
 

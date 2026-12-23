@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2107)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1078636388)
 
-# Shots 2107 · CRED Autopay Bills Stack Animation
+# Shots 1078636388 · CRED Autopay Bills Stack Animation
 
 [<img src="../../../library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/2107-cred-autopay-bills-stack-animation/video.mp4)
 

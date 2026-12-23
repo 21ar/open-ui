@@ -10,11 +10,11 @@
 
 ## Input and response
 
-- [App Sites 100](../../appsites/100/DESIGN.md) · Using a drag or swipe gesture, the user &#x27;brushes&#x27; away the white texture.
+- [App Sites 3429453705](../../references/3429453705/DESIGN.md) · Using a drag or swipe gesture, the user &#x27;brushes&#x27; away the white texture.
 
 ## Patterns to study
 
-### [Melike Turgut Snow Wipe Gesture Animation](../../appsites/100/DESIGN.md)
+### [Melike Turgut Snow Wipe Gesture Animation](../../references/3429453705/DESIGN.md)
 
 [<img src="../../../library/by-app/Melike%20Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Melike%20Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E6E3DF` `#D7D7D4` `#EAE8E4`
 
 ## All examples
 
-- [App Sites 100 · Melike Turgut Snow Wipe Gesture Animation](../../appsites/100/DESIGN.md) · [Video](../../../library/by-app/Melike%20Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/video.mp4)
+- [App Sites 3429453705 · Melike Turgut Snow Wipe Gesture Animation](../../references/3429453705/DESIGN.md) · [Video](../../../library/by-app/Melike%20Turgut/appsites/100-melike-turgut-snow-wipe-gesture-animation/video.mp4)

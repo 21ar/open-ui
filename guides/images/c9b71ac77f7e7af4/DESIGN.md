@@ -1,4 +1,4 @@
-# Shots 1388 · Family Adding Tokens Collectibles to Trash Interaction · Poster
+# Shots 1130598691 · Family Adding Tokens Collectibles to Trash Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1388 · Family Adding Tokens Collectibles to Trash Interaction](../../shots/1388/DESIGN.md)
+- Poster · [Shots 1130598691 · Family Adding Tokens Collectibles to Trash Interaction](../../references/1130598691/DESIGN.md)
 
 The interaction begins with a standard multi-select pattern in a grid gallery. Upon tapping the trash action in the bottom bar, a bottom-sheet modal slides up featuring a high-fidelity, skeuomorphic trash can illustration. The selected collectible cards shrink and fly from their original positions into the bin with springy, staggered motion. The bin itself reacts with a subtle scale bounce as each item enters, providing a tactile and satisfying metaphor for asset removal.
 

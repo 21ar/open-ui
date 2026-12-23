@@ -1,4 +1,4 @@
-# Shots 1452 · Perplexity Plan Tab Switcher Interaction · Poster
+# Shots 1188853640 · Perplexity Plan Tab Switcher Interaction · Poster
 
 <img src="../../../library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1452 · Perplexity Plan Tab Switcher Interaction](../../shots/1452/DESIGN.md)
+- Poster · [Shots 1188853640 · Perplexity Plan Tab Switcher Interaction](../../references/1188853640/DESIGN.md)
 
 Tapping between the tier options in the plan selection sheet smoothly animates a high-contrast pill selector across the segmented control. The active color accent seamlessly transitions (orange for Max, cyan for Pro), while the bullet points, pricing tier options, and primary call-to-action button update in sync with a subtle crossfade and spring physics.
 

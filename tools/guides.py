@@ -27,7 +27,8 @@ def tests(tags):
 def link(p):return '../../../library/'+quote(p)
 def thumb(p,w):return f'<img src="{link(p)}" width="{w}" alt="Reference">'
 def imagepath(p):return 'images/'+__import__('hashlib').sha256(p.encode()).hexdigest()[:16]+'/DESIGN.md'
-def guide(r):return str(r['k'])+'/'+str(r['id'])+'/DESIGN.md'
+def guide(r):return 'references/'+str(r['reference_code'])+'/DESIGN.md'
+def legacyguide(r):return str(r['k'])+'/'+str(r['id'])+'/DESIGN.md'
 def build(data,rows,byapp,icons,slug,sections):
     files=set()
     def write(path,text):
@@ -58,7 +59,9 @@ def build(data,rows,byapp,icons,slug,sections):
         return f'{size[0]} × {size[1]} · '+' '.join('`'+c+'`' for c in colors)+f' · {dark}% dark pixels'
     def appguide(n):return 'apps/'+slug(n)+'/DESIGN.md'
     def ref(p):return '[Image notes](../../'+imagepath(p)+')'
-    index={'apps':{},'entries':{},'images':{}}
+    index={'apps':{},'entries':{},'legacy_entries':{},'images':{}}
+    app_rows={r['n']:r for r in rows if r['k']=='apps'}
+    reference_records={r['reference_code']:records[r['k'],r['id']] for r in rows}
     shot_desc={r['cms_id']:r['fields'].get('Long Description','') for r in data['shots']}
     for n in sorted(set(apps)|set(byapp)):
         a=apps.get(n,{})
@@ -72,8 +75,11 @@ def build(data,rows,byapp,icons,slug,sections):
             body+=thumb(p,82)+'\n\n'+swatch(p)+' · '+ref(p)+'\n\n'
         intro=a.get('fields',{}).get('Intro')
         if intro:body+=escape(intro)+'\n\n'
+        if n in app_rows:
+            ar=app_rows[n]; body+=f'**OpenUI reference:** {ar["reference_code"]}\n\n'; index['entries'][ar['reference_code']]='guides/'+guide(ar);index['legacy_entries']['apps/'+ar['id']]='guides/'+guide(ar)
         if not items:
-            write(profile,body+'Only the icon and app description are indexed. Confirm behavior against an additional recording before specifying motion.\n')
+            body+='Only the icon and app description are indexed. Confirm behavior against an additional recording before specifying motion.\n';write(profile,body)
+            if n in app_rows:write(guide(app_rows[n]),body)
             continue
         unique={r['v']:r for r in reversed(items)}
         tags=Counter(t for r in unique.values() for t in set(sorted(r['tags'])))
@@ -87,7 +93,7 @@ def build(data,rows,byapp,icons,slug,sections):
         if notes:
             body+='## Input and response\n\n'
             for item,sentence in notes[:4]:
-                body+=f'- [{sections[item["k"]]} {item["id"]}](../../{guide(item)}) · {escape(sentence)}\n'
+                body+=f'- [{sections[item["k"]]} {item["reference_code"]}](../../{guide(item)}) · {escape(sentence)}\n'
             body+='\n'
         body+='## Patterns to study\n\n'
         candidates=list(unique.values())
@@ -103,14 +109,16 @@ def build(data,rows,byapp,icons,slug,sections):
         body+='## Implementation checks\n\n'+''.join('- '+line+'\n' for line in tests(common) or ['Preserve the visual hierarchy in a static composition. Check readability at narrow widths and give the viewer control over replay.'])
         body+='\n## All examples\n\n'
         for r in items:
-            body+=f'- [{sections[r["k"]]} {r["id"]} · {escape(r["t"])}](../../{guide(r)}) · [Video]({link(r["v"])})\n'
+            body+=f'- [{sections[r["k"]]} {r["reference_code"]} · {escape(r["t"])}](../../{guide(r)}) · [Video]({link(r["v"])})\n'
         write(profile,body)
+        if n in app_rows:write(guide(app_rows[n]),body)
     for r in rows:
         if r['k']=='apps':continue
         k=r['k'];record=records[k,r['id']];path=guide(r)
-        index['entries'][k+'/'+str(r['id'])]='guides/'+path
-        caption=sections[k]+' '+str(r['id'])+' · '+r['t']
-        body=f'[Open UI](../../../README.md) · [{escape(r["n"])}](../../{appguide(r["n"])}) · [Prompt](../../../browse/{r["page"]}#entry-{r["id"]})\n\n# {escape(caption)}\n\n'
+        index['entries'][r['reference_code']]='guides/'+path
+        index['legacy_entries'][k+'/'+str(r['id'])]='guides/'+path
+        caption=sections[k]+' '+r['reference_code']+' · '+r['t']
+        body=f'[Open UI](../../../README.md) · [{escape(r["n"])}](../../{appguide(r["n"])}) · [Prompt](../../../browse/{r["page"]}#entry-{r["reference_code"]})\n\n# {escape(caption)}\n\n'
         body+='['+thumb(r['p'],260)+']('+link(r['v'])+')\n\n'
         body+=f'[Play recording]({link(r["v"])}) · {r["w"]} × {r["h"]} · {r["s"]:.2f} s · '+ref(r['p'])+'\n\n'
         body+='## Behavior\n\n'+escape(r['d'] or shot_desc.get(record['fields'].get('Shot'),''))+'\n\n'
@@ -143,6 +151,8 @@ def build(data,rows,byapp,icons,slug,sections):
             pictures[p].append((path,caption,role))
             body+=f'[{thumb(p,100)}]({link(p)}) {role} · '+swatch(p)+' · '+ref(p)+'\n\n'
         write(path,body)
+        # Old path stays functional with identical code-based content; no media paths or provenance rewritten.
+        write(legacyguide(r),body)
     for k in ['filters','categories','tags']:
         for record in data[k]:
             for m in record['media']:
@@ -157,9 +167,9 @@ def build(data,rows,byapp,icons,slug,sections):
         body+='## Context\n\n'
         for parent,title,role in uses:
             body+=f'- {role} · [{escape(title)}](../../{parent})\n'
-        if uses[0][0].split('/')[0] in sections and uses[0][0].split('/')[0]!='apps':
-            kind,ident,_=uses[0][0].split('/')
-            source=records[kind,ident]
+        if uses[0][0].split('/')[0]=='references':
+            _,ident,_=uses[0][0].split('/')
+            source=reference_records[ident]
             description=source['fields'].get('Long Description') or shot_desc.get(source['fields'].get('Shot'),'')
             if description:body+='\n'+escape(description)+'\n'
         if uses[0][2].startswith('Frame'):body+='\nCompare adjacent frames in the storyboard. Identify persistent elements and describe which bounds, opacity or content change before choosing an animation.\n'

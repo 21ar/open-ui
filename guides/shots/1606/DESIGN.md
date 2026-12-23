@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1606)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1902845993)
 
-# Shots 1606 · Revolut Feature Intro Value Prop Swipe Animation
+# Shots 1902845993 · Revolut Feature Intro Value Prop Swipe Animation
 
 [<img src="../../../library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1606-revolut-feature-intro-value-prop-swipe-animation/video.mp4)
 

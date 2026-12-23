@@ -8,6 +8,8 @@
 
 Grug is a lifestyle app that shares simple daily wisdom and drawings to help users break down tasks. The interface features a typewriter style text reveal sequence that triggers a navigation state transition upon a toolbar tap.
 
+**OpenUI reference:** 2215754398
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.03 s
@@ -16,11 +18,11 @@ Color (1) · Intro (1) · Navigation Bar (1) · Onboarding (1) · Reveal (1) · 
 
 ## Input and response
 
-- [Shots 2016](../../shots/2016/DESIGN.md) · When the user taps a specific button in the bottom navigation bar, the interface immediately transitions: the background color shifts to orange, and the navigation bar icons and labels update to reflect a new state.
+- [Shots 1311235812](../../references/1311235812/DESIGN.md) · When the user taps a specific button in the bottom navigation bar, the interface immediately transitions: the background color shifts to orange, and the navigation bar icons and labels update to reflect a new state.
 
 ## Patterns to study
 
-### [grug Intro Text Type Animation](../../shots/2016/DESIGN.md)
+### [grug Intro Text Type Animation](../../references/1311235812/DESIGN.md)
 
 [<img src="../../../library/by-app/grug/shots/2016-grug-intro-text-type-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#78B5F6` `#69A1D9` `#70ABE7`
 
 ## All examples
 
-- [Shots 2016 · grug Intro Text Type Animation](../../shots/2016/DESIGN.md) · [Video](../../../library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4)
+- [Shots 1311235812 · grug Intro Text Type Animation](../../references/1311235812/DESIGN.md) · [Video](../../../library/by-app/grug/shots/2016-grug-intro-text-type-animation/video.mp4)

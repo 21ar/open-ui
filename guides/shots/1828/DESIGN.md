@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mirror](../../apps/mirror-74adc578/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1828)
+[Open UI](../../../README.md) · [Mirror](../../apps/mirror-74adc578/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1994099346)
 
-# Shots 1828 · Mirror Intro Scale Background Particle Animation
+# Shots 1994099346 · Mirror Intro Scale Background Particle Animation
 
 [<img src="../../../library/by-app/Mirror/shots/1828-mirror-intro-scale-background-particle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mirror/shots/1828-mirror-intro-scale-background-particle-animation/video.mp4)
 

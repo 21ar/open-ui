@@ -1,4 +1,4 @@
-# Shots 0417 · CRED Loading Animation · Poster
+# Shots 1797121178 · CRED Loading Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0417-cred-loading-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0417 · CRED Loading Animation](../../shots/0417/DESIGN.md)
+- Poster · [Shots 1797121178 · CRED Loading Animation](../../references/1797121178/DESIGN.md)
 
 This loading screen features a sleek, dark-mode isometric illustration of a speech bubble. As the system loads questions for a claim registration, the content inside the speech bubble morphs seamlessly in a loop: starting from three white loading blocks, transitioning into a vertical bar chart, and finally morphing into three green blocks. A subtle orbiting green indicator and pulsing stars add to the futuristic, high-end aesthetic, keeping the user engaged during a brief wait.
 

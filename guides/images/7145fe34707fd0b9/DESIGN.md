@@ -1,4 +1,4 @@
-# Shots 1653 · Letter Flow Drag Interaction · Poster
+# Shots 1975148612 · Letter Flow Drag Interaction · Poster
 
 <img src="../../../library/by-app/Letter%20Flow/shots/1653-letter-flow-drag-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1653 · Letter Flow Drag Interaction](../../shots/1653/DESIGN.md)
+- Poster · [Shots 1975148612 · Letter Flow Drag Interaction](../../references/1975148612/DESIGN.md)
 
 This interaction showcases a playful word puzzle game where players drag letters horizontally to rearrange them. The letter container uses a fluid, organic metaball/liquid morphing effect that stretches and merges as letters are dragged and swapped. The background features a soft, dynamic gradient that shifts color in response to user actions. Upon successfully spelling the target word (&#x27;GREEN&#x27;), the background transitions to a vibrant green, the letters snap into a clean alignment, and a colorful confetti particle explosion celebrates the completion.
 

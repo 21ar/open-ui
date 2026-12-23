@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Alpha Bank](../../apps/alpha-bank-3b886386/DESIGN.md)
-- Supporting image · [Motion 151 · Alpha Bank by Pentagram](../../motion/151/DESIGN.md)
+- Supporting image · [Motion 4668223636 · Alpha Bank by Pentagram](../../references/4668223636/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

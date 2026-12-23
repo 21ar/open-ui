@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-0074)
+[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1876697626)
 
-# Shots 0074 · Smallcase Investment Score Meter
+# Shots 1876697626 · Smallcase Investment Score Meter
 
 [<img src="../../../library/by-app/Smallcase/shots/0074-smallcase-investment-score-meter/image-0.png" width="260" alt="Reference">](../../../library/by-app/Smallcase/shots/0074-smallcase-investment-score-meter/video.mp4)
 

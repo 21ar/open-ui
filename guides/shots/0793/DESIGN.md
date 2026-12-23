@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0793)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1966347403)
 
-# Shots 0793 · Apple Action Button Assign Interaction
+# Shots 1966347403 · Apple Action Button Assign Interaction
 
 [<img src="../../../library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0793-apple-action-button-assign-interaction/video.mp4)
 

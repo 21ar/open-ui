@@ -1,4 +1,4 @@
-# Shots 1071 · Ultrahuman Late Sleeper Mascot Animation · Poster
+# Shots 1603922621 · Ultrahuman Late Sleeper Mascot Animation · Poster
 
 <img src="../../../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1071 · Ultrahuman Late Sleeper Mascot Animation](../../shots/1071/DESIGN.md)
+- Poster · [Shots 1603922621 · Ultrahuman Late Sleeper Mascot Animation](../../references/1603922621/DESIGN.md)
 
 A 3D mascot representing a late sleeper gently floats and breathes in a looping idle animation. Located within a dark-themed dashboard card, the character&#x27;s subtle movement adds depth and playfulness to the health metrics.
 

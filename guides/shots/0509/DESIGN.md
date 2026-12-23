@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0509)
+[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1988487703)
 
-# Shots 0509 · Apple Fitness Slide to Unlock Controls
+# Shots 1988487703 · Apple Fitness Slide to Unlock Controls
 
 [<img src="../../../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/video.mp4)
 

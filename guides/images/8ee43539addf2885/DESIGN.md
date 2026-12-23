@@ -1,4 +1,4 @@
-# Shots 0279 · Duolingo Math Slider Interaction · Poster
+# Shots 1019228820 · Duolingo Math Slider Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0279-duolingo-math-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0279 · Duolingo Math Slider Interaction](../../shots/0279/DESIGN.md)
+- Poster · [Shots 1019228820 · Duolingo Math Slider Interaction](../../references/1019228820/DESIGN.md)
 
 This interaction showcases a horizontal slider used for a math puzzle. The user drags a custom house-shaped slider thumb along a number line, which snaps dynamically to each tick mark with subtle spring physics. When a value is selected, the primary action button transitions from disabled gray to active green. Upon tapping &#x27;Check&#x27;, the slider elements turn green, a success banner slides up from the bottom, and a streak badge pops in with a bouncy scale-up animation while the progress bar fills.
 

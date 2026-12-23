@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0631)
+[Open UI](../../../README.md) · [Emphasis](../../apps/emphasis-0bbeff65/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1074427887)
 
-# Shots 0631 · Emphasis Commit Circular Timer Animation
+# Shots 1074427887 · Emphasis Commit Circular Timer Animation
 
 [<img src="../../../library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/video.mp4)
 

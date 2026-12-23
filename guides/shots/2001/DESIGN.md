@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Run Receipt](../../apps/run-receipt-96d02f7f/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2001)
+[Open UI](../../../README.md) · [Run Receipt](../../apps/run-receipt-96d02f7f/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1187720920)
 
-# Shots 2001 · Run Receipt Connect Data Interaction
+# Shots 1187720920 · Run Receipt Connect Data Interaction
 
 [<img src="../../../library/by-app/Run%20Receipt/shots/2001-run-receipt-connect-data-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Run%20Receipt/shots/2001-run-receipt-connect-data-interaction/video.mp4)
 

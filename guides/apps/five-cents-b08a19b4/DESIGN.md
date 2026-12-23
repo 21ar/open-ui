@@ -8,6 +8,8 @@
 
 Five Cents is a minimalist budget app that helps users track monthly expenses and incomes. The interactions feature horizontal swipe gestures with morphing charts, bottom sheet dismissals, and pull to add gestures with sliding elements.
 
+**OpenUI reference:** 2638010477
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 3.51 s
@@ -16,25 +18,25 @@ Fade (4) · Slide (4) · Bottom Sheet (3) · Button (3) · Spring Physics (3) ·
 
 ## Input and response
 
-- [Shots 0027](../../shots/0027/DESIGN.md) · This interaction showcases an intuitive &#x27;pull to add&#x27; gesture, reimagining the classic pull-to-refresh pattern for content creation.
-- [Shots 0444](../../shots/0444/DESIGN.md) · When the user taps the bottom sheet, it slides up to reveal a custom keypad and expense details.
-- [Shots 0446](../../shots/0446/DESIGN.md) · Upon tapping the delete button inside the transaction detail bottom sheet, the sheet smoothly slides downward and fades away.
+- [Shots 1185390660](../../references/1185390660/DESIGN.md) · This interaction showcases an intuitive &#x27;pull to add&#x27; gesture, reimagining the classic pull-to-refresh pattern for content creation.
+- [Shots 1539304572](../../references/1539304572/DESIGN.md) · When the user taps the bottom sheet, it slides up to reveal a custom keypad and expense details.
+- [Shots 1373608042](../../references/1373608042/DESIGN.md) · Upon tapping the delete button inside the transaction detail bottom sheet, the sheet smoothly slides downward and fades away.
 
 ## Patterns to study
 
-### [Five Cents Add Expense Sheet](../../shots/0444/DESIGN.md)
+### [Five Cents Add Expense Sheet](../../references/1539304572/DESIGN.md)
 
 [<img src="../../../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/video.mp4)
 
 When the user taps the bottom sheet, it slides up to reveal a custom keypad and expense details. Typing values triggers a vertical rolling number animation with motion blur. Tapping save collapses the bottom sheet downward, seamlessly transitioning the main screen from an empty state to a detailed graph and transaction list that fade and scale into view.
 
-### [Five Cents Pull to Add Interaction](../../shots/0027/DESIGN.md)
+### [Five Cents Pull to Add Interaction](../../references/1185390660/DESIGN.md)
 
 [<img src="../../../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/video.mp4)
 
 This interaction showcases an intuitive &#x27;pull to add&#x27; gesture, reimagining the classic pull-to-refresh pattern for content creation. Dragging down anywhere on the empty state screen pulls down the entry creation interface from the top of the viewport. Simultaneously, a numeric keypad slides up from the bottom. The transition is highly responsive to the user&#x27;s drag gesture, snapping smoothly into place with a subtle spring bounce once the threshold is crossed. This allows for seamless, one-handed data entry.
 
-### [Five Cents Expense Swipe Interaction Pie Animation](../../shots/1066/DESIGN.md)
+### [Five Cents Expense Swipe Interaction Pie Animation](../../references/1106693964/DESIGN.md)
 
 [<img src="../../../library/by-app/Five%20Cents/shots/1066-five-cents-expense-swipe-interaction-pie-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Five%20Cents/shots/1066-five-cents-expense-swipe-interaction-pie-animation/video.mp4)
 
@@ -52,7 +54,7 @@ Frequently sampled colors across the clips include `#FDFBFE` `#F0F0F6` `#FBF9FC`
 
 ## All examples
 
-- [Shots 1066 · Five Cents Expense Swipe Interaction Pie Animation](../../shots/1066/DESIGN.md) · [Video](../../../library/by-app/Five%20Cents/shots/1066-five-cents-expense-swipe-interaction-pie-animation/video.mp4)
-- [Shots 0446 · Five Cents Delete Transaction Sheet](../../shots/0446/DESIGN.md) · [Video](../../../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/video.mp4)
-- [Shots 0444 · Five Cents Add Expense Sheet](../../shots/0444/DESIGN.md) · [Video](../../../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/video.mp4)
-- [Shots 0027 · Five Cents Pull to Add Interaction](../../shots/0027/DESIGN.md) · [Video](../../../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/video.mp4)
+- [Shots 1106693964 · Five Cents Expense Swipe Interaction Pie Animation](../../references/1106693964/DESIGN.md) · [Video](../../../library/by-app/Five%20Cents/shots/1066-five-cents-expense-swipe-interaction-pie-animation/video.mp4)
+- [Shots 1373608042 · Five Cents Delete Transaction Sheet](../../references/1373608042/DESIGN.md) · [Video](../../../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/video.mp4)
+- [Shots 1539304572 · Five Cents Add Expense Sheet](../../references/1539304572/DESIGN.md) · [Video](../../../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/video.mp4)
+- [Shots 1185390660 · Five Cents Pull to Add Interaction](../../references/1185390660/DESIGN.md) · [Video](../../../library/by-app/Five%20Cents/shots/0027-five-cents-pull-to-add-interaction/video.mp4)

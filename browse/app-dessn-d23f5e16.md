@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dessn/motion/129-dessn-by-hex/video.mp4"><img src="../library/by-app/Dessn/motion/129-dessn-by-hex/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-dessn-d23f5e16.md"><strong>Dessn</strong></a><br><a href="../browse/motion-7.md#entry-129">Dessn by HEX</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dessn/motion/129-dessn-by-hex/video.mp4"><img src="../library/by-app/Dessn/motion/129-dessn-by-hex/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-dessn-d23f5e16.md"><strong>Dessn</strong></a><br><a href="../browse/motion-7.md#entry-4227035022">Dessn by HEX</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [DOOD](../../apps/dood-8267c8d1/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2147)
+[Open UI](../../../README.md) · [DOOD](../../apps/dood-8267c8d1/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1463729067)
 
-# Shots 2147 · DOOD Features Pitch Illustration Swipe Up Animation
+# Shots 1463729067 · DOOD Features Pitch Illustration Swipe Up Animation
 
 [<img src="../../../library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/video.mp4)
 

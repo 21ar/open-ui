@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Youtube Drive-Thru](../../apps/youtube-drive-thru-10cee0ed/DESIGN.md)
-- Supporting image · [Motion 128 · Youtube Drive-Thru by Saint-Urbain](../../motion/128/DESIGN.md)
+- Supporting image · [Motion 4436059604 · Youtube Drive-Thru by Saint-Urbain](../../references/4436059604/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

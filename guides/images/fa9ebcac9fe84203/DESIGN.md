@@ -1,4 +1,4 @@
-# Shots 1262 · Airbnb Identity Verification Card Flip Scan Interaction · Poster
+# Shots 1273273291 · Airbnb Identity Verification Card Flip Scan Interaction · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1262 · Airbnb Identity Verification Card Flip Scan Interaction](../../shots/1262/DESIGN.md)
+- Poster · [Shots 1273273291 · Airbnb Identity Verification Card Flip Scan Interaction](../../references/1273273291/DESIGN.md)
 
 When a user taps the identity verification badge on a host profile, it opens a detailed view featuring a premium 3D card. The card responds to device tilt (gyroscope) with a realistic 3D rotation and a shimmering holographic overlay that reveals security watermarks and Airbnb logos. Tapping back smoothly transitions the card back into its inline profile state.
 

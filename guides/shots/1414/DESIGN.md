@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1414)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1911062095)
 
-# Shots 1414 · Zomato For You Toggle Animation
+# Shots 1911062095 · Zomato For You Toggle Animation
 
 [<img src="../../../library/by-app/Zomato/shots/1414-zomato-for-you-toggle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/1414-zomato-for-you-toggle-animation/video.mp4)
 

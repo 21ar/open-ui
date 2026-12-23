@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Rube](../../apps/rube-17e711e8/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-013)
+[Open UI](../../../README.md) · [Rube](../../apps/rube-17e711e8/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3822594452)
 
-# App Sites 013 · Rube Header Text Animation
+# App Sites 3822594452 · Rube Header Text Animation
 
 [<img src="../../../library/by-app/Rube/appsites/013-rube-header-text-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Rube/appsites/013-rube-header-text-animation/video.mp4)
 

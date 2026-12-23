@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1394-family-sequence-of-sheets-vary-in-height-interaction/video.mp4"><img src="../library/by-app/Family/shots/1394-family-sequence-of-sheets-vary-in-height-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1394">Family Sequence of Sheets Vary in Height Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/video.mp4"><img src="../library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1393">Family Add Wallet Button Text Transformations</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1391">Family Contextual Spinner Move to Sheet Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/video.mp4"><img src="../library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1390">Family Number Input Commas Shift Place Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/video.mp4"><img src="../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1388">Family Adding Tokens Collectibles to Trash Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/video.mp4"><img src="../library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1387">Family Browser Animated Arrow Empty State</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/1370-google-photos-wiggly-circular-progress/video.mp4"><img src="../library/by-app/Google%20Photos/shots/1370-google-photos-wiggly-circular-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-28.md#entry-1370">Google Photos Wiggly Circular Progress</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1312-honk-four-in-a-row-game-winning-move-crown-drop-animation/video.mp4"><img src="../library/by-app/Honk/shots/1312-honk-four-in-a-row-game-winning-move-crown-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-28.md#entry-1312">Honk Four-in-a-Row Game Winning Move Crown Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1293-honk-remove-pronouns-scale-down-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1293-honk-remove-pronouns-scale-down-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-28.md#entry-1293">Honk Remove Pronouns Scale Down Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1280">Airbnb Tab Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Rise/shots/0133-rise-splash/video.mp4"><img src="../library/by-app/Rise/shots/0133-rise-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rise-563339f8.md"><strong>Rise</strong></a><br><a href="../browse/shots-28.md#entry-0133">Rise Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/video.mp4"><img src="../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatsapp-b336fc55.md"><strong>WhatsApp</strong></a><br><a href="../browse/shots-28.md#entry-1279">WhatsApp Camera Sheet Illustration Morph Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1268-airbnb-new-intro-sequence/video.mp4"><img src="../library/by-app/Airbnb/shots/1268-airbnb-new-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1268">Airbnb New Intro Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1266">Airbnb Guest Favorite Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/video.mp4"><img src="../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-schema-b5230ecd.md"><strong>Schema</strong></a><br><a href="../browse/shots-28.md#entry-1265">Schema Splash Continue Icon Drop Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1261">Airbnb Search Tab Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1260">Airbnb Yoga Class Card Carousel Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1229-starbucks-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-28.md#entry-1229">Starbucks Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-28.md#entry-1216">Sudoku Daily Reminder Toggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Polaroid/shots/1212-polaroid-manual-shutter-aperture-slider-interaction/video.mp4"><img src="../library/by-app/Polaroid/shots/1212-polaroid-manual-shutter-aperture-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-polaroid-31795d24.md"><strong>Polaroid</strong></a><br><a href="../browse/shots-28.md#entry-1212">Polaroid Manual Shutter Aperture Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lume/shots/1211-lume-city-selector-interaction/video.mp4"><img src="../library/by-app/Lume/shots/1211-lume-city-selector-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lume-b396efa3.md"><strong>Lume</strong></a><br><a href="../browse/shots-28.md#entry-1211">Lume City Selector Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/video.mp4"><img src="../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rapido-bd4dcfbe.md"><strong>Rapido</strong></a><br><a href="../browse/shots-28.md#entry-1206">Rapido Set Price Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/video.mp4"><img src="../library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superlist-f244c4df.md"><strong>Superlist</strong></a><br><a href="../browse/shots-28.md#entry-1194">Superlist Splash Tagline Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/video.mp4"><img src="../library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superlist-f244c4df.md"><strong>Superlist</strong></a><br><a href="../browse/shots-28.md#entry-1192">Superlist Onboarding AI Making Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1394-family-sequence-of-sheets-vary-in-height-interaction/video.mp4"><img src="../library/by-app/Family/shots/1394-family-sequence-of-sheets-vary-in-height-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1835634269">Family Sequence of Sheets Vary in Height Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/video.mp4"><img src="../library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1777756738">Family Add Wallet Button Text Transformations</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1176022961">Family Contextual Spinner Move to Sheet Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/video.mp4"><img src="../library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1098358670">Family Number Input Commas Shift Place Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/video.mp4"><img src="../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1130598691">Family Adding Tokens Collectibles to Trash Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/video.mp4"><img src="../library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-28.md#entry-1802864217">Family Browser Animated Arrow Empty State</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/1370-google-photos-wiggly-circular-progress/video.mp4"><img src="../library/by-app/Google%20Photos/shots/1370-google-photos-wiggly-circular-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-28.md#entry-1314583089">Google Photos Wiggly Circular Progress</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1312-honk-four-in-a-row-game-winning-move-crown-drop-animation/video.mp4"><img src="../library/by-app/Honk/shots/1312-honk-four-in-a-row-game-winning-move-crown-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-28.md#entry-1710662381">Honk Four-in-a-Row Game Winning Move Crown Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1293-honk-remove-pronouns-scale-down-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1293-honk-remove-pronouns-scale-down-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-28.md#entry-1380788889">Honk Remove Pronouns Scale Down Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1418019681">Airbnb Tab Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Rise/shots/0133-rise-splash/video.mp4"><img src="../library/by-app/Rise/shots/0133-rise-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rise-563339f8.md"><strong>Rise</strong></a><br><a href="../browse/shots-28.md#entry-1105802916">Rise Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/video.mp4"><img src="../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatsapp-b336fc55.md"><strong>WhatsApp</strong></a><br><a href="../browse/shots-28.md#entry-1810984113">WhatsApp Camera Sheet Illustration Morph Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1268-airbnb-new-intro-sequence/video.mp4"><img src="../library/by-app/Airbnb/shots/1268-airbnb-new-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1396181925">Airbnb New Intro Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1398554164">Airbnb Guest Favorite Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/video.mp4"><img src="../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-schema-b5230ecd.md"><strong>Schema</strong></a><br><a href="../browse/shots-28.md#entry-1831885285">Schema Splash Continue Icon Drop Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1855533807">Airbnb Search Tab Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-28.md#entry-1760588730">Airbnb Yoga Class Card Carousel Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1229-starbucks-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-28.md#entry-1578464168">Starbucks Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-28.md#entry-1253728990">Sudoku Daily Reminder Toggle Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Polaroid/shots/1212-polaroid-manual-shutter-aperture-slider-interaction/video.mp4"><img src="../library/by-app/Polaroid/shots/1212-polaroid-manual-shutter-aperture-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-polaroid-31795d24.md"><strong>Polaroid</strong></a><br><a href="../browse/shots-28.md#entry-1194361191">Polaroid Manual Shutter Aperture Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lume/shots/1211-lume-city-selector-interaction/video.mp4"><img src="../library/by-app/Lume/shots/1211-lume-city-selector-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lume-b396efa3.md"><strong>Lume</strong></a><br><a href="../browse/shots-28.md#entry-1619018983">Lume City Selector Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/video.mp4"><img src="../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rapido-bd4dcfbe.md"><strong>Rapido</strong></a><br><a href="../browse/shots-28.md#entry-1632817038">Rapido Set Price Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/video.mp4"><img src="../library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superlist-f244c4df.md"><strong>Superlist</strong></a><br><a href="../browse/shots-28.md#entry-1984843996">Superlist Splash Tagline Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/video.mp4"><img src="../library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-superlist-f244c4df.md"><strong>Superlist</strong></a><br><a href="../browse/shots-28.md#entry-1102778144">Superlist Onboarding AI Making Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [25](shots-25.md)　 [26](shots-26.md)　 [27](shots-27.md)　 **28**　 [29](shots-29.md)　 [30](shots-30.md)　 [31](shots-31.md)　 [91](shots-91.md)
 
-## Entry 1394
+<a id="entry-1394"></a>
+## Entry 1835634269
 
 **Family Sequence of Sheets Vary in Height Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1394-family-sequence-of-sheets-vary-in-height-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.1 s
 
-[Design guide](../guides/shots/1394/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1835634269/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Sequence of Sheets Vary in Height Interaction” for my current project. Read Shots ID 1394 in library/index/shots.json and inspect library/by-app/Family/shots/1394-family-sequence-of-sheets-vary-in-height-interaction/video.mp4. Review guides/shots/1394/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Sequence of Sheets Vary in Height Interaction” for my current project. Look up OpenUI reference 1835634269 in library/index/shots.json and inspect library/by-app/Family/shots/1394-family-sequence-of-sheets-vary-in-height-interaction/video.mp4. Review guides/references/1835634269/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This interaction demonstrates a seamless transition between different stages of 
 
 </details>
 
-## Entry 1393
+<a id="entry-1393"></a>
+## Entry 1777756738
 
 **Family Add Wallet Button Text Transformations**　 ·　 [Play video](../library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/1393/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1777756738/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Add Wallet Button Text Transformations” for my current project. Read Shots ID 1393 in library/index/shots.json and inspect library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/video.mp4. Review guides/shots/1393/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Add Wallet Button Text Transformations” for my current project. Look up OpenUI reference 1777756738 in library/index/shots.json and inspect library/by-app/Family/shots/1393-family-add-wallet-button-text-transformations/video.mp4. Review guides/references/1777756738/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction demonstrates a fluid way to handle multi-item selection during 
 
 </details>
 
-## Entry 1391
+<a id="entry-1391"></a>
+## Entry 1176022961
 
 **Family Contextual Spinner Move to Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/1391/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1176022961/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Contextual Spinner Move to Sheet Morph Interaction” for my current project. Read Shots ID 1391 in library/index/shots.json and inspect library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/video.mp4. Review guides/shots/1391/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Contextual Spinner Move to Sheet Morph Interaction” for my current project. Look up OpenUI reference 1176022961 in library/index/shots.json and inspect library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/video.mp4. Review guides/references/1176022961/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The interaction starts with a tap on a transaction&#x27;s action menu, triggerin
 
 </details>
 
-## Entry 1390
+<a id="entry-1390"></a>
+## Entry 1098358670
 
 **Family Number Input Commas Shift Place Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/1390/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1098358670/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Number Input Commas Shift Place Interaction” for my current project. Read Shots ID 1390 in library/index/shots.json and inspect library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/video.mp4. Review guides/shots/1390/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Number Input Commas Shift Place Interaction” for my current project. Look up OpenUI reference 1098358670 in library/index/shots.json and inspect library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/video.mp4. Review guides/references/1098358670/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This interaction showcases a highly polished currency input field. As digits are
 
 </details>
 
-## Entry 1388
+<a id="entry-1388"></a>
+## Entry 1130598691
 
 **Family Adding Tokens Collectibles to Trash Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/1388/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1130598691/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Adding Tokens Collectibles to Trash Interaction” for my current project. Read Shots ID 1388 in library/index/shots.json and inspect library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/video.mp4. Review guides/shots/1388/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Adding Tokens Collectibles to Trash Interaction” for my current project. Look up OpenUI reference 1130598691 in library/index/shots.json and inspect library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/video.mp4. Review guides/references/1130598691/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ Speed, Accessibility
 
 </details>
 
-## Entry 1387
+<a id="entry-1387"></a>
+## Entry 1802864217
 
 **Family Browser Animated Arrow Empty State**　 ·　 [Play video](../library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1387/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1802864217/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Browser Animated Arrow Empty State” for my current project. Read Shots ID 1387 in library/index/shots.json and inspect library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/video.mp4. Review guides/shots/1387/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Browser Animated Arrow Empty State” for my current project. Look up OpenUI reference 1802864217 in library/index/shots.json and inspect library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/video.mp4. Review guides/references/1802864217/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ When the user navigates to the browser tab, the empty state content is revealed 
 
 </details>
 
-## Entry 1370
+<a id="entry-1370"></a>
+## Entry 1314583089
 
 **Google Photos Wiggly Circular Progress**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/1370-google-photos-wiggly-circular-progress/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/1370/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/references/1314583089/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Photos Wiggly Circular Progress” for my current project. Read Shots ID 1370 in library/index/shots.json and inspect library/by-app/Google Photos/shots/1370-google-photos-wiggly-circular-progress/video.mp4. Review guides/shots/1370/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Photos Wiggly Circular Progress” for my current project. Look up OpenUI reference 1314583089 in library/index/shots.json and inspect library/by-app/Google Photos/shots/1370-google-photos-wiggly-circular-progress/video.mp4. Review guides/references/1314583089/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ This interaction features a custom circular progress indicator used during a pho
 
 </details>
 
-## Entry 1312
+<a id="entry-1312"></a>
+## Entry 1710662381
 
 **Honk Four-in-a-Row Game Winning Move Crown Drop Animation**　 ·　 [Play video](../library/by-app/Honk/shots/1312-honk-four-in-a-row-game-winning-move-crown-drop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.8 s
 
-[Design guide](../guides/shots/1312/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1710662381/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Four-in-a-Row Game Winning Move Crown Drop Animation” for my current project. Read Shots ID 1312 in library/index/shots.json and inspect library/by-app/Honk/shots/1312-honk-four-in-a-row-game-winning-move-crown-drop-animation/video.mp4. Review guides/shots/1312/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Four-in-a-Row Game Winning Move Crown Drop Animation” for my current project. Look up OpenUI reference 1710662381 in library/index/shots.json and inspect library/by-app/Honk/shots/1312-honk-four-in-a-row-game-winning-move-crown-drop-animation/video.mp4. Review guides/references/1710662381/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ Upon completing a winning line in a Four-in-a-Row game, the screen bursts with e
 
 </details>
 
-## Entry 1293
+<a id="entry-1293"></a>
+## Entry 1380788889
 
 **Honk Remove Pronouns Scale Down Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1293-honk-remove-pronouns-scale-down-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.4 s
 
-[Design guide](../guides/shots/1293/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1380788889/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Remove Pronouns Scale Down Interaction” for my current project. Read Shots ID 1293 in library/index/shots.json and inspect library/by-app/Honk/shots/1293-honk-remove-pronouns-scale-down-interaction/video.mp4. Review guides/shots/1293/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Remove Pronouns Scale Down Interaction” for my current project. Look up OpenUI reference 1380788889 in library/index/shots.json and inspect library/by-app/Honk/shots/1293-honk-remove-pronouns-scale-down-interaction/video.mp4. Review guides/references/1380788889/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ This interaction demonstrates how list items are deleted and how the UI transiti
 
 </details>
 
-## Entry 1280
+<a id="entry-1280"></a>
+## Entry 1418019681
 
 **Airbnb Tab Icon Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/1280/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1418019681/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Tab Icon Animation” for my current project. Read Shots ID 1280 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/video.mp4. Review guides/shots/1280/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Tab Icon Animation” for my current project. Look up OpenUI reference 1418019681 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/video.mp4. Review guides/references/1418019681/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ The Experiences tab icon features a 3D-rendered globe that continuously spins on
 
 </details>
 
-## Entry 0133
+<a id="entry-0133"></a>
+## Entry 1105802916
 
 **Rise Splash**　 ·　 [Play video](../library/by-app/Rise/shots/0133-rise-splash/video.mp4)　 ·　 2000 × 2000　 ·　 13.8 s
 
-[Design guide](../guides/shots/0133/DESIGN.md) · [App design](../guides/apps/rise-563339f8/DESIGN.md)
+[Design guide](../guides/references/1105802916/DESIGN.md) · [App design](../guides/apps/rise-563339f8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rise Splash” for my current project. Read Shots ID 0133 in library/index/shots.json and inspect library/by-app/Rise/shots/0133-rise-splash/video.mp4. Review guides/shots/0133/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rise Splash” for my current project. Look up OpenUI reference 1105802916 in library/index/shots.json and inspect library/by-app/Rise/shots/0133-rise-splash/video.mp4. Review guides/references/1105802916/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ The onboarding flow begins with a dark splash screen and transitions into a narr
 
 </details>
 
-## Entry 1279
+<a id="entry-1279"></a>
+## Entry 1810984113
 
 **WhatsApp Camera Sheet Illustration Morph Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.3 s
 
-[Design guide](../guides/shots/1279/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/references/1810984113/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WhatsApp Camera Sheet Illustration Morph Animation” for my current project. Read Shots ID 1279 in library/index/shots.json and inspect library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/video.mp4. Review guides/shots/1279/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WhatsApp Camera Sheet Illustration Morph Animation” for my current project. Look up OpenUI reference 1810984113 in library/index/shots.json and inspect library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/video.mp4. Review guides/references/1810984113/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ When the &#x27;Use camera effects&#x27; bottom sheet is presented, the header il
 
 </details>
 
-## Entry 1268
+<a id="entry-1268"></a>
+## Entry 1396181925
 
 **Airbnb New Intro Sequence**　 ·　 [Play video](../library/by-app/Airbnb/shots/1268-airbnb-new-intro-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1268/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1396181925/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb New Intro Sequence” for my current project. Read Shots ID 1268 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1268-airbnb-new-intro-sequence/video.mp4. Review guides/shots/1268/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb New Intro Sequence” for my current project. Look up OpenUI reference 1396181925 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1268-airbnb-new-intro-sequence/video.mp4. Review guides/references/1396181925/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ This onboarding sequence guides users through Airbnb&#x27;s updated tabs inside 
 
 </details>
 
-## Entry 1266
+<a id="entry-1266"></a>
+## Entry 1398554164
 
 **Airbnb Guest Favorite Icon Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1266/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1398554164/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Guest Favorite Icon Animation” for my current project. Read Shots ID 1266 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/video.mp4. Review guides/shots/1266/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Guest Favorite Icon Animation” for my current project. Look up OpenUI reference 1398554164 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1266-airbnb-guest-favorite-icon-animation/video.mp4. Review guides/references/1398554164/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ Upon loading the listing details page, the &#x27;Guest favorite&#x27; badge anim
 
 </details>
 
-## Entry 1265
+<a id="entry-1265"></a>
+## Entry 1831885285
 
 **Schema Splash Continue Icon Drop Animation**　 ·　 [Play video](../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.7 s
 
-[Design guide](../guides/shots/1265/DESIGN.md) · [App design](../guides/apps/schema-b5230ecd/DESIGN.md)
+[Design guide](../guides/references/1831885285/DESIGN.md) · [App design](../guides/apps/schema-b5230ecd/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Schema Splash Continue Icon Drop Animation” for my current project. Read Shots ID 1265 in library/index/shots.json and inspect library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/video.mp4. Review guides/shots/1265/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Schema Splash Continue Icon Drop Animation” for my current project. Look up OpenUI reference 1831885285 in library/index/shots.json and inspect library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/video.mp4. Review guides/references/1831885285/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ Upon tapping the &#x27;Continue&#x27; button on the welcome screen, the interfac
 
 </details>
 
-## Entry 1261
+<a id="entry-1261"></a>
+## Entry 1855533807
 
 **Airbnb Search Tab Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/1261/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1855533807/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Search Tab Interaction” for my current project. Read Shots ID 1261 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/video.mp4. Review guides/shots/1261/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Search Tab Interaction” for my current project. Look up OpenUI reference 1855533807 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1261-airbnb-search-tab-interaction/video.mp4. Review guides/references/1855533807/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ When tapping the search bar, it expands into a full-screen overlay with a blurre
 
 </details>
 
-## Entry 1260
+<a id="entry-1260"></a>
+## Entry 1760588730
 
 **Airbnb Yoga Class Card Carousel Morph Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/1260/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1760588730/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Yoga Class Card Carousel Morph Interaction” for my current project. Read Shots ID 1260 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/video.mp4. Review guides/shots/1260/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Yoga Class Card Carousel Morph Interaction” for my current project. Look up OpenUI reference 1760588730 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1260-airbnb-yoga-class-card-carousel-morph-interaction/video.mp4. Review guides/references/1760588730/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Tapping an experience card in a list triggers a shared-element transition where 
 
 </details>
 
-## Entry 1229
+<a id="entry-1229"></a>
+## Entry 1578464168
 
 **Starbucks Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1229/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/references/1578464168/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks Splash” for my current project. Read Shots ID 1229 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4. Review guides/shots/1229/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks Splash” for my current project. Look up OpenUI reference 1578464168 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1229-starbucks-splash/video.mp4. Review guides/references/1578464168/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ Upon launching the app, a dark green botanical background is presented. The cent
 
 </details>
 
-## Entry 1216
+<a id="entry-1216"></a>
+## Entry 1253728990
 
 **Sudoku Daily Reminder Toggle Interaction**　 ·　 [Play video](../library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/1216/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
+[Design guide](../guides/references/1253728990/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Daily Reminder Toggle Interaction” for my current project. Read Shots ID 1216 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/video.mp4. Review guides/shots/1216/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Daily Reminder Toggle Interaction” for my current project. Look up OpenUI reference 1253728990 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/video.mp4. Review guides/references/1253728990/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ In this onboarding screen, toggling the &#x27;Daily Reminder&#x27; switch dynami
 
 </details>
 
-## Entry 1212
+<a id="entry-1212"></a>
+## Entry 1194361191
 
 **Polaroid Manual Shutter Aperture Slider Interaction**　 ·　 [Play video](../library/by-app/Polaroid/shots/1212-polaroid-manual-shutter-aperture-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/1212/DESIGN.md) · [App design](../guides/apps/polaroid-31795d24/DESIGN.md)
+[Design guide](../guides/references/1194361191/DESIGN.md) · [App design](../guides/apps/polaroid-31795d24/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Polaroid Manual Shutter Aperture Slider Interaction” for my current project. Read Shots ID 1212 in library/index/shots.json and inspect library/by-app/Polaroid/shots/1212-polaroid-manual-shutter-aperture-slider-interaction/video.mp4. Review guides/shots/1212/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Polaroid Manual Shutter Aperture Slider Interaction” for my current project. Look up OpenUI reference 1194361191 in library/index/shots.json and inspect library/by-app/Polaroid/shots/1212-polaroid-manual-shutter-aperture-slider-interaction/video.mp4. Review guides/references/1194361191/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ A skeuomorphic manual camera control interface featuring two vertical dial slide
 
 </details>
 
-## Entry 1211
+<a id="entry-1211"></a>
+## Entry 1619018983
 
 **Lume City Selector Interaction**　 ·　 [Play video](../library/by-app/Lume/shots/1211-lume-city-selector-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.0 s
 
-[Design guide](../guides/shots/1211/DESIGN.md) · [App design](../guides/apps/lume-b396efa3/DESIGN.md)
+[Design guide](../guides/references/1619018983/DESIGN.md) · [App design](../guides/apps/lume-b396efa3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lume City Selector Interaction” for my current project. Read Shots ID 1211 in library/index/shots.json and inspect library/by-app/Lume/shots/1211-lume-city-selector-interaction/video.mp4. Review guides/shots/1211/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lume City Selector Interaction” for my current project. Look up OpenUI reference 1619018983 in library/index/shots.json and inspect library/by-app/Lume/shots/1211-lume-city-selector-interaction/video.mp4. Review guides/references/1619018983/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ When the user taps or scrubs through the vertical list of cities, the interface 
 
 </details>
 
-## Entry 1206
+<a id="entry-1206"></a>
+## Entry 1632817038
 
 **Rapido Set Price Slider Interaction**　 ·　 [Play video](../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/1206/DESIGN.md) · [App design](../guides/apps/rapido-bd4dcfbe/DESIGN.md)
+[Design guide](../guides/references/1632817038/DESIGN.md) · [App design](../guides/apps/rapido-bd4dcfbe/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rapido Set Price Slider Interaction” for my current project. Read Shots ID 1206 in library/index/shots.json and inspect library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/video.mp4. Review guides/shots/1206/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rapido Set Price Slider Interaction” for my current project. Look up OpenUI reference 1632817038 in library/index/shots.json and inspect library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/video.mp4. Review guides/references/1632817038/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ A price bidding slider where tapping increments snaps the thumb with springy phy
 
 </details>
 
-## Entry 1194
+<a id="entry-1194"></a>
+## Entry 1984843996
 
 **Superlist Splash Tagline Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1194/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/references/1984843996/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superlist Splash Tagline Animation” for my current project. Read Shots ID 1194 in library/index/shots.json and inspect library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/video.mp4. Review guides/shots/1194/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superlist Splash Tagline Animation” for my current project. Look up OpenUI reference 1984843996 in library/index/shots.json and inspect library/by-app/Superlist/shots/1194-superlist-splash-tagline-animation/video.mp4. Review guides/references/1984843996/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ Upon launching the app, a typing animation spells out &#x27;Lists with&#x27; gui
 
 </details>
 
-## Entry 1192
+<a id="entry-1192"></a>
+## Entry 1102778144
 
 **Superlist Onboarding AI Making Animation**　 ·　 [Play video](../library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/1192/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
+[Design guide](../guides/references/1102778144/DESIGN.md) · [App design](../guides/apps/superlist-f244c4df/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superlist Onboarding AI Making Animation” for my current project. Read Shots ID 1192 in library/index/shots.json and inspect library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/video.mp4. Review guides/shots/1192/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Superlist Onboarding AI Making Animation” for my current project. Look up OpenUI reference 1102778144 in library/index/shots.json and inspect library/by-app/Superlist/shots/1192-superlist-onboarding-ai-making-animation/video.mp4. Review guides/references/1102778144/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

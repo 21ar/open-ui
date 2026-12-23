@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Countly](../../apps/countly-78f37b9e/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0846)
+[Open UI](../../../README.md) · [Countly](../../apps/countly-78f37b9e/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1997968627)
 
-# Shots 0846 · Countly Intro Widget Card Stack Swipe Interaction
+# Shots 1997968627 · Countly Intro Widget Card Stack Swipe Interaction
 
 [<img src="../../../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4)
 

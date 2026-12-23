@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0847)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1119784598)
 
-# Shots 0847 · Revolut Welcome 3D Phone Animation
+# Shots 1119784598 · Revolut Welcome 3D Phone Animation
 
 [<img src="../../../library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-0123)
+[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1739347842)
 
-# Shots 0123 · Sunlitt Scroll Time Tooltip
+# Shots 1739347842 · Sunlitt Scroll Time Tooltip
 
 [<img src="../../../library/by-app/Sunlitt/shots/0123-sunlitt-scroll-time-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sunlitt/shots/0123-sunlitt-scroll-time-tooltip/video.mp4)
 

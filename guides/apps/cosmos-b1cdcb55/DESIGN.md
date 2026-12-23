@@ -8,6 +8,8 @@
 
 Cosmos is a lifestyle app for discovering, saving, and sharing creative inspiration with friends and collaborators. The interface relies on springy theme switches, continuous orbital animations, and drag and drop card clustering.
 
+**OpenUI reference:** 2348072401
+
 ## Interaction vocabulary
 
 8 distinct recordings · median clip length 12.98 s
@@ -16,26 +18,26 @@ Button (5) · Fade (5) · Onboarding (4) · Slide (4) · Spin (4) · Card (3) ·
 
 ## Input and response
 
-- [App Sites 058](../../appsites/058/DESIGN.md) · A scrollytelling mobile landing page that presents a manifesto sequence.
-- [Shots 1623](../../shots/1623/DESIGN.md) · In the Cosmos app, long-pressing and dragging a cluster card activates a dynamic floating status pill at the top of the viewport.
-- [Shots 1917](../../shots/1917/DESIGN.md) · Tapping between &#x27;Light&#x27;, &#x27;System&#x27;, and &#x27;Dark&#x27; options triggers a fluid transition.
-- [Shots 1953](../../shots/1953/DESIGN.md) · Tapping &#x27;Share&#x27; transitions to a full-screen template customizer.
+- [App Sites 3832711057](../../references/3832711057/DESIGN.md) · A scrollytelling mobile landing page that presents a manifesto sequence.
+- [Shots 1827049989](../../references/1827049989/DESIGN.md) · In the Cosmos app, long-pressing and dragging a cluster card activates a dynamic floating status pill at the top of the viewport.
+- [Shots 1463945321](../../references/1463945321/DESIGN.md) · Tapping between &#x27;Light&#x27;, &#x27;System&#x27;, and &#x27;Dark&#x27; options triggers a fluid transition.
+- [Shots 1691100190](../../references/1691100190/DESIGN.md) · Tapping &#x27;Share&#x27; transitions to a full-screen template customizer.
 
 ## Patterns to study
 
-### [Cosmos Intro](../../shots/0011/DESIGN.md)
+### [Cosmos Intro](../../references/1757181188/DESIGN.md)
 
 [<img src="../../../library/by-app/Cosmos/shots/0011-cosmos-intro/image-0.png" width="184" alt="Reference">](../../../library/by-app/Cosmos/shots/0011-cosmos-intro/video.mp4)
 
 This auto-playing onboarding sequence introduces the app using kinetic typography and rapid feature showcases. It starts with falling 3D image cards, transitions through sliced text reveals, displays simulated UI interactions, and concludes with a multiplying text explosion that resolves into a floating 3D sphere cluster above a Get Started button.
 
-### [Cosmos Cluster Drag and Drop Interaction](../../shots/1623/DESIGN.md)
+### [Cosmos Cluster Drag and Drop Interaction](../../references/1827049989/DESIGN.md)
 
 [<img src="../../../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4)
 
 In the Cosmos app, long-pressing and dragging a cluster card activates a dynamic floating status pill at the top of the viewport. As the user drags the card over other elements or top edge drop zones, the pill text dynamically updates to reflect the pending action (such as &#x27;Drag to pin&#x27; or &#x27;Move into cluster&#x27;). Releasing the card onto another cluster smoothly animates into the updated collection detail view, displaying a floating subcluster badge alongside a success confirmation toast at the bottom.
 
-### [Cosmos Theme Switcher Interaction](../../shots/1917/DESIGN.md)
+### [Cosmos Theme Switcher Interaction](../../references/1463945321/DESIGN.md)
 
 [<img src="../../../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/video.mp4)
 
@@ -53,11 +55,11 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FCFCFC` `#ECE9EB`
 
 ## All examples
 
-- [Shots 1992 · Cosmos No Internet Spot Illustration Animation](../../shots/1992/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/video.mp4)
-- [Shots 1957 · Cosmos Social Logos Circle Animation](../../shots/1957/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1957-cosmos-social-logos-circle-animation/video.mp4)
-- [Shots 1953 · Cosmos Share Shots Carousel Swipe Interaction](../../shots/1953/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/video.mp4)
-- [Shots 1917 · Cosmos Theme Switcher Interaction](../../shots/1917/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/video.mp4)
-- [Shots 1847 · Cosmos 3D Pebbles Intro Spin Animation](../../shots/1847/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/video.mp4)
-- [Shots 1623 · Cosmos Cluster Drag and Drop Interaction](../../shots/1623/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4)
-- [Shots 0011 · Cosmos Intro](../../shots/0011/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/0011-cosmos-intro/video.mp4)
-- [App Sites 058 · Cosmos Landing Section Scroll Interaction](../../appsites/058/DESIGN.md) · [Video](../../../library/by-app/Cosmos/appsites/058-cosmos-landing-section-scroll-interaction/video.mp4)
+- [Shots 1523494527 · Cosmos No Internet Spot Illustration Animation](../../references/1523494527/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/video.mp4)
+- [Shots 1896947338 · Cosmos Social Logos Circle Animation](../../references/1896947338/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1957-cosmos-social-logos-circle-animation/video.mp4)
+- [Shots 1691100190 · Cosmos Share Shots Carousel Swipe Interaction](../../references/1691100190/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1953-cosmos-share-shots-carousel-swipe-interaction/video.mp4)
+- [Shots 1463945321 · Cosmos Theme Switcher Interaction](../../references/1463945321/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1917-cosmos-theme-switcher-interaction/video.mp4)
+- [Shots 1390684614 · Cosmos 3D Pebbles Intro Spin Animation](../../references/1390684614/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/video.mp4)
+- [Shots 1827049989 · Cosmos Cluster Drag and Drop Interaction](../../references/1827049989/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/1623-cosmos-cluster-drag-and-drop-interaction/video.mp4)
+- [Shots 1757181188 · Cosmos Intro](../../references/1757181188/DESIGN.md) · [Video](../../../library/by-app/Cosmos/shots/0011-cosmos-intro/video.mp4)
+- [App Sites 3832711057 · Cosmos Landing Section Scroll Interaction](../../references/3832711057/DESIGN.md) · [Video](../../../library/by-app/Cosmos/appsites/058-cosmos-landing-section-scroll-interaction/video.mp4)

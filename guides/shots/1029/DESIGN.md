@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1029)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1843887053)
 
-# Shots 1029 · Grok Sign In Text Animation
+# Shots 1843887053 · Grok Sign In Text Animation
 
 [<img src="../../../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/video.mp4)
 

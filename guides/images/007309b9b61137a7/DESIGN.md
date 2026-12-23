@@ -1,4 +1,4 @@
-# Shots 1011 · Lake Greetings Card Unlock Animation · Poster
+# Shots 1646545039 · Lake Greetings Card Unlock Animation · Poster
 
 <img src="../../../library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1011 · Lake Greetings Card Unlock Animation](../../shots/1011/DESIGN.md)
+- Poster · [Shots 1646545039 · Lake Greetings Card Unlock Animation](../../references/1646545039/DESIGN.md)
 
 When the user taps a locked daily card, the card briefly shrinks to acknowledge the touch. It then spring-releases back to its original size while morphing and revealing a detailed black-and-white coloring illustration. Simultaneously, a burst of colorful, circular confetti particles shoots outward from behind the card, creating a delightful and rewarding micro-interaction that celebrates the unlock.
 

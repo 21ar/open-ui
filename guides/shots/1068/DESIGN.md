@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1068)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1391007156)
 
-# Shots 1068 · Revolut Feature Hero Animation
+# Shots 1391007156 · Revolut Feature Hero Animation
 
 [<img src="../../../library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1068-revolut-feature-hero-animation/video.mp4)
 

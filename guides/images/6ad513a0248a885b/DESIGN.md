@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [The Whisky Exchange](../../apps/the-whisky-exchange-4e5f6cf6/DESIGN.md)
-- Supporting image · [Motion 144 · The Whisky Exchange by Otherway](../../motion/144/DESIGN.md)
+- Supporting image · [Motion 4915779110 · The Whisky Exchange by Otherway](../../references/4915779110/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

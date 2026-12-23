@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1303)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1936981583)
 
-# Shots 1303 · Honk Magic Words Emoji Trigger Interaction
+# Shots 1936981583 · Honk Magic Words Emoji Trigger Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1303-honk-magic-words-emoji-trigger-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1303-honk-magic-words-emoji-trigger-interaction/video.mp4)
 

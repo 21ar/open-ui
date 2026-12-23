@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0499)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1445887131)
 
-# Shots 0499 · Instagram Heart Like Animation
+# Shots 1445887131 · Instagram Heart Like Animation
 
 [<img src="../../../library/by-app/Instagram/shots/0499-instagram-heart-like-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0499-instagram-heart-like-animation/video.mp4)
 

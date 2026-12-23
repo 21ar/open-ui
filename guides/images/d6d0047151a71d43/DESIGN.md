@@ -1,4 +1,4 @@
-# Shots 0430 · Medium Splash · Poster
+# Shots 1033339314 · Medium Splash · Poster
 
 <img src="../../../library/by-app/Medium/shots/0430-medium-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0430 · Medium Splash](../../shots/0430/DESIGN.md)
+- Poster · [Shots 1033339314 · Medium Splash](../../references/1033339314/DESIGN.md)
 
 The interaction begins with a minimalist black splash screen featuring the white &#x27;Medium&#x27; wordmark and a blinking text cursor. After a brief pause, the screen transitions to white. The onboarding interface then builds in with a subtle staggered fade and slide-up motion, introducing the top logo, main headline, social sign-in buttons, and footer links in a smooth, elegant sequence.
 

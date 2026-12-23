@@ -8,6 +8,8 @@
 
 GitHub is a developer tool for people who want to review code, manage issues, and collaborate on projects from mobile devices. The interactions use horizontal swipeable carousels with dynamic background color changes and 3D card rotations.
 
+**OpenUI reference:** 2792528957
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 8.78 s
@@ -16,11 +18,11 @@ GitHub is a developer tool for people who want to review code, manage issues, an
 
 ## Input and response
 
-- [Shots 1151](../../shots/1151/DESIGN.md) · Each badge features a rich 3D illustration that subtly rotates on its Y-axis during the drag gesture, adding physical depth.
+- [Shots 1717747837](../../references/1717747837/DESIGN.md) · Each badge features a rich 3D illustration that subtly rotates on its Y-axis during the drag gesture, adding physical depth.
 
 ## Patterns to study
 
-### [GitHub Badges Showcase Interaction](../../shots/1151/DESIGN.md)
+### [GitHub Badges Showcase Interaction](../../references/1717747837/DESIGN.md)
 
 [<img src="../../../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FCFAFD` `#F2F1F5` `#F9F8FB`
 
 ## All examples
 
-- [Shots 1151 · GitHub Badges Showcase Interaction](../../shots/1151/DESIGN.md) · [Video](../../../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4)
+- [Shots 1717747837 · GitHub Badges Showcase Interaction](../../references/1717747837/DESIGN.md) · [Video](../../../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4)

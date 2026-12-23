@@ -1,4 +1,4 @@
-# Shots 0248 · Surreal Splash Animation · Poster
+# Shots 1760251649 · Surreal Splash Animation · Poster
 
 <img src="../../../library/by-app/Surreal/shots/0248-surreal-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0248 · Surreal Splash Animation](../../shots/0248/DESIGN.md)
+- Poster · [Shots 1760251649 · Surreal Splash Animation](../../references/1760251649/DESIGN.md)
 
 An automatic, looping vector animation cycles through a series of surreal, hand-drawn abstract shapes on the app&#x27;s splash screen. Each shape morphs, scales, or splits into the next with a fluid, organic motion. The high-contrast white-on-black illustrations sit above the main call-to-action, establishing a creative and playful brand identity right from the start.
 

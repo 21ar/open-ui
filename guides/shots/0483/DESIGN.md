@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Breathwrk](../../apps/breathwrk-c71323d9/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0483)
+[Open UI](../../../README.md) · [Breathwrk](../../apps/breathwrk-c71323d9/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1376547264)
 
-# Shots 0483 · Breathwrk Splash to Login Screen
+# Shots 1376547264 · Breathwrk Splash to Login Screen
 
 [<img src="../../../library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/image-0.png" width="260" alt="Reference">](../../../library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/video.mp4)
 

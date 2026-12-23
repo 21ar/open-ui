@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Framer](../../apps/framer-acb2c480/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-031)
+[Open UI](../../../README.md) · [Framer](../../apps/framer-acb2c480/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3868620622)
 
-# App Sites 031 · Framer Awards 3D Cash Spin Animation
+# App Sites 3868620622 · Framer Awards 3D Cash Spin Animation
 
 [<img src="../../../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4)
 

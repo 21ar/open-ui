@@ -1,4 +1,4 @@
-# Shots 1340 · Duolingo 10 Day Streak Animation · Poster
+# Shots 1286384753 · Duolingo 10 Day Streak Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1340-duolingo-10-day-streak-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1340 · Duolingo 10 Day Streak Animation](../../shots/1340/DESIGN.md)
+- Poster · [Shots 1286384753 · Duolingo 10 Day Streak Animation](../../references/1286384753/DESIGN.md)
 
 The interaction begins with a grayed-out streak icon that bursts into life as a yellow ring expands and rotates around it. The flame icon scales up with a bouncy spring effect and transitions from gray to a vibrant orange gradient. Simultaneously, the streak number increments from 9 to 10 using a vertical ticker animation. A weekly progress bar then slides in from below, with a highlight moving to the current day, followed by a call-to-action button sliding up from the bottom of the screen. The sequence is punctuated by subtle particle effects to enhance the feeling of reward.
 

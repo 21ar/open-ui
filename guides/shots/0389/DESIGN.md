@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0389)
+[Open UI](../../../README.md) · [Endel](../../apps/endel-e9e5e392/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1955223137)
 
-# Shots 0389 · Endel Adjust Sound Pad Slider Interaction
+# Shots 1955223137 · Endel Adjust Sound Pad Slider Interaction
 
 [<img src="../../../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4)
 

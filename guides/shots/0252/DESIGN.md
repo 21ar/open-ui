@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gowalla](../../apps/gowalla-95ce55e1/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0252)
+[Open UI](../../../README.md) · [Gowalla](../../apps/gowalla-95ce55e1/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1251073157)
 
-# Shots 0252 · Gowalla Pointers Map Sheet
+# Shots 1251073157 · Gowalla Pointers Map Sheet
 
 [<img src="../../../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4)
 

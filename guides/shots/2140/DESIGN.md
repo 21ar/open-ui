@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Health](../../apps/health-3703cd21/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2140)
+[Open UI](../../../README.md) · [Health](../../apps/health-3703cd21/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1103854680)
 
-# Shots 2140 · Apple Health Longevity Intro Animation
+# Shots 1103854680 · Apple Health Longevity Intro Animation
 
 [<img src="../../../library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Health/shots/2140-apple-health-longevity-intro-animation/video.mp4)
 

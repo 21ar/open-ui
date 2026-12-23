@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ECG](../../apps/ecg-c5be730b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0633)
+[Open UI](../../../README.md) · [ECG](../../apps/ecg-c5be730b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1612005466)
 
-# Shots 0633 · Apple ECG Pulse Graph Animation
+# Shots 1612005466 · Apple ECG Pulse Graph Animation
 
 [<img src="../../../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/video.mp4)
 

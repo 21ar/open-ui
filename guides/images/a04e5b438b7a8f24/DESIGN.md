@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Work With Island](../../apps/work-with-island-f0489ff3/DESIGN.md)
-- Supporting image · [Motion 019 · Work With Island by Bruno](../../motion/019/DESIGN.md)
+- Supporting image · [Motion 4417839212 · Work With Island by Bruno](../../references/4417839212/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

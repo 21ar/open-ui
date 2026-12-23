@@ -1,4 +1,4 @@
-# Shots 0890 · CRED Wallet Card to Notes Spin Animation · Poster
+# Shots 1358291567 · CRED Wallet Card to Notes Spin Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0890-cred-wallet-card-to-notes-spin-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0890 · CRED Wallet Card to Notes Spin Animation](../../shots/0890/DESIGN.md)
+- Poster · [Shots 1358291567 · CRED Wallet Card to Notes Spin Animation](../../references/1358291567/DESIGN.md)
 
 Upon loading the intro screen, a skeuomorphic leather wallet pocket opens to reveal a credit card. The card slides upward, performing a smooth 3D flip along its horizontal axis before settling into place. This fluid motion combines vertical translation with 3D rotation, creating a premium, tactile feel that emphasizes the wallet&#x27;s functionality.
 

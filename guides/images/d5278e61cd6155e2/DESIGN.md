@@ -1,4 +1,4 @@
-# Motion 030 · Threads by Studio NARI · Supporting image
+# Motion 4419835632 · Threads by Studio NARI · Supporting image
 
 <img src="../../../library/by-app/Threads/motion/030-threads-by-studio-nari/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 030 · Threads by Studio NARI](../../motion/030/DESIGN.md)
+- Supporting image · [Motion 4419835632 · Threads by Studio NARI](../../references/4419835632/DESIGN.md)
 
 Studio NARI&#x27;s identity for Threads showcases precision vector construction of the looping &#x27;@&#x27; glyph alongside variable typographic scaling. Vector paths, angle coordinates, and bezier handles animate to demonstrate the structural rhythm of the mark, balanced by physical print collages, stickers, and typographic kerning tests.
 

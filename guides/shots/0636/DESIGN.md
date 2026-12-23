@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blood Oxygen](../../apps/blood-oxygen-a8ad9ff5/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0636)
+[Open UI](../../../README.md) · [Blood Oxygen](../../apps/blood-oxygen-a8ad9ff5/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1487595089)
 
-# Shots 0636 · Apple Blood Oxygen Vein Animation
+# Shots 1487595089 · Apple Blood Oxygen Vein Animation
 
 [<img src="../../../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4)
 

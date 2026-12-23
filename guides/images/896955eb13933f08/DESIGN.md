@@ -1,4 +1,4 @@
-# Shots 0227 · Spoil Me Splash · Poster
+# Shots 1915801685 · Spoil Me Splash · Poster
 
 <img src="../../../library/by-app/Spoil%20Me/shots/0227-spoil-me-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0227 · Spoil Me Splash](../../shots/0227/DESIGN.md)
+- Poster · [Shots 1915801685 · Spoil Me Splash](../../references/1915801685/DESIGN.md)
 
 The splash screen for Spoil Me features an auto-animating horizontal carousel of lifestyle images at the top. The cards slide smoothly and continuously from right to left, creating a dynamic showcase of products and creators. This subtle motion is paired with a clean, minimalist layout, serif typography, and a pastel gradient background, drawing attention to the primary call to action to claim a username.
 

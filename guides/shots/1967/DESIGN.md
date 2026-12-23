@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1967)
+[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1275166736)
 
-# Shots 1967 · Slash Input Unfocus Cards Stack Animation
+# Shots 1275166736 · Slash Input Unfocus Cards Stack Animation
 
 [<img src="../../../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4)
 

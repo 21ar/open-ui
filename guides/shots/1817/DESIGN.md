@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atlys](../../apps/atlys-d469310d/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1817)
+[Open UI](../../../README.md) · [Atlys](../../apps/atlys-d469310d/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1067238520)
 
-# Shots 1817 · Atlys Rewards 3D Coin Spin Animation
+# Shots 1067238520 · Atlys Rewards 3D Coin Spin Animation
 
 [<img src="../../../library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Atlys/shots/1817-atlys-rewards-3d-coin-spin-animation/video.mp4)
 

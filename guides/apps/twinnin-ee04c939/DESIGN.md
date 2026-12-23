@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Twinnin by UnitedUs](../../motion/103/DESIGN.md)
+### [Twinnin by UnitedUs](../../references/4097946796/DESIGN.md)
 
 [<img src="../../../library/by-app/Twinnin/motion/103-twinnin-by-unitedus/image-2.png" width="184" alt="Reference">](../../../library/by-app/Twinnin/motion/103-twinnin-by-unitedus/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000001` `#C6BCCB` `#9A8FCF`
 
 ## All examples
 
-- [Motion 103 · Twinnin by UnitedUs](../../motion/103/DESIGN.md) · [Video](../../../library/by-app/Twinnin/motion/103-twinnin-by-unitedus/video.mp4)
+- [Motion 4097946796 · Twinnin by UnitedUs](../../references/4097946796/DESIGN.md) · [Video](../../../library/by-app/Twinnin/motion/103-twinnin-by-unitedus/video.mp4)

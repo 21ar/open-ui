@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2085)
+[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1986420216)
 
-# Shots 2085 · Sudoku Sound Effect Slider Interaction
+# Shots 1986420216 · Sudoku Sound Effect Slider Interaction
 
 [<img src="../../../library/by-app/Sudoku/shots/2085-sudoku-sound-effect-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sudoku/shots/2085-sudoku-sound-effect-slider-interaction/video.mp4)
 

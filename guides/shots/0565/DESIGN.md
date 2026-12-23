@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FocusPomo](../../apps/focuspomo-192937f0/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0565)
+[Open UI](../../../README.md) · [FocusPomo](../../apps/focuspomo-192937f0/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1256177599)
 
-# Shots 0565 · FocusPomo Stopwatch Slider
+# Shots 1256177599 · FocusPomo Stopwatch Slider
 
 [<img src="../../../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/video.mp4)
 

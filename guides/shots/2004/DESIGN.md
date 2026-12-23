@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Roll Camera](../../apps/roll-camera-6326e687/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-2004)
+[Open UI](../../../README.md) · [Roll Camera](../../apps/roll-camera-6326e687/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1505817858)
 
-# Shots 2004 · Roll Camera 3D Film Spin Animation
+# Shots 1505817858 · Roll Camera 3D Film Spin Animation
 
 [<img src="../../../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Roll%20Camera/shots/2004-roll-camera-3d-film-spin-animation/video.mp4)
 

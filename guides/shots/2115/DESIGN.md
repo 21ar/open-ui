@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-2115)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1663085064)
 
-# Shots 2115 · Revolut Single Use Pulse Card Sweep Morph Animation
+# Shots 1663085064 · Revolut Single Use Pulse Card Sweep Morph Animation
 
 [<img src="../../../library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/video.mp4)
 

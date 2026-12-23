@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mirror](../../apps/mirror-74adc578/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1745)
+[Open UI](../../../README.md) · [Mirror](../../apps/mirror-74adc578/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1983913165)
 
-# Shots 1745 · Mirror Circle Pulse Loading Animation
+# Shots 1983913165 · Mirror Circle Pulse Loading Animation
 
 [<img src="../../../library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/video.mp4)
 

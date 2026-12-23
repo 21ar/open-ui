@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-2168)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1442569173)
 
-# Shots 2168 · Plasma Platinum Card Stack Reveal Animation
+# Shots 1442569173 · Plasma Platinum Card Stack Reveal Animation
 
 [<img src="../../../library/by-app/Plasma/shots/2168-plasma-platinum-card-stack-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2168-plasma-platinum-card-stack-reveal-animation/video.mp4)
 

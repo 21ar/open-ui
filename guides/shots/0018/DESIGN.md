@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Acute Calc](../../apps/acute-calc-572ae33c/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0018)
+[Open UI](../../../README.md) · [Acute Calc](../../apps/acute-calc-572ae33c/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1428021235)
 
-# Shots 0018 · Acute Calc Onboarding
+# Shots 1428021235 · Acute Calc Onboarding
 
 [<img src="../../../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Acute%20Calc/shots/0018-acute-calc-onboarding/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-0145)
+[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1322221437)
 
-# Shots 0145 · Ahead Analyzing Profile
+# Shots 1322221437 · Ahead Analyzing Profile
 
 [<img src="../../../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/video.mp4)
 

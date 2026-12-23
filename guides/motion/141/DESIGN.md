@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clusia](../../apps/clusia-b744bdd1/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-141)
+[Open UI](../../../README.md) · [Clusia](../../apps/clusia-b744bdd1/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4354121260)
 
-# Motion 141 · Clusia by Together
+# Motion 4354121260 · Clusia by Together
 
 [<img src="../../../library/by-app/Clusia/motion/141-clusia-by-together/image-2.png" width="260" alt="Reference">](../../../library/by-app/Clusia/motion/141-clusia-by-together/video.mp4)
 

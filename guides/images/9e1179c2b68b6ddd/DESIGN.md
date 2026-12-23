@@ -1,4 +1,4 @@
-# Shots 0483 · Breathwrk Splash to Login Screen · Poster
+# Shots 1376547264 · Breathwrk Splash to Login Screen · Poster
 
 <img src="../../../library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0483 · Breathwrk Splash to Login Screen](../../shots/0483/DESIGN.md)
+- Poster · [Shots 1376547264 · Breathwrk Splash to Login Screen](../../references/1376547264/DESIGN.md)
 
 The interaction begins with a minimalist splash screen displaying the &#x27;breathwrk&#x27; logo on a soft, dark green gradient background. After a brief moment, the logo fades out as the onboarding screen elements fade in. The header, central typography, stats, and a &#x27;Get Started&#x27; button appear smoothly. A prominent white sine-wave curve animates with a glowing white dot tracing its path, representing a breathing cycle, which continues to loop to set a calming tone.
 

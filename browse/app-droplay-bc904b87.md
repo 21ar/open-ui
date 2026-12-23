@@ -4,7 +4,7 @@
 
 # Droplay
 
-[Read DESIGN.md](../guides/apps/droplay-bc904b87/DESIGN.md)
+**Reference 2431150156** · [Read DESIGN.md](../guides/references/2431150156/DESIGN.md)
 
 
 ```text
@@ -12,7 +12,7 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4"><img src="../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-0735">Droplay How to Use Sheet Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-0734">Droplay Drag and Drop Swap Album Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-0733">Droplay Album Seek Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots.md#entry-0732">Droplay Drag and Drop Album Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4"><img src="../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-1728161258">Droplay How to Use Sheet Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-1989009952">Droplay Drag and Drop Swap Album Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-1133702058">Droplay Album Seek Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots.md#entry-1216973108">Droplay Drag and Drop Album Interaction</a></td></tr>
 </table>
 

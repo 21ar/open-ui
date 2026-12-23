@@ -1,4 +1,4 @@
-# Shots 1859 · District Play Card Icon Animation · Poster
+# Shots 1159969159 · District Play Card Icon Animation · Poster
 
 <img src="../../../library/by-app/District/shots/1859-district-play-card-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1859 · District Play Card Icon Animation](../../shots/1859/DESIGN.md)
+- Poster · [Shots 1159969159 · District Play Card Icon Animation](../../references/1159969159/DESIGN.md)
 
 The Play category card features a 3D-style illustration of a table tennis paddle and ball. The icon performs a continuous idle animation where the paddle tilts slightly and the ball bounces rhythmically against it. A small NEW badge is attached to the paddle, moving in sync with its rotation. This micro-interaction serves as a visual signifier to draw the user&#x27;s attention to a new feature within the app&#x27;s grid layout.
 

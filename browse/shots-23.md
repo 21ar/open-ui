@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1630-alma-track-interaction/video.mp4"><img src="../library/by-app/Alma/shots/1630-alma-track-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-23.md#entry-1630">Alma Track Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/video.mp4"><img src="../library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-linear-af502f2b.md"><strong>Linear</strong></a><br><a href="../browse/shots-23.md#entry-1627">Linear Issue Actions Popup Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/I%20am/shots/1619-i-am-feature-illustration-animation/video.mp4"><img src="../library/by-app/I%20am/shots/1619-i-am-feature-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-i-am-e3683d05.md"><strong>I am</strong></a><br><a href="../browse/shots-23.md#entry-1619">I am Feature Illustration Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/video.mp4"><img src="../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-particle-news-7810f6e5.md"><strong>Particle News</strong></a><br><a href="../browse/shots-23.md#entry-1605">Particle News Step Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Housewarming%21/shots/1592-housewarming-splash/video.mp4"><img src="../library/by-app/Housewarming%21/shots/1592-housewarming-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-housewarming-a583557c.md"><strong>Housewarming!</strong></a><br><a href="../browse/shots-23.md#entry-1592">Housewarming! Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-23.md#entry-1586">Swiggy Purchased Loader to Check Mark Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-23.md#entry-1584">The Outsiders Sleep Goal Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1582-walk-the-world-purchase-steps-interaction/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1582-walk-the-world-purchase-steps-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-23.md#entry-1582">Walk the World Purchase Steps Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-23.md#entry-1576">Walk the World Steps Count Up Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-23.md#entry-1574">Walk the World Walk Complete Share Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4"><img src="../library/by-app/Zerocam/shots/0169-zerocam-permissions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zerocam-a87ffa21.md"><strong>Zerocam</strong></a><br><a href="../browse/shots-23.md#entry-0169">Zerocam Permissions</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/video.mp4"><img src="../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-movies-bf07bf4f.md"><strong>Queue · Movies</strong></a><br><a href="../browse/shots-23.md#entry-1566">Queue Seen Haven&#x27;t Seen Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/video.mp4"><img src="../library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-23.md#entry-1562">Whistle Text Fade Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4"><img src="../library/by-app/Hoppy/shots/1547-hoppy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hoppy-fa904a1a.md"><strong>Hoppy</strong></a><br><a href="../browse/shots-23.md#entry-1547">Hoppy Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/video.mp4"><img src="../library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-23.md#entry-1543">Apple AirPods Live Translation Setup Sheet Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1542-spiekwerk-icons-scale-in-animation/video.mp4"><img src="../library/by-app/Spielwerk/shots/1542-spiekwerk-icons-scale-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-23.md#entry-1542">Spiekwerk Icons Scale In Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-23.md#entry-1540">CRED Recurring Payments Card Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-23.md#entry-1538">MD Vinyl 3D Album Picker Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-23.md#entry-1535">Gentler Streak Steps Fill Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/video.mp4"><img src="../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-moleskine-planner-68dcc1a6.md"><strong>Moleskine Planner</strong></a><br><a href="../browse/shots-23.md#entry-1532">Moleskine Planner Expired Feature Video</a></td><td width="33%" valign="top"><a href="../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4"><img src="../library/by-app/TravelPerk/shots/1528-travelperk-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-travelperk-6f940e9b.md"><strong>TravelPerk</strong></a><br><a href="../browse/shots-23.md#entry-1528">TravelPerk Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-23.md#entry-1522">Grok Voice Speed Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-23.md#entry-1521">Duolingo Obsidian League Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/video.mp4"><img src="../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-23.md#entry-0157">Google Search Gemini Toggle</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1630-alma-track-interaction/video.mp4"><img src="../library/by-app/Alma/shots/1630-alma-track-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-23.md#entry-1358680700">Alma Track Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/video.mp4"><img src="../library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-linear-af502f2b.md"><strong>Linear</strong></a><br><a href="../browse/shots-23.md#entry-1379141033">Linear Issue Actions Popup Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/I%20am/shots/1619-i-am-feature-illustration-animation/video.mp4"><img src="../library/by-app/I%20am/shots/1619-i-am-feature-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-i-am-e3683d05.md"><strong>I am</strong></a><br><a href="../browse/shots-23.md#entry-1186709702">I am Feature Illustration Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/video.mp4"><img src="../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-particle-news-7810f6e5.md"><strong>Particle News</strong></a><br><a href="../browse/shots-23.md#entry-1073134329">Particle News Step Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Housewarming%21/shots/1592-housewarming-splash/video.mp4"><img src="../library/by-app/Housewarming%21/shots/1592-housewarming-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-housewarming-a583557c.md"><strong>Housewarming!</strong></a><br><a href="../browse/shots-23.md#entry-1675133507">Housewarming! Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-23.md#entry-1875271590">Swiggy Purchased Loader to Check Mark Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-23.md#entry-1475923389">The Outsiders Sleep Goal Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1582-walk-the-world-purchase-steps-interaction/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1582-walk-the-world-purchase-steps-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-23.md#entry-1808013602">Walk the World Purchase Steps Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-23.md#entry-1441320184">Walk the World Steps Count Up Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/video.mp4"><img src="../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-walk-the-world-f96c857e.md"><strong>Walk the World</strong></a><br><a href="../browse/shots-23.md#entry-1028511712">Walk the World Walk Complete Share Card Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4"><img src="../library/by-app/Zerocam/shots/0169-zerocam-permissions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zerocam-a87ffa21.md"><strong>Zerocam</strong></a><br><a href="../browse/shots-23.md#entry-1748364597">Zerocam Permissions</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/video.mp4"><img src="../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-movies-bf07bf4f.md"><strong>Queue · Movies</strong></a><br><a href="../browse/shots-23.md#entry-1003793425">Queue Seen Haven&#x27;t Seen Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/video.mp4"><img src="../library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whistle-e76c5bf1.md"><strong>Whistle</strong></a><br><a href="../browse/shots-23.md#entry-1618983255">Whistle Text Fade Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4"><img src="../library/by-app/Hoppy/shots/1547-hoppy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hoppy-fa904a1a.md"><strong>Hoppy</strong></a><br><a href="../browse/shots-23.md#entry-1104241201">Hoppy Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/video.mp4"><img src="../library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-23.md#entry-1683741663">Apple AirPods Live Translation Setup Sheet Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Spielwerk/shots/1542-spiekwerk-icons-scale-in-animation/video.mp4"><img src="../library/by-app/Spielwerk/shots/1542-spiekwerk-icons-scale-in-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spielwerk-9a57bae6.md"><strong>Spielwerk</strong></a><br><a href="../browse/shots-23.md#entry-1530531290">Spiekwerk Icons Scale In Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-23.md#entry-1004097393">CRED Recurring Payments Card Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/video.mp4"><img src="../library/by-app/MD%20Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-vinyl-d8be9c39.md"><strong>MD Vinyl</strong></a><br><a href="../browse/shots-23.md#entry-1298692452">MD Vinyl 3D Album Picker Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-23.md#entry-1611720064">Gentler Streak Steps Fill Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/video.mp4"><img src="../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-moleskine-planner-68dcc1a6.md"><strong>Moleskine Planner</strong></a><br><a href="../browse/shots-23.md#entry-1794152408">Moleskine Planner Expired Feature Video</a></td><td width="33%" valign="top"><a href="../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4"><img src="../library/by-app/TravelPerk/shots/1528-travelperk-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-travelperk-6f940e9b.md"><strong>TravelPerk</strong></a><br><a href="../browse/shots-23.md#entry-1163669225">TravelPerk Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-23.md#entry-1969117841">Grok Voice Speed Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-23.md#entry-1438000961">Duolingo Obsidian League Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/video.mp4"><img src="../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-photos-08d5a76a.md"><strong>Google Photos</strong></a><br><a href="../browse/shots-23.md#entry-1803750432">Google Search Gemini Toggle</a></td></tr>
 </table>
 
 [1](shots.md)　 [20](shots-20.md)　 [21](shots-21.md)　 [22](shots-22.md)　 **23**　 [24](shots-24.md)　 [25](shots-25.md)　 [26](shots-26.md)　 [91](shots-91.md)
 
-## Entry 1630
+<a id="entry-1630"></a>
+## Entry 1358680700
 
 **Alma Track Interaction**　 ·　 [Play video](../library/by-app/Alma/shots/1630-alma-track-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/1630/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/references/1358680700/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Track Interaction” for my current project. Read Shots ID 1630 in library/index/shots.json and inspect library/by-app/Alma/shots/1630-alma-track-interaction/video.mp4. Review guides/shots/1630/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Track Interaction” for my current project. Look up OpenUI reference 1358680700 in library/index/shots.json and inspect library/by-app/Alma/shots/1630-alma-track-interaction/video.mp4. Review guides/references/1358680700/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon tapping the floating action button, the screen transitions into a search an
 
 </details>
 
-## Entry 1627
+<a id="entry-1627"></a>
+## Entry 1379141033
 
 **Linear Issue Actions Popup Interaction**　 ·　 [Play video](../library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.4 s
 
-[Design guide](../guides/shots/1627/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
+[Design guide](../guides/references/1379141033/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Linear Issue Actions Popup Interaction” for my current project. Read Shots ID 1627 in library/index/shots.json and inspect library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/video.mp4. Review guides/shots/1627/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Linear Issue Actions Popup Interaction” for my current project. Look up OpenUI reference 1379141033 in library/index/shots.json and inspect library/by-app/Linear/shots/1627-linear-issue-actions-popup-interaction/video.mp4. Review guides/references/1379141033/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ In the Linear mobile app, tapping on issue metadata buttons (like Priority, Team
 
 </details>
 
-## Entry 1619
+<a id="entry-1619"></a>
+## Entry 1186709702
 
 **I am Feature Illustration Animation**　 ·　 [Play video](../library/by-app/I%20am/shots/1619-i-am-feature-illustration-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/1619/DESIGN.md) · [App design](../guides/apps/i-am-e3683d05/DESIGN.md)
+[Design guide](../guides/references/1186709702/DESIGN.md) · [App design](../guides/apps/i-am-e3683d05/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “I am Feature Illustration Animation” for my current project. Read Shots ID 1619 in library/index/shots.json and inspect library/by-app/I am/shots/1619-i-am-feature-illustration-animation/video.mp4. Review guides/shots/1619/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “I am Feature Illustration Animation” for my current project. Look up OpenUI reference 1186709702 in library/index/shots.json and inspect library/by-app/I am/shots/1619-i-am-feature-illustration-animation/video.mp4. Review guides/references/1186709702/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ A subtle, looping idle animation on an onboarding screen. The line-art illustrat
 
 </details>
 
-## Entry 1605
+<a id="entry-1605"></a>
+## Entry 1073134329
 
 **Particle News Step Check Animation**　 ·　 [Play video](../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.1 s
 
-[Design guide](../guides/shots/1605/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md)
+[Design guide](../guides/references/1073134329/DESIGN.md) · [App design](../guides/apps/particle-news-7810f6e5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Particle News Step Check Animation” for my current project. Read Shots ID 1605 in library/index/shots.json and inspect library/by-app/Particle News/shots/1605-particle-news-step-check-animation/video.mp4. Review guides/shots/1605/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Particle News Step Check Animation” for my current project. Look up OpenUI reference 1073134329 in library/index/shots.json and inspect library/by-app/Particle News/shots/1605-particle-news-step-check-animation/video.mp4. Review guides/references/1073134329/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon completing the personalization step, the onboarding checklist updates dynam
 
 </details>
 
-## Entry 1592
+<a id="entry-1592"></a>
+## Entry 1675133507
 
 **Housewarming! Splash**　 ·　 [Play video](../library/by-app/Housewarming%21/shots/1592-housewarming-splash/video.mp4)　 ·　 2160 × 2160　 ·　 14.4 s
 
-[Design guide](../guides/shots/1592/DESIGN.md) · [App design](../guides/apps/housewarming-a583557c/DESIGN.md)
+[Design guide](../guides/references/1675133507/DESIGN.md) · [App design](../guides/apps/housewarming-a583557c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Housewarming! Splash” for my current project. Read Shots ID 1592 in library/index/shots.json and inspect library/by-app/Housewarming!/shots/1592-housewarming-splash/video.mp4. Review guides/shots/1592/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Housewarming! Splash” for my current project. Look up OpenUI reference 1675133507 in library/index/shots.json and inspect library/by-app/Housewarming!/shots/1592-housewarming-splash/video.mp4. Review guides/references/1675133507/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon launching, the app displays a fast-paced sequence of diverse visual styles,
 
 </details>
 
-## Entry 1586
+<a id="entry-1586"></a>
+## Entry 1875271590
 
 **Swiggy Purchased Loader to Check Mark Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.1 s
 
-[Design guide](../guides/shots/1586/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1875271590/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Purchased Loader to Check Mark Animation” for my current project. Read Shots ID 1586 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/video.mp4. Review guides/shots/1586/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Purchased Loader to Check Mark Animation” for my current project. Look up OpenUI reference 1875271590 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/video.mp4. Review guides/references/1875271590/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This transition represents a successful purchase flow. It starts with an active 
 
 </details>
 
-## Entry 1584
+<a id="entry-1584"></a>
+## Entry 1475923389
 
 **The Outsiders Sleep Goal Slider Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.5 s
 
-[Design guide](../guides/shots/1584/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1475923389/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Goal Slider Interaction” for my current project. Read Shots ID 1584 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/video.mp4. Review guides/shots/1584/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Goal Slider Interaction” for my current project. Look up OpenUI reference 1475923389 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/video.mp4. Review guides/references/1475923389/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ This interaction demonstrates a highly responsive sleep goal setup screen. As th
 
 </details>
 
-## Entry 1582
+<a id="entry-1582"></a>
+## Entry 1808013602
 
 **Walk the World Purchase Steps Interaction**　 ·　 [Play video](../library/by-app/Walk%20the%20World/shots/1582-walk-the-world-purchase-steps-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.8 s
 
-[Design guide](../guides/shots/1582/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
+[Design guide](../guides/references/1808013602/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Purchase Steps Interaction” for my current project. Read Shots ID 1582 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1582-walk-the-world-purchase-steps-interaction/video.mp4. Review guides/shots/1582/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Purchase Steps Interaction” for my current project. Look up OpenUI reference 1808013602 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1582-walk-the-world-purchase-steps-interaction/video.mp4. Review guides/references/1808013602/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Upon tapping &#x27;Purchase&#x27; in the confirmation dialog, the modal shrinks 
 
 </details>
 
-## Entry 1576
+<a id="entry-1576"></a>
+## Entry 1441320184
 
 **Walk the World Steps Count Up Text Animation**　 ·　 [Play video](../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1576/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
+[Design guide](../guides/references/1441320184/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Steps Count Up Text Animation” for my current project. Read Shots ID 1576 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1576-walk-the-world-steps-count-up-text-animation/video.mp4. Review guides/shots/1576/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Steps Count Up Text Animation” for my current project. Look up OpenUI reference 1441320184 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1576-walk-the-world-steps-count-up-text-animation/video.mp4. Review guides/references/1441320184/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Upon loading the screen, a floating dark badge at the bottom of the viewport dis
 
 </details>
 
-## Entry 1574
+<a id="entry-1574"></a>
+## Entry 1028511712
 
 **Walk the World Walk Complete Share Card Interaction**　 ·　 [Play video](../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.8 s
 
-[Design guide](../guides/shots/1574/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
+[Design guide](../guides/references/1028511712/DESIGN.md) · [App design](../guides/apps/walk-the-world-f96c857e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Walk Complete Share Card Interaction” for my current project. Read Shots ID 1574 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1574-walk-the-world-walk-complete-share-card-interaction/video.mp4. Review guides/shots/1574/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Walk the World Walk Complete Share Card Interaction” for my current project. Look up OpenUI reference 1028511712 in library/index/shots.json and inspect library/by-app/Walk the World/shots/1574-walk-the-world-walk-complete-share-card-interaction/video.mp4. Review guides/references/1028511712/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ The interaction begins with an animated recap of a completed walk. A yellow rout
 
 </details>
 
-## Entry 0169
+<a id="entry-0169"></a>
+## Entry 1748364597
 
 **Zerocam Permissions**　 ·　 [Play video](../library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0169/DESIGN.md) · [App design](../guides/apps/zerocam-a87ffa21/DESIGN.md)
+[Design guide](../guides/references/1748364597/DESIGN.md) · [App design](../guides/apps/zerocam-a87ffa21/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zerocam Permissions” for my current project. Read Shots ID 0169 in library/index/shots.json and inspect library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4. Review guides/shots/0169/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zerocam Permissions” for my current project. Look up OpenUI reference 1748364597 in library/index/shots.json and inspect library/by-app/Zerocam/shots/0169-zerocam-permissions/video.mp4. Review guides/references/1748364597/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ On the camera and gallery permissions screen, a minimalist wireframe illustratio
 
 </details>
 
-## Entry 1566
+<a id="entry-1566"></a>
+## Entry 1003793425
 
 **Queue Seen Haven&#x27;t Seen Swipe Interaction**　 ·　 [Play video](../library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 29.5 s
 
-[Design guide](../guides/shots/1566/DESIGN.md) · [App design](../guides/apps/queue-movies-bf07bf4f/DESIGN.md)
+[Design guide](../guides/references/1003793425/DESIGN.md) · [App design](../guides/apps/queue-movies-bf07bf4f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Seen Haven't Seen Swipe Interaction” for my current project. Read Shots ID 1566 in library/index/shots.json and inspect library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/video.mp4. Review guides/shots/1566/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Seen Haven't Seen Swipe Interaction” for my current project. Look up OpenUI reference 1003793425 in library/index/shots.json and inspect library/by-app/Queue/shots/1566-queue-seen-haven-t-seen-swipe-interaction/video.mp4. Review guides/references/1003793425/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ This interaction features a fast-paced movie discovery flow where users swipe th
 
 </details>
 
-## Entry 1562
+<a id="entry-1562"></a>
+## Entry 1618983255
 
 **Whistle Text Fade Pulse Animation**　 ·　 [Play video](../library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/1562/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
+[Design guide](../guides/references/1618983255/DESIGN.md) · [App design](../guides/apps/whistle-e76c5bf1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Text Fade Pulse Animation” for my current project. Read Shots ID 1562 in library/index/shots.json and inspect library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/video.mp4. Review guides/shots/1562/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whistle Text Fade Pulse Animation” for my current project. Look up OpenUI reference 1618983255 in library/index/shots.json and inspect library/by-app/Whistle/shots/1562-whistle-text-fade-pulse-animation/video.mp4. Review guides/references/1618983255/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ The interaction starts on an Apple Health connection screen where a central card
 
 </details>
 
-## Entry 1547
+<a id="entry-1547"></a>
+## Entry 1104241201
 
 **Hoppy Splash**　 ·　 [Play video](../library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4)　 ·　 2000 × 2000　 ·　 26.9 s
 
-[Design guide](../guides/shots/1547/DESIGN.md) · [App design](../guides/apps/hoppy-fa904a1a/DESIGN.md)
+[Design guide](../guides/references/1104241201/DESIGN.md) · [App design](../guides/apps/hoppy-fa904a1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hoppy Splash” for my current project. Read Shots ID 1547 in library/index/shots.json and inspect library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4. Review guides/shots/1547/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Hoppy Splash” for my current project. Look up OpenUI reference 1104241201 in library/index/shots.json and inspect library/by-app/Hoppy/shots/1547-hoppy-splash/video.mp4. Review guides/references/1104241201/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ A dynamic, fast-paced splash and intro montage sequence timed to an upbeat rhyth
 
 </details>
 
-## Entry 1543
+<a id="entry-1543"></a>
+## Entry 1683741663
 
 **Apple AirPods Live Translation Setup Sheet Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 24.0 s
 
-[Design guide](../guides/shots/1543/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1683741663/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple AirPods Live Translation Setup Sheet Interaction” for my current project. Read Shots ID 1543 in library/index/shots.json and inspect library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/video.mp4. Review guides/shots/1543/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple AirPods Live Translation Setup Sheet Interaction” for my current project. Look up OpenUI reference 1683741663 in library/index/shots.json and inspect library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/video.mp4. Review guides/references/1683741663/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ This onboarding sequence for AirPods uses a series of bottom sheets to introduce
 
 </details>
 
-## Entry 1542
+<a id="entry-1542"></a>
+## Entry 1530531290
 
 **Spiekwerk Icons Scale In Animation**　 ·　 [Play video](../library/by-app/Spielwerk/shots/1542-spiekwerk-icons-scale-in-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/1542/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
+[Design guide](../guides/references/1530531290/DESIGN.md) · [App design](../guides/apps/spielwerk-9a57bae6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spiekwerk Icons Scale In Animation” for my current project. Read Shots ID 1542 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1542-spiekwerk-icons-scale-in-animation/video.mp4. Review guides/shots/1542/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spiekwerk Icons Scale In Animation” for my current project. Look up OpenUI reference 1530531290 in library/index/shots.json and inspect library/by-app/Spielwerk/shots/1542-spiekwerk-icons-scale-in-animation/video.mp4. Review guides/references/1530531290/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ On a dark notification permission onboarding screen, three outline icons represe
 
 </details>
 
-## Entry 1540
+<a id="entry-1540"></a>
+## Entry 1004097393
 
 **CRED Recurring Payments Card Swipe Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/1540/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1004097393/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Recurring Payments Card Swipe Interaction” for my current project. Read Shots ID 1540 in library/index/shots.json and inspect library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/video.mp4. Review guides/shots/1540/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Recurring Payments Card Swipe Interaction” for my current project. Look up OpenUI reference 1004097393 in library/index/shots.json and inspect library/by-app/CRED/shots/1540-cred-recurring-payments-card-swipe-interaction/video.mp4. Review guides/references/1004097393/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ In the CRED recurring payments interface, candidate payment items are presented 
 
 </details>
 
-## Entry 1538
+<a id="entry-1538"></a>
+## Entry 1298692452
 
 **MD Vinyl 3D Album Picker Interaction**　 ·　 [Play video](../library/by-app/MD%20Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 25.3 s
 
-[Design guide](../guides/shots/1538/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
+[Design guide](../guides/references/1298692452/DESIGN.md) · [App design](../guides/apps/md-vinyl-d8be9c39/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl 3D Album Picker Interaction” for my current project. Read Shots ID 1538 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/video.mp4. Review guides/shots/1538/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Vinyl 3D Album Picker Interaction” for my current project. Look up OpenUI reference 1298692452 in library/index/shots.json and inspect library/by-app/MD Vinyl/shots/1538-md-vinyl-3d-album-picker-interaction/video.mp4. Review guides/references/1298692452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ Users navigate a vertically stacked 3D album picker with real-time perspective d
 
 </details>
 
-## Entry 1535
+<a id="entry-1535"></a>
+## Entry 1611720064
 
 **Gentler Streak Steps Fill Pulse Animation**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/1535/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1611720064/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Steps Fill Pulse Animation” for my current project. Read Shots ID 1535 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/video.mp4. Review guides/shots/1535/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Steps Fill Pulse Animation” for my current project. Look up OpenUI reference 1611720064 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/video.mp4. Review guides/references/1611720064/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ This interaction visualizes daily step progress through a large, vibrant circula
 
 </details>
 
-## Entry 1532
+<a id="entry-1532"></a>
+## Entry 1794152408
 
 **Moleskine Planner Expired Feature Video**　 ·　 [Play video](../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/video.mp4)　 ·　 2000 × 2000　 ·　 51.7 s
 
-[Design guide](../guides/shots/1532/DESIGN.md) · [App design](../guides/apps/moleskine-planner-68dcc1a6/DESIGN.md)
+[Design guide](../guides/references/1794152408/DESIGN.md) · [App design](../guides/apps/moleskine-planner-68dcc1a6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Moleskine Planner Expired Feature Video” for my current project. Read Shots ID 1532 in library/index/shots.json and inspect library/by-app/Moleskine Planner/shots/1532-moleskine-planner-expired-feature-video/video.mp4. Review guides/shots/1532/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Moleskine Planner Expired Feature Video” for my current project. Look up OpenUI reference 1794152408 in library/index/shots.json and inspect library/by-app/Moleskine Planner/shots/1532-moleskine-planner-expired-feature-video/video.mp4. Review guides/references/1794152408/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ A continuous video montage plays across the screen showcasing real-world device 
 
 </details>
 
-## Entry 1528
+<a id="entry-1528"></a>
+## Entry 1163669225
 
 **TravelPerk Splash**　 ·　 [Play video](../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/1528/DESIGN.md) · [App design](../guides/apps/travelperk-6f940e9b/DESIGN.md)
+[Design guide](../guides/references/1163669225/DESIGN.md) · [App design](../guides/apps/travelperk-6f940e9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TravelPerk Splash” for my current project. Read Shots ID 1528 in library/index/shots.json and inspect library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4. Review guides/shots/1528/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “TravelPerk Splash” for my current project. Look up OpenUI reference 1163669225 in library/index/shots.json and inspect library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4. Review guides/references/1163669225/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ The interaction begins with a black cross icon centered on a vibrant lime green 
 
 </details>
 
-## Entry 1522
+<a id="entry-1522"></a>
+## Entry 1969117841
 
 **Grok Voice Speed Slider Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.6 s
 
-[Design guide](../guides/shots/1522/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1969117841/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Voice Speed Slider Interaction” for my current project. Read Shots ID 1522 in library/index/shots.json and inspect library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4. Review guides/shots/1522/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Voice Speed Slider Interaction” for my current project. Look up OpenUI reference 1969117841 in library/index/shots.json and inspect library/by-app/Grok/shots/1522-grok-voice-speed-slider-interaction/video.mp4. Review guides/references/1969117841/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ Within a voice settings bottom sheet layered over an animated 3D companion masco
 
 </details>
 
-## Entry 1521
+<a id="entry-1521"></a>
+## Entry 1438000961
 
 **Duolingo Obsidian League Reveal Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1521/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1438000961/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Obsidian League Reveal Animation” for my current project. Read Shots ID 1521 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/video.mp4. Review guides/shots/1521/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Obsidian League Reveal Animation” for my current project. Look up OpenUI reference 1438000961 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1521-duolingo-obsidian-league-reveal-animation/video.mp4. Review guides/references/1438000961/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ Tapping the &#x27;Continue&#x27; button on the weekly leaderboard recap dismisse
 
 </details>
 
-## Entry 0157
+<a id="entry-0157"></a>
+## Entry 1803750432
 
 **Google Search Gemini Toggle**　 ·　 [Play video](../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0157/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
+[Design guide](../guides/references/1803750432/DESIGN.md) · [App design](../guides/apps/google-photos-08d5a76a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Search Gemini Toggle” for my current project. Read Shots ID 0157 in library/index/shots.json and inspect library/by-app/Google Photos/shots/0157-google-search-gemini-toggle/video.mp4. Review guides/shots/0157/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Search Gemini Toggle” for my current project. Look up OpenUI reference 1803750432 in library/index/shots.json and inspect library/by-app/Google Photos/shots/0157-google-search-gemini-toggle/video.mp4. Review guides/references/1803750432/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

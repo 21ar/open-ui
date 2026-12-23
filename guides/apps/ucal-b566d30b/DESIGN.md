@@ -8,6 +8,8 @@
 
 uCal is a productivity calendar app for managing time and schedules. Its interactions feature a concentric track calendar that morphs between time scales and rotates as you scrub through the interface.
 
+**OpenUI reference:** 2106057701
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 16.96 s
@@ -16,18 +18,18 @@ Calendar (2) · Drag (2) · Morph (2) · Picker (2) · Scrub (2) · Slide (2) ·
 
 ## Input and response
 
-- [Shots 1156](../../shots/1156/DESIGN.md) · This interaction showcases a highly tactile calendar navigation system where dragging along a racetrack-style loop scrubs through time.
-- [Shots 1159](../../shots/1159/DESIGN.md) · Tapping the bottom-left toggle morphs the calendar smoothly between different time scales (Months, Days, Hours, Minutes), with the tracks scaling and updating their labels dynamically.
+- [Shots 1621768183](../../references/1621768183/DESIGN.md) · This interaction showcases a highly tactile calendar navigation system where dragging along a racetrack-style loop scrubs through time.
+- [Shots 1522334663](../../references/1522334663/DESIGN.md) · Tapping the bottom-left toggle morphs the calendar smoothly between different time scales (Months, Days, Hours, Minutes), with the tracks scaling and updating their labels dynamically.
 
 ## Patterns to study
 
-### [uCal Swipe to Change Time Day Week Month Year Interaction](../../shots/1156/DESIGN.md)
+### [uCal Swipe to Change Time Day Week Month Year Interaction](../../references/1621768183/DESIGN.md)
 
 [<img src="../../../library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/video.mp4)
 
 This interaction showcases a highly tactile calendar navigation system where dragging along a racetrack-style loop scrubs through time. As the user drags, the time markers slide along the curved paths, and the central indicator morphs dynamically, rotating clock hands for hours, flipping pages for days, and displaying custom badges for weeks, months, and years. Switching between zoom levels (Hours, Days, Weeks, Months, Years) triggers a smooth scaling transition where the tracks and text labels fluidly morph to represent the new scale, accompanied by subtle spring physics and snapping behaviors.
 
-### [uCal Swipe to Switch Time Day Week Month Year Interaction](../../shots/1159/DESIGN.md)
+### [uCal Swipe to Switch Time Day Week Month Year Interaction](../../references/1522334663/DESIGN.md)
 
 [<img src="../../../library/by-app/uCal/shots/1159-ucal-swipe-to-switch-time-day-week-month-year-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/uCal/shots/1159-ucal-swipe-to-switch-time-day-week-month-year-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#000001` `#2D2A2E` `#0E0C10`
 
 ## All examples
 
-- [Shots 1159 · uCal Swipe to Switch Time Day Week Month Year Interaction](../../shots/1159/DESIGN.md) · [Video](../../../library/by-app/uCal/shots/1159-ucal-swipe-to-switch-time-day-week-month-year-interaction/video.mp4)
-- [Shots 1156 · uCal Swipe to Change Time Day Week Month Year Interaction](../../shots/1156/DESIGN.md) · [Video](../../../library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/video.mp4)
+- [Shots 1522334663 · uCal Swipe to Switch Time Day Week Month Year Interaction](../../references/1522334663/DESIGN.md) · [Video](../../../library/by-app/uCal/shots/1159-ucal-swipe-to-switch-time-day-week-month-year-interaction/video.mp4)
+- [Shots 1621768183 · uCal Swipe to Change Time Day Week Month Year Interaction](../../references/1621768183/DESIGN.md) · [Video](../../../library/by-app/uCal/shots/1156-ucal-swipe-to-change-time-day-week-month-year-interaction/video.mp4)

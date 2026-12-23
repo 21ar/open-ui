@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0667)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1681754380)
 
-# Shots 0667 · Threads Invite Card 3D Spin Interaction
+# Shots 1681754380 · Threads Invite Card 3D Spin Interaction
 
 [<img src="../../../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/video.mp4)
 

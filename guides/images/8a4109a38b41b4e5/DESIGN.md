@@ -1,4 +1,4 @@
-# Shots 0001 · Airbnb Slider · Poster
+# Shots 1732543552 · Airbnb Slider · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/0001-airbnb-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0001 · Airbnb Slider](../../shots/0001/DESIGN.md)
+- Poster · [Shots 1732543552 · Airbnb Slider](../../references/1732543552/DESIGN.md)
 
 This interaction features a circular range slider used to choose the number of months for a flexible trip. Dragging the circular pink handle along the track dynamically fills the circle with a vibrant pink gradient. The central text displaying the number of months updates with a subtle scale and fade transition, while the corresponding date range at the bottom shifts smoothly. The handle snaps to discrete month intervals with a gentle springiness, making the selection process feel tactile and responsive.
 

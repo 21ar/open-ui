@@ -1,4 +1,4 @@
-# Shots 0422 · Mymind Tab Icon Animation · Poster
+# Shots 1048914910 · Mymind Tab Icon Animation · Poster
 
 <img src="../../../library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0422 · Mymind Tab Icon Animation](../../shots/0422/DESIGN.md)
+- Poster · [Shots 1048914910 · Mymind Tab Icon Animation](../../references/1048914910/DESIGN.md)
 
 A bottom tab bar featuring custom micro-interactions for each icon when selected. Tapping a tab triggers a smooth transition where the inactive grey icon morphs, draws, or scales into its active red-orange state. The &#x27;Everything&#x27; icon splits and fills, the &#x27;Spaces&#x27; icon draws an inner circle, and the &#x27;Serendipity&#x27; icon illuminates a spark inside a head profile. The transitions are snappy with subtle spring physics, providing tactile feedback without distracting from the content.
 

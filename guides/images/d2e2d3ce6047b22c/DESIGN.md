@@ -1,4 +1,4 @@
-# Motion 136 · Globe-Trotter by Ragged Edge · Supporting image
+# Motion 4944581314 · Globe-Trotter by Ragged Edge · Supporting image
 
 <img src="../../../library/by-app/Globe-Trotter/motion/136-globe-trotter-by-ragged-edge/image-1.png" width="320" alt="Reference">
 
@@ -8,9 +8,9 @@
 
 ## Context
 
-- Supporting image · [Motion 136 · Globe-Trotter by Ragged Edge](../../motion/136/DESIGN.md)
-- Supporting image · [Motion 079 · Wise by Ragged Edge](../../motion/079/DESIGN.md)
-- Supporting image · [Motion 066 · Granola by Ragged Edge](../../motion/066/DESIGN.md)
+- Supporting image · [Motion 4944581314 · Globe-Trotter by Ragged Edge](../../references/4944581314/DESIGN.md)
+- Supporting image · [Motion 4159893530 · Wise by Ragged Edge](../../references/4159893530/DESIGN.md)
+- Supporting image · [Motion 4116261675 · Granola by Ragged Edge](../../references/4116261675/DESIGN.md)
 
 The identity revolves around a 3D-faceted &#x27;North Star&#x27; logo that rotates and collapses into a flat graphic, symbolizing direction and precision. This central motif is surrounded by a grid of heritage-focused scenes including close-up leather stitching, rugged outdoor product shots, and vintage-inspired editorial layouts that emphasize the brand&#x27;s luxury travel positioning through tactile materials and classic layouts.
 

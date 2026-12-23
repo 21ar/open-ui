@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Dia](../../apps/dia-8fb2bb1a/DESIGN.md)
-- Supporting image · [App Sites 081 · Dia Footer Gradient on Scroll Interaction](../../appsites/081/DESIGN.md)
+- Supporting image · [App Sites 3637010134 · Dia Footer Gradient on Scroll Interaction](../../references/3637010134/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

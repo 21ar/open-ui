@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2170)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1775320981)
 
-# Shots 2170 · Plasma Card Tier Switch Interaction
+# Shots 1775320981 · Plasma Card Tier Switch Interaction
 
 [<img src="../../../library/by-app/Plasma/shots/2170-plasma-card-tier-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2170-plasma-card-tier-switch-interaction/video.mp4)
 

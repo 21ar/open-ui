@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Mintlify Hero Background Pattern Animation](../../appsites/078/DESIGN.md)
+### [Mintlify Hero Background Pattern Animation](../../references/3753565459/DESIGN.md)
 
 [<img src="../../../library/by-app/Mintlify/appsites/078-mintlify-hero-background-pattern-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Mintlify/appsites/078-mintlify-hero-background-pattern-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#0C0D0F` `#0E1312` `#090A0C`
 
 ## All examples
 
-- [App Sites 078 · Mintlify Hero Background Pattern Animation](../../appsites/078/DESIGN.md) · [Video](../../../library/by-app/Mintlify/appsites/078-mintlify-hero-background-pattern-animation/video.mp4)
+- [App Sites 3753565459 · Mintlify Hero Background Pattern Animation](../../references/3753565459/DESIGN.md) · [Video](../../../library/by-app/Mintlify/appsites/078-mintlify-hero-background-pattern-animation/video.mp4)

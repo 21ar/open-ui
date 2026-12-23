@@ -8,6 +8,8 @@
 
 YouTube Music connects users to a vast library of songs, live performances, and curated playlists. Its interactions use background color transitions and crossfades.
 
+**OpenUI reference:** 2916975218
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 12.43 s
@@ -16,11 +18,11 @@ Button (1) · Color (1) · Fade (1) · Google (1) · Scroll (1) · Tabs (1) · T
 
 ## Input and response
 
-- [Shots 0439](../../shots/0439/DESIGN.md) · In YouTube Music, tapping different mood filter chips at the top of the screen triggers a fluid background color transition.
+- [Shots 1311556708](../../references/1311556708/DESIGN.md) · In YouTube Music, tapping different mood filter chips at the top of the screen triggers a fluid background color transition.
 
 ## Patterns to study
 
-### [YouTube Music Tab Switch Background](../../shots/0439/DESIGN.md)
+### [YouTube Music Tab Switch Background](../../references/1311556708/DESIGN.md)
 
 [<img src="../../../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/image-0.png" width="184" alt="Reference">](../../../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#1B1115` `#09070C` `#1E1F26`
 
 ## All examples
 
-- [Shots 0439 · YouTube Music Tab Switch Background](../../shots/0439/DESIGN.md) · [Video](../../../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/video.mp4)
+- [Shots 1311556708 · YouTube Music Tab Switch Background](../../references/1311556708/DESIGN.md) · [Video](../../../library/by-app/YouTube%20Music/shots/0439-youtube-music-tab-switch-background/video.mp4)

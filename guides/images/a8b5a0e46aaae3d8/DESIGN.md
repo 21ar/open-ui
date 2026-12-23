@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Zellerfeld](../../apps/zellerfeld-85377d87/DESIGN.md)
-- Supporting image · [Motion 147 · Zellerfeld by Studio Dumbar](../../motion/147/DESIGN.md)
+- Supporting image · [Motion 4694507714 · Zellerfeld by Studio Dumbar](../../references/4694507714/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

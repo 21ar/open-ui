@@ -1,4 +1,4 @@
-# Shots 0527 · Outlook Select Multiple Animation · Poster
+# Shots 1926191954 · Outlook Select Multiple Animation · Poster
 
 <img src="../../../library/by-app/Outlook/shots/0527-outlook-select-multiple-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0527 · Outlook Select Multiple Animation](../../shots/0527/DESIGN.md)
+- Poster · [Shots 1926191954 · Outlook Select Multiple Animation](../../references/1926191954/DESIGN.md)
 
 This interaction demonstrates a multi-select feature inside an onboarding bottom sheet. When an item is selected, the circular profile picture (avatar) morphs into a checked state. The transition uses a scale-down followed by a springy scale-up bounce, revealing a checkmark icon on a solid background. The sequence of selections occurs automatically to guide the user on how the gesture works.
 

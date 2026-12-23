@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 070](../../appsites/070/DESIGN.md) · On a minimal mobile portfolio layout, tapping any work item initiates a shared-element view transition.
+- [App Sites 3404295549](../../references/3404295549/DESIGN.md) · On a minimal mobile portfolio layout, tapping any work item initiates a shared-element view transition.
 
 ## Patterns to study
 
-### [Jace Thumbnail Hero Transition](../../appsites/070/DESIGN.md)
+### [Jace Thumbnail Hero Transition](../../references/3404295549/DESIGN.md)
 
 [<img src="../../../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/image-1.png" width="184" alt="Reference">](../../../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F6F2EE` `#F6F3EC` `#F5F2EB`
 
 ## All examples
 
-- [App Sites 070 · Jace Thumbnail Hero Transition](../../appsites/070/DESIGN.md) · [Video](../../../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/video.mp4)
+- [App Sites 3404295549 · Jace Thumbnail Hero Transition](../../references/3404295549/DESIGN.md) · [Video](../../../library/by-app/Jace/appsites/070-jace-thumbnail-hero-transition/video.mp4)

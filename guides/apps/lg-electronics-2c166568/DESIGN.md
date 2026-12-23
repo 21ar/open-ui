@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [LG Electronics by Wolff Olins](../../motion/199/DESIGN.md)
+### [LG Electronics by Wolff Olins](../../references/4425726747/DESIGN.md)
 
 [<img src="../../../library/by-app/LG%20Electronics/motion/199-lg-electronics-by-brand-strategy-and-more/image-1.png" width="184" alt="Reference">](../../../library/by-app/LG%20Electronics/motion/199-lg-electronics-by-brand-strategy-and-more/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#AC8D77` `#824942` `#D9D9D9`
 
 ## All examples
 
-- [Motion 199 · LG Electronics by Wolff Olins](../../motion/199/DESIGN.md) · [Video](../../../library/by-app/LG%20Electronics/motion/199-lg-electronics-by-brand-strategy-and-more/video.mp4)
+- [Motion 4425726747 · LG Electronics by Wolff Olins](../../references/4425726747/DESIGN.md) · [Video](../../../library/by-app/LG%20Electronics/motion/199-lg-electronics-by-brand-strategy-and-more/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 1126 · Google Maps Vehicle Customization Interaction · Poster
+# Shots 1552942114 · Google Maps Vehicle Customization Interaction · Poster
 
 <img src="../../../library/by-app/Google%20Maps/shots/1126-google-maps-vehicle-customization-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1126 · Google Maps Vehicle Customization Interaction](../../shots/1126/DESIGN.md)
+- Poster · [Shots 1552942114 · Google Maps Vehicle Customization Interaction](../../references/1552942114/DESIGN.md)
 
 This interaction showcases the vehicle icon customization flow in Google Maps. Tapping the initial vehicle preview expands the bottom sheet to reveal a horizontal carousel of 3D vehicle models (sedan, SUV, pickup, hatchback) alongside a color picker palette. Swiping through the carousel rotates the 3D models with smooth spring physics and snapping behavior. Selecting a color swatch instantly updates the car&#x27;s texture with a subtle scale bounce, providing delightful and responsive feedback.
 

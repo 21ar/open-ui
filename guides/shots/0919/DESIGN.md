@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0919)
+[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1540527720)
 
-# Shots 0919 · Apple Messages Send With Confetti Animation
+# Shots 1540527720 · Apple Messages Send With Confetti Animation
 
 [<img src="../../../library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/video.mp4)
 

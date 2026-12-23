@@ -8,6 +8,8 @@
 
 SoundCloud is an audio streaming platform where listeners find tracks and creators share original music. The interface emphasizes direct touch controls, such as an elastic waveform scrubber that dims the background while dragging. Transitions between screens expand across stages, shifting from dark, minimal screens into bright illustrated layouts.
 
+**OpenUI reference:** 2124610493
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 8.39 s
@@ -16,17 +18,17 @@ Fade (2) · Button (1) · Drag (1) · Graph (1) · Grow (1) · Illustration (1) 
 
 ## Input and response
 
-- [Shots 0448](../../shots/0448/DESIGN.md) · When dragging the waveform seekbar, the player interface dynamically transitions to focus entirely on the timeline.
+- [Shots 1365151233](../../references/1365151233/DESIGN.md) · When dragging the waveform seekbar, the player interface dynamically transitions to focus entirely on the timeline.
 
 ## Patterns to study
 
-### [SoundCloud Splash to Login Screen](../../shots/0482/DESIGN.md)
+### [SoundCloud Splash to Login Screen](../../references/1949637325/DESIGN.md)
 
 [<img src="../../../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/image-0.png" width="184" alt="Reference">](../../../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4)
 
 Upon launching, the app displays a minimal black splash screen with a white SoundCloud logo. The logo then scales down and transitions into a vibrant, multi-colored background with a central orange logo, while a bottom sheet containing onboarding actions slides up. This screen then seamlessly morphs into a dark theme featuring neon vector line-art illustrations and a wavy blue bottom card, creating a highly dynamic and engaging entry sequence.
 
-### [SoundCloud Drag Waveform Seekbar](../../shots/0448/DESIGN.md)
+### [SoundCloud Drag Waveform Seekbar](../../references/1365151233/DESIGN.md)
 
 [<img src="../../../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/image-0.png" width="184" alt="Reference">](../../../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#18181A` `#161514` `#636753`
 
 ## All examples
 
-- [Shots 0482 · SoundCloud Splash to Login Screen](../../shots/0482/DESIGN.md) · [Video](../../../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4)
-- [Shots 0448 · SoundCloud Drag Waveform Seekbar](../../shots/0448/DESIGN.md) · [Video](../../../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4)
+- [Shots 1949637325 · SoundCloud Splash to Login Screen](../../references/1949637325/DESIGN.md) · [Video](../../../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4)
+- [Shots 1365151233 · SoundCloud Drag Waveform Seekbar](../../references/1365151233/DESIGN.md) · [Video](../../../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4)

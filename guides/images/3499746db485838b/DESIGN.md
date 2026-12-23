@@ -1,4 +1,4 @@
-# Shots 0099 · Timepage Date Time Slider · Poster
+# Shots 1071088588 · Timepage Date Time Slider · Poster
 
 <img src="../../../library/by-app/Timepage/shots/0099-timepage-date-time-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0099 · Timepage Date Time Slider](../../shots/0099/DESIGN.md)
+- Poster · [Shots 1071088588 · Timepage Date Time Slider](../../references/1071088588/DESIGN.md)
 
 In Moleskine Timepage, users can adjust event start and end times by dragging or scrubbing horizontally across the time cards. Dragging left or right shifts the entire time block (maintaining the duration), with the numbers smoothly sliding and updating in real-time. The interaction features elastic, springy physics when reaching boundaries or dragging the date, providing highly tactile feedback for scheduling.
 

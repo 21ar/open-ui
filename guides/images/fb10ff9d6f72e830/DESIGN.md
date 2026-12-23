@@ -1,4 +1,4 @@
-# Shots 0440 · Family Splash · Poster
+# Shots 1284323688 · Family Splash · Poster
 
 <img src="../../../library/by-app/Family/shots/0440-family-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0440 · Family Splash](../../shots/0440/DESIGN.md)
+- Poster · [Shots 1284323688 · Family Splash](../../references/1284323688/DESIGN.md)
 
 Upon launching the app, a sparse white canvas quickly erupts as a vibrant collection of crypto tokens, NFTs, and illustrative cards fly in from the screen edges, settling with a bouncy, springy overshoot. As they land, a bottom sheet containing the main onboarding call-to-actions slides up from the bottom, subtly shifting and scaling the background elements to establish depth. The background icons continue to gently drift, providing a lively, dynamic backdrop to the setup process.
 

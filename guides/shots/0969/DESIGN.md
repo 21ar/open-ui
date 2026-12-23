@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ABY](../../apps/aby-ae61fb02/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0969)
+[Open UI](../../../README.md) · [ABY](../../apps/aby-ae61fb02/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1657395766)
 
-# Shots 0969 · ABY New Thought Add Items Pop Interaction
+# Shots 1657395766 · ABY New Thought Add Items Pop Interaction
 
 [<img src="../../../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ABY/shots/0969-aby-new-thought-add-items-pop-interaction/video.mp4)
 

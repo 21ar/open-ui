@@ -1,4 +1,4 @@
-# Shots 1444 · Namma Yatri Value Prop Swipe Interaction · Poster
+# Shots 1364284640 · Namma Yatri Value Prop Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Namma%20Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1444 · Namma Yatri Value Prop Swipe Interaction](../../shots/1444/DESIGN.md)
+- Poster · [Shots 1364284640 · Namma Yatri Value Prop Swipe Interaction](../../references/1364284640/DESIGN.md)
 
 An onboarding walk-through feature that introduces key app value propositions using interactive horizontally swappable cards. Swiping left or right transitions between custom illustrations, headline text, and supporting copy while the page indicator dot animates to highlight the active view.
 

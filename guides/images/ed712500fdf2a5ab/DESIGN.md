@@ -1,4 +1,4 @@
-# Shots 0997 · Gentler Streak Activity Recap Heart Beat · Poster
+# Shots 1776041012 · Gentler Streak Activity Recap Heart Beat · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/0997-gentler-streak-activity-recap-heart-beat/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0997 · Gentler Streak Activity Recap Heart Beat](../../shots/0997/DESIGN.md)
+- Poster · [Shots 1776041012 · Gentler Streak Activity Recap Heart Beat](../../references/1776041012/DESIGN.md)
 
 This interaction showcases a year-in-review recap story. It begins with a blue wave rising from the bottom to reveal a heart rate zone bar graph and average heart rate stats, which fade and slide up in a staggered sequence. Tapping transitions to the next slide with a classic carousel slide-and-fade, revealing an animated heart mascot that pulses and blinks, accompanied by staggered text blocks detailing total heart beats and blood volume pumped.
 

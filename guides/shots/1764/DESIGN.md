@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Flip Phone](../../apps/flip-phone-2589f262/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1764)
+[Open UI](../../../README.md) · [Flip Phone](../../apps/flip-phone-2589f262/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1136045909)
 
-# Shots 1764 · Flip Phone Flipped State Interaction
+# Shots 1136045909 · Flip Phone Flipped State Interaction
 
 [<img src="../../../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1483)
+[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1198365467)
 
-# Shots 1483 · Spielwerk Remix Game Sheet 3D Card Shimmer Animation
+# Shots 1198365467 · Spielwerk Remix Game Sheet 3D Card Shimmer Animation
 
 [<img src="../../../library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/video.mp4)
 

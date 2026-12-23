@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1613)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1685568125)
 
-# Shots 1613 · The Outsiders Sleep Stages Graph Slide Interaction
+# Shots 1685568125 · The Outsiders Sleep Stages Graph Slide Interaction
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1613-the-outsiders-sleep-stages-graph-slide-interaction/video.mp4)
 

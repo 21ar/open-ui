@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4"><img src="../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unsplash-3dbf566e.md"><strong>Unsplash</strong></a><br><a href="../browse/shots-60.md#entry-0799">Unsplash Intro Animated Carousel</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0801-cred-pop-challenge-intro-animation/video.mp4"><img src="../library/by-app/CRED/shots/0801-cred-pop-challenge-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-60.md#entry-0801">CRED Pop Challenge Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4"><img src="../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-books-2a8541d6.md"><strong>Apple Books</strong></a><br><a href="../browse/shots-60.md#entry-0804">Apple Books Page Flip Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/video.mp4"><img src="../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unsplash-3dbf566e.md"><strong>Unsplash</strong></a><br><a href="../browse/shots-60.md#entry-0805">Unsplash Long Press Actions Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/video.mp4"><img src="../library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-60.md#entry-0806">CRED Pop Challenge Object Pop Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4"><img src="../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-books-2a8541d6.md"><strong>Apple Books</strong></a><br><a href="../browse/shots-60.md#entry-0807">Apple Books Menu Pop Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-60.md#entry-0808">Airlearn Page Loading Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-60.md#entry-0811">Airlearn Topic Completion Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-60.md#entry-0812">Airlearn Pro Black Friday Pill Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-60.md#entry-0814">Airlearn Words Learned Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/video.mp4"><img src="../library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-60.md#entry-0815">CRED Money Notification Pill Text Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/video.mp4"><img src="../library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-60.md#entry-0816">Apple Messages Text Effects Animation Grid</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0818-monopoly-go-gallery-scroll-interaction/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0818-monopoly-go-gallery-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-60.md#entry-0818">Monopoly Go Gallery Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/video.mp4"><img src="../library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-60.md#entry-0824">Apple Delete Wallpaper Dismiss Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-60.md#entry-0825">Apple Wallpapers Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/video.mp4"><img src="../library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-60.md#entry-0826">CRED Pop Challenge Intro Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0829-poke-mon-tcg-pocket-choose-booster-pack-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0829-poke-mon-tcg-pocket-choose-booster-pack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-0829">Pokémon TCG Pocket Choose Booster Pack Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-0830">Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0831-poke-mon-tcg-pocket-intro-sequence/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0831-poke-mon-tcg-pocket-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-0831">Pokémon TCG Pocket Intro Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0833-poke-mon-tcg-pocket-card-flip-animation/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0833-poke-mon-tcg-pocket-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-0833">Pokémon TCG Pocket Card Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0873-poke-mon-tcg-pocket-swipe-packet-to-reveal-card-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0873-poke-mon-tcg-pocket-swipe-packet-to-reveal-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-0873">Pokémon TCG Pocket Swipe Packet to Reveal Card Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0834-poke-mon-tcg-pocket-3d-card-move-around-tooltip/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0834-poke-mon-tcg-pocket-3d-card-move-around-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-0834">Pokémon TCG Pocket 3D Card Move Around Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0835-poke-mon-tcg-pocket-3d-spin-packet-picker-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0835-poke-mon-tcg-pocket-3d-spin-packet-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-0835">Pokémon TCG Pocket 3D Spin Packet Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0836-poke-mon-tcg-pocket-card-shuffle-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0836-poke-mon-tcg-pocket-card-shuffle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-0836">Pokémon TCG Pocket Card Shuffle Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4"><img src="../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unsplash-3dbf566e.md"><strong>Unsplash</strong></a><br><a href="../browse/shots-60.md#entry-1857614114">Unsplash Intro Animated Carousel</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0801-cred-pop-challenge-intro-animation/video.mp4"><img src="../library/by-app/CRED/shots/0801-cred-pop-challenge-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-60.md#entry-1136986444">CRED Pop Challenge Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4"><img src="../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-books-2a8541d6.md"><strong>Apple Books</strong></a><br><a href="../browse/shots-60.md#entry-1734602785">Apple Books Page Flip Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/video.mp4"><img src="../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unsplash-3dbf566e.md"><strong>Unsplash</strong></a><br><a href="../browse/shots-60.md#entry-1687563344">Unsplash Long Press Actions Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/video.mp4"><img src="../library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-60.md#entry-1962623306">CRED Pop Challenge Object Pop Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4"><img src="../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-books-2a8541d6.md"><strong>Apple Books</strong></a><br><a href="../browse/shots-60.md#entry-1313653372">Apple Books Menu Pop Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-60.md#entry-1373906369">Airlearn Page Loading Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-60.md#entry-1696092644">Airlearn Topic Completion Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-60.md#entry-1067033526">Airlearn Pro Black Friday Pill Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/video.mp4"><img src="../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airlearn-d9352bde.md"><strong>Airlearn</strong></a><br><a href="../browse/shots-60.md#entry-1148892999">Airlearn Words Learned Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/video.mp4"><img src="../library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-60.md#entry-1626903037">CRED Money Notification Pill Text Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/video.mp4"><img src="../library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-60.md#entry-1931474758">Apple Messages Text Effects Animation Grid</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0818-monopoly-go-gallery-scroll-interaction/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0818-monopoly-go-gallery-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-60.md#entry-1755357299">Monopoly Go Gallery Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/video.mp4"><img src="../library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-60.md#entry-1802124761">Apple Delete Wallpaper Dismiss Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/video.mp4"><img src="../library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-60.md#entry-1533935253">Apple Wallpapers Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/video.mp4"><img src="../library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-60.md#entry-1155264053">CRED Pop Challenge Intro Card Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0829-poke-mon-tcg-pocket-choose-booster-pack-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0829-poke-mon-tcg-pocket-choose-booster-pack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-1937786264">Pokémon TCG Pocket Choose Booster Pack Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-1070892307">Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0831-poke-mon-tcg-pocket-intro-sequence/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0831-poke-mon-tcg-pocket-intro-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-1152764771">Pokémon TCG Pocket Intro Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0833-poke-mon-tcg-pocket-card-flip-animation/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0833-poke-mon-tcg-pocket-card-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-1100702297">Pokémon TCG Pocket Card Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0873-poke-mon-tcg-pocket-swipe-packet-to-reveal-card-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0873-poke-mon-tcg-pocket-swipe-packet-to-reveal-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-1895437136">Pokémon TCG Pocket Swipe Packet to Reveal Card Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0834-poke-mon-tcg-pocket-3d-card-move-around-tooltip/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0834-poke-mon-tcg-pocket-3d-card-move-around-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-1009830195">Pokémon TCG Pocket 3D Card Move Around Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0835-poke-mon-tcg-pocket-3d-spin-packet-picker-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0835-poke-mon-tcg-pocket-3d-spin-packet-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-1027718837">Pokémon TCG Pocket 3D Spin Packet Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0836-poke-mon-tcg-pocket-card-shuffle-interaction/video.mp4"><img src="../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0836-poke-mon-tcg-pocket-card-shuffle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-poke-mon-tcg-pocket-0d6d15fc.md"><strong>Pokémon TCG Pocket</strong></a><br><a href="../browse/shots-60.md#entry-1951438914">Pokémon TCG Pocket Card Shuffle Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [57](shots-57.md)　 [58](shots-58.md)　 [59](shots-59.md)　 **60**　 [61](shots-61.md)　 [62](shots-62.md)　 [63](shots-63.md)　 [91](shots-91.md)
 
-## Entry 0799
+<a id="entry-0799"></a>
+## Entry 1857614114
 
 **Unsplash Intro Animated Carousel**　 ·　 [Play video](../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0799/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
+[Design guide](../guides/references/1857614114/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unsplash Intro Animated Carousel” for my current project. Read Shots ID 0799 in library/index/shots.json and inspect library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4. Review guides/shots/0799/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unsplash Intro Animated Carousel” for my current project. Look up OpenUI reference 1857614114 in library/index/shots.json and inspect library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4. Review guides/references/1857614114/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ An introductory screen featuring a three-column masonry photo grid that automati
 
 </details>
 
-## Entry 0801
+<a id="entry-0801"></a>
+## Entry 1136986444
 
 **CRED Pop Challenge Intro Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0801-cred-pop-challenge-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0801/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1136986444/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Pop Challenge Intro Animation” for my current project. Read Shots ID 0801 in library/index/shots.json and inspect library/by-app/CRED/shots/0801-cred-pop-challenge-intro-animation/video.mp4. Review guides/shots/0801/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Pop Challenge Intro Animation” for my current project. Look up OpenUI reference 1136986444 in library/index/shots.json and inspect library/by-app/CRED/shots/0801-cred-pop-challenge-intro-animation/video.mp4. Review guides/references/1136986444/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ An energetic intro screen for a gamified challenge. The animation features a 3D 
 
 </details>
 
-## Entry 0804
+<a id="entry-0804"></a>
+## Entry 1734602785
 
 **Apple Books Page Flip Interaction**　 ·　 [Play video](../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0804/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md)
+[Design guide](../guides/references/1734602785/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Books Page Flip Interaction” for my current project. Read Shots ID 0804 in library/index/shots.json and inspect library/by-app/Apple Books/shots/0804-apple-books-page-flip-interaction/video.mp4. Review guides/shots/0804/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Books Page Flip Interaction” for my current project. Look up OpenUI reference 1734602785 in library/index/shots.json and inspect library/by-app/Apple Books/shots/0804-apple-books-page-flip-interaction/video.mp4. Review guides/references/1734602785/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction showcases the classic skeuomorphic page turn in Apple Books. As
 
 </details>
 
-## Entry 0805
+<a id="entry-0805"></a>
+## Entry 1687563344
 
 **Unsplash Long Press Actions Interaction**　 ·　 [Play video](../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0805/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
+[Design guide](../guides/references/1687563344/DESIGN.md) · [App design](../guides/apps/unsplash-3dbf566e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unsplash Long Press Actions Interaction” for my current project. Read Shots ID 0805 in library/index/shots.json and inspect library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/video.mp4. Review guides/shots/0805/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unsplash Long Press Actions Interaction” for my current project. Look up OpenUI reference 1687563344 in library/index/shots.json and inspect library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/video.mp4. Review guides/references/1687563344/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ When a user performs a long-press (hold) gesture on an image card within the Uns
 
 </details>
 
-## Entry 0806
+<a id="entry-0806"></a>
+## Entry 1962623306
 
 **CRED Pop Challenge Object Pop Tooltip**　 ·　 [Play video](../library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0806/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1962623306/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Pop Challenge Object Pop Tooltip” for my current project. Read Shots ID 0806 in library/index/shots.json and inspect library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/video.mp4. Review guides/shots/0806/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Pop Challenge Object Pop Tooltip” for my current project. Look up OpenUI reference 1962623306 in library/index/shots.json and inspect library/by-app/CRED/shots/0806-cred-pop-challenge-object-pop-tooltip/video.mp4. Review guides/references/1962623306/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In this onboarding sequence for a mini-game, a hand pointer guides the user to t
 
 </details>
 
-## Entry 0807
+<a id="entry-0807"></a>
+## Entry 1313653372
 
 **Apple Books Menu Pop Interaction**　 ·　 [Play video](../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0807/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md)
+[Design guide](../guides/references/1313653372/DESIGN.md) · [App design](../guides/apps/apple-books-2a8541d6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Books Menu Pop Interaction” for my current project. Read Shots ID 0807 in library/index/shots.json and inspect library/by-app/Apple Books/shots/0807-apple-books-menu-pop-interaction/video.mp4. Review guides/shots/0807/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Books Menu Pop Interaction” for my current project. Look up OpenUI reference 1313653372 in library/index/shots.json and inspect library/by-app/Apple Books/shots/0807-apple-books-menu-pop-interaction/video.mp4. Review guides/references/1313653372/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ Speed, Accessibility
 
 </details>
 
-## Entry 0808
+<a id="entry-0808"></a>
+## Entry 1373906369
 
 **Airlearn Page Loading Animation**　 ·　 [Play video](../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0808/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
+[Design guide](../guides/references/1373906369/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Page Loading Animation” for my current project. Read Shots ID 0808 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/video.mp4. Review guides/shots/0808/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Page Loading Animation” for my current project. Look up OpenUI reference 1373906369 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/video.mp4. Review guides/references/1373906369/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ This loading screen animation features a friendly blue cat mascot peeking out fr
 
 </details>
 
-## Entry 0811
+<a id="entry-0811"></a>
+## Entry 1696092644
 
 **Airlearn Topic Completion Confetti Animation**　 ·　 [Play video](../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0811/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
+[Design guide](../guides/references/1696092644/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Topic Completion Confetti Animation” for my current project. Read Shots ID 0811 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/video.mp4. Review guides/shots/0811/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Topic Completion Confetti Animation” for my current project. Look up OpenUI reference 1696092644 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/video.mp4. Review guides/references/1696092644/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ Upon completing a topic, the screen transitions into a celebratory state. Confet
 
 </details>
 
-## Entry 0812
+<a id="entry-0812"></a>
+## Entry 1067033526
 
 **Airlearn Pro Black Friday Pill Text Animation**　 ·　 [Play video](../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0812/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
+[Design guide](../guides/references/1067033526/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Pro Black Friday Pill Text Animation” for my current project. Read Shots ID 0812 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/video.mp4. Review guides/shots/0812/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Pro Black Friday Pill Text Animation” for my current project. Look up OpenUI reference 1067033526 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/video.mp4. Review guides/references/1067033526/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ The top-right pill badge in the navigation bar alternates between two states usi
 
 </details>
 
-## Entry 0814
+<a id="entry-0814"></a>
+## Entry 1148892999
 
 **Airlearn Words Learned Confetti Animation**　 ·　 [Play video](../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/0814/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
+[Design guide](../guides/references/1148892999/DESIGN.md) · [App design](../guides/apps/airlearn-d9352bde/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Words Learned Confetti Animation” for my current project. Read Shots ID 0814 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/video.mp4. Review guides/shots/0814/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airlearn Words Learned Confetti Animation” for my current project. Look up OpenUI reference 1148892999 in library/index/shots.json and inspect library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/video.mp4. Review guides/references/1148892999/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ Upon completing a lesson, the screen celebrates the user&#x27;s progress with a 
 
 </details>
 
-## Entry 0815
+<a id="entry-0815"></a>
+## Entry 1626903037
 
 **CRED Money Notification Pill Text Flip Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0815/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1626903037/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Money Notification Pill Text Flip Animation” for my current project. Read Shots ID 0815 in library/index/shots.json and inspect library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/video.mp4. Review guides/shots/0815/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Money Notification Pill Text Flip Animation” for my current project. Look up OpenUI reference 1626903037 in library/index/shots.json and inspect library/by-app/CRED/shots/0815-cred-money-notification-pill-text-flip-animation/video.mp4. Review guides/references/1626903037/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This interaction showcases a persistent floating notification pill at the bottom
 
 </details>
 
-## Entry 0816
+<a id="entry-0816"></a>
+## Entry 1931474758
 
 **Apple Messages Text Effects Animation Grid**　 ·　 [Play video](../library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0816/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1931474758/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Text Effects Animation Grid” for my current project. Read Shots ID 0816 in library/index/shots.json and inspect library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/video.mp4. Review guides/shots/0816/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Text Effects Animation Grid” for my current project. Look up OpenUI reference 1931474758 in library/index/shots.json and inspect library/by-app/Messages/shots/0816-apple-messages-text-effects-animation-grid/video.mp4. Review guides/references/1931474758/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This interaction showcases the text effect preview grid in Apple Messages. When 
 
 </details>
 
-## Entry 0818
+<a id="entry-0818"></a>
+## Entry 1755357299
 
 **Monopoly Go Gallery Scroll Interaction**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0818-monopoly-go-gallery-scroll-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 28.8 s
 
-[Design guide](../guides/shots/0818/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1755357299/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Gallery Scroll Interaction” for my current project. Read Shots ID 0818 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0818-monopoly-go-gallery-scroll-interaction/video.mp4. Review guides/shots/0818/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Gallery Scroll Interaction” for my current project. Look up OpenUI reference 1755357299 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0818-monopoly-go-gallery-scroll-interaction/video.mp4. Review guides/references/1755357299/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ The interaction showcases the Net Worth Gallery in Monopoly Go. Users scroll ver
 
 </details>
 
-## Entry 0824
+<a id="entry-0824"></a>
+## Entry 1802124761
 
 **Apple Delete Wallpaper Dismiss Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0824/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1802124761/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Delete Wallpaper Dismiss Animation” for my current project. Read Shots ID 0824 in library/index/shots.json and inspect library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/video.mp4. Review guides/shots/0824/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Delete Wallpaper Dismiss Animation” for my current project. Look up OpenUI reference 1802124761 in library/index/shots.json and inspect library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/video.mp4. Review guides/references/1802124761/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ When the user taps &#x27;Cancel&#x27; on the delete confirmation dialog, the bot
 
 </details>
 
-## Entry 0825
+<a id="entry-0825"></a>
+## Entry 1533935253
 
 **Apple Wallpapers Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0825/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1533935253/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Wallpapers Swipe Interaction” for my current project. Read Shots ID 0825 in library/index/shots.json and inspect library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/video.mp4. Review guides/shots/0825/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Wallpapers Swipe Interaction” for my current project. Look up OpenUI reference 1533935253 in library/index/shots.json and inspect library/by-app/Apple/shots/0825-apple-wallpapers-swipe-interaction/video.mp4. Review guides/references/1533935253/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ This interaction showcases the iOS lock screen customization carousel. Swiping h
 
 </details>
 
-## Entry 0826
+<a id="entry-0826"></a>
+## Entry 1155264053
 
 **CRED Pop Challenge Intro Card Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0826/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1155264053/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Pop Challenge Intro Card Animation” for my current project. Read Shots ID 0826 in library/index/shots.json and inspect library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/video.mp4. Review guides/shots/0826/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Pop Challenge Intro Card Animation” for my current project. Look up OpenUI reference 1155264053 in library/index/shots.json and inspect library/by-app/CRED/shots/0826-cred-pop-challenge-intro-card-animation/video.mp4. Review guides/references/1155264053/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ This intro card animation begins with a bold, stylized &#x27;POP CHALLENGE&#x27;
 
 </details>
 
-## Entry 0829
+<a id="entry-0829"></a>
+## Entry 1937786264
 
 **Pokémon TCG Pocket Choose Booster Pack Interaction**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0829-poke-mon-tcg-pocket-choose-booster-pack-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 1.4 s
 
-[Design guide](../guides/shots/0829/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1937786264/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Choose Booster Pack Interaction” for my current project. Read Shots ID 0829 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0829-poke-mon-tcg-pocket-choose-booster-pack-interaction/video.mp4. Review guides/shots/0829/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Choose Booster Pack Interaction” for my current project. Look up OpenUI reference 1937786264 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0829-poke-mon-tcg-pocket-choose-booster-pack-interaction/video.mp4. Review guides/references/1937786264/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Tapping the rotate button triggers a 3D Y-axis flip of the booster pack. The ani
 
 </details>
 
-## Entry 0830
+<a id="entry-0830"></a>
+## Entry 1070892307
 
 **Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0830/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1070892307/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction” for my current project. Read Shots ID 0830 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/video.mp4. Review guides/shots/0830/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Swipe and Sort in Card Dex Interaction” for my current project. Look up OpenUI reference 1070892307 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0830-poke-mon-tcg-pocket-swipe-and-sort-in-card-dex-interaction/video.mp4. Review guides/references/1070892307/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ The interaction begins with a card that the user swipes upward to register. Upon
 
 </details>
 
-## Entry 0831
+<a id="entry-0831"></a>
+## Entry 1152764771
 
 **Pokémon TCG Pocket Intro Sequence**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0831-poke-mon-tcg-pocket-intro-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 32.9 s
 
-[Design guide](../guides/shots/0831/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1152764771/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Intro Sequence” for my current project. Read Shots ID 0831 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0831-poke-mon-tcg-pocket-intro-sequence/video.mp4. Review guides/shots/0831/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Intro Sequence” for my current project. Look up OpenUI reference 1152764771 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0831-poke-mon-tcg-pocket-intro-sequence/video.mp4. Review guides/references/1152764771/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ The intro sequence begins with a 3D Pokémon card back floating in a starry spac
 
 </details>
 
-## Entry 0833
+<a id="entry-0833"></a>
+## Entry 1100702297
 
 **Pokémon TCG Pocket Card Flip Animation**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0833-poke-mon-tcg-pocket-card-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0833/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1100702297/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Card Flip Animation” for my current project. Read Shots ID 0833 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0833-poke-mon-tcg-pocket-card-flip-animation/video.mp4. Review guides/shots/0833/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Card Flip Animation” for my current project. Look up OpenUI reference 1100702297 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0833-poke-mon-tcg-pocket-card-flip-animation/video.mp4. Review guides/references/1100702297/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ Upon card reveal, a shimmering holographic foil effect sweeps across the illustr
 
 </details>
 
-## Entry 0873
+<a id="entry-0873"></a>
+## Entry 1895437136
 
 **Pokémon TCG Pocket Swipe Packet to Reveal Card Interaction**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0873-poke-mon-tcg-pocket-swipe-packet-to-reveal-card-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.4 s
 
-[Design guide](../guides/shots/0873/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1895437136/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Swipe Packet to Reveal Card Interaction” for my current project. Read Shots ID 0873 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0873-poke-mon-tcg-pocket-swipe-packet-to-reveal-card-interaction/video.mp4. Review guides/shots/0873/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Swipe Packet to Reveal Card Interaction” for my current project. Look up OpenUI reference 1895437136 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0873-poke-mon-tcg-pocket-swipe-packet-to-reveal-card-interaction/video.mp4. Review guides/references/1895437136/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ The interaction starts with a floating booster pack and a prompt to trace a line
 
 </details>
 
-## Entry 0834
+<a id="entry-0834"></a>
+## Entry 1009830195
 
 **Pokémon TCG Pocket 3D Card Move Around Tooltip**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0834-poke-mon-tcg-pocket-3d-card-move-around-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 15.7 s
 
-[Design guide](../guides/shots/0834/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1009830195/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket 3D Card Move Around Tooltip” for my current project. Read Shots ID 0834 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0834-poke-mon-tcg-pocket-3d-card-move-around-tooltip/video.mp4. Review guides/shots/0834/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket 3D Card Move Around Tooltip” for my current project. Look up OpenUI reference 1009830195 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0834-poke-mon-tcg-pocket-3d-card-move-around-tooltip/video.mp4. Review guides/references/1009830195/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ This interaction introduces players to the 3D card viewer. A hand icon guides th
 
 </details>
 
-## Entry 0835
+<a id="entry-0835"></a>
+## Entry 1027718837
 
 **Pokémon TCG Pocket 3D Spin Packet Picker Interaction**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0835-poke-mon-tcg-pocket-3d-spin-packet-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.7 s
 
-[Design guide](../guides/shots/0835/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1027718837/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket 3D Spin Packet Picker Interaction” for my current project. Read Shots ID 0835 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0835-poke-mon-tcg-pocket-3d-spin-packet-picker-interaction/video.mp4. Review guides/shots/0835/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket 3D Spin Packet Picker Interaction” for my current project. Look up OpenUI reference 1027718837 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0835-poke-mon-tcg-pocket-3d-spin-packet-picker-interaction/video.mp4. Review guides/references/1027718837/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ This interaction showcases a 3D booster pack selection screen in Pokémon TCG Po
 
 </details>
 
-## Entry 0836
+<a id="entry-0836"></a>
+## Entry 1951438914
 
 **Pokémon TCG Pocket Card Shuffle Interaction**　 ·　 [Play video](../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0836-poke-mon-tcg-pocket-card-shuffle-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0836/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
+[Design guide](../guides/references/1951438914/DESIGN.md) · [App design](../guides/apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Card Shuffle Interaction” for my current project. Read Shots ID 0836 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0836-poke-mon-tcg-pocket-card-shuffle-interaction/video.mp4. Review guides/shots/0836/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pokémon TCG Pocket Card Shuffle Interaction” for my current project. Look up OpenUI reference 1951438914 in library/index/shots.json and inspect library/by-app/Pokémon TCG Pocket/shots/0836-poke-mon-tcg-pocket-card-shuffle-interaction/video.mp4. Review guides/references/1951438914/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

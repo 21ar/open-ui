@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0493)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1779998731)
 
-# Shots 0493 · Apple Airpods Move Your Head Animation
+# Shots 1779998731 · Apple Airpods Move Your Head Animation
 
 [<img src="../../../library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/video.mp4)
 

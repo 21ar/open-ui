@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Antimetal Hero Pixel Animation](../../appsites/074/DESIGN.md)
+### [Antimetal Hero Pixel Animation](../../references/3397542101/DESIGN.md)
 
 [<img src="../../../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#110F0D` `#0F0C09` `#090603`
 
 ## All examples
 
-- [App Sites 074 · Antimetal Hero Pixel Animation](../../appsites/074/DESIGN.md) · [Video](../../../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/video.mp4)
+- [App Sites 3397542101 · Antimetal Hero Pixel Animation](../../references/3397542101/DESIGN.md) · [Video](../../../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/video.mp4)

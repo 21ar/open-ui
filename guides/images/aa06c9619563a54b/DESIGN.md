@@ -1,4 +1,4 @@
-# Shots 1392 · Family Wallet Grouping Sort Animation · Poster
+# Shots 1336465393 · Family Wallet Grouping Sort Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/1392-family-wallet-grouping-sort-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1392 · Family Wallet Grouping Sort Animation](../../shots/1392/DESIGN.md)
+- Poster · [Shots 1336465393 · Family Wallet Grouping Sort Animation](../../references/1336465393/DESIGN.md)
 
 When the user taps the group button in the top right, the grid of wallet cards smoothly transitions into grouped sections. The individual cards slide, scale, and reposition with a highly responsive spring physics animation. Group headers fade and slide down into place, while the button text morphs from an icon to &#x27;Hide Groups&#x27;. The layout change feels organic and tactile, using staggered spring physics to prevent visual clutter during the reorganization.
 

@@ -1,4 +1,4 @@
-# Shots 2124 · Duolingo Sparkle Sculpt Pop Interaction · Poster
+# Shots 1005115470 · Duolingo Sparkle Sculpt Pop Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2124-duolingo-sparkle-sculpt-pop-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2124 · Duolingo Sparkle Sculpt Pop Interaction](../../shots/2124/DESIGN.md)
+- Poster · [Shots 1005115470 · Duolingo Sparkle Sculpt Pop Interaction](../../references/1005115470/DESIGN.md)
 
 On a quest progress modal, a rough uncarved stone block rests atop a pedestal. A burst of cartoon dust and sparkle particles suddenly triggers at the center of the block, rapidly revealing a sculpted Duo owl figure. The freshly carved statue pops outward with a bouncy spring animation, overshooting slightly before settling into a polished stone finish.
 

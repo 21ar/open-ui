@@ -14,7 +14,7 @@ Brand Identity (1) · Consumer Brands (1) · Editorial (1) · Identity (1) · Il
 
 ## Patterns to study
 
-### [Ample by Fiasco](../../motion/162/DESIGN.md)
+### [Ample by Fiasco](../../references/4865287028/DESIGN.md)
 
 [<img src="../../../library/by-app/Ample/motion/162-ample-by-fiasco/image-2.png" width="184" alt="Reference">](../../../library/by-app/Ample/motion/162-ample-by-fiasco/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#938D65` `#3B4D38` `#C2CDB4`
 
 ## All examples
 
-- [Motion 162 · Ample by Fiasco](../../motion/162/DESIGN.md) · [Video](../../../library/by-app/Ample/motion/162-ample-by-fiasco/video.mp4)
+- [Motion 4865287028 · Ample by Fiasco](../../references/4865287028/DESIGN.md) · [Video](../../../library/by-app/Ample/motion/162-ample-by-fiasco/video.mp4)

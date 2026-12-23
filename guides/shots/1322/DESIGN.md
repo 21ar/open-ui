@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1322)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1687640424)
 
-# Shots 1322 · Honk Left Chat Contextual Wave Emoji Burst Animation
+# Shots 1687640424 · Honk Left Chat Contextual Wave Emoji Burst Animation
 
 [<img src="../../../library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1322-honk-left-chat-contextual-wave-emoji-burst-animation/video.mp4)
 

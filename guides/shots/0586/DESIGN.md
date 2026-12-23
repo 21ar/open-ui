@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0586)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1961183046)
 
-# Shots 0586 · Zomato Pull to Refresh Mascot
+# Shots 1961183046 · Zomato Pull to Refresh Mascot
 
 [<img src="../../../library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/0586-zomato-pull-to-refresh-mascot/video.mp4)
 

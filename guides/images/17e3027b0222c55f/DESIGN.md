@@ -1,4 +1,4 @@
-# Shots 0778 · Family QR Pixels Radius Slider · Poster
+# Shots 1305367282 · Family QR Pixels Radius Slider · Poster
 
 <img src="../../../library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0778 · Family QR Pixels Radius Slider](../../shots/0778/DESIGN.md)
+- Poster · [Shots 1305367282 · Family QR Pixels Radius Slider](../../references/1305367282/DESIGN.md)
 
 In this customization interface, dragging the horizontal slider dynamically morphs the individual pixels of a QR code from sharp squares to perfect circles. The transition is incredibly fluid, responding instantly to the user&#x27;s scrub gesture. The slider thumb itself glides smoothly along the track, providing immediate visual feedback as the entire QR code matrix updates its geometry in real-time, showcasing a high level of polish and interactive responsiveness.
 

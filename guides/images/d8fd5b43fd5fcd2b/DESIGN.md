@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [BMG](../../apps/bmg-1b698d6d/DESIGN.md)
-- Supporting image · [Motion 143 · BMG by Wolff Olins](../../motion/143/DESIGN.md)
+- Supporting image · [Motion 4590815740 · BMG by Wolff Olins](../../references/4590815740/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

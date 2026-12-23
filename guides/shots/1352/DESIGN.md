@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [World Clock Master](../../apps/world-clock-master-0403639d/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1352)
+[Open UI](../../../README.md) · [World Clock Master](../../apps/world-clock-master-0403639d/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1301766547)
 
-# Shots 1352 · World Clock Master Time Change on Swipe Interaction
+# Shots 1301766547 · World Clock Master Time Change on Swipe Interaction
 
 [<img src="../../../library/by-app/World%20Clock%20Master/shots/1352-world-clock-master-time-change-on-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/World%20Clock%20Master/shots/1352-world-clock-master-time-change-on-swipe-interaction/video.mp4)
 

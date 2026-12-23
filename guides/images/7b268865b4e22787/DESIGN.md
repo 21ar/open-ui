@@ -1,4 +1,4 @@
-# Shots 1962 · Instagram Instant Feature Coachmark Interaction · Poster
+# Shots 1856153517 · Instagram Instant Feature Coachmark Interaction · Poster
 
 <img src="../../../library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1962 · Instagram Instant Feature Coachmark Interaction](../../shots/1962/DESIGN.md)
+- Poster · [Shots 1856153517 · Instagram Instant Feature Coachmark Interaction](../../references/1856153517/DESIGN.md)
 
 The onboarding sequence introduces Instagram Instants via an initial bottom sheet dialog. Upon tapping the action button, the bottom sheet slides down to reveal a minimalist photo card with tap navigation tooltips. Tapping the photo switches to the next card and reveals a floating reaction picker below. Selecting an emoji reaction triggers dynamic emoji particles that burst and float upward across the card, followed by a privacy warning state transition.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1711)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1904554157)
 
-# Shots 1711 · Wabi Invite Code Interaction
+# Shots 1904554157 · Wabi Invite Code Interaction
 
 [<img src="../../../library/by-app/Wabi/shots/1711-wabi-invite-code-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/1711-wabi-invite-code-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-0129)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1991181538)
 
-# Shots 0129 · Monopoly Go Free Stickers
+# Shots 1991181538 · Monopoly Go Free Stickers
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0129-monopoly-go-free-stickers/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0129-monopoly-go-free-stickers/video.mp4)
 

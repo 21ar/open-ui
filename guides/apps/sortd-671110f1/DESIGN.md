@@ -8,6 +8,8 @@
 
 Sortd is a productivity app that helps users manage their daily tasks and schedules. The app features onboarding intro animations with vacuum effects, orbiting icons, and typewriter text cycling through value propositions.
 
+**OpenUI reference:** 2787961007
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 6.53 s
@@ -16,18 +18,18 @@ Get Started (2) · Intro (2) · Onboarding (2) · Text (2) · Typing (2) · Butt
 
 ## Input and response
 
-- [Shots 1043](../../shots/1043/DESIGN.md) · A blinking underscore cursor follows the text as it writes out &#x27;A new way to explore a new city&#x27;, backspaces, and then types &#x27;Save gift ideas for later&#x27;, followed by &#x27;The best way to travel&#x27;.
-- [Shots 1045](../../shots/1045/DESIGN.md) · Below the animation, the app&#x27;s tagline dynamically updates using a realistic typing effect with a blinking cursor, shifting from &#x27;internet hoarding tendencies&#x27; to &#x27;explore a new city&#x27;.
+- [Shots 1988651226](../../references/1988651226/DESIGN.md) · A blinking underscore cursor follows the text as it writes out &#x27;A new way to explore a new city&#x27;, backspaces, and then types &#x27;Save gift ideas for later&#x27;, followed by &#x27;The best way to travel&#x27;.
+- [Shots 1913210082](../../references/1913210082/DESIGN.md) · Below the animation, the app&#x27;s tagline dynamically updates using a realistic typing effect with a blinking cursor, shifting from &#x27;internet hoarding tendencies&#x27; to &#x27;explore a new city&#x27;.
 
 ## Patterns to study
 
-### [Sortd Intro Logo Vacuum Animation](../../shots/1045/DESIGN.md)
+### [Sortd Intro Logo Vacuum Animation](../../references/1913210082/DESIGN.md)
 
 [<img src="../../../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/video.mp4)
 
 This onboarding intro animation for Sortd begins with content cards being sucked down into a central bookmark logo with a vacuum-like scaling and fading effect. Once the cards disappear, a constellation of colorful app icons (Instagram, TikTok, Safari) and category badges emerge to orbit the logo in smooth, concentric circular paths. Below the animation, the app&#x27;s tagline dynamically updates using a realistic typing effect with a blinking cursor, shifting from &#x27;internet hoarding tendencies&#x27; to &#x27;explore a new city&#x27;.
 
-### [Sortd Intro Text Typewriter Animation](../../shots/1043/DESIGN.md)
+### [Sortd Intro Text Typewriter Animation](../../references/1988651226/DESIGN.md)
 
 [<img src="../../../library/by-app/Sortd/shots/1043-sortd-intro-text-typewriter-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sortd/shots/1043-sortd-intro-text-typewriter-animation/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#F4F2F5` `#F2F0F4` `#F2EFF3`
 
 ## All examples
 
-- [Shots 1045 · Sortd Intro Logo Vacuum Animation](../../shots/1045/DESIGN.md) · [Video](../../../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/video.mp4)
-- [Shots 1043 · Sortd Intro Text Typewriter Animation](../../shots/1043/DESIGN.md) · [Video](../../../library/by-app/Sortd/shots/1043-sortd-intro-text-typewriter-animation/video.mp4)
+- [Shots 1913210082 · Sortd Intro Logo Vacuum Animation](../../references/1913210082/DESIGN.md) · [Video](../../../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/video.mp4)
+- [Shots 1988651226 · Sortd Intro Text Typewriter Animation](../../references/1988651226/DESIGN.md) · [Video](../../../library/by-app/Sortd/shots/1043-sortd-intro-text-typewriter-animation/video.mp4)

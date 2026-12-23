@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1347)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1013467536)
 
-# Shots 1347 · Duolingo Chess Incorrect Interaction
+# Shots 1013467536 · Duolingo Chess Incorrect Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1347-duolingo-chess-incorrect-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1347-duolingo-chess-incorrect-interaction/video.mp4)
 

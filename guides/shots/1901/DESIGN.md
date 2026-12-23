@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zara](../../apps/zara-3e08adeb/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1901)
+[Open UI](../../../README.md) · [Zara](../../apps/zara-3e08adeb/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1344559938)
 
-# Shots 1901 · Zara Menu Swipe Interaction
+# Shots 1344559938 · Zara Menu Swipe Interaction
 
 [<img src="../../../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zara/shots/1901-zara-menu-swipe-interaction/video.mp4)
 

@@ -4,7 +4,7 @@
 
 # Exoplan
 
-[Read DESIGN.md](../guides/apps/exoplan-2c466e3c/DESIGN.md)
+**Reference 2852604974** · [Read DESIGN.md](../guides/references/2852604974/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4"><img src="../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-78.md#entry-1700">Exoplan Rate Experience Gradient Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4"><img src="../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-35.md#entry-1696">Exoplan Splash to Plus Fab Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/video.mp4"><img src="../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-22.md#entry-1691">Exoplan Pricing Free Trial Toggle Text Button Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4"><img src="../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-78.md#entry-1978419650">Exoplan Rate Experience Gradient Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4"><img src="../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-35.md#entry-1162983390">Exoplan Splash to Plus Fab Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/video.mp4"><img src="../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-exoplan-2c466e3c.md"><strong>Exoplan</strong></a><br><a href="../browse/shots-22.md#entry-1541220078">Exoplan Pricing Free Trial Toggle Text Button Animation</a></td></tr>
 </table>
 

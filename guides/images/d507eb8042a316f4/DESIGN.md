@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Stack Overflow](../../apps/stack-overflow-47dd9a3d/DESIGN.md)
-- Supporting image · [Motion 032 · Stack Overflow by Koto](../../motion/032/DESIGN.md)
+- Supporting image · [Motion 4450103577 · Stack Overflow by Koto](../../references/4450103577/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

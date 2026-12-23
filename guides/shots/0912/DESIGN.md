@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0912)
+[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1144627717)
 
-# Shots 0912 · Riveo Audio Generation Sheet Interaction
+# Shots 1144627717 · Riveo Audio Generation Sheet Interaction
 
 [<img src="../../../library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Riveo/shots/0912-riveo-audio-generation-sheet-interaction/video.mp4)
 

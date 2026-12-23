@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0715)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1935176376)
 
-# Shots 0715 · Zomato Tab Icon Animation
+# Shots 1935176376 · Zomato Tab Icon Animation
 
 [<img src="../../../library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/video.mp4)
 

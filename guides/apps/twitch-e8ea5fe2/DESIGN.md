@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Twitch by Porto Rocha](../../motion/076/DESIGN.md)
+### [Twitch by Porto Rocha](../../references/4397302894/DESIGN.md)
 
 [<img src="../../../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/image-2.png" width="184" alt="Reference">](../../../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#000001` `#8DB1D9`
 
 ## All examples
 
-- [Motion 076 · Twitch by Porto Rocha](../../motion/076/DESIGN.md) · [Video](../../../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/video.mp4)
+- [Motion 4397302894 · Twitch by Porto Rocha](../../references/4397302894/DESIGN.md) · [Video](../../../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/video.mp4)

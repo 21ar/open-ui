@@ -1,4 +1,4 @@
-# Shots 0592 · Monopoly Go Invitation Open Interaction · Poster
+# Shots 1640181442 · Monopoly Go Invitation Open Interaction · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0592-monopoly-go-invitation-open-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0592 · Monopoly Go Invitation Open Interaction](../../shots/0592/DESIGN.md)
+- Poster · [Shots 1640181442 · Monopoly Go Invitation Open Interaction](../../references/1640181442/DESIGN.md)
 
 The interaction begins with a floating blue envelope invitation. Upon tapping, the envelope scales down slightly before expanding. The envelope flap flips open, releasing a bright white light mask that expands to cover the screen. As the light fades, the Tycoon Club invitation modal scales up with a bouncy spring effect, presenting the mascot, invitation text, and a vibrant call-to-action button.
 

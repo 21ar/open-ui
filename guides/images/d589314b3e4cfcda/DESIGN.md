@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Rivian](../../apps/rivian-5087aa0e/DESIGN.md)
-- Supporting image · [App Sites 030 · Rivian Modes Swipe Morph to Scenes Interaction](../../appsites/030/DESIGN.md)
+- Supporting image · [App Sites 3087329480 · Rivian Modes Swipe Morph to Scenes Interaction](../../references/3087329480/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

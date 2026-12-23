@@ -1,4 +1,4 @@
-# Shots 2184 · Atlas Intro 3D Animation · Poster
+# Shots 1405436630 · Atlas Intro 3D Animation · Poster
 
 <img src="../../../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2184 · Atlas Intro 3D Animation](../../shots/2184/DESIGN.md)
+- Poster · [Shots 1405436630 · Atlas Intro 3D Animation](../../references/1405436630/DESIGN.md)
 
 The onboarding splash sequence features dynamic 3D camera motion flying through architectural portal windows into different environments. The scene smoothly resolves into a full 3D metallic card floating at the center of the screen, reacting with photorealistic lighting, specular reflections, and continuous tilt motion.
 

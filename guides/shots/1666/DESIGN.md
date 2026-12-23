@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Habitastic](../../apps/habitastic-d0d8c2f7/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1666)
+[Open UI](../../../README.md) · [Habitastic](../../apps/habitastic-d0d8c2f7/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1948390343)
 
-# Shots 1666 · Habitastic Realistic Page Turn Onboarding Interaction
+# Shots 1948390343 · Habitastic Realistic Page Turn Onboarding Interaction
 
 [<img src="../../../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4)
 

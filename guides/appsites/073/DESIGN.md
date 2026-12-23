@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-073)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3706072162)
 
-# App Sites 073 · [untitled] CD Spin Animation
+# App Sites 3706072162 · [untitled] CD Spin Animation
 
 [<img src="../../../library/by-app/%5Buntitled%5D/appsites/073-untitled/image-1.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/appsites/073-untitled/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Happier](../../apps/happier-06156745/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0473)
+[Open UI](../../../README.md) · [Happier](../../apps/happier-06156745/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1602914566)
 
-# Shots 0473 · Happier Splash to Get Started
+# Shots 1602914566 · Happier Splash to Get Started
 
 [<img src="../../../library/by-app/Happier/shots/0473-happier-splash-to-get-started/image-0.png" width="260" alt="Reference">](../../../library/by-app/Happier/shots/0473-happier-splash-to-get-started/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1456)
+[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1661625660)
 
-# Shots 1456 · Shop Add to Cart Image Drop Interaction
+# Shots 1661625660 · Shop Add to Cart Image Drop Interaction
 
 [<img src="../../../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4)
 

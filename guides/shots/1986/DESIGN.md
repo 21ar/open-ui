@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1986)
+[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1763556621)
 
-# Shots 1986 · BurnBar Drinks Marquee Animation in Pricing Page
+# Shots 1763556621 · BurnBar Drinks Marquee Animation in Pricing Page
 
 [<img src="../../../library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/image-0.png" width="260" alt="Reference">](../../../library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/video.mp4)
 

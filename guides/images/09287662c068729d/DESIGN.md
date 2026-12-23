@@ -1,4 +1,4 @@
-# Shots 1840 · Duolingo Super Offer Fireworks Sheet Animation · Poster
+# Shots 1628590737 · Duolingo Super Offer Fireworks Sheet Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1840-duolingo-super-offer-fireworks-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1840 · Duolingo Super Offer Fireworks Sheet Animation](../../shots/1840/DESIGN.md)
+- Poster · [Shots 1628590737 · Duolingo Super Offer Fireworks Sheet Animation](../../references/1628590737/DESIGN.md)
 
 A promotional bottom sheet for Super Duolingo features subtle, looping firework-like sparkle animations that burst around the main offer text. The sparkles scale up, rotate, and fade out in a staggered sequence, drawing the user&#x27;s eye to the discount details without being overly distracting.
 

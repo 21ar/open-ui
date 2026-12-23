@@ -1,4 +1,4 @@
-# Shots 0009 · Arc Search Long Press Assistant · Poster
+# Shots 1497118728 · Arc Search Long Press Assistant · Poster
 
 <img src="../../../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0009 · Arc Search Long Press Assistant](../../shots/0009/DESIGN.md)
+- Poster · [Shots 1497118728 · Arc Search Long Press Assistant](../../references/1497118728/DESIGN.md)
 
 Triggered by a long press, the web page content dims and blurs as a full-screen voice assistant overlay scales up and fades in. The overlay features a rich, glowing gradient background, a minimalist smiling mascot, and an active voice waveform visualizer at the bottom. The transition is incredibly smooth, utilizing a spring-like easing that makes the assistant feel alive and responsive.
 

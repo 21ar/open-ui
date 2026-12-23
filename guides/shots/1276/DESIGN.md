@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uglycash](../../apps/uglycash-d8c4dd59/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1276)
+[Open UI](../../../README.md) · [Uglycash](../../apps/uglycash-d8c4dd59/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1651993846)
 
-# Shots 1276 · Uglycash Get Started Gyroscope Interaction
+# Shots 1651993846 · Uglycash Get Started Gyroscope Interaction
 
 [<img src="../../../library/by-app/Uglycash/shots/1276-uglycash-get-started-gyroscope-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uglycash/shots/1276-uglycash-get-started-gyroscope-interaction/video.mp4)
 

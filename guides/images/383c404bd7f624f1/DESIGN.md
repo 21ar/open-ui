@@ -1,4 +1,4 @@
-# Shots 2182 · Cash App Lock Card Interaction · Poster
+# Shots 1183069635 · Cash App Lock Card Interaction · Poster
 
 <img src="../../../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2182 · Cash App Lock Card Interaction](../../shots/2182/DESIGN.md)
+- Poster · [Shots 1183069635 · Cash App Lock Card Interaction](../../references/1183069635/DESIGN.md)
 
 Tapping the card lock button dims the card surface and displays a centered lock badge. Simultaneously, the iOS Dynamic Island expands into a circular progress spinner that completes with a green checkmark icon, confirming the security state change before restoring the card view.
 

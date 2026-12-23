@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4"><img src="../library/by-app/Digs/motion/006-digs-by-saint-urbain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-digs-ca304276.md"><strong>Digs</strong></a><br><a href="../browse/motion-3.md#entry-006">Digs by Saint Urbain</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Digs/motion/006-digs-by-saint-urbain/video.mp4"><img src="../library/by-app/Digs/motion/006-digs-by-saint-urbain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-digs-ca304276.md"><strong>Digs</strong></a><br><a href="../browse/motion-3.md#entry-4840683733">Digs by Saint Urbain</a></td></tr>
 </table>
 

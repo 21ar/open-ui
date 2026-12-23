@@ -1,4 +1,4 @@
-# Shots 0708 · Perplexity Loader Animation Morph · Poster
+# Shots 1973556916 · Perplexity Loader Animation Morph · Poster
 
 <img src="../../../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0708 · Perplexity Loader Animation Morph](../../shots/0708/DESIGN.md)
+- Poster · [Shots 1973556916 · Perplexity Loader Animation Morph](../../references/1973556916/DESIGN.md)
 
 Upon completion of a background task, the central circular button containing the Perplexity logo spins to indicate loading. Once the content fades and slides up into view, the circular button smoothly morphs and expands horizontally into a pill-shaped text input field with a microphone icon, creating a seamless transition from a processing state to an interactive input state.
 

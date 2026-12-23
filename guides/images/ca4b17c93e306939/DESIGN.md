@@ -1,4 +1,4 @@
-# Motion 176 · Smithy by Lovework Studio · Poster
+# Motion 4767767754 · Smithy by Lovework Studio · Poster
 
 <img src="../../../library/by-app/Smithy/motion/176-smithy-by-lovework-studio/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 176 · Smithy by Lovework Studio](../../motion/176/DESIGN.md)
+- Poster · [Motion 4767767754 · Smithy by Lovework Studio](../../references/4767767754/DESIGN.md)
 
 Lovework Studio&#x27;s brand system for Smithy uses a minimalist diagrammatic motif of connected geometric shapes, circles, squares, triangles, and diamonds, that morph smoothly into the bold visual wordmark. Across digital screens, out-of-home billboards, and mobile interfaces, dark charcoal and stark white elements contrast against a signature high-visibility orange, backed by modular node-and-line graphics representing security workflows.
 

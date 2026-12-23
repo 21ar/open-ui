@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0548)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1284269262)
 
-# Shots 0548 · Family Star Animation
+# Shots 1284269262 · Family Star Animation
 
 [<img src="../../../library/by-app/Family/shots/0548-family-star-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0548-family-star-animation/video.mp4)
 

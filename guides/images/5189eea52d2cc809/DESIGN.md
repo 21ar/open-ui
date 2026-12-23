@@ -1,4 +1,4 @@
-# Shots 2048 · Duolingo XP Gained Fab Pop Animation · Poster
+# Shots 1576687178 · Duolingo XP Gained Fab Pop Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2048-duolingo-xp-gained-fab-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2048 · Duolingo XP Gained Fab Pop Animation](../../shots/2048/DESIGN.md)
+- Poster · [Shots 1576687178 · Duolingo XP Gained Fab Pop Animation](../../references/1576687178/DESIGN.md)
 
 On the Duolingo leaderboard screen, a floating purple reward icon displaying a treasure chest full of gems springs into view above the bottom navigation bar. The button reveals itself by scaling up rapidly from zero, overshooting past its target size, and settling with an energetic, playful spring bounce to draw attention to earned rewards.
 

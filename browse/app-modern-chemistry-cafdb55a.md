@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Modern%20Chemistry/motion/133-modern-chemistry-by-socio/video.mp4"><img src="../library/by-app/Modern%20Chemistry/motion/133-modern-chemistry-by-socio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-modern-chemistry-cafdb55a.md"><strong>Modern Chemistry</strong></a><br><a href="../browse/motion-7.md#entry-133">Modern Chemistry by SOCIO</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Modern%20Chemistry/motion/133-modern-chemistry-by-socio/video.mp4"><img src="../library/by-app/Modern%20Chemistry/motion/133-modern-chemistry-by-socio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-modern-chemistry-cafdb55a.md"><strong>Modern Chemistry</strong></a><br><a href="../browse/motion-7.md#entry-4687223035">Modern Chemistry by SOCIO</a></td></tr>
 </table>
 

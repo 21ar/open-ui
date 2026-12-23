@@ -1,4 +1,4 @@
-# Shots 0721 · Gentler Streak Sleep Goal Slider and Button Color Change Interaction · Poster
+# Shots 1246765491 · Gentler Streak Sleep Goal Slider and Button Color Change Interaction · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0721 · Gentler Streak Sleep Goal Slider and Button Color Change Interaction](../../shots/0721/DESIGN.md)
+- Poster · [Shots 1246765491 · Gentler Streak Sleep Goal Slider and Button Color Change Interaction](../../references/1246765491/DESIGN.md)
 
 This interaction showcases a highly responsive sleep goal slider in a bottom sheet modal. As the user drags the slider handle, the entire interface adapts dynamically. The slider track, handle, and the primary &#x27;Done&#x27; button smoothly transition colors (from calm purple to warning red) to visually communicate whether the selected duration is below, within, or above the recommended range. A contextual badge also fades and scales in above the handle to provide explicit text feedback, creating a cohesive and playful gamified experience.
 

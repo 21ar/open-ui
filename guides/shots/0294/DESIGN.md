@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Study Snacks](../../apps/study-snacks-ddc56215/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0294)
+[Open UI](../../../README.md) · [Study Snacks](../../apps/study-snacks-ddc56215/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1338565100)
 
-# Shots 0294 · Study Snacks Splash
+# Shots 1338565100 · Study Snacks Splash
 
 [<img src="../../../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Study%20Snacks/shots/0294-study-snacks-splash/video.mp4)
 

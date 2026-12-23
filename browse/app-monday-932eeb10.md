@@ -4,7 +4,7 @@
 
 # Monday
 
-[Read DESIGN.md](../guides/apps/monday-932eeb10/DESIGN.md)
+**Reference 2404182250** · [Read DESIGN.md](../guides/references/2404182250/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Monday/shots/0113-monday-splash/video.mp4"><img src="../library/by-app/Monday/shots/0113-monday-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monday-932eeb10.md"><strong>Monday</strong></a><br><a href="../browse/shots-81.md#entry-0113">Monday Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Monday/shots/0113-monday-splash/video.mp4"><img src="../library/by-app/Monday/shots/0113-monday-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monday-932eeb10.md"><strong>Monday</strong></a><br><a href="../browse/shots-81.md#entry-1914830385">Monday Splash</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 1493 · Wise Numbers Scale Up Down Interaction · Poster
+# Shots 1761313715 · Wise Numbers Scale Up Down Interaction · Poster
 
 <img src="../../../library/by-app/Wise/shots/1493-wise-numbers-scale-up-down-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1493 · Wise Numbers Scale Up Down Interaction](../../shots/1493/DESIGN.md)
+- Poster · [Shots 1761313715 · Wise Numbers Scale Up Down Interaction](../../references/1761313715/DESIGN.md)
 
 This interaction features a responsive input system where numeric text dynamically scales down to fit the container as the user types. When switching focus between the sending and receiving amounts, the active field scales up and transitions to a vibrant green, while the inactive field shrinks and dims to grey. Additional transaction details and error messages enter the view using staggered vertical slides and fades, maintaining a clear visual hierarchy during the conversion process.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Orbit](../../apps/orbit-b6c22d03/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1833)
+[Open UI](../../../README.md) · [Orbit](../../apps/orbit-b6c22d03/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1137768483)
 
-# Shots 1833 · Orbit Intro Icons Spin Animation
+# Shots 1137768483 · Orbit Intro Icons Spin Animation
 
 [<img src="../../../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Orbit/shots/1833-orbit-intro-icons-spin-animation/video.mp4)
 

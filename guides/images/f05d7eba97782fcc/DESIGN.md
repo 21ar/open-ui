@@ -1,4 +1,4 @@
-# Shots 1733 · Spotify 2025 Wrapped Badge Reveal Animation · Poster
+# Shots 1860638970 · Spotify 2025 Wrapped Badge Reveal Animation · Poster
 
 <img src="../../../library/by-app/Spotify/shots/1733-spotify-2025-wrapped-badge-reveal-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1733 · Spotify 2025 Wrapped Badge Reveal Animation](../../shots/1733/DESIGN.md)
+- Poster · [Shots 1860638970 · Spotify 2025 Wrapped Badge Reveal Animation](../../references/1860638970/DESIGN.md)
 
 The animation begins with a hand-drawn line tracing a circular path. As the circle completes, a colorful mascot scales and spins into the center. Simultaneously, a series of concentric black and white rings expand outward from the center in a staggered sequence, creating a rhythmic tunnel effect. Finally, a blue and black information card slides up from the bottom with a subtle spring bounce, revealing the name and description of the badge.
 

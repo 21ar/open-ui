@@ -1,4 +1,4 @@
-# Shots 1982 · Apple Wallet Card Gyro Pattern Color Change Interaction · Poster
+# Shots 1880957501 · Apple Wallet Card Gyro Pattern Color Change Interaction · Poster
 
 <img src="../../../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1982 · Apple Wallet Card Gyro Pattern Color Change Interaction](../../shots/1982/DESIGN.md)
+- Poster · [Shots 1880957501 · Apple Wallet Card Gyro Pattern Color Change Interaction](../../references/1880957501/DESIGN.md)
 
 This interaction features a dynamic pattern of dots on an Apple Cash card that responds to the device&#x27;s gyroscope. As the orientation changes, the dots transition through a vibrant spectrum of colors, shifting from warm yellows and oranges to cool greens, blues, and purples, before settling into a neutral grey. This effect mimics the light-refractive properties of physical holographic cards, adding a sense of materiality and premium polish to the digital interface.
 

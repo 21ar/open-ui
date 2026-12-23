@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Binge](../../apps/binge-a2c34933/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1720)
+[Open UI](../../../README.md) · [Binge](../../apps/binge-a2c34933/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1187632636)
 
-# Shots 1720 · Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction
+# Shots 1187632636 · Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction
 
 [<img src="../../../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4)
 

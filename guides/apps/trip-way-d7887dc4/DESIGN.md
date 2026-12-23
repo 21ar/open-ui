@@ -8,6 +8,8 @@
 
 Trip Way is a travel planning app for creating day-by-day itineraries and organizing personal trip details. The pricing and onboarding carousels feature horizontal swipe gestures with sliding text, color morphs, and card illustrations.
 
+**OpenUI reference:** 2932207849
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 3.07 s
@@ -16,18 +18,18 @@ Button (2) · Carousel (2) · Onboarding (2) · Spring Physics (2) · Stagger (2
 
 ## Input and response
 
-- [Shots 1604](../../shots/1604/DESIGN.md) · This onboarding flow transitions smoothly between slides using a swipe gesture.
-- [Shots 1610](../../shots/1610/DESIGN.md) · The page indicator dots at the bottom update in sync with the swipe gesture, while the primary call-to-action button and close button remain static, anchoring the layout.
+- [Shots 1702434913](../../references/1702434913/DESIGN.md) · This onboarding flow transitions smoothly between slides using a swipe gesture.
+- [Shots 1104088009](../../references/1104088009/DESIGN.md) · The page indicator dots at the bottom update in sync with the swipe gesture, while the primary call-to-action button and close button remain static, anchoring the layout.
 
 ## Patterns to study
 
-### [Trip Way Intro Carousel Swipe Interaction](../../shots/1604/DESIGN.md)
+### [Trip Way Intro Carousel Swipe Interaction](../../references/1702434913/DESIGN.md)
 
 [<img src="../../../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4)
 
 This onboarding flow transitions smoothly between slides using a swipe gesture. As the user moves to the next screen, the background fluidly transitions from a cool blue to a warm orange. The central illustration morphs from a clean stack of colored cards into a scattered layout of polaroid travel photos with a playful spring bounce. Simultaneously, the typography fades and slides upward, the primary button shifts its color to match the new theme, and the page indicator advances with a snappy slide.
 
-### [Trip Way Pricing Carousel Swipe Interaction](../../shots/1610/DESIGN.md)
+### [Trip Way Pricing Carousel Swipe Interaction](../../references/1104088009/DESIGN.md)
 
 [<img src="../../../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#ACABF3` `#CCCAFC` `#D7E2F8`
 
 ## All examples
 
-- [Shots 1610 · Trip Way Pricing Carousel Swipe Interaction](../../shots/1610/DESIGN.md) · [Video](../../../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4)
-- [Shots 1604 · Trip Way Intro Carousel Swipe Interaction](../../shots/1604/DESIGN.md) · [Video](../../../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4)
+- [Shots 1104088009 · Trip Way Pricing Carousel Swipe Interaction](../../references/1104088009/DESIGN.md) · [Video](../../../library/by-app/Trip%20Way/shots/1610-trip-way-pricing-carousel-swipe-interaction/video.mp4)
+- [Shots 1702434913 · Trip Way Intro Carousel Swipe Interaction](../../references/1702434913/DESIGN.md) · [Video](../../../library/by-app/Trip%20Way/shots/1604-trip-way-intro-carousel-swipe-interaction/video.mp4)

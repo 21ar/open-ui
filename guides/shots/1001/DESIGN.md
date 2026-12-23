@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1001)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1594343394)
 
-# Shots 1001 · Gentler Streak Activity Recap Distance
+# Shots 1594343394 · Gentler Streak Activity Recap Distance
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/1001-gentler-streak-activity-recap-distance/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/1001-gentler-streak-activity-recap-distance/video.mp4)
 

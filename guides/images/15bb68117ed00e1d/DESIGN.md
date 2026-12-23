@@ -1,4 +1,4 @@
-# Shots 0444 · Five Cents Add Expense Sheet · Poster
+# Shots 1539304572 · Five Cents Add Expense Sheet · Poster
 
 <img src="../../../library/by-app/Five%20Cents/shots/0444-five-cents-add-expense-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0444 · Five Cents Add Expense Sheet](../../shots/0444/DESIGN.md)
+- Poster · [Shots 1539304572 · Five Cents Add Expense Sheet](../../references/1539304572/DESIGN.md)
 
 When the user taps the bottom sheet, it slides up to reveal a custom keypad and expense details. Typing values triggers a vertical rolling number animation with motion blur. Tapping save collapses the bottom sheet downward, seamlessly transitioning the main screen from an empty state to a detailed graph and transaction list that fade and scale into view.
 

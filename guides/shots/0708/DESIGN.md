@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-0708)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1973556916)
 
-# Shots 0708 · Perplexity Loader Animation Morph
+# Shots 1973556916 · Perplexity Loader Animation Morph
 
 [<img src="../../../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0489)
+[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1374566533)
 
-# Shots 0489 · Dtd Sounds Inspiration Note Interaction
+# Shots 1374566533 · Dtd Sounds Inspiration Note Interaction
 
 [<img src="../../../library/by-app/Dtd%20Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dtd%20Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/video.mp4)
 

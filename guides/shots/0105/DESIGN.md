@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-0105)
+[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1567165270)
 
-# Shots 0105 · Netflix Gyroscope Card Interaction
+# Shots 1567165270 · Netflix Gyroscope Card Interaction
 
 [<img src="../../../library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Netflix/shots/0105-netflix-gyroscope-card-interaction/video.mp4)
 

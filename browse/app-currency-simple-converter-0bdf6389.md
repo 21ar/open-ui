@@ -4,7 +4,7 @@
 
 # Currency Simple Converter
 
-[Read DESIGN.md](../guides/apps/currency-simple-converter-0bdf6389/DESIGN.md)
+**Reference 2403554856** · [Read DESIGN.md](../guides/references/2403554856/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4"><img src="../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-simple-converter-0bdf6389.md"><strong>Currency Simple Converter</strong></a><br><a href="../browse/shots-21.md#entry-1885">Currency Simple Converter Draw Symbol Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4"><img src="../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-simple-converter-0bdf6389.md"><strong>Currency Simple Converter</strong></a><br><a href="../browse/shots-21.md#entry-1879570296">Currency Simple Converter Draw Symbol Interaction</a></td></tr>
 </table>
 

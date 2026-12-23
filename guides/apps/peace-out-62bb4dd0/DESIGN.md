@@ -8,6 +8,8 @@
 
 Peace Out is a simple meditation timer with vibrant sounds and health integration. The interaction features a timer transition where a radial gradient collapses into a dark void and expands back out.
 
+**OpenUI reference:** 2284969207
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 14.35 s
@@ -16,11 +18,11 @@ Color (1) · Counter (1) · Fade (1) · Grow (1) · Pulse (1) · Reveal (1) · S
 
 ## Input and response
 
-- [Shots 0412](../../shots/0412/DESIGN.md) · The interaction begins on a vibrant red radial gradient screen with the text &#x27;tap to start&#x27;.
+- [Shots 1676497328](../../references/1676497328/DESIGN.md) · The interaction begins on a vibrant red radial gradient screen with the text &#x27;tap to start&#x27;.
 
 ## Patterns to study
 
-### [Peace Out Timer Screen Animation](../../shots/0412/DESIGN.md)
+### [Peace Out Timer Screen Animation](../../references/1676497328/DESIGN.md)
 
 [<img src="../../../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#010002` `#020003` `#130707`
 
 ## All examples
 
-- [Shots 0412 · Peace Out Timer Screen Animation](../../shots/0412/DESIGN.md) · [Video](../../../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/video.mp4)
+- [Shots 1676497328 · Peace Out Timer Screen Animation](../../references/1676497328/DESIGN.md) · [Video](../../../library/by-app/Peace%20Out/shots/0412-peace-out-timer-screen-animation/video.mp4)

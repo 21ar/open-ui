@@ -1,4 +1,4 @@
-# Shots 2178 · Bump Friend Bump Intro Animation · Poster
+# Shots 1904771538 · Bump Friend Bump Intro Animation · Poster
 
 <img src="../../../library/by-app/Bump/shots/2178-bump-friend-bump-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2178 · Bump Friend Bump Intro Animation](../../shots/2178/DESIGN.md)
+- Poster · [Shots 1904771538 · Bump Friend Bump Intro Animation](../../references/1904771538/DESIGN.md)
 
 An auto-playing intro animation demonstrating the core gesture of the Bump app. Two monochrome line-art hand icons holding smartphones slide in from opposite sides to bump against each other in the center. Upon contact, they trigger a dramatic, comic-book style starburst graphic featuring the text BUMP! that pops up with a lively bounce before resetting.
 

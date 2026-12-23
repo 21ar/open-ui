@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1346)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1004712196)
 
-# Shots 1346 · Duolingo Mini Match Complete Circular Path Animation
+# Shots 1004712196 · Duolingo Mini Match Complete Circular Path Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1346-duolingo-mini-match-complete-circular-path-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1346-duolingo-mini-match-complete-circular-path-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1970)
+[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1041843802)
 
-# Shots 1970 · Pool Duck Mascot Gyro Floating Interaction
+# Shots 1041843802 · Pool Duck Mascot Gyro Floating Interaction
 
 [<img src="../../../library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Trendy](../../apps/trendy-15c2aa9d/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1816)
+[Open UI](../../../README.md) · [Trendy](../../apps/trendy-15c2aa9d/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1566916199)
 
-# Shots 1816 · Trendy Mascot Splash to Intro Zoom Transition
+# Shots 1566916199 · Trendy Mascot Splash to Intro Zoom Transition
 
 [<img src="../../../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/video.mp4)
 

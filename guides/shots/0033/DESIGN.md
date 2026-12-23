@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0033)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1277228957)
 
-# Shots 0033 · Airbnb Add Guests Interaction
+# Shots 1277228957 · Airbnb Add Guests Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/video.mp4)
 

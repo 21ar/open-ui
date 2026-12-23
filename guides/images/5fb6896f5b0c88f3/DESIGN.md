@@ -1,4 +1,4 @@
-# Shots 0676 · Duolingo Math and Music Splash · Poster
+# Shots 1403945255 · Duolingo Math and Music Splash · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0676-duolingo-math-and-music-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0676 · Duolingo Math and Music Splash](../../shots/0676/DESIGN.md)
+- Poster · [Shots 1403945255 · Duolingo Math and Music Splash](../../references/1403945255/DESIGN.md)
 
 This onboarding splash screen features continuous, looping animations that bring the interface to life. Two large cards representing Math and Music float gently up and down with a subtle offset, creating a soft bobbing effect. The central Duolingo mascot, Duo, blinks, squashes, and stretches in a classic character animation style. In the background, small star elements scale up and down to simulate a twinkling night sky. The overall motion is smooth, friendly, and welcoming, designed to engage users on launch.
 

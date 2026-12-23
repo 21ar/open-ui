@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0089)
+[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1815092257)
 
-# Shots 0089 · Timepage Day View Expand
+# Shots 1815092257 · Timepage Day View Expand
 
 [<img src="../../../library/by-app/Timepage/shots/0089-timepage-day-view-expand/image-0.png" width="260" alt="Reference">](../../../library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0098 · Apple Music Play Pause Interaction · Poster
+# Shots 1397339491 · Apple Music Play Pause Interaction · Poster
 
 <img src="../../../library/by-app/Music/shots/0098-apple-music-play-pause-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0098 · Apple Music Play Pause Interaction](../../shots/0098/DESIGN.md)
+- Poster · [Shots 1397339491 · Apple Music Play Pause Interaction](../../references/1397339491/DESIGN.md)
 
 When the user taps the play/pause button, the interface responds with highly tactile feedback. Pausing the music causes the album artwork to scale down and its shadow to contract, visually grounding the card. Resuming playback scales the artwork up and expands its shadow, making it appear to float. Simultaneously, the play and pause icons transition using a springy, morph-like scale effect that feels elastic and responsive.
 

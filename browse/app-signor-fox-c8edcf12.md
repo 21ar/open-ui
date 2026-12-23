@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/video.mp4"><img src="../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-signor-fox-c8edcf12.md"><strong>Signor Fox</strong></a><br><a href="../browse/motion-8.md#entry-110">Signor Fox by Boldly</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/video.mp4"><img src="../library/by-app/Signor%20Fox/motion/110-signor-fox-by-boldly/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-signor-fox-c8edcf12.md"><strong>Signor Fox</strong></a><br><a href="../browse/motion-8.md#entry-4865582458">Signor Fox by Boldly</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0946)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1233169595)
 
-# Shots 0946 · ShutEye Splash
+# Shots 1233169595 · ShutEye Splash
 
 [<img src="../../../library/by-app/ShutEye/shots/0946-shuteye-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0946-shuteye-splash/video.mp4)
 

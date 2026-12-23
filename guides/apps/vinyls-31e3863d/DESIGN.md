@@ -8,6 +8,8 @@
 
 Vinyls is a music app for organizing and managing physical vinyl record collections. The interface features skeuomorphic horizontal carousels where records slide out and spin from their sleeves.
 
+**OpenUI reference:** 2556475930
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.27 s
@@ -16,11 +18,11 @@ Vinyls is a music app for organizing and managing physical vinyl record collecti
 
 ## Input and response
 
-- [Shots 1660](../../shots/1660/DESIGN.md) · In this horizontal carousel, scrolling through recent vinyl records triggers a delightful skeuomorphic animation.
+- [Shots 1193966913](../../references/1193966913/DESIGN.md) · In this horizontal carousel, scrolling through recent vinyl records triggers a delightful skeuomorphic animation.
 
 ## Patterns to study
 
-### [Vinyls Record Slide Out Interaction](../../shots/1660/DESIGN.md)
+### [Vinyls Record Slide Out Interaction](../../references/1193966913/DESIGN.md)
 
 [<img src="../../../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#E6E8EC` `#F6F6F7` `#F7F6F7`
 
 ## All examples
 
-- [Shots 1660 · Vinyls Record Slide Out Interaction](../../shots/1660/DESIGN.md) · [Video](../../../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/video.mp4)
+- [Shots 1193966913 · Vinyls Record Slide Out Interaction](../../references/1193966913/DESIGN.md) · [Video](../../../library/by-app/Vinyls/shots/1660-vinyls-record-slide-out-interaction/video.mp4)

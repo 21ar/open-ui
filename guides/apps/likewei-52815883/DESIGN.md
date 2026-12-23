@@ -14,7 +14,7 @@ Black (1) · Box (1) · Editorial (1) · Food (1) · Green (1) · Handdrawn (1) 
 
 ## Patterns to study
 
-### [Likeweiß by Olssøn Barbieri](../../motion/160/DESIGN.md)
+### [Likeweiß by Olssøn Barbieri](../../references/4606717684/DESIGN.md)
 
 [<img src="../../../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/image-1.png" width="184" alt="Reference">](../../../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F2F2F2` `#F3F3F3` `#827167`
 
 ## All examples
 
-- [Motion 160 · Likeweiß by Olssøn Barbieri](../../motion/160/DESIGN.md) · [Video](../../../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/video.mp4)
+- [Motion 4606717684 · Likeweiß by Olssøn Barbieri](../../references/4606717684/DESIGN.md) · [Video](../../../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/video.mp4)

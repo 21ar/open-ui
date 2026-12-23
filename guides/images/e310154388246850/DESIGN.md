@@ -1,4 +1,4 @@
-# Shots 1986 · BurnBar Drinks Marquee Animation in Pricing Page · Poster
+# Shots 1763556621 · BurnBar Drinks Marquee Animation in Pricing Page · Poster
 
 <img src="../../../library/by-app/BurnBar/shots/1986-burnbar-drinks-marquee-animation-in-pricing-page/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1986 · BurnBar Drinks Marquee Animation in Pricing Page](../../shots/1986/DESIGN.md)
+- Poster · [Shots 1763556621 · BurnBar Drinks Marquee Animation in Pricing Page](../../references/1763556621/DESIGN.md)
 
 The paywall screen features an automated, continuously scrolling ticker of colorful drink illustrations across the top banner. Below the header and feature list, a paywall card carousel enables horizontal swiping between subscription options such as 1 Year, Lifetime, and 1 Week, smoothly snapping into focus upon release.
 

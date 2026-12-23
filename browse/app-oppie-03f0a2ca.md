@@ -4,7 +4,7 @@
 
 # Oppie
 
-[Read DESIGN.md](../guides/apps/oppie-03f0a2ca/DESIGN.md)
+**Reference 2540394143** · [Read DESIGN.md](../guides/references/2540394143/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4"><img src="../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oppie-03f0a2ca.md"><strong>Oppie</strong></a><br><a href="../browse/shots-75.md#entry-0021">Oppie Translate Card Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4"><img src="../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oppie-03f0a2ca.md"><strong>Oppie</strong></a><br><a href="../browse/shots-75.md#entry-1824277118">Oppie Translate Card Interaction</a></td></tr>
 </table>
 

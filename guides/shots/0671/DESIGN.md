@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0671)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1777971264)
 
-# Shots 0671 · Apple Torch Interaction
+# Shots 1777971264 · Apple Torch Interaction
 
 [<img src="../../../library/by-app/Apple/shots/0671-apple-torch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0671-apple-torch-interaction/video.mp4)
 

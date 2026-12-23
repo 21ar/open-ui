@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1150)
+[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1352229880)
 
-# Shots 1150 · Unfold Customize Bio Sites Intro Animation
+# Shots 1352229880 · Unfold Customize Bio Sites Intro Animation
 
 [<img src="../../../library/by-app/Unfold/shots/1150-unfold-customize-bio-sites-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unfold/shots/1150-unfold-customize-bio-sites-intro-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0979)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1188596828)
 
-# Shots 0979 · Monopoly Go Token Reveal Animation
+# Shots 1188596828 · Monopoly Go Token Reveal Animation
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0979-monopoly-go-token-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0979-monopoly-go-token-reveal-animation/video.mp4)
 

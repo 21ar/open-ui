@@ -8,6 +8,8 @@
 
 Posts is a social networking app for users to share and view updates. The interface uses horizontal swipe navigation with spring physics between feed tabs.
 
+**OpenUI reference:** 2399834615
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.02 s
@@ -16,11 +18,11 @@ Card (1) · Empty State (1) · Fade (1) · Loading (1) · Slide (1) · Spin (1) 
 
 ## Input and response
 
-- [Shots 0202](../../shots/0202/DESIGN.md) · A horizontal swipe gesture navigates between three feed tabs: Highlights, Following, and Everyone.
+- [Shots 1656900372](../../references/1656900372/DESIGN.md) · A horizontal swipe gesture navigates between three feed tabs: Highlights, Following, and Everyone.
 
 ## Patterns to study
 
-### [Posts Swipe Tabs](../../shots/0202/DESIGN.md)
+### [Posts Swipe Tabs](../../references/1656900372/DESIGN.md)
 
 [<img src="../../../library/by-app/Posts/shots/0202-posts-swipe-tabs/image-0.png" width="184" alt="Reference">](../../../library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#1F1C20` `#303035` `#4C6B62`
 
 ## All examples
 
-- [Shots 0202 · Posts Swipe Tabs](../../shots/0202/DESIGN.md) · [Video](../../../library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4)
+- [Shots 1656900372 · Posts Swipe Tabs](../../references/1656900372/DESIGN.md) · [Video](../../../library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4)

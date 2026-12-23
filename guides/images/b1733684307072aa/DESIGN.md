@@ -1,4 +1,4 @@
-# Shots 1528 · TravelPerk Splash · Poster
+# Shots 1163669225 · TravelPerk Splash · Poster
 
 <img src="../../../library/by-app/TravelPerk/shots/1528-travelperk-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1528 · TravelPerk Splash](../../shots/1528/DESIGN.md)
+- Poster · [Shots 1163669225 · TravelPerk Splash](../../references/1163669225/DESIGN.md)
 
 The interaction begins with a black cross icon centered on a vibrant lime green background. The cross rotates and morphs its paths to form the TravelPerk logo. As the logo settles, the background color transitions from lime green to white. The logo then scales up and fades out, serving as a reveal for the app&#x27;s home screen. The home screen elements, including the search bar and content cards, slide up into view with a subtle staggered timing to complete the entry sequence.
 

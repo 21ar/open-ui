@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OpenCam](../../apps/opencam-cc653703/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1406)
+[Open UI](../../../README.md) · [OpenCam](../../apps/opencam-cc653703/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1271698947)
 
-# Shots 1406 · OpenCam Camera Controls Interaction
+# Shots 1271698947 · OpenCam Camera Controls Interaction
 
 [<img src="../../../library/by-app/OpenCam/shots/1406-opencam-camera-controls-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/OpenCam/shots/1406-opencam-camera-controls-interaction/video.mp4)
 

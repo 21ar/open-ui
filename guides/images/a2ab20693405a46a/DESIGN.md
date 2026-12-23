@@ -1,4 +1,4 @@
-# Shots 0598 · Lemo FM Swipe Tooltip Interaction · Poster
+# Shots 1889186855 · Lemo FM Swipe Tooltip Interaction · Poster
 
 <img src="../../../library/by-app/Lemo%20FM/shots/0598-lemo-fm-swipe-tooltip-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0598 · Lemo FM Swipe Tooltip Interaction](../../shots/0598/DESIGN.md)
+- Poster · [Shots 1889186855 · Lemo FM Swipe Tooltip Interaction](../../references/1889186855/DESIGN.md)
 
 The interaction begins with an onboarding tooltip featuring a green dot that slides horizontally to demonstrate a swipe gesture. Following the swipe, a dark, tactile vertical timer slider is revealed on the right side. Dragging the slider thumb downwards lights up a green progress track to set the timer (e.g., to 60 minutes). Upon releasing the slider, the interface smoothly transitions back to the main radio player screen, demonstrating a seamless setup flow.
 

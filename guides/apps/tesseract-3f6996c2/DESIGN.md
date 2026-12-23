@@ -8,6 +8,8 @@
 
 Tesseract is a photo diary for anyone who wants to record daily memories. It combines words and images with various visual themes and motion effects. As you browse, menu cards fan out and rotate in a three dimensional space with tactile scroll gestures.
 
+**OpenUI reference:** 2379140542
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.08 s
@@ -16,11 +18,11 @@ Tesseract is a photo diary for anyone who wants to record daily memories. It com
 
 ## Input and response
 
-- [Shots 1796](../../shots/1796/DESIGN.md) · As the user drags or scrolls vertically, the cards rotate and fan out along a curved 3D trajectory, mimicking a physical rolodex or paper fan.
+- [Shots 1816402264](../../references/1816402264/DESIGN.md) · As the user drags or scrolls vertically, the cards rotate and fan out along a curved 3D trajectory, mimicking a physical rolodex or paper fan.
 
 ## Patterns to study
 
-### [Tesseract 3D Swirl Scroll Interaction](../../shots/1796/DESIGN.md)
+### [Tesseract 3D Swirl Scroll Interaction](../../references/1816402264/DESIGN.md)
 
 [<img src="../../../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#7A7A7A` `#7E6E62` `#161311`
 
 ## All examples
 
-- [Shots 1796 · Tesseract 3D Swirl Scroll Interaction](../../shots/1796/DESIGN.md) · [Video](../../../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/video.mp4)
+- [Shots 1816402264 · Tesseract 3D Swirl Scroll Interaction](../../references/1816402264/DESIGN.md) · [Video](../../../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/video.mp4)

@@ -4,7 +4,7 @@
 
 # Waze
 
-[Read DESIGN.md](../guides/apps/waze-e8fdcb08/DESIGN.md)
+**Reference 2499690048** · [Read DESIGN.md](../guides/references/2499690048/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4"><img src="../library/by-app/Waze/shots/0197-waze-hazard-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waze-e8fdcb08.md"><strong>Waze</strong></a><br><a href="../browse/shots-42.md#entry-0197">Waze Hazard Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Waze/shots/0196-waze-roadside-help/video.mp4"><img src="../library/by-app/Waze/shots/0196-waze-roadside-help/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waze-e8fdcb08.md"><strong>Waze</strong></a><br><a href="../browse/shots-34.md#entry-0196">Waze Roadside Help</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Waze/shots/0197-waze-hazard-sheet/video.mp4"><img src="../library/by-app/Waze/shots/0197-waze-hazard-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waze-e8fdcb08.md"><strong>Waze</strong></a><br><a href="../browse/shots-42.md#entry-1812461573">Waze Hazard Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Waze/shots/0196-waze-roadside-help/video.mp4"><img src="../library/by-app/Waze/shots/0196-waze-roadside-help/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waze-e8fdcb08.md"><strong>Waze</strong></a><br><a href="../browse/shots-34.md#entry-1435237620">Waze Roadside Help</a></td></tr>
 </table>
 

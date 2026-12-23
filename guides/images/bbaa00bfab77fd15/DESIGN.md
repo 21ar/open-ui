@@ -1,4 +1,4 @@
-# Motion 018 · Talq by Area Studio · Supporting image
+# Motion 4184192848 · Talq by Area Studio · Supporting image
 
 <img src="../../../library/by-app/Talq/motion/018-talq-by-area-studio/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 018 · Talq by Area Studio](../../motion/018/DESIGN.md)
+- Supporting image · [Motion 4184192848 · Talq by Area Studio](../../references/4184192848/DESIGN.md)
 
 Talq&#x27;s visual identity pairs a friendly, heavy lowercase sans-serif wordmark with an ultra-condensed headline typeface and speech-tag-inspired badge shapes. Kinetic kinetic typography cascades into repeating typographic patterns, horizontal tickers, and rapid cuts across social formats, swipe badges, and editorial imagery.
 

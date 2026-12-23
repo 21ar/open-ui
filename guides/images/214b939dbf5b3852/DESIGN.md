@@ -1,4 +1,4 @@
-# Shots 0041 · Any Distance Time Goal Slider · Poster
+# Shots 1133383383 · Any Distance Time Goal Slider · Poster
 
 <img src="../../../library/by-app/Any%20Distance/shots/0041-any-distance-time-goal-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0041 · Any Distance Time Goal Slider](../../shots/0041/DESIGN.md)
+- Poster · [Shots 1133383383 · Any Distance Time Goal Slider](../../references/1133383383/DESIGN.md)
 
 This interaction showcases a highly tactile time goal selector in a fitness tracking app. The time is displayed in a glowing red, retro digital LED font. Users can adjust the time in two ways: by dragging horizontally across a dedicated &#x27;SLIDE TO ADJUST&#x27; track to rapidly scrub through hours and minutes, or by tapping the plus and minus buttons on either side for precise single-minute increments. The numbers update instantly to match the user&#x27;s input, providing immediate visual feedback that mimics a physical digital clock.
 

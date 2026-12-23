@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 072](../../appsites/072/DESIGN.md) · On the Cora mobile website, downward scrolling initiates a continuous scroll-scrubbed narrative animation.
+- [App Sites 3009228742](../../references/3009228742/DESIGN.md) · On the Cora mobile website, downward scrolling initiates a continuous scroll-scrubbed narrative animation.
 
 ## Patterns to study
 
-### [Cora Computer Envelop Scroll Interaction](../../appsites/072/DESIGN.md)
+### [Cora Computer Envelop Scroll Interaction](../../references/3009228742/DESIGN.md)
 
 [<img src="../../../library/by-app/Cora%20Computer/appsites/072-cora-computer/image-1.png" width="184" alt="Reference">](../../../library/by-app/Cora%20Computer/appsites/072-cora-computer/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F7F7F7` `#1E73AA` `#F3F6F8`
 
 ## All examples
 
-- [App Sites 072 · Cora Computer Envelop Scroll Interaction](../../appsites/072/DESIGN.md) · [Video](../../../library/by-app/Cora%20Computer/appsites/072-cora-computer/video.mp4)
+- [App Sites 3009228742 · Cora Computer Envelop Scroll Interaction](../../references/3009228742/DESIGN.md) · [Video](../../../library/by-app/Cora%20Computer/appsites/072-cora-computer/video.mp4)

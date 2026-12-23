@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-2186)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1988990744)
 
-# Shots 2186 · Plasma Referral Code Input Box Animation
+# Shots 1988990744 · Plasma Referral Code Input Box Animation
 
 [<img src="../../../library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2186-plasma-referral-code-input-box-animation/video.mp4)
 

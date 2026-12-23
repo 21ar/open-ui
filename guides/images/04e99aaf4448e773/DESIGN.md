@@ -1,4 +1,4 @@
-# Shots 1034 · BLKJCK Get Chips Popup Animation · Poster
+# Shots 1679676740 · BLKJCK Get Chips Popup Animation · Poster
 
 <img src="../../../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1034 · BLKJCK Get Chips Popup Animation](../../shots/1034/DESIGN.md)
+- Poster · [Shots 1679676740 · BLKJCK Get Chips Popup Animation](../../references/1679676740/DESIGN.md)
 
 Tapping the Get button triggers a subtle shrink response. The entire card then scales down and fades away, while a red notification badge pops onto the Get Chips icon in the bottom navigation bar.
 

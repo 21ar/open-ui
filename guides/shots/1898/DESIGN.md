@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1898)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1305178004)
 
-# Shots 1898 · CRED Credit Card Full Page Offers Swipe Interaction
+# Shots 1305178004 · CRED Credit Card Full Page Offers Swipe Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1898-cred-credit-card-full-page-offers-swipe-interaction/video.mp4)
 

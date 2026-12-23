@@ -8,6 +8,8 @@
 
 Sabbath helps people reduce screen time by setting aside one day each week without their phones. Its onboarding relies on sequenced video cuts and typewriter text animations that reveal instructions line by line. Modal permission prompts and category pickers slide into view only after each animated message finishes displaying.
 
+**OpenUI reference:** 2416011770
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 34.79 s
@@ -16,18 +18,18 @@ Button (2) · Fade (2) · Onboarding (2) · Reveal (2) · Tap (2) · Text (2) ·
 
 ## Input and response
 
-- [Shots 2062](../../shots/2062/DESIGN.md) · Tapping Continue triggers a smooth crossfade into the next onboarding screen with staggered text reveals against moving clouds.
-- [Shots 2069](../../shots/2069/DESIGN.md) · During onboarding, headline copy types onto the screen over a soft cloud background before an Apple Screen Time permission dialog prompts the user.
+- [Shots 1228019258](../../references/1228019258/DESIGN.md) · Tapping Continue triggers a smooth crossfade into the next onboarding screen with staggered text reveals against moving clouds.
+- [Shots 1029996645](../../references/1029996645/DESIGN.md) · During onboarding, headline copy types onto the screen over a soft cloud background before an Apple Screen Time permission dialog prompts the user.
 
 ## Patterns to study
 
-### [Sabbath Screen Time Permission Tap Animation](../../shots/2069/DESIGN.md)
+### [Sabbath Screen Time Permission Tap Animation](../../references/1029996645/DESIGN.md)
 
 [<img src="../../../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/video.mp4)
 
 During onboarding, headline copy types onto the screen over a soft cloud background before an Apple Screen Time permission dialog prompts the user. Tapping continue triggers native Face ID authentication via the Dynamic Island. Once approved, the next onboarding prompt reveals text line-by-line before opening the native Screen Time activity picker where the user selects distraction categories.
 
-### [Sabbath Intro Video Animation](../../shots/2062/DESIGN.md)
+### [Sabbath Intro Video Animation](../../references/1228019258/DESIGN.md)
 
 [<img src="../../../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#212123` `#000000` `#01051B`
 
 ## All examples
 
-- [Shots 2069 · Sabbath Screen Time Permission Tap Animation](../../shots/2069/DESIGN.md) · [Video](../../../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/video.mp4)
-- [Shots 2062 · Sabbath Intro Video Animation](../../shots/2062/DESIGN.md) · [Video](../../../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/video.mp4)
+- [Shots 1029996645 · Sabbath Screen Time Permission Tap Animation](../../references/1029996645/DESIGN.md) · [Video](../../../library/by-app/Sabbath/shots/2069-sabbath-screen-time-permission-tap-animation/video.mp4)
+- [Shots 1228019258 · Sabbath Intro Video Animation](../../references/1228019258/DESIGN.md) · [Video](../../../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/video.mp4)

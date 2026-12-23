@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 017](../../appsites/017/DESIGN.md) · On an editorial article page, a 3D book representation invites exploration with a floating &#x27;Double tap to interact&#x27; prompt.
+- [App Sites 3186723102](../../references/3186723102/DESIGN.md) · On an editorial article page, a 3D book representation invites exploration with a floating &#x27;Double tap to interact&#x27; prompt.
 
 ## Patterns to study
 
-### [Alter 3D Book Interaction](../../appsites/017/DESIGN.md)
+### [Alter 3D Book Interaction](../../references/3186723102/DESIGN.md)
 
 [<img src="../../../library/by-app/Alter/appsites/017-alter-3d-book-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Alter/appsites/017-alter-3d-book-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#1B1918` `#42432F` `#B7BF99`
 
 ## All examples
 
-- [App Sites 017 · Alter 3D Book Interaction](../../appsites/017/DESIGN.md) · [Video](../../../library/by-app/Alter/appsites/017-alter-3d-book-interaction/video.mp4)
+- [App Sites 3186723102 · Alter 3D Book Interaction](../../references/3186723102/DESIGN.md) · [Video](../../../library/by-app/Alter/appsites/017-alter-3d-book-interaction/video.mp4)

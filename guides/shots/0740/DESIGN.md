@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0740)
+[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1478052378)
 
-# Shots 0740 · Reddit Gestures Popup
+# Shots 1478052378 · Reddit Gestures Popup
 
 [<img src="../../../library/by-app/Reddit/shots/0740-reddit-gestures-popup/image-0.png" width="260" alt="Reference">](../../../library/by-app/Reddit/shots/0740-reddit-gestures-popup/video.mp4)
 

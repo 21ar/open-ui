@@ -14,13 +14,13 @@
 
 ## Patterns to study
 
-### [Framer 3D Shinny Coin Flip Animation](../../appsites/027/DESIGN.md)
+### [Framer 3D Shinny Coin Flip Animation](../../references/3075326343/DESIGN.md)
 
 [<img src="../../../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4)
 
 A sleek, metallic 3D gold coin featuring the Framer logo continuously rotates around its vertical Y-axis at the bottom of a dark mobile landing page hero section. As the coin spins, realistic specular highlights and light reflections sweep across its textured golden surface and bevelled edges, enhancing the financial theme of the hero copy (&#x27;Get paid to create&#x27;).
 
-### [Framer Awards 3D Cash Spin Animation](../../appsites/031/DESIGN.md)
+### [Framer Awards 3D Cash Spin Animation](../../references/3868620622/DESIGN.md)
 
 [<img src="../../../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4)
 
@@ -36,5 +36,5 @@ Frequently sampled colors across the clips include `#000000` `#2A251C` `#17140E`
 
 ## All examples
 
-- [App Sites 031 · Framer Awards 3D Cash Spin Animation](../../appsites/031/DESIGN.md) · [Video](../../../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4)
-- [App Sites 027 · Framer 3D Shinny Coin Flip Animation](../../appsites/027/DESIGN.md) · [Video](../../../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4)
+- [App Sites 3868620622 · Framer Awards 3D Cash Spin Animation](../../references/3868620622/DESIGN.md) · [Video](../../../library/by-app/Framer/appsites/031-framer-awards-3d-cash-spin-animation/video.mp4)
+- [App Sites 3075326343 · Framer 3D Shinny Coin Flip Animation](../../references/3075326343/DESIGN.md) · [Video](../../../library/by-app/Framer/appsites/027-framer-3d-shinny-coin-flip-animation/video.mp4)

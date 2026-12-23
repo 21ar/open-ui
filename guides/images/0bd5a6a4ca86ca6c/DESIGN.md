@@ -1,4 +1,4 @@
-# Shots 1781 · Captions Intro Text Fade Typing Emoji Pop Animation · Poster
+# Shots 1666821788 · Captions Intro Text Fade Typing Emoji Pop Animation · Poster
 
 <img src="../../../library/by-app/Captions/shots/1781-captions-intro-text-fade-typing-emoji-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1781 · Captions Intro Text Fade Typing Emoji Pop Animation](../../shots/1781/DESIGN.md)
+- Poster · [Shots 1666821788 · Captions Intro Text Fade Typing Emoji Pop Animation](../../references/1666821788/DESIGN.md)
 
 The onboarding sequence begins with a series of smooth text crossfades that introduce the app&#x27;s value proposition. A keyboard slides up, and simulated typing populates the prompt input. Tapping the action button triggers a blurred video card with a circular loading spinner that smoothly resolves into a sharp video preview. After customizing the environment and editing styles, a playful burst of heart emojis pops up from the bottom of the video frame with bouncy, staggered scaling.
 

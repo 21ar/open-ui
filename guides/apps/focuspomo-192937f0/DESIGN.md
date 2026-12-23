@@ -8,6 +8,8 @@
 
 Focuspomo helps people manage time and protect attention using pomodoro techniques. The interface uses horizontal ruler sliders, physics-based rolling mascots, and hold-to-stop gestures.
 
+**OpenUI reference:** 2019426584
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 17.48 s
@@ -16,25 +18,25 @@ Timer (4) · Button (3) · Illustration (3) · Slide (3) · Fade (2) · Logo (2)
 
 ## Input and response
 
-- [Shots 0558](../../shots/0558/DESIGN.md) · In the FocusPomo app, stopping an active focus session requires a deliberate hold gesture to prevent accidental cancellation.
-- [Shots 0565](../../shots/0565/DESIGN.md) · As the user scrubs through the ruler slider, the tomato mascot positioned above dynamically scales (grows and shrinks) and changes its facial expression to reflect the chosen duration (e.g., a tiny sprout for short times, a fully grown smiling tomato for longer durations).
-- [Shots 0566](../../shots/0566/DESIGN.md) · An onboarding flow guiding users through swipe gestures.
+- [Shots 1769857224](../../references/1769857224/DESIGN.md) · In the FocusPomo app, stopping an active focus session requires a deliberate hold gesture to prevent accidental cancellation.
+- [Shots 1256177599](../../references/1256177599/DESIGN.md) · As the user scrubs through the ruler slider, the tomato mascot positioned above dynamically scales (grows and shrinks) and changes its facial expression to reflect the chosen duration (e.g., a tiny sprout for short times, a fully grown smiling tomato for longer durations).
+- [Shots 1102465772](../../references/1102465772/DESIGN.md) · An onboarding flow guiding users through swipe gestures.
 
 ## Patterns to study
 
-### [FocusPomo Stopwatch Slider](../../shots/0565/DESIGN.md)
+### [FocusPomo Stopwatch Slider](../../references/1256177599/DESIGN.md)
 
 [<img src="../../../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/video.mp4)
 
 This interaction demonstrates a delightful horizontal timer picker. As the user scrubs through the ruler slider, the tomato mascot positioned above dynamically scales (grows and shrinks) and changes its facial expression to reflect the chosen duration (e.g., a tiny sprout for short times, a fully grown smiling tomato for longer durations). The slider features tactile snapping behavior, and switching to stopwatch mode slides the mascot away to reveal an explanatory text card.
 
-### [FocusPomo Swipe Gestures Onboarding](../../shots/0566/DESIGN.md)
+### [FocusPomo Swipe Gestures Onboarding](../../references/1102465772/DESIGN.md)
 
 [<img src="../../../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/video.mp4)
 
 An onboarding flow guiding users through swipe gestures. A blurred overlay with a hand cursor demonstrates swiping right for settings, left for calendar, and up for charts. Each gesture triggers a smooth sliding transition to reveal the target screen.
 
-### [FocusPomo Gyroscope](../../shots/0570/DESIGN.md)
+### [FocusPomo Gyroscope](../../references/1988532316/DESIGN.md)
 
 [<img src="../../../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/image-0.png" width="184" alt="Reference">](../../../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/video.mp4)
 
@@ -52,7 +54,7 @@ Frequently sampled colors across the clips include `#ECDFD7` `#FDFBFC` `#FAF0E2`
 
 ## All examples
 
-- [Shots 0570 · FocusPomo Gyroscope](../../shots/0570/DESIGN.md) · [Video](../../../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/video.mp4)
-- [Shots 0566 · FocusPomo Swipe Gestures Onboarding](../../shots/0566/DESIGN.md) · [Video](../../../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/video.mp4)
-- [Shots 0565 · FocusPomo Stopwatch Slider](../../shots/0565/DESIGN.md) · [Video](../../../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/video.mp4)
-- [Shots 0558 · FocusPomo Hold to Stop Interaction](../../shots/0558/DESIGN.md) · [Video](../../../library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/video.mp4)
+- [Shots 1988532316 · FocusPomo Gyroscope](../../references/1988532316/DESIGN.md) · [Video](../../../library/by-app/FocusPomo/shots/0570-focuspomo-gyroscope/video.mp4)
+- [Shots 1102465772 · FocusPomo Swipe Gestures Onboarding](../../references/1102465772/DESIGN.md) · [Video](../../../library/by-app/FocusPomo/shots/0566-focuspomo-swipe-gestures-onboarding/video.mp4)
+- [Shots 1256177599 · FocusPomo Stopwatch Slider](../../references/1256177599/DESIGN.md) · [Video](../../../library/by-app/FocusPomo/shots/0565-focuspomo-stopwatch-slider/video.mp4)
+- [Shots 1769857224 · FocusPomo Hold to Stop Interaction](../../references/1769857224/DESIGN.md) · [Video](../../../library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/video.mp4)

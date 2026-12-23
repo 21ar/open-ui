@@ -1,4 +1,4 @@
-# Shots 0111 · Citymapper Scroll to View Hidden Art · Poster
+# Shots 1497370029 · Citymapper Scroll to View Hidden Art · Poster
 
 <img src="../../../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0111 · Citymapper Scroll to View Hidden Art](../../shots/0111/DESIGN.md)
+- Poster · [Shots 1497370029 · Citymapper Scroll to View Hidden Art](../../references/1497370029/DESIGN.md)
 
 When scrolling down on the &#x27;outside our coverage&#x27; screen, the top header card slides out of view while a continuous vertical scroll reveals a sequence of playful, hand-drawn line-art illustrations. The illustrations depict a whimsical journey from city commuters down to subterranean layers, featuring trains, buses, sheep, skyscrapers, and underground creatures. The movement is directly bound to the user&#x27;s scroll gesture, transforming a standard empty state into an engaging, delightful brand moment.
 

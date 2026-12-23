@@ -1,4 +1,4 @@
-# Shots 0232 · Shazam Dynamic Island Listening · Poster
+# Shots 1361995344 · Shazam Dynamic Island Listening · Poster
 
 <img src="../../../library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0232 · Shazam Dynamic Island Listening](../../shots/0232/DESIGN.md)
+- Poster · [Shots 1361995344 · Shazam Dynamic Island Listening](../../references/1361995344/DESIGN.md)
 
 While Shazam listens in the background, the Dynamic Island displays an active state. The Shazam logo pulses with a circular ripple, while a blue multi-bar audio visualizer bounces dynamically to ambient sound. When a track is identified, the metadata (song title and artist) scrolls horizontally as a continuous ticker inside the compact player card, while the main app lyrics scroll vertically in sync.
 

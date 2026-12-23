@@ -1,4 +1,4 @@
-# Motion 108 · Omnui by Velvele · Poster
+# Motion 4002852962 · Omnui by Velvele · Poster
 
 <img src="../../../library/by-app/Omnui/motion/108-omnui-by-velvele/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 108 · Omnui by Velvele](../../motion/108/DESIGN.md)
+- Poster · [Motion 4002852962 · Omnui by Velvele](../../references/4002852962/DESIGN.md)
 
 Omnui&#x27;s brand system anchors on a bright canary yellow backdrop contrasted by bold black typography and a multi-node geometric logo mark. Across the presentation, organic fluid blob cutouts continuously morph to mask portrait photography, while glossy green 3D spheres drift and refract light inside framed poster displays. Subtle pixelated icons float over dark portraits, showcasing a tactile balance between high-end digital aesthetics and tactile print applications.
 

@@ -1,4 +1,4 @@
-# Shots 0201 · Canopi New Collection Add Items · Poster
+# Shots 1565335958 · Canopi New Collection Add Items · Poster
 
 <img src="../../../library/by-app/Canopi/shots/0201-canopi-new-collection-add-items/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0201 · Canopi New Collection Add Items](../../shots/0201/DESIGN.md)
+- Poster · [Shots 1565335958 · Canopi New Collection Add Items](../../references/1565335958/DESIGN.md)
 
 This interaction showcases a highly fluid and tactile card-based creation flow. Tapping on a card (like Tasks or Notes) triggers a seamless morphing transition where the card expands to fill the entire screen, changing background color and revealing contextual inputs. When exiting, the full-screen view shrinks back into a card, sliding into place within a horizontal stack. The right-hand menu items animate with subtle offsets, and the entire sequence uses spring physics to feel organic and responsive.
 

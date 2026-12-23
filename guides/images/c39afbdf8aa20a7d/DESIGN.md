@@ -1,4 +1,4 @@
-# Shots 1472 · Gleam Confetti Pop Animation · Poster
+# Shots 1041977395 · Gleam Confetti Pop Animation · Poster
 
 <img src="../../../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1472 · Gleam Confetti Pop Animation](../../shots/1472/DESIGN.md)
+- Poster · [Shots 1041977395 · Gleam Confetti Pop Animation](../../references/1041977395/DESIGN.md)
 
 Upon reaching the halfway milestone in an onboarding quiz, a central party horn illustration triggers a celebratory pop. Colorful confetti pieces, consisting of stars, squares, and specks, burst upwards and outward before gently tumbling, spinning, and drifting downward across the screen with natural gravity and fading away.
 

@@ -8,6 +8,8 @@
 
 The App Store lets users discover, explore, and download applications and games for iOS devices. The interactions use ambient looping motion and card expansion gestures.
 
+**OpenUI reference:** 2308643767
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 10.57 s
@@ -16,23 +18,23 @@ Apple (5) · Showcase (4) · Card (3) · Featured (3) · 3D (2) · Idle Animatio
 
 ## Input and response
 
-- [Shots 0331](../../shots/0331/DESIGN.md) · Tapping a featured card triggers a seamless morphing animation where the card expands to fill the screen, transitioning its rounded corners and scaling its hero image.
+- [Shots 1035001654](../../references/1035001654/DESIGN.md) · Tapping a featured card triggers a seamless morphing animation where the card expands to fill the screen, transitioning its rounded corners and scaling its hero image.
 
 ## Patterns to study
 
-### [Apple App Store Featured Card Morph](../../shots/0331/DESIGN.md)
+### [Apple App Store Featured Card Morph](../../references/1035001654/DESIGN.md)
 
 [<img src="../../../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/image-0.png" width="184" alt="Reference">](../../../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4)
 
 This interaction showcases the classic iOS App Store card transition. Tapping a featured card triggers a seamless morphing animation where the card expands to fill the screen, transitioning its rounded corners and scaling its hero image. The detailed content below the hero image slides up and fades in. A close button fades in at the top right. Tapping the close button or dragging down reverses the animation, shrinking the card back into its exact position in the scrollable feed with a highly responsive, springy physics-based motion.
 
-### [Apple App Store Arcade Previews](../../shots/0296/DESIGN.md)
+### [Apple App Store Arcade Previews](../../references/1607622919/DESIGN.md)
 
 [<img src="../../../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/image-0.png" width="184" alt="Reference">](../../../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/video.mp4)
 
 The hero carousel at the top of the Apple App Store Arcade tab automatically transitions between featured game cards. Each transition is a smooth horizontal slide where the outgoing card slides off-screen to the left while the incoming card slides in from the right. Once a card settles, its embedded video preview begins playing seamlessly, creating an engaging, dynamic showcase. The page indicator dots at the bottom of the card update in sync with the transition.
 
-### [Apple App Store Awards 2025 Video Animation](../../shots/1729/DESIGN.md)
+### [Apple App Store Awards 2025 Video Animation](../../references/1076874718/DESIGN.md)
 
 [<img src="../../../library/by-app/App%20Store/shots/1729-apple-app-store-awards-2025-video-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/App%20Store/shots/1729-apple-app-store-awards-2025-video-animation/video.mp4)
 
@@ -50,8 +52,8 @@ Frequently sampled colors across the clips include `#F2F2F3` `#000000` `#F2F3F3`
 
 ## All examples
 
-- [Shots 2188 · App Store Pool Store Page Header Asset Animation](../../shots/2188/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/video.mp4)
-- [Shots 2125 · Apple App Store App Page Header Asset Animation](../../shots/2125/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/video.mp4)
-- [Shots 1729 · Apple App Store Awards 2025 Video Animation](../../shots/1729/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/1729-apple-app-store-awards-2025-video-animation/video.mp4)
-- [Shots 0331 · Apple App Store Featured Card Morph](../../shots/0331/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4)
-- [Shots 0296 · Apple App Store Arcade Previews](../../shots/0296/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/video.mp4)
+- [Shots 1397614453 · App Store Pool Store Page Header Asset Animation](../../references/1397614453/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/video.mp4)
+- [Shots 1000380678 · Apple App Store App Page Header Asset Animation](../../references/1000380678/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/2125-apple-app-store-app-page-header-asset-animation/video.mp4)
+- [Shots 1076874718 · Apple App Store Awards 2025 Video Animation](../../references/1076874718/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/1729-apple-app-store-awards-2025-video-animation/video.mp4)
+- [Shots 1035001654 · Apple App Store Featured Card Morph](../../references/1035001654/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4)
+- [Shots 1607622919 · Apple App Store Arcade Previews](../../references/1607622919/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 1913 · CRED Voucher Claim Now Button Tap Interaction · Poster
+# Shots 1974075613 · CRED Voucher Claim Now Button Tap Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1913-cred-voucher-claim-now-button-tap-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1913 · CRED Voucher Claim Now Button Tap Interaction](../../shots/1913/DESIGN.md)
+- Poster · [Shots 1974075613 · CRED Voucher Claim Now Button Tap Interaction](../../references/1974075613/DESIGN.md)
 
 Upon tapping the &#x27;Claim Now&#x27; button, the button briefly scales down to acknowledge the press. Instantly, a green ticket shoots vertically out of the 3D gift box. The interface then transitions back to the rewards feed before fading to a dark, focused canvas. A miniature spinning ticket appears in the center, which then scales up and rotates in 3D space to reveal the final voucher card. A glossy light sweep runs across the voucher card to emphasize its premium feel, while supporting text fades in at the bottom.
 

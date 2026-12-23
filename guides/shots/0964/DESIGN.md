@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ABY](../../apps/aby-ae61fb02/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0964)
+[Open UI](../../../README.md) · [ABY](../../apps/aby-ae61fb02/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1427616630)
 
-# Shots 0964 · ABY Scratch Interaction Splash
+# Shots 1427616630 · ABY Scratch Interaction Splash
 
 [<img src="../../../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4)
 

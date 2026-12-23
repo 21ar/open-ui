@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0571)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1628342775)
 
-# Shots 0571 · Lake Mood Picker Interaction
+# Shots 1628342775 · Lake Mood Picker Interaction
 
 [<img src="../../../library/by-app/Lake/shots/0571-lake-mood-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/0571-lake-mood-picker-interaction/video.mp4)
 

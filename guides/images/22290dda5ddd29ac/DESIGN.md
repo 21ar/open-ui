@@ -1,4 +1,4 @@
-# Motion 175 · Powershop by Lovework Studio · Poster
+# Motion 4769784678 · Powershop by Lovework Studio · Poster
 
 <img src="../../../library/by-app/Powershop/motion/175-powershop-by-lovework-studio/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 175 · Powershop by Lovework Studio](../../motion/175/DESIGN.md)
+- Poster · [Motion 4769784678 · Powershop by Lovework Studio](../../references/4769784678/DESIGN.md)
 
 Powershop&#x27;s visual identity revolves around a smiling power icon, high-contrast hot pink and neon lime palette, and playful 3D household energy objects. Across the composition, the main mark blinks and radiates concentric shockwaves, social media carousel posts scroll continuously, and 3D inflatable forms bounce beneath bold poster typography.
 

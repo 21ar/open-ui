@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0209)
+[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1138816568)
 
-# Shots 0209 · Mindllama Get Started Breath
+# Shots 1138816568 · Mindllama Get Started Breath
 
 [<img src="../../../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/video.mp4)
 

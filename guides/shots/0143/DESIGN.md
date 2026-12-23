@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0143)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1946949677)
 
-# Shots 0143 · Retro Manual Page Flip Interaction
+# Shots 1946949677 · Retro Manual Page Flip Interaction
 
 [<img src="../../../library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/video.mp4)
 

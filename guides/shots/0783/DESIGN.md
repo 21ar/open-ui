@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0783)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1638718468)
 
-# Shots 0783 · Family QR Color Slider
+# Shots 1638718468 · Family QR Color Slider
 
 [<img src="../../../library/by-app/Family/shots/0783-family-qr-color-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0783-family-qr-color-slider/video.mp4)
 

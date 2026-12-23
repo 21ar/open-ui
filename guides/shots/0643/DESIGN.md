@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Strong](../../apps/strong-cf846870/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0643)
+[Open UI](../../../README.md) · [Strong](../../apps/strong-cf846870/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1024957013)
 
-# Shots 0643 · Strong Menu Interaction
+# Shots 1024957013 · Strong Menu Interaction
 
 [<img src="../../../library/by-app/Strong/shots/0643-strong-menu-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Strong/shots/0643-strong-menu-interaction/video.mp4)
 

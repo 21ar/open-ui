@@ -1,4 +1,4 @@
-# Shots 0503 · Speechify Add Document Sheet · Poster
+# Shots 1084018176 · Speechify Add Document Sheet · Poster
 
 <img src="../../../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0503 · Speechify Add Document Sheet](../../shots/0503/DESIGN.md)
+- Poster · [Shots 1084018176 · Speechify Add Document Sheet](../../references/1084018176/DESIGN.md)
 
 The interaction showcases a bottom sheet containing document creation and import options. The user scrolls up on the sheet to reveal additional import sources like Google Drive and Dropbox, which smoothly slide into view. Tapping the close button or swiping down slides the entire sheet down off-screen, revealing the primary landing screen with a prominent blue add button in the bottom navigation bar.
 

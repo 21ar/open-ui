@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0874)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1492078274)
 
-# Shots 0874 · Duolingo Duo Get Ready Transform
+# Shots 1492078274 · Duolingo Duo Get Ready Transform
 
 [<img src="../../../library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0874-duolingo-duo-get-ready-transform/video.mp4)
 

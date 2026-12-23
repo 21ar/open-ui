@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1811)
+[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1862119436)
 
-# Shots 1811 · Ben Journal Pull Down to Close Interaction
+# Shots 1862119436 · Ben Journal Pull Down to Close Interaction
 
 [<img src="../../../library/by-app/Ben%20Journal/shots/1811-ben-journal-pull-down-to-close-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ben%20Journal/shots/1811-ben-journal-pull-down-to-close-interaction/video.mp4)
 

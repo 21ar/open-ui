@@ -1,4 +1,4 @@
-# Shots 0736 · YouTube Premium Features Story · Poster
+# Shots 1528413169 · YouTube Premium Features Story · Poster
 
 <img src="../../../library/by-app/YouTube/shots/0736-youtube-premium-features-story/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0736 · YouTube Premium Features Story](../../shots/0736/DESIGN.md)
+- Poster · [Shots 1528413169 · YouTube Premium Features Story](../../references/1528413169/DESIGN.md)
 
 This onboarding flow uses a story-like format to introduce premium features. Tapping &#x27;Next&#x27; transitions between screens. The second screen features a full-screen video that smoothly shrinks and morphs into a floating mini-player within a mock app interface, demonstrating its functionality. The third screen transitions from a generic icon to a photo grid, then merges into a single stylized playlist cover. These dynamic, contextual animations visually explain each feature without relying solely on text.
 

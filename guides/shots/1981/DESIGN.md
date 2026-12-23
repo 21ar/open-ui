@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1981)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1430661930)
 
-# Shots 1981 · X Themed Like Animation
+# Shots 1430661930 · X Themed Like Animation
 
 [<img src="../../../library/by-app/X/shots/1981-x-themed-like-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/1981-x-themed-like-animation/video.mp4)
 

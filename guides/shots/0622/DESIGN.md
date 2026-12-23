@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0622)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1911427648)
 
-# Shots 0622 · Airbnb Listing Onboarding Amenities Home Animation
+# Shots 1911427648 · Airbnb Listing Onboarding Amenities Home Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/0622-airbnb-listing-onboarding-amenities-home-animation/video.mp4)
 

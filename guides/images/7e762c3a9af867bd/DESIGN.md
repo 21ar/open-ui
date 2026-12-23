@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Lyft](../../apps/lyft-de773d7e/DESIGN.md)
-- Supporting image · [Motion 078 · Lyft by Koto](../../motion/078/DESIGN.md)
+- Supporting image · [Motion 4593454112 · Lyft by Koto](../../references/4593454112/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

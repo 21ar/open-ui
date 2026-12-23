@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1774)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1091848846)
 
-# Shots 1774 · Swiggy How India Swiggy&#x27;d 2025 Correct Answer Animation
+# Shots 1091848846 · Swiggy How India Swiggy&#x27;d 2025 Correct Answer Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1774-swiggy-how-india-swiggy-d-2025-correct-answer-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1774-swiggy-how-india-swiggy-d-2025-correct-answer-animation/video.mp4)
 

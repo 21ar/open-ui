@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-056)
+[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3706077884)
 
-# App Sites 056 · Shop 3D Illustration Timed Carousel Interaction
+# App Sites 3706077884 · Shop 3D Illustration Timed Carousel Interaction
 
 [<img src="../../../library/by-app/Shop/appsites/056-shop-3d-illustration-timed-carousel-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Shop/appsites/056-shop-3d-illustration-timed-carousel-interaction/video.mp4)
 

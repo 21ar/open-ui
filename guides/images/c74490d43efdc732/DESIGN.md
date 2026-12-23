@@ -1,4 +1,4 @@
-# Shots 2195 · Opal Streak Animation · Poster
+# Shots 1057981389 · Opal Streak Animation · Poster
 
 <img src="../../../library/by-app/Opal/shots/2195-opal-streak-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2195 · Opal Streak Animation](../../shots/2195/DESIGN.md)
+- Poster · [Shots 1057981389 · Opal Streak Animation](../../references/1057981389/DESIGN.md)
 
 A streak modal screen in the Opal app showcases a 1-day focus streak reward. The central flame graphic features an organic, looping idle animation with glowing inner light and soft upward movement that mimics flickering fire, bringing life to the achievement card.
 

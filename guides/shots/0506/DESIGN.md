@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Breathwrk](../../apps/breathwrk-c71323d9/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0506)
+[Open UI](../../../README.md) · [Breathwrk](../../apps/breathwrk-c71323d9/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1904342573)
 
-# Shots 0506 · Breathwrk Loading Animation
+# Shots 1904342573 · Breathwrk Loading Animation
 
 [<img src="../../../library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/video.mp4)
 

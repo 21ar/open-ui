@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0219)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1087415773)
 
-# Shots 0219 · Apple Music Sing
+# Shots 1087415773 · Apple Music Sing
 
 [<img src="../../../library/by-app/Music/shots/0219-apple-music-sing/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/0219-apple-music-sing/video.mp4)
 

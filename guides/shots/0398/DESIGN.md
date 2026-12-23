@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Carrot](../../apps/carrot-617fec0e/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0398)
+[Open UI](../../../README.md) · [Carrot](../../apps/carrot-617fec0e/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1615534528)
 
-# Shots 0398 · Carrot Intro
+# Shots 1615534528 · Carrot Intro
 
 [<img src="../../../library/by-app/Carrot/shots/0398-carrot-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Carrot/shots/0398-carrot-intro/video.mp4)
 

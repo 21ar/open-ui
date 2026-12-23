@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1075)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1390799828)
 
-# Shots 1075 · Zomato Intro Card Swipe Animation
+# Shots 1390799828 · Zomato Intro Card Swipe Animation
 
 [<img src="../../../library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/1075-zomato-intro-card-swipe-animation/video.mp4)
 

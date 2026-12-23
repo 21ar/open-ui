@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ferrari Luce](../../apps/ferrari-luce-7306039f/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-067)
+[Open UI](../../../README.md) · [Ferrari Luce](../../apps/ferrari-luce-7306039f/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3325970406)
 
-# App Sites 067 · Ferrari Luce Multigraph Tabs Fade Interaction
+# App Sites 3325970406 · Ferrari Luce Multigraph Tabs Fade Interaction
 
 [<img src="../../../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1674)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1455175304)
 
-# Shots 1674 · Brilliant Koji Mascot Perfect Score Animation
+# Shots 1455175304 · Brilliant Koji Mascot Perfect Score Animation
 
 [<img src="../../../library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/1674-brilliant-koji-mascot-perfect-score-animation/video.mp4)
 

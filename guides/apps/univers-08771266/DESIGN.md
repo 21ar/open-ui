@@ -14,7 +14,7 @@ Brand Identity (1) · Brand Strategy (1) · Climate & Sustainability (1) · Moti
 
 ## Patterns to study
 
-### [Univers by Pentagram](../../motion/072/DESIGN.md)
+### [Univers by Pentagram](../../references/4762110677/DESIGN.md)
 
 [<img src="../../../library/by-app/Univers/motion/072-univers-by-pentagram/image-2.png" width="184" alt="Reference">](../../../library/by-app/Univers/motion/072-univers-by-pentagram/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#1D1D1D` `#1E1E1E`
 
 ## All examples
 
-- [Motion 072 · Univers by Pentagram](../../motion/072/DESIGN.md) · [Video](../../../library/by-app/Univers/motion/072-univers-by-pentagram/video.mp4)
+- [Motion 4762110677 · Univers by Pentagram](../../references/4762110677/DESIGN.md) · [Video](../../../library/by-app/Univers/motion/072-univers-by-pentagram/video.mp4)

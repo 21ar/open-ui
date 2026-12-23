@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1333)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1723227535)
 
-# Shots 1333 · Airbnb 3D Card Payment Animation
+# Shots 1723227535 · Airbnb 3D Card Payment Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/1333-airbnb-3d-card-payment-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1333-airbnb-3d-card-payment-animation/video.mp4)
 

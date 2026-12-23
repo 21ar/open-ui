@@ -1,4 +1,4 @@
-# Shots 1708 · Corner Splash Intro Animation · Poster
+# Shots 1140476141 · Corner Splash Intro Animation · Poster
 
 <img src="../../../library/by-app/Corner/shots/1708-corner-splash-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1708 · Corner Splash Intro Animation](../../shots/1708/DESIGN.md)
+- Poster · [Shots 1140476141 · Corner Splash Intro Animation](../../references/1140476141/DESIGN.md)
 
 The onboarding sequence begins with a 3D metallic balloon logo floating against a blue sky, accompanied by falling whimsical objects. A rapid camera zoom plunges the viewer through the sky into a blurred map interface where interactive-looking stickers and tennis balls drop from above with bouncy physics, building a personalized collage. The camera then reverses, zooming back out to the sky and the central logo, which settles with a soft bounce before cycling through minimalist value propositions and revealing a primary call-to-action button.
 

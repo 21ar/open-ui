@@ -1,4 +1,4 @@
-# App Sites 022 · Atlas Card 3D Reveal Globe Animation · Poster
+# App Sites 3186999531 · Atlas Card 3D Reveal Globe Animation · Poster
 
 <img src="../../../library/by-app/Atlas%20Card/appsites/022-atlas-card-3d-reveal-globe-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 022 · Atlas Card 3D Reveal Globe Animation](../../appsites/022/DESIGN.md)
+- Poster · [App Sites 3186999531 · Atlas Card 3D Reveal Globe Animation](../../references/3186999531/DESIGN.md)
 
 On loading the Atlas Card landing page, a floating 3D credit card animates downward from the top logo icon. As it moves into the central hero section, it rotates in 3D space with subtle environmental lighting and reflections across its surface, coming to a gentle float above a dark, illuminated view of Earth from space.
 

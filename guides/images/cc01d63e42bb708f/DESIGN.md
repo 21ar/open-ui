@@ -1,4 +1,4 @@
-# Shots 1697 · Namma Yatri Book Cab 3D Animation · Poster
+# Shots 1373445134 · Namma Yatri Book Cab 3D Animation · Poster
 
 <img src="../../../library/by-app/Namma%20Yatri/shots/1697-namma-yatri-book-cab-3d-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1697 · Namma Yatri Book Cab 3D Animation](../../shots/1697/DESIGN.md)
+- Poster · [Shots 1373445134 · Namma Yatri Book Cab 3D Animation](../../references/1373445134/DESIGN.md)
 
 On the map screen, a 3D auto-rickshaw illustration sits on the route. After a brief delay, a speech-bubble tooltip springs into view above the vehicle to prompt a booking.
 

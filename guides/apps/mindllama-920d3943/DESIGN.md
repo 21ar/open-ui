@@ -8,6 +8,8 @@
 
 Mindllama is a health and fitness app that provides calming sounds, guided breathing, and daily characters for users to de-stress. Interactions include a circular streak progress ring, a text reveal with shimmering particles, and an expanding llama mascot for breathing exercises.
 
+**OpenUI reference:** 2684380497
+
 ## Interaction vocabulary
 
 6 distinct recordings · median clip length 5.51 s
@@ -16,26 +18,26 @@ Fade (5) · Tap (5) · Illustration (4) · Onboarding (4) · Button (3) · Card 
 
 ## Input and response
 
-- [Shots 0208](../../shots/0208/DESIGN.md) · Tapping the primary button prompts the iOS system notification permission.
-- [Shots 0210](../../shots/0210/DESIGN.md) · Tapping a card triggers a smooth transition where a colorful, custom-illustrated background fades and expands into view, replacing the dark state.
-- [Shots 0211](../../shots/0211/DESIGN.md) · The interaction begins with a tap on the &#x27;Take 1 breath&#x27; button, which dims the screen and drops the llama mascot out of view to start a countdown.
-- [Shots 0212](../../shots/0212/DESIGN.md) · The top navigation bar features subtle icon state transitions when tapped, shifting from a moon to a checkmark and then a numbered badge.
+- [Shots 1813268301](../../references/1813268301/DESIGN.md) · Tapping the primary button prompts the iOS system notification permission.
+- [Shots 1597036688](../../references/1597036688/DESIGN.md) · Tapping a card triggers a smooth transition where a colorful, custom-illustrated background fades and expands into view, replacing the dark state.
+- [Shots 1691445763](../../references/1691445763/DESIGN.md) · The interaction begins with a tap on the &#x27;Take 1 breath&#x27; button, which dims the screen and drops the llama mascot out of view to start a countdown.
+- [Shots 1036995372](../../references/1036995372/DESIGN.md) · The top navigation bar features subtle icon state transitions when tapped, shifting from a moon to a checkmark and then a numbered badge.
 
 ## Patterns to study
 
-### [Mindllama Mindful Reminders](../../shots/0208/DESIGN.md)
+### [Mindllama Mindful Reminders](../../references/1813268301/DESIGN.md)
 
 [<img src="../../../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/video.mp4)
 
 The onboarding experience of Mindllama features a card carousel with cute mascot illustrations and mindful quotes. Swiping between cards triggers a smooth, springy horizontal slide. Tapping the primary button prompts the iOS system notification permission. Upon interaction, a paywall screen slides up from the bottom with a bouncy spring overshoot, introducing pricing options and character previews.
 
-### [Mindllama Get Started Breath](../../shots/0209/DESIGN.md)
+### [Mindllama Get Started Breath](../../references/1138816568/DESIGN.md)
 
 [<img src="../../../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/video.mp4)
 
 The onboarding screen features an auto-playing slideshow that showcases different use cases. Each slide transition triggers a text change with a smooth crossfade and color shift, accompanied by a cute mascot (sheep, koala, tiger) rising up from the bottom of a rounded card frame. Once fully visible, the mascot performs a gentle breathing animation (scaling up and down) before sliding back down to reveal the next character.
 
-### [Mindllama Streak](../../shots/0239/DESIGN.md)
+### [Mindllama Streak](../../references/1732880135/DESIGN.md)
 
 [<img src="../../../library/by-app/Mindllama/shots/0239-mindllama-streak/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mindllama/shots/0239-mindllama-streak/video.mp4)
 
@@ -53,9 +55,9 @@ Frequently sampled colors across the clips include `#050229` `#100F58` `#070533`
 
 ## All examples
 
-- [Shots 0239 · Mindllama Streak](../../shots/0239/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0239-mindllama-streak/video.mp4)
-- [Shots 0212 · Mindllama Sparkle Text Effect](../../shots/0212/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0212-mindllama-sparkle-text-effect/video.mp4)
-- [Shots 0211 · Mindllama Deep Breath](../../shots/0211/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/video.mp4)
-- [Shots 0210 · Mindllama Choose Goals](../../shots/0210/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0210-mindllama-choose-goals/video.mp4)
-- [Shots 0209 · Mindllama Get Started Breath](../../shots/0209/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/video.mp4)
-- [Shots 0208 · Mindllama Mindful Reminders](../../shots/0208/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/video.mp4)
+- [Shots 1732880135 · Mindllama Streak](../../references/1732880135/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0239-mindllama-streak/video.mp4)
+- [Shots 1036995372 · Mindllama Sparkle Text Effect](../../references/1036995372/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0212-mindllama-sparkle-text-effect/video.mp4)
+- [Shots 1691445763 · Mindllama Deep Breath](../../references/1691445763/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0211-mindllama-deep-breath/video.mp4)
+- [Shots 1597036688 · Mindllama Choose Goals](../../references/1597036688/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0210-mindllama-choose-goals/video.mp4)
+- [Shots 1138816568 · Mindllama Get Started Breath](../../references/1138816568/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0209-mindllama-get-started-breath/video.mp4)
+- [Shots 1813268301 · Mindllama Mindful Reminders](../../references/1813268301/DESIGN.md) · [Video](../../../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/video.mp4)

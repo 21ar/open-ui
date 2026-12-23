@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4"><img src="../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-interface-craft-d6ebb53b.md"><strong>Interface Craft</strong></a><br><a href="../browse/appsites.md#entry-045">Interface Craft Card Stack Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4"><img src="../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-interface-craft-d6ebb53b.md"><strong>Interface Craft</strong></a><br><a href="../browse/appsites.md#entry-3925722292">Interface Craft Card Stack Swipe Interaction</a></td></tr>
 </table>
 

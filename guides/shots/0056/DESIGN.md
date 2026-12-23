@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-0056)
+[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1054564342)
 
-# Shots 0056 · Mymind Serendipity Waitlist
+# Shots 1054564342 · Mymind Serendipity Waitlist
 
 [<img src="../../../library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/video.mp4)
 

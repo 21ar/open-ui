@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Shader](../../apps/shader-b6ddacb5/DESIGN.md)
-- Supporting image · [App Sites 079 · Shader Paper Shred Scroll Parallax Interaction](../../appsites/079/DESIGN.md)
+- Supporting image · [App Sites 3674018822 · Shader Paper Shred Scroll Parallax Interaction](../../references/3674018822/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

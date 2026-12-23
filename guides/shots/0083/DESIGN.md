@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0083)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1928132682)
 
-# Shots 0083 · Gentler Streak Monthly Recap Detail
+# Shots 1928132682 · Gentler Streak Monthly Recap Detail
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0083-gentler-streak-monthly-recap-detail/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0083-gentler-streak-monthly-recap-detail/video.mp4)
 

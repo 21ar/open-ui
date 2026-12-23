@@ -8,6 +8,8 @@
 
 Watch is a utility app for pairing and managing an Apple Watch from an iPhone. The camera scan interaction uses color changes and bottom sheet transitions to confirm setup.
 
+**OpenUI reference:** 2384664892
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 10.40 s
@@ -16,11 +18,11 @@ Apple (1) · Bottom Sheet (1) · Color (1) · Fade (1) · Get Started (1) · Glo
 
 ## Input and response
 
-- [Shots 1647](../../shots/1647/DESIGN.md) · Starting from the Apple Watch setup onboarding screen, tapping the button opens a live camera view with a yellow rounded square bounding box.
+- [Shots 1866481142](../../references/1866481142/DESIGN.md) · Starting from the Apple Watch setup onboarding screen, tapping the button opens a live camera view with a yellow rounded square bounding box.
 
 ## Patterns to study
 
-### [Watch Setup Apple Watch Camera Scan Interaction](../../shots/1647/DESIGN.md)
+### [Watch Setup Apple Watch Camera Scan Interaction](../../references/1866481142/DESIGN.md)
 
 [<img src="../../../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000000` `#101111` `#3D4043`
 
 ## All examples
 
-- [Shots 1647 · Watch Setup Apple Watch Camera Scan Interaction](../../shots/1647/DESIGN.md) · [Video](../../../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/video.mp4)
+- [Shots 1866481142 · Watch Setup Apple Watch Camera Scan Interaction](../../references/1866481142/DESIGN.md) · [Video](../../../library/by-app/Watch/shots/1647-watch-setup-apple-watch-camera-scan-interaction/video.mp4)

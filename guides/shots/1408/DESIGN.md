@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1408)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1844168648)
 
-# Shots 1408 · Duolingo Lesson Complete Head Explode Animation
+# Shots 1844168648 · Duolingo Lesson Complete Head Explode Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1408-duolingo-lesson-complete-head-explode-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1408-duolingo-lesson-complete-head-explode-animation/video.mp4)
 

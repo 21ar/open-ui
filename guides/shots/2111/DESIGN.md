@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-2111)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1668542910)
 
-# Shots 2111 · Revolut Splash Intro Video Sequence
+# Shots 1668542910 · Revolut Splash Intro Video Sequence
 
 [<img src="../../../library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/2111-revolut-splash-intro-video-sequence/video.mp4)
 

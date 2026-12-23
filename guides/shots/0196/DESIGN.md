@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waze](../../apps/waze-e8fdcb08/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-0196)
+[Open UI](../../../README.md) · [Waze](../../apps/waze-e8fdcb08/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1435237620)
 
-# Shots 0196 · Waze Roadside Help
+# Shots 1435237620 · Waze Roadside Help
 
 [<img src="../../../library/by-app/Waze/shots/0196-waze-roadside-help/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waze/shots/0196-waze-roadside-help/video.mp4)
 

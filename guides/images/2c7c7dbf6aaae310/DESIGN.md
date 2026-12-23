@@ -1,4 +1,4 @@
-# Shots 1099 · Queue Subscribed Logo Flip Animation · Poster
+# Shots 1707062919 · Queue Subscribed Logo Flip Animation · Poster
 
 <img src="../../../library/by-app/Queue/shots/1099-queue-subscribed-logo-flip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1099 · Queue Subscribed Logo Flip Animation](../../shots/1099/DESIGN.md)
+- Poster · [Shots 1707062919 · Queue Subscribed Logo Flip Animation](../../references/1707062919/DESIGN.md)
 
 The podcast artwork card in the top-left corner reacts to device movement using a gyroscope-driven 3D tilt effect. As the card rotates on its X and Y axes, the layers within the artwork shift slightly to create a sense of depth (parallax). A soft, glossy light reflection sweeps across the surface of the card in response to the tilt, enhancing its tactile, skeuomorphic quality and making the interface feel alive and premium.
 

@@ -102,7 +102,7 @@ grid.onclick=e=>{
  $('#detail').innerHTML='<video autoplay controls playsinline loop poster="'+url(r.p)+'" src="'+url(r.v)+'"></video><aside>'+icon(r.n)+'<button id="related">'+esc(r.n)+'</button><small>'+sections[r.k]+' · Ref '+esc(r.reference_code||r.id)+' · '+r.w+' × '+r.h+'</small><h2>'+esc(r.t)+'</h2><p>'+esc(r.d)+'</p><div class="frames">'+r.frames.map(p=>'<a href="'+url(p)+'" target="_blank"><img alt="Storyboard frame" src="'+url(p)+'"></a>').join('')+'</div>'+[r.psy&&'Psychology',r.impact&&'Impacts'].map((x,i)=>x?'<strong>'+x+'</strong><p>'+esc(i?r.impact:r.psy)+'</p>':'').join('')+'<p>'+esc([r.c,...r.tags].filter(Boolean).join(' · '))+'</p><a href="'+url(r.v)+'" download>Download video ↓</a>'+(r.code?'<a href="'+url(r.code)+'" download>Swift source ↓</a>':'')+'</aside>'
  const docs='https://github.com/21ar/open-ui/blob/main/guides/'
  const aside=$('#detail aside')
- for(const [title,path] of [['Design guide',r.k+'/'+r.id],['App guide','apps/'+guidePaths[r.n]]]){
+ for(const [title,path] of [['Design guide','references/'+r.reference_code],['App guide','apps/'+guidePaths[r.n]]]){
   const a=document.createElement('a')
   a.href=docs+path+'/DESIGN.md'
   a.textContent=title+' ↗'
@@ -113,7 +113,7 @@ grid.onclick=e=>{
  const copy=document.createElement('button')
  copy.textContent='Copy AI prompt'
  copy.onclick=async()=>{
-  const message='Use GitHub repo 21ar/open-ui. Read AI.md and guides/'+r.k+'/'+r.id+'/DESIGN.md. Study the recording and build an original version of '+r.t+' in my project. Use existing components, handle cancellation and reduced motion, and test keyboard and touch input.'
+  const message='Use GitHub repo 21ar/open-ui. Read AI.md and guides/references/'+r.reference_code+'/DESIGN.md. Study the recording and build an original version of '+r.t+' in my project. Use existing components, handle cancellation and reduced motion, and test keyboard and touch input.'
   try {await navigator.clipboard.writeText(message);copy.textContent='Copied ✓'}
   catch {const box=document.createElement('textarea');box.value=message;aside.append(box);box.select()}
  }

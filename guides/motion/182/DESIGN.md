@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blank Street](../../apps/blank-street-413e0226/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-182)
+[Open UI](../../../README.md) · [Blank Street](../../apps/blank-street-413e0226/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-4057770435)
 
-# Motion 182 · Blank Street by Wolff Olins
+# Motion 4057770435 · Blank Street by Wolff Olins
 
 [<img src="../../../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/image-2.png" width="260" alt="Reference">](../../../library/by-app/Blank%20Street/motion/182-blank-street-by-brand-strategy-and-more/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-0736)
+[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1528413169)
 
-# Shots 0736 · YouTube Premium Features Story
+# Shots 1528413169 · YouTube Premium Features Story
 
 [<img src="../../../library/by-app/YouTube/shots/0736-youtube-premium-features-story/image-0.png" width="260" alt="Reference">](../../../library/by-app/YouTube/shots/0736-youtube-premium-features-story/video.mp4)
 

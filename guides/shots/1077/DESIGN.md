@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1077)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1551197572)
 
-# Shots 1077 · Revolut Trust Hero Animation
+# Shots 1551197572 · Revolut Trust Hero Animation
 
 [<img src="../../../library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1077-revolut-trust-hero-animation/video.mp4)
 

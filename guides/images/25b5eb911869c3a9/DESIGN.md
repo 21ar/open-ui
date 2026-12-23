@@ -1,4 +1,4 @@
-# Shots 0460 · Breathwrk Onboarding · Poster
+# Shots 1632231542 · Breathwrk Onboarding · Poster
 
 <img src="../../../library/by-app/Breathwrk/shots/0460-breathwrk-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0460 · Breathwrk Onboarding](../../shots/0460/DESIGN.md)
+- Poster · [Shots 1632231542 · Breathwrk Onboarding](../../references/1632231542/DESIGN.md)
 
 The onboarding flow begins with a dynamic typewriter effect that spells out the welcome message. Tapping the prominent &#x27;Start&#x27; button triggers a smooth transition into the breathing exercise. A central circle expands and contracts rhythmically to guide the user&#x27;s breathing. During the inhale phase, the circle scales up while concentric rings radiate outwards, visualizing the breath intake. During the exhale phase, the circle scales down smoothly. A subtle progress bar at the bottom tracks the exercise duration.
 

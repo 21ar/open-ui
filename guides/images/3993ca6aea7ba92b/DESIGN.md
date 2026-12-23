@@ -1,4 +1,4 @@
-# Shots 2126 · Plasma Duo Style Bottom Sheet Open Interaction · Poster
+# Shots 1439893651 · Plasma Duo Style Bottom Sheet Open Interaction · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2126-plasma-duo-style-bottom-sheet-open-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2126 · Plasma Duo Style Bottom Sheet Open Interaction](../../shots/2126/DESIGN.md)
+- Poster · [Shots 1439893651 · Plasma Duo Style Bottom Sheet Open Interaction](../../references/1439893651/DESIGN.md)
 
 Tapping an offer card on the dashboard triggers a fluid transition where the card expands and morphs into a full detailed bottom sheet view. The background elements dim and blur seamlessly, while the modal uses refined spring physics to settle into place, presenting clear call-to-action details.
 

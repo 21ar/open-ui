@@ -1,4 +1,4 @@
-# Shots 0840 · Google Chrome Drag Tabs to Arrange Interaction · Poster
+# Shots 1405450282 · Google Chrome Drag Tabs to Arrange Interaction · Poster
 
 <img src="../../../library/by-app/Chrome/shots/0840-google-chrome-drag-tabs-to-arrange-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0840 · Google Chrome Drag Tabs to Arrange Interaction](../../shots/0840/DESIGN.md)
+- Poster · [Shots 1405450282 · Google Chrome Drag Tabs to Arrange Interaction](../../references/1405450282/DESIGN.md)
 
 In Google Chrome&#x27;s tab switcher, users can long-press and drag a tab card to rearrange its position within the grid. Upon holding, the selected tab lifts up with a subtle scale and shadow effect to indicate it is active. As it is dragged across the screen, the surrounding tabs dynamically slide and shift to preview their new positions. When the tab is released, it snaps smoothly into place with a subtle spring-like settling motion.
 

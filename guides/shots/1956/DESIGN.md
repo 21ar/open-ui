@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1956)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1338401506)
 
-# Shots 1956 · Duolingo Chess Matches Mascot Animation
+# Shots 1338401506 · Duolingo Chess Matches Mascot Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/video.mp4)
 

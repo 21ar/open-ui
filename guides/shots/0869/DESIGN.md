@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unwind](../../apps/unwind-2396add8/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0869)
+[Open UI](../../../README.md) · [Unwind](../../apps/unwind-2396add8/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1179015704)
 
-# Shots 0869 · Unwind Session Finished Scene Animation
+# Shots 1179015704 · Unwind Session Finished Scene Animation
 
 [<img src="../../../library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unwind/shots/0869-unwind-session-finished-scene-animation/video.mp4)
 

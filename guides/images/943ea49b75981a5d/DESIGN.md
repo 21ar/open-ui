@@ -1,4 +1,4 @@
-# Shots 0405 · Klima Splash Background Shuffle · Poster
+# Shots 1872701209 · Klima Splash Background Shuffle · Poster
 
 <img src="../../../library/by-app/Klima/shots/0405-klima-splash-background-shuffle/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0405 · Klima Splash Background Shuffle](../../shots/0405/DESIGN.md)
+- Poster · [Shots 1872701209 · Klima Splash Background Shuffle](../../references/1872701209/DESIGN.md)
 
 Upon launching, the app displays a lush, looping nature video as a background with a centered logo. Tapping anywhere on the screen triggers a smooth crossfade to a new background video of misty forests, while the &#x27;Tap to start&#x27; prompt fades out and the primary onboarding buttons slide up from the bottom with a gentle ease-out transition.
 

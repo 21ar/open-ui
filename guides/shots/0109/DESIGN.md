@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-0109)
+[Open UI](../../../README.md) · [Netflix](../../apps/netflix-ca024fd6/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1039538186)
 
-# Shots 0109 · Netflix New and Hot List View
+# Shots 1039538186 · Netflix New and Hot List View
 
 [<img src="../../../library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/image-0.png" width="260" alt="Reference">](../../../library/by-app/Netflix/shots/0109-netflix-new-and-hot-list-view/video.mp4)
 

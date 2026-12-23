@@ -1,4 +1,4 @@
-# Shots 1719 · Bevel Activity Icons Morph to List Interaction · Poster
+# Shots 1182601795 · Bevel Activity Icons Morph to List Interaction · Poster
 
 <img src="../../../library/by-app/Bevel/shots/1719-bevel-activity-icons-morph-to-list-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1719 · Bevel Activity Icons Morph to List Interaction](../../shots/1719/DESIGN.md)
+- Poster · [Shots 1182601795 · Bevel Activity Icons Morph to List Interaction](../../references/1182601795/DESIGN.md)
 
 In this onboarding setup step, tapping the &#x27;Continue&#x27; button triggers a seamless shared-element transition. The four central activity icons morph from a compact 2x2 grid layout into a vertical list. As they move to their new positions, the corresponding text labels, descriptions, and radio buttons fade and slide in next to them. The &#x27;Continue&#x27; button at the bottom smoothly transitions into an &#x27;Update&#x27; button, completing the layout change with a subtle spring settling effect.
 

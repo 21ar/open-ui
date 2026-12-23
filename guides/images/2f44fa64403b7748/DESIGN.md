@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Joby Aviation](../../apps/joby-aviation-b848d035/DESIGN.md)
-- Supporting image · [Motion 023 · Joby Aviation by TinyWins](../../motion/023/DESIGN.md)
+- Supporting image · [Motion 4496788375 · Joby Aviation by TinyWins](../../references/4496788375/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

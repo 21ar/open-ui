@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Omega Yeast](../../apps/omega-yeast-df8e73c5/DESIGN.md)
-- Supporting image · [Motion 107 · Omega Yeast by Love and Money](../../motion/107/DESIGN.md)
+- Supporting image · [Motion 4894027840 · Omega Yeast by Love and Money](../../references/4894027840/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

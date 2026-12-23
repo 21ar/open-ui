@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [PhonePe](../../apps/phonepe-1590c80f/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1168)
+[Open UI](../../../README.md) · [PhonePe](../../apps/phonepe-1590c80f/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1396779279)
 
-# Shots 1168 · PhonePe Intro Onboarding Animation
+# Shots 1396779279 · PhonePe Intro Onboarding Animation
 
 [<img src="../../../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/PhonePe/shots/1168-phonepe-intro-onboarding-animation/video.mp4)
 

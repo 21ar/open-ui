@@ -1,4 +1,4 @@
-# Shots 0751 · Mist Angry Switch Interaction · Poster
+# Shots 1773018115 · Mist Angry Switch Interaction · Poster
 
 <img src="../../../library/by-app/Mist/shots/0751-mist-angry-switch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0751 · Mist Angry Switch Interaction](../../shots/0751/DESIGN.md)
+- Poster · [Shots 1773018115 · Mist Angry Switch Interaction](../../references/1773018115/DESIGN.md)
 
 This playful interaction features a retro CRT-style display that reacts to random button presses. The screen violently shakes and glitches in bright red, accompanied by a rapid, letter-by-letter typing animation that delivers a humorous warning message.
 

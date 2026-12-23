@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0128-monopoly-go-event-rewards/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0128-monopoly-go-event-rewards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-40.md#entry-0128">Monopoly Go Event Rewards</a></td><td width="33%" valign="top"><a href="../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/video.mp4"><img src="../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qatar-airways-ecd28592.md"><strong>Qatar Airways</strong></a><br><a href="../browse/shots-40.md#entry-0131">Qatar Airways Home Cards Section</a></td><td width="33%" valign="top"><a href="../library/by-app/Plays/shots/0132-plays-splash/video.mp4"><img src="../library/by-app/Plays/shots/0132-plays-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plays-a6bc73a2.md"><strong>Plays</strong></a><br><a href="../browse/shots-40.md#entry-0132">Plays Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4"><img src="../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bears-gratitude-99806864.md"><strong>Bears Gratitude</strong></a><br><a href="../browse/shots-40.md#entry-0134">Bears Gratitude Tap Left Right Tips</a></td><td width="33%" valign="top"><a href="../library/by-app/Patreon/shots/0135-patreon-splash/video.mp4"><img src="../library/by-app/Patreon/shots/0135-patreon-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-patreon-67fef93d.md"><strong>Patreon</strong></a><br><a href="../browse/shots-40.md#entry-0135">Patreon Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Olympics/shots/0136-olympics-splash/video.mp4"><img src="../library/by-app/Olympics/shots/0136-olympics-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-olympics-63cbec71.md"><strong>Olympics</strong></a><br><a href="../browse/shots-40.md#entry-0136">Olympics Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4"><img src="../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ahead-f7792d30.md"><strong>Ahead</strong></a><br><a href="../browse/shots-40.md#entry-0137">Ahead Splash and Promise</a></td><td width="33%" valign="top"><a href="../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4"><img src="../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trading-view-39fca635.md"><strong>Trading View</strong></a><br><a href="../browse/shots-40.md#entry-0138">Trading View Stock Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/video.mp4"><img src="../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ahead-f7792d30.md"><strong>Ahead</strong></a><br><a href="../browse/shots-40.md#entry-0142">Ahead Onboarding Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/video.mp4"><img src="../library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-40.md#entry-0143">Retro Manual Page Flip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dice/shots/0144-dice-splash/video.mp4"><img src="../library/by-app/Dice/shots/0144-dice-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dice-7927f138.md"><strong>Dice</strong></a><br><a href="../browse/shots-40.md#entry-0144">Dice Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-40.md#entry-0146">How We Feel Tools Card</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4"><img src="../library/by-app/Home/shots/0148-apple-home-lamp-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-home-70f8bb9a.md"><strong>Home</strong></a><br><a href="../browse/shots-40.md#entry-0148">Apple Home Lamp Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0149-monopoly-go-free-gift/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0149-monopoly-go-free-gift/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-40.md#entry-0149">Monopoly Go Free Gift</a></td><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-40.md#entry-0151">How We Feel Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-40.md#entry-0152">How We Feel Emotion Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Clay/shots/0154-clay-splash/video.mp4"><img src="../library/by-app/Clay/shots/0154-clay-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clay-e00d5664.md"><strong>Clay</strong></a><br><a href="../browse/shots-40.md#entry-0154">Clay Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4"><img src="../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alfread-44f9e176.md"><strong>Alfread</strong></a><br><a href="../browse/shots-40.md#entry-0155">Alfread Articles Per Week Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4"><img src="../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alfread-44f9e176.md"><strong>Alfread</strong></a><br><a href="../browse/shots-40.md#entry-0156">Alfread Left Right Cards Swipe Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4"><img src="../library/by-app/Alfread/shots/0158-alfread-streak-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alfread-44f9e176.md"><strong>Alfread</strong></a><br><a href="../browse/shots-40.md#entry-0158">Alfread Streak Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-40.md#entry-0159">Not Boring Vibes Permissions</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-40.md#entry-0160">Not Boring Vibes Time Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Habits/shots/0161-not-boring-habits-onboarding/video.mp4"><img src="../library/by-app/Not%20Boring%20Habits/shots/0161-not-boring-habits-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-habits-e22db8d3.md"><strong>Not Boring Habits</strong></a><br><a href="../browse/shots-40.md#entry-0161">Not Boring Habits Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-40.md#entry-0162">Not Boring Vibes Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0128-monopoly-go-event-rewards/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0128-monopoly-go-event-rewards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-40.md#entry-1152666142">Monopoly Go Event Rewards</a></td><td width="33%" valign="top"><a href="../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/video.mp4"><img src="../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qatar-airways-ecd28592.md"><strong>Qatar Airways</strong></a><br><a href="../browse/shots-40.md#entry-1076046791">Qatar Airways Home Cards Section</a></td><td width="33%" valign="top"><a href="../library/by-app/Plays/shots/0132-plays-splash/video.mp4"><img src="../library/by-app/Plays/shots/0132-plays-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plays-a6bc73a2.md"><strong>Plays</strong></a><br><a href="../browse/shots-40.md#entry-1024173820">Plays Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4"><img src="../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bears-gratitude-99806864.md"><strong>Bears Gratitude</strong></a><br><a href="../browse/shots-40.md#entry-1892988982">Bears Gratitude Tap Left Right Tips</a></td><td width="33%" valign="top"><a href="../library/by-app/Patreon/shots/0135-patreon-splash/video.mp4"><img src="../library/by-app/Patreon/shots/0135-patreon-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-patreon-67fef93d.md"><strong>Patreon</strong></a><br><a href="../browse/shots-40.md#entry-1674567769">Patreon Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Olympics/shots/0136-olympics-splash/video.mp4"><img src="../library/by-app/Olympics/shots/0136-olympics-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-olympics-63cbec71.md"><strong>Olympics</strong></a><br><a href="../browse/shots-40.md#entry-1057007509">Olympics Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4"><img src="../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ahead-f7792d30.md"><strong>Ahead</strong></a><br><a href="../browse/shots-40.md#entry-1365005768">Ahead Splash and Promise</a></td><td width="33%" valign="top"><a href="../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4"><img src="../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trading-view-39fca635.md"><strong>Trading View</strong></a><br><a href="../browse/shots-40.md#entry-1991653654">Trading View Stock Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/video.mp4"><img src="../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ahead-f7792d30.md"><strong>Ahead</strong></a><br><a href="../browse/shots-40.md#entry-1715727965">Ahead Onboarding Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/video.mp4"><img src="../library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-40.md#entry-1946949677">Retro Manual Page Flip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dice/shots/0144-dice-splash/video.mp4"><img src="../library/by-app/Dice/shots/0144-dice-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dice-7927f138.md"><strong>Dice</strong></a><br><a href="../browse/shots-40.md#entry-1593237980">Dice Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-40.md#entry-1856068634">How We Feel Tools Card</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4"><img src="../library/by-app/Home/shots/0148-apple-home-lamp-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-home-70f8bb9a.md"><strong>Home</strong></a><br><a href="../browse/shots-40.md#entry-1707900816">Apple Home Lamp Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0149-monopoly-go-free-gift/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0149-monopoly-go-free-gift/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-40.md#entry-1072984144">Monopoly Go Free Gift</a></td><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-40.md#entry-1814399500">How We Feel Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/video.mp4"><img src="../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-how-we-feel-770f4fc5.md"><strong>How We Feel</strong></a><br><a href="../browse/shots-40.md#entry-1423619683">How We Feel Emotion Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Clay/shots/0154-clay-splash/video.mp4"><img src="../library/by-app/Clay/shots/0154-clay-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clay-e00d5664.md"><strong>Clay</strong></a><br><a href="../browse/shots-40.md#entry-1733302840">Clay Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4"><img src="../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alfread-44f9e176.md"><strong>Alfread</strong></a><br><a href="../browse/shots-40.md#entry-1726016271">Alfread Articles Per Week Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4"><img src="../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alfread-44f9e176.md"><strong>Alfread</strong></a><br><a href="../browse/shots-40.md#entry-1748810498">Alfread Left Right Cards Swipe Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4"><img src="../library/by-app/Alfread/shots/0158-alfread-streak-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alfread-44f9e176.md"><strong>Alfread</strong></a><br><a href="../browse/shots-40.md#entry-1854383270">Alfread Streak Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-40.md#entry-1934361177">Not Boring Vibes Permissions</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-40.md#entry-1160609195">Not Boring Vibes Time Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Habits/shots/0161-not-boring-habits-onboarding/video.mp4"><img src="../library/by-app/Not%20Boring%20Habits/shots/0161-not-boring-habits-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-habits-e22db8d3.md"><strong>Not Boring Habits</strong></a><br><a href="../browse/shots-40.md#entry-1599373911">Not Boring Habits Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/video.mp4"><img src="../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-vibes-80d38e53.md"><strong>Not Boring Vibes</strong></a><br><a href="../browse/shots-40.md#entry-1347423503">Not Boring Vibes Onboarding</a></td></tr>
 </table>
 
 [1](shots.md)　 [37](shots-37.md)　 [38](shots-38.md)　 [39](shots-39.md)　 **40**　 [41](shots-41.md)　 [42](shots-42.md)　 [43](shots-43.md)　 [91](shots-91.md)
 
-## Entry 0128
+<a id="entry-0128"></a>
+## Entry 1152666142
 
 **Monopoly Go Event Rewards**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0128-monopoly-go-event-rewards/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0128/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1152666142/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Event Rewards” for my current project. Read Shots ID 0128 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0128-monopoly-go-event-rewards/video.mp4. Review guides/shots/0128/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Event Rewards” for my current project. Look up OpenUI reference 1152666142 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0128-monopoly-go-event-rewards/video.mp4. Review guides/references/1152666142/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon tapping the rewards button, the leaderboard modal scales down as a massive 
 
 </details>
 
-## Entry 0131
+<a id="entry-0131"></a>
+## Entry 1076046791
 
 **Qatar Airways Home Cards Section**　 ·　 [Play video](../library/by-app/Qatar%20Airways/shots/0131-qatar-airways-home-cards-section/video.mp4)　 ·　 2000 × 2000　 ·　 13.9 s
 
-[Design guide](../guides/shots/0131/DESIGN.md) · [App design](../guides/apps/qatar-airways-ecd28592/DESIGN.md)
+[Design guide](../guides/references/1076046791/DESIGN.md) · [App design](../guides/apps/qatar-airways-ecd28592/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qatar Airways Home Cards Section” for my current project. Read Shots ID 0131 in library/index/shots.json and inspect library/by-app/Qatar Airways/shots/0131-qatar-airways-home-cards-section/video.mp4. Review guides/shots/0131/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qatar Airways Home Cards Section” for my current project. Look up OpenUI reference 1076046791 in library/index/shots.json and inspect library/by-app/Qatar Airways/shots/0131-qatar-airways-home-cards-section/video.mp4. Review guides/references/1076046791/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The Qatar Airways home screen utilizes a vertical scroll layout containing disti
 
 </details>
 
-## Entry 0132
+<a id="entry-0132"></a>
+## Entry 1024173820
 
 **Plays Splash**　 ·　 [Play video](../library/by-app/Plays/shots/0132-plays-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0132/DESIGN.md) · [App design](../guides/apps/plays-a6bc73a2/DESIGN.md)
+[Design guide](../guides/references/1024173820/DESIGN.md) · [App design](../guides/apps/plays-a6bc73a2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plays Splash” for my current project. Read Shots ID 0132 in library/index/shots.json and inspect library/by-app/Plays/shots/0132-plays-splash/video.mp4. Review guides/shots/0132/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plays Splash” for my current project. Look up OpenUI reference 1024173820 in library/index/shots.json and inspect library/by-app/Plays/shots/0132-plays-splash/video.mp4. Review guides/references/1024173820/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Upon launching the app, several neon green geometric shapes spin at varying spee
 
 </details>
 
-## Entry 0134
+<a id="entry-0134"></a>
+## Entry 1892988982
 
 **Bears Gratitude Tap Left Right Tips**　 ·　 [Play video](../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0134/DESIGN.md) · [App design](../guides/apps/bears-gratitude-99806864/DESIGN.md)
+[Design guide](../guides/references/1892988982/DESIGN.md) · [App design](../guides/apps/bears-gratitude-99806864/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bears Gratitude Tap Left Right Tips” for my current project. Read Shots ID 0134 in library/index/shots.json and inspect library/by-app/Bears Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4. Review guides/shots/0134/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bears Gratitude Tap Left Right Tips” for my current project. Look up OpenUI reference 1892988982 in library/index/shots.json and inspect library/by-app/Bears Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4. Review guides/references/1892988982/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ In this journaling app, tapping the left or right side of the screen navigates b
 
 </details>
 
-## Entry 0135
+<a id="entry-0135"></a>
+## Entry 1674567769
 
 **Patreon Splash**　 ·　 [Play video](../library/by-app/Patreon/shots/0135-patreon-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0135/DESIGN.md) · [App design](../guides/apps/patreon-67fef93d/DESIGN.md)
+[Design guide](../guides/references/1674567769/DESIGN.md) · [App design](../guides/apps/patreon-67fef93d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Patreon Splash” for my current project. Read Shots ID 0135 in library/index/shots.json and inspect library/by-app/Patreon/shots/0135-patreon-splash/video.mp4. Review guides/shots/0135/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Patreon Splash” for my current project. Look up OpenUI reference 1674567769 in library/index/shots.json and inspect library/by-app/Patreon/shots/0135-patreon-splash/video.mp4. Review guides/references/1674567769/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon launching the app, the central white Patreon logo acts as a dynamic mask. I
 
 </details>
 
-## Entry 0136
+<a id="entry-0136"></a>
+## Entry 1057007509
 
 **Olympics Splash**　 ·　 [Play video](../library/by-app/Olympics/shots/0136-olympics-splash/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0136/DESIGN.md) · [App design](../guides/apps/olympics-63cbec71/DESIGN.md)
+[Design guide](../guides/references/1057007509/DESIGN.md) · [App design](../guides/apps/olympics-63cbec71/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Olympics Splash” for my current project. Read Shots ID 0136 in library/index/shots.json and inspect library/by-app/Olympics/shots/0136-olympics-splash/video.mp4. Review guides/shots/0136/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Olympics Splash” for my current project. Look up OpenUI reference 1057007509 in library/index/shots.json and inspect library/by-app/Olympics/shots/0136-olympics-splash/video.mp4. Review guides/references/1057007509/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This splash screen features a continuous, smooth crossfade transition that alter
 
 </details>
 
-## Entry 0137
+<a id="entry-0137"></a>
+## Entry 1365005768
 
 **Ahead Splash and Promise**　 ·　 [Play video](../library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4)　 ·　 2000 × 2000　 ·　 15.1 s
 
-[Design guide](../guides/shots/0137/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
+[Design guide](../guides/references/1365005768/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ahead Splash and Promise” for my current project. Read Shots ID 0137 in library/index/shots.json and inspect library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4. Review guides/shots/0137/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ahead Splash and Promise” for my current project. Look up OpenUI reference 1365005768 in library/index/shots.json and inspect library/by-app/Ahead/shots/0137-ahead-splash-and-promise/video.mp4. Review guides/references/1365005768/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction begins with a calming splash screen where a cute purple ghost ma
 
 </details>
 
-## Entry 0138
+<a id="entry-0138"></a>
+## Entry 1991653654
 
 **Trading View Stock Graph**　 ·　 [Play video](../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4)　 ·　 2000 × 2000　 ·　 11.8 s
 
-[Design guide](../guides/shots/0138/DESIGN.md) · [App design](../guides/apps/trading-view-39fca635/DESIGN.md)
+[Design guide](../guides/references/1991653654/DESIGN.md) · [App design](../guides/apps/trading-view-39fca635/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trading View Stock Graph” for my current project. Read Shots ID 0138 in library/index/shots.json and inspect library/by-app/Trading View/shots/0138-trading-view-stock-graph/video.mp4. Review guides/shots/0138/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Trading View Stock Graph” for my current project. Look up OpenUI reference 1991653654 in library/index/shots.json and inspect library/by-app/Trading View/shots/0138-trading-view-stock-graph/video.mp4. Review guides/references/1991653654/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The interaction begins with a skeleton loading state that fades out to reveal a 
 
 </details>
 
-## Entry 0142
+<a id="entry-0142"></a>
+## Entry 1715727965
 
 **Ahead Onboarding Slider**　 ·　 [Play video](../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0142/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
+[Design guide](../guides/references/1715727965/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ahead Onboarding Slider” for my current project. Read Shots ID 0142 in library/index/shots.json and inspect library/by-app/Ahead/shots/0142-ahead-onboarding-slider/video.mp4. Review guides/shots/0142/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ahead Onboarding Slider” for my current project. Look up OpenUI reference 1715727965 in library/index/shots.json and inspect library/by-app/Ahead/shots/0142-ahead-onboarding-slider/video.mp4. Review guides/references/1715727965/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The onboarding flow begins with illustrative transition screens. Selecting a cho
 
 </details>
 
-## Entry 0143
+<a id="entry-0143"></a>
+## Entry 1946949677
 
 **Retro Manual Page Flip Interaction**　 ·　 [Play video](../library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0143/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/references/1946949677/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Manual Page Flip Interaction” for my current project. Read Shots ID 0143 in library/index/shots.json and inspect library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/video.mp4. Review guides/shots/0143/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Manual Page Flip Interaction” for my current project. Look up OpenUI reference 1946949677 in library/index/shots.json and inspect library/by-app/Retro/shots/0143-retro-manual-page-flip-interaction/video.mp4. Review guides/references/1946949677/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This interaction showcases a tactile 3D page-flip effect. As the user drags or s
 
 </details>
 
-## Entry 0144
+<a id="entry-0144"></a>
+## Entry 1593237980
 
 **Dice Splash**　 ·　 [Play video](../library/by-app/Dice/shots/0144-dice-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/0144/DESIGN.md) · [App design](../guides/apps/dice-7927f138/DESIGN.md)
+[Design guide](../guides/references/1593237980/DESIGN.md) · [App design](../guides/apps/dice-7927f138/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dice Splash” for my current project. Read Shots ID 0144 in library/index/shots.json and inspect library/by-app/Dice/shots/0144-dice-splash/video.mp4. Review guides/shots/0144/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dice Splash” for my current project. Look up OpenUI reference 1593237980 in library/index/shots.json and inspect library/by-app/Dice/shots/0144-dice-splash/video.mp4. Review guides/references/1593237980/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ An elegant, minimalist splash screen for the Dice app featuring a black diamond-
 
 </details>
 
-## Entry 0146
+<a id="entry-0146"></a>
+## Entry 1856068634
 
 **How We Feel Tools Card**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0146-how-we-feel-tools-card/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0146/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/references/1856068634/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Tools Card” for my current project. Read Shots ID 0146 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0146-how-we-feel-tools-card/video.mp4. Review guides/shots/0146/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Tools Card” for my current project. Look up OpenUI reference 1856068634 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0146-how-we-feel-tools-card/video.mp4. Review guides/references/1856068634/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interaction demonstrates a vertical scroll gesture navigating a grid of vibr
 
 </details>
 
-## Entry 0148
+<a id="entry-0148"></a>
+## Entry 1707900816
 
 **Apple Home Lamp Slider**　 ·　 [Play video](../library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0148/DESIGN.md) · [App design](../guides/apps/home-70f8bb9a/DESIGN.md)
+[Design guide](../guides/references/1707900816/DESIGN.md) · [App design](../guides/apps/home-70f8bb9a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Home Lamp Slider” for my current project. Read Shots ID 0148 in library/index/shots.json and inspect library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4. Review guides/shots/0148/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Home Lamp Slider” for my current project. Look up OpenUI reference 1707900816 in library/index/shots.json and inspect library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4. Review guides/references/1707900816/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This interaction showcases the iOS Home app&#x27;s lamp controller. Tapping the 
 
 </details>
 
-## Entry 0149
+<a id="entry-0149"></a>
+## Entry 1072984144
 
 **Monopoly Go Free Gift**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0149-monopoly-go-free-gift/video.mp4)　 ·　 2000 × 2000　 ·　 17.3 s
 
-[Design guide](../guides/shots/0149/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1072984144/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Free Gift” for my current project. Read Shots ID 0149 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0149-monopoly-go-free-gift/video.mp4. Review guides/shots/0149/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Free Gift” for my current project. Look up OpenUI reference 1072984144 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0149-monopoly-go-free-gift/video.mp4. Review guides/references/1072984144/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ The interaction begins with a tap on a pulsing free gift icon, triggering a 3D p
 
 </details>
 
-## Entry 0151
+<a id="entry-0151"></a>
+## Entry 1814399500
 
 **How We Feel Splash**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0151-how-we-feel-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0151/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/references/1814399500/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Splash” for my current project. Read Shots ID 0151 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0151-how-we-feel-splash/video.mp4. Review guides/shots/0151/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Splash” for my current project. Look up OpenUI reference 1814399500 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0151-how-we-feel-splash/video.mp4. Review guides/references/1814399500/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ Brand Recognition, Attention, Memorable
 
 </details>
 
-## Entry 0152
+<a id="entry-0152"></a>
+## Entry 1423619683
 
 **How We Feel Emotion Picker**　 ·　 [Play video](../library/by-app/How%20We%20Feel/shots/0152-how-we-feel-emotion-picker/video.mp4)　 ·　 2000 × 2000　 ·　 13.3 s
 
-[Design guide](../guides/shots/0152/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
+[Design guide](../guides/references/1423619683/DESIGN.md) · [App design](../guides/apps/how-we-feel-770f4fc5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Emotion Picker” for my current project. Read Shots ID 0152 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0152-how-we-feel-emotion-picker/video.mp4. Review guides/shots/0152/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “How We Feel Emotion Picker” for my current project. Look up OpenUI reference 1423619683 in library/index/shots.json and inspect library/by-app/How We Feel/shots/0152-how-we-feel-emotion-picker/video.mp4. Review guides/references/1423619683/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ The How We Feel emotion picker uses fluid, physics-based motion to guide users t
 
 </details>
 
-## Entry 0154
+<a id="entry-0154"></a>
+## Entry 1733302840
 
 **Clay Splash**　 ·　 [Play video](../library/by-app/Clay/shots/0154-clay-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.0 s
 
-[Design guide](../guides/shots/0154/DESIGN.md) · [App design](../guides/apps/clay-e00d5664/DESIGN.md)
+[Design guide](../guides/references/1733302840/DESIGN.md) · [App design](../guides/apps/clay-e00d5664/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clay Splash” for my current project. Read Shots ID 0154 in library/index/shots.json and inspect library/by-app/Clay/shots/0154-clay-splash/video.mp4. Review guides/shots/0154/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clay Splash” for my current project. Look up OpenUI reference 1733302840 in library/index/shots.json and inspect library/by-app/Clay/shots/0154-clay-splash/video.mp4. Review guides/references/1733302840/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ This splash screen transition begins with a minimalist logo centered on a dark b
 
 </details>
 
-## Entry 0155
+<a id="entry-0155"></a>
+## Entry 1726016271
 
 **Alfread Articles Per Week Slider**　 ·　 [Play video](../library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0155/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md)
+[Design guide](../guides/references/1726016271/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alfread Articles Per Week Slider” for my current project. Read Shots ID 0155 in library/index/shots.json and inspect library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4. Review guides/shots/0155/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alfread Articles Per Week Slider” for my current project. Look up OpenUI reference 1726016271 in library/index/shots.json and inspect library/by-app/Alfread/shots/0155-alfread-articles-per-week-slider/video.mp4. Review guides/references/1726016271/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ This interaction showcases a horizontal number picker used during onboarding to 
 
 </details>
 
-## Entry 0156
+<a id="entry-0156"></a>
+## Entry 1748810498
 
 **Alfread Left Right Cards Swipe Tooltip**　 ·　 [Play video](../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 11.1 s
 
-[Design guide](../guides/shots/0156/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md)
+[Design guide](../guides/references/1748810498/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alfread Left Right Cards Swipe Tooltip” for my current project. Read Shots ID 0156 in library/index/shots.json and inspect library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4. Review guides/shots/0156/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alfread Left Right Cards Swipe Tooltip” for my current project. Look up OpenUI reference 1748810498 in library/index/shots.json and inspect library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/video.mp4. Review guides/references/1748810498/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ An onboarding sequence guiding users through core gestures using animated cards.
 
 </details>
 
-## Entry 0158
+<a id="entry-0158"></a>
+## Entry 1854383270
 
 **Alfread Streak Sheet**　 ·　 [Play video](../library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0158/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md)
+[Design guide](../guides/references/1854383270/DESIGN.md) · [App design](../guides/apps/alfread-44f9e176/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alfread Streak Sheet” for my current project. Read Shots ID 0158 in library/index/shots.json and inspect library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4. Review guides/shots/0158/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alfread Streak Sheet” for my current project. Look up OpenUI reference 1854383270 in library/index/shots.json and inspect library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4. Review guides/references/1854383270/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ Upon completing a reading task, a celebratory bottom sheet slides up from the bo
 
 </details>
 
-## Entry 0159
+<a id="entry-0159"></a>
+## Entry 1934361177
 
 **Not Boring Vibes Permissions**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/0159/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/references/1934361177/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Permissions” for my current project. Read Shots ID 0159 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0159-not-boring-vibes-permissions/video.mp4. Review guides/shots/0159/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Permissions” for my current project. Look up OpenUI reference 1934361177 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0159-not-boring-vibes-permissions/video.mp4. Review guides/references/1934361177/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ The onboarding flow guides users through enabling motion permissions and setting
 
 </details>
 
-## Entry 0160
+<a id="entry-0160"></a>
+## Entry 1160609195
 
 **Not Boring Vibes Time Picker**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/video.mp4)　 ·　 2000 × 2000　 ·　 15.6 s
 
-[Design guide](../guides/shots/0160/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/references/1160609195/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Time Picker” for my current project. Read Shots ID 0160 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0160-not-boring-vibes-time-picker/video.mp4. Review guides/shots/0160/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Time Picker” for my current project. Look up OpenUI reference 1160609195 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0160-not-boring-vibes-time-picker/video.mp4. Review guides/references/1160609195/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ This interaction showcases a custom time picker used during onboarding. Users dr
 
 </details>
 
-## Entry 0161
+<a id="entry-0161"></a>
+## Entry 1599373911
 
 **Not Boring Habits Onboarding**　 ·　 [Play video](../library/by-app/Not%20Boring%20Habits/shots/0161-not-boring-habits-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 33.0 s
 
-[Design guide](../guides/shots/0161/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
+[Design guide](../guides/references/1599373911/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Habits Onboarding” for my current project. Read Shots ID 0161 in library/index/shots.json and inspect library/by-app/Not Boring Habits/shots/0161-not-boring-habits-onboarding/video.mp4. Review guides/shots/0161/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Habits Onboarding” for my current project. Look up OpenUI reference 1599373911 in library/index/shots.json and inspect library/by-app/Not Boring Habits/shots/0161-not-boring-habits-onboarding/video.mp4. Review guides/references/1599373911/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ This onboarding sequence guides users through the core philosophy of the habit-t
 
 </details>
 
-## Entry 0162
+<a id="entry-0162"></a>
+## Entry 1347423503
 
 **Not Boring Vibes Onboarding**　 ·　 [Play video](../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 23.1 s
 
-[Design guide](../guides/shots/0162/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
+[Design guide](../guides/references/1347423503/DESIGN.md) · [App design](../guides/apps/not-boring-vibes-80d38e53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Onboarding” for my current project. Read Shots ID 0162 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0162-not-boring-vibes-onboarding/video.mp4. Review guides/shots/0162/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Vibes Onboarding” for my current project. Look up OpenUI reference 1347423503 in library/index/shots.json and inspect library/by-app/Not Boring Vibes/shots/0162-not-boring-vibes-onboarding/video.mp4. Review guides/references/1347423503/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

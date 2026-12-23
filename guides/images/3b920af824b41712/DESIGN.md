@@ -1,4 +1,4 @@
-# Shots 0366 · Outlook Tab Icon Animation on Swipes · Poster
+# Shots 1245046330 · Outlook Tab Icon Animation on Swipes · Poster
 
 <img src="../../../library/by-app/Outlook/shots/0366-outlook-tab-icon-animation-on-swipes/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0366 · Outlook Tab Icon Animation on Swipes](../../shots/0366/DESIGN.md)
+- Poster · [Shots 1245046330 · Outlook Tab Icon Animation on Swipes](../../references/1245046330/DESIGN.md)
 
 In Microsoft Outlook&#x27;s iOS app, scrolling through the calendar view triggers a delightful micro-interaction on the active Calendar tab icon in the bottom navigation bar. As the user scrolls up or down, the icon tilts slightly to the side with a springy, physics-based rotation, returning to its upright position when the scroll stops. This subtle feedback connects the user&#x27;s scrolling gesture directly to the navigation interface, adding a layer of tactile responsiveness and whimsy to an otherwise static element.
 

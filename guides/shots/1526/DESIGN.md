@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1526)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1678478018)
 
-# Shots 1526 · Grok AI Voice Download Spinner Loader Animation
+# Shots 1678478018 · Grok AI Voice Download Spinner Loader Animation
 
 [<img src="../../../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1526-grok-ai-voice-download-spinner-loader-animation/video.mp4)
 

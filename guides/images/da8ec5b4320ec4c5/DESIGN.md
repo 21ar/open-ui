@@ -1,4 +1,4 @@
-# Shots 0107 · Xbox Splash · Poster
+# Shots 1085911833 · Xbox Splash · Poster
 
 <img src="../../../library/by-app/Xbox/shots/0107-xbox-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0107 · Xbox Splash](../../shots/0107/DESIGN.md)
+- Poster · [Shots 1085911833 · Xbox Splash](../../references/1085911833/DESIGN.md)
 
 Upon launching the app, the iconic white Xbox logo smoothly fades into the center of a solid black screen. The transition is clean, high-contrast, and restrained, establishing a premium and focused brand presence immediately upon app startup.
 

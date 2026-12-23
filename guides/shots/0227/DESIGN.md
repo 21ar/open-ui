@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0227)
+[Open UI](../../../README.md) · [Spoil Me](../../apps/spoil-me-67efde9d/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1915801685)
 
-# Shots 0227 · Spoil Me Splash
+# Shots 1915801685 · Spoil Me Splash
 
 [<img src="../../../library/by-app/Spoil%20Me/shots/0227-spoil-me-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spoil%20Me/shots/0227-spoil-me-splash/video.mp4)
 

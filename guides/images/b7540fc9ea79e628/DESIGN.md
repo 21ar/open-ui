@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Fulham FC](../../apps/fulham-fc-8f716ea3/DESIGN.md)
-- Supporting image · [Motion 117 · Fulham FC by Music](../../motion/117/DESIGN.md)
+- Supporting image · [Motion 4964540437 · Fulham FC by Music](../../references/4964540437/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

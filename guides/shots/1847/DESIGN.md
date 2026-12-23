@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1847)
+[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1390684614)
 
-# Shots 1847 · Cosmos 3D Pebbles Intro Spin Animation
+# Shots 1390684614 · Cosmos 3D Pebbles Intro Spin Animation
 
 [<img src="../../../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/video.mp4)
 

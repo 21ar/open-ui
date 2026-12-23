@@ -1,4 +1,4 @@
-# Shots 0424 · Instagram Story Music Mode Shuffle · Poster
+# Shots 1639356618 · Instagram Story Music Mode Shuffle · Poster
 
 <img src="../../../library/by-app/Instagram/shots/0424-instagram-story-music-mode-shuffle/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0424 · Instagram Story Music Mode Shuffle](../../shots/0424/DESIGN.md)
+- Poster · [Shots 1639356618 · Instagram Story Music Mode Shuffle](../../references/1639356618/DESIGN.md)
 
 Users customize music stickers by tapping style options. The interface transitions between typewriter lyrics, scrolling karaoke text, album art cards, and a spinning vinyl record. Tapping the duration badge slides up a bottom-sheet wheel picker.
 

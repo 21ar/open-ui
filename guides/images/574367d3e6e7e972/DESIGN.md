@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Lando Norris](../../apps/lando-norris-3f25097d/DESIGN.md)
-- Supporting image · [App Sites 001 · Lando Norris Helmet Reveal Swipe Interaction](../../appsites/001/DESIGN.md)
+- Supporting image · [App Sites 3495615181 · Lando Norris Helmet Reveal Swipe Interaction](../../references/3495615181/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

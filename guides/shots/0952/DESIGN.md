@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0952)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1642545654)
 
-# Shots 0952 · ShutEye White Noise Sound Effects
+# Shots 1642545654 · ShutEye White Noise Sound Effects
 
 [<img src="../../../library/by-app/ShutEye/shots/0952-shuteye-white-noise-sound-effects/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0952-shuteye-white-noise-sound-effects/video.mp4)
 

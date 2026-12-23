@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Meta AI](../../apps/meta-ai-a5a4e8e5/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1283)
+[Open UI](../../../README.md) · [Meta AI](../../apps/meta-ai-a5a4e8e5/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1215336719)
 
-# Shots 1283 · Meta AI Add Device Illustration Animation
+# Shots 1215336719 · Meta AI Add Device Illustration Animation
 
 [<img src="../../../library/by-app/Meta%20AI/shots/1283-meta-ai-add-device-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Meta%20AI/shots/1283-meta-ai-add-device-illustration-animation/video.mp4)
 

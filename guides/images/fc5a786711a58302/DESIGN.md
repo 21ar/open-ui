@@ -9,7 +9,7 @@
 ## Context
 
 - App or product icon · [Framer](../../apps/framer-acb2c480/DESIGN.md)
-- Supporting image · [App Sites 031 · Framer Awards 3D Cash Spin Animation](../../appsites/031/DESIGN.md)
-- Supporting image · [App Sites 027 · Framer 3D Shinny Coin Flip Animation](../../appsites/027/DESIGN.md)
+- Supporting image · [App Sites 3868620622 · Framer Awards 3D Cash Spin Animation](../../references/3868620622/DESIGN.md)
+- Supporting image · [App Sites 3075326343 · Framer 3D Shinny Coin Flip Animation](../../references/3075326343/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

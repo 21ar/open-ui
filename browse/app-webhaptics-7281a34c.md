@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/video.mp4"><img src="../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-webhaptics-7281a34c.md"><strong>WebHaptics</strong></a><br><a href="../browse/appsites-4.md#entry-066">WebHaptics Emoji Burst Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/video.mp4"><img src="../library/by-app/WebHaptics/appsites/066-webhaptics-emoji-burst-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-webhaptics-7281a34c.md"><strong>WebHaptics</strong></a><br><a href="../browse/appsites-4.md#entry-3984465446">WebHaptics Emoji Burst Interaction</a></td></tr>
 </table>
 

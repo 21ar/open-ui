@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0479)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1545017394)
 
-# Shots 0479 · Blinkit Map Expand
+# Shots 1545017394 · Blinkit Map Expand
 
 [<img src="../../../library/by-app/Blinkit/shots/0479-blinkit-map-expand/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/0479-blinkit-map-expand/video.mp4)
 

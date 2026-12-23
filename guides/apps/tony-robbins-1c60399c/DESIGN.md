@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Tony Robbins by TinyWins](../../motion/130/DESIGN.md)
+### [Tony Robbins by TinyWins](../../references/4898784912/DESIGN.md)
 
 [<img src="../../../library/by-app/Tony%20Robbins/motion/130-tony-robbins-by-tinywins/image-2.png" width="184" alt="Reference">](../../../library/by-app/Tony%20Robbins/motion/130-tony-robbins-by-tinywins/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#41363D` `#9C9595`
 
 ## All examples
 
-- [Motion 130 · Tony Robbins by TinyWins](../../motion/130/DESIGN.md) · [Video](../../../library/by-app/Tony%20Robbins/motion/130-tony-robbins-by-tinywins/video.mp4)
+- [Motion 4898784912 · Tony Robbins by TinyWins](../../references/4898784912/DESIGN.md) · [Video](../../../library/by-app/Tony%20Robbins/motion/130-tony-robbins-by-tinywins/video.mp4)

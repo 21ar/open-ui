@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1999)
+[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1057887236)
 
-# Shots 1999 · BurnBar Intro Animation
+# Shots 1057887236 · BurnBar Intro Animation
 
 [<img src="../../../library/by-app/BurnBar/shots/1999-burnbar-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BurnBar/shots/1999-burnbar-intro-animation/video.mp4)
 

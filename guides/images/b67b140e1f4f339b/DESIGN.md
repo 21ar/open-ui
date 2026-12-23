@@ -1,4 +1,4 @@
-# Shots 1284 · Meta AI Get Started Logo Animation · Poster
+# Shots 1068589181 · Meta AI Get Started Logo Animation · Poster
 
 <img src="../../../library/by-app/Meta%20AI/shots/1284-meta-ai-get-started-logo-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1284 · Meta AI Get Started Logo Animation](../../shots/1284/DESIGN.md)
+- Poster · [Shots 1068589181 · Meta AI Get Started Logo Animation](../../references/1068589181/DESIGN.md)
 
 Upon loading the onboarding screen, the central Meta AI gradient ring continuously rotates with a smooth, fluid color-cycling effect. Simultaneously, the bottom action button smoothly expands from a light blue outline pill into a solid blue &#x27;Get started with Meta AI&#x27; button, accompanied by a subtle fade-in of the secondary setup button below it.
 

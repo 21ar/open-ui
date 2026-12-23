@@ -1,4 +1,4 @@
-# Shots 2054 · Okuri Page Flip Interaction · Poster
+# Shots 1525449073 · Okuri Page Flip Interaction · Poster
 
 <img src="../../../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2054 · Okuri Page Flip Interaction](../../shots/2054/DESIGN.md)
+- Poster · [Shots 1525449073 · Okuri Page Flip Interaction](../../references/1525449073/DESIGN.md)
 
 The interaction features an automated sequence where the date numbers transition using a vertical flip or sliding motion. As the large central digit changes, secondary elements like the month name, moon phase illustrations, and fortune-telling text update simultaneously through subtle fades and slides. The motion mimics the tactile feel of a mechanical split-flap display or a physical calendar, providing a clear sense of progression through time.
 

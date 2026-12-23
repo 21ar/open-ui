@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Elm](../../apps/elm-a5bfc7a7/DESIGN.md)
-- Supporting image · [Motion 170 · Elm by Classmate Studio](../../motion/170/DESIGN.md)
+- Supporting image · [Motion 4168680998 · Elm by Classmate Studio](../../references/4168680998/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

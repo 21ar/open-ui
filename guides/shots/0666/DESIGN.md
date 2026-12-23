@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0666)
+[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1840715286)
 
-# Shots 0666 · Marathon Onboarding Start Text Transition
+# Shots 1840715286 · Marathon Onboarding Start Text Transition
 
 [<img src="../../../library/by-app/Marathon/shots/0666-marathon-onboarding-start-text-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Marathon/shots/0666-marathon-onboarding-start-text-transition/video.mp4)
 

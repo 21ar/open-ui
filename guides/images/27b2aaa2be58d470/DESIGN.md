@@ -1,4 +1,4 @@
-# Shots 0241 · Tilt Permission Popup · Poster
+# Shots 1294317020 · Tilt Permission Popup · Poster
 
 <img src="../../../library/by-app/Tilt/shots/0241-tilt-permission-popup/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0241 · Tilt Permission Popup](../../shots/0241/DESIGN.md)
+- Poster · [Shots 1294317020 · Tilt Permission Popup](../../references/1294317020/DESIGN.md)
 
 During the onboarding flow, the app requests system permissions sequentially. When the user taps &#x27;Allow&#x27; on the iOS system Contacts permission popup, the dialog dismisses and the corresponding toggle switch smoothly slides and transitions to an active purple state. This immediately triggers the next system permission popup for Notifications. Upon granting the second permission, its toggle also activates, and a delightful 3D red heart balloon floats up from the bottom right corner of the screen, rotating and scaling as it drifts away to celebrate the completed setup.
 

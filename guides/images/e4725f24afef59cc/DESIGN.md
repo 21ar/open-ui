@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [LiveKit](../../apps/livekit-cdd55bd5/DESIGN.md)
-- Supporting image · [Motion 161 · LiveKit by The Collected Works](../../motion/161/DESIGN.md)
+- Supporting image · [Motion 4733889717 · LiveKit by The Collected Works](../../references/4733889717/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

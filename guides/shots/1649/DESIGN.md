@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atoms](../../apps/atoms-f53a9828/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1649)
+[Open UI](../../../README.md) · [Atoms](../../apps/atoms-f53a9828/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1130448413)
 
-# Shots 1649 · Atoms Long Press to Get Started Pulse Interaction
+# Shots 1130448413 · Atoms Long Press to Get Started Pulse Interaction
 
 [<img src="../../../library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Atoms/shots/1649-atoms-long-press-to-get-started-pulse-interaction/video.mp4)
 

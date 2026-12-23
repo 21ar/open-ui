@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0220)
+[Open UI](../../../README.md) · [Wise](../../apps/wise-a5b171d7/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1295616074)
 
-# Shots 0220 · Wise Splash Value Prop
+# Shots 1295616074 · Wise Splash Value Prop
 
 [<img src="../../../library/by-app/Wise/shots/0220-wise-splash-value-prop/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wise/shots/0220-wise-splash-value-prop/video.mp4)
 

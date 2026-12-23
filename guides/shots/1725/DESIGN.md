@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1725)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1475512934)
 
-# Shots 1725 · Apple Music Replay 2025 Top Song Zoom Animation
+# Shots 1475512934 · Apple Music Replay 2025 Top Song Zoom Animation
 
 [<img src="../../../library/by-app/Music/shots/1725-apple-music-replay-2025-top-song-zoom-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/1725-apple-music-replay-2025-top-song-zoom-animation/video.mp4)
 

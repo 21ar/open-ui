@@ -1,4 +1,4 @@
-# Shots 1688 · Suno Intro Background Video Animation · Poster
+# Shots 1549992735 · Suno Intro Background Video Animation · Poster
 
 <img src="../../../library/by-app/Suno/shots/1688-suno-intro-background-video-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1688 · Suno Intro Background Video Animation](../../shots/1688/DESIGN.md)
+- Poster · [Shots 1549992735 · Suno Intro Background Video Animation](../../references/1549992735/DESIGN.md)
 
 The Suno app onboarding screen features an automatic endless vertical scroll of media cards in the background. Two staggered vertical columns slide continuously upward to showcase dynamic user-generated music tracks and album art. A dark gradient overlay at the bottom anchors the headline, subtitle, and glowing call-to-action button to ensure legibility over the moving background.
 

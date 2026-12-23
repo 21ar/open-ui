@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Haptic](../../apps/haptic-1d9a36b5/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0434)
+[Open UI](../../../README.md) · [Haptic](../../apps/haptic-1d9a36b5/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1176663592)
 
-# Shots 0434 · Haptic Onboarding Cards
+# Shots 1176663592 · Haptic Onboarding Cards
 
 [<img src="../../../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/image-0.png" width="260" alt="Reference">](../../../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4)
 

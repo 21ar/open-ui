@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/video.mp4"><img src="../library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-58.md#entry-0731">Reddit Username Confirm Confetti</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-0733">Droplay Album Seek Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-0734">Droplay Drag and Drop Swap Album Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4"><img src="../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-0735">Droplay How to Use Sheet Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/video.mp4"><img src="../library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-58.md#entry-0738">Apple Fitness Activity on Phone</a></td><td width="33%" valign="top"><a href="../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4"><img src="../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sona-insight-04544fa6.md"><strong>Sona Insight</strong></a><br><a href="../browse/shots-58.md#entry-0739">Sona Insight Slide to Record Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/0740-reddit-gestures-popup/video.mp4"><img src="../library/by-app/Reddit/shots/0740-reddit-gestures-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-58.md#entry-0740">Reddit Gestures Popup</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/video.mp4"><img src="../library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-58.md#entry-0741">Swiggy Diwali Theme Pull to Refresh Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-58.md#entry-0742">Swiggy IPO Story Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/video.mp4"><img src="../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-air-india-f3154a0e.md"><strong>Air India</strong></a><br><a href="../browse/shots-58.md#entry-0743">Air India Parallax Card Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0744-any-distance-3d-map/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0744-any-distance-3d-map/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-58.md#entry-0744">Any Distance 3D Map</a></td><td width="33%" valign="top"><a href="../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/video.mp4"><img src="../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-four-seasons-d3f1b2e6.md"><strong>Four Seasons</strong></a><br><a href="../browse/shots-58.md#entry-0745">Four Seasons Navigation Gestures Tip</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-0746">Mist Settings Knob Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0747-duolingo-changelog-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0747-duolingo-changelog-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-58.md#entry-0747">Duolingo Changelog Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-0750">Mist Peace Switch Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-0752">Mist Joy Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-0753">Mist Messy Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-0755">Mist Loading Welcome Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-58.md#entry-0756">Duolingo Welcome Back Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-58.md#entry-0757">Duolingo Expanded Courses Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/video.mp4"><img src="../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-solos-29f14a94.md"><strong>Solos</strong></a><br><a href="../browse/shots-58.md#entry-0759">Solos Intro Sticker Transition</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-58.md#entry-0771">Google Gemini Logo Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/0760-google-gemini-voice-picker-interaction/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/0760-google-gemini-voice-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-58.md#entry-0760">Google Gemini Voice Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4"><img src="../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-58.md#entry-0762">BlueNote Review Sheet Stars Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/video.mp4"><img src="../library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-58.md#entry-1098989607">Reddit Username Confirm Confetti</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-1133702058">Droplay Album Seek Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4"><img src="../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-1989009952">Droplay Drag and Drop Swap Album Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4"><img src="../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-droplay-bc904b87.md"><strong>Droplay</strong></a><br><a href="../browse/shots-58.md#entry-1728161258">Droplay How to Use Sheet Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/video.mp4"><img src="../library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-58.md#entry-1204714484">Apple Fitness Activity on Phone</a></td><td width="33%" valign="top"><a href="../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4"><img src="../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sona-insight-04544fa6.md"><strong>Sona Insight</strong></a><br><a href="../browse/shots-58.md#entry-1179005213">Sona Insight Slide to Record Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Reddit/shots/0740-reddit-gestures-popup/video.mp4"><img src="../library/by-app/Reddit/shots/0740-reddit-gestures-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-reddit-4af26436.md"><strong>Reddit</strong></a><br><a href="../browse/shots-58.md#entry-1478052378">Reddit Gestures Popup</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/video.mp4"><img src="../library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-58.md#entry-1839072206">Swiggy Diwali Theme Pull to Refresh Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-58.md#entry-1977632943">Swiggy IPO Story Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/video.mp4"><img src="../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-air-india-f3154a0e.md"><strong>Air India</strong></a><br><a href="../browse/shots-58.md#entry-1929686511">Air India Parallax Card Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0744-any-distance-3d-map/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0744-any-distance-3d-map/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-58.md#entry-1824293906">Any Distance 3D Map</a></td><td width="33%" valign="top"><a href="../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/video.mp4"><img src="../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-four-seasons-d3f1b2e6.md"><strong>Four Seasons</strong></a><br><a href="../browse/shots-58.md#entry-1964063703">Four Seasons Navigation Gestures Tip</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-1041393877">Mist Settings Knob Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0747-duolingo-changelog-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0747-duolingo-changelog-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-58.md#entry-1585323478">Duolingo Changelog Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-1301959726">Mist Peace Switch Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-1396378584">Mist Joy Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-1499201736">Mist Messy Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/video.mp4"><img src="../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mist-609d7298.md"><strong>Mist</strong></a><br><a href="../browse/shots-58.md#entry-1015444005">Mist Loading Welcome Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-58.md#entry-1133334259">Duolingo Welcome Back Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-58.md#entry-1482807113">Duolingo Expanded Courses Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/video.mp4"><img src="../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-solos-29f14a94.md"><strong>Solos</strong></a><br><a href="../browse/shots-58.md#entry-1828518552">Solos Intro Sticker Transition</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-58.md#entry-1356051359">Google Gemini Logo Drop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/0760-google-gemini-voice-picker-interaction/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/0760-google-gemini-voice-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-58.md#entry-1457329176">Google Gemini Voice Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4"><img src="../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-58.md#entry-1424941860">BlueNote Review Sheet Stars Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [55](shots-55.md)　 [56](shots-56.md)　 [57](shots-57.md)　 **58**　 [59](shots-59.md)　 [60](shots-60.md)　 [61](shots-61.md)　 [91](shots-91.md)
 
-## Entry 0731
+<a id="entry-0731"></a>
+## Entry 1098989607
 
 **Reddit Username Confirm Confetti**　 ·　 [Play video](../library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0731/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/references/1098989607/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Username Confirm Confetti” for my current project. Read Shots ID 0731 in library/index/shots.json and inspect library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/video.mp4. Review guides/shots/0731/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Username Confirm Confetti” for my current project. Look up OpenUI reference 1098989607 in library/index/shots.json and inspect library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/video.mp4. Review guides/references/1098989607/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon confirming a new username, a celebratory modal appears and triggers a burst
 
 </details>
 
-## Entry 0733
+<a id="entry-0733"></a>
+## Entry 1133702058
 
 **Droplay Album Seek Interaction**　 ·　 [Play video](../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0733/DESIGN.md) · [App design](../guides/apps/droplay-bc904b87/DESIGN.md)
+[Design guide](../guides/references/1133702058/DESIGN.md) · [App design](../guides/apps/droplay-bc904b87/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Droplay Album Seek Interaction” for my current project. Read Shots ID 0733 in library/index/shots.json and inspect library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4. Review guides/shots/0733/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Droplay Album Seek Interaction” for my current project. Look up OpenUI reference 1133702058 in library/index/shots.json and inspect library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4. Review guides/references/1133702058/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases a tactile scrubbing gesture across an alphabetical in
 
 </details>
 
-## Entry 0734
+<a id="entry-0734"></a>
+## Entry 1989009952
 
 **Droplay Drag and Drop Swap Album Interaction**　 ·　 [Play video](../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0734/DESIGN.md) · [App design](../guides/apps/droplay-bc904b87/DESIGN.md)
+[Design guide](../guides/references/1989009952/DESIGN.md) · [App design](../guides/apps/droplay-bc904b87/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Droplay Drag and Drop Swap Album Interaction” for my current project. Read Shots ID 0734 in library/index/shots.json and inspect library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4. Review guides/shots/0734/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Droplay Drag and Drop Swap Album Interaction” for my current project. Look up OpenUI reference 1989009952 in library/index/shots.json and inspect library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4. Review guides/references/1989009952/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ In the Droplay music player, users can change the currently playing track by dra
 
 </details>
 
-## Entry 0735
+<a id="entry-0735"></a>
+## Entry 1728161258
 
 **Droplay How to Use Sheet Swipes**　 ·　 [Play video](../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/0735/DESIGN.md) · [App design](../guides/apps/droplay-bc904b87/DESIGN.md)
+[Design guide](../guides/references/1728161258/DESIGN.md) · [App design](../guides/apps/droplay-bc904b87/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Droplay How to Use Sheet Swipes” for my current project. Read Shots ID 0735 in library/index/shots.json and inspect library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4. Review guides/shots/0735/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Droplay How to Use Sheet Swipes” for my current project. Look up OpenUI reference 1728161258 in library/index/shots.json and inspect library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4. Review guides/references/1728161258/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This onboarding flow uses a bottom sheet with horizontal swipe gestures to navig
 
 </details>
 
-## Entry 0738
+<a id="entry-0738"></a>
+## Entry 1204714484
 
 **Apple Fitness Activity on Phone**　 ·　 [Play video](../library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0738/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
+[Design guide](../guides/references/1204714484/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Activity on Phone” for my current project. Read Shots ID 0738 in library/index/shots.json and inspect library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/video.mp4. Review guides/shots/0738/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Activity on Phone” for my current project. Look up OpenUI reference 1204714484 in library/index/shots.json and inspect library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/video.mp4. Review guides/references/1204714484/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ This interaction showcases the horizontal paging mechanism in the Apple Fitness 
 
 </details>
 
-## Entry 0739
+<a id="entry-0739"></a>
+## Entry 1179005213
 
 **Sona Insight Slide to Record Interaction**　 ·　 [Play video](../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 18.1 s
 
-[Design guide](../guides/shots/0739/DESIGN.md) · [App design](../guides/apps/sona-insight-04544fa6/DESIGN.md)
+[Design guide](../guides/references/1179005213/DESIGN.md) · [App design](../guides/apps/sona-insight-04544fa6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sona Insight Slide to Record Interaction” for my current project. Read Shots ID 0739 in library/index/shots.json and inspect library/by-app/Sona Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4. Review guides/shots/0739/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sona Insight Slide to Record Interaction” for my current project. Look up OpenUI reference 1179005213 in library/index/shots.json and inspect library/by-app/Sona Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4. Review guides/references/1179005213/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ The interaction begins with a slide-to-start button at the bottom of the screen.
 
 </details>
 
-## Entry 0740
+<a id="entry-0740"></a>
+## Entry 1478052378
 
 **Reddit Gestures Popup**　 ·　 [Play video](../library/by-app/Reddit/shots/0740-reddit-gestures-popup/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0740/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
+[Design guide](../guides/references/1478052378/DESIGN.md) · [App design](../guides/apps/reddit-4af26436/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Gestures Popup” for my current project. Read Shots ID 0740 in library/index/shots.json and inspect library/by-app/Reddit/shots/0740-reddit-gestures-popup/video.mp4. Review guides/shots/0740/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Reddit Gestures Popup” for my current project. Look up OpenUI reference 1478052378 in library/index/shots.json and inspect library/by-app/Reddit/shots/0740-reddit-gestures-popup/video.mp4. Review guides/references/1478052378/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ This onboarding flow introduces Reddit&#x27;s gesture controls using a modal pop
 
 </details>
 
-## Entry 0741
+<a id="entry-0741"></a>
+## Entry 1839072206
 
 **Swiggy Diwali Theme Pull to Refresh Loader**　 ·　 [Play video](../library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0741/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1839072206/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Diwali Theme Pull to Refresh Loader” for my current project. Read Shots ID 0741 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/video.mp4. Review guides/shots/0741/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Diwali Theme Pull to Refresh Loader” for my current project. Look up OpenUI reference 1839072206 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0741-swiggy-diwali-theme-pull-to-refresh-loader/video.mp4. Review guides/references/1839072206/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ When the user pulls down to refresh the feed, a custom Diwali Diya icon appears,
 
 </details>
 
-## Entry 0742
+<a id="entry-0742"></a>
+## Entry 1977632943
 
 **Swiggy IPO Story Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 30.5 s
 
-[Design guide](../guides/shots/0742/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1977632943/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy IPO Story Interaction” for my current project. Read Shots ID 0742 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/video.mp4. Review guides/shots/0742/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy IPO Story Interaction” for my current project. Look up OpenUI reference 1977632943 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/video.mp4. Review guides/references/1977632943/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ This interaction showcases a company milestone timeline styled as a story. The u
 
 </details>
 
-## Entry 0743
+<a id="entry-0743"></a>
+## Entry 1929686511
 
 **Air India Parallax Card Scroll**　 ·　 [Play video](../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/video.mp4)　 ·　 2000 × 2000　 ·　 12.6 s
 
-[Design guide](../guides/shots/0743/DESIGN.md) · [App design](../guides/apps/air-india-f3154a0e/DESIGN.md)
+[Design guide](../guides/references/1929686511/DESIGN.md) · [App design](../guides/apps/air-india-f3154a0e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Air India Parallax Card Scroll” for my current project. Read Shots ID 0743 in library/index/shots.json and inspect library/by-app/Air India/shots/0743-air-india-parallax-card-scroll/video.mp4. Review guides/shots/0743/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Air India Parallax Card Scroll” for my current project. Look up OpenUI reference 1929686511 in library/index/shots.json and inspect library/by-app/Air India/shots/0743-air-india-parallax-card-scroll/video.mp4. Review guides/references/1929686511/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This interaction showcases a premium horizontal card scroll within the Air India
 
 </details>
 
-## Entry 0744
+<a id="entry-0744"></a>
+## Entry 1824293906
 
 **Any Distance 3D Map**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0744-any-distance-3d-map/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0744/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/references/1824293906/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance 3D Map” for my current project. Read Shots ID 0744 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0744-any-distance-3d-map/video.mp4. Review guides/shots/0744/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance 3D Map” for my current project. Look up OpenUI reference 1824293906 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0744-any-distance-3d-map/video.mp4. Review guides/references/1824293906/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ In the Any Distance app, users can interact with a 3D visualization of their wor
 
 </details>
 
-## Entry 0745
+<a id="entry-0745"></a>
+## Entry 1964063703
 
 **Four Seasons Navigation Gestures Tip**　 ·　 [Play video](../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/video.mp4)　 ·　 2000 × 2000　 ·　 12.0 s
 
-[Design guide](../guides/shots/0745/DESIGN.md) · [App design](../guides/apps/four-seasons-d3f1b2e6/DESIGN.md)
+[Design guide](../guides/references/1964063703/DESIGN.md) · [App design](../guides/apps/four-seasons-d3f1b2e6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Four Seasons Navigation Gestures Tip” for my current project. Read Shots ID 0745 in library/index/shots.json and inspect library/by-app/Four Seasons/shots/0745-four-seasons-navigation-gestures-tip/video.mp4. Review guides/shots/0745/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Four Seasons Navigation Gestures Tip” for my current project. Look up OpenUI reference 1964063703 in library/index/shots.json and inspect library/by-app/Four Seasons/shots/0745-four-seasons-navigation-gestures-tip/video.mp4. Review guides/references/1964063703/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ This onboarding flow guides users through two navigation gestures. In the first 
 
 </details>
 
-## Entry 0746
+<a id="entry-0746"></a>
+## Entry 1041393877
 
 **Mist Settings Knob Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0746-mist-settings-knob-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.9 s
 
-[Design guide](../guides/shots/0746/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1041393877/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Settings Knob Interaction” for my current project. Read Shots ID 0746 in library/index/shots.json and inspect library/by-app/Mist/shots/0746-mist-settings-knob-interaction/video.mp4. Review guides/shots/0746/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Settings Knob Interaction” for my current project. Look up OpenUI reference 1041393877 in library/index/shots.json and inspect library/by-app/Mist/shots/0746-mist-settings-knob-interaction/video.mp4. Review guides/references/1041393877/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This interaction showcases a highly skeuomorphic, hardware-inspired settings int
 
 </details>
 
-## Entry 0747
+<a id="entry-0747"></a>
+## Entry 1585323478
 
 **Duolingo Changelog Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0747-duolingo-changelog-animation/video.mp4)　 ·　 2000 × 2000　 ·　 30.1 s
 
-[Design guide](../guides/shots/0747/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1585323478/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Changelog Animation” for my current project. Read Shots ID 0747 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0747-duolingo-changelog-animation/video.mp4. Review guides/shots/0747/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Changelog Animation” for my current project. Look up OpenUI reference 1585323478 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0747-duolingo-changelog-animation/video.mp4. Review guides/references/1585323478/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This onboarding and changelog sequence uses Duolingo&#x27;s mascot, Duo, dressed
 
 </details>
 
-## Entry 0750
+<a id="entry-0750"></a>
+## Entry 1301959726
 
 **Mist Peace Switch Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0750/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1301959726/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Peace Switch Interaction” for my current project. Read Shots ID 0750 in library/index/shots.json and inspect library/by-app/Mist/shots/0750-mist-peace-switch-interaction/video.mp4. Review guides/shots/0750/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Peace Switch Interaction” for my current project. Look up OpenUI reference 1301959726 in library/index/shots.json and inspect library/by-app/Mist/shots/0750-mist-peace-switch-interaction/video.mp4. Review guides/references/1301959726/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ When the user taps the green &#x27;Peace&#x27; button on the skeuomorphic contro
 
 </details>
 
-## Entry 0752
+<a id="entry-0752"></a>
+## Entry 1396378584
 
 **Mist Joy Switch Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0752-mist-joy-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0752/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1396378584/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Joy Switch Interaction” for my current project. Read Shots ID 0752 in library/index/shots.json and inspect library/by-app/Mist/shots/0752-mist-joy-switch-interaction/video.mp4. Review guides/shots/0752/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Joy Switch Interaction” for my current project. Look up OpenUI reference 1396378584 in library/index/shots.json and inspect library/by-app/Mist/shots/0752-mist-joy-switch-interaction/video.mp4. Review guides/references/1396378584/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ In this retro-inspired interface, tapping the blue toggle switch on the left tri
 
 </details>
 
-## Entry 0753
+<a id="entry-0753"></a>
+## Entry 1499201736
 
 **Mist Messy Switch Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0753/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1499201736/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Messy Switch Interaction” for my current project. Read Shots ID 0753 in library/index/shots.json and inspect library/by-app/Mist/shots/0753-mist-messy-switch-interaction/video.mp4. Review guides/shots/0753/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Messy Switch Interaction” for my current project. Look up OpenUI reference 1499201736 in library/index/shots.json and inspect library/by-app/Mist/shots/0753-mist-messy-switch-interaction/video.mp4. Review guides/references/1499201736/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ When tapping a different category tab (from &#x27;PEACE&#x27; to &#x27;MESSY&#x2
 
 </details>
 
-## Entry 0755
+<a id="entry-0755"></a>
+## Entry 1015444005
 
 **Mist Loading Welcome Interaction**　 ·　 [Play video](../library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.6 s
 
-[Design guide](../guides/shots/0755/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
+[Design guide](../guides/references/1015444005/DESIGN.md) · [App design](../guides/apps/mist-609d7298/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Loading Welcome Interaction” for my current project. Read Shots ID 0755 in library/index/shots.json and inspect library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/video.mp4. Review guides/shots/0755/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mist Loading Welcome Interaction” for my current project. Look up OpenUI reference 1015444005 in library/index/shots.json and inspect library/by-app/Mist/shots/0755-mist-loading-welcome-interaction/video.mp4. Review guides/references/1015444005/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ The interaction begins with a simulated CRT monitor displaying a horizontal, mul
 
 </details>
 
-## Entry 0756
+<a id="entry-0756"></a>
+## Entry 1133334259
 
 **Duolingo Welcome Back Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0756/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1133334259/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Welcome Back Animation” for my current project. Read Shots ID 0756 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/video.mp4. Review guides/shots/0756/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Welcome Back Animation” for my current project. Look up OpenUI reference 1133334259 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0756-duolingo-welcome-back-animation/video.mp4. Review guides/references/1133334259/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ This onboarding animation welcomes returning users with a dynamic sequence. It b
 
 </details>
 
-## Entry 0757
+<a id="entry-0757"></a>
+## Entry 1482807113
 
 **Duolingo Expanded Courses Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0757/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1482807113/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Expanded Courses Animation” for my current project. Read Shots ID 0757 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/video.mp4. Review guides/shots/0757/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Expanded Courses Animation” for my current project. Look up OpenUI reference 1482807113 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0757-duolingo-expanded-courses-animation/video.mp4. Review guides/references/1482807113/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ This onboarding transition begins with the Duolingo mascot, Duo, floating in the
 
 </details>
 
-## Entry 0759
+<a id="entry-0759"></a>
+## Entry 1828518552
 
 **Solos Intro Sticker Transition**　 ·　 [Play video](../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/0759/DESIGN.md) · [App design](../guides/apps/solos-29f14a94/DESIGN.md)
+[Design guide](../guides/references/1828518552/DESIGN.md) · [App design](../guides/apps/solos-29f14a94/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Solos Intro Sticker Transition” for my current project. Read Shots ID 0759 in library/index/shots.json and inspect library/by-app/Solos/shots/0759-solos-intro-sticker-transition/video.mp4. Review guides/shots/0759/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Solos Intro Sticker Transition” for my current project. Look up OpenUI reference 1828518552 in library/index/shots.json and inspect library/by-app/Solos/shots/0759-solos-intro-sticker-transition/video.mp4. Review guides/references/1828518552/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ The onboarding screen features a central collage of music-themed stickers, inclu
 
 </details>
 
-## Entry 0771
+<a id="entry-0771"></a>
+## Entry 1356051359
 
 **Google Gemini Logo Drop Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/0771/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/references/1356051359/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Logo Drop Animation” for my current project. Read Shots ID 0771 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/0771-google-gemini-logo-drop-animation/video.mp4. Review guides/shots/0771/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Logo Drop Animation” for my current project. Look up OpenUI reference 1356051359 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/0771-google-gemini-logo-drop-animation/video.mp4. Review guides/references/1356051359/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ Upon entering the Gemini Live state, the iconic four-pointed sparkle logo drops 
 
 </details>
 
-## Entry 0760
+<a id="entry-0760"></a>
+## Entry 1457329176
 
 **Google Gemini Voice Picker Interaction**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/0760-google-gemini-voice-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 40.4 s
 
-[Design guide](../guides/shots/0760/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/references/1457329176/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Voice Picker Interaction” for my current project. Read Shots ID 0760 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/0760-google-gemini-voice-picker-interaction/video.mp4. Review guides/shots/0760/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Voice Picker Interaction” for my current project. Look up OpenUI reference 1457329176 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/0760-google-gemini-voice-picker-interaction/video.mp4. Review guides/references/1457329176/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ The interaction begins with a morphing splash animation where the Gemini sparkle
 
 </details>
 
-## Entry 0762
+<a id="entry-0762"></a>
+## Entry 1424941860
 
 **BlueNote Review Sheet Stars Animation**　 ·　 [Play video](../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.8 s
 
-[Design guide](../guides/shots/0762/DESIGN.md) · [App design](../guides/apps/bluenote-21b38447/DESIGN.md)
+[Design guide](../guides/references/1424941860/DESIGN.md) · [App design](../guides/apps/bluenote-21b38447/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BlueNote Review Sheet Stars Animation” for my current project. Read Shots ID 0762 in library/index/shots.json and inspect library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4. Review guides/shots/0762/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BlueNote Review Sheet Stars Animation” for my current project. Look up OpenUI reference 1424941860 in library/index/shots.json and inspect library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4. Review guides/references/1424941860/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Calculator](../../apps/md-calculator-b7d0123a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0490)
+[Open UI](../../../README.md) · [MD Calculator](../../apps/md-calculator-b7d0123a/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1067424389)
 
-# Shots 0490 · MD Calculator Splash
+# Shots 1067424389 · MD Calculator Splash
 
 [<img src="../../../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/video.mp4)
 

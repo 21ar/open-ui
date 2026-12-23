@@ -1,4 +1,4 @@
-# Shots 1296 · Honk Find Someone Terms Sign Interaction · Poster
+# Shots 1237790252 · Honk Find Someone Terms Sign Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1296 · Honk Find Someone Terms Sign Interaction](../../shots/1296/DESIGN.md)
+- Poster · [Shots 1237790252 · Honk Find Someone Terms Sign Interaction](../../references/1237790252/DESIGN.md)
 
 When the user completes drawing their signature on the terms agreement screen, the disabled &#x27;Next&#x27; button instantly transitions to an active state. The button scales up and down with a playful spring bounce, changing its background color from light grey to a vibrant purple, signaling that the user can now proceed.
 

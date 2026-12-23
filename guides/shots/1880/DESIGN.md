@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Flashback](../../apps/flashback-34434a4a/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1880)
+[Open UI](../../../README.md) · [Flashback](../../apps/flashback-34434a4a/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1089894401)
 
-# Shots 1880 · Flashback Zip Unlock Splash Get Started Interaction
+# Shots 1089894401 · Flashback Zip Unlock Splash Get Started Interaction
 
 [<img src="../../../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/video.mp4)
 

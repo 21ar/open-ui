@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1091)
+[Open UI](../../../README.md) · [Slack](../../apps/slack-430b38bf/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1281036628)
 
-# Shots 1091 · Slack Swipe Cards to Read Unread Interaction
+# Shots 1281036628 · Slack Swipe Cards to Read Unread Interaction
 
 [<img src="../../../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slack/shots/1091-slack-swipe-cards-to-read-unread-interaction/video.mp4)
 

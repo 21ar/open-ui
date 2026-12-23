@@ -1,4 +1,4 @@
-# Shots 1363 · Family List to Screen Morph Fluid Graph Transition · Poster
+# Shots 1987989784 · Family List to Screen Morph Fluid Graph Transition · Poster
 
 <img src="../../../library/by-app/Family/shots/1363-family-list-to-screen-morph-fluid-graph-transition/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1363 · Family List to Screen Morph Fluid Graph Transition](../../shots/1363/DESIGN.md)
+- Poster · [Shots 1987989784 · Family List to Screen Morph Fluid Graph Transition](../../references/1987989784/DESIGN.md)
 
 Tapping a crypto asset item triggers a seamless shared element morph expansion from the main list screen into a detailed token screen. The asset icon animates into the detail view header while action buttons, balance info, and the chart fluidly animate into place. Tapping different timeframe options on the segmented control dynamically morphs the line graph visual path.
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [GrowHappy](../../apps/growhappy-fd6e26ff/DESIGN.md)
-- Supporting image · [Motion 017 · GrowHappy by Wedge](../../motion/017/DESIGN.md)
+- Supporting image · [Motion 4793997841 · GrowHappy by Wedge](../../references/4793997841/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

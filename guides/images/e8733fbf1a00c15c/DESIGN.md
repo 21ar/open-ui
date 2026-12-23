@@ -1,4 +1,4 @@
-# Shots 0643 · Strong Menu Interaction · Poster
+# Shots 1024957013 · Strong Menu Interaction · Poster
 
 <img src="../../../library/by-app/Strong/shots/0643-strong-menu-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0643 · Strong Menu Interaction](../../shots/0643/DESIGN.md)
+- Poster · [Shots 1024957013 · Strong Menu Interaction](../../references/1024957013/DESIGN.md)
 
 This interaction demonstrates a nested menu navigation pattern within a workout app. When a menu item with a sub-menu is tapped, the main menu content slides out to the left and fades, while the sub-menu content slides in from the right and fades in. Crucially, the dark menu container dynamically and smoothly morphs its height to match the height of the incoming sub-menu content. Tapping the back button reverses this animation, sliding the sub-menu out to the right and sliding the main menu back in from the left, with the container height resizing accordingly.
 

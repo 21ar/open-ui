@@ -1,4 +1,4 @@
-# Shots 1842 · Duolingo 2026 Offer Fireworks Pop Animation · Poster
+# Shots 1017998737 · Duolingo 2026 Offer Fireworks Pop Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1842-duolingo-2026-offer-fireworks-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1842 · Duolingo 2026 Offer Fireworks Pop Animation](../../shots/1842/DESIGN.md)
+- Poster · [Shots 1017998737 · Duolingo 2026 Offer Fireworks Pop Animation](../../references/1017998737/DESIGN.md)
 
 A promotional screen features a central mascot surrounded by stylized neon fireworks. The fireworks animate in a staggered, looping sequence, scaling up rapidly, rotating slightly, and fading out to simulate a festive celebration.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1154)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1415146862)
 
-# Shots 1154 · CRED Milestone Badges Interaction
+# Shots 1415146862 · CRED Milestone Badges Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1154-cred-milestone-badges-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1154-cred-milestone-badges-interaction/video.mp4)
 

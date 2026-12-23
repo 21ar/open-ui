@@ -1,4 +1,4 @@
-# Shots 1693 · Brilliant Koji Mascot Welcome Back Animation · Poster
+# Shots 1988063869 · Brilliant Koji Mascot Welcome Back Animation · Poster
 
 <img src="../../../library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1693 · Brilliant Koji Mascot Welcome Back Animation](../../shots/1693/DESIGN.md)
+- Poster · [Shots 1988063869 · Brilliant Koji Mascot Welcome Back Animation](../../references/1988063869/DESIGN.md)
 
 On the welcome back screen, a 3D suitcase illustration sits in the center. A playful green mascot (Koji) springs up from behind the suitcase, scaling up and rotating with bouncy spring physics. The mascot performs a subtle idle animation, blinking its eye, before the screen transitions to the main dashboard where the lesson content fades and slides into view.
 

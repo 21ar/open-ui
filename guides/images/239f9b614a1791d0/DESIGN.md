@@ -1,4 +1,4 @@
-# Shots 1078 · Ultrahuman Positive Recovery Text Animation · Poster
+# Shots 1439215599 · Ultrahuman Positive Recovery Text Animation · Poster
 
 <img src="../../../library/by-app/Ultrahuman/shots/1078-ultrahuman-positive-recovery-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1078 · Ultrahuman Positive Recovery Text Animation](../../shots/1078/DESIGN.md)
+- Poster · [Shots 1439215599 · Ultrahuman Positive Recovery Text Animation](../../references/1439215599/DESIGN.md)
 
 The recovery score animates from 71 (red) to 78 (orange) as a &#x27;+7&#x27; indicator slides up and fades. Simultaneously, the progress bar updates its color and range. Finally, a contextual &#x27;+7 due to nap&#x27; label slides and fades in next to the card header.
 

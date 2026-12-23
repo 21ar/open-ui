@@ -1,4 +1,4 @@
-# Shots 1004 · Lampa Onboarding Feature Intro Animation · Poster
+# Shots 1720440134 · Lampa Onboarding Feature Intro Animation · Poster
 
 <img src="../../../library/by-app/Lampa/shots/1004-lampa-onboarding-feature-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1004 · Lampa Onboarding Feature Intro Animation](../../shots/1004/DESIGN.md)
+- Poster · [Shots 1720440134 · Lampa Onboarding Feature Intro Animation](../../references/1720440134/DESIGN.md)
 
 The onboarding flow uses an animated sequence to demonstrate quick camera access. Swiping reveals a simulated iOS lock screen card that expands. A pulsing green circle highlights the camera shortcut, triggering a blur transition that reveals the camera interface. A simulated photo capture triggers a flash and animates the thumbnail into the gallery slot.
 

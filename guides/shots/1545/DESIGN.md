@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1545)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1745585929)
 
-# Shots 1545 · Retro Share Profile Interaction
+# Shots 1745585929 · Retro Share Profile Interaction
 
 [<img src="../../../library/by-app/Retro/shots/1545-retro-share-profile-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/1545-retro-share-profile-interaction/video.mp4)
 

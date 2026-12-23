@@ -1,4 +1,4 @@
-# Shots 1375 · Family Dynamic Sheet Morph Interaction · Poster
+# Shots 1138593296 · Family Dynamic Sheet Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1375-family-dynamic-sheet-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1375 · Family Dynamic Sheet Morph Interaction](../../shots/1375/DESIGN.md)
+- Poster · [Shots 1138593296 · Family Dynamic Sheet Morph Interaction](../../references/1138593296/DESIGN.md)
 
 This interaction demonstrates a fluid container morph within a bottom sheet. Upon tapping a menu item, the sheet&#x27;s height dynamically adjusts using spring physics to accommodate new content. The transition involves a crossfade between the initial list and the detailed view, with internal elements like the header and action button staggered to create a sense of depth and hierarchy. The use of soft spring curves ensures the expansion feels organic and responsive.
 

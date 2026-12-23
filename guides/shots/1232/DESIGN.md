@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1232)
+[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1786433659)
 
-# Shots 1232 · Starbucks Sumatra Theme Splash
+# Shots 1786433659 · Starbucks Sumatra Theme Splash
 
 [<img src="../../../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/video.mp4)
 

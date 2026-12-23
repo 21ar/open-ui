@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 075](../../appsites/075/DESIGN.md) · On the Subframe mobile landing page, scrolling down smoothly drives a pinned interactive illustration.
+- [App Sites 3267399674](../../references/3267399674/DESIGN.md) · On the Subframe mobile landing page, scrolling down smoothly drives a pinned interactive illustration.
 
 ## Patterns to study
 
-### [Subframe Hero Illustration Scroll Animation](../../appsites/075/DESIGN.md)
+### [Subframe Hero Illustration Scroll Animation](../../references/3267399674/DESIGN.md)
 
 [<img src="../../../library/by-app/Subframe/appsites/075-subframe-hero-illustration-scroll-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Subframe/appsites/075-subframe-hero-illustration-scroll-animation/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F6F6F6` `#C6C6C5` `#CCCCCC`
 
 ## All examples
 
-- [App Sites 075 · Subframe Hero Illustration Scroll Animation](../../appsites/075/DESIGN.md) · [Video](../../../library/by-app/Subframe/appsites/075-subframe-hero-illustration-scroll-animation/video.mp4)
+- [App Sites 3267399674 · Subframe Hero Illustration Scroll Animation](../../references/3267399674/DESIGN.md) · [Video](../../../library/by-app/Subframe/appsites/075-subframe-hero-illustration-scroll-animation/video.mp4)

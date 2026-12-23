@@ -1,4 +1,4 @@
-# Shots 2026 · Duolingo Day 3 Notepad in Fire Mascot Animation · Poster
+# Shots 1679549572 · Duolingo Day 3 Notepad in Fire Mascot Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2026-duolingo-day-3-notepad-in-fire-mascot-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2026 · Duolingo Day 3 Notepad in Fire Mascot Animation](../../shots/2026/DESIGN.md)
+- Poster · [Shots 1679549572 · Duolingo Day 3 Notepad in Fire Mascot Animation](../../references/1679549572/DESIGN.md)
 
 A streak celebration screen begins with an inactive grey flame and counter incrementing from 2 to 3 with particle sparks. Duo the owl emerges from behind the flame, tosses a notebook into the fire, and triggers a dialogue bubble. Below, streak subtitle text and the weekly progress calendar animate into place.
 

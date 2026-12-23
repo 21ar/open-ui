@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fundable](../../apps/fundable-6fbe68f6/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-059)
+[Open UI](../../../README.md) · [Fundable](../../apps/fundable-6fbe68f6/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3780109292)
 
-# App Sites 059 · Fundable Header Logos Reveal Spin Animation
+# App Sites 3780109292 · Fundable Header Logos Reveal Spin Animation
 
 [<img src="../../../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1106 · Revolut Graph Glow Load Animation · Poster
+# Shots 1375534182 · Revolut Graph Glow Load Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/1106-revolut-graph-glow-load-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1106 · Revolut Graph Glow Load Animation](../../shots/1106/DESIGN.md)
+- Poster · [Shots 1375534182 · Revolut Graph Glow Load Animation](../../references/1375534182/DESIGN.md)
 
 When navigating to the Bitcoin details page in Revolut, the price chart loads with a smooth drawing animation. The neon-green line path draws itself from left to right. Simultaneously, a soft, semi-transparent green glow fades in underneath the line, matching its contours. This combination of path drawing and glowing gradient fill creates a premium, futuristic feel that makes the data loading process feel active and polished.
 

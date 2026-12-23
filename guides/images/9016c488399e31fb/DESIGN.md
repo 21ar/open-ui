@@ -1,4 +1,4 @@
-# App Sites 040 · Super Random Studio Toggle Read Receipts Interaction · Poster
+# App Sites 3875683105 · Super Random Studio Toggle Read Receipts Interaction · Poster
 
 <img src="../../../library/by-app/Super%20Random%20Studio/appsites/040-super-random-studio-toggle-read-receipts-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 040 · Super Random Studio Toggle Read Receipts Interaction](../../appsites/040/DESIGN.md)
+- Poster · [App Sites 3875683105 · Super Random Studio Toggle Read Receipts Interaction](../../references/3875683105/DESIGN.md)
 
 On Super Random Studio&#x27;s interactive site, a detailed 3D/skeuomorphic receipt printer sits at the bottom of the screen. When activated, a perforated thermal receipt rolls out of the dispenser slot in a quick, mechanical upward feed motion, revealing new printed chat and read receipt logs against a dark background.
 

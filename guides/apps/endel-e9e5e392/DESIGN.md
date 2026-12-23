@@ -8,6 +8,8 @@
 
 Endel creates personalized, AI powered soundscapes to help you focus, relax, and sleep based on your environment. The interactions feature ambient paywall illustrations, a two dimensional sound pad slider with generative wave patterns, and minimalist staggered text fades.
 
+**OpenUI reference:** 2988193790
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 6.40 s
@@ -16,25 +18,25 @@ Fade (4) · Illustration (4) · Sound (4) · Button (3) · Idle Animation (3) ·
 
 ## Input and response
 
-- [Shots 0356](../../shots/0356/DESIGN.md) · Tapping the &#x27;Continue&#x27; button triggers a full-screen crossfade transition.
-- [Shots 0389](../../shots/0389/DESIGN.md) · Tapping the &#x27;Tune Sound&#x27; option slides up a bottom sheet containing a 2D control pad.
-- [Shots 0661](../../shots/0661/DESIGN.md) · This continuous background motion aligns with the app&#x27;s focus on mindfulness and soundscapes, drawing the user&#x27;s eye without being distracting.
+- [Shots 1052272034](../../references/1052272034/DESIGN.md) · Tapping the &#x27;Continue&#x27; button triggers a full-screen crossfade transition.
+- [Shots 1955223137](../../references/1955223137/DESIGN.md) · Tapping the &#x27;Tune Sound&#x27; option slides up a bottom sheet containing a 2D control pad.
+- [Shots 1375253622](../../references/1375253622/DESIGN.md) · This continuous background motion aligns with the app&#x27;s focus on mindfulness and soundscapes, drawing the user&#x27;s eye without being distracting.
 
 ## Patterns to study
 
-### [Endel Intro](../../shots/0356/DESIGN.md)
+### [Endel Intro](../../references/1052272034/DESIGN.md)
 
 [<img src="../../../library/by-app/Endel/shots/0356-endel-intro/image-0.png" width="184" alt="Reference">](../../../library/by-app/Endel/shots/0356-endel-intro/video.mp4)
 
 The onboarding flow uses a series of minimalist, dark-themed screens to introduce the app&#x27;s concept. Tapping the &#x27;Continue&#x27; button triggers a full-screen crossfade transition. Each screen features a unique, subtly looping vector illustration (oscillating soundwaves, radiating circles, a rotating head profile) that visualizes sound and mindfulness. The text elements fade in with a slight stagger after the illustration appears, creating a calm, deliberate pace. The sequence concludes with a circular logo reveal that draws into place.
 
-### [Endel Adjust Sound Pad Slider Interaction](../../shots/0389/DESIGN.md)
+### [Endel Adjust Sound Pad Slider Interaction](../../references/1955223137/DESIGN.md)
 
 [<img src="../../../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4)
 
 Tapping the &#x27;Tune Sound&#x27; option slides up a bottom sheet containing a 2D control pad. Dragging the circular puck across the pad (mapped to Dimmed/Bright and Dense/Sparse axes) dynamically morphs the background vector wave patterns. The waves compress, expand, and shift in real-time to visually represent the sound&#x27;s texture. The puck moves with a subtle, organic lag, and releasing it collapses the bottom sheet smoothly back into the main interface.
 
-### [Endel Pricing Screen Pop](../../shots/0388/DESIGN.md)
+### [Endel Pricing Screen Pop](../../references/1402544899/DESIGN.md)
 
 [<img src="../../../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/image-0.png" width="184" alt="Reference">](../../../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4)
 
@@ -52,8 +54,8 @@ Frequently sampled colors across the clips include `#000001` `#010002` `#010003`
 
 ## All examples
 
-- [Shots 0661 · Endel Premium Screen Animation](../../shots/0661/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0661-endel-premium-screen-animation/video.mp4)
-- [Shots 0389 · Endel Adjust Sound Pad Slider Interaction](../../shots/0389/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4)
-- [Shots 0388 · Endel Pricing Screen Pop](../../shots/0388/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4)
-- [Shots 0357 · Endel Splash](../../shots/0357/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0357-endel-splash/video.mp4)
-- [Shots 0356 · Endel Intro](../../shots/0356/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0356-endel-intro/video.mp4)
+- [Shots 1375253622 · Endel Premium Screen Animation](../../references/1375253622/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0661-endel-premium-screen-animation/video.mp4)
+- [Shots 1955223137 · Endel Adjust Sound Pad Slider Interaction](../../references/1955223137/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0389-endel-adjust-sound-pad-slider-interaction/video.mp4)
+- [Shots 1402544899 · Endel Pricing Screen Pop](../../references/1402544899/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0388-endel-pricing-screen-pop/video.mp4)
+- [Shots 1786330158 · Endel Splash](../../references/1786330158/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0357-endel-splash/video.mp4)
+- [Shots 1052272034 · Endel Intro](../../references/1052272034/DESIGN.md) · [Video](../../../library/by-app/Endel/shots/0356-endel-intro/video.mp4)

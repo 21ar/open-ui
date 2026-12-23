@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gowalla](../../apps/gowalla-95ce55e1/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0250)
+[Open UI](../../../README.md) · [Gowalla](../../apps/gowalla-95ce55e1/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1432854068)
 
-# Shots 0250 · Gowalla Splash
+# Shots 1432854068 · Gowalla Splash
 
 [<img src="../../../library/by-app/Gowalla/shots/0250-gowalla-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0418 · CRED Tyre Slider · Poster
+# Shots 1062376303 · CRED Tyre Slider · Poster
 
 <img src="../../../library/by-app/CRED/shots/0418-cred-tyre-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0418 · CRED Tyre Slider](../../shots/0418/DESIGN.md)
+- Poster · [Shots 1062376303 · CRED Tyre Slider](../../references/1062376303/DESIGN.md)
 
 This onboarding screen features a custom slider for selecting the number of tyres replaced. As the user drags the textured handle, it snaps cleanly to integer tick marks (0 to 4). Simultaneously, the large numeric readout above the slider dynamically updates, transitioning with a snappy, springy scale-and-fade effect that makes the selection feel tactile and responsive.
 

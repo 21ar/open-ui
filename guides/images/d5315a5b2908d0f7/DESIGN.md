@@ -1,4 +1,4 @@
-# Shots 0025 · Amie Custom Time Circular Slider · Poster
+# Shots 1188604555 · Amie Custom Time Circular Slider · Poster
 
 <img src="../../../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0025 · Amie Custom Time Circular Slider](../../shots/0025/DESIGN.md)
+- Poster · [Shots 1188604555 · Amie Custom Time Circular Slider](../../references/1188604555/DESIGN.md)
 
 When the user taps the custom option, a bottom sheet slides up to reveal a circular dial picker. Dragging along the dial rotates the tick marks and dynamically updates the central time display, shifting units from minutes to hours with smooth text transitions. Tapping quick-select pills at the bottom snaps the dial to preset values. Saving the selection dismisses the sheet and smoothly inserts the new custom option into the main list with a layout transition.
 

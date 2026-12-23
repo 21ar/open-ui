@@ -1,4 +1,4 @@
-# Shots 1321 · Honk Presence Indicator Interaction · Poster
+# Shots 1314357639 · Honk Presence Indicator Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1321-honk-presence-indicator-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1321 · Honk Presence Indicator Interaction](../../shots/1321/DESIGN.md)
+- Poster · [Shots 1314357639 · Honk Presence Indicator Interaction](../../references/1314357639/DESIGN.md)
 
 When a user becomes active in the chat, the &#x27;Left the Chat&#x27; subtitle under their name fades out and slides upward. Simultaneously, the circular avatar badge on the top right scales up with a playful, high-energy spring physics bounce, transitioning from a grey inactive state to a vibrant blue active presence indicator.
 

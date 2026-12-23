@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Reactor](../../apps/reactor-30fccb31/DESIGN.md)
-- Supporting image · [Motion 042 · Reactor by Lovework Studio](../../motion/042/DESIGN.md)
+- Supporting image · [Motion 4898517958 · Reactor by Lovework Studio](../../references/4898517958/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

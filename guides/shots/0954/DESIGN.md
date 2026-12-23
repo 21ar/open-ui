@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0954)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1044756734)
 
-# Shots 0954 · Monopoly Go Select an Emoji Sheet
+# Shots 1044756734 · Monopoly Go Select an Emoji Sheet
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0954-monopoly-go-select-an-emoji-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0954-monopoly-go-select-an-emoji-sheet/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1942 · Apple Music Player Controls Collapse Interaction · Poster
+# Shots 1889105194 · Apple Music Player Controls Collapse Interaction · Poster
 
 <img src="../../../library/by-app/Music/shots/1942-apple-music-player-controls-collapse-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1942 · Apple Music Player Controls Collapse Interaction](../../shots/1942/DESIGN.md)
+- Poster · [Shots 1889105194 · Apple Music Player Controls Collapse Interaction](../../references/1889105194/DESIGN.md)
 
 This interaction demonstrates the fluid dismissal of the full-screen music player queue. The user initiates a downward drag on the player sheet. The entire modal panel slides down smoothly, tracking the gesture with high responsiveness. As the panel moves downward, the background content behind it scales up slightly and loses its dimming overlay, creating a seamless spatial transition. If released past the threshold, the sheet snaps off-screen with a natural spring-loaded deceleration, returning the user to the main library view.
 

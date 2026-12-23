@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1279)
+[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1810984113)
 
-# Shots 1279 · WhatsApp Camera Sheet Illustration Morph Animation
+# Shots 1810984113 · WhatsApp Camera Sheet Illustration Morph Animation
 
 [<img src="../../../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/WhatsApp/shots/1279-whatsapp-camera-sheet-illustration-morph-animation/video.mp4)
 

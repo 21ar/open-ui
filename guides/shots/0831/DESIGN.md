@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0831)
+[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1152764771)
 
-# Shots 0831 · Pokémon TCG Pocket Intro Sequence
+# Shots 1152764771 · Pokémon TCG Pocket Intro Sequence
 
 [<img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0831-poke-mon-tcg-pocket-intro-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0831-poke-mon-tcg-pocket-intro-sequence/video.mp4)
 

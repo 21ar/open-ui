@@ -1,4 +1,4 @@
-# Shots 1579 · The Outsiders Progress Graph Color Change Interaction · Poster
+# Shots 1011564941 · The Outsiders Progress Graph Color Change Interaction · Poster
 
 <img src="../../../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1579 · The Outsiders Progress Graph Color Change Interaction](../../shots/1579/DESIGN.md)
+- Poster · [Shots 1011564941 · The Outsiders Progress Graph Color Change Interaction](../../references/1011564941/DESIGN.md)
 
 This interaction showcases a seamless accent color transition across multiple UI elements when switching tabs. Tapping on different fitness metrics (Training Load, Duration, Distance, Elevation Gain) triggers a synchronized color morph. The active tab background, graph data points, percentage change indicators, and the top-right profile icon all transition their color simultaneously. Additionally, the horizontal tab bar can be scrolled smoothly to reveal off-screen metrics, and the graph data crossfades to reflect the newly selected category.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-0453)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots.md#entry-1931303281)
 
-# Shots 0453 · Bevel Watch Resistant Scroll Interaction
+# Shots 1931303281 · Bevel Watch Resistant Scroll Interaction
 
 [<img src="../../../library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/0453-bevel-watch-resistant-scroll-interaction/video.mp4)
 

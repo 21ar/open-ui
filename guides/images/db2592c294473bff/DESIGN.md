@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Nubank](../../apps/nubank-8ebda452/DESIGN.md)
-- Supporting image · [Motion 165 · Nubank by Koto](../../motion/165/DESIGN.md)
+- Supporting image · [Motion 4072764008 · Nubank by Koto](../../references/4072764008/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

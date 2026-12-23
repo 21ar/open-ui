@@ -1,4 +1,4 @@
-# Shots 1019 · Swiggy 2025 Countdown Dance Animation · Poster
+# Shots 1801631493 · Swiggy 2025 Countdown Dance Animation · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1019 · Swiggy 2025 Countdown Dance Animation](../../shots/1019/DESIGN.md)
+- Poster · [Shots 1801631493 · Swiggy 2025 Countdown Dance Animation](../../references/1801631493/DESIGN.md)
 
 This interaction showcases an active idle state on a delivery app&#x27;s home screen. In the center banner, two illustrated characters perform a lively, looping dance animation to build excitement for a New Year countdown. Simultaneously, the search bar above utilizes a vertical ticker transition, where the placeholder text slides upward and fades out while the next search suggestion slides up from the bottom to take its place.
 

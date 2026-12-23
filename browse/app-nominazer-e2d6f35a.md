@@ -4,7 +4,7 @@
 
 # Nominazer
 
-[Read DESIGN.md](../guides/apps/nominazer-e2d6f35a/DESIGN.md)
+**Reference 2519321706** · [Read DESIGN.md](../guides/references/2519321706/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4"><img src="../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nominazer-e2d6f35a.md"><strong>Nominazer</strong></a><br><a href="../browse/shots-50.md#entry-0471">Nominazer Names Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4"><img src="../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nominazer-e2d6f35a.md"><strong>Nominazer</strong></a><br><a href="../browse/shots-50.md#entry-1600367286">Nominazer Names Swipe Interaction</a></td></tr>
 </table>
 

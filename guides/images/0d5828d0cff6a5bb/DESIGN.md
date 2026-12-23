@@ -1,4 +1,4 @@
-# Shots 2113 · Threads Splash Logo Animation · Poster
+# Shots 1606136448 · Threads Splash Logo Animation · Poster
 
 <img src="../../../library/by-app/Threads/shots/2113-threads-splash-logo-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2113 · Threads Splash Logo Animation](../../shots/2113/DESIGN.md)
+- Poster · [Shots 1606136448 · Threads Splash Logo Animation](../../references/1606136448/DESIGN.md)
 
 On cold launch, the Threads splash screen displays a stroke-drawing path animation of its signature continuous loop glyph. The vector contour animates smoothly along its single line path from the center outwards to complete the icon before settling, presenting an elegant brand loading moment against a minimalist white backdrop.
 

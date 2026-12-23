@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Five Cents](../../apps/five-cents-b08a19b4/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0446)
+[Open UI](../../../README.md) · [Five Cents](../../apps/five-cents-b08a19b4/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1373608042)
 
-# Shots 0446 · Five Cents Delete Transaction Sheet
+# Shots 1373608042 · Five Cents Delete Transaction Sheet
 
 [<img src="../../../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Five%20Cents/shots/0446-five-cents-delete-transaction-sheet/video.mp4)
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Raycash/motion/029-raycash-by-ashfall/video.mp4"><img src="../library/by-app/Raycash/motion/029-raycash-by-ashfall/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-raycash-34b5aa5e.md"><strong>Raycash</strong></a><br><a href="../browse/motion-4.md#entry-029">Raycash by Ashfall Studio</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Raycash/motion/029-raycash-by-ashfall/video.mp4"><img src="../library/by-app/Raycash/motion/029-raycash-by-ashfall/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-raycash-34b5aa5e.md"><strong>Raycash</strong></a><br><a href="../browse/motion-4.md#entry-4083930930">Raycash by Ashfall Studio</a></td></tr>
 </table>
 

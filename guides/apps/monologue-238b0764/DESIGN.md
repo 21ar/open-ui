@@ -8,6 +8,8 @@
 
 Monologue is a voice dictation app for people who want to record notes, summarize meetings, and draft messages across other software by speaking. The design uses continuous spatial camera movements to guide attention. Device frames scale directly upward from small mockups to fill the entire screen during onboarding transitions.
 
+**OpenUI reference:** 2358701154
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.22 s
@@ -16,7 +18,7 @@ Button (1) · Fade (1) · Get Started (1) · Grow (1) · Intro (1) · Onboarding
 
 ## Patterns to study
 
-### [Monologue Intro Animation](../../shots/2096/DESIGN.md)
+### [Monologue Intro Animation](../../references/1058509641/DESIGN.md)
 
 [<img src="../../../library/by-app/Monologue/shots/2096-monologue-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Monologue/shots/2096-monologue-intro-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#222222` `#282828` `#565656`
 
 ## All examples
 
-- [Shots 2096 · Monologue Intro Animation](../../shots/2096/DESIGN.md) · [Video](../../../library/by-app/Monologue/shots/2096-monologue-intro-animation/video.mp4)
+- [Shots 1058509641 · Monologue Intro Animation](../../references/1058509641/DESIGN.md) · [Video](../../../library/by-app/Monologue/shots/2096-monologue-intro-animation/video.mp4)

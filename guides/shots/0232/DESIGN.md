@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shazam](../../apps/shazam-dc3fb878/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-0232)
+[Open UI](../../../README.md) · [Shazam](../../apps/shazam-dc3fb878/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1361995344)
 
-# Shots 0232 · Shazam Dynamic Island Listening
+# Shots 1361995344 · Shazam Dynamic Island Listening
 
 [<img src="../../../library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/video.mp4)
 

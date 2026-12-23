@@ -8,6 +8,8 @@
 
 Clay is a contacts app and lightweight CRM built to help users organize personal and professional relationships.
 
+**OpenUI reference:** 2445178365
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.00 s
@@ -16,7 +18,7 @@ Fade (1) · Grow (1) · Logo (1) · Reveal (1) · Shrink (1) · Splash (1) · Zo
 
 ## Patterns to study
 
-### [Clay Splash](../../shots/0154/DESIGN.md)
+### [Clay Splash](../../references/1733302840/DESIGN.md)
 
 [<img src="../../../library/by-app/Clay/shots/0154-clay-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Clay/shots/0154-clay-splash/video.mp4)
 
@@ -32,4 +34,4 @@ Frequently sampled colors across the clips include `#000001` `#000000` `#050606`
 
 ## All examples
 
-- [Shots 0154 · Clay Splash](../../shots/0154/DESIGN.md) · [Video](../../../library/by-app/Clay/shots/0154-clay-splash/video.mp4)
+- [Shots 1733302840 · Clay Splash](../../references/1733302840/DESIGN.md) · [Video](../../../library/by-app/Clay/shots/0154-clay-splash/video.mp4)

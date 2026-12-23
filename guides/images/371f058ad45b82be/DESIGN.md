@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Mews](../../apps/mews-99a29491/DESIGN.md)
-- Supporting image · [Motion 011 · Mews by Koto](../../motion/011/DESIGN.md)
+- Supporting image · [Motion 4794935427 · Mews by Koto](../../references/4794935427/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

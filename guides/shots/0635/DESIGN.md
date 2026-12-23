@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Heart Rate](../../apps/heart-rate-dde6e8f7/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0635)
+[Open UI](../../../README.md) · [Heart Rate](../../apps/heart-rate-dde6e8f7/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1437312329)
 
-# Shots 0635 · Apple Heart Rate Pulse Animation
+# Shots 1437312329 · Apple Heart Rate Pulse Animation
 
 [<img src="../../../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4)
 

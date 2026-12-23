@@ -1,4 +1,4 @@
-# Shots 0787 · Zomato Delivery Bike Icon Animation · Poster
+# Shots 1948806943 · Zomato Delivery Bike Icon Animation · Poster
 
 <img src="../../../library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0787 · Zomato Delivery Bike Icon Animation](../../shots/0787/DESIGN.md)
+- Poster · [Shots 1948806943 · Zomato Delivery Bike Icon Animation](../../references/1948806943/DESIGN.md)
 
 An active order tracking bar at the bottom of the screen features a looping micro-animation of a delivery rider on a scooter. The animation simulates motion with spinning wheels and a subtle vertical bobbing effect on the scooter chassis, suggesting speed and progress. This continuous loop serves as a delightful status indicator, reassuring the user that their order is actively on the way without requiring direct interaction.
 

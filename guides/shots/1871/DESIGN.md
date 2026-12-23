@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1871)
+[Open UI](../../../README.md) · [Dtd Sounds](../../apps/dtd-sounds-7ca9031b/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1208847230)
 
-# Shots 1871 · Dtd Sounds Sun Morph Screensaver Animation
+# Shots 1208847230 · Dtd Sounds Sun Morph Screensaver Animation
 
 [<img src="../../../library/by-app/Dtd%20Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dtd%20Sounds/shots/1871-dtd-sounds-sun-morph-screensaver-animation/video.mp4)
 

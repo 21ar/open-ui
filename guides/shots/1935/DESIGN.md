@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1935)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1591868610)
 
-# Shots 1935 · Fold Cards Empty State Animation
+# Shots 1591868610 · Fold Cards Empty State Animation
 
 [<img src="../../../library/by-app/Fold/shots/1935-fold-cards-empty-state-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/1935-fold-cards-empty-state-animation/video.mp4)
 

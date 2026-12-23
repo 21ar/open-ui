@@ -1,4 +1,4 @@
-# Shots 1320 · Honk Dashed Profile Outline Animation · Poster
+# Shots 1002002448 · Honk Dashed Profile Outline Animation · Poster
 
 <img src="../../../library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1320 · Honk Dashed Profile Outline Animation](../../shots/1320/DESIGN.md)
+- Poster · [Shots 1002002448 · Honk Dashed Profile Outline Animation](../../references/1002002448/DESIGN.md)
 
 When a user performs an action like viewing chat details, their profile avatar in the header updates with a rotating dashed outline. This subtle, continuous spinning motion acts as a live status indicator, accompanied by a clean fade-in of the status text under their name. The dashed stroke rotates smoothly, drawing attention to the user&#x27;s active presence without being overly distracting.
 

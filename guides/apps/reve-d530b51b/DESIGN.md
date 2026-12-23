@@ -8,6 +8,8 @@
 
 Reve is a photo and video application for mobile devices. The app features automated photo carousels that display artificial intelligence styles through sequential card slides and simulated camera shutter taps.
 
+**OpenUI reference:** 2222515946
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 16.28 s
@@ -16,11 +18,11 @@ AI (1) · Blur (1) · Button (1) · Card (1) · Carousel (1) · Fade (1) · Get 
 
 ## Input and response
 
-- [Shots 2082](../../shots/2082/DESIGN.md) · Cards slide horizontally into focus, and a floating shutter button animates a tap action.
+- [Shots 1581794475](../../references/1581794475/DESIGN.md) · Cards slide horizontally into focus, and a floating shutter button animates a tap action.
 
 ## Patterns to study
 
-### [Reve Intro Swipe Camera Click Interaction](../../shots/2082/DESIGN.md)
+### [Reve Intro Swipe Camera Click Interaction](../../references/1581794475/DESIGN.md)
 
 [<img src="../../../library/by-app/Reve/shots/2082-reve-intro-swipe-camera-click-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Reve/shots/2082-reve-intro-swipe-camera-click-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000000` `#12100F` `#6A6356`
 
 ## All examples
 
-- [Shots 2082 · Reve Intro Swipe Camera Click Interaction](../../shots/2082/DESIGN.md) · [Video](../../../library/by-app/Reve/shots/2082-reve-intro-swipe-camera-click-interaction/video.mp4)
+- [Shots 1581794475 · Reve Intro Swipe Camera Click Interaction](../../references/1581794475/DESIGN.md) · [Video](../../../library/by-app/Reve/shots/2082-reve-intro-swipe-camera-click-interaction/video.mp4)

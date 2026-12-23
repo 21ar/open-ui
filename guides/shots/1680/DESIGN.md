@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Liquid Cats](../../apps/liquid-cats-5db4bf91/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1680)
+[Open UI](../../../README.md) · [Liquid Cats](../../apps/liquid-cats-5db4bf91/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1854477454)
 
-# Shots 1680 · Liquid Cats Fill Up Animation
+# Shots 1854477454 · Liquid Cats Fill Up Animation
 
 [<img src="../../../library/by-app/Liquid%20Cats/shots/1680-liquid-cats-fill-up-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Liquid%20Cats/shots/1680-liquid-cats-fill-up-animation/video.mp4)
 

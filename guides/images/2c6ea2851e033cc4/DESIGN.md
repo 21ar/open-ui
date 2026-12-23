@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Charmin Kumar Vemula](../../apps/charmin-kumar-vemula-90ccc270/DESIGN.md)
-- Supporting image · [App Sites 029 · Charmin Kumar Vemula 3D Card Stack Swipe Interaction](../../appsites/029/DESIGN.md)
+- Supporting image · [App Sites 3699268235 · Charmin Kumar Vemula 3D Card Stack Swipe Interaction](../../references/3699268235/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

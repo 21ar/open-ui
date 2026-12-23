@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Thrum](../../apps/thrum-22ecb547/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0441)
+[Open UI](../../../README.md) · [Thrum](../../apps/thrum-22ecb547/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1636684736)
 
-# Shots 0441 · Thrum Get Started Steps Story Slides
+# Shots 1636684736 · Thrum Get Started Steps Story Slides
 
 [<img src="../../../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/image-0.png" width="260" alt="Reference">](../../../library/by-app/Thrum/shots/0441-thrum-get-started-steps-story-slides/video.mp4)
 

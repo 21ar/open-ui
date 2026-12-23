@@ -1,4 +1,4 @@
-# Shots 0176 · Waterllama Goal Streak · Poster
+# Shots 1440540466 · Waterllama Goal Streak · Poster
 
 <img src="../../../library/by-app/Waterllama/shots/0176-waterllama-goal-streak/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0176 · Waterllama Goal Streak](../../shots/0176/DESIGN.md)
+- Poster · [Shots 1440540466 · Waterllama Goal Streak](../../references/1440540466/DESIGN.md)
 
 When the user taps the circular &#x27;1 Day Streak&#x27; badge at the top of the stats screen, the badge scales down slightly, rotates on its Y-axis to simulate a coin flip, and expands back with a playful spring bounce to reveal the &#x27;103% Today&#x27;s Hydration&#x27; state. Tapping it again flips it back to the streak count. The motion is highly tactile, utilizing spring physics to make the circular badge feel like a physical, flippable coin.
 

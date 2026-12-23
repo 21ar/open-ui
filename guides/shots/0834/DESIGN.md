@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0834)
+[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1009830195)
 
-# Shots 0834 · Pokémon TCG Pocket 3D Card Move Around Tooltip
+# Shots 1009830195 · Pokémon TCG Pocket 3D Card Move Around Tooltip
 
 [<img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0834-poke-mon-tcg-pocket-3d-card-move-around-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0834-poke-mon-tcg-pocket-3d-card-move-around-tooltip/video.mp4)
 

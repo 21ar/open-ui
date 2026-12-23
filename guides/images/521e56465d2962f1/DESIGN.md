@@ -1,4 +1,4 @@
-# Shots 1398 · OpenCam Onboarding and Permissions · Poster
+# Shots 1421854770 · OpenCam Onboarding and Permissions · Poster
 
 <img src="../../../library/by-app/OpenCam/shots/1398-opencam-onboarding-and-permissions/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1398 · OpenCam Onboarding and Permissions](../../shots/1398/DESIGN.md)
+- Poster · [Shots 1421854770 · OpenCam Onboarding and Permissions](../../references/1421854770/DESIGN.md)
 
 This onboarding sequence for a camera app uses a series of vertical swipes to navigate between feature highlights. It features a segmented control that morphs the aspect ratio of a video preview to demonstrate &#x27;full scene&#x27; capture. The flow includes interactive camera dials that animate back to center on double-tap and concludes with a permissions checklist. When a permission is granted, the action button snappily scales down and is replaced by a green checkmark that scales up with a subtle spring overshoot.
 

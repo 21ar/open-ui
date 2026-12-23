@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1047)
+[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1288518783)
 
-# Shots 1047 · Stompers Permission Popup Interaction
+# Shots 1288518783 · Stompers Permission Popup Interaction
 
 [<img src="../../../library/by-app/Stompers/shots/1047-stompers-permission-popup-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stompers/shots/1047-stompers-permission-popup-interaction/video.mp4)
 

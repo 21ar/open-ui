@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Exoplan](../../apps/exoplan-2c466e3c/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1691)
+[Open UI](../../../README.md) · [Exoplan](../../apps/exoplan-2c466e3c/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1541220078)
 
-# Shots 1691 · Exoplan Pricing Free Trial Toggle Text Button Animation
+# Shots 1541220078 · Exoplan Pricing Free Trial Toggle Text Button Animation
 
 [<img src="../../../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/video.mp4)
 

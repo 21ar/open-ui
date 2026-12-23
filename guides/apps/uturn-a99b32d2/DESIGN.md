@@ -14,7 +14,7 @@ Inspect the linked image for color and proportion. · [Image notes](../../images
 
 ## Patterns to study
 
-### [UTURN by Nick Zoutendijk](../../motion/189/DESIGN.md)
+### [UTURN by Nick Zoutendijk](../../references/4761709059/DESIGN.md)
 
 [<img src="../../../library/by-app/UTURN/motion/189-uturn-by-nick-zoutendijk/image-2.png" width="184" alt="Reference">](../../../library/by-app/UTURN/motion/189-uturn-by-nick-zoutendijk/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#40382D` `#D5D4D1`
 
 ## All examples
 
-- [Motion 189 · UTURN by Nick Zoutendijk](../../motion/189/DESIGN.md) · [Video](../../../library/by-app/UTURN/motion/189-uturn-by-nick-zoutendijk/video.mp4)
+- [Motion 4761709059 · UTURN by Nick Zoutendijk](../../references/4761709059/DESIGN.md) · [Video](../../../library/by-app/UTURN/motion/189-uturn-by-nick-zoutendijk/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 0657 · Google Home Location Access Animation · Poster
+# Shots 1418538888 · Google Home Location Access Animation · Poster
 
 <img src="../../../library/by-app/Google%20Home/shots/0657-google-home-location-access-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0657 · Google Home Location Access Animation](../../shots/0657/DESIGN.md)
+- Poster · [Shots 1418538888 · Google Home Location Access Animation](../../references/1418538888/DESIGN.md)
 
 This onboarding screen uses a clean, looping vector illustration to explain location access. A yellow location pin sits atop a gray circular base. From the center, a light gray radar wave smoothly expands outward and fades away. Simultaneously, a small dark gray dot orbits the central base, simulating a scanning or detection process. The motion is continuous, gentle, and serves to make a standard permission request feel friendly and engaging.
 

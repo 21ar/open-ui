@@ -1,4 +1,4 @@
-# Shots 2152 · Uber Year in Review Savings Story Counter Animation · Poster
+# Shots 1312812182 · Uber Year in Review Savings Story Counter Animation · Poster
 
 <img src="../../../library/by-app/Uber/shots/2152-uber-year-in-review-savings-story-counter-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2152 · Uber Year in Review Savings Story Counter Animation](../../shots/2152/DESIGN.md)
+- Poster · [Shots 1312812182 · Uber Year in Review Savings Story Counter Animation](../../references/1312812182/DESIGN.md)
 
 This interaction showcases a data-driven recap within a story format. It opens with a bold intro where the Uber One logo scales and rotates into the frame, accompanied by drawing orbital lines and floating particles. The sequence then transitions to a savings summary where a currency counter rapidly increments to its final value. The background uses a parallax-inspired space theme with floating icons and glowing orbits to maintain visual interest during the data reveal.
 

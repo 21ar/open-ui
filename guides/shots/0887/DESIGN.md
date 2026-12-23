@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0887)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1441611695)
 
-# Shots 0887 · Fold Successful Payment Check Animation
+# Shots 1441611695 · Fold Successful Payment Check Animation
 
 [<img src="../../../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0887-fold-successful-payment-check-animation/video.mp4)
 

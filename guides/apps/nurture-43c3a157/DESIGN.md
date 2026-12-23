@@ -14,7 +14,7 @@ Apparel (1) · Black (1) · Digital (1) · Green (1) · Identity (1) · Illustra
 
 ## Patterns to study
 
-### [Nurture by Under After](../../motion/148/DESIGN.md)
+### [Nurture by Under After](../../references/4174531300/DESIGN.md)
 
 [<img src="../../../library/by-app/Nurture/motion/148-nurture-by-under-after/image-2.png" width="184" alt="Reference">](../../../library/by-app/Nurture/motion/148-nurture-by-under-after/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F4F3F1` `#61593F` `#2D281C`
 
 ## All examples
 
-- [Motion 148 · Nurture by Under After](../../motion/148/DESIGN.md) · [Video](../../../library/by-app/Nurture/motion/148-nurture-by-under-after/video.mp4)
+- [Motion 4174531300 · Nurture by Under After](../../references/4174531300/DESIGN.md) · [Video](../../../library/by-app/Nurture/motion/148-nurture-by-under-after/video.mp4)

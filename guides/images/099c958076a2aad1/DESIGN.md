@@ -1,4 +1,4 @@
-# Shots 0263 · Instagram Achievement · Poster
+# Shots 1825805006 · Instagram Achievement · Poster
 
 <img src="../../../library/by-app/Instagram/shots/0263-instagram-achievement/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0263 · Instagram Achievement](../../shots/0263/DESIGN.md)
+- Poster · [Shots 1825805006 · Instagram Achievement](../../references/1825805006/DESIGN.md)
 
 A bottom sheet displays an Instagram achievement badge for sharing 20 reels. The badge features a continuous, looping idle animation where a diagonal light sheen sweeps across the metallic gradient background and the number &#x27;20&#x27;. Simultaneously, tiny yellow and white four-pointed star sparkles scale up, rotate slightly, and fade away around the badge&#x27;s perimeter, creating a celebratory and premium feel.
 

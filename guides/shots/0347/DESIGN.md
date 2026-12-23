@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tayasui Sketches](../../apps/tayasui-sketches-1f5e37a6/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0347)
+[Open UI](../../../README.md) · [Tayasui Sketches](../../apps/tayasui-sketches-1f5e37a6/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1529962505)
 
-# Shots 0347 · Tayasui Sketches Eraser Settings
+# Shots 1529962505 · Tayasui Sketches Eraser Settings
 
 [<img src="../../../library/by-app/Tayasui%20Sketches/shots/0347-tayasui-sketches-eraser-settings/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tayasui%20Sketches/shots/0347-tayasui-sketches-eraser-settings/video.mp4)
 

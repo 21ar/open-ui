@@ -8,6 +8,8 @@
 
 Combyne is a lifestyle app for fashion fans to build outfits and share them with followers. The intro sequence uses layered image reveals and sliding text cards to present the app.
 
+**OpenUI reference:** 2825231102
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 16.07 s
@@ -16,7 +18,7 @@ Blur (1) · Button (1) · Card (1) · Fade (1) · Grow (1) · Intro (1) · Logo 
 
 ## Patterns to study
 
-### [Combyne Video Intro Animation](../../shots/1701/DESIGN.md)
+### [Combyne Video Intro Animation](../../references/1883821320/DESIGN.md)
 
 [<img src="../../../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FB6C28` `#A771FB` `#F04154`
 
 ## All examples
 
-- [Shots 1701 · Combyne Video Intro Animation](../../shots/1701/DESIGN.md) · [Video](../../../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/video.mp4)
+- [Shots 1883821320 · Combyne Video Intro Animation](../../references/1883821320/DESIGN.md) · [Video](../../../library/by-app/Combyne/shots/1701-combyne-video-intro-animation/video.mp4)

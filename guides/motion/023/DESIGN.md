@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Joby Aviation](../../apps/joby-aviation-b848d035/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-023)
+[Open UI](../../../README.md) · [Joby Aviation](../../apps/joby-aviation-b848d035/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4496788375)
 
-# Motion 023 · Joby Aviation by TinyWins
+# Motion 4496788375 · Joby Aviation by TinyWins
 
 [<img src="../../../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/image-2.png" width="260" alt="Reference">](../../../library/by-app/Joby%20Aviation/motion/023-joby-aviation-by-tinywins/video.mp4)
 

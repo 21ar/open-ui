@@ -1,4 +1,4 @@
-# App Sites 072 · Cora Computer Envelop Scroll Interaction · Poster
+# App Sites 3009228742 · Cora Computer Envelop Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Cora%20Computer/appsites/072-cora-computer/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 072 · Cora Computer Envelop Scroll Interaction](../../appsites/072/DESIGN.md)
+- Poster · [App Sites 3009228742 · Cora Computer Envelop Scroll Interaction](../../references/3009228742/DESIGN.md)
 
 On the Cora mobile website, downward scrolling initiates a continuous scroll-scrubbed narrative animation. Floating email snippet cards slide downward directly into an illustrated envelope pinned in the viewport. As scrolling continues, the envelope&#x27;s flap folds closed and seals with a Cora stamp. Continuing to scroll flips or unrolls the envelope, morphing it into a scenic painted landscape where a clean &#x27;Today&#x27;s Brief&#x27; card expands upward to display neatly prioritized action items, calendar events, and key summaries.
 

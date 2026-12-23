@@ -1,4 +1,4 @@
-# Shots 1298 · Honk I&#x27;m Feeling Lucky Sheet Slide to Spin Interaction · Poster
+# Shots 1961901375 · Honk I&#x27;m Feeling Lucky Sheet Slide to Spin Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1298-honk-i-m-feeling-lucky-sheet-slide-to-spin-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1298 · Honk I&#x27;m Feeling Lucky Sheet Slide to Spin Interaction](../../shots/1298/DESIGN.md)
+- Poster · [Shots 1961901375 · Honk I&#x27;m Feeling Lucky Sheet Slide to Spin Interaction](../../references/1961901375/DESIGN.md)
 
 Tapping the &#x27;I&#x27;m Feeling Lucky&#x27; card opens a bottom sheet with a slide-to-spin control. Dragging the slider to the right initiates a spinning wheel animation, replacing the clover icon with a rotating slot of colorful icons. Once the spin completes, the wheel morphs into a user profile card, revealing their details and a chat button with a springy, staggered entrance.
 

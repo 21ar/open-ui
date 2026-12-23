@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [PhonePe](../../apps/phonepe-1590c80f/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1487)
+[Open UI](../../../README.md) · [PhonePe](../../apps/phonepe-1590c80f/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1556495629)
 
-# Shots 1487 · PhonePe Onboarding New Bottom Tabs Intro Animation
+# Shots 1556495629 · PhonePe Onboarding New Bottom Tabs Intro Animation
 
 [<img src="../../../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/PhonePe/shots/1487-phonepe-onboarding-new-bottom-tabs-intro-animation/video.mp4)
 

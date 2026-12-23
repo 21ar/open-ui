@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mimo](../../apps/mimo-b03d802b/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-0456)
+[Open UI](../../../README.md) · [Mimo](../../apps/mimo-b03d802b/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1504645525)
 
-# Shots 0456 · Mimo End of Chapter Reward Unlock Streak
+# Shots 1504645525 · Mimo End of Chapter Reward Unlock Streak
 
 [<img src="../../../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Skratch](../../apps/skratch-4aa26cdf/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-0076)
+[Open UI](../../../README.md) · [Skratch](../../apps/skratch-4aa26cdf/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1153362929)
 
-# Shots 0076 · Skratch Onboarding Slides
+# Shots 1153362929 · Skratch Onboarding Slides
 
 [<img src="../../../library/by-app/Skratch/shots/0076-skratch-onboarding-slides/image-0.png" width="260" alt="Reference">](../../../library/by-app/Skratch/shots/0076-skratch-onboarding-slides/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1437 · Duolingo Emerald League Reveal Animation · Poster
+# Shots 1603188233 · Duolingo Emerald League Reveal Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1437-duolingo-emerald-league-reveal-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1437 · Duolingo Emerald League Reveal Animation](../../shots/1437/DESIGN.md)
+- Poster · [Shots 1603188233 · Duolingo Emerald League Reveal Animation](../../references/1603188233/DESIGN.md)
 
 Duolingo&#x27;s week-end league transition flow guides users through their leaderboard performance recap, league promotion reveal, and reward chest opening. Tapping through steps animates league icons with horizontal panning and scale springs, accompanied by particle sparks and star flashes. The sequence concludes with a reward chest animation revealing gems earned before returning to the newly unlocked Emerald League dashboard.
 

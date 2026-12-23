@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1207)
+[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1010749802)
 
-# Shots 1207 · Queue Update Button Shimmer Animation
+# Shots 1010749802 · Queue Update Button Shimmer Animation
 
 [<img src="../../../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/video.mp4)
 

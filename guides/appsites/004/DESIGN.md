@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Skiper UI](../../apps/skiper-ui-6116ee62/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-004)
+[Open UI](../../../README.md) · [Skiper UI](../../apps/skiper-ui-6116ee62/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3474951791)
 
-# App Sites 004 · Skiper UI Accordion Interaction
+# App Sites 3474951791 · Skiper UI Accordion Interaction
 
 [<img src="../../../library/by-app/Skiper%20UI/appsites/004-skiper-ui-accordion-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Skiper%20UI/appsites/004-skiper-ui-accordion-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Corner](../../apps/corner-fb4cc55a/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1708)
+[Open UI](../../../README.md) · [Corner](../../apps/corner-fb4cc55a/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1140476141)
 
-# Shots 1708 · Corner Splash Intro Animation
+# Shots 1140476141 · Corner Splash Intro Animation
 
 [<img src="../../../library/by-app/Corner/shots/1708-corner-splash-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Corner/shots/1708-corner-splash-intro-animation/video.mp4)
 

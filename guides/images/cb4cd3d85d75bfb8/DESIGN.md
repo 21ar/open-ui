@@ -1,4 +1,4 @@
-# Shots 1810 · Hostelworld Value Prop Onboarding Animation · Poster
+# Shots 1255109628 · Hostelworld Value Prop Onboarding Animation · Poster
 
 <img src="../../../library/by-app/Hostelworld/shots/1810-hostelworld-value-prop-onboarding-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1810 · Hostelworld Value Prop Onboarding Animation](../../shots/1810/DESIGN.md)
+- Poster · [Shots 1255109628 · Hostelworld Value Prop Onboarding Animation](../../references/1255109628/DESIGN.md)
 
 This onboarding flow introduces Hostelworld&#x27;s social features. It transitions through a network of connecting traveler avatars, a floating hostel card surrounded by orbiting profiles, a cascading chat thread, and a simulated push notification. The sequence uses smooth, staggered slides and fades to create an engaging, playful rhythm.
 

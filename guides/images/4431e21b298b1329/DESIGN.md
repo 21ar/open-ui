@@ -1,4 +1,4 @@
-# Shots 0269 · Duolingo Loading Math Course · Poster
+# Shots 1790045725 · Duolingo Loading Math Course · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0269 · Duolingo Loading Math Course](../../shots/0269/DESIGN.md)
+- Poster · [Shots 1790045725 · Duolingo Loading Math Course](../../references/1790045725/DESIGN.md)
 
 Upon tapping the Math course icon, the app transitions to a dark loading screen. The screen features a delightful, looping animation of Duo, the Duolingo mascot, peeking out from behind a giant 3D-style ruler. Duo slides out to the right, wiggles with playful energy, blinks, and then ducks back behind the ruler. This charming micro-interaction entertains the user during the loading process, reinforcing the brand&#x27;s friendly and gamified identity.
 

@@ -8,6 +8,8 @@
 
 Not Boring Timer simplifies time tracking and management into minutes for everyday use. The interface features a tactile 3D cylinder scroll interaction for setting time.
 
+**OpenUI reference:** 2228207105
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 10.75 s
@@ -16,11 +18,11 @@ Not Boring Timer simplifies time tracking and management into minutes for everyd
 
 ## Input and response
 
-- [Shots 0286](../../shots/0286/DESIGN.md) · Users drag vertically to scrub through giant, deeply extruded 3D numbers that rotate on a virtual cylindrical drum, casting realistic shadows.
+- [Shots 1382026822](../../references/1382026822/DESIGN.md) · Users drag vertically to scrub through giant, deeply extruded 3D numbers that rotate on a virtual cylindrical drum, casting realistic shadows.
 
 ## Patterns to study
 
-### [Not Boring Timer Set Stopwatch](../../shots/0286/DESIGN.md)
+### [Not Boring Timer Set Stopwatch](../../references/1382026822/DESIGN.md)
 
 [<img src="../../../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/image-0.png" width="184" alt="Reference">](../../../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#161616` `#171717` `#F6F6F6`
 
 ## All examples
 
-- [Shots 0286 · Not Boring Timer Set Stopwatch](../../shots/0286/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4)
+- [Shots 1382026822 · Not Boring Timer Set Stopwatch](../../references/1382026822/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4)

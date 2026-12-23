@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Signor Fox](../../apps/signor-fox-c8edcf12/DESIGN.md)
-- Supporting image · [Motion 110 · Signor Fox by Boldly](../../motion/110/DESIGN.md)
+- Supporting image · [Motion 4865582458 · Signor Fox by Boldly](../../references/4865582458/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

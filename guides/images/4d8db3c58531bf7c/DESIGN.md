@@ -1,4 +1,4 @@
-# Shots 1256 · Finma Auto Categorize Transactions Onboarding Animation · Poster
+# Shots 1237915529 · Finma Auto Categorize Transactions Onboarding Animation · Poster
 
 <img src="../../../library/by-app/Finma/shots/1256-finma-auto-categorize-transactions-onboarding-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1256 · Finma Auto Categorize Transactions Onboarding Animation](../../shots/1256/DESIGN.md)
+- Poster · [Shots 1237915529 · Finma Auto Categorize Transactions Onboarding Animation](../../references/1237915529/DESIGN.md)
 
 This onboarding screen features an automatic, looping animation that visually explains transaction rules. On the left, a raw transaction card with unformatted text slides to the right. It passes through a central vertical &#x27;RULES&#x27; divider, which acts as a mask or gateway. As it crosses this threshold, it morphs into a beautifully formatted card with a clean merchant name, logo, and updated transaction details, before sliding off-screen. This sequence repeats with different merchants, elegantly demonstrating the automated categorization process.
 

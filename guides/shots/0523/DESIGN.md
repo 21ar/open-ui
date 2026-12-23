@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0523)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1532562713)
 
-# Shots 0523 · [untitled] Mini Player Seek Interaction
+# Shots 1532562713 · [untitled] Mini Player Seek Interaction
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0523-untitled-mini-player-seek-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0523-untitled-mini-player-seek-interaction/video.mp4)
 

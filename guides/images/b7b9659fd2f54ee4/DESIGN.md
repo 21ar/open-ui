@@ -1,4 +1,4 @@
-# Shots 1294 · Honk End Chat Profile Feedback Slider Interaction · Poster
+# Shots 1872101738 · Honk End Chat Profile Feedback Slider Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1294-honk-end-chat-profile-feedback-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1294 · Honk End Chat Profile Feedback Slider Interaction](../../shots/1294/DESIGN.md)
+- Poster · [Shots 1872101738 · Honk End Chat Profile Feedback Slider Interaction](../../references/1872101738/DESIGN.md)
 
 A playful rating slider where dragging changes the handle&#x27;s color and emoji. Selecting &#x27;Great&#x27; triggers a green compliment badge to scale onto the profile picture with a temporary tooltip.
 

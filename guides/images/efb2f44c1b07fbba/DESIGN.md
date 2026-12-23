@@ -1,4 +1,4 @@
-# Shots 1366 · Family Logo Spin in Sheet Animation · Poster
+# Shots 1488382551 · Family Logo Spin in Sheet Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1366 · Family Logo Spin in Sheet Animation](../../shots/1366/DESIGN.md)
+- Poster · [Shots 1488382551 · Family Logo Spin in Sheet Animation](../../references/1488382551/DESIGN.md)
 
 Upon triggering an informational popup, a bottom sheet slides up from the bottom of the screen with a subtle spring transition. Inside the card header, the brand logo feature icon spins smoothly, adding a playful touch of personality to the explanatory sheet. Tapping the primary action button dismisses the sheet smoothly back down.
 

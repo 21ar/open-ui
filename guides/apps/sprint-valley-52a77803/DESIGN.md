@@ -14,7 +14,7 @@ Black (1) · Blue (1) · Book (1) · Brand Guidelines (1) · Coated Paper (1) ·
 
 ## Patterns to study
 
-### [Sprint Valley by OHMY](../../motion/004/DESIGN.md)
+### [Sprint Valley by OHMY](../../references/4117573274/DESIGN.md)
 
 [<img src="../../../library/by-app/Sprint%20Valley/motion/004-sprint-valley-by-ohmy/image-2.png" width="184" alt="Reference">](../../../library/by-app/Sprint%20Valley/motion/004-sprint-valley-by-ohmy/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#FBF8F0` `#A19A9B`
 
 ## All examples
 
-- [Motion 004 · Sprint Valley by OHMY](../../motion/004/DESIGN.md) · [Video](../../../library/by-app/Sprint%20Valley/motion/004-sprint-valley-by-ohmy/video.mp4)
+- [Motion 4117573274 · Sprint Valley by OHMY](../../references/4117573274/DESIGN.md) · [Video](../../../library/by-app/Sprint%20Valley/motion/004-sprint-valley-by-ohmy/video.mp4)

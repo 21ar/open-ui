@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0602)
+[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1559290696)
 
-# Shots 0602 · Smallcase Investment Score Meter Animation
+# Shots 1559290696 · Smallcase Investment Score Meter Animation
 
 [<img src="../../../library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/video.mp4)
 

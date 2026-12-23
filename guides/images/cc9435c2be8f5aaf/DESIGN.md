@@ -1,4 +1,4 @@
-# Shots 1964 · Threads Play Audio Vinyl Interaction · Poster
+# Shots 1746725157 · Threads Play Audio Vinyl Interaction · Poster
 
 <img src="../../../library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1964 · Threads Play Audio Vinyl Interaction](../../shots/1964/DESIGN.md)
+- Poster · [Shots 1746725157 · Threads Play Audio Vinyl Interaction](../../references/1746725157/DESIGN.md)
 
 When the user taps the play button on a music thread card, the play icon transitions into a pause icon. Simultaneously, a black vinyl record smoothly slides out from behind the square album artwork on the left and begins to rotate continuously, visually representing the active audio playback. This delightful micro-interaction adds a physical, tactile feel to digital music sharing.
 

@@ -1,4 +1,4 @@
-# Shots 0128 · Monopoly Go Event Rewards · Poster
+# Shots 1152666142 · Monopoly Go Event Rewards · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0128-monopoly-go-event-rewards/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0128 · Monopoly Go Event Rewards](../../shots/0128/DESIGN.md)
+- Poster · [Shots 1152666142 · Monopoly Go Event Rewards](../../references/1152666142/DESIGN.md)
 
 Upon tapping the rewards button, the leaderboard modal scales down as a massive burst of custom-themed confetti explodes from the center of the screen. A reward summary card scales up with a bouncy spring animation, displaying the total cash prize. Tapping &#x27;Collect&#x27; triggers the confetti to gather and fly upward towards the top-bar cash counter, which pulses in size as the value increments, completing the rewarding feedback loop.
 

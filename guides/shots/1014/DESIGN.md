@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lampa](../../apps/lampa-914b3063/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1014)
+[Open UI](../../../README.md) · [Lampa](../../apps/lampa-914b3063/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1871035483)
 
-# Shots 1014 · Lampa Splash
+# Shots 1871035483 · Lampa Splash
 
 [<img src="../../../library/by-app/Lampa/shots/1014-lampa-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lampa/shots/1014-lampa-splash/video.mp4)
 

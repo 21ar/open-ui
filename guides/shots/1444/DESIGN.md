@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1444)
+[Open UI](../../../README.md) · [Namma Yatri](../../apps/namma-yatri-139f1c4f/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1364284640)
 
-# Shots 1444 · Namma Yatri Value Prop Swipe Interaction
+# Shots 1364284640 · Namma Yatri Value Prop Swipe Interaction
 
 [<img src="../../../library/by-app/Namma%20Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Namma%20Yatri/shots/1444-namma-yatri-value-prop-swipe-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1969 · Duolingo Mega Chest Unlock Interaction · Poster
+# Shots 1036706732 · Duolingo Mega Chest Unlock Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1969 · Duolingo Mega Chest Unlock Interaction](../../shots/1969/DESIGN.md)
+- Poster · [Shots 1036706732 · Duolingo Mega Chest Unlock Interaction](../../references/1036706732/DESIGN.md)
 
 Tapping the chest triggers a bouncy scale-up as it pops open. A reward card shoots upward, scaling and flipping to reveal its contents. Tapping continue triggers a playful liquid blob transition to reveal the next reward card.
 

@@ -1,4 +1,4 @@
-# Shots 0115 · Nothing Theme Picker Interaction · Poster
+# Shots 1785809512 · Nothing Theme Picker Interaction · Poster
 
 <img src="../../../library/by-app/Nothing%20X/shots/0115-nothing-theme-picker-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0115 · Nothing Theme Picker Interaction](../../shots/0115/DESIGN.md)
+- Poster · [Shots 1785809512 · Nothing Theme Picker Interaction](../../references/1785809512/DESIGN.md)
 
 When a user taps a different theme option, the red circular selection ring smoothly slides from the previously selected option to the newly tapped option. The motion is clean, with a subtle ease-out deceleration that aligns with Nothing&#x27;s minimalist and futuristic aesthetic.
 

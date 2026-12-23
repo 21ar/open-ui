@@ -8,6 +8,8 @@
 
 Vitals brings together key health metrics to give users a deeper understanding of their daily health status. Its interactions feature animated transitions between health metrics and graph states.
 
+**OpenUI reference:** 2895492331
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 21.78 s
@@ -16,11 +18,11 @@ Apple (1) · Blur (1) · Card (1) · Color (1) · Draw (1) · Fade (1) · Graph 
 
 ## Input and response
 
-- [Shots 0530](../../shots/0530/DESIGN.md) · As the user navigates through different health metrics (Heart Rate, Respiratory Rate, Blood Oxygen, Sleep Duration), the entire interface dynamically shifts its color theme (blue, purple, magenta) with a soft crossfade.
+- [Shots 1497644652](../../references/1497644652/DESIGN.md) · As the user navigates through different health metrics (Heart Rate, Respiratory Rate, Blood Oxygen, Sleep Duration), the entire interface dynamically shifts its color theme (blue, purple, magenta) with a soft crossfade.
 
 ## Patterns to study
 
-### [Apple Vitals Watch Graph Animation](../../shots/0530/DESIGN.md)
+### [Apple Vitals Watch Graph Animation](../../references/1497644652/DESIGN.md)
 
 [<img src="../../../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#371C50` `#4E2570` `#1C1028`
 
 ## All examples
 
-- [Shots 0530 · Apple Vitals Watch Graph Animation](../../shots/0530/DESIGN.md) · [Video](../../../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/video.mp4)
+- [Shots 1497644652 · Apple Vitals Watch Graph Animation](../../references/1497644652/DESIGN.md) · [Video](../../../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/video.mp4)

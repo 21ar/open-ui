@@ -1,4 +1,4 @@
-# Shots 0019 · Google Photos Feature Intro Bottom Sheet · Poster
+# Shots 1131982282 · Google Photos Feature Intro Bottom Sheet · Poster
 
 <img src="../../../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0019 · Google Photos Feature Intro Bottom Sheet](../../shots/0019/DESIGN.md)
+- Poster · [Shots 1131982282 · Google Photos Feature Intro Bottom Sheet](../../references/1131982282/DESIGN.md)
 
 This onboarding bottom sheet introduces the photo stacking feature in Google Photos using a looping preview animation. A grid of individual, similar photos smoothly shrinks and collapses into a single stacked card, accompanied by a badge displaying the count of stacked items. Once stacked, the grid scrolls vertically to reveal the next set of photos (e.g., dogs, tropical landscapes), which repeat the stacking sequence. This dynamic illustration clearly communicates the benefit of clutter reduction before the user taps the primary action button.
 

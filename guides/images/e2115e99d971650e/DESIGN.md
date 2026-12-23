@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Purple Garden](../../apps/purple-garden-57d23c1a/DESIGN.md)
-- Supporting image · [Motion 139 · Purple Garden by Mother Design](../../motion/139/DESIGN.md)
+- Supporting image · [Motion 4680709680 · Purple Garden by Mother Design](../../references/4680709680/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

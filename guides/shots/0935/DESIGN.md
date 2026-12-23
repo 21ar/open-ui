@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0935)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1949091285)
 
-# Shots 0935 · Swiggy How India Swiggy&#x27;d Splash
+# Shots 1949091285 · Swiggy How India Swiggy&#x27;d Splash
 
 [<img src="../../../library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/video.mp4)
 

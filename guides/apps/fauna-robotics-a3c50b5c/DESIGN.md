@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Fauna Robotics by O0](../../motion/044/DESIGN.md)
+### [Fauna Robotics by O0](../../references/4349230295/DESIGN.md)
 
 [<img src="../../../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/image-2.png" width="184" alt="Reference">](../../../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F5EDDB` `#935A45` `#F3ECE0`
 
 ## All examples
 
-- [Motion 044 · Fauna Robotics by O0](../../motion/044/DESIGN.md) · [Video](../../../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/video.mp4)
+- [Motion 4349230295 · Fauna Robotics by O0](../../references/4349230295/DESIGN.md) · [Video](../../../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/video.mp4)

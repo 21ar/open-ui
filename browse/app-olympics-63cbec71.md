@@ -4,7 +4,7 @@
 
 # Olympics
 
-[Read DESIGN.md](../guides/apps/olympics-63cbec71/DESIGN.md)
+**Reference 2586565514** · [Read DESIGN.md](../guides/references/2586565514/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Olympics/shots/0136-olympics-splash/video.mp4"><img src="../library/by-app/Olympics/shots/0136-olympics-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-olympics-63cbec71.md"><strong>Olympics</strong></a><br><a href="../browse/shots-40.md#entry-0136">Olympics Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Olympics/shots/0136-olympics-splash/video.mp4"><img src="../library/by-app/Olympics/shots/0136-olympics-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-olympics-63cbec71.md"><strong>Olympics</strong></a><br><a href="../browse/shots-40.md#entry-1057007509">Olympics Splash</a></td></tr>
 </table>
 

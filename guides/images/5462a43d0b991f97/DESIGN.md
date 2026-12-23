@@ -1,4 +1,4 @@
-# Shots 1040 · Currency Converter Select Countries Interaction · Poster
+# Shots 1235516055 · Currency Converter Select Countries Interaction · Poster
 
 <img src="../../../library/by-app/Currency%20Converter/shots/1040-currency-converter-select-countries-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1040 · Currency Converter Select Countries Interaction](../../shots/1040/DESIGN.md)
+- Poster · [Shots 1235516055 · Currency Converter Select Countries Interaction](../../references/1235516055/DESIGN.md)
 
 In this currency converter onboarding flow, tapping the &#x27;+&#x27; button on a currency row triggers a fluid transition. The selected country&#x27;s flag icon scales and flies upwards, settling into the first numbered placeholder slot with a subtle spring bounce. Simultaneously, the &#x27;+&#x27; icon on the row morphs into a red star, and the &#x27;Continue&#x27; button at the bottom transitions from a disabled grey state to an active solid red state.
 

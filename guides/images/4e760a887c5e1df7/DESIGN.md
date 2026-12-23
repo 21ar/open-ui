@@ -1,4 +1,4 @@
-# Motion 131 · Immersy by Revelatio · Poster
+# Motion 4407517763 · Immersy by Revelatio · Poster
 
 <img src="../../../library/by-app/Immersy/motion/131-immersy-by-revelatio/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 131 · Immersy by Revelatio](../../motion/131/DESIGN.md)
+- Poster · [Motion 4407517763 · Immersy by Revelatio](../../references/4407517763/DESIGN.md)
 
 The visual identity centers around a friendly, handwritten-style wordmark that animates via stroke drawing onto deep purple surfaces. Identity applications span lifestyle apparel like hoodies and beanies with custom enamel pins alongside illustrated grid scenes featuring dynamic typography stamps.
 

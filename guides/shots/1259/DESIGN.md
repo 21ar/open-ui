@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1259)
+[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1175953977)
 
-# Shots 1259 · Finma Pattern Progress Slide Onboarding Animation
+# Shots 1175953977 · Finma Pattern Progress Slide Onboarding Animation
 
 [<img src="../../../library/by-app/Finma/shots/1259-finma-pattern-progress-slide-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Finma/shots/1259-finma-pattern-progress-slide-onboarding-animation/video.mp4)
 

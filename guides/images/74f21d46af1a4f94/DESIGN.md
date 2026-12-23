@@ -1,4 +1,4 @@
-# Shots 0145 · Ahead Analyzing Profile · Poster
+# Shots 1322221437 · Ahead Analyzing Profile · Poster
 
 <img src="../../../library/by-app/Ahead/shots/0145-ahead-analyzing-profile/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0145 · Ahead Analyzing Profile](../../shots/0145/DESIGN.md)
+- Poster · [Shots 1322221437 · Ahead Analyzing Profile](../../references/1322221437/DESIGN.md)
 
 The interaction begins with a loading screen where three progress bars (&#x27;Profile&#x27;, &#x27;Goals&#x27;, and &#x27;Personalization&#x27;) fill sequentially to 100% while a playful purple mascot juggles above. Once complete, the screen transitions to the &#x27;Your emotional profile&#x27; screen. Here, a radar chart&#x27;s data polygon dynamically expands outward from the center with a springy bounce. Simultaneously, the content below, including a mini mascot, highlight cards with colorful badges, and a primary &#x27;Continue&#x27; button, fades and slides up into place.
 

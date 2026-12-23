@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4"><img src="../library/by-app/Currency/shots/0763-currency-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-e070de22.md"><strong>Currency</strong></a><br><a href="../browse/shots-59.md#entry-0763">Currency Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/video.mp4"><img src="../library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-59.md#entry-0769">Bump Friend Scratch Map Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/video.mp4"><img src="../library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-59.md#entry-0768">Spotify Podcast Card Preview Sound Wave Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0766-cred-wallet-card-morph/video.mp4"><img src="../library/by-app/CRED/shots/0766-cred-wallet-card-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-59.md#entry-0766">CRED Wallet Card Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4"><img src="../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-59.md#entry-0767">BlueNote Pro Icon Galaxy Animation in Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/video.mp4"><img src="../library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-59.md#entry-0798">X Swipe to Like and Bookmark Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/video.mp4"><img src="../library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-persist-e481064d.md"><strong>Persist</strong></a><br><a href="../browse/shots-59.md#entry-0794">Persist Day Timer Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Things%203/shots/0775-things-3-intro-logo-animation/video.mp4"><img src="../library/by-app/Things%203/shots/0775-things-3-intro-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-things-3-27b318a2.md"><strong>Things 3</strong></a><br><a href="../browse/shots-59.md#entry-0775">Things 3 Intro Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/video.mp4"><img src="../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-microsoft-excel-87276ecf.md"><strong>Microsoft Excel</strong></a><br><a href="../browse/shots-59.md#entry-0776">Microsoft Excel Notification Empty State Bell Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/video.mp4"><img src="../library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-0777">Family Floating Navbar More and Back Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/video.mp4"><img src="../library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-0778">Family QR Pixels Radius Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/video.mp4"><img src="../library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-persist-e481064d.md"><strong>Persist</strong></a><br><a href="../browse/shots-59.md#entry-0779">Persist Rest Day Empty State Dog Chilling Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/video.mp4"><img src="../library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-0780">Family Approvals Empty State Floating Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/video.mp4"><img src="../library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-59.md#entry-0781">Apple Arcade Splash Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/video.mp4"><img src="../library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-0782">Family QR Logo 3D Rotate Color Pulse Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0783-family-qr-color-slider/video.mp4"><img src="../library/by-app/Family/shots/0783-family-qr-color-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-0783">Family QR Color Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/video.mp4"><img src="../library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-0784">Family Pocket Card Subtle Character Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/video.mp4"><img src="../library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-0785">Family Graph Up Down Arrow Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-0786">Family QR Swipe Color Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/video.mp4"><img src="../library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-59.md#entry-0787">Zomato Delivery Bike Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/video.mp4"><img src="../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-docs-f87b0e16.md"><strong>Google Docs</strong></a><br><a href="../browse/shots-59.md#entry-0788">Google Docs Value Prop Full Screen Color Transition</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Slate/shots/0792-slate-interactive-onboarding/video.mp4"><img src="../library/by-app/Slate/shots/0792-slate-interactive-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slate-26d7b218.md"><strong>Slate</strong></a><br><a href="../browse/shots-59.md#entry-0792">Slate Interactive Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4"><img src="../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pure-b075a99f.md"><strong>Pure</strong></a><br><a href="../browse/shots-59.md#entry-0789">Pure Value Prop Carousel Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0796-apple-touch-and-hold-gesture/video.mp4"><img src="../library/by-app/Apple/shots/0796-apple-touch-and-hold-gesture/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-59.md#entry-0796">Apple Touch and Hold Gesture</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4"><img src="../library/by-app/Currency/shots/0763-currency-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-e070de22.md"><strong>Currency</strong></a><br><a href="../browse/shots-59.md#entry-1428794780">Currency Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/video.mp4"><img src="../library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bump-87bec85d.md"><strong>Bump</strong></a><br><a href="../browse/shots-59.md#entry-1947149401">Bump Friend Scratch Map Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/video.mp4"><img src="../library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spotify-2a0cb6b4.md"><strong>Spotify</strong></a><br><a href="../browse/shots-59.md#entry-1178424159">Spotify Podcast Card Preview Sound Wave Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0766-cred-wallet-card-morph/video.mp4"><img src="../library/by-app/CRED/shots/0766-cred-wallet-card-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-59.md#entry-1471417131">CRED Wallet Card Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4"><img src="../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluenote-21b38447.md"><strong>BlueNote</strong></a><br><a href="../browse/shots-59.md#entry-1336288923">BlueNote Pro Icon Galaxy Animation in Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/video.mp4"><img src="../library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-59.md#entry-1934557462">X Swipe to Like and Bookmark Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/video.mp4"><img src="../library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-persist-e481064d.md"><strong>Persist</strong></a><br><a href="../browse/shots-59.md#entry-1726361128">Persist Day Timer Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Things%203/shots/0775-things-3-intro-logo-animation/video.mp4"><img src="../library/by-app/Things%203/shots/0775-things-3-intro-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-things-3-27b318a2.md"><strong>Things 3</strong></a><br><a href="../browse/shots-59.md#entry-1041588153">Things 3 Intro Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/video.mp4"><img src="../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-microsoft-excel-87276ecf.md"><strong>Microsoft Excel</strong></a><br><a href="../browse/shots-59.md#entry-1136436165">Microsoft Excel Notification Empty State Bell Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/video.mp4"><img src="../library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-1842126978">Family Floating Navbar More and Back Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/video.mp4"><img src="../library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-1305367282">Family QR Pixels Radius Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/video.mp4"><img src="../library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-persist-e481064d.md"><strong>Persist</strong></a><br><a href="../browse/shots-59.md#entry-1572422721">Persist Rest Day Empty State Dog Chilling Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/video.mp4"><img src="../library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-1119899933">Family Approvals Empty State Floating Lock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/video.mp4"><img src="../library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-59.md#entry-1236567479">Apple Arcade Splash Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/video.mp4"><img src="../library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-1170463991">Family QR Logo 3D Rotate Color Pulse Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0783-family-qr-color-slider/video.mp4"><img src="../library/by-app/Family/shots/0783-family-qr-color-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-1638718468">Family QR Color Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/video.mp4"><img src="../library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-1745218704">Family Pocket Card Subtle Character Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/video.mp4"><img src="../library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-1461887963">Family Graph Up Down Arrow Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-59.md#entry-1153371387">Family QR Swipe Color Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/video.mp4"><img src="../library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-59.md#entry-1948806943">Zomato Delivery Bike Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/video.mp4"><img src="../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-docs-f87b0e16.md"><strong>Google Docs</strong></a><br><a href="../browse/shots-59.md#entry-1144936041">Google Docs Value Prop Full Screen Color Transition</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Slate/shots/0792-slate-interactive-onboarding/video.mp4"><img src="../library/by-app/Slate/shots/0792-slate-interactive-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slate-26d7b218.md"><strong>Slate</strong></a><br><a href="../browse/shots-59.md#entry-1054260540">Slate Interactive Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4"><img src="../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pure-b075a99f.md"><strong>Pure</strong></a><br><a href="../browse/shots-59.md#entry-1156422414">Pure Value Prop Carousel Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0796-apple-touch-and-hold-gesture/video.mp4"><img src="../library/by-app/Apple/shots/0796-apple-touch-and-hold-gesture/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-59.md#entry-1421401275">Apple Touch and Hold Gesture</a></td></tr>
 </table>
 
 [1](shots.md)　 [56](shots-56.md)　 [57](shots-57.md)　 [58](shots-58.md)　 **59**　 [60](shots-60.md)　 [61](shots-61.md)　 [62](shots-62.md)　 [91](shots-91.md)
 
-## Entry 0763
+<a id="entry-0763"></a>
+## Entry 1428794780
 
 **Currency Graph Animation**　 ·　 [Play video](../library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0763/DESIGN.md) · [App design](../guides/apps/currency-e070de22/DESIGN.md)
+[Design guide](../guides/references/1428794780/DESIGN.md) · [App design](../guides/apps/currency-e070de22/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Graph Animation” for my current project. Read Shots ID 0763 in library/index/shots.json and inspect library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4. Review guides/shots/0763/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Graph Animation” for my current project. Look up OpenUI reference 1428794780 in library/index/shots.json and inspect library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4. Review guides/references/1428794780/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ When switching between different time ranges, the line graph smoothly morphs its
 
 </details>
 
-## Entry 0769
+<a id="entry-0769"></a>
+## Entry 1947149401
 
 **Bump Friend Scratch Map Switch Interaction**　 ·　 [Play video](../library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/0769/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
+[Design guide](../guides/references/1947149401/DESIGN.md) · [App design](../guides/apps/bump-87bec85d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Friend Scratch Map Switch Interaction” for my current project. Read Shots ID 0769 in library/index/shots.json and inspect library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/video.mp4. Review guides/shots/0769/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Bump Friend Scratch Map Switch Interaction” for my current project. Look up OpenUI reference 1947149401 in library/index/shots.json and inspect library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/video.mp4. Review guides/references/1947149401/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ When the user taps the central &#x27;Friend Map&#x27; button, it initiates a hig
 
 </details>
 
-## Entry 0768
+<a id="entry-0768"></a>
+## Entry 1178424159
 
 **Spotify Podcast Card Preview Sound Wave Animation**　 ·　 [Play video](../library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0768/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
+[Design guide](../guides/references/1178424159/DESIGN.md) · [App design](../guides/apps/spotify-2a0cb6b4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Podcast Card Preview Sound Wave Animation” for my current project. Read Shots ID 0768 in library/index/shots.json and inspect library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/video.mp4. Review guides/shots/0768/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spotify Podcast Card Preview Sound Wave Animation” for my current project. Look up OpenUI reference 1178424159 in library/index/shots.json and inspect library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/video.mp4. Review guides/references/1178424159/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ When the user taps the preview episode button on a podcast card, the card expand
 
 </details>
 
-## Entry 0766
+<a id="entry-0766"></a>
+## Entry 1471417131
 
 **CRED Wallet Card Morph**　 ·　 [Play video](../library/by-app/CRED/shots/0766-cred-wallet-card-morph/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0766/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1471417131/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Wallet Card Morph” for my current project. Read Shots ID 0766 in library/index/shots.json and inspect library/by-app/CRED/shots/0766-cred-wallet-card-morph/video.mp4. Review guides/shots/0766/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Wallet Card Morph” for my current project. Look up OpenUI reference 1471417131 in library/index/shots.json and inspect library/by-app/CRED/shots/0766-cred-wallet-card-morph/video.mp4. Review guides/references/1471417131/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon successful FaceID authentication indicated by a pulsing green checkmark at 
 
 </details>
 
-## Entry 0767
+<a id="entry-0767"></a>
+## Entry 1336288923
 
 **BlueNote Pro Icon Galaxy Animation in Sheet**　 ·　 [Play video](../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/0767/DESIGN.md) · [App design](../guides/apps/bluenote-21b38447/DESIGN.md)
+[Design guide](../guides/references/1336288923/DESIGN.md) · [App design](../guides/apps/bluenote-21b38447/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BlueNote Pro Icon Galaxy Animation in Sheet” for my current project. Read Shots ID 0767 in library/index/shots.json and inspect library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4. Review guides/shots/0767/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BlueNote Pro Icon Galaxy Animation in Sheet” for my current project. Look up OpenUI reference 1336288923 in library/index/shots.json and inspect library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4. Review guides/references/1336288923/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ Engagement, Playful, Confidence
 
 </details>
 
-## Entry 0798
+<a id="entry-0798"></a>
+## Entry 1934557462
 
 **X Swipe to Like and Bookmark Interaction**　 ·　 [Play video](../library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/video.mp4)　 ·　 1280 × 1280　 ·　 5.4 s
 
-[Design guide](../guides/shots/0798/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/references/1934557462/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Swipe to Like and Bookmark Interaction” for my current project. Read Shots ID 0798 in library/index/shots.json and inspect library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/video.mp4. Review guides/shots/0798/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X Swipe to Like and Bookmark Interaction” for my current project. Look up OpenUI reference 1934557462 in library/index/shots.json and inspect library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/video.mp4. Review guides/references/1934557462/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ Swiping left on a tweet card smoothly reveals hidden action buttons (like and bo
 
 </details>
 
-## Entry 0794
+<a id="entry-0794"></a>
+## Entry 1726361128
 
 **Persist Day Timer Slider Interaction**　 ·　 [Play video](../library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/video.mp4)　 ·　 1280 × 1280　 ·　 9.3 s
 
-[Design guide](../guides/shots/0794/DESIGN.md) · [App design](../guides/apps/persist-e481064d/DESIGN.md)
+[Design guide](../guides/references/1726361128/DESIGN.md) · [App design](../guides/apps/persist-e481064d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Persist Day Timer Slider Interaction” for my current project. Read Shots ID 0794 in library/index/shots.json and inspect library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/video.mp4. Review guides/shots/0794/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Persist Day Timer Slider Interaction” for my current project. Look up OpenUI reference 1726361128 in library/index/shots.json and inspect library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/video.mp4. Review guides/references/1726361128/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ This interaction features a horizontal day-timer progress bar. When dragged or s
 
 </details>
 
-## Entry 0775
+<a id="entry-0775"></a>
+## Entry 1041588153
 
 **Things 3 Intro Logo Animation**　 ·　 [Play video](../library/by-app/Things%203/shots/0775-things-3-intro-logo-animation/video.mp4)　 ·　 1280 × 1280　 ·　 4.9 s
 
-[Design guide](../guides/shots/0775/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md)
+[Design guide](../guides/references/1041588153/DESIGN.md) · [App design](../guides/apps/things-3-27b318a2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Things 3 Intro Logo Animation” for my current project. Read Shots ID 0775 in library/index/shots.json and inspect library/by-app/Things 3/shots/0775-things-3-intro-logo-animation/video.mp4. Review guides/shots/0775/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Things 3 Intro Logo Animation” for my current project. Look up OpenUI reference 1041588153 in library/index/shots.json and inspect library/by-app/Things 3/shots/0775-things-3-intro-logo-animation/video.mp4. Review guides/references/1041588153/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ On the welcome card of the Things 3 onboarding screen, the brand icon animates d
 
 </details>
 
-## Entry 0776
+<a id="entry-0776"></a>
+## Entry 1136436165
 
 **Microsoft Excel Notification Empty State Bell Animation**　 ·　 [Play video](../library/by-app/Microsoft%20Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/video.mp4)　 ·　 1280 × 1280　 ·　 1.7 s
 
-[Design guide](../guides/shots/0776/DESIGN.md) · [App design](../guides/apps/microsoft-excel-87276ecf/DESIGN.md)
+[Design guide](../guides/references/1136436165/DESIGN.md) · [App design](../guides/apps/microsoft-excel-87276ecf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Microsoft Excel Notification Empty State Bell Animation” for my current project. Read Shots ID 0776 in library/index/shots.json and inspect library/by-app/Microsoft Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/video.mp4. Review guides/shots/0776/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Microsoft Excel Notification Empty State Bell Animation” for my current project. Look up OpenUI reference 1136436165 in library/index/shots.json and inspect library/by-app/Microsoft Excel/shots/0776-microsoft-excel-notification-empty-state-bell-animation/video.mp4. Review guides/references/1136436165/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ An elegant empty state screen for Microsoft Excel notifications featuring a loop
 
 </details>
 
-## Entry 0777
+<a id="entry-0777"></a>
+## Entry 1842126978
 
 **Family Floating Navbar More and Back Interaction**　 ·　 [Play video](../library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/video.mp4)　 ·　 1280 × 1280　 ·　 5.6 s
 
-[Design guide](../guides/shots/0777/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1842126978/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Floating Navbar More and Back Interaction” for my current project. Read Shots ID 0777 in library/index/shots.json and inspect library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/video.mp4. Review guides/shots/0777/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Floating Navbar More and Back Interaction” for my current project. Look up OpenUI reference 1842126978 in library/index/shots.json and inspect library/by-app/Family/shots/0777-family-floating-navbar-more-and-back-interaction/video.mp4. Review guides/references/1842126978/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ This interaction showcases a fluid transition within a floating bottom navigatio
 
 </details>
 
-## Entry 0778
+<a id="entry-0778"></a>
+## Entry 1305367282
 
 **Family QR Pixels Radius Slider**　 ·　 [Play video](../library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/video.mp4)　 ·　 1280 × 1280　 ·　 4.8 s
 
-[Design guide](../guides/shots/0778/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1305367282/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Pixels Radius Slider” for my current project. Read Shots ID 0778 in library/index/shots.json and inspect library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/video.mp4. Review guides/shots/0778/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Pixels Radius Slider” for my current project. Look up OpenUI reference 1305367282 in library/index/shots.json and inspect library/by-app/Family/shots/0778-family-qr-pixels-radius-slider/video.mp4. Review guides/references/1305367282/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ In this customization interface, dragging the horizontal slider dynamically morp
 
 </details>
 
-## Entry 0779
+<a id="entry-0779"></a>
+## Entry 1572422721
 
 **Persist Rest Day Empty State Dog Chilling Animation**　 ·　 [Play video](../library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/video.mp4)　 ·　 1280 × 1280　 ·　 5.5 s
 
-[Design guide](../guides/shots/0779/DESIGN.md) · [App design](../guides/apps/persist-e481064d/DESIGN.md)
+[Design guide](../guides/references/1572422721/DESIGN.md) · [App design](../guides/apps/persist-e481064d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Persist Rest Day Empty State Dog Chilling Animation” for my current project. Read Shots ID 0779 in library/index/shots.json and inspect library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/video.mp4. Review guides/shots/0779/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Persist Rest Day Empty State Dog Chilling Animation” for my current project. Look up OpenUI reference 1572422721 in library/index/shots.json and inspect library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/video.mp4. Review guides/references/1572422721/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ An empty state illustration featuring a stylized dog listening to music. The dog
 
 </details>
 
-## Entry 0780
+<a id="entry-0780"></a>
+## Entry 1119899933
 
 **Family Approvals Empty State Floating Lock Animation**　 ·　 [Play video](../library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/video.mp4)　 ·　 1280 × 1280　 ·　 4.8 s
 
-[Design guide](../guides/shots/0780/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1119899933/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Approvals Empty State Floating Lock Animation” for my current project. Read Shots ID 0780 in library/index/shots.json and inspect library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/video.mp4. Review guides/shots/0780/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Approvals Empty State Floating Lock Animation” for my current project. Look up OpenUI reference 1119899933 in library/index/shots.json and inspect library/by-app/Family/shots/0780-family-approvals-empty-state-floating-lock-animation/video.mp4. Review guides/references/1119899933/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ An empty state screen for approvals features a central lock illustration with a 
 
 </details>
 
-## Entry 0781
+<a id="entry-0781"></a>
+## Entry 1236567479
 
 **Apple Arcade Splash Logo Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/video.mp4)　 ·　 1280 × 1280　 ·　 2.2 s
 
-[Design guide](../guides/shots/0781/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1236567479/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Arcade Splash Logo Animation” for my current project. Read Shots ID 0781 in library/index/shots.json and inspect library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/video.mp4. Review guides/shots/0781/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Arcade Splash Logo Animation” for my current project. Look up OpenUI reference 1236567479 in library/index/shots.json and inspect library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/video.mp4. Review guides/references/1236567479/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -295,15 +309,16 @@ Brand Recognition, Attention, Memorable
 
 </details>
 
-## Entry 0782
+<a id="entry-0782"></a>
+## Entry 1170463991
 
 **Family QR Logo 3D Rotate Color Pulse Interaction**　 ·　 [Play video](../library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/video.mp4)　 ·　 1280 × 1280　 ·　 11.9 s
 
-[Design guide](../guides/shots/0782/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1170463991/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Logo 3D Rotate Color Pulse Interaction” for my current project. Read Shots ID 0782 in library/index/shots.json and inspect library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/video.mp4. Review guides/shots/0782/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Logo 3D Rotate Color Pulse Interaction” for my current project. Look up OpenUI reference 1170463991 in library/index/shots.json and inspect library/by-app/Family/shots/0782-family-qr-logo-3d-rotate-color-pulse-interaction/video.mp4. Review guides/references/1170463991/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -314,15 +329,16 @@ This interaction showcases a dynamic QR code on a dark background. The central l
 
 </details>
 
-## Entry 0783
+<a id="entry-0783"></a>
+## Entry 1638718468
 
 **Family QR Color Slider**　 ·　 [Play video](../library/by-app/Family/shots/0783-family-qr-color-slider/video.mp4)　 ·　 1280 × 1280　 ·　 6.9 s
 
-[Design guide](../guides/shots/0783/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1638718468/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Color Slider” for my current project. Read Shots ID 0783 in library/index/shots.json and inspect library/by-app/Family/shots/0783-family-qr-color-slider/video.mp4. Review guides/shots/0783/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Color Slider” for my current project. Look up OpenUI reference 1638718468 in library/index/shots.json and inspect library/by-app/Family/shots/0783-family-qr-color-slider/video.mp4. Review guides/references/1638718468/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -333,15 +349,16 @@ In this customization screen, dragging the slider handle across the vibrant grad
 
 </details>
 
-## Entry 0784
+<a id="entry-0784"></a>
+## Entry 1745218704
 
 **Family Pocket Card Subtle Character Animation**　 ·　 [Play video](../library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/video.mp4)　 ·　 1280 × 1280　 ·　 5.0 s
 
-[Design guide](../guides/shots/0784/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1745218704/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Pocket Card Subtle Character Animation” for my current project. Read Shots ID 0784 in library/index/shots.json and inspect library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/video.mp4. Review guides/shots/0784/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Pocket Card Subtle Character Animation” for my current project. Look up OpenUI reference 1745218704 in library/index/shots.json and inspect library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/video.mp4. Review guides/references/1745218704/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -352,15 +369,16 @@ A promotional card for &#x27;Pocket&#x27; features a delightful idle animation o
 
 </details>
 
-## Entry 0785
+<a id="entry-0785"></a>
+## Entry 1461887963
 
 **Family Graph Up Down Arrow Animation**　 ·　 [Play video](../library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/video.mp4)　 ·　 1280 × 1280　 ·　 4.1 s
 
-[Design guide](../guides/shots/0785/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1461887963/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Graph Up Down Arrow Animation” for my current project. Read Shots ID 0785 in library/index/shots.json and inspect library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/video.mp4. Review guides/shots/0785/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Graph Up Down Arrow Animation” for my current project. Look up OpenUI reference 1461887963 in library/index/shots.json and inspect library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/video.mp4. Review guides/references/1461887963/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -371,15 +389,16 @@ When dragging or scrubbing across the Ethereum price chart, the price and percen
 
 </details>
 
-## Entry 0786
+<a id="entry-0786"></a>
+## Entry 1153371387
 
 **Family QR Swipe Color Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/video.mp4)　 ·　 1280 × 1280　 ·　 9.5 s
 
-[Design guide](../guides/shots/0786/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1153371387/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Swipe Color Morph Interaction” for my current project. Read Shots ID 0786 in library/index/shots.json and inspect library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/video.mp4. Review guides/shots/0786/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family QR Swipe Color Morph Interaction” for my current project. Look up OpenUI reference 1153371387 in library/index/shots.json and inspect library/by-app/Family/shots/0786-family-qr-swipe-color-morph-interaction/video.mp4. Review guides/references/1153371387/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -390,15 +409,16 @@ In the Family app&#x27;s receive screen, swiping horizontally across the QR code
 
 </details>
 
-## Entry 0787
+<a id="entry-0787"></a>
+## Entry 1948806943
 
 **Zomato Delivery Bike Icon Animation**　 ·　 [Play video](../library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/video.mp4)　 ·　 1280 × 1280　 ·　 2.8 s
 
-[Design guide](../guides/shots/0787/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1948806943/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Delivery Bike Icon Animation” for my current project. Read Shots ID 0787 in library/index/shots.json and inspect library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/video.mp4. Review guides/shots/0787/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Delivery Bike Icon Animation” for my current project. Look up OpenUI reference 1948806943 in library/index/shots.json and inspect library/by-app/Zomato/shots/0787-zomato-delivery-bike-icon-animation/video.mp4. Review guides/references/1948806943/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -409,15 +429,16 @@ An active order tracking bar at the bottom of the screen features a looping micr
 
 </details>
 
-## Entry 0788
+<a id="entry-0788"></a>
+## Entry 1144936041
 
 **Google Docs Value Prop Full Screen Color Transition**　 ·　 [Play video](../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/video.mp4)　 ·　 1280 × 1280　 ·　 5.8 s
 
-[Design guide](../guides/shots/0788/DESIGN.md) · [App design](../guides/apps/google-docs-f87b0e16/DESIGN.md)
+[Design guide](../guides/references/1144936041/DESIGN.md) · [App design](../guides/apps/google-docs-f87b0e16/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Docs Value Prop Full Screen Color Transition” for my current project. Read Shots ID 0788 in library/index/shots.json and inspect library/by-app/Google Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/video.mp4. Review guides/shots/0788/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Docs Value Prop Full Screen Color Transition” for my current project. Look up OpenUI reference 1144936041 in library/index/shots.json and inspect library/by-app/Google Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/video.mp4. Review guides/references/1144936041/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -428,15 +449,16 @@ A multi-step onboarding carousel where each slide transition triggers a full-scr
 
 </details>
 
-## Entry 0792
+<a id="entry-0792"></a>
+## Entry 1054260540
 
 **Slate Interactive Onboarding**　 ·　 [Play video](../library/by-app/Slate/shots/0792-slate-interactive-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 15.8 s
 
-[Design guide](../guides/shots/0792/DESIGN.md) · [App design](../guides/apps/slate-26d7b218/DESIGN.md)
+[Design guide](../guides/references/1054260540/DESIGN.md) · [App design](../guides/apps/slate-26d7b218/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slate Interactive Onboarding” for my current project. Read Shots ID 0792 in library/index/shots.json and inspect library/by-app/Slate/shots/0792-slate-interactive-onboarding/video.mp4. Review guides/shots/0792/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slate Interactive Onboarding” for my current project. Look up OpenUI reference 1054260540 in library/index/shots.json and inspect library/by-app/Slate/shots/0792-slate-interactive-onboarding/video.mp4. Review guides/references/1054260540/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ This interactive onboarding flow guides users through the app&#x27;s core featur
 
 </details>
 
-## Entry 0789
+<a id="entry-0789"></a>
+## Entry 1156422414
 
 **Pure Value Prop Carousel Sheet**　 ·　 [Play video](../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 19.0 s
 
-[Design guide](../guides/shots/0789/DESIGN.md) · [App design](../guides/apps/pure-b075a99f/DESIGN.md)
+[Design guide](../guides/references/1156422414/DESIGN.md) · [App design](../guides/apps/pure-b075a99f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pure Value Prop Carousel Sheet” for my current project. Read Shots ID 0789 in library/index/shots.json and inspect library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4. Review guides/shots/0789/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pure Value Prop Carousel Sheet” for my current project. Look up OpenUI reference 1156422414 in library/index/shots.json and inspect library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4. Review guides/references/1156422414/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ The interaction showcases a premium feature carousel within a dating app. Trigge
 
 </details>
 
-## Entry 0796
+<a id="entry-0796"></a>
+## Entry 1421401275
 
 **Apple Touch and Hold Gesture**　 ·　 [Play video](../library/by-app/Apple/shots/0796-apple-touch-and-hold-gesture/video.mp4)　 ·　 2000 × 2000　 ·　 16.4 s
 
-[Design guide](../guides/shots/0796/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1421401275/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Touch and Hold Gesture” for my current project. Read Shots ID 0796 in library/index/shots.json and inspect library/by-app/Apple/shots/0796-apple-touch-and-hold-gesture/video.mp4. Review guides/shots/0796/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Touch and Hold Gesture” for my current project. Look up OpenUI reference 1421401275 in library/index/shots.json and inspect library/by-app/Apple/shots/0796-apple-touch-and-hold-gesture/video.mp4. Review guides/references/1421401275/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

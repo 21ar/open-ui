@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2150)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1238029878)
 
-# Shots 2150 · Airbnb Gift Feature Intro Card Split Interaction
+# Shots 1238029878 · Airbnb Gift Feature Intro Card Split Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/video.mp4)
 

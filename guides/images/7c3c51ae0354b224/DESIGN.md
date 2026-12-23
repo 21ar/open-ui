@@ -1,4 +1,4 @@
-# Shots 1544 · Revolut Donate Heart Animation · Poster
+# Shots 1364224040 · Revolut Donate Heart Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/1544-revolut-donate-heart-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1544 · Revolut Donate Heart Animation](../../shots/1544/DESIGN.md)
+- Poster · [Shots 1364224040 · Revolut Donate Heart Animation](../../references/1364224040/DESIGN.md)
 
 On the Revolut donation intro screen, a central heart graphic made of glossy, reflective, and matte 3D spheres continually animates in an idle loop. The individual spheres expand outward away from the center into scattered floating positions before pulling back together into the heart shape with smooth spring motion.
 

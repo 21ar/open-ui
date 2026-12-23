@@ -1,4 +1,4 @@
-# App Sites 086 · Vercel Sticker Darg and Drop Interaction · Poster
+# App Sites 3798036480 · Vercel Sticker Darg and Drop Interaction · Poster
 
 <img src="../../../library/by-app/Vercel/appsites/086-vercel-sticker-darg-and-drop-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 086 · Vercel Sticker Darg and Drop Interaction](../../appsites/086/DESIGN.md)
+- Poster · [App Sites 3798036480 · Vercel Sticker Darg and Drop Interaction](../../references/3798036480/DESIGN.md)
 
 In Vercel&#x27;s Open Source Software hero section, users can drag framework logos from a horizontal row into an interactive upper canvas area. Upon release, badges react with bounce, collision, and rotation physics, creating a playful and memorable web interaction.
 

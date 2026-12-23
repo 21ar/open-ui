@@ -1,4 +1,4 @@
-# Shots 1146 · CRED Card List 3D Scroll Interaction · Poster
+# Shots 1951453194 · CRED Card List 3D Scroll Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1146-cred-card-list-3d-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1146 · CRED Card List 3D Scroll Interaction](../../shots/1146/DESIGN.md)
+- Poster · [Shots 1951453194 · CRED Card List 3D Scroll Interaction](../../references/1951453194/DESIGN.md)
 
 This interaction demonstrates a premium 3D transition between two distinct sets of cards. Triggered by a horizontal swipe gesture, the entire grid rotates around a central vertical axis as if mapped onto the faces of a 3D prism. The cards scale down and skew slightly in perspective as they spin, transitioning smoothly from a green color palette to a purple one. The motion concludes with a subtle spring bounce that snaps the new grid firmly into focus.
 

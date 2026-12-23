@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0335)
+[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1164360235)
 
-# Shots 0335 · Outlook Intro Story
+# Shots 1164360235 · Outlook Intro Story
 
 [<img src="../../../library/by-app/Outlook/shots/0335-outlook-intro-story/image-0.png" width="260" alt="Reference">](../../../library/by-app/Outlook/shots/0335-outlook-intro-story/video.mp4)
 

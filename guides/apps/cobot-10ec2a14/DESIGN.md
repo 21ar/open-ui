@@ -8,6 +8,8 @@
 
 Cobot is a productivity tool with interactive 3D unboxing onboarding experiences and animated feature carousels.
 
+**OpenUI reference:** 2398333871
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 10.30 s
@@ -16,24 +18,24 @@ Fade (4) · Logo (4) · 3D (3) · Button (3) · Icon (3) · Onboarding (3) · Re
 
 ## Input and response
 
-- [Shots 1351](../../shots/1351/DESIGN.md) · Tapping through or swiping transitions the screen into a value proposition carousel showcasing Tasks, Chat, and Library feature cards.
-- [Shots 1353](../../shots/1353/DESIGN.md) · The user peels tape off a cardboard shipping box to unbox the brand mascot.
+- [Shots 1050602659](../../references/1050602659/DESIGN.md) · Tapping through or swiping transitions the screen into a value proposition carousel showcasing Tasks, Chat, and Library feature cards.
+- [Shots 1047086058](../../references/1047086058/DESIGN.md) · The user peels tape off a cardboard shipping box to unbox the brand mascot.
 
 ## Patterns to study
 
-### [Cobot Intro Unbox Peal Seal Interaction](../../shots/1353/DESIGN.md)
+### [Cobot Intro Unbox Peal Seal Interaction](../../references/1047086058/DESIGN.md)
 
 [<img src="../../../library/by-app/Cobot/shots/1353-cobot-intro-unbox-peal-seal-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Cobot/shots/1353-cobot-intro-unbox-peal-seal-interaction/video.mp4)
 
 A tactile 3D onboarding sequence for Cobot. The user peels tape off a cardboard shipping box to unbox the brand mascot. Upon peeling, the box flaps open to reveal packing peanuts and a metallic 3D mascot logo. The logo elevates out of the box while floating particles disperse, settling in the center of the screen as headline text and a primary button transition in.
 
-### [Cobot Get Started Value Props Carousel Swipe Interaction](../../shots/1351/DESIGN.md)
+### [Cobot Get Started Value Props Carousel Swipe Interaction](../../references/1050602659/DESIGN.md)
 
 [<img src="../../../library/by-app/Cobot/shots/1351-cobot-get-started-value-props-carousel-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Cobot/shots/1351-cobot-get-started-value-props-carousel-swipe-interaction/video.mp4)
 
 The onboarding sequence begins with a glossy 3D metallic logo animating above a Continue button. Tapping through or swiping transitions the screen into a value proposition carousel showcasing Tasks, Chat, and Library feature cards. Each card transition features smooth horizontal sliding, staggered text fade-ins, and soft icon updates. Upon reaching the end, tapping the action button opens a high-contrast blueprint-style modal setting expectations for upcoming features.
 
-### [Cobot Toast Expand Shrink Interaction](../../shots/1484/DESIGN.md)
+### [Cobot Toast Expand Shrink Interaction](../../references/1714813952/DESIGN.md)
 
 [<img src="../../../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/video.mp4)
 
@@ -51,7 +53,7 @@ Frequently sampled colors across the clips include `#CCCACD` `#E8E6E9` `#000001`
 
 ## All examples
 
-- [Shots 1484 · Cobot Toast Expand Shrink Interaction](../../shots/1484/DESIGN.md) · [Video](../../../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/video.mp4)
-- [Shots 1477 · Cobot Spinner Loader Animation](../../shots/1477/DESIGN.md) · [Video](../../../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/video.mp4)
-- [Shots 1353 · Cobot Intro Unbox Peal Seal Interaction](../../shots/1353/DESIGN.md) · [Video](../../../library/by-app/Cobot/shots/1353-cobot-intro-unbox-peal-seal-interaction/video.mp4)
-- [Shots 1351 · Cobot Get Started Value Props Carousel Swipe Interaction](../../shots/1351/DESIGN.md) · [Video](../../../library/by-app/Cobot/shots/1351-cobot-get-started-value-props-carousel-swipe-interaction/video.mp4)
+- [Shots 1714813952 · Cobot Toast Expand Shrink Interaction](../../references/1714813952/DESIGN.md) · [Video](../../../library/by-app/Cobot/shots/1484-cobot-toast-expand-shrink-interaction/video.mp4)
+- [Shots 1594899153 · Cobot Spinner Loader Animation](../../references/1594899153/DESIGN.md) · [Video](../../../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/video.mp4)
+- [Shots 1047086058 · Cobot Intro Unbox Peal Seal Interaction](../../references/1047086058/DESIGN.md) · [Video](../../../library/by-app/Cobot/shots/1353-cobot-intro-unbox-peal-seal-interaction/video.mp4)
+- [Shots 1050602659 · Cobot Get Started Value Props Carousel Swipe Interaction](../../references/1050602659/DESIGN.md) · [Video](../../../library/by-app/Cobot/shots/1351-cobot-get-started-value-props-carousel-swipe-interaction/video.mp4)

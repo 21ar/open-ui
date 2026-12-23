@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0358)
+[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1473827573)
 
-# Shots 0358 · Elevate Workout Detail Morph
+# Shots 1473827573 · Elevate Workout Detail Morph
 
 [<img src="../../../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4)
 

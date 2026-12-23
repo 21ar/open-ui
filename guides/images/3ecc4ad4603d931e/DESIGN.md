@@ -1,4 +1,4 @@
-# Shots 0799 · Unsplash Intro Animated Carousel · Poster
+# Shots 1857614114 · Unsplash Intro Animated Carousel · Poster
 
 <img src="../../../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0799 · Unsplash Intro Animated Carousel](../../shots/0799/DESIGN.md)
+- Poster · [Shots 1857614114 · Unsplash Intro Animated Carousel](../../references/1857614114/DESIGN.md)
 
 An introductory screen featuring a three-column masonry photo grid that automatically scrolls at staggered speeds. The columns move vertically in opposing directions, creating a dynamic, parallax-like depth that showcases a diverse range of photography. Below the animated gallery, static onboarding text and a prominent &#x27;Start browsing&#x27; button guide the user into the app.
 

@@ -4,7 +4,7 @@
 
 # Mozi
 
-[Read DESIGN.md](../guides/apps/mozi-2b7daa33/DESIGN.md)
+**Reference 2054138758** · [Read DESIGN.md](../guides/references/2054138758/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4"><img src="../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mozi-2b7daa33.md"><strong>Mozi</strong></a><br><a href="../browse/shots-10.md#entry-1539">Mozi Onboarding Carousel Tabs Pulse Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4"><img src="../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mozi-2b7daa33.md"><strong>Mozi</strong></a><br><a href="../browse/shots-10.md#entry-1935423164">Mozi Onboarding Carousel Tabs Pulse Interaction</a></td></tr>
 </table>
 

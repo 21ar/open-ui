@@ -10,7 +10,7 @@
 
 ## Patterns to study
 
-### [Mia Headshot Stop Motion Pick Brain Explode Interaction](../../appsites/088/DESIGN.md)
+### [Mia Headshot Stop Motion Pick Brain Explode Interaction](../../references/3815375427/DESIGN.md)
 
 [<img src="../../../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4)
 
@@ -26,4 +26,4 @@ Frequently sampled colors across the clips include `#FBFBFB` `#FCFCFC` `#F9F9F9`
 
 ## All examples
 
-- [App Sites 088 · Mia Headshot Stop Motion Pick Brain Explode Interaction](../../appsites/088/DESIGN.md) · [Video](../../../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4)
+- [App Sites 3815375427 · Mia Headshot Stop Motion Pick Brain Explode Interaction](../../references/3815375427/DESIGN.md) · [Video](../../../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4)

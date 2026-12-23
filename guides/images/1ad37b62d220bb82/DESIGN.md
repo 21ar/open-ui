@@ -1,4 +1,4 @@
-# Shots 0337 · Arc Search Incognito Toggle · Poster
+# Shots 1811862746 · Arc Search Incognito Toggle · Poster
 
 <img src="../../../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0337 · Arc Search Incognito Toggle](../../shots/0337/DESIGN.md)
+- Poster · [Shots 1811862746 · Arc Search Incognito Toggle](../../references/1811862746/DESIGN.md)
 
 When the user toggles incognito mode, the entire search interface fluidly transitions from a light, vibrant theme to a dark, private browsing theme. The background crossfades to deep gray, the keyboard shifts to its dark variant, and the incognito mask icon animates into place with a subtle spring. The placeholder text and &#x27;You&#x27;re browsing Incognito&#x27; message fade in smoothly, providing instant visual feedback of the state change.
 

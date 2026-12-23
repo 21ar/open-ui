@@ -4,7 +4,7 @@
 
 # Qewie
 
-[Read DESIGN.md](../guides/apps/qewie-dd8bf3bc/DESIGN.md)
+**Reference 2180150187** · [Read DESIGN.md](../guides/references/2180150187/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4"><img src="../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qewie-dd8bf3bc.md"><strong>Qewie</strong></a><br><a href="../browse/shots-52.md#entry-0551">Qewie Swap Colors Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4"><img src="../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qewie-dd8bf3bc.md"><strong>Qewie</strong></a><br><a href="../browse/shots-52.md#entry-1414003760">Qewie Swap Colors Interaction</a></td></tr>
 </table>
 

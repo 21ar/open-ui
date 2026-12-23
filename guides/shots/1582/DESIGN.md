@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1582)
+[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1808013602)
 
-# Shots 1582 · Walk the World Purchase Steps Interaction
+# Shots 1808013602 · Walk the World Purchase Steps Interaction
 
 [<img src="../../../library/by-app/Walk%20the%20World/shots/1582-walk-the-world-purchase-steps-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Walk%20the%20World/shots/1582-walk-the-world-purchase-steps-interaction/video.mp4)
 

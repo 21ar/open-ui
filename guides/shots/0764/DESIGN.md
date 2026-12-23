@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-0764)
+[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1056637342)
 
-# Shots 0764 · Bump Notification Bell Swing Animation
+# Shots 1056637342 · Bump Notification Bell Swing Animation
 
 [<img src="../../../library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bump/shots/0764-bump-notification-bell-swing-animation/video.mp4)
 

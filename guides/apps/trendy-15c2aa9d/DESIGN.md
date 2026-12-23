@@ -8,6 +8,8 @@
 
 Trendy helps content creators plan posts, write video scripts, and track social media strategy. The interface relies on shape-shifting splash transitions, where mascot illustrations morph directly into action icons while onboarding cards slide into place.
 
+**OpenUI reference:** 2116795690
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.27 s
@@ -16,7 +18,7 @@ AI (1) · Button (1) · Fade (1) · Get Started (1) · Illustration (1) · Intro
 
 ## Patterns to study
 
-### [Trendy Mascot Splash to Intro Zoom Transition](../../shots/1816/DESIGN.md)
+### [Trendy Mascot Splash to Intro Zoom Transition](../../references/1566916199/DESIGN.md)
 
 [<img src="../../../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/image-0.png" width="184" alt="Reference">](../../../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FC8A1F` `#FD851B` `#FC8B22`
 
 ## All examples
 
-- [Shots 1816 · Trendy Mascot Splash to Intro Zoom Transition](../../shots/1816/DESIGN.md) · [Video](../../../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/video.mp4)
+- [Shots 1566916199 · Trendy Mascot Splash to Intro Zoom Transition](../../references/1566916199/DESIGN.md) · [Video](../../../library/by-app/Trendy/shots/1816-trendy-mascot-splash-to-intro-zoom-transition/video.mp4)

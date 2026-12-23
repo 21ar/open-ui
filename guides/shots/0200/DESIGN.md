@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Play](../../apps/play-5d12bd53/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-0200)
+[Open UI](../../../README.md) · [Play](../../apps/play-5d12bd53/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1411490498)
 
-# Shots 0200 · Play Swipe to Add and View Layers
+# Shots 1411490498 · Play Swipe to Add and View Layers
 
 [<img src="../../../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/image-0.png" width="260" alt="Reference">](../../../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4)
 

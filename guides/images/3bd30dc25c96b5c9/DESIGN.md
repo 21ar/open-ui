@@ -1,4 +1,4 @@
-# Motion 075 · Shop by Porto Rocha · Supporting image
+# Motion 4327469649 · Shop by Porto Rocha · Supporting image
 
 <img src="../../../library/by-app/Shop/motion/075-shop-by-porto-rocha/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 075 · Shop by Porto Rocha](../../motion/075/DESIGN.md)
+- Supporting image · [Motion 4327469649 · Shop by Porto Rocha](../../references/4327469649/DESIGN.md)
 
 Porto Rocha&#x27;s identity for Shop centers on a dynamic, looping lowercase mark rooted in bezier construction lines, bold typography, and electric purple accents. The motion language demonstrates systemic flexibility by toggling between technical drafting views, complete with responsive curve handles and coordinate readouts, and polished digital applications across category cards, 3D product vessels, and tactile interface toggles.
 

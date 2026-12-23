@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-0330)
+[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1296802845)
 
-# Shots 0330 · Duolingo ABC Draw Letters
+# Shots 1296802845 · Duolingo ABC Draw Letters
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0330-duolingo-abc-draw-letters/video.mp4)
 

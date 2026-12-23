@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dropbox Dash](../../apps/dropbox-dash-738165f7/DESIGN.md) · [Prompt](../../../browse/appsites-5.md#entry-054)
+[Open UI](../../../README.md) · [Dropbox Dash](../../apps/dropbox-dash-738165f7/DESIGN.md) · [Prompt](../../../browse/appsites-5.md#entry-3402375733)
 
-# App Sites 054 · Dropbox Dash Carousel Swipe Morph Interaction
+# App Sites 3402375733 · Dropbox Dash Carousel Swipe Morph Interaction
 
 [<img src="../../../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Dropbox%20Dash/appsites/054-dropbox-dash-carousel-swipe-morph-interaction/video.mp4)
 

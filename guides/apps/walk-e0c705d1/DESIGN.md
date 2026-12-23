@@ -8,6 +8,8 @@
 
 Walk is a health and fitness app. The interactions feature physics-based 3D sneaker clusters that tumble and bounce based on device tilt.
 
+**OpenUI reference:** 2089440737
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 16.63 s
@@ -16,11 +18,11 @@ Walk is a health and fitness app. The interactions feature physics-based 3D snea
 
 ## Input and response
 
-- [Shots 1682](../../shots/1682/DESIGN.md) · This motion is triggered by the device&#x27;s gyroscope, simulating gravity as the user tilts their phone.
+- [Shots 1501387041](../../references/1501387041/DESIGN.md) · This motion is triggered by the device&#x27;s gyroscope, simulating gravity as the user tilts their phone.
 
 ## Patterns to study
 
-### [Walk Intro Shoes Bounce Gyro Interaction](../../shots/1682/DESIGN.md)
+### [Walk Intro Shoes Bounce Gyro Interaction](../../references/1501387041/DESIGN.md)
 
 [<img src="../../../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000000` `#727170` `#6D6B6B`
 
 ## All examples
 
-- [Shots 1682 · Walk Intro Shoes Bounce Gyro Interaction](../../shots/1682/DESIGN.md) · [Video](../../../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4)
+- [Shots 1501387041 · Walk Intro Shoes Bounce Gyro Interaction](../../references/1501387041/DESIGN.md) · [Video](../../../library/by-app/Walk/shots/1682-walk-intro-shoes-bounce-gyro-interaction/video.mp4)

@@ -8,6 +8,8 @@
 
 Airlearn is a language learning app that teaches vocabulary and cultural context through structured lessons. The interface uses celebratory particle animations, progress bars, and rotating badges to mark milestones.
 
+**OpenUI reference:** 2382245206
+
 ## Interaction vocabulary
 
 9 distinct recordings · median clip length 4.10 s
@@ -16,26 +18,26 @@ Illustration (8) · Gamification (7) · Reward (6) · Idle Animation (5) · Masc
 
 ## Input and response
 
-- [Shots 0809](../../shots/0809/DESIGN.md) · Starting from a profile edge-on view, it spins 90 degrees to face the user.
-- [Shots 0811](../../shots/0811/DESIGN.md) · The interactive elements, including the &#x27;Next lesson&#x27; button and progress indicators, remain static but clear, ensuring the user&#x27;s achievement is the central focus before they proceed.
-- [Shots 0812](../../shots/0812/DESIGN.md) · The rotation is snappy with a subtle springy bounce upon settling, drawing attention to a seasonal promotion without disrupting the user experience.
-- [Shots 0813](../../shots/0813/DESIGN.md) · The text updates to display the unlocked coins, and a &#x27;Continue&#x27; button smoothly slides up from the bottom to guide the user forward.
+- [Shots 1199793492](../../references/1199793492/DESIGN.md) · Starting from a profile edge-on view, it spins 90 degrees to face the user.
+- [Shots 1696092644](../../references/1696092644/DESIGN.md) · The interactive elements, including the &#x27;Next lesson&#x27; button and progress indicators, remain static but clear, ensuring the user&#x27;s achievement is the central focus before they proceed.
+- [Shots 1067033526](../../references/1067033526/DESIGN.md) · The rotation is snappy with a subtle springy bounce upon settling, drawing attention to a seasonal promotion without disrupting the user experience.
+- [Shots 1425762318](../../references/1425762318/DESIGN.md) · The text updates to display the unlocked coins, and a &#x27;Continue&#x27; button smoothly slides up from the bottom to guide the user forward.
 
 ## Patterns to study
 
-### [Airlearn Reward Scratch Confetti Animation](../../shots/0813/DESIGN.md)
+### [Airlearn Reward Scratch Confetti Animation](../../references/1425762318/DESIGN.md)
 
 [<img src="../../../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/video.mp4)
 
 This reward reveal sequence begins with a teal scratch card featuring a cat mascot outline. As the scratch gesture is completed, the card morphs into a warm yellow background, revealing two golden coins. Simultaneously, colorful confetti bursts outward across the screen, accompanied by a celebratory chime. The text updates to display the unlocked coins, and a &#x27;Continue&#x27; button smoothly slides up from the bottom to guide the user forward.
 
-### [Airlearn How to Add Widgets Animation](../../shots/0819/DESIGN.md)
+### [Airlearn How to Add Widgets Animation](../../references/1294929518/DESIGN.md)
 
 [<img src="../../../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/video.mp4)
 
 This onboarding screen features an auto-playing vector illustration that guides users through adding a widget. The animation begins with home screen icons wiggling to simulate edit mode. The top-left edit button scales up to represent a tap, triggering a dropdown menu. A search interface then slides up, types out &#x27;Airlearn&#x27; in a simulated typing animation, and reveals the widget preview before placing it onto the home screen. The sequence is smooth, clear, and perfectly synchronized with the written instructions below.
 
-### [Airlearn Words Learned Confetti Animation](../../shots/0814/DESIGN.md)
+### [Airlearn Words Learned Confetti Animation](../../references/1148892999/DESIGN.md)
 
 [<img src="../../../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/video.mp4)
 
@@ -53,12 +55,12 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#F7FBFD`
 
 ## All examples
 
-- [Shots 0819 · Airlearn How to Add Widgets Animation](../../shots/0819/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/video.mp4)
-- [Shots 0817 · Airlearn Streak Fire Animation](../../shots/0817/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/video.mp4)
-- [Shots 0814 · Airlearn Words Learned Confetti Animation](../../shots/0814/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/video.mp4)
-- [Shots 0813 · Airlearn Reward Scratch Confetti Animation](../../shots/0813/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/video.mp4)
-- [Shots 0812 · Airlearn Pro Black Friday Pill Text Animation](../../shots/0812/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/video.mp4)
-- [Shots 0811 · Airlearn Topic Completion Confetti Animation](../../shots/0811/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/video.mp4)
-- [Shots 0810 · Airlearn Lessons Bar Fill and XP Text Animation](../../shots/0810/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/video.mp4)
-- [Shots 0809 · Airlearn League Badge Reveal Animation](../../shots/0809/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/video.mp4)
-- [Shots 0808 · Airlearn Page Loading Animation](../../shots/0808/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/video.mp4)
+- [Shots 1294929518 · Airlearn How to Add Widgets Animation](../../references/1294929518/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/video.mp4)
+- [Shots 1161649420 · Airlearn Streak Fire Animation](../../references/1161649420/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0817-airlearn-streak-fire-animation/video.mp4)
+- [Shots 1148892999 · Airlearn Words Learned Confetti Animation](../../references/1148892999/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0814-airlearn-words-learned-confetti-animation/video.mp4)
+- [Shots 1425762318 · Airlearn Reward Scratch Confetti Animation](../../references/1425762318/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/video.mp4)
+- [Shots 1067033526 · Airlearn Pro Black Friday Pill Text Animation](../../references/1067033526/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0812-airlearn-pro-black-friday-pill-text-animation/video.mp4)
+- [Shots 1696092644 · Airlearn Topic Completion Confetti Animation](../../references/1696092644/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0811-airlearn-topic-completion-confetti-animation/video.mp4)
+- [Shots 1214963423 · Airlearn Lessons Bar Fill and XP Text Animation](../../references/1214963423/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/video.mp4)
+- [Shots 1199793492 · Airlearn League Badge Reveal Animation](../../references/1199793492/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/video.mp4)
+- [Shots 1373906369 · Airlearn Page Loading Animation](../../references/1373906369/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/video.mp4)

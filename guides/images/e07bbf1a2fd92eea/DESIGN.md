@@ -1,4 +1,4 @@
-# Shots 1886 · CRED Order Purchased Offer Card Expand Interaction · Poster
+# Shots 1385991072 · CRED Order Purchased Offer Card Expand Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1886 · CRED Order Purchased Offer Card Expand Interaction](../../shots/1886/DESIGN.md)
+- Poster · [Shots 1385991072 · CRED Order Purchased Offer Card Expand Interaction](../../references/1385991072/DESIGN.md)
 
 Upon landing on the order confirmation screen, a promotional card automatically expands vertically. The card transitions from a collapsed state to a full purple banner, revealing a group-buy illustration. Three user avatars slide up and bounce into place with a subtle stagger, followed by the &#x27;groupbuy&#x27; logo fading and scaling up into view. The entire motion is driven by a spring-based easing that gives the expansion a tactile, organic feel.
 

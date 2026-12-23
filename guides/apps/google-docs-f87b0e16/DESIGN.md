@@ -8,6 +8,8 @@
 
 Google Docs is a productivity app for teams and individuals to create, edit, and collaborate on documents. The app uses full-screen background color transitions and sliding illustrations during onboarding.
 
+**OpenUI reference:** 2361398994
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.83 s
@@ -16,11 +18,11 @@ Carousel (1) · Color (1) · Get Started (1) · Google (1) · Illustration (1) �
 
 ## Input and response
 
-- [Shots 0788](../../shots/0788/DESIGN.md) · As the user navigates through the value propositions, the vibrant background color smoothly crossfades to a new hue (blue to green, green to teal, teal to orange).
+- [Shots 1144936041](../../references/1144936041/DESIGN.md) · As the user navigates through the value propositions, the vibrant background color smoothly crossfades to a new hue (blue to green, green to teal, teal to orange).
 
 ## Patterns to study
 
-### [Google Docs Value Prop Full Screen Color Transition](../../shots/0788/DESIGN.md)
+### [Google Docs Value Prop Full Screen Color Transition](../../references/1144936041/DESIGN.md)
 
 [<img src="../../../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/image-0.png" width="184" alt="Reference">](../../../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FCFCFE` `#F0F0F2` `#7590C0`
 
 ## All examples
 
-- [Shots 0788 · Google Docs Value Prop Full Screen Color Transition](../../shots/0788/DESIGN.md) · [Video](../../../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/video.mp4)
+- [Shots 1144936041 · Google Docs Value Prop Full Screen Color Transition](../../references/1144936041/DESIGN.md) · [Video](../../../library/by-app/Google%20Docs/shots/0788-google-docs-value-prop-full-screen-color-transition/video.mp4)

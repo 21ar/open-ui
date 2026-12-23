@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0525)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1748499886)
 
-# Shots 0525 · [untitled] Mini Player to Popup Morph
+# Shots 1748499886 · [untitled] Mini Player to Popup Morph
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0525-untitled-mini-player-to-popup-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0525-untitled-mini-player-to-popup-morph/video.mp4)
 

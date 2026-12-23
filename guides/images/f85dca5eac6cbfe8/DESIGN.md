@@ -1,4 +1,4 @@
-# Motion 144 · The Whisky Exchange by Otherway · Poster
+# Motion 4915779110 · The Whisky Exchange by Otherway · Poster
 
 <img src="../../../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 144 · The Whisky Exchange by Otherway](../../motion/144/DESIGN.md)
+- Poster · [Motion 4915779110 · The Whisky Exchange by Otherway](../../references/4915779110/DESIGN.md)
 
 The motion system explores the brand&#x27;s mirrored crest through dramatic 3D depth, using light and shadow to reveal the form across various surfaces like wax seals, embossed paper, and carved ice. Typography is treated with an editorial sensibility, featuring smooth vertical scrolls, staggered text reveals, and high-contrast layouts that balance traditional prestige with modern motion techniques.
 

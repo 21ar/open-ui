@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Yume](../../apps/yume-eb6f93c9/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1492)
+[Open UI](../../../README.md) · [Yume](../../apps/yume-eb6f93c9/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1613790313)
 
-# Shots 1492 · Yume Intro 3D Book Open Interaction
+# Shots 1613790313 · Yume Intro 3D Book Open Interaction
 
 [<img src="../../../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Yume/shots/1492-yume-intro-3d-book-open-interaction/video.mp4)
 

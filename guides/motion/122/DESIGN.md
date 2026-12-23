@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [L’Artista](../../apps/l-artista-5a2507cf/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-122)
+[Open UI](../../../README.md) · [L’Artista](../../apps/l-artista-5a2507cf/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4949303846)
 
-# Motion 122 · L’Artista by Hochburg
+# Motion 4949303846 · L’Artista by Hochburg
 
 [<img src="../../../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/image-2.png" width="260" alt="Reference">](../../../library/by-app/L%E2%80%99Artista/motion/122-l-artista-by-hochburg/video.mp4)
 

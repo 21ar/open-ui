@@ -14,7 +14,7 @@ App (1) · Bold (1) · Custom Typeface (1) · Geometric (1) · Identity (1) · L
 
 ## Patterns to study
 
-### [Sanamekan by FUHA](../../motion/127/DESIGN.md)
+### [Sanamekan by FUHA](../../references/4677123497/DESIGN.md)
 
 [<img src="../../../library/by-app/Sanamekan/motion/127-sanamekan-by-fuha/image-2.png" width="184" alt="Reference">](../../../library/by-app/Sanamekan/motion/127-sanamekan-by-fuha/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FCE2C3` `#F74306` `#59171D`
 
 ## All examples
 
-- [Motion 127 · Sanamekan by FUHA](../../motion/127/DESIGN.md) · [Video](../../../library/by-app/Sanamekan/motion/127-sanamekan-by-fuha/video.mp4)
+- [Motion 4677123497 · Sanamekan by FUHA](../../references/4677123497/DESIGN.md) · [Video](../../../library/by-app/Sanamekan/motion/127-sanamekan-by-fuha/video.mp4)

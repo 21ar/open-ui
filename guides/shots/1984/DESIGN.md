@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1984)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1534253324)
 
-# Shots 1984 · Duolingo Score Increased Mascot Animation
+# Shots 1534253324 · Duolingo Score Increased Mascot Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/video.mp4)
 

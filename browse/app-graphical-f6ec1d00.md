@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4"><img src="../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-graphical-f6ec1d00.md"><strong>Graphical</strong></a><br><a href="../browse/appsites-3.md#entry-093">Graphical Header Pill Tap Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/video.mp4"><img src="../library/by-app/Graphical/appsites/093-graphical-header-pill-tap-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-graphical-f6ec1d00.md"><strong>Graphical</strong></a><br><a href="../browse/appsites-3.md#entry-3974087381">Graphical Header Pill Tap Interaction</a></td></tr>
 </table>
 

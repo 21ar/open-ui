@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Unravel](../../apps/unravel-0d2d2423/DESIGN.md)
-- Supporting image · [Motion 180 · Unravel by White Bear](../../motion/180/DESIGN.md)
+- Supporting image · [Motion 4740208880 · Unravel by White Bear](../../references/4740208880/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

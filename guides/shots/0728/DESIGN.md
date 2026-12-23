@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [World App](../../apps/world-app-3a922e48/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0728)
+[Open UI](../../../README.md) · [World App](../../apps/world-app-3a922e48/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1824380596)
 
-# Shots 0728 · World App Worldcoin Graph Interaction
+# Shots 1824380596 · World App Worldcoin Graph Interaction
 
 [<img src="../../../library/by-app/World%20App/shots/0728-world-app-worldcoin-graph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/World%20App/shots/0728-world-app-worldcoin-graph-interaction/video.mp4)
 

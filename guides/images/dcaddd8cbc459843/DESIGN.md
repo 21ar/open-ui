@@ -1,4 +1,4 @@
-# Shots 0915 · Fitness Wrapped Into Circle Icon Formation Animation · Poster
+# Shots 1311617203 · Fitness Wrapped Into Circle Icon Formation Animation · Poster
 
 <img src="../../../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0915 · Fitness Wrapped Into Circle Icon Formation Animation](../../shots/0915/DESIGN.md)
+- Poster · [Shots 1311617203 · Fitness Wrapped Into Circle Icon Formation Animation](../../references/1311617203/DESIGN.md)
 
 This onboarding animation begins with a dark gradient screen where neon green fitness icons fade in, scale up, and orbit into a perfect circle. Once the circular icon formation is complete, the main copy slides up and fades in from the bottom. Finally, the primary call-to-action button and a security disclaimer stagger in from below, completing the setup screen with a premium, high-fidelity feel.
 

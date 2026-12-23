@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1583)
+[Open UI](../../../README.md) · [The Outsiders](../../apps/the-outsiders-39f92498/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1088087271)
 
-# Shots 1583 · The Outsiders Allow Notifications Animation
+# Shots 1088087271 · The Outsiders Allow Notifications Animation
 
 [<img src="../../../library/by-app/The%20Outsiders/shots/1583-the-outsiders-allow-notifications-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/The%20Outsiders/shots/1583-the-outsiders-allow-notifications-animation/video.mp4)
 

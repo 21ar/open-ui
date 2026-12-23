@@ -1,4 +1,4 @@
-# Shots 0637 · Apple Tides Raise Fall Scroll Interaction · Poster
+# Shots 1669446509 · Apple Tides Raise Fall Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0637 · Apple Tides Raise Fall Scroll Interaction](../../shots/0637/DESIGN.md)
+- Poster · [Shots 1669446509 · Apple Tides Raise Fall Scroll Interaction](../../references/1669446509/DESIGN.md)
 
 A watchOS tide tracker where scrolling scrubs a circular indicator along a wave graph. The background gradient dynamically shifts between night and day colors while text data updates in real time.
 

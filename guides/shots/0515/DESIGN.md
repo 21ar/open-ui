@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0515)
+[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1694157082)
 
-# Shots 0515 · Pinterest Onboarding Tooltip
+# Shots 1694157082 · Pinterest Onboarding Tooltip
 
 [<img src="../../../library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/video.mp4)
 

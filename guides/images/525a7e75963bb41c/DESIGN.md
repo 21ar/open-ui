@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Two Blocks](../../apps/two-blocks-55275793/DESIGN.md)
-- Supporting image · [Motion 086 · Two Blocks by Thinking Room Inc.](../../motion/086/DESIGN.md)
+- Supporting image · [Motion 4320778108 · Two Blocks by Thinking Room Inc.](../../references/4320778108/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

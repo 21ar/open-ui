@@ -4,7 +4,7 @@
 
 # Xiaomi Home
 
-[Read DESIGN.md](../guides/apps/xiaomi-home-c8dffa53/DESIGN.md)
+**Reference 2087836465** · [Read DESIGN.md](../guides/references/2087836465/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4"><img src="../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xiaomi-home-c8dffa53.md"><strong>Xiaomi Home</strong></a><br><a href="../browse/shots-73.md#entry-1249">Xiaomi Home Device Card Rearrange Tip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4"><img src="../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xiaomi-home-c8dffa53.md"><strong>Xiaomi Home</strong></a><br><a href="../browse/shots-73.md#entry-1357381731">Xiaomi Home Device Card Rearrange Tip Animation</a></td></tr>
 </table>
 

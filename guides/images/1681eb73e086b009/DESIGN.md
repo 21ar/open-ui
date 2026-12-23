@@ -1,4 +1,4 @@
-# Motion 129 · Dessn by HEX · Supporting image
+# Motion 4227035022 · Dessn by HEX · Supporting image
 
 <img src="../../../library/by-app/Dessn/motion/129-dessn-by-hex/image-1.svg" width="320" alt="Reference">
 
@@ -8,8 +8,8 @@ Inspect the linked image for color and proportion.
 
 ## Context
 
-- Supporting image · [Motion 129 · Dessn by HEX](../../motion/129/DESIGN.md)
-- Supporting image · [Motion 126 · AgentMail by HEX](../../motion/126/DESIGN.md)
+- Supporting image · [Motion 4227035022 · Dessn by HEX](../../references/4227035022/DESIGN.md)
+- Supporting image · [Motion 4343041138 · AgentMail by HEX](../../references/4343041138/DESIGN.md)
 
 Dessn&#x27;s visual system centers around a minimalist continuous line logo offset by rich, colorful floral pattern work and expressive serif typography. Across the showcase, motion reveals tactile application: book jackets flip to introduce new artwork, digital prompt bars cycle through text prompts, and wax-sealed envelopes turn in subtle 3D space.
 

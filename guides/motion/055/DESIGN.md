@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Flip Lingoes](../../apps/flip-lingoes-91e88f67/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-055)
+[Open UI](../../../README.md) · [Flip Lingoes](../../apps/flip-lingoes-91e88f67/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4188186444)
 
-# Motion 055 · Flip Lingoes by Ozon Studio
+# Motion 4188186444 · Flip Lingoes by Ozon Studio
 
 [<img src="../../../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/Flip%20Lingoes/motion/055-flip-lingoes-by-ozon-studio/video.mp4)
 

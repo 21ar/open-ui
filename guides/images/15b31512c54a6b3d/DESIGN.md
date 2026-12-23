@@ -1,4 +1,4 @@
-# Shots 1692 · Toss 3D Face ID Morph Animation · Poster
+# Shots 1192965054 · Toss 3D Face ID Morph Animation · Poster
 
 <img src="../../../library/by-app/Toss/shots/1692-toss-3d-face-id-morph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1692 · Toss 3D Face ID Morph Animation](../../shots/1692/DESIGN.md)
+- Poster · [Shots 1192965054 · Toss 3D Face ID Morph Animation](../../references/1192965054/DESIGN.md)
 
 During the app splash or onboarding sequence, a glowing 3D logo rotates at the center of a dark background. It fluidly morphs into a stylized 3D avatar head with facial landmark points, illustrating face identification functionality. A circular glowing scanner ring expands around the head and completes a full rotation sweep, before the screen smoothly fades into the home dashboard UI.
 

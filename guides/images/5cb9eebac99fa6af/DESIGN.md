@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Collins](../../apps/collins-8eac2fbe/DESIGN.md)
-- Supporting image · [App Sites 011 · Collins Tab Icon Animation](../../appsites/011/DESIGN.md)
+- Supporting image · [App Sites 3725261252 · Collins Tab Icon Animation](../../references/3725261252/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

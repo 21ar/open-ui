@@ -1,4 +1,4 @@
-# Shots 0434 · Haptic Onboarding Cards · Poster
+# Shots 1176663592 · Haptic Onboarding Cards · Poster
 
 <img src="../../../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0434 · Haptic Onboarding Cards](../../shots/0434/DESIGN.md)
+- Poster · [Shots 1176663592 · Haptic Onboarding Cards](../../references/1176663592/DESIGN.md)
 
 This onboarding flow uses a horizontal card carousel where upcoming steps peek from the right edge of the screen, prompting the user to swipe. Swiping triggers a fluid, springy transition that slides the current card out to the left and snaps the next card into focus. The cards maintain a consistent size and rounded corners, creating a tactile, physical feel as they slide and bounce slightly upon settling.
 

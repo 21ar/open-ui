@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1119)
+[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1449113296)
 
-# Shots 1119 · GO Club Graph Tap Text Animation
+# Shots 1449113296 · GO Club Graph Tap Text Animation
 
 [<img src="../../../library/by-app/GO%20Club/shots/1119-go-club-graph-tap-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/GO%20Club/shots/1119-go-club-graph-tap-text-animation/video.mp4)
 

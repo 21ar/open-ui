@@ -1,4 +1,4 @@
-# Shots 1423 · CRED Deal Cards 3D Carousel Swipe Interaction · Poster
+# Shots 1263006110 · CRED Deal Cards 3D Carousel Swipe Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1423-cred-deal-cards-3d-carousel-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1423 · CRED Deal Cards 3D Carousel Swipe Interaction](../../shots/1423/DESIGN.md)
+- Poster · [Shots 1263006110 · CRED Deal Cards 3D Carousel Swipe Interaction](../../references/1263006110/DESIGN.md)
 
 Users navigate through a series of reward cards using a horizontal swipe gesture. The cards are arranged in a 3D carousel where the center card is prominent and side cards are angled and scaled down to create depth. As the user drags, the cards rotate and transition smoothly between positions. Upon release, the carousel snaps to the nearest card with a subtle spring bounce. The background lighting and supporting text update to match the active card, maintaining a premium, high-contrast aesthetic.
 

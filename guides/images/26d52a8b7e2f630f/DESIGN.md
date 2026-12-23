@@ -1,4 +1,4 @@
-# Shots 0251 · Bump Scratch Map Intro · Poster
+# Shots 1403790185 · Bump Scratch Map Intro · Poster
 
 <img src="../../../library/by-app/Bump/shots/0251-bump-scratch-map-intro/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0251 · Bump Scratch Map Intro](../../shots/0251/DESIGN.md)
+- Poster · [Shots 1403790185 · Bump Scratch Map Intro](../../references/1403790185/DESIGN.md)
 
 The intro sequence begins with an ultra-detailed, colorful street-level map view featuring a rainbow-colored path. It rapidly zooms out to a simplified map, then scales out further to a full globe view of North America, highlighting the user&#x27;s active area. Finally, a stylized, cartoonish &#x27;SCRATCH MAP&#x27; title scales up and bounces into the center of the screen with a playful, high-energy impact.
 

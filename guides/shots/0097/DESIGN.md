@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-0097)
+[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1667296184)
 
-# Shots 0097 · Nike Run Club Countdown
+# Shots 1667296184 · Nike Run Club Countdown
 
 [<img src="../../../library/by-app/Nike%20Run%20Club/shots/0097-nike-run-club-countdown/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nike%20Run%20Club/shots/0097-nike-run-club-countdown/video.mp4)
 

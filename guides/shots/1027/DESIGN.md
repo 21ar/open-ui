@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1027)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1745417042)
 
-# Shots 1027 · Apple Folder Expand Interaction
+# Shots 1745417042 · Apple Folder Expand Interaction
 
 [<img src="../../../library/by-app/Apple/shots/1027-apple-folder-expand-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/1027-apple-folder-expand-interaction/video.mp4)
 

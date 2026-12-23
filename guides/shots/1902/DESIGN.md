@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1902)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1290918651)
 
-# Shots 1902 · CRED Voucher Icon Pop Translate Animation
+# Shots 1290918651 · CRED Voucher Icon Pop Translate Animation
 
 [<img src="../../../library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clocks](../../apps/clocks-0dea3f5e/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1263)
+[Open UI](../../../README.md) · [Clocks](../../apps/clocks-0dea3f5e/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1288320452)
 
-# Shots 1263 · Clocks Splash Get Started
+# Shots 1288320452 · Clocks Splash Get Started
 
 [<img src="../../../library/by-app/Clocks/shots/1263-clocks-splash-get-started/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clocks/shots/1263-clocks-splash-get-started/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0324)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1221792371)
 
-# Shots 0324 · Amie New List Color Picker
+# Shots 1221792371 · Amie New List Color Picker
 
 [<img src="../../../library/by-app/Amie/shots/0324-amie-new-list-color-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0324-amie-new-list-color-picker/video.mp4)
 

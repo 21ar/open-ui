@@ -1,4 +1,4 @@
-# Shots 0404 · Corner Intro Background Shuffle · Poster
+# Shots 1811155843 · Corner Intro Background Shuffle · Poster
 
 <img src="../../../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0404 · Corner Intro Background Shuffle](../../shots/0404/DESIGN.md)
+- Poster · [Shots 1811155843 · Corner Intro Background Shuffle](../../references/1811155843/DESIGN.md)
 
 The onboarding screen for the Corner app features a background video sequence that automatically shuffles and crossfades between different atmospheric, high-contrast lifestyle scenes, including concerts, cafes, and scenic views. While the background shifts dynamically to set the mood, the foreground elements, including the bold logo, tagline, and phone number input field, remain static and highly legible, anchored at the bottom of the screen.
 

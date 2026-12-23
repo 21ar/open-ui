@@ -1,4 +1,4 @@
-# Shots 1308 · Honk Image Caption Scale Up Down Interaction · Poster
+# Shots 1692081680 · Honk Image Caption Scale Up Down Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1308-honk-image-caption-scale-up-down-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1308 · Honk Image Caption Scale Up Down Interaction](../../shots/1308/DESIGN.md)
+- Poster · [Shots 1692081680 · Honk Image Caption Scale Up Down Interaction](../../references/1692081680/DESIGN.md)
 
 In this real-time messaging interface, typing a caption for an image triggers a fluid, responsive layout shift. Initially, the image is displayed as a centered thumbnail inside a large blue message bubble. As soon as the user begins typing, the image smoothly scales up to fill the bubble&#x27;s width, and the typed text appears as a real-time overlay at the bottom of the image. The transition utilizes a responsive spring-like scaling animation that feels highly interactive and directly tied to the user&#x27;s keystroke input.
 

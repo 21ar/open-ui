@@ -8,6 +8,8 @@
 
 Grok Bot provides automated AI agents to handle tasks across web tools and company software. The opening screen features minimal geometric mascots that react with simple loop cycles. These characters blink and shift their gaze in place around the central title, setting a graphic tone before work begins.
 
+**OpenUI reference:** 2593379063
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.62 s
@@ -16,7 +18,7 @@ AI (1) · Assistant (1) · Button (1) · Idle Animation (1) · Illustration (1) 
 
 ## Patterns to study
 
-### [Grok Bot Splash Mascot Expression Animation](../../shots/2080/DESIGN.md)
+### [Grok Bot Splash Mascot Expression Animation](../../references/1316700653/DESIGN.md)
 
 [<img src="../../../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FAFAFA` `#7B6A69` `#E7EBE8`
 
 ## All examples
 
-- [Shots 2080 · Grok Bot Splash Mascot Expression Animation](../../shots/2080/DESIGN.md) · [Video](../../../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4)
+- [Shots 1316700653 · Grok Bot Splash Mascot Expression Animation](../../references/1316700653/DESIGN.md) · [Video](../../../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/video.mp4)

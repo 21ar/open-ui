@@ -14,11 +14,11 @@ App (1) · Blue (1) · Brand Identity (1) · Cream (1) · Digital (1) · Editori
 
 ## Input and response
 
-- [Motion 146](../../motion/146/DESIGN.md) · Across simultaneous modular views, typographic lists of educational actions continuously scroll in measured vertical steps, while an alphabetical taxonomy reveals brand principles from A to Z alongside classical Renaissance oil painting slices, systemic circular color charts, and printed editorial spreads.
+- [Motion 4790664550](../../references/4790664550/DESIGN.md) · Across simultaneous modular views, typographic lists of educational actions continuously scroll in measured vertical steps, while an alphabetical taxonomy reveals brand principles from A to Z alongside classical Renaissance oil painting slices, systemic circular color charts, and printed editorial spreads.
 
 ## Patterns to study
 
-### [Cadmus by Lovework Studio](../../motion/146/DESIGN.md)
+### [Cadmus by Lovework Studio](../../references/4790664550/DESIGN.md)
 
 [<img src="../../../library/by-app/Cadmus/motion/146-cadmus-by-lovework-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Cadmus/motion/146-cadmus-by-lovework-studio/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFAF3` `#D1ADA6` `#CFB0A8`
 
 ## All examples
 
-- [Motion 146 · Cadmus by Lovework Studio](../../motion/146/DESIGN.md) · [Video](../../../library/by-app/Cadmus/motion/146-cadmus-by-lovework-studio/video.mp4)
+- [Motion 4790664550 · Cadmus by Lovework Studio](../../references/4790664550/DESIGN.md) · [Video](../../../library/by-app/Cadmus/motion/146-cadmus-by-lovework-studio/video.mp4)

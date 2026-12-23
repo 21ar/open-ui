@@ -8,6 +8,8 @@
 
 World Clock is a utility app that lets users check the time in different cities around the globe.
 
+**OpenUI reference:** 2080595429
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 20.78 s
@@ -16,11 +18,11 @@ Apple (1) · Color (1) · Map (1) · Morph (1) · Scroll (1) · Scrub (1) · Tex
 
 ## Input and response
 
-- [Shots 0475](../../shots/0475/DESIGN.md) · The large digital time readout updates dynamically, and a subtle scroll indicator on the right edge tracks the crown&#x27;s rotation, creating a cohesive and tactile sense of time travel.
+- [Shots 1701804999](../../references/1701804999/DESIGN.md) · The large digital time readout updates dynamically, and a subtle scroll indicator on the right edge tracks the crown&#x27;s rotation, creating a cohesive and tactile sense of time travel.
 
 ## Patterns to study
 
-### [Apple World Clock Time Scroll](../../shots/0475/DESIGN.md)
+### [Apple World Clock Time Scroll](../../references/1701804999/DESIGN.md)
 
 [<img src="../../../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/image-0.png" width="184" alt="Reference">](../../../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#309FF4` `#68BEF1` `#64A7C6`
 
 ## All examples
 
-- [Shots 0475 · Apple World Clock Time Scroll](../../shots/0475/DESIGN.md) · [Video](../../../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/video.mp4)
+- [Shots 1701804999 · Apple World Clock Time Scroll](../../references/1701804999/DESIGN.md) · [Video](../../../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/video.mp4)

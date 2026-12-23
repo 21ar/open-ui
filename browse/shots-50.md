@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0460-breathwrk-onboarding/video.mp4"><img src="../library/by-app/Breathwrk/shots/0460-breathwrk-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-50.md#entry-0460">Breathwrk Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4"><img src="../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nominazer-e2d6f35a.md"><strong>Nominazer</strong></a><br><a href="../browse/shots-50.md#entry-0471">Nominazer Names Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/video.mp4"><img src="../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agora-809cae57.md"><strong>Agora</strong></a><br><a href="../browse/shots-50.md#entry-0461">Agora Podcast Card Details Expand</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Agora/shots/0462-agora-theme-color-picker/video.mp4"><img src="../library/by-app/Agora/shots/0462-agora-theme-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agora-809cae57.md"><strong>Agora</strong></a><br><a href="../browse/shots-50.md#entry-0462">Agora Theme Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Open/shots/0463-open-enable-notifications-step/video.mp4"><img src="../library/by-app/Open/shots/0463-open-enable-notifications-step/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-open-cf9b7706.md"><strong>Open</strong></a><br><a href="../browse/shots-50.md#entry-0463">Open Enable Notifications Step</a></td><td width="33%" valign="top"><a href="../library/by-app/Open/shots/0464-open-splash/video.mp4"><img src="../library/by-app/Open/shots/0464-open-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-open-cf9b7706.md"><strong>Open</strong></a><br><a href="../browse/shots-50.md#entry-0464">Open Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Fit/shots/0465-google-fit-rings-animation/video.mp4"><img src="../library/by-app/Google%20Fit/shots/0465-google-fit-rings-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-fit-e910aaae.md"><strong>Google Fit</strong></a><br><a href="../browse/shots-50.md#entry-0465">Google Fit Rings Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Fit/shots/0466-google-fit-sleep-clock-ring-animation/video.mp4"><img src="../library/by-app/Google%20Fit/shots/0466-google-fit-sleep-clock-ring-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-fit-e910aaae.md"><strong>Google Fit</strong></a><br><a href="../browse/shots-50.md#entry-0466">Google Fit Sleep Clock Ring Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4"><img src="../library/by-app/Compass/shots/0469-apple-compass-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-compass-9d5c8e51.md"><strong>Compass</strong></a><br><a href="../browse/shots-50.md#entry-0469">Apple Compass Gyroscope</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0477-nike-run-club-send-a-cheer/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0477-nike-run-club-send-a-cheer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-50.md#entry-0477">Nike Run Club Send a Cheer</a></td><td width="33%" valign="top"><a href="../library/by-app/Happier/shots/0478-happier-cards/video.mp4"><img src="../library/by-app/Happier/shots/0478-happier-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happier-06156745.md"><strong>Happier</strong></a><br><a href="../browse/shots-50.md#entry-0478">Happier Cards</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0479-blinkit-map-expand/video.mp4"><img src="../library/by-app/Blinkit/shots/0479-blinkit-map-expand/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-50.md#entry-0479">Blinkit Map Expand</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/video.mp4"><img src="../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stresswatch-5ddade3a.md"><strong>StressWatch</strong></a><br><a href="../browse/shots-50.md#entry-0481">StressWatch Value Prop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4"><img src="../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-soundcloud-8720319e.md"><strong>SoundCloud</strong></a><br><a href="../browse/shots-50.md#entry-0482">SoundCloud Splash to Login Screen</a></td><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/video.mp4"><img src="../library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-50.md#entry-0483">Breathwrk Splash to Login Screen</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4"><img src="../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stresswatch-5ddade3a.md"><strong>StressWatch</strong></a><br><a href="../browse/shots-50.md#entry-0484">StressWatch Pricing Offer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4"><img src="../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ahead-f7792d30.md"><strong>Ahead</strong></a><br><a href="../browse/shots-50.md#entry-0485">Ahead Quit the App Nudge</a></td><td width="33%" valign="top"><a href="../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4"><img src="../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tripsy-b88dbac3.md"><strong>Tripsy</strong></a><br><a href="../browse/shots-50.md#entry-0488">Tripsy New Trip Background Change</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-50.md#entry-0489">Dtd Sounds Inspiration Note Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/0500-dtd-sounds-feeling-slider/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/0500-dtd-sounds-feeling-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-50.md#entry-0500">Dtd Sounds Feeling Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/video.mp4"><img src="../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-calculator-b7d0123a.md"><strong>MD Calculator</strong></a><br><a href="../browse/shots-50.md#entry-0497">MD Calculator Color Picker</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/video.mp4"><img src="../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-calculator-b7d0123a.md"><strong>MD Calculator</strong></a><br><a href="../browse/shots-50.md#entry-0490">MD Calculator Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/video.mp4"><img src="../library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-50.md#entry-0493">Apple Airpods Move Your Head Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/0494-dtd-sounds-tooltips/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/0494-dtd-sounds-tooltips/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-50.md#entry-0494">Dtd Sounds Tooltips</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0460-breathwrk-onboarding/video.mp4"><img src="../library/by-app/Breathwrk/shots/0460-breathwrk-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-50.md#entry-1632231542">Breathwrk Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4"><img src="../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nominazer-e2d6f35a.md"><strong>Nominazer</strong></a><br><a href="../browse/shots-50.md#entry-1600367286">Nominazer Names Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/video.mp4"><img src="../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agora-809cae57.md"><strong>Agora</strong></a><br><a href="../browse/shots-50.md#entry-1129464228">Agora Podcast Card Details Expand</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Agora/shots/0462-agora-theme-color-picker/video.mp4"><img src="../library/by-app/Agora/shots/0462-agora-theme-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-agora-809cae57.md"><strong>Agora</strong></a><br><a href="../browse/shots-50.md#entry-1207094684">Agora Theme Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Open/shots/0463-open-enable-notifications-step/video.mp4"><img src="../library/by-app/Open/shots/0463-open-enable-notifications-step/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-open-cf9b7706.md"><strong>Open</strong></a><br><a href="../browse/shots-50.md#entry-1265225544">Open Enable Notifications Step</a></td><td width="33%" valign="top"><a href="../library/by-app/Open/shots/0464-open-splash/video.mp4"><img src="../library/by-app/Open/shots/0464-open-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-open-cf9b7706.md"><strong>Open</strong></a><br><a href="../browse/shots-50.md#entry-1578634156">Open Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Fit/shots/0465-google-fit-rings-animation/video.mp4"><img src="../library/by-app/Google%20Fit/shots/0465-google-fit-rings-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-fit-e910aaae.md"><strong>Google Fit</strong></a><br><a href="../browse/shots-50.md#entry-1830731252">Google Fit Rings Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Fit/shots/0466-google-fit-sleep-clock-ring-animation/video.mp4"><img src="../library/by-app/Google%20Fit/shots/0466-google-fit-sleep-clock-ring-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-fit-e910aaae.md"><strong>Google Fit</strong></a><br><a href="../browse/shots-50.md#entry-1734920950">Google Fit Sleep Clock Ring Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4"><img src="../library/by-app/Compass/shots/0469-apple-compass-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-compass-9d5c8e51.md"><strong>Compass</strong></a><br><a href="../browse/shots-50.md#entry-1365767495">Apple Compass Gyroscope</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0477-nike-run-club-send-a-cheer/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0477-nike-run-club-send-a-cheer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-50.md#entry-1248872236">Nike Run Club Send a Cheer</a></td><td width="33%" valign="top"><a href="../library/by-app/Happier/shots/0478-happier-cards/video.mp4"><img src="../library/by-app/Happier/shots/0478-happier-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-happier-06156745.md"><strong>Happier</strong></a><br><a href="../browse/shots-50.md#entry-1740032701">Happier Cards</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0479-blinkit-map-expand/video.mp4"><img src="../library/by-app/Blinkit/shots/0479-blinkit-map-expand/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-50.md#entry-1545017394">Blinkit Map Expand</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/video.mp4"><img src="../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stresswatch-5ddade3a.md"><strong>StressWatch</strong></a><br><a href="../browse/shots-50.md#entry-1029150579">StressWatch Value Prop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4"><img src="../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-soundcloud-8720319e.md"><strong>SoundCloud</strong></a><br><a href="../browse/shots-50.md#entry-1949637325">SoundCloud Splash to Login Screen</a></td><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/video.mp4"><img src="../library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-50.md#entry-1376547264">Breathwrk Splash to Login Screen</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4"><img src="../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stresswatch-5ddade3a.md"><strong>StressWatch</strong></a><br><a href="../browse/shots-50.md#entry-1164259571">StressWatch Pricing Offer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4"><img src="../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ahead-f7792d30.md"><strong>Ahead</strong></a><br><a href="../browse/shots-50.md#entry-1835992150">Ahead Quit the App Nudge</a></td><td width="33%" valign="top"><a href="../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4"><img src="../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tripsy-b88dbac3.md"><strong>Tripsy</strong></a><br><a href="../browse/shots-50.md#entry-1427095758">Tripsy New Trip Background Change</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-50.md#entry-1374566533">Dtd Sounds Inspiration Note Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/0500-dtd-sounds-feeling-slider/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/0500-dtd-sounds-feeling-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-50.md#entry-1178420998">Dtd Sounds Feeling Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/video.mp4"><img src="../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-calculator-b7d0123a.md"><strong>MD Calculator</strong></a><br><a href="../browse/shots-50.md#entry-1930216166">MD Calculator Color Picker</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/video.mp4"><img src="../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-calculator-b7d0123a.md"><strong>MD Calculator</strong></a><br><a href="../browse/shots-50.md#entry-1067424389">MD Calculator Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/video.mp4"><img src="../library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-50.md#entry-1779998731">Apple Airpods Move Your Head Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Dtd%20Sounds/shots/0494-dtd-sounds-tooltips/video.mp4"><img src="../library/by-app/Dtd%20Sounds/shots/0494-dtd-sounds-tooltips/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dtd-sounds-7ca9031b.md"><strong>Dtd Sounds</strong></a><br><a href="../browse/shots-50.md#entry-1028933546">Dtd Sounds Tooltips</a></td></tr>
 </table>
 
 [1](shots.md)　 [47](shots-47.md)　 [48](shots-48.md)　 [49](shots-49.md)　 **50**　 [51](shots-51.md)　 [52](shots-52.md)　 [53](shots-53.md)　 [91](shots-91.md)
 
-## Entry 0460
+<a id="entry-0460"></a>
+## Entry 1632231542
 
 **Breathwrk Onboarding**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0460-breathwrk-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 18.9 s
 
-[Design guide](../guides/shots/0460/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/references/1632231542/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Onboarding” for my current project. Read Shots ID 0460 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0460-breathwrk-onboarding/video.mp4. Review guides/shots/0460/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Onboarding” for my current project. Look up OpenUI reference 1632231542 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0460-breathwrk-onboarding/video.mp4. Review guides/references/1632231542/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The onboarding flow begins with a dynamic typewriter effect that spells out the 
 
 </details>
 
-## Entry 0471
+<a id="entry-0471"></a>
+## Entry 1600367286
 
 **Nominazer Names Swipe Interaction**　 ·　 [Play video](../library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 52.7 s
 
-[Design guide](../guides/shots/0471/DESIGN.md) · [App design](../guides/apps/nominazer-e2d6f35a/DESIGN.md)
+[Design guide](../guides/references/1600367286/DESIGN.md) · [App design](../guides/apps/nominazer-e2d6f35a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nominazer Names Swipe Interaction” for my current project. Read Shots ID 0471 in library/index/shots.json and inspect library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4. Review guides/shots/0471/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nominazer Names Swipe Interaction” for my current project. Look up OpenUI reference 1600367286 in library/index/shots.json and inspect library/by-app/Nominazer/shots/0471-nominazer-names-swipe-interaction/video.mp4. Review guides/references/1600367286/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The interaction centers on a tri-colored split screen where users swipe up to sa
 
 </details>
 
-## Entry 0461
+<a id="entry-0461"></a>
+## Entry 1129464228
 
 **Agora Podcast Card Details Expand**　 ·　 [Play video](../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0461/DESIGN.md) · [App design](../guides/apps/agora-809cae57/DESIGN.md)
+[Design guide](../guides/references/1129464228/DESIGN.md) · [App design](../guides/apps/agora-809cae57/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Agora Podcast Card Details Expand” for my current project. Read Shots ID 0461 in library/index/shots.json and inspect library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/video.mp4. Review guides/shots/0461/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Agora Podcast Card Details Expand” for my current project. Look up OpenUI reference 1129464228 in library/index/shots.json and inspect library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/video.mp4. Review guides/references/1129464228/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Upon tapping the podcast card, it seamlessly morphs and expands to occupy the fu
 
 </details>
 
-## Entry 0462
+<a id="entry-0462"></a>
+## Entry 1207094684
 
 **Agora Theme Color Picker**　 ·　 [Play video](../library/by-app/Agora/shots/0462-agora-theme-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0462/DESIGN.md) · [App design](../guides/apps/agora-809cae57/DESIGN.md)
+[Design guide](../guides/references/1207094684/DESIGN.md) · [App design](../guides/apps/agora-809cae57/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Agora Theme Color Picker” for my current project. Read Shots ID 0462 in library/index/shots.json and inspect library/by-app/Agora/shots/0462-agora-theme-color-picker/video.mp4. Review guides/shots/0462/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Agora Theme Color Picker” for my current project. Look up OpenUI reference 1207094684 in library/index/shots.json and inspect library/by-app/Agora/shots/0462-agora-theme-color-picker/video.mp4. Review guides/references/1207094684/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon tapping the settings button at the bottom of the screen, a bottom sheet sli
 
 </details>
 
-## Entry 0463
+<a id="entry-0463"></a>
+## Entry 1265225544
 
 **Open Enable Notifications Step**　 ·　 [Play video](../library/by-app/Open/shots/0463-open-enable-notifications-step/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0463/DESIGN.md) · [App design](../guides/apps/open-cf9b7706/DESIGN.md)
+[Design guide](../guides/references/1265225544/DESIGN.md) · [App design](../guides/apps/open-cf9b7706/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Open Enable Notifications Step” for my current project. Read Shots ID 0463 in library/index/shots.json and inspect library/by-app/Open/shots/0463-open-enable-notifications-step/video.mp4. Review guides/shots/0463/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Open Enable Notifications Step” for my current project. Look up OpenUI reference 1265225544 in library/index/shots.json and inspect library/by-app/Open/shots/0463-open-enable-notifications-step/video.mp4. Review guides/references/1265225544/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ On the &#x27;Build your practice&#x27; onboarding screen, a wireframe iPhone ill
 
 </details>
 
-## Entry 0464
+<a id="entry-0464"></a>
+## Entry 1578634156
 
 **Open Splash**　 ·　 [Play video](../library/by-app/Open/shots/0464-open-splash/video.mp4)　 ·　 2000 × 2000　 ·　 6.9 s
 
-[Design guide](../guides/shots/0464/DESIGN.md) · [App design](../guides/apps/open-cf9b7706/DESIGN.md)
+[Design guide](../guides/references/1578634156/DESIGN.md) · [App design](../guides/apps/open-cf9b7706/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Open Splash” for my current project. Read Shots ID 0464 in library/index/shots.json and inspect library/by-app/Open/shots/0464-open-splash/video.mp4. Review guides/shots/0464/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Open Splash” for my current project. Look up OpenUI reference 1578634156 in library/index/shots.json and inspect library/by-app/Open/shots/0464-open-splash/video.mp4. Review guides/references/1578634156/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Upon launching, the app displays a dark screen where faint, organic blobs fluidl
 
 </details>
 
-## Entry 0465
+<a id="entry-0465"></a>
+## Entry 1830731252
 
 **Google Fit Rings Animation**　 ·　 [Play video](../library/by-app/Google%20Fit/shots/0465-google-fit-rings-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.7 s
 
-[Design guide](../guides/shots/0465/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
+[Design guide](../guides/references/1830731252/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Fit Rings Animation” for my current project. Read Shots ID 0465 in library/index/shots.json and inspect library/by-app/Google Fit/shots/0465-google-fit-rings-animation/video.mp4. Review guides/shots/0465/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Fit Rings Animation” for my current project. Look up OpenUI reference 1830731252 in library/index/shots.json and inspect library/by-app/Google Fit/shots/0465-google-fit-rings-animation/video.mp4. Review guides/references/1830731252/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ The interaction showcases Google Fit&#x27;s activity rings. Upon activation, the
 
 </details>
 
-## Entry 0466
+<a id="entry-0466"></a>
+## Entry 1734920950
 
 **Google Fit Sleep Clock Ring Animation**　 ·　 [Play video](../library/by-app/Google%20Fit/shots/0466-google-fit-sleep-clock-ring-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0466/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
+[Design guide](../guides/references/1734920950/DESIGN.md) · [App design](../guides/apps/google-fit-e910aaae/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Fit Sleep Clock Ring Animation” for my current project. Read Shots ID 0466 in library/index/shots.json and inspect library/by-app/Google Fit/shots/0466-google-fit-sleep-clock-ring-animation/video.mp4. Review guides/shots/0466/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Fit Sleep Clock Ring Animation” for my current project. Look up OpenUI reference 1734920950 in library/index/shots.json and inspect library/by-app/Google Fit/shots/0466-google-fit-sleep-clock-ring-animation/video.mp4. Review guides/references/1734920950/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ When navigating between days using the arrow buttons, the circular sleep clock r
 
 </details>
 
-## Entry 0469
+<a id="entry-0469"></a>
+## Entry 1365767495
 
 **Apple Compass Gyroscope**　 ·　 [Play video](../library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 14.6 s
 
-[Design guide](../guides/shots/0469/DESIGN.md) · [App design](../guides/apps/compass-9d5c8e51/DESIGN.md)
+[Design guide](../guides/references/1365767495/DESIGN.md) · [App design](../guides/apps/compass-9d5c8e51/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Compass Gyroscope” for my current project. Read Shots ID 0469 in library/index/shots.json and inspect library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4. Review guides/shots/0469/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Compass Gyroscope” for my current project. Look up OpenUI reference 1365767495 in library/index/shots.json and inspect library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4. Review guides/references/1365767495/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The compass dial rotates smoothly in real-time based on the device&#x27;s physic
 
 </details>
 
-## Entry 0477
+<a id="entry-0477"></a>
+## Entry 1248872236
 
 **Nike Run Club Send a Cheer**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0477-nike-run-club-send-a-cheer/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0477/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/references/1248872236/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Send a Cheer” for my current project. Read Shots ID 0477 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0477-nike-run-club-send-a-cheer/video.mp4. Review guides/shots/0477/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Send a Cheer” for my current project. Look up OpenUI reference 1248872236 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0477-nike-run-club-send-a-cheer/video.mp4. Review guides/references/1248872236/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Upon tapping a cheer option like &#x27;Fist Bump!&#x27;, the screen instantly tr
 
 </details>
 
-## Entry 0478
+<a id="entry-0478"></a>
+## Entry 1740032701
 
 **Happier Cards**　 ·　 [Play video](../library/by-app/Happier/shots/0478-happier-cards/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0478/DESIGN.md) · [App design](../guides/apps/happier-06156745/DESIGN.md)
+[Design guide](../guides/references/1740032701/DESIGN.md) · [App design](../guides/apps/happier-06156745/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Happier Cards” for my current project. Read Shots ID 0478 in library/index/shots.json and inspect library/by-app/Happier/shots/0478-happier-cards/video.mp4. Review guides/shots/0478/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Happier Cards” for my current project. Look up OpenUI reference 1740032701 in library/index/shots.json and inspect library/by-app/Happier/shots/0478-happier-cards/video.mp4. Review guides/references/1740032701/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The interaction showcases a horizontal card carousel where users swipe left to c
 
 </details>
 
-## Entry 0479
+<a id="entry-0479"></a>
+## Entry 1545017394
 
 **Blinkit Map Expand**　 ·　 [Play video](../library/by-app/Blinkit/shots/0479-blinkit-map-expand/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0479/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1545017394/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Map Expand” for my current project. Read Shots ID 0479 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0479-blinkit-map-expand/video.mp4. Review guides/shots/0479/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Map Expand” for my current project. Look up OpenUI reference 1545017394 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0479-blinkit-map-expand/video.mp4. Review guides/references/1545017394/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ When the user taps on the small map preview card, it smoothly expands to occupy 
 
 </details>
 
-## Entry 0481
+<a id="entry-0481"></a>
+## Entry 1029150579
 
 **StressWatch Value Prop Animation**　 ·　 [Play video](../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/0481/DESIGN.md) · [App design](../guides/apps/stresswatch-5ddade3a/DESIGN.md)
+[Design guide](../guides/references/1029150579/DESIGN.md) · [App design](../guides/apps/stresswatch-5ddade3a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “StressWatch Value Prop Animation” for my current project. Read Shots ID 0481 in library/index/shots.json and inspect library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/video.mp4. Review guides/shots/0481/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “StressWatch Value Prop Animation” for my current project. Look up OpenUI reference 1029150579 in library/index/shots.json and inspect library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/video.mp4. Review guides/references/1029150579/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ A multi-step onboarding flow explaining the app&#x27;s value. It features a play
 
 </details>
 
-## Entry 0482
+<a id="entry-0482"></a>
+## Entry 1949637325
 
 **SoundCloud Splash to Login Screen**　 ·　 [Play video](../library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0482/DESIGN.md) · [App design](../guides/apps/soundcloud-8720319e/DESIGN.md)
+[Design guide](../guides/references/1949637325/DESIGN.md) · [App design](../guides/apps/soundcloud-8720319e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “SoundCloud Splash to Login Screen” for my current project. Read Shots ID 0482 in library/index/shots.json and inspect library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4. Review guides/shots/0482/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “SoundCloud Splash to Login Screen” for my current project. Look up OpenUI reference 1949637325 in library/index/shots.json and inspect library/by-app/SoundCloud/shots/0482-soundcloud-splash-to-login-screen/video.mp4. Review guides/references/1949637325/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ Upon launching, the app displays a minimal black splash screen with a white Soun
 
 </details>
 
-## Entry 0483
+<a id="entry-0483"></a>
+## Entry 1376547264
 
 **Breathwrk Splash to Login Screen**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/video.mp4)　 ·　 2000 × 2000　 ·　 12.4 s
 
-[Design guide](../guides/shots/0483/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/references/1376547264/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Splash to Login Screen” for my current project. Read Shots ID 0483 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/video.mp4. Review guides/shots/0483/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Splash to Login Screen” for my current project. Look up OpenUI reference 1376547264 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0483-breathwrk-splash-to-login-screen/video.mp4. Review guides/references/1376547264/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The interaction begins with a minimalist splash screen displaying the &#x27;brea
 
 </details>
 
-## Entry 0484
+<a id="entry-0484"></a>
+## Entry 1164259571
 
 **StressWatch Pricing Offer Animation**　 ·　 [Play video](../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0484/DESIGN.md) · [App design](../guides/apps/stresswatch-5ddade3a/DESIGN.md)
+[Design guide](../guides/references/1164259571/DESIGN.md) · [App design](../guides/apps/stresswatch-5ddade3a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “StressWatch Pricing Offer Animation” for my current project. Read Shots ID 0484 in library/index/shots.json and inspect library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4. Review guides/shots/0484/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “StressWatch Pricing Offer Animation” for my current project. Look up OpenUI reference 1164259571 in library/index/shots.json and inspect library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4. Review guides/references/1164259571/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ FOMO, Trust, Focus
 
 </details>
 
-## Entry 0485
+<a id="entry-0485"></a>
+## Entry 1835992150
 
 **Ahead Quit the App Nudge**　 ·　 [Play video](../library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0485/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
+[Design guide](../guides/references/1835992150/DESIGN.md) · [App design](../guides/apps/ahead-f7792d30/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ahead Quit the App Nudge” for my current project. Read Shots ID 0485 in library/index/shots.json and inspect library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4. Review guides/shots/0485/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Ahead Quit the App Nudge” for my current project. Look up OpenUI reference 1835992150 in library/index/shots.json and inspect library/by-app/Ahead/shots/0485-ahead-quit-the-app-nudge/video.mp4. Review guides/references/1835992150/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ When the user is prompted with &#x27;Will you be back tomorrow?&#x27;, a promine
 
 </details>
 
-## Entry 0488
+<a id="entry-0488"></a>
+## Entry 1427095758
 
 **Tripsy New Trip Background Change**　 ·　 [Play video](../library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0488/DESIGN.md) · [App design](../guides/apps/tripsy-b88dbac3/DESIGN.md)
+[Design guide](../guides/references/1427095758/DESIGN.md) · [App design](../guides/apps/tripsy-b88dbac3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tripsy New Trip Background Change” for my current project. Read Shots ID 0488 in library/index/shots.json and inspect library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4. Review guides/shots/0488/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tripsy New Trip Background Change” for my current project. Look up OpenUI reference 1427095758 in library/index/shots.json and inspect library/by-app/Tripsy/shots/0488-tripsy-new-trip-background-change/video.mp4. Review guides/references/1427095758/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ When the user taps &#x27;Create a Trip&#x27;, a full-screen modal slides up from
 
 </details>
 
-## Entry 0489
+<a id="entry-0489"></a>
+## Entry 1374566533
 
 **Dtd Sounds Inspiration Note Interaction**　 ·　 [Play video](../library/by-app/Dtd%20Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 20.2 s
 
-[Design guide](../guides/shots/0489/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
+[Design guide](../guides/references/1374566533/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Inspiration Note Interaction” for my current project. Read Shots ID 0489 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/video.mp4. Review guides/shots/0489/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Inspiration Note Interaction” for my current project. Look up OpenUI reference 1374566533 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/0489-dtd-sounds-inspiration-note-interaction/video.mp4. Review guides/references/1374566533/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ In this ambient sound app, selecting a mood triggers a skeuomorphic yellow stick
 
 </details>
 
-## Entry 0500
+<a id="entry-0500"></a>
+## Entry 1178420998
 
 **Dtd Sounds Feeling Slider**　 ·　 [Play video](../library/by-app/Dtd%20Sounds/shots/0500-dtd-sounds-feeling-slider/video.mp4)　 ·　 2000 × 2000　 ·　 17.2 s
 
-[Design guide](../guides/shots/0500/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
+[Design guide](../guides/references/1178420998/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Feeling Slider” for my current project. Read Shots ID 0500 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/0500-dtd-sounds-feeling-slider/video.mp4. Review guides/shots/0500/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Feeling Slider” for my current project. Look up OpenUI reference 1178420998 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/0500-dtd-sounds-feeling-slider/video.mp4. Review guides/references/1178420998/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This interaction showcases a delightful mood picker inside a bottom sheet. As th
 
 </details>
 
-## Entry 0497
+<a id="entry-0497"></a>
+## Entry 1930216166
 
 **MD Calculator Color Picker**　 ·　 [Play video](../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 24.0 s
 
-[Design guide](../guides/shots/0497/DESIGN.md) · [App design](../guides/apps/md-calculator-b7d0123a/DESIGN.md)
+[Design guide](../guides/references/1930216166/DESIGN.md) · [App design](../guides/apps/md-calculator-b7d0123a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Calculator Color Picker” for my current project. Read Shots ID 0497 in library/index/shots.json and inspect library/by-app/MD Calculator/shots/0497-md-calculator-color-picker/video.mp4. Review guides/shots/0497/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Calculator Color Picker” for my current project. Look up OpenUI reference 1930216166 in library/index/shots.json and inspect library/by-app/MD Calculator/shots/0497-md-calculator-color-picker/video.mp4. Review guides/references/1930216166/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ During the onboarding flow, users can customize their calculator&#x27;s theme by
 
 </details>
 
-## Entry 0490
+<a id="entry-0490"></a>
+## Entry 1067424389
 
 **MD Calculator Splash**　 ·　 [Play video](../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0490/DESIGN.md) · [App design](../guides/apps/md-calculator-b7d0123a/DESIGN.md)
+[Design guide](../guides/references/1067424389/DESIGN.md) · [App design](../guides/apps/md-calculator-b7d0123a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Calculator Splash” for my current project. Read Shots ID 0490 in library/index/shots.json and inspect library/by-app/MD Calculator/shots/0490-md-calculator-splash/video.mp4. Review guides/shots/0490/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Calculator Splash” for my current project. Look up OpenUI reference 1067424389 in library/index/shots.json and inspect library/by-app/MD Calculator/shots/0490-md-calculator-splash/video.mp4. Review guides/references/1067424389/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ This screen serves as the welcome or splash page for the MD Calculator app. It f
 
 </details>
 
-## Entry 0493
+<a id="entry-0493"></a>
+## Entry 1779998731
 
 **Apple Airpods Move Your Head Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0493/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1779998731/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Airpods Move Your Head Animation” for my current project. Read Shots ID 0493 in library/index/shots.json and inspect library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/video.mp4. Review guides/shots/0493/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Airpods Move Your Head Animation” for my current project. Look up OpenUI reference 1779998731 in library/index/shots.json and inspect library/by-app/Apple/shots/0493-apple-airpods-move-your-head-animation/video.mp4. Review guides/references/1779998731/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ This interaction showcases an onboarding modal for AirPods head gesture controls
 
 </details>
 
-## Entry 0494
+<a id="entry-0494"></a>
+## Entry 1028933546
 
 **Dtd Sounds Tooltips**　 ·　 [Play video](../library/by-app/Dtd%20Sounds/shots/0494-dtd-sounds-tooltips/video.mp4)　 ·　 2000 × 2000　 ·　 12.9 s
 
-[Design guide](../guides/shots/0494/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
+[Design guide](../guides/references/1028933546/DESIGN.md) · [App design](../guides/apps/dtd-sounds-7ca9031b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Tooltips” for my current project. Read Shots ID 0494 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/0494-dtd-sounds-tooltips/video.mp4. Review guides/shots/0494/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dtd Sounds Tooltips” for my current project. Look up OpenUI reference 1028933546 in library/index/shots.json and inspect library/by-app/Dtd Sounds/shots/0494-dtd-sounds-tooltips/video.mp4. Review guides/references/1028933546/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

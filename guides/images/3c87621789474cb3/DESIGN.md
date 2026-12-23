@@ -1,4 +1,4 @@
-# App Sites 032 · Net Contextual Elements Text Animation · Poster
+# App Sites 3862826177 · Net Contextual Elements Text Animation · Poster
 
 <img src="../../../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 032 · Net Contextual Elements Text Animation](../../appsites/032/DESIGN.md)
+- Poster · [App Sites 3862826177 · Net Contextual Elements Text Animation](../../references/3862826177/DESIGN.md)
 
 On a landing page showcase, multiple email notification cards float into view from offscreen, converging toward headline typography. As they collapse, they dissolve to reveal rich media integrated within the text block. Shortly after, a minimalist status card scales and slides into place cleanly between text lines.
 

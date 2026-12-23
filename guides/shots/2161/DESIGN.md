@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2161)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1665044104)
 
-# Shots 2161 · Opal Splash Logo Reveal Animation
+# Shots 1665044104 · Opal Splash Logo Reveal Animation
 
 [<img src="../../../library/by-app/Opal/shots/2161-opal-splash-logo-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/2161-opal-splash-logo-reveal-animation/video.mp4)
 

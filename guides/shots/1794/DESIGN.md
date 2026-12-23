@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1794)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1233178369)
 
-# Shots 1794 · Swiggy Blck Order Placed to Welcome Animation
+# Shots 1233178369 · Swiggy Blck Order Placed to Welcome Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0142)
+[Open UI](../../../README.md) · [Ahead](../../apps/ahead-f7792d30/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1715727965)
 
-# Shots 0142 · Ahead Onboarding Slider
+# Shots 1715727965 · Ahead Onboarding Slider
 
 [<img src="../../../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ahead/shots/0142-ahead-onboarding-slider/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0939 · Swiggy How India Swiggy&#x27;d Intro Animation · Poster
+# Shots 1277151593 · Swiggy How India Swiggy&#x27;d Intro Animation · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0939 · Swiggy How India Swiggy&#x27;d Intro Animation](../../shots/0939/DESIGN.md)
+- Poster · [Shots 1277151593 · Swiggy How India Swiggy&#x27;d Intro Animation](../../references/1277151593/DESIGN.md)
 
 This intro screen for Swiggy&#x27;s yearly recap features a rich, layered illustration that remains dynamic through continuous, subtle idle animations. Individual elements like a kite, clouds, and food steam gently float, drift, and pulse, creating a sense of depth and liveliness. Below the illustration, personalized text and two prominent call-to-action buttons invite the user to explore their personalized stats or national trends.
 

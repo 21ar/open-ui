@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1030)
+[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1009186680)
 
-# Shots 1030 · Jupiter Convert Jewels to Gold Drag Interaction
+# Shots 1009186680 · Jupiter Convert Jewels to Gold Drag Interaction
 
 [<img src="../../../library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/video.mp4)
 

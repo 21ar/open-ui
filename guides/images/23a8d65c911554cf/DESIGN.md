@@ -1,4 +1,4 @@
-# Shots 0357 · Endel Splash · Poster
+# Shots 1786330158 · Endel Splash · Poster
 
 <img src="../../../library/by-app/Endel/shots/0357-endel-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0357 · Endel Splash](../../shots/0357/DESIGN.md)
+- Poster · [Shots 1786330158 · Endel Splash](../../references/1786330158/DESIGN.md)
 
 Upon launching the app, a dark splash screen displays a staggered, elegant fade-in of the core value propositions: &#x27;Focus&#x27;, &#x27;Relax&#x27;, and &#x27;Sleep&#x27;. This is followed by the brand logo and a brief descriptive subtext fading in at the bottom. Once the sequence completes, the screen smoothly transitions to reveal abstract geometric shapes and a &#x27;Continue&#x27; button, establishing a calm and premium tone right from the start.
 

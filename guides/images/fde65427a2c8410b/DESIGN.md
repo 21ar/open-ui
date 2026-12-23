@@ -1,4 +1,4 @@
-# Shots 0604 · Lemo FM Payment Slider · Poster
+# Shots 1474252130 · Lemo FM Payment Slider · Poster
 
 <img src="../../../library/by-app/Lemo%20FM/shots/0604-lemo-fm-payment-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0604 · Lemo FM Payment Slider](../../shots/0604/DESIGN.md)
+- Poster · [Shots 1474252130 · Lemo FM Payment Slider](../../references/1474252130/DESIGN.md)
 
 This interaction features a custom slider on a subscription paywall allowing users to choose their own price for a lifetime plan. Dragging the gold pill-shaped slider handle smoothly fills the track with a warm gradient. The price text above dynamically updates in real-time, corresponding to the handle&#x27;s position. The handle itself exhibits a subtle springiness, snapping to the final value when released, creating a tactile and premium checkout experience.
 

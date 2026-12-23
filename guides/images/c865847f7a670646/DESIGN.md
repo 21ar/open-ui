@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Stripe Sessions](../../apps/stripe-sessions-1efa68a2/DESIGN.md)
-- Supporting image · [App Sites 053 · Stripe Sessions Speakers Card Swipe Tilt Interaction](../../appsites/053/DESIGN.md)
+- Supporting image · [App Sites 3248833128 · Stripe Sessions Speakers Card Swipe Tilt Interaction](../../references/3248833128/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

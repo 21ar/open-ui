@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Kuvera](../../apps/kuvera-798da366/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1918)
+[Open UI](../../../README.md) · [Kuvera](../../apps/kuvera-798da366/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1748186392)
 
-# Shots 1918 · Kuvera Onboarding Animation
+# Shots 1748186392 · Kuvera Onboarding Animation
 
 [<img src="../../../library/by-app/Kuvera/shots/1918-kuvera-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Kuvera/shots/1918-kuvera-onboarding-animation/video.mp4)
 

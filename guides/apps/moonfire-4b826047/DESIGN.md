@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Moonfire Hero Radar Illustration Animation](../../appsites/071/DESIGN.md)
+### [Moonfire Hero Radar Illustration Animation](../../references/3419956835/DESIGN.md)
 
 [<img src="../../../library/by-app/Moonfire/appsites/071-moonfire-hero-radar-illustration-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Moonfire/appsites/071-moonfire-hero-radar-illustration-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F6F6F6` `#E8E2DB` `#BDA397`
 
 ## All examples
 
-- [App Sites 071 · Moonfire Hero Radar Illustration Animation](../../appsites/071/DESIGN.md) · [Video](../../../library/by-app/Moonfire/appsites/071-moonfire-hero-radar-illustration-animation/video.mp4)
+- [App Sites 3419956835 · Moonfire Hero Radar Illustration Animation](../../references/3419956835/DESIGN.md) · [Video](../../../library/by-app/Moonfire/appsites/071-moonfire-hero-radar-illustration-animation/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LiveKit](../../apps/livekit-cdd55bd5/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-161)
+[Open UI](../../../README.md) · [LiveKit](../../apps/livekit-cdd55bd5/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4733889717)
 
-# Motion 161 · LiveKit by The Collected Works
+# Motion 4733889717 · LiveKit by The Collected Works
 
 [<img src="../../../library/by-app/LiveKit/motion/161-livekit-by-the-collected-works/image-2.png" width="260" alt="Reference">](../../../library/by-app/LiveKit/motion/161-livekit-by-the-collected-works/video.mp4)
 

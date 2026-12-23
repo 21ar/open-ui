@@ -8,6 +8,8 @@
 
 Happier is a health and fitness app that offers guided meditations to help users manage stress and anxiety. The interface uses horizontal swipe gestures to move through content cards and line drawings that guide users from the splash screen into onboarding.
 
+**OpenUI reference:** 2815022282
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 8.18 s
@@ -16,17 +18,17 @@ Button (2) · Reveal (2) · Text (2) · Card (1) · Card Stack (1) · Carousel (
 
 ## Input and response
 
-- [Shots 0478](../../shots/0478/DESIGN.md) · The interaction showcases a horizontal card carousel where users swipe left to cycle through different daily cards, such as courses, guided meditations, and goal recaps.
+- [Shots 1740032701](../../references/1740032701/DESIGN.md) · The interaction showcases a horizontal card carousel where users swipe left to cycle through different daily cards, such as courses, guided meditations, and goal recaps.
 
 ## Patterns to study
 
-### [Happier Splash to Get Started](../../shots/0473/DESIGN.md)
+### [Happier Splash to Get Started](../../references/1602914566/DESIGN.md)
 
 [<img src="../../../library/by-app/Happier/shots/0473-happier-splash-to-get-started/image-0.png" width="184" alt="Reference">](../../../library/by-app/Happier/shots/0473-happier-splash-to-get-started/video.mp4)
 
 The interaction begins with a vibrant yellow and pink gradient splash screen displaying the &#x27;HAPPIER&#x27; logo. A playful red dot from the logo begins to draw a continuous black looping line that sweeps across the screen while the background gradient smoothly morphs. As the line completes its path and settles on the left side of the screen, the main headline fades in, followed by a staggered slide-in of the &#x27;Get Started&#x27; button and sign-in option at the bottom.
 
-### [Happier Cards](../../shots/0478/DESIGN.md)
+### [Happier Cards](../../references/1740032701/DESIGN.md)
 
 [<img src="../../../library/by-app/Happier/shots/0478-happier-cards/image-0.png" width="184" alt="Reference">](../../../library/by-app/Happier/shots/0478-happier-cards/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFCEF` `#FBDF68` `#F6D65B`
 
 ## All examples
 
-- [Shots 0478 · Happier Cards](../../shots/0478/DESIGN.md) · [Video](../../../library/by-app/Happier/shots/0478-happier-cards/video.mp4)
-- [Shots 0473 · Happier Splash to Get Started](../../shots/0473/DESIGN.md) · [Video](../../../library/by-app/Happier/shots/0473-happier-splash-to-get-started/video.mp4)
+- [Shots 1740032701 · Happier Cards](../../references/1740032701/DESIGN.md) · [Video](../../../library/by-app/Happier/shots/0478-happier-cards/video.mp4)
+- [Shots 1602914566 · Happier Splash to Get Started](../../references/1602914566/DESIGN.md) · [Video](../../../library/by-app/Happier/shots/0473-happier-splash-to-get-started/video.mp4)

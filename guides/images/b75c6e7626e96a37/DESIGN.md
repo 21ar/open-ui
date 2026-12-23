@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Conduit](../../apps/conduit-2c3d680a/DESIGN.md)
-- Supporting image · [Motion 067 · Conduit by Hex](../../motion/067/DESIGN.md)
+- Supporting image · [Motion 4751416611 · Conduit by Hex](../../references/4751416611/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

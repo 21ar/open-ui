@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple Sports](../../apps/apple-sports-13b2ca22/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1979)
+[Open UI](../../../README.md) · [Apple Sports](../../apps/apple-sports-13b2ca22/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1924056220)
 
-# Shots 1979 · Apple Sports Fifa Group Stage Timeline Interaction
+# Shots 1924056220 · Apple Sports Fifa Group Stage Timeline Interaction
 
 [<img src="../../../library/by-app/Apple%20Sports/shots/1979-apple-sports-fifa-group-stage-timeline-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple%20Sports/shots/1979-apple-sports-fifa-group-stage-timeline-interaction/video.mp4)
 

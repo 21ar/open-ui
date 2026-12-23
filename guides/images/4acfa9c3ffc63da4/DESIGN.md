@@ -1,4 +1,4 @@
-# Motion 068 · Brex by Studio Freight · Poster
+# Motion 4681734766 · Brex by Studio Freight · Poster
 
 <img src="../../../library/by-app/Brex/motion/068-brex-by-studio-freight/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 068 · Brex by Studio Freight](../../motion/068/DESIGN.md)
+- Poster · [Motion 4681734766 · Brex by Studio Freight](../../references/4681734766/DESIGN.md)
 
 Studio Freight&#x27;s brand system for Brex pairs the iconic folded ribbon mark with technical vector construction paths, dynamic data readouts, and tactile 3D isometric abstractions. The motion showcases stark monochromatic drafting lines and typography tests alongside rich chromatic palettes of safety orange and corporate navy, cycling through responsive type alternates, interactive financial dashboards, and glossy rendered physical artifacts.
 

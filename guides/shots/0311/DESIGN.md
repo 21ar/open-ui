@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [SeatGeek](../../apps/seatgeek-8aa6c4e6/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0311)
+[Open UI](../../../README.md) · [SeatGeek](../../apps/seatgeek-8aa6c4e6/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1679535808)
 
-# Shots 0311 · SeatGeek Splash
+# Shots 1679535808 · SeatGeek Splash
 
 [<img src="../../../library/by-app/SeatGeek/shots/0311-seatgeek-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4)
 

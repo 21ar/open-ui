@@ -1,4 +1,4 @@
-# Shots 0050 · Mileways Pricing · Poster
+# Shots 1691649778 · Mileways Pricing · Poster
 
 <img src="../../../library/by-app/Mileways/shots/0050-mileways-pricing/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0050 · Mileways Pricing](../../shots/0050/DESIGN.md)
+- Poster · [Shots 1691649778 · Mileways Pricing](../../references/1691649778/DESIGN.md)
 
 This pricing screen features a dual-carousel layout where the top feature showcase and the bottom subscription tier selector scroll horizontally in perfect synchronization. As the top gallery slides to highlight a new feature (such as Live Activities, Real-time Flight Alerts, Find My Plane, or Detailed Statistics), the bottom pricing options (Yearly, Weekly, Family) slide in tandem to highlight the corresponding plan. The movement is smooth and fluid, utilizing a snappy spring-like easing that settles each card into place with minimal overshoot.
 

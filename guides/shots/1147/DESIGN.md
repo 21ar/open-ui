@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1147)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1175618020)
 
-# Shots 1147 · CRED Foresight Score Animation
+# Shots 1175618020 · CRED Foresight Score Animation
 
 [<img src="../../../library/by-app/CRED/shots/1147-cred-foresight-score-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1147-cred-foresight-score-animation/video.mp4)
 

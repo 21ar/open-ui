@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Poncho](../../apps/poncho-e6ca1b92/DESIGN.md)
-- Supporting image · [Motion 155 · Poncho by Helms Workshop](../../motion/155/DESIGN.md)
+- Supporting image · [Motion 4877977718 · Poncho by Helms Workshop](../../references/4877977718/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

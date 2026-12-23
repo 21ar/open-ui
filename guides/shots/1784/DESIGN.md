@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1784)
+[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1950836914)
 
-# Shots 1784 · Craft Long Press to Move Block Coachmark Interaction
+# Shots 1950836914 · Craft Long Press to Move Block Coachmark Interaction
 
 [<img src="../../../library/by-app/Craft/shots/1784-craft-long-press-to-move-block-coachmark-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Craft/shots/1784-craft-long-press-to-move-block-coachmark-interaction/video.mp4)
 

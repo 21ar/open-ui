@@ -1,4 +1,4 @@
-# Shots 0470 · StressWatch Splash to Get Started · Poster
+# Shots 1277955982 · StressWatch Splash to Get Started · Poster
 
 <img src="../../../library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0470 · StressWatch Splash to Get Started](../../shots/0470/DESIGN.md)
+- Poster · [Shots 1277955982 · StressWatch Splash to Get Started](../../references/1277955982/DESIGN.md)
 
 The interaction begins with a splash screen where the green logo draws and morphs into a heart-shaped mascot. This logo then fades out to reveal a series of value propositions (&#x27;Stress Less&#x27;, &#x27;Sleep Better&#x27;, &#x27;Live Healthier&#x27;) that cycle inside a soft, expanding circular mask. Finally, the circular mask expands to fill the entire screen, smoothly transitioning into the onboarding screen. The onboarding screen features staggered text elements, a playful mascot illustration, and a spinning star icon in the top left corner, creating a delightful and welcoming first-time user experience.
 

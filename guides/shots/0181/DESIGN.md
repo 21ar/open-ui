@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0181)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1536197724)
 
-# Shots 0181 · CRED Claim Reward Chest Open
+# Shots 1536197724 · CRED Claim Reward Chest Open
 
 [<img src="../../../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/video.mp4)
 

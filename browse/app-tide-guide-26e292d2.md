@@ -4,7 +4,7 @@
 
 # Tide Guide
 
-[Read DESIGN.md](../guides/apps/tide-guide-26e292d2/DESIGN.md)
+**Reference 2302168787** · [Read DESIGN.md](../guides/references/2302168787/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4"><img src="../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tide-guide-26e292d2.md"><strong>Tide Guide</strong></a><br><a href="../browse/shots-31.md#entry-1531">Tide Guide Pricing Sheet Value Prop Slide Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4"><img src="../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tide-guide-26e292d2.md"><strong>Tide Guide</strong></a><br><a href="../browse/shots-31.md#entry-1822296839">Tide Guide Pricing Sheet Value Prop Slide Interaction</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 0500 · Dtd Sounds Feeling Slider · Poster
+# Shots 1178420998 · Dtd Sounds Feeling Slider · Poster
 
 <img src="../../../library/by-app/Dtd%20Sounds/shots/0500-dtd-sounds-feeling-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0500 · Dtd Sounds Feeling Slider](../../shots/0500/DESIGN.md)
+- Poster · [Shots 1178420998 · Dtd Sounds Feeling Slider](../../references/1178420998/DESIGN.md)
 
 This interaction showcases a delightful mood picker inside a bottom sheet. As the user drags the horizontal slider, the central illustration morphs seamlessly between different geometric shapes (stars, circles, triangles, and flowers) and changes color to reflect the selected emotion. Simultaneously, the text label above shuffles and transitions to display the corresponding mood name. Once a mood is selected, the bottom sheet dismisses downward, updating a compact pill button on the main screen.
 

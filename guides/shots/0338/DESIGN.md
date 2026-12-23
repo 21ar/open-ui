@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0338)
+[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1832147650)
 
-# Shots 0338 · Google Chrome Pull Down to Reload and New Tab
+# Shots 1832147650 · Google Chrome Pull Down to Reload and New Tab
 
 [<img src="../../../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2106)
+[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1857852981)
 
-# Shots 2106 · Aave Intro Value Prop 3D Clock Animation
+# Shots 1857852981 · Aave Intro Value Prop 3D Clock Animation
 
 [<img src="../../../library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Aave/shots/2106-aave-intro-value-prop-3d-clock-animation/video.mp4)
 

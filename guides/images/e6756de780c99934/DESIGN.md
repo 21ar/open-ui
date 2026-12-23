@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Antimetal](../../apps/antimetal-ad5548ea/DESIGN.md)
-- Supporting image · [App Sites 074 · Antimetal Hero Pixel Animation](../../appsites/074/DESIGN.md)
+- Supporting image · [App Sites 3397542101 · Antimetal Hero Pixel Animation](../../references/3397542101/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

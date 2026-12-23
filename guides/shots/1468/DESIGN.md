@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wolt](../../apps/wolt-5e094862/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1468)
+[Open UI](../../../README.md) · [Wolt](../../apps/wolt-5e094862/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1333551306)
 
-# Shots 1468 · Wolt Circular Timer Tap 3D Coin Flip Game Interaction
+# Shots 1333551306 · Wolt Circular Timer Tap 3D Coin Flip Game Interaction
 
 [<img src="../../../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wolt/shots/1468-wolt-circular-timer-tap-3d-coin-flip-game-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0167 · How We Feel Check-in Card Flip · Poster
+# Shots 1652563780 · How We Feel Check-in Card Flip · Poster
 
 <img src="../../../library/by-app/How%20We%20Feel/shots/0167-how-we-feel-check-in-card-flip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0167 · How We Feel Check-in Card Flip](../../shots/0167/DESIGN.md)
+- Poster · [Shots 1652563780 · How We Feel Check-in Card Flip](../../references/1652563780/DESIGN.md)
 
 When the user taps the card, it executes a realistic 3D horizontal flip. As the card rotates 180 degrees, the front content (mood label and large abstract shape) seamlessly crossfades into the back content (detailed description, smaller shape, and check-in history). The rotation has a subtle springy overshoot at the end of the transition, giving the card a physical, tactile quality. Tapping again flips it back to the front state with the same fluid motion.
 

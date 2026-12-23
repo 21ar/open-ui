@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Immersy/motion/131-immersy-by-revelatio/video.mp4"><img src="../library/by-app/Immersy/motion/131-immersy-by-revelatio/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-immersy-90ce5435.md"><strong>Immersy</strong></a><br><a href="../browse/motion-7.md#entry-131">Immersy by Revelatio</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Immersy/motion/131-immersy-by-revelatio/video.mp4"><img src="../library/by-app/Immersy/motion/131-immersy-by-revelatio/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-immersy-90ce5435.md"><strong>Immersy</strong></a><br><a href="../browse/motion-7.md#entry-4407517763">Immersy by Revelatio</a></td></tr>
 </table>
 

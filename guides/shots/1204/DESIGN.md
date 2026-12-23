@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LG ThinQ](../../apps/lg-thinq-a5512c49/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1204)
+[Open UI](../../../README.md) · [LG ThinQ](../../apps/lg-thinq-a5512c49/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1391931485)
 
-# Shots 1204 · LG ThinQ Remote Drag Coachmark Animation
+# Shots 1391931485 · LG ThinQ Remote Drag Coachmark Animation
 
 [<img src="../../../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4)
 

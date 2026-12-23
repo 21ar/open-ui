@@ -1,4 +1,4 @@
-# Shots 0108 · Not Boring Apps Splash · Poster
+# Shots 1003551370 · Not Boring Apps Splash · Poster
 
 <img src="../../../library/by-app/Not%20Boring/shots/0108-not-boring-apps-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0108 · Not Boring Apps Splash](../../shots/0108/DESIGN.md)
+- Poster · [Shots 1003551370 · Not Boring Apps Splash](../../references/1003551370/DESIGN.md)
 
 The splash screen sequence begins with a minimalist blinking face logo on a black background. It rapidly cycles through a series of beautifully animated, high-contrast scenes representing different Not Boring apps: a dark forest watchtower with falling leaves, a vibrant painterly landscape, a weather dial interface, a playful character, a deer with a streak counter, a thermometer icon, and finally an expanding, spinning color wheel. Each transition is fast and seamless, utilizing scale, fade, and rotation to maintain a high-energy rhythm that introduces the brand&#x27;s signature aesthetic.
 

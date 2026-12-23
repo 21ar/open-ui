@@ -1,4 +1,4 @@
-# Shots 2025 · Duolingo Strong Mascot Perfect Lesson Animation · Poster
+# Shots 1973565171 · Duolingo Strong Mascot Perfect Lesson Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/2025-duolingo-strong-mascot-perfect-lesson-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2025 · Duolingo Strong Mascot Perfect Lesson Animation](../../shots/2025/DESIGN.md)
+- Poster · [Shots 1973565171 · Duolingo Strong Mascot Perfect Lesson Animation](../../references/1973565171/DESIGN.md)
 
 Upon completing a lesson, an energetic celebration plays with a flexing mascot on dynamic speed lines. The screen shifts to display combo text while three stat cards pop in sequentially from left to right with spring physics and counting number tickers.
 

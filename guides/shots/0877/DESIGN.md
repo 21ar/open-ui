@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0877)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1916768710)
 
-# Shots 0877 · Duolingo League Leaderboard Move Up Animation
+# Shots 1916768710 · Duolingo League Leaderboard Move Up Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0877-duolingo-league-leaderboard-move-up-animation/video.mp4)
 

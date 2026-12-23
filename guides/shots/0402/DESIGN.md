@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Loóna](../../apps/loo-na-f1c9be2b/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0402)
+[Open UI](../../../README.md) · [Loóna](../../apps/loo-na-f1c9be2b/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1150809668)
 
-# Shots 0402 · Loóna Setup Escapes Progress
+# Shots 1150809668 · Loóna Setup Escapes Progress
 
 [<img src="../../../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/image-0.png" width="260" alt="Reference">](../../../library/by-app/Loo%CC%81na/shots/0402-loona-setup-escapes-progress/video.mp4)
 

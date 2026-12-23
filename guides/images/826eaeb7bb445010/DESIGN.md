@@ -1,4 +1,4 @@
-# Shots 0659 · Threads Swipe to Like Interaction · Poster
+# Shots 1478166566 · Threads Swipe to Like Interaction · Poster
 
 <img src="../../../library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0659 · Threads Swipe to Like Interaction](../../shots/0659/DESIGN.md)
+- Poster · [Shots 1478166566 · Threads Swipe to Like Interaction](../../references/1478166566/DESIGN.md)
 
 Swiping left on a post card reveals a hidden red heart icon on the left margin. As the user drags the card past a certain threshold, the heart icon scales up with an elastic spring animation, indicating the like action is primed. Upon release, the card snaps back to its original position with a satisfying spring bounce, and the heart icon in the bottom action bar animates to a filled state.
 

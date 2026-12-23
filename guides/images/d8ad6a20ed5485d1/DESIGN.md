@@ -1,4 +1,4 @@
-# Shots 0894 · Unsplash Submit Confetti · Poster
+# Shots 1983142825 · Unsplash Submit Confetti · Poster
 
 <img src="../../../library/by-app/Unsplash/shots/0894-unsplash-submit-confetti/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0894 · Unsplash Submit Confetti](../../shots/0894/DESIGN.md)
+- Poster · [Shots 1983142825 · Unsplash Submit Confetti](../../references/1983142825/DESIGN.md)
 
 Upon successfully submitting a photo, a success modal appears accompanied by colorful confetti particles raining down from the top of the screen. The confetti pieces drift downward with varied rotation speeds, sizes, and lateral sway, creating a playful and rewarding celebration effect that overlays the dark-themed submission confirmation dialog.
 

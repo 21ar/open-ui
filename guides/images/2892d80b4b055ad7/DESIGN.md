@@ -1,4 +1,4 @@
-# Shots 2135 · Runmo Days Counter Interaction · Poster
+# Shots 1874368683 · Runmo Days Counter Interaction · Poster
 
 <img src="../../../library/by-app/Runmo/shots/2135-runmo-days-counter-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2135 · Runmo Days Counter Interaction](../../shots/2135/DESIGN.md)
+- Poster · [Shots 1874368683 · Runmo Days Counter Interaction](../../references/1874368683/DESIGN.md)
 
 In this onboarding goal-setting flow, users adjust their target weekly running frequency using plus and minus stepper controls. Tapping the buttons smoothly transitions the central counter text using a vertical motion blur and ticker effect while updating or toggling the selected day pills below. Users can also directly tap individual day pills to customize their workout schedule.
 

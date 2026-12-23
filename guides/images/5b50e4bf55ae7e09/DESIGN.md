@@ -1,4 +1,4 @@
-# Shots 0801 · CRED Pop Challenge Intro Animation · Poster
+# Shots 1136986444 · CRED Pop Challenge Intro Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/0801-cred-pop-challenge-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0801 · CRED Pop Challenge Intro Animation](../../shots/0801/DESIGN.md)
+- Poster · [Shots 1136986444 · CRED Pop Challenge Intro Animation](../../references/1136986444/DESIGN.md)
 
 An energetic intro screen for a gamified challenge. The animation features a 3D perspective runway where colorful game elements, such as dice, gems, bombs, and stars, emerge from a central vanishing point in the background and fly forward towards the camera. As they travel, they scale up, rotate, and drift slightly outward, creating a continuous, immersive depth effect. The bold typography and dark, neon-accented background remain static while the 3D loop provides a dynamic, playful entry experience.
 

@@ -1,4 +1,4 @@
-# Shots 1364 · Family Sheet to Screen Transition · Poster
+# Shots 1908988711 · Family Sheet to Screen Transition · Poster
 
 <img src="../../../library/by-app/Family/shots/1364-family-sheet-to-screen-transition/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1364 · Family Sheet to Screen Transition](../../shots/1364/DESIGN.md)
+- Poster · [Shots 1908988711 · Family Sheet to Screen Transition](../../references/1908988711/DESIGN.md)
 
 Tapping an item within the partial bottom sheet modal triggers a seamless fluid transition where the modal container expands and morphs into a full-screen view. The internal options crossfade smoothly while new list options slide and fade in with subtle staggered spring physics, maintaining spatial context during complex wallet setup flows.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1883)
+[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1946995841)
 
-# Shots 1883 · Smallcase Wealth Office AI Chat Icon Animation
+# Shots 1946995841 · Smallcase Wealth Office AI Chat Icon Animation
 
 [<img src="../../../library/by-app/Smallcase/shots/1883-smallcase-wealth-office-ai-chat-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Smallcase/shots/1883-smallcase-wealth-office-ai-chat-icon-animation/video.mp4)
 

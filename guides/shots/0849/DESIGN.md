@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-0849)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-61.md#entry-1718572631)
 
-# Shots 0849 · Revolut Welcome 3D Company Coins Flip Animation
+# Shots 1718572631 · Revolut Welcome 3D Company Coins Flip Animation
 
 [<img src="../../../library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/0849-revolut-welcome-3d-company-coins-flip-animation/video.mp4)
 

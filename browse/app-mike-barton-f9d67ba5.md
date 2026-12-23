@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4"><img src="../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-mike-barton-f9d67ba5.md"><strong>Mike Barton</strong></a><br><a href="../browse/appsites-3.md#entry-091">Mike Barton Swipe Boarding Pass to Enter Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/video.mp4"><img src="../library/by-app/Mike%20Barton/appsites/091-mike-barton-swipe-boarding-pass-to-enter-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-mike-barton-f9d67ba5.md"><strong>Mike Barton</strong></a><br><a href="../browse/appsites-3.md#entry-3817714693">Mike Barton Swipe Boarding Pass to Enter Interaction</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1110)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1900398463)
 
-# Shots 1110 · Family Intro Splash Animation
+# Shots 1900398463 · Family Intro Splash Animation
 
 [<img src="../../../library/by-app/Family/shots/1110-family-intro-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1110-family-intro-splash-animation/video.mp4)
 

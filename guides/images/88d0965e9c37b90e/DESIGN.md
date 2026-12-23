@@ -1,4 +1,4 @@
-# Shots 0123 · Sunlitt Scroll Time Tooltip · Poster
+# Shots 1739347842 · Sunlitt Scroll Time Tooltip · Poster
 
 <img src="../../../library/by-app/Sunlitt/shots/0123-sunlitt-scroll-time-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0123 · Sunlitt Scroll Time Tooltip](../../shots/0123/DESIGN.md)
+- Poster · [Shots 1739347842 · Sunlitt Scroll Time Tooltip](../../references/1739347842/DESIGN.md)
 
 During onboarding, dragging a vertical slider scrubs a sun icon along a 3D orbital path around a central house. The background color transitions seamlessly through daylight, sunset, and night tones, while the time tooltip updates in real-time.
 

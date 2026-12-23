@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0632-emphasis-timer-tooltip/video.mp4"><img src="../library/by-app/Emphasis/shots/0632-emphasis-timer-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-30.md#entry-0632">Emphasis Timer Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0614-zomato-image-preview-slider/video.mp4"><img src="../library/by-app/Zomato/shots/0614-zomato-image-preview-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-30.md#entry-0614">Zomato Image Preview Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/video.mp4"><img src="../library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-30.md#entry-0552">Google Chrome Voice Search Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/video.mp4"><img src="../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-camera-4da9c9af.md"><strong>Camera</strong></a><br><a href="../browse/shots-30.md#entry-0545">Apple Camera Video Slide to Lock Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4"><img src="../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-masterclass-97e43ad5.md"><strong>MasterClass</strong></a><br><a href="../browse/shots-30.md#entry-0526">MasterClass Value Prop Story Swipe</a></td><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4"><img src="../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-30.md#entry-0510">Miles Graph Scroll Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2154-duolingo-2026-year-in-review-story-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2154-duolingo-2026-year-in-review-story-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-30.md#entry-2154">Duolingo 2026 Year in Review Story Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/video.mp4"><img src="../library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dood-8267c8d1.md"><strong>DOOD</strong></a><br><a href="../browse/shots-30.md#entry-2146">DOOD Illustrations Swipe on Pricing Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-30.md#entry-0476">Telegram Pull Down Story Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4"><img src="../library/by-app/Clear/shots/0382-clear-back-screen-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots-30.md#entry-0382">Clear Back Screen Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4"><img src="../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-timer-3870aee6.md"><strong>Not Boring Timer</strong></a><br><a href="../browse/shots-30.md#entry-0286">Not Boring Timer Set Stopwatch</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/video.mp4"><img src="../library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-30.md#entry-2142">Runmo Enable Notifications Nudge Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/video.mp4"><img src="../library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-30.md#entry-2115">Revolut Single Use Pulse Card Sweep Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/video.mp4"><img src="../library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-30.md#entry-2079">Wabi Soothing Loading Fade Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-30.md#entry-2015">Pool Intro Features Carousel Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1731-apple-music-replay-2025-text-album-transitions/video.mp4"><img src="../library/by-app/Music/shots/1731-apple-music-replay-2025-text-album-transitions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-30.md#entry-1731">Apple Music Replay 2025 Text Album Transitions</a></td><td width="33%" valign="top"><a href="../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4"><img src="../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-binge-a2c34933.md"><strong>Binge</strong></a><br><a href="../browse/shots-30.md#entry-1720">Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4"><img src="../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-30.md#entry-1705">FocusFlight Duration Slider Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/video.mp4"><img src="../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-quartr-c6ae5f53.md"><strong>Quartr</strong></a><br><a href="../browse/shots-30.md#entry-1704">Quartr Preferences Checkbox Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4"><img src="../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-tv-4b1d5768.md"><strong>Apple TV</strong></a><br><a href="../browse/shots-30.md#entry-1702">Apple TV Add to Watchlist Check Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/video.mp4"><img src="../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-30.md#entry-1699">Google Chrome Close Tabs Pulse Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4"><img src="../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sesame-4a371f0d.md"><strong>Sesame</strong></a><br><a href="../browse/shots-30.md#entry-1672">Sesame Allow Location Permission Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/video.mp4"><img src="../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-f1-tv-54e66795.md"><strong>F1 TV</strong></a><br><a href="../browse/shots-30.md#entry-1597">F1 TV Multiview Video Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-games-589966a8.md"><strong>Apple Games</strong></a><br><a href="../browse/shots-30.md#entry-1596">Apple Games Header Carousel Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0632-emphasis-timer-tooltip/video.mp4"><img src="../library/by-app/Emphasis/shots/0632-emphasis-timer-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-30.md#entry-1528263871">Emphasis Timer Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0614-zomato-image-preview-slider/video.mp4"><img src="../library/by-app/Zomato/shots/0614-zomato-image-preview-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-30.md#entry-1934107458">Zomato Image Preview Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/video.mp4"><img src="../library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-30.md#entry-1010904590">Google Chrome Voice Search Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/video.mp4"><img src="../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-camera-4da9c9af.md"><strong>Camera</strong></a><br><a href="../browse/shots-30.md#entry-1141332178">Apple Camera Video Slide to Lock Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4"><img src="../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-masterclass-97e43ad5.md"><strong>MasterClass</strong></a><br><a href="../browse/shots-30.md#entry-1892558489">MasterClass Value Prop Story Swipe</a></td><td width="33%" valign="top"><a href="../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4"><img src="../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="../browse/shots-30.md#entry-1175500111">Miles Graph Scroll Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2154-duolingo-2026-year-in-review-story-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2154-duolingo-2026-year-in-review-story-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-30.md#entry-1435721988">Duolingo 2026 Year in Review Story Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/video.mp4"><img src="../library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dood-8267c8d1.md"><strong>DOOD</strong></a><br><a href="../browse/shots-30.md#entry-1179677868">DOOD Illustrations Swipe on Pricing Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-30.md#entry-1994763422">Telegram Pull Down Story Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4"><img src="../library/by-app/Clear/shots/0382-clear-back-screen-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots-30.md#entry-1603302094">Clear Back Screen Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4"><img src="../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-timer-3870aee6.md"><strong>Not Boring Timer</strong></a><br><a href="../browse/shots-30.md#entry-1382026822">Not Boring Timer Set Stopwatch</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/video.mp4"><img src="../library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-30.md#entry-1529150351">Runmo Enable Notifications Nudge Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/video.mp4"><img src="../library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-30.md#entry-1663085064">Revolut Single Use Pulse Card Sweep Morph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/video.mp4"><img src="../library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-30.md#entry-1384130786">Wabi Soothing Loading Fade Reveal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-30.md#entry-1407024099">Pool Intro Features Carousel Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/1731-apple-music-replay-2025-text-album-transitions/video.mp4"><img src="../library/by-app/Music/shots/1731-apple-music-replay-2025-text-album-transitions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-30.md#entry-1556588057">Apple Music Replay 2025 Text Album Transitions</a></td><td width="33%" valign="top"><a href="../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4"><img src="../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-binge-a2c34933.md"><strong>Binge</strong></a><br><a href="../browse/shots-30.md#entry-1187632636">Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4"><img src="../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-focusflight-759e8bd5.md"><strong>FocusFlight</strong></a><br><a href="../browse/shots-30.md#entry-1172592418">FocusFlight Duration Slider Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/video.mp4"><img src="../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-quartr-c6ae5f53.md"><strong>Quartr</strong></a><br><a href="../browse/shots-30.md#entry-1860547486">Quartr Preferences Checkbox Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4"><img src="../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-tv-4b1d5768.md"><strong>Apple TV</strong></a><br><a href="../browse/shots-30.md#entry-1060580978">Apple TV Add to Watchlist Check Path Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/video.mp4"><img src="../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-30.md#entry-1273267264">Google Chrome Close Tabs Pulse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4"><img src="../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sesame-4a371f0d.md"><strong>Sesame</strong></a><br><a href="../browse/shots-30.md#entry-1718203181">Sesame Allow Location Permission Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/video.mp4"><img src="../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-f1-tv-54e66795.md"><strong>F1 TV</strong></a><br><a href="../browse/shots-30.md#entry-1959292184">F1 TV Multiview Video Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4"><img src="../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-games-589966a8.md"><strong>Apple Games</strong></a><br><a href="../browse/shots-30.md#entry-1529425763">Apple Games Header Carousel Swipe Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [27](shots-27.md)　 [28](shots-28.md)　 [29](shots-29.md)　 **30**　 [31](shots-31.md)　 [32](shots-32.md)　 [33](shots-33.md)　 [91](shots-91.md)
 
-## Entry 0632
+<a id="entry-0632"></a>
+## Entry 1528263871
 
 **Emphasis Timer Tooltip**　 ·　 [Play video](../library/by-app/Emphasis/shots/0632-emphasis-timer-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/0632/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
+[Design guide](../guides/references/1528263871/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Timer Tooltip” for my current project. Read Shots ID 0632 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0632-emphasis-timer-tooltip/video.mp4. Review guides/shots/0632/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Timer Tooltip” for my current project. Look up OpenUI reference 1528263871 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0632-emphasis-timer-tooltip/video.mp4. Review guides/references/1528263871/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon tapping the central play button, the circular timer interface dynamically e
 
 </details>
 
-## Entry 0614
+<a id="entry-0614"></a>
+## Entry 1934107458
 
 **Zomato Image Preview Slider**　 ·　 [Play video](../library/by-app/Zomato/shots/0614-zomato-image-preview-slider/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0614/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1934107458/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Image Preview Slider” for my current project. Read Shots ID 0614 in library/index/shots.json and inspect library/by-app/Zomato/shots/0614-zomato-image-preview-slider/video.mp4. Review guides/shots/0614/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Image Preview Slider” for my current project. Look up OpenUI reference 1934107458 in library/index/shots.json and inspect library/by-app/Zomato/shots/0614-zomato-image-preview-slider/video.mp4. Review guides/references/1934107458/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction showcases Zomato&#x27;s image previewer. Tapping an image expan
 
 </details>
 
-## Entry 0552
+<a id="entry-0552"></a>
+## Entry 1010904590
 
 **Google Chrome Voice Search Animation**　 ·　 [Play video](../library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/0552/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1010904590/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Voice Search Animation” for my current project. Read Shots ID 0552 in library/index/shots.json and inspect library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/video.mp4. Review guides/shots/0552/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Voice Search Animation” for my current project. Look up OpenUI reference 1010904590 in library/index/shots.json and inspect library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/video.mp4. Review guides/references/1010904590/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This voice search interface uses Google&#x27;s signature four-color palette. Upo
 
 </details>
 
-## Entry 0545
+<a id="entry-0545"></a>
+## Entry 1141332178
 
 **Apple Camera Video Slide to Lock Interaction**　 ·　 [Play video](../library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0545/DESIGN.md) · [App design](../guides/apps/camera-4da9c9af/DESIGN.md)
+[Design guide](../guides/references/1141332178/DESIGN.md) · [App design](../guides/apps/camera-4da9c9af/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Camera Video Slide to Lock Interaction” for my current project. Read Shots ID 0545 in library/index/shots.json and inspect library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/video.mp4. Review guides/shots/0545/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Camera Video Slide to Lock Interaction” for my current project. Look up OpenUI reference 1141332178 in library/index/shots.json and inspect library/by-app/Camera/shots/0545-apple-camera-video-slide-to-lock-interaction/video.mp4. Review guides/references/1141332178/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ When the user drags the red video shutter button to the right towards the lock i
 
 </details>
 
-## Entry 0526
+<a id="entry-0526"></a>
+## Entry 1892558489
 
 **MasterClass Value Prop Story Swipe**　 ·　 [Play video](../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0526/DESIGN.md) · [App design](../guides/apps/masterclass-97e43ad5/DESIGN.md)
+[Design guide](../guides/references/1892558489/DESIGN.md) · [App design](../guides/apps/masterclass-97e43ad5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MasterClass Value Prop Story Swipe” for my current project. Read Shots ID 0526 in library/index/shots.json and inspect library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4. Review guides/shots/0526/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MasterClass Value Prop Story Swipe” for my current project. Look up OpenUI reference 1892558489 in library/index/shots.json and inspect library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4. Review guides/references/1892558489/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ An onboarding carousel showcasing MasterClass&#x27;s value propositions. Users s
 
 </details>
 
-## Entry 0510
+<a id="entry-0510"></a>
+## Entry 1175500111
 
 **Miles Graph Scroll Interaction**　 ·　 [Play video](../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0510/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
+[Design guide](../guides/references/1175500111/DESIGN.md) · [App design](../guides/apps/miles-5fa6c403/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles Graph Scroll Interaction” for my current project. Read Shots ID 0510 in library/index/shots.json and inspect library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4. Review guides/shots/0510/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Miles Graph Scroll Interaction” for my current project. Look up OpenUI reference 1175500111 in library/index/shots.json and inspect library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4. Review guides/references/1175500111/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction showcases a highly polished stats view in a running app. Tappin
 
 </details>
 
-## Entry 2154
+<a id="entry-2154"></a>
+## Entry 1435721988
 
 **Duolingo 2026 Year in Review Story Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2154-duolingo-2026-year-in-review-story-animation/video.mp4)　 ·　 720 × 720　 ·　 2.5 s
 
-[Design guide](../guides/shots/2154/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1435721988/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 2026 Year in Review Story Animation” for my current project. Read Shots ID 2154 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2154-duolingo-2026-year-in-review-story-animation/video.mp4. Review guides/shots/2154/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 2026 Year in Review Story Animation” for my current project. Look up OpenUI reference 1435721988 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2154-duolingo-2026-year-in-review-story-animation/video.mp4. Review guides/references/1435721988/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ From a bold year-in-review welcome screen featuring a floating Duo owl mascot, t
 
 </details>
 
-## Entry 2146
+<a id="entry-2146"></a>
+## Entry 1179677868
 
 **DOOD Illustrations Swipe on Pricing Interaction**　 ·　 [Play video](../library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.5 s
 
-[Design guide](../guides/shots/2146/DESIGN.md) · [App design](../guides/apps/dood-8267c8d1/DESIGN.md)
+[Design guide](../guides/references/1179677868/DESIGN.md) · [App design](../guides/apps/dood-8267c8d1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “DOOD Illustrations Swipe on Pricing Interaction” for my current project. Read Shots ID 2146 in library/index/shots.json and inspect library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/video.mp4. Review guides/shots/2146/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “DOOD Illustrations Swipe on Pricing Interaction” for my current project. Look up OpenUI reference 1179677868 in library/index/shots.json and inspect library/by-app/DOOD/shots/2146-dood-illustrations-swipe-on-pricing-interaction/video.mp4. Review guides/references/1179677868/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ At the top of a subscription paywall modal, a series of playful hand-drawn illus
 
 </details>
 
-## Entry 0476
+<a id="entry-0476"></a>
+## Entry 1994763422
 
 **Telegram Pull Down Story Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.9 s
 
-[Design guide](../guides/shots/0476/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1994763422/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Pull Down Story Interaction” for my current project. Read Shots ID 0476 in library/index/shots.json and inspect library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/video.mp4. Review guides/shots/0476/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Pull Down Story Interaction” for my current project. Look up OpenUI reference 1994763422 in library/index/shots.json and inspect library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/video.mp4. Review guides/references/1994763422/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ In Telegram, pulling down on the main chat list reveals a hidden row of story bu
 
 </details>
 
-## Entry 0382
+<a id="entry-0382"></a>
+## Entry 1603302094
 
 **Clear Back Screen Morph**　 ·　 [Play video](../library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0382/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
+[Design guide](../guides/references/1603302094/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Back Screen Morph” for my current project. Read Shots ID 0382 in library/index/shots.json and inspect library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4. Review guides/shots/0382/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Back Screen Morph” for my current project. Look up OpenUI reference 1603302094 in library/index/shots.json and inspect library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4. Review guides/references/1603302094/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Pinching inward on an active list shrinks and morphs the entire screen into a si
 
 </details>
 
-## Entry 0286
+<a id="entry-0286"></a>
+## Entry 1382026822
 
 **Not Boring Timer Set Stopwatch**　 ·　 [Play video](../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0286/DESIGN.md) · [App design](../guides/apps/not-boring-timer-3870aee6/DESIGN.md)
+[Design guide](../guides/references/1382026822/DESIGN.md) · [App design](../guides/apps/not-boring-timer-3870aee6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Timer Set Stopwatch” for my current project. Read Shots ID 0286 in library/index/shots.json and inspect library/by-app/Not Boring Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4. Review guides/shots/0286/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Timer Set Stopwatch” for my current project. Look up OpenUI reference 1382026822 in library/index/shots.json and inspect library/by-app/Not Boring Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4. Review guides/references/1382026822/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The interaction begins with a bold typographic intro screen that transitions int
 
 </details>
 
-## Entry 2142
+<a id="entry-2142"></a>
+## Entry 1529150351
 
 **Runmo Enable Notifications Nudge Animation**　 ·　 [Play video](../library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/video.mp4)　 ·　 2160 × 2160　 ·　 1.0 s
 
-[Design guide](../guides/shots/2142/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
+[Design guide](../guides/references/1529150351/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Enable Notifications Nudge Animation” for my current project. Read Shots ID 2142 in library/index/shots.json and inspect library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/video.mp4. Review guides/shots/2142/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Enable Notifications Nudge Animation” for my current project. Look up OpenUI reference 1529150351 in library/index/shots.json and inspect library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/video.mp4. Review guides/references/1529150351/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ During an onboarding setup step requesting notification permissions, a simulated
 
 </details>
 
-## Entry 2115
+<a id="entry-2115"></a>
+## Entry 1663085064
 
 **Revolut Single Use Pulse Card Sweep Morph Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.1 s
 
-[Design guide](../guides/shots/2115/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1663085064/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Single Use Pulse Card Sweep Morph Animation” for my current project. Read Shots ID 2115 in library/index/shots.json and inspect library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/video.mp4. Review guides/shots/2115/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Single Use Pulse Card Sweep Morph Animation” for my current project. Look up OpenUI reference 1663085064 in library/index/shots.json and inspect library/by-app/Revolut/shots/2115-revolut-single-use-pulse-card-sweep-morph-animation/video.mp4. Review guides/references/1663085064/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This idle animation features a soft, dark blurred shape that travels diagonally 
 
 </details>
 
-## Entry 2079
+<a id="entry-2079"></a>
+## Entry 1384130786
 
 **Wabi Soothing Loading Fade Reveal Animation**　 ·　 [Play video](../library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.6 s
 
-[Design guide](../guides/shots/2079/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/references/1384130786/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Soothing Loading Fade Reveal Animation” for my current project. Read Shots ID 2079 in library/index/shots.json and inspect library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/video.mp4. Review guides/shots/2079/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Soothing Loading Fade Reveal Animation” for my current project. Look up OpenUI reference 1384130786 in library/index/shots.json and inspect library/by-app/Wabi/shots/2079-wabi-soothing-loading-fade-reveal-animation/video.mp4. Review guides/references/1384130786/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ Upon tapping the Next button, the interface transitions into a meditative loadin
 
 </details>
 
-## Entry 2015
+<a id="entry-2015"></a>
+## Entry 1407024099
 
 **Pool Intro Features Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/2015/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
+[Design guide](../guides/references/1407024099/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Intro Features Carousel Swipe Interaction” for my current project. Read Shots ID 2015 in library/index/shots.json and inspect library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/video.mp4. Review guides/shots/2015/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Intro Features Carousel Swipe Interaction” for my current project. Look up OpenUI reference 1407024099 in library/index/shots.json and inspect library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/video.mp4. Review guides/references/1407024099/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ An onboarding showcase feature that presents cards with title copy and embedded 
 
 </details>
 
-## Entry 1731
+<a id="entry-1731"></a>
+## Entry 1556588057
 
 **Apple Music Replay 2025 Text Album Transitions**　 ·　 [Play video](../library/by-app/Music/shots/1731-apple-music-replay-2025-text-album-transitions/video.mp4)　 ·　 2160 × 2160　 ·　 22.0 s
 
-[Design guide](../guides/shots/1731/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1556588057/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Text Album Transitions” for my current project. Read Shots ID 1731 in library/index/shots.json and inspect library/by-app/Music/shots/1731-apple-music-replay-2025-text-album-transitions/video.mp4. Review guides/shots/1731/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Replay 2025 Text Album Transitions” for my current project. Look up OpenUI reference 1556588057 in library/index/shots.json and inspect library/by-app/Music/shots/1731-apple-music-replay-2025-text-album-transitions/video.mp4. Review guides/references/1556588057/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ An interactive year-in-review story sequence where oversized stats typography, s
 
 </details>
 
-## Entry 1720
+<a id="entry-1720"></a>
+## Entry 1187632636
 
 **Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction**　 ·　 [Play video](../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.1 s
 
-[Design guide](../guides/shots/1720/DESIGN.md) · [App design](../guides/apps/binge-a2c34933/DESIGN.md)
+[Design guide](../guides/references/1187632636/DESIGN.md) · [App design](../guides/apps/binge-a2c34933/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction” for my current project. Read Shots ID 1720 in library/index/shots.json and inspect library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4. Review guides/shots/1720/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction” for my current project. Look up OpenUI reference 1187632636 in library/index/shots.json and inspect library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4. Review guides/references/1187632636/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Control, Clarity, Ownership, Confidence, Retention.
 
 </details>
 
-## Entry 1705
+<a id="entry-1705"></a>
+## Entry 1172592418
 
 **FocusFlight Duration Slider Swipe Interaction**　 ·　 [Play video](../library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.5 s
 
-[Design guide](../guides/shots/1705/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
+[Design guide](../guides/references/1172592418/DESIGN.md) · [App design](../guides/apps/focusflight-759e8bd5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Duration Slider Swipe Interaction” for my current project. Read Shots ID 1705 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4. Review guides/shots/1705/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “FocusFlight Duration Slider Swipe Interaction” for my current project. Look up OpenUI reference 1172592418 in library/index/shots.json and inspect library/by-app/FocusFlight/shots/1705-focusflight-duration-slider-swipe-interaction/video.mp4. Review guides/references/1172592418/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ Horizontal drag interaction on a time duration ruler slider that dynamically exp
 
 </details>
 
-## Entry 1704
+<a id="entry-1704"></a>
+## Entry 1860547486
 
 **Quartr Preferences Checkbox Pulse Interaction**　 ·　 [Play video](../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.6 s
 
-[Design guide](../guides/shots/1704/DESIGN.md) · [App design](../guides/apps/quartr-c6ae5f53/DESIGN.md)
+[Design guide](../guides/references/1860547486/DESIGN.md) · [App design](../guides/apps/quartr-c6ae5f53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Quartr Preferences Checkbox Pulse Interaction” for my current project. Read Shots ID 1704 in library/index/shots.json and inspect library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/video.mp4. Review guides/shots/1704/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Quartr Preferences Checkbox Pulse Interaction” for my current project. Look up OpenUI reference 1860547486 in library/index/shots.json and inspect library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/video.mp4. Review guides/references/1860547486/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ Tapping on notification category toggles triggers a springy micro-interaction. T
 
 </details>
 
-## Entry 1702
+<a id="entry-1702"></a>
+## Entry 1060580978
 
 **Apple TV Add to Watchlist Check Path Animation**　 ·　 [Play video](../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.1 s
 
-[Design guide](../guides/shots/1702/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md)
+[Design guide](../guides/references/1060580978/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple TV Add to Watchlist Check Path Animation” for my current project. Read Shots ID 1702 in library/index/shots.json and inspect library/by-app/Apple TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4. Review guides/shots/1702/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple TV Add to Watchlist Check Path Animation” for my current project. Look up OpenUI reference 1060580978 in library/index/shots.json and inspect library/by-app/Apple TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4. Review guides/references/1060580978/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ When the user taps the add-to-watchlist button, the plus (&#x27;+&#x27;) icon sm
 
 </details>
 
-## Entry 1699
+<a id="entry-1699"></a>
+## Entry 1273267264
 
 **Google Chrome Close Tabs Pulse Animation**　 ·　 [Play video](../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/shots/1699/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1273267264/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Close Tabs Pulse Animation” for my current project. Read Shots ID 1699 in library/index/shots.json and inspect library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/video.mp4. Review guides/shots/1699/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Close Tabs Pulse Animation” for my current project. Look up OpenUI reference 1273267264 in library/index/shots.json and inspect library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/video.mp4. Review guides/references/1273267264/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ When the user taps &#x27;Close Incognito tabs&#x27; on the incognito landing scr
 
 </details>
 
-## Entry 1672
+<a id="entry-1672"></a>
+## Entry 1718203181
 
 **Sesame Allow Location Permission Pulse Animation**　 ·　 [Play video](../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.3 s
 
-[Design guide](../guides/shots/1672/DESIGN.md) · [App design](../guides/apps/sesame-4a371f0d/DESIGN.md)
+[Design guide](../guides/references/1718203181/DESIGN.md) · [App design](../guides/apps/sesame-4a371f0d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sesame Allow Location Permission Pulse Animation” for my current project. Read Shots ID 1672 in library/index/shots.json and inspect library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4. Review guides/shots/1672/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sesame Allow Location Permission Pulse Animation” for my current project. Look up OpenUI reference 1718203181 in library/index/shots.json and inspect library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/video.mp4. Review guides/references/1718203181/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ On the location permission onboarding screen, a small circular button at the bot
 
 </details>
 
-## Entry 1597
+<a id="entry-1597"></a>
+## Entry 1959292184
 
 **F1 TV Multiview Video Interaction**　 ·　 [Play video](../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 49.5 s
 
-[Design guide](../guides/shots/1597/DESIGN.md) · [App design](../guides/apps/f1-tv-54e66795/DESIGN.md)
+[Design guide](../guides/references/1959292184/DESIGN.md) · [App design](../guides/apps/f1-tv-54e66795/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “F1 TV Multiview Video Interaction” for my current project. Read Shots ID 1597 in library/index/shots.json and inspect library/by-app/F1 TV/shots/1597-f1-tv-multiview-video-interaction/video.mp4. Review guides/shots/1597/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “F1 TV Multiview Video Interaction” for my current project. Look up OpenUI reference 1959292184 in library/index/shots.json and inspect library/by-app/F1 TV/shots/1597-f1-tv-multiview-video-interaction/video.mp4. Review guides/references/1959292184/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ In landscape mode, tapping the multiview icon slides in a right-hand sidebar con
 
 </details>
 
-## Entry 1596
+<a id="entry-1596"></a>
+## Entry 1529425763
 
 **Apple Games Header Carousel Swipe Interaction**　 ·　 [Play video](../library/by-app/Apple%20Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/1596/DESIGN.md) · [App design](../guides/apps/apple-games-589966a8/DESIGN.md)
+[Design guide](../guides/references/1529425763/DESIGN.md) · [App design](../guides/apps/apple-games-589966a8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Games Header Carousel Swipe Interaction” for my current project. Read Shots ID 1596 in library/index/shots.json and inspect library/by-app/Apple Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4. Review guides/shots/1596/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Games Header Carousel Swipe Interaction” for my current project. Look up OpenUI reference 1529425763 in library/index/shots.json and inspect library/by-app/Apple Games/shots/1596-apple-games-header-carousel-swipe-interaction/video.mp4. Review guides/references/1529425763/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

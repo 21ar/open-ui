@@ -8,6 +8,8 @@
 
 Snapseed is a photo editor by Google offering professional tools and vintage film filters. The interface uses grid layout toggles with spring physics, expanding photo masks, and layered photo collages.
 
+**OpenUI reference:** 2855608597
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 3.81 s
@@ -16,25 +18,25 @@ Card (3) · Get Started (3) · Google (3) · Grow (3) · Logo (3) · Onboarding 
 
 ## Input and response
 
-- [Shots 1326](../../shots/1326/DESIGN.md) · This idle, gyroscope-driven motion adds a tactile, premium feel to the onboarding experience, drawing the user&#x27;s eye to the central photo collage and the Snapseed branding.
-- [Shots 1334](../../shots/1334/DESIGN.md) · This creates an inviting, tactile gallery preview that encourages the user to start editing photos.
-- [Shots 1421](../../shots/1421/DESIGN.md) · In the Snapseed gallery view, tapping the grid toggle icon in the top right corner triggers a fluid transition between a two-column and three-column layout.
+- [Shots 1409167746](../../references/1409167746/DESIGN.md) · This idle, gyroscope-driven motion adds a tactile, premium feel to the onboarding experience, drawing the user&#x27;s eye to the central photo collage and the Snapseed branding.
+- [Shots 1238496253](../../references/1238496253/DESIGN.md) · This creates an inviting, tactile gallery preview that encourages the user to start editing photos.
+- [Shots 1502168449](../../references/1502168449/DESIGN.md) · In the Snapseed gallery view, tapping the grid toggle icon in the top right corner triggers a fluid transition between a two-column and three-column layout.
 
 ## Patterns to study
 
-### [Snapseed Splash](../../shots/1327/DESIGN.md)
+### [Snapseed Splash](../../references/1275111529/DESIGN.md)
 
 [<img src="../../../library/by-app/Snapseed/shots/1327-snapseed-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Snapseed/shots/1327-snapseed-splash/video.mp4)
 
 Upon launching the app, a centered elliptical photo mask containing the Snapseed logo expands dramatically while morphing into a top-aligned rectangular banner image. The background transitions to a clean layout where onboarding copy, feature highlight bullet points, and a primary action button slide and stagger into place.
 
-### [Snapseed Photos Pop Shuffle Effect](../../shots/1334/DESIGN.md)
+### [Snapseed Photos Pop Shuffle Effect](../../references/1238496253/DESIGN.md)
 
 [<img src="../../../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/image-0.png" width="184" alt="Reference">](../../../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/video.mp4)
 
 Upon loading the empty state screen, a sequence of photo cards animates from the top center, cascading downwards into a scattered pile. Each photo slides down with a distinct rotation and subtle spring bounce, overlapping the previous ones. This creates an inviting, tactile gallery preview that encourages the user to start editing photos.
 
-### [Snapseed Intro Photos Hover Effect](../../shots/1326/DESIGN.md)
+### [Snapseed Intro Photos Hover Effect](../../references/1409167746/DESIGN.md)
 
 [<img src="../../../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/image-0.png" width="184" alt="Reference">](../../../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/video.mp4)
 
@@ -52,7 +54,7 @@ Frequently sampled colors across the clips include `#FDFBFE` `#2B231F` `#000001`
 
 ## All examples
 
-- [Shots 1421 · Snapseed Grid Toggle Interaction](../../shots/1421/DESIGN.md) · [Video](../../../library/by-app/Snapseed/shots/1421-snapseed-grid-toggle-interaction/video.mp4)
-- [Shots 1334 · Snapseed Photos Pop Shuffle Effect](../../shots/1334/DESIGN.md) · [Video](../../../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/video.mp4)
-- [Shots 1327 · Snapseed Splash](../../shots/1327/DESIGN.md) · [Video](../../../library/by-app/Snapseed/shots/1327-snapseed-splash/video.mp4)
-- [Shots 1326 · Snapseed Intro Photos Hover Effect](../../shots/1326/DESIGN.md) · [Video](../../../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/video.mp4)
+- [Shots 1502168449 · Snapseed Grid Toggle Interaction](../../references/1502168449/DESIGN.md) · [Video](../../../library/by-app/Snapseed/shots/1421-snapseed-grid-toggle-interaction/video.mp4)
+- [Shots 1238496253 · Snapseed Photos Pop Shuffle Effect](../../references/1238496253/DESIGN.md) · [Video](../../../library/by-app/Snapseed/shots/1334-snapseed-photos-pop-shuffle-effect/video.mp4)
+- [Shots 1275111529 · Snapseed Splash](../../references/1275111529/DESIGN.md) · [Video](../../../library/by-app/Snapseed/shots/1327-snapseed-splash/video.mp4)
+- [Shots 1409167746 · Snapseed Intro Photos Hover Effect](../../references/1409167746/DESIGN.md) · [Video](../../../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/video.mp4)

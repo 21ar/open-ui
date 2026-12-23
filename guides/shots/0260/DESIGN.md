@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-0260)
+[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1355925763)
 
-# Shots 0260 · Nike Run Club Achievements
+# Shots 1355925763 · Nike Run Club Achievements
 
 [<img src="../../../library/by-app/Nike%20Run%20Club/shots/0260-nike-run-club-achievements/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nike%20Run%20Club/shots/0260-nike-run-club-achievements/video.mp4)
 

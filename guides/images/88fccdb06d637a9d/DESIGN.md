@@ -1,4 +1,4 @@
-# Shots 2188 · App Store Pool Store Page Header Asset Animation · Poster
+# Shots 1397614453 · App Store Pool Store Page Header Asset Animation · Poster
 
 <img src="../../../library/by-app/App%20Store/shots/2188-app-store-pool-store-page-header-asset-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2188 · App Store Pool Store Page Header Asset Animation](../../shots/2188/DESIGN.md)
+- Poster · [Shots 1397614453 · App Store Pool Store Page Header Asset Animation](../../references/1397614453/DESIGN.md)
 
 In the top artwork hero area of the App Store product page for &#x27;Pool, the screenshot app&#x27;, a yellow rubber duck continuously drifts across animated pool water. The duck smoothly translates along a soft diagonal arc while gently rotating to simulate floating on water.
 

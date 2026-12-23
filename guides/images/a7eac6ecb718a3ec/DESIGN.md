@@ -1,4 +1,4 @@
-# Shots 1081 · Train Shake to Report Bug Animation · Poster
+# Shots 1365528239 · Train Shake to Report Bug Animation · Poster
 
 <img src="../../../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1081 · Train Shake to Report Bug Animation](../../shots/1081/DESIGN.md)
+- Poster · [Shots 1365528239 · Train Shake to Report Bug Animation](../../references/1365528239/DESIGN.md)
 
 This feature-introduction bottom sheet uses a looping wiggle animation on a phone illustration to demonstrate the &#x27;shake to report&#x27; gesture. The phone icon inside the blue circular badge rotates and translates rapidly from side to side, mimicking a physical shaking motion. This micro-animation serves as a clear, non-verbal instruction that guides users on how to trigger bug reporting and feature requests.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1762)
+[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1040773863)
 
-# Shots 1762 · Methods Intro Image Stats Pop Animation
+# Shots 1040773863 · Methods Intro Image Stats Pop Animation
 
 [<img src="../../../library/by-app/Methods/shots/1762-methods-intro-image-stats-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Methods/shots/1762-methods-intro-image-stats-pop-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0342 · Apple AirPods Pro Noise Control Slider · Poster
+# Shots 1304148941 · Apple AirPods Pro Noise Control Slider · Poster
 
 <img src="../../../library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0342 · Apple AirPods Pro Noise Control Slider](../../shots/0342/DESIGN.md)
+- Poster · [Shots 1304148941 · Apple AirPods Pro Noise Control Slider](../../references/1304148941/DESIGN.md)
 
 This interaction showcases the noise control selection bar at the bottom of the iOS volume slider. Tapping different modes (Off, Transparency, Adaptive, Noise Cancellation) triggers fluid, organic color transitions within the active button&#x27;s background. When selecting a mode that is unavailable (Noise Cancellation without both AirPods in), the button performs a springy, elastic scale-down and bounce-back rejection animation, accompanied by a sliding text tooltip at the bottom.
 

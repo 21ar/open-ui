@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superhuman](../../apps/superhuman-0fb885d7/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-050)
+[Open UI](../../../README.md) · [Superhuman](../../apps/superhuman-0fb885d7/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4570727402)
 
-# Motion 050 · Superhuman by Smith &amp; Diction
+# Motion 4570727402 · Superhuman by Smith &amp; Diction
 
 [<img src="../../../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/image-2.png" width="260" alt="Reference">](../../../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4)
 

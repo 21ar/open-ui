@@ -1,4 +1,4 @@
-# Shots 2072 · Apple Music Share Audio Devices Swipe Animation · Poster
+# Shots 1906697064 · Apple Music Share Audio Devices Swipe Animation · Poster
 
 <img src="../../../library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2072 · Apple Music Share Audio Devices Swipe Animation](../../shots/2072/DESIGN.md)
+- Poster · [Shots 1906697064 · Apple Music Share Audio Devices Swipe Animation](../../references/1906697064/DESIGN.md)
 
 Within the Share Audio modal sheet in Apple Music, a centered hardware graphic automatically cycles through supported listening devices while waiting to detect nearby hardware. The illustrations, ranging from AirPods and AirPods Max to Beats and Apple devices, smoothly dissolve from one to the next in a timed, continuous loop.
 

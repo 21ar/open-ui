@@ -1,4 +1,4 @@
-# Shots 1031 · Jupiter Jewels Redeemed Check Animation · Poster
+# Shots 1233998760 · Jupiter Jewels Redeemed Check Animation · Poster
 
 <img src="../../../library/by-app/Jupiter/shots/1031-jupiter-jewels-redeemed-check-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1031 · Jupiter Jewels Redeemed Check Animation](../../shots/1031/DESIGN.md)
+- Poster · [Shots 1233998760 · Jupiter Jewels Redeemed Check Animation](../../references/1233998760/DESIGN.md)
 
 This success screen confirms a digital gold redemption with a central badge containing a checkmark. The background of this badge is a multi-pointed starburst that rotates continuously in a slow, smooth clockwise motion, creating a subtle sense of celebration and dynamism on an otherwise static success screen.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Posts](../../apps/posts-a0ca0c31/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0202)
+[Open UI](../../../README.md) · [Posts](../../apps/posts-a0ca0c31/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1656900372)
 
-# Shots 0202 · Posts Swipe Tabs
+# Shots 1656900372 · Posts Swipe Tabs
 
 [<img src="../../../library/by-app/Posts/shots/0202-posts-swipe-tabs/image-0.png" width="260" alt="Reference">](../../../library/by-app/Posts/shots/0202-posts-swipe-tabs/video.mp4)
 

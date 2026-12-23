@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-0246)
+[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-14.md#entry-1072570001)
 
-# Shots 0246 · Tilt Notification Gallery
+# Shots 1072570001 · Tilt Notification Gallery
 
 [<img src="../../../library/by-app/Tilt/shots/0246-tilt-notification-gallery/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tilt/shots/0246-tilt-notification-gallery/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1262)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1273273291)
 
-# Shots 1262 · Airbnb Identity Verification Card Flip Scan Interaction
+# Shots 1273273291 · Airbnb Identity Verification Card Flip Scan Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/video.mp4)
 

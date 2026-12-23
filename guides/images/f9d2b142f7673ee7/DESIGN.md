@@ -1,4 +1,4 @@
-# Shots 2042 · Monogram Rich Chat Response Card Swipe Interaction · Poster
+# Shots 1465563938 · Monogram Rich Chat Response Card Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2042 · Monogram Rich Chat Response Card Swipe Interaction](../../shots/2042/DESIGN.md)
+- Poster · [Shots 1465563938 · Monogram Rich Chat Response Card Swipe Interaction](../../references/1465563938/DESIGN.md)
 
 Swiping horizontally navigates through a carousel of informational cards within a rich chat response. As the cards slide and snap into the centered position, an integrated timeline indicator above smoothly animates a pill indicator across corresponding chronological milestones (Jan, May-Jun, Jun-Jul, Aug-Sep). Adjacent cards peek into the viewport from the edges to provide continuous paging affordance.
 

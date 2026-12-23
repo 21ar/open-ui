@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Solos](../../apps/solos-29f14a94/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0759)
+[Open UI](../../../README.md) · [Solos](../../apps/solos-29f14a94/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1828518552)
 
-# Shots 0759 · Solos Intro Sticker Transition
+# Shots 1828518552 · Solos Intro Sticker Transition
 
 [<img src="../../../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/video.mp4)
 

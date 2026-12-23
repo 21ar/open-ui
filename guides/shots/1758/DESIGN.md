@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1758)
+[Open UI](../../../README.md) · [Methods](../../apps/methods-7e4ac680/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1480338418)
 
-# Shots 1758 · Methods Payout Slider Interaction
+# Shots 1480338418 · Methods Payout Slider Interaction
 
 [<img src="../../../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/video.mp4)
 

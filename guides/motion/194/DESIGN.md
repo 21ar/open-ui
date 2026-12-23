@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [One Daydream](../../apps/one-daydream-42266db8/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-194)
+[Open UI](../../../README.md) · [One Daydream](../../apps/one-daydream-42266db8/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4803380835)
 
-# Motion 194 · One Daydream by Bandit® Branding &amp; Design Project
+# Motion 4803380835 · One Daydream by Bandit® Branding &amp; Design Project
 
 [<img src="../../../library/by-app/One%20Daydream/motion/194-one-daydream-by-bandit-branding-design-project/image-2.png" width="260" alt="Reference">](../../../library/by-app/One%20Daydream/motion/194-one-daydream-by-bandit-branding-design-project/video.mp4)
 

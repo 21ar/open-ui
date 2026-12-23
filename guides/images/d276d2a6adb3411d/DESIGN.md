@@ -1,4 +1,4 @@
-# Shots 2061 · Wabi New Button Glass Gradient 3D Animation · Poster
+# Shots 1883681828 · Wabi New Button Glass Gradient 3D Animation · Poster
 
 <img src="../../../library/by-app/Wabi/shots/2061-wabi-new-button-glass-gradient-3d-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2061 · Wabi New Button Glass Gradient 3D Animation](../../shots/2061/DESIGN.md)
+- Poster · [Shots 1883681828 · Wabi New Button Glass Gradient 3D Animation](../../references/1883681828/DESIGN.md)
 
 On the Create screen, an action card titled &#x27;New wabi&#x27; features a prominent 3D glass orb button containing a central plus icon. Within the spherical glass volume, iridescent fluid gradients swirl, morph, and pulse continuously in a smooth ambient idle loop, transitioning seamlessly across deep red, warm coral, subtle gold, and soft lavender reflections.
 

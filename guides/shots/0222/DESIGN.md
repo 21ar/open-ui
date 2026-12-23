@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0222)
+[Open UI](../../../README.md) · [Craft](../../apps/craft-99adcab2/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1418286611)
 
-# Shots 0222 · Craft Floating Menu
+# Shots 1418286611 · Craft Floating Menu
 
 [<img src="../../../library/by-app/Craft/shots/0222-craft-floating-menu/image-0.png" width="260" alt="Reference">](../../../library/by-app/Craft/shots/0222-craft-floating-menu/video.mp4)
 

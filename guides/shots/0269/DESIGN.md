@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0269)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1790045725)
 
-# Shots 0269 · Duolingo Loading Math Course
+# Shots 1790045725 · Duolingo Loading Math Course
 
 [<img src="../../../library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/video.mp4)
 

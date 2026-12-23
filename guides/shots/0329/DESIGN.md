@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0329)
+[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1594854661)
 
-# Shots 0329 · Duolingo ABC Level Picker
+# Shots 1594854661 · Duolingo ABC Level Picker
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0329-duolingo-abc-level-picker/video.mp4)
 

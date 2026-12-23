@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Vocabulary](../../apps/vocabulary-bdc752c9/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1128)
+[Open UI](../../../README.md) · [Vocabulary](../../apps/vocabulary-bdc752c9/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1696001888)
 
-# Shots 1128 · Vocabulary Streak Sheet Interaction
+# Shots 1696001888 · Vocabulary Streak Sheet Interaction
 
 [<img src="../../../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4)
 

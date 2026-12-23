@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1814)
+[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1544233876)
 
-# Shots 1814 · Ben Journal Intro Hello Widget Scale Blur Animation
+# Shots 1544233876 · Ben Journal Intro Hello Widget Scale Blur Animation
 
 [<img src="../../../library/by-app/Ben%20Journal/shots/1814-ben-journal-intro-hello-widget-scale-blur-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ben%20Journal/shots/1814-ben-journal-intro-hello-widget-scale-blur-animation/video.mp4)
 

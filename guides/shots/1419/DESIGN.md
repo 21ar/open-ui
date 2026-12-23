@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1419)
+[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1815314072)
 
-# Shots 1419 · MD Vinyl Grid to 3D Album List Transition
+# Shots 1815314072 · MD Vinyl Grid to 3D Album List Transition
 
 [<img src="../../../library/by-app/MD%20Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Vinyl/shots/1419-md-vinyl-grid-to-3d-album-list-transition/video.mp4)
 

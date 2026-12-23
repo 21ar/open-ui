@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Timer](../../apps/not-boring-timer-3870aee6/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-0286)
+[Open UI](../../../README.md) · [Not Boring Timer](../../apps/not-boring-timer-3870aee6/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1382026822)
 
-# Shots 0286 · Not Boring Timer Set Stopwatch
+# Shots 1382026822 · Not Boring Timer Set Stopwatch
 
 [<img src="../../../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Timer/shots/0286-not-boring-timer-set-stopwatch/video.mp4)
 

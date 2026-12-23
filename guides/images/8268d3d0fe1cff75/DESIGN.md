@@ -1,4 +1,4 @@
-# Shots 1132 · CRED Loan Type 3D Picker Interaction · Poster
+# Shots 1848425468 · CRED Loan Type 3D Picker Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1132-cred-loan-type-3d-picker-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1132 · CRED Loan Type 3D Picker Interaction](../../shots/1132/DESIGN.md)
+- Poster · [Shots 1848425468 · CRED Loan Type 3D Picker Interaction](../../references/1848425468/DESIGN.md)
 
 A vertical list of loan options that rotates along a virtual 3D cylinder as the user drags or scrolls. The selected item snaps into the center highlighted slot with a crisp spring bounce, while unselected items scale down, fade, and tilt backward in perspective. The glossy dark cards reflect light dynamically based on their angle, creating a highly tactile, premium skeuomorphic feel.
 

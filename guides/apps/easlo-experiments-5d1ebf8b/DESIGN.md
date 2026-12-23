@@ -8,6 +8,8 @@
 
 Easlo Experiments helps users track personal habits and routines through daily check-ins and notes. Its interface uses rolling stat counters, progress bars, and staggered checkmark entrances on modal sheets.
 
+**OpenUI reference:** 2418762716
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 5.60 s
@@ -16,25 +18,25 @@ Fade (3) · Modal (3) · Bottom Sheet (2) · Button (2) · Card (2) · Checkmark
 
 ## Input and response
 
-- [Shots 1518](../../shots/1518/DESIGN.md) · Each row fades in while sliding upward with a subtle stagger delay, drawing the user&#x27;s visual focus down toward the purchase button.
-- [Shots 1520](../../shots/1520/DESIGN.md) · Starting from an introductory screen with a flask icon and category badges, tapping the &#x27;Get Started&#x27; button fades into a notification setup screen.
-- [Shots 1523](../../shots/1523/DESIGN.md) · Upon tapping Save in the check-in modal, the sheet dismisses to reveal the habit experiment screen.
+- [Shots 1473447157](../../references/1473447157/DESIGN.md) · Each row fades in while sliding upward with a subtle stagger delay, drawing the user&#x27;s visual focus down toward the purchase button.
+- [Shots 1780271599](../../references/1780271599/DESIGN.md) · Starting from an introductory screen with a flask icon and category badges, tapping the &#x27;Get Started&#x27; button fades into a notification setup screen.
+- [Shots 1687038366](../../references/1687038366/DESIGN.md) · Upon tapping Save in the check-in modal, the sheet dismisses to reveal the habit experiment screen.
 
 ## Patterns to study
 
-### [Easlo Experiments Completed Progress Animation](../../shots/1523/DESIGN.md)
+### [Easlo Experiments Completed Progress Animation](../../references/1687038366/DESIGN.md)
 
 [<img src="../../../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/video.mp4)
 
 Upon tapping Save in the check-in modal, the sheet dismisses to reveal the habit experiment screen. The progress bar smoothly animates forward to 1/30 days, while the streak, total check-ins, and completion score tick up concurrently via rolling number transitions. Concurrently, the calendar widget marks the active date with a circular badge and the bottom action button updates to a checked-in state.
 
-### [Easlo Experiments Onboarding](../../shots/1520/DESIGN.md)
+### [Easlo Experiments Onboarding](../../references/1780271599/DESIGN.md)
 
 [<img src="../../../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/video.mp4)
 
 Starting from an introductory screen with a flask icon and category badges, tapping the &#x27;Get Started&#x27; button fades into a notification setup screen. The new screen features a gently glowing bell icon and a preview of an in-app notification banner. Tapping &#x27;Continue&#x27; invokes the native iOS notification permission prompt centered over the dimmed background.
 
-### [Easlo Experiments Upgrade Sheet Text Animation](../../shots/1518/DESIGN.md)
+### [Easlo Experiments Upgrade Sheet Text Animation](../../references/1473447157/DESIGN.md)
 
 [<img src="../../../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#19171A` `#000001` `#201E21`
 
 ## All examples
 
-- [Shots 1523 · Easlo Experiments Completed Progress Animation](../../shots/1523/DESIGN.md) · [Video](../../../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/video.mp4)
-- [Shots 1520 · Easlo Experiments Onboarding](../../shots/1520/DESIGN.md) · [Video](../../../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/video.mp4)
-- [Shots 1518 · Easlo Experiments Upgrade Sheet Text Animation](../../shots/1518/DESIGN.md) · [Video](../../../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/video.mp4)
+- [Shots 1687038366 · Easlo Experiments Completed Progress Animation](../../references/1687038366/DESIGN.md) · [Video](../../../library/by-app/Easlo%20Experiments/shots/1523-easlo-experiments-completed-progress-animation/video.mp4)
+- [Shots 1780271599 · Easlo Experiments Onboarding](../../references/1780271599/DESIGN.md) · [Video](../../../library/by-app/Easlo%20Experiments/shots/1520-easlo-experiments-onboarding/video.mp4)
+- [Shots 1473447157 · Easlo Experiments Upgrade Sheet Text Animation](../../references/1473447157/DESIGN.md) · [Video](../../../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/video.mp4)

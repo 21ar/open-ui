@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0966)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1875836642)
 
-# Shots 0966 · Apple Change Wallpaper Tip Animation
+# Shots 1875836642 · Apple Change Wallpaper Tip Animation
 
 [<img src="../../../library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0966-apple-change-wallpaper-tip-animation/video.mp4)
 

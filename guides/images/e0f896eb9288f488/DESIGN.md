@@ -1,4 +1,4 @@
-# Shots 0224 · Brilliant Onboarding · Poster
+# Shots 1810394584 · Brilliant Onboarding · Poster
 
 <img src="../../../library/by-app/Brilliant/shots/0224-brilliant-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0224 · Brilliant Onboarding](../../shots/0224/DESIGN.md)
+- Poster · [Shots 1810394584 · Brilliant Onboarding](../../references/1810394584/DESIGN.md)
 
 The flow starts with a splash screen where green fragments morph into the Brilliant logo. Users advance through setup steps where tapping cards triggers a springy scale and border highlight. Screens transition with horizontal slides, showcasing animated illustrations and a pulsing mascot.
 

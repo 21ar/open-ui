@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/video.mp4"><img src="../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-mailchimp-af789924.md"><strong>Mailchimp</strong></a><br><a href="../browse/motion-2.md#entry-069">Mailchimp by COLLINS</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/video.mp4"><img src="../library/by-app/Mailchimp/motion/069-mailchimp-by-collins/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-mailchimp-af789924.md"><strong>Mailchimp</strong></a><br><a href="../browse/motion-2.md#entry-4039433258">Mailchimp by COLLINS</a></td></tr>
 </table>
 

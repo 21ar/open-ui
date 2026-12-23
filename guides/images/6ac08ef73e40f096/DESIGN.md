@@ -1,4 +1,4 @@
-# Shots 1003 · Gentler Streak Pause Wellbeing Sad Reaction · Poster
+# Shots 1959978224 · Gentler Streak Pause Wellbeing Sad Reaction · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1003 · Gentler Streak Pause Wellbeing Sad Reaction](../../shots/1003/DESIGN.md)
+- Poster · [Shots 1959978224 · Gentler Streak Pause Wellbeing Sad Reaction](../../references/1959978224/DESIGN.md)
 
 When the user interacts with the small, sad mascot at the top of the screen, it triggers an expressive full-bleed reaction. The mascot&#x27;s circular body rapidly expands, morphing into a vibrant red-to-pink gradient that floods the top header background. Simultaneously, the facial features scale up smoothly to maintain proportion, settling into place with a gentle spring-like deceleration. This transition dramatically shifts the mood of the interface to reflect the paused state of the user&#x27;s wellbeing.
 

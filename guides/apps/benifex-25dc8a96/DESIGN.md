@@ -14,7 +14,7 @@ Bold (1) · Colourful (1) · Identity (1) · Logo (1) · Motion (1) · Rounded (
 
 ## Patterns to study
 
-### [Benifex by For Different](../../motion/115/DESIGN.md)
+### [Benifex by For Different](../../references/4425068859/DESIGN.md)
 
 [<img src="../../../library/by-app/Benifex/motion/115-benifex-by-for-different/image-2.png" width="184" alt="Reference">](../../../library/by-app/Benifex/motion/115-benifex-by-for-different/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#042E20` `#012D20` `#042F20`
 
 ## All examples
 
-- [Motion 115 · Benifex by For Different](../../motion/115/DESIGN.md) · [Video](../../../library/by-app/Benifex/motion/115-benifex-by-for-different/video.mp4)
+- [Motion 4425068859 · Benifex by For Different](../../references/4425068859/DESIGN.md) · [Video](../../../library/by-app/Benifex/motion/115-benifex-by-for-different/video.mp4)

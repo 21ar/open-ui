@@ -4,7 +4,7 @@
 
 # MasterClass
 
-[Read DESIGN.md](../guides/apps/masterclass-97e43ad5/DESIGN.md)
+**Reference 2063275121** · [Read DESIGN.md](../guides/references/2063275121/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4"><img src="../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-masterclass-97e43ad5.md"><strong>MasterClass</strong></a><br><a href="../browse/shots-30.md#entry-0526">MasterClass Value Prop Story Swipe</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4"><img src="../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-masterclass-97e43ad5.md"><strong>MasterClass</strong></a><br><a href="../browse/shots-30.md#entry-1892558489">MasterClass Value Prop Story Swipe</a></td></tr>
 </table>
 

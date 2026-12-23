@@ -4,7 +4,7 @@
 
 # Balance
 
-[Read DESIGN.md](../guides/apps/balance-90eef613/DESIGN.md)
+**Reference 2630432449** · [Read DESIGN.md](../guides/references/2630432449/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4"><img src="../library/by-app/Balance/shots/0368-balance-creating-program-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-balance-90eef613.md"><strong>Balance</strong></a><br><a href="../browse/shots-47.md#entry-0368">Balance Creating Program Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4"><img src="../library/by-app/Balance/shots/0368-balance-creating-program-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-balance-90eef613.md"><strong>Balance</strong></a><br><a href="../browse/shots-47.md#entry-1316790325">Balance Creating Program Animation</a></td></tr>
 </table>
 

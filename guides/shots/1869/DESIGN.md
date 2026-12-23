@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1869)
+[Open UI](../../../README.md) · [Shop](../../apps/shop-55de8870/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1803198245)
 
-# Shots 1869 · Shop Back Navigation Pop Interaction
+# Shots 1803198245 · Shop Back Navigation Pop Interaction
 
 [<img src="../../../library/by-app/Shop/shots/1869-shop-back-navigation-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shop/shots/1869-shop-back-navigation-pop-interaction/video.mp4)
 

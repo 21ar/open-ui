@@ -1,4 +1,4 @@
-# Shots 0709 · Google Chrome No Internet Dinosaur Game · Poster
+# Shots 1629626510 · Google Chrome No Internet Dinosaur Game · Poster
 
 <img src="../../../library/by-app/Chrome/shots/0709-google-chrome-no-internet-dinosaur-game/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0709 · Google Chrome No Internet Dinosaur Game](../../shots/0709/DESIGN.md)
+- Poster · [Shots 1629626510 · Google Chrome No Internet Dinosaur Game](../../references/1629626510/DESIGN.md)
 
 When offline, tapping the dinosaur mascot triggers the classic side-scrolling runner game. The ground and obstacles scroll from right to left, while clouds move slower in the background to create a subtle parallax effect. Tapping the screen makes the dinosaur jump with realistic gravity and easing. Hitting an obstacle instantly halts the game, displaying a retro &#x27;GAME OVER&#x27; screen with a refresh button to restart.
 

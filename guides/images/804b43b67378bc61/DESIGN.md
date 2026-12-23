@@ -1,4 +1,4 @@
-# Shots 1240 · Smallcase Credit Loader Animation · Poster
+# Shots 1131124016 · Smallcase Credit Loader Animation · Poster
 
 <img src="../../../library/by-app/Smallcase/shots/1240-smallcase-credit-loader-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1240 · Smallcase Credit Loader Animation](../../shots/1240/DESIGN.md)
+- Poster · [Shots 1131124016 · Smallcase Credit Loader Animation](../../references/1131124016/DESIGN.md)
 
 This loading screen features a custom idle animation designed to reduce perceived wait times. Three distinct blue geometric shapes (a triangle, a square, and a circle) collapse inward and morph into a single, rotating 3D isometric cube (the smallcase logo). After spinning, the logo morphs back into the three flat shapes. Below this loop, contextual tips and trivia crossfade smoothly, keeping the user engaged while the app processes information in the background.
 

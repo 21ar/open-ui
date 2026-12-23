@@ -1,4 +1,4 @@
-# Motion 071 · Lebara by Verve · Poster
+# Motion 4496016134 · Lebara by Verve · Poster
 
 <img src="../../../library/by-app/Lebara/motion/071-lebara-by-verve/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 071 · Lebara by Verve](../../motion/071/DESIGN.md)
+- Poster · [Motion 4496016134 · Lebara by Verve](../../references/4496016134/DESIGN.md)
 
 Lebara&#x27;s rebranded identity centers around bold display typography that stretches, warps, and rotates across dramatic 3D perspectives. Coupled with an electric blue and white palette, the visual language incorporates whimsical 3D assets, including sneaker-wearing pigeon mascots, floating SIM cards, and sticker-covered objects, transitioning rapidly between mobile UI layouts, out-of-home advertising billboards, and repetitive typographic pattern grids.
 

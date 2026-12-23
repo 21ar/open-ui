@@ -1,4 +1,4 @@
-# Shots 1170 · Moonlitt Intro Scale In Animation · Poster
+# Shots 1769846050 · Moonlitt Intro Scale In Animation · Poster
 
 <img src="../../../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1170 · Moonlitt Intro Scale In Animation](../../shots/1170/DESIGN.md)
+- Poster · [Shots 1769846050 · Moonlitt Intro Scale In Animation](../../references/1769846050/DESIGN.md)
 
 Upon tapping the &#x27;Let&#x27;s go&#x27; button, the welcome text fades out to reveal a starry night background. A small moon illustration appears in the center and scales up dynamically, settling with a subtle spring bounce. Once the moon reaches its final size, a dark card container fades in behind it, followed by a staggered fade-in of the lunar phase text, description, and a &#x27;Continue&#x27; button at the bottom.
 

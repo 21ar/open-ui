@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Carnilove/motion/092-carnilove-by-ashfall-studio/video.mp4"><img src="../library/by-app/Carnilove/motion/092-carnilove-by-ashfall-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-carnilove-515b5abb.md"><strong>Carnilove</strong></a><br><a href="../browse/motion.md#entry-092">Carnilove by Ashfall Studio</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Carnilove/motion/092-carnilove-by-ashfall-studio/video.mp4"><img src="../library/by-app/Carnilove/motion/092-carnilove-by-ashfall-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-carnilove-515b5abb.md"><strong>Carnilove</strong></a><br><a href="../browse/motion.md#entry-4495431503">Carnilove by Ashfall Studio</a></td></tr>
 </table>
 

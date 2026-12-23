@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1855)
+[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1206979010)
 
-# Shots 1855 · Superlist Loading Line Path Animation
+# Shots 1206979010 · Superlist Loading Line Path Animation
 
 [<img src="../../../library/by-app/Superlist/shots/1855-superlist-line-path-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superlist/shots/1855-superlist-line-path-animation/video.mp4)
 

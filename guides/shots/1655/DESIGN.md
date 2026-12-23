@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Letter Flow](../../apps/letter-flow-fb200560/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1655)
+[Open UI](../../../README.md) · [Letter Flow](../../apps/letter-flow-fb200560/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1080929089)
 
-# Shots 1655 · Letter Flow Intro Text Flip Animation
+# Shots 1080929089 · Letter Flow Intro Text Flip Animation
 
 [<img src="../../../library/by-app/Letter%20Flow/shots/1655-letter-flow-intro-text-flip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Letter%20Flow/shots/1655-letter-flow-intro-text-flip-animation/video.mp4)
 

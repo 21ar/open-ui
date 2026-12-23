@@ -1,4 +1,4 @@
-# Motion 112 · Bellevue Noël by MADE Identity · Poster
+# Motion 4591633932 · Bellevue Noël by MADE Identity · Poster
 
 <img src="../../../library/by-app/Bellevue%20No%C3%ABl/motion/112-bellevue-noel-by-made-identity/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 112 · Bellevue Noël by MADE Identity](../../motion/112/DESIGN.md)
+- Poster · [Motion 4591633932 · Bellevue Noël by MADE Identity](../../references/4591633932/DESIGN.md)
 
 The visual identity combines clean block sans-serif typography with expressively drawn cursive script and energetic silhouette illustrations of dancing festive figures, bears, and star creatures. Across print posters, punch cards, and digital color swatches, elements seamlessly cycle, line-draw into view, and morph between stacked animal towers and running character processions.
 

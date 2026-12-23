@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ID](../../apps/id-89f89c02/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0249)
+[Open UI](../../../README.md) · [ID](../../apps/id-89f89c02/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1003574554)
 
-# Shots 0249 · ID Splash Permission Popup
+# Shots 1003574554 · ID Splash Permission Popup
 
 [<img src="../../../library/by-app/ID/shots/0249-id-splash-permission-popup/image-0.png" width="260" alt="Reference">](../../../library/by-app/ID/shots/0249-id-splash-permission-popup/video.mp4)
 

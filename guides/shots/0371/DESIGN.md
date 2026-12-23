@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [NowPlaying](../../apps/nowplaying-11f32d5c/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0371)
+[Open UI](../../../README.md) · [NowPlaying](../../apps/nowplaying-11f32d5c/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1443431295)
 
-# Shots 0371 · NowPlaying Permission Sheet
+# Shots 1443431295 · NowPlaying Permission Sheet
 
 [<img src="../../../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/NowPlaying/shots/0371-nowplaying-permission-sheet/video.mp4)
 

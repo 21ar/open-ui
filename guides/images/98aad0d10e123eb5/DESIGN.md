@@ -1,4 +1,4 @@
-# Shots 1676 · Liquid Cats Onboarding Story Interaction · Poster
+# Shots 1787678392 · Liquid Cats Onboarding Story Interaction · Poster
 
 <img src="../../../library/by-app/Liquid%20Cats/shots/1676-liquid-cats-onboarding-story-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1676 · Liquid Cats Onboarding Story Interaction](../../shots/1676/DESIGN.md)
+- Poster · [Shots 1787678392 · Liquid Cats Onboarding Story Interaction](../../references/1787678392/DESIGN.md)
 
 This onboarding sequence uses a story-style progress bar at the top, advancing automatically or via tap. The screens feature delightful, high-fidelity micro-animations: a sleeping cat mascot gently wiggling on a heart, a vertically scrolling grid of drink icons, a glass that fills with layered liquids (coffee, water, soda) using springy liquid physics, and a grid of colorful cat silhouettes that playfully wiggle in sequence to introduce the gamified collection mechanic.
 

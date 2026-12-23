@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waymo](../../apps/waymo-ab3d54dd/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1505)
+[Open UI](../../../README.md) · [Waymo](../../apps/waymo-ab3d54dd/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1444067855)
 
-# Shots 1505 · Waymo Intro Video
+# Shots 1444067855 · Waymo Intro Video
 
 [<img src="../../../library/by-app/Waymo/shots/1505-waymo-intro-video/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waymo/shots/1505-waymo-intro-video/video.mp4)
 

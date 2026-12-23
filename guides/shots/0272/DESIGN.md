@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0272)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1817390042)
 
-# Shots 0272 · Duolingo Create Avatar Sheet
+# Shots 1817390042 · Duolingo Create Avatar Sheet
 
 [<img src="../../../library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/video.mp4)
 

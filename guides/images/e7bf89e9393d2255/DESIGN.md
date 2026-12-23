@@ -1,4 +1,4 @@
-# Shots 0696 · LottieFiles Value Prop Swipes · Poster
+# Shots 1109855559 · LottieFiles Value Prop Swipes · Poster
 
 <img src="../../../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0696 · LottieFiles Value Prop Swipes](../../shots/0696/DESIGN.md)
+- Poster · [Shots 1109855559 · LottieFiles Value Prop Swipes](../../references/1109855559/DESIGN.md)
 
 This onboarding flow guides users through LottieFiles&#x27; value propositions. Tapping the &#x27;Next&#x27; button triggers a seamless background color transition (shifting from green to blue, yellow, and purple) while the central phone mockup&#x27;s screen content slides and crossfades to showcase different features. Inside the mockup, simulated user interactions, such as dragging stickers or scrolling a grid, bring the product&#x27;s capabilities to life, paired with staggered text transitions and updating page indicators.
 

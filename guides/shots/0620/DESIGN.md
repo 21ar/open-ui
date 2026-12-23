@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Breathwrk](../../apps/breathwrk-c71323d9/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0620)
+[Open UI](../../../README.md) · [Breathwrk](../../apps/breathwrk-c71323d9/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1133225410)
 
-# Shots 0620 · Breathwrk Player Slider Interaction
+# Shots 1133225410 · Breathwrk Player Slider Interaction
 
 [<img src="../../../library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Breathwrk/shots/0620-breathwrk-player-slider-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1956 · Duolingo Chess Matches Mascot Animation · Poster
+# Shots 1338401506 · Duolingo Chess Matches Mascot Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1956-duolingo-chess-matches-mascot-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1956 · Duolingo Chess Matches Mascot Animation](../../shots/1956/DESIGN.md)
+- Poster · [Shots 1338401506 · Duolingo Chess Matches Mascot Animation](../../references/1338401506/DESIGN.md)
 
 The interface features two primary selection cards for chess matches. On the left, the Oscar mascot performs a rhythmic idle loop consisting of blinking, raising and lowering his eyebrows, and a slight vertical body bounce. On the right, the &#x27;Play a Person&#x27; avatar exhibits similar subtle movements, including eye blinks, shifting eyebrows, and a gentle head tilt. These synchronized micro-animations create a sense of liveliness and personality without requiring user interaction.
 

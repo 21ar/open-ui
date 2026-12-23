@@ -4,7 +4,7 @@
 
 # Vocabulary
 
-[Read DESIGN.md](../guides/apps/vocabulary-bdc752c9/DESIGN.md)
+**Reference 2931013956** · [Read DESIGN.md](../guides/references/2931013956/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4"><img src="../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vocabulary-bdc752c9.md"><strong>Vocabulary</strong></a><br><a href="../browse/shots-69.md#entry-1128">Vocabulary Streak Sheet Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4"><img src="../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vocabulary-bdc752c9.md"><strong>Vocabulary</strong></a><br><a href="../browse/shots-69.md#entry-1696001888">Vocabulary Streak Sheet Interaction</a></td></tr>
 </table>
 

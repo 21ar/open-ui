@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0081)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1057392718)
 
-# Shots 0081 · Gentler Streak Health Metrics Graph
+# Shots 1057392718 · Gentler Streak Health Metrics Graph
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0081-gentler-streak-health-metrics-graph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0081-gentler-streak-health-metrics-graph/video.mp4)
 

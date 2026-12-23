@@ -1,4 +1,4 @@
-# Shots 1556 · Whistle Intro Card Auto Scroll Animation · Poster
+# Shots 1447341508 · Whistle Intro Card Auto Scroll Animation · Poster
 
 <img src="../../../library/by-app/Whistle/shots/1556-whistle-intro-card-auto-scroll-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1556 · Whistle Intro Card Auto Scroll Animation](../../shots/1556/DESIGN.md)
+- Poster · [Shots 1447341508 · Whistle Intro Card Auto Scroll Animation](../../references/1447341508/DESIGN.md)
 
 During an onboarding goal-setting screen, a continuous auto-scrolling vertical list of goal cards slides downwards. As new goal cards enter smoothly from above, previous cards move downward and gently fade out beneath a translucent sticky bottom card that prompts the user to set their own goal.
 

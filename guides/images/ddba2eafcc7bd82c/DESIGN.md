@@ -1,4 +1,4 @@
-# Shots 0904 · Airbnb Rare Find Pop Animation · Poster
+# Shots 1915177781 · Airbnb Rare Find Pop Animation · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0904 · Airbnb Rare Find Pop Animation](../../shots/0904/DESIGN.md)
+- Poster · [Shots 1915177781 · Airbnb Rare Find Pop Animation](../../references/1915177781/DESIGN.md)
 
 When the user views the listing details, a &#x27;Rare Find&#x27; badge animates into view. The animation originates from a pink diamond icon, which scales up with a bouncy spring physics effect to form the full pill-shaped badge. Simultaneously, a small burst of colorful star-shaped particles shoots outward from the icon, rotating and fading as they disperse, drawing delightful attention to the listing&#x27;s high demand.
 

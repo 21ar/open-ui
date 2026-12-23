@@ -1,4 +1,4 @@
-# Shots 0903 · Reddit Recap Banana Loader Animation · Poster
+# Shots 1312293992 · Reddit Recap Banana Loader Animation · Poster
 
 <img src="../../../library/by-app/Reddit/shots/0903-reddit-recap-banana-loader-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0903 · Reddit Recap Banana Loader Animation](../../shots/0903/DESIGN.md)
+- Poster · [Shots 1312293992 · Reddit Recap Banana Loader Animation](../../references/1312293992/DESIGN.md)
 
 This loading animation features a stylized 3D pixel-art banana rotating on its vertical axis. Set against a solid, bright mint-green background, the banana spins continuously with a smooth, constant velocity. The pixelated aesthetic combined with the 3D depth creates a nostalgic yet modern feel, keeping users engaged during a transition or loading phase within the Reddit Recap experience.
 

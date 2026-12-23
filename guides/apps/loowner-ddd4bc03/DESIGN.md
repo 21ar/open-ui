@@ -8,6 +8,8 @@
 
 Loowner helps people track personal belongings and store receipts. Its screens use multi-stage loading states and staggered layout reveals.
 
+**OpenUI reference:** 2810940813
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.90 s
@@ -16,7 +18,7 @@ Fade (1) · Get Started (1) · Intro (1) · Loading (1) · Logo (1) · Morph (1)
 
 ## Patterns to study
 
-### [Loowner Splash](../../shots/0022/DESIGN.md)
+### [Loowner Splash](../../references/1494799007/DESIGN.md)
 
 [<img src="../../../library/by-app/Loowner/shots/0022-loowner-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Loowner/shots/0022-loowner-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#E4E2E5` `#111112`
 
 ## All examples
 
-- [Shots 0022 · Loowner Splash](../../shots/0022/DESIGN.md) · [Video](../../../library/by-app/Loowner/shots/0022-loowner-splash/video.mp4)
+- [Shots 1494799007 · Loowner Splash](../../references/1494799007/DESIGN.md) · [Video](../../../library/by-app/Loowner/shots/0022-loowner-splash/video.mp4)

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/video.mp4"><img src="../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-diem-7982b8cd.md"><strong>Diem</strong></a><br><a href="../browse/appsites-4.md#entry-065">Diem Header Input Elements Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/video.mp4"><img src="../library/by-app/Diem/appsites/065-diem-header-input-elements-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-diem-7982b8cd.md"><strong>Diem</strong></a><br><a href="../browse/appsites-4.md#entry-3620163438">Diem Header Input Elements Animation</a></td></tr>
 </table>
 

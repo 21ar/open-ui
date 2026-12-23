@@ -1,4 +1,4 @@
-# Shots 0073 · Apple TV Video Preview Interaction · Poster
+# Shots 1712892259 · Apple TV Video Preview Interaction · Poster
 
 <img src="../../../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0073 · Apple TV Video Preview Interaction](../../shots/0073/DESIGN.md)
+- Poster · [Shots 1712892259 · Apple TV Video Preview Interaction](../../references/1712892259/DESIGN.md)
 
 This interaction showcases a featured content carousel on the Apple TV mobile app. When a card is focused, it transitions from a static poster image to an auto-playing video preview. The background of the screen dynamically blurs and stretches to match the dominant colors and motion of the video, creating an immersive ambient light effect. The transition between carousel items is a smooth horizontal slide with subtle crossfading text.
 

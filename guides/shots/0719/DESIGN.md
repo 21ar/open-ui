@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0719)
+[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1813007753)
 
-# Shots 0719 · Queue Emoji Pop Animation
+# Shots 1813007753 · Queue Emoji Pop Animation
 
 [<img src="../../../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4)
 

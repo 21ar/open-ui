@@ -14,7 +14,7 @@ Advertising (1) · App (1) · Apparel (1) · Billboard (1) · Bold (1) · Colour
 
 ## Patterns to study
 
-### [Arrive by Bold Scandinavia](../../motion/016/DESIGN.md)
+### [Arrive by Bold Scandinavia](../../references/4042351408/DESIGN.md)
 
 [<img src="../../../library/by-app/Arrive/motion/016-arrive-by-bold-scandinavia/image-2.png" width="184" alt="Reference">](../../../library/by-app/Arrive/motion/016-arrive-by-bold-scandinavia/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#5E006D` `#640871` `#599EBC`
 
 ## All examples
 
-- [Motion 016 · Arrive by Bold Scandinavia](../../motion/016/DESIGN.md) · [Video](../../../library/by-app/Arrive/motion/016-arrive-by-bold-scandinavia/video.mp4)
+- [Motion 4042351408 · Arrive by Bold Scandinavia](../../references/4042351408/DESIGN.md) · [Video](../../../library/by-app/Arrive/motion/016-arrive-by-bold-scandinavia/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Home](../../apps/google-home-ca5ed30d/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0655)
+[Open UI](../../../README.md) · [Google Home](../../apps/google-home-ca5ed30d/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1775578009)
 
-# Shots 0655 · Google Home Looking for Devices Animation
+# Shots 1775578009 · Google Home Looking for Devices Animation
 
 [<img src="../../../library/by-app/Google%20Home/shots/0655-google-home-looking-for-devices-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Home/shots/0655-google-home-looking-for-devices-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2043)
+[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1248673741)
 
-# Shots 2043 · Monogram Pulse Sweep Chat Response Reveal Interaction
+# Shots 1248673741 · Monogram Pulse Sweep Chat Response Reveal Interaction
 
 [<img src="../../../library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/video.mp4)
 

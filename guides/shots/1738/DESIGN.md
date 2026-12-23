@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1738)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1309186892)
 
-# Shots 1738 · Spotify 2025 Wrapped Listened to Numbers Animation
+# Shots 1309186892 · Spotify 2025 Wrapped Listened to Numbers Animation
 
 [<img src="../../../library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1738-spotify-2025-wrapped-listened-to-numbers-animation/video.mp4)
 

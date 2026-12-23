@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shazam](../../apps/shazam-dc3fb878/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-0069)
+[Open UI](../../../README.md) · [Shazam](../../apps/shazam-dc3fb878/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1171895100)
 
-# Shots 0069 · Shazam Listening to Music Interaction
+# Shots 1171895100 · Shazam Listening to Music Interaction
 
 [<img src="../../../library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/video.mp4)
 

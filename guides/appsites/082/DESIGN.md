@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [System](../../apps/system-bc0792d8/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-082)
+[Open UI](../../../README.md) · [System](../../apps/system-bc0792d8/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3888902502)
 
-# App Sites 082 · System Edge Scroll Distortion Interaction
+# App Sites 3888902502 · System Edge Scroll Distortion Interaction
 
 [<img src="../../../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/System/appsites/082-system-edge-scroll-distortion-interaction/video.mp4)
 

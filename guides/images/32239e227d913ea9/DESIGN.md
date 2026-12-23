@@ -1,4 +1,4 @@
-# Shots 0641 · Music Replay Select Year Menu Transition · Poster
+# Shots 1224711593 · Music Replay Select Year Menu Transition · Poster
 
 <img src="../../../library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0641 · Music Replay Select Year Menu Transition](../../shots/0641/DESIGN.md)
+- Poster · [Shots 1224711593 · Music Replay Select Year Menu Transition](../../references/1224711593/DESIGN.md)
 
 The interface presents a vertical list of years (&#x27;24, &#x27;23, &#x27;22) in an ultra-large, bold typeface. The active or selected year (&#x27;23) is highlighted with full white opacity, while the surrounding years are dimmed, creating a clear focal point. The background features a smooth, warm green-and-gold gradient, offering a premium and immersive aesthetic for an annual recap experience.
 

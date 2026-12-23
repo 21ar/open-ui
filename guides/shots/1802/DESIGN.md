@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1802)
+[Open UI](../../../README.md) · [YouTube](../../apps/youtube-558865a1/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1952385397)
 
-# Shots 1802 · YouTube 2025 Recap Explored Interests Channels Badge Animation
+# Shots 1952385397 · YouTube 2025 Recap Explored Interests Channels Badge Animation
 
 [<img src="../../../library/by-app/YouTube/shots/1802-youtube-2025-recap-explored-interests-channels-badge-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/YouTube/shots/1802-youtube-2025-recap-explored-interests-channels-badge-animation/video.mp4)
 

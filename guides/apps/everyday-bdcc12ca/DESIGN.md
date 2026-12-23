@@ -8,6 +8,8 @@
 
 Everyday is a social run tracker where people record routes, pace, and milestones to share with friends. Its interface relies on automated card expansions during startup. Small workout photo cards grow directly into full activity summaries, revealing the main branding as the layout opens up.
 
+**OpenUI reference:** 2265903884
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.03 s
@@ -16,7 +18,7 @@ Button (1) · Card (1) · Fade (1) · Get Started (1) · Grow (1) · Intro (1) �
 
 ## Patterns to study
 
-### [Everyday Splash Intro Animation](../../shots/2052/DESIGN.md)
+### [Everyday Splash Intro Animation](../../references/1047879152/DESIGN.md)
 
 [<img src="../../../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#101010` `#010101` `#1C1C1C`
 
 ## All examples
 
-- [Shots 2052 · Everyday Splash Intro Animation](../../shots/2052/DESIGN.md) · [Video](../../../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4)
+- [Shots 1047879152 · Everyday Splash Intro Animation](../../references/1047879152/DESIGN.md) · [Video](../../../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4)

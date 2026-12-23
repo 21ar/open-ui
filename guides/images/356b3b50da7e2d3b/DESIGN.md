@@ -1,4 +1,4 @@
-# Shots 1367 · Family Sequence of Sheets Morph Interaction · Poster
+# Shots 1832175196 · Family Sequence of Sheets Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1367-family-sequence-of-sheets-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1367 · Family Sequence of Sheets Morph Interaction](../../shots/1367/DESIGN.md)
+- Poster · [Shots 1832175196 · Family Sequence of Sheets Morph Interaction](../../references/1832175196/DESIGN.md)
 
 In the Family crypto wallet app, tapping through nested detail views inside a floating sheet triggers smooth height resizing and content crossfading. The modal container adapts its dimensions with subtle spring physics rather than pushing a new screen or reopening sheets. When navigating backward, the sequence reverses fluidly, preserving spatial continuity and tactile hierarchy.
 

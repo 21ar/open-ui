@@ -1,4 +1,4 @@
-# Shots 0954 · Monopoly Go Select an Emoji Sheet · Poster
+# Shots 1044756734 · Monopoly Go Select an Emoji Sheet · Poster
 
 <img src="../../../library/by-app/Monopoly%20Go/shots/0954-monopoly-go-select-an-emoji-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0954 · Monopoly Go Select an Emoji Sheet](../../shots/0954/DESIGN.md)
+- Poster · [Shots 1044756734 · Monopoly Go Select an Emoji Sheet](../../references/1044756734/DESIGN.md)
 
 The interaction begins with a scrollable bottom sheet containing a grid of emojis. When the user taps an emoji, the bottom sheet quickly slides down out of view. Simultaneously, a game wheel UI slides up from the bottom of the screen with a springy overshoot animation, settling into place. Additionally, a progress bar on the left side of the screen animates to show the collected item count updating.
 

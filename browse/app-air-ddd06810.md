@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/video.mp4"><img src="../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-air-ddd06810.md"><strong>Air</strong></a><br><a href="../browse/appsites-2.md#entry-016">Air Logo Flip to Footer Path Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/video.mp4"><img src="../library/by-app/Air/appsites/016-air-logo-flip-to-footer-path-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-air-ddd06810.md"><strong>Air</strong></a><br><a href="../browse/appsites-2.md#entry-3609711044">Air Logo Flip to Footer Path Animation</a></td></tr>
 </table>
 

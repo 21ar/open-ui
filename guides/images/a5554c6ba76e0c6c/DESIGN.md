@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Tendril](../../apps/tendril-a839f547/DESIGN.md)
-- Supporting image · [Motion 145 · Tendril by Red Antler](../../motion/145/DESIGN.md)
+- Supporting image · [Motion 4356319993 · Tendril by Red Antler](../../references/4356319993/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

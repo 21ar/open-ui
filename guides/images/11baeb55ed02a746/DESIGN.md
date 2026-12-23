@@ -1,4 +1,4 @@
-# Shots 1491 · Yume 3D Book Scale Interaction · Poster
+# Shots 1809100156 · Yume 3D Book Scale Interaction · Poster
 
 <img src="../../../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1491 · Yume 3D Book Scale Interaction](../../shots/1491/DESIGN.md)
+- Poster · [Shots 1809100156 · Yume 3D Book Scale Interaction](../../references/1809100156/DESIGN.md)
 
 This interaction features a skeuomorphic journal card that undergoes a 3D transformation. When the user transitions from an input state to a viewing state, the keyboard slides down while the card simultaneously scales up and rotates slightly along its Y-axis. The motion uses spring physics to create a tactile, physical feel, mimicking the way a book might be brought closer to the eyes. The text container expands to fill the larger card area, maintaining visual continuity through a shared-element transition.
 

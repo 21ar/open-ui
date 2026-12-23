@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0120)
+[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1782614435)
 
-# Shots 0120 · Apple Fitness Metal Badge Showcase
+# Shots 1782614435 · Apple Fitness Metal Badge Showcase
 
 [<img src="../../../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4)
 

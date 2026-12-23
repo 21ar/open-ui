@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0613)
+[Open UI](../../../README.md) · [Captions](../../apps/captions-1201f5be/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1325396932)
 
-# Shots 0613 · Captions Pricing Tabs Theme Change
+# Shots 1325396932 · Captions Pricing Tabs Theme Change
 
 [<img src="../../../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/image-0.png" width="260" alt="Reference">](../../../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4)
 

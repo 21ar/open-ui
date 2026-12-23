@@ -4,7 +4,7 @@
 
 # Moods Faster
 
-[Read DESIGN.md](../guides/apps/moods-faster-690e9e20/DESIGN.md)
+**Reference 2004107194** · [Read DESIGN.md](../guides/references/2004107194/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4"><img src="../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-moods-faster-690e9e20.md"><strong>Moods Faster</strong></a><br><a href="../browse/shots-8.md#entry-2074">Moods Faster Pills Morph Expand Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4"><img src="../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-moods-faster-690e9e20.md"><strong>Moods Faster</strong></a><br><a href="../browse/shots-8.md#entry-1372240287">Moods Faster Pills Morph Expand Interaction</a></td></tr>
 </table>
 

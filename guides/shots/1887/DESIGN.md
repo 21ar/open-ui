@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1887)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1129278044)
 
-# Shots 1887 · CRED Order Purchased Cashback Unlocked Interaction
+# Shots 1129278044 · CRED Order Purchased Cashback Unlocked Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1887-cred-order-purchased-cashback-unlocked-interaction/video.mp4)
 

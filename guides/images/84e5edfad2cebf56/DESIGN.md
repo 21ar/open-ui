@@ -1,4 +1,4 @@
-# Shots 0971 · Swiggy Order Loader · Poster
+# Shots 1908561807 · Swiggy Order Loader · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/0971-swiggy-order-loader/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0971 · Swiggy Order Loader](../../shots/0971/DESIGN.md)
+- Poster · [Shots 1908561807 · Swiggy Order Loader](../../references/1908561807/DESIGN.md)
 
 This loading screen features a central circular frame containing an illustrated delivery mascot. A vibrant orange progress arc smoothly draws itself clockwise around the circular border. Inside, the mascot subtly bobs up and down to simulate life, while the heart emoji in the text below pulses rhythmically. The combination of the drawing arc, idle mascot animation, and pulsing emoji creates an engaging and reassuring waiting experience.
 

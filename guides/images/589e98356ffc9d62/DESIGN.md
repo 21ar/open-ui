@@ -1,4 +1,4 @@
-# Shots 1303 · Honk Magic Words Emoji Trigger Interaction · Poster
+# Shots 1936981583 · Honk Magic Words Emoji Trigger Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1303-honk-magic-words-emoji-trigger-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1303 · Honk Magic Words Emoji Trigger Interaction](../../shots/1303/DESIGN.md)
+- Poster · [Shots 1936981583 · Honk Magic Words Emoji Trigger Interaction](../../references/1936981583/DESIGN.md)
 
 In the Honk messaging app, typing a &#x27;magic word&#x27; or phrase immediately triggers an animated emoji burst. As the user finishes typing &#x27;Omg it worked!!!&#x27;, several large emojis erupt from the active text bubble, scaling up with spring physics and floating upwards toward the top of the screen where they settle near the recipient&#x27;s avatar before fading out.
 

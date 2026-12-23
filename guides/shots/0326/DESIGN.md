@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0326)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1551272824)
 
-# Shots 0326 · Amie Calendar View Picker Sheet
+# Shots 1551272824 · Amie Calendar View Picker Sheet
 
 [<img src="../../../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/video.mp4)
 

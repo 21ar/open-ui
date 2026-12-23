@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Ample](../../apps/ample-24ae63f4/DESIGN.md)
-- Supporting image · [Motion 162 · Ample by Fiasco](../../motion/162/DESIGN.md)
+- Supporting image · [Motion 4865287028 · Ample by Fiasco](../../references/4865287028/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

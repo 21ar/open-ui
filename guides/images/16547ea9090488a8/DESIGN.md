@@ -1,4 +1,4 @@
-# Shots 0008 · Uber Green CO2 · Poster
+# Shots 1041435445 · Uber Green CO2 · Poster
 
 <img src="../../../library/by-app/Uber/shots/0008-uber-green-co2/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0008 · Uber Green CO2](../../shots/0008/DESIGN.md)
+- Poster · [Shots 1041435445 · Uber Green CO2](../../references/1041435445/DESIGN.md)
 
 The interaction begins with a dynamic intro animation where green leaves spiral outward from the center of the screen, scaling up and fading out to create a 3D tunnel effect. As the leaves disperse, they reveal a clean, structured dashboard displaying the user&#x27;s eco-friendly ride statistics and carbon savings. The user then scrolls vertically to browse through concrete impact comparisons, which ends with a charming flat illustration of an electric car driving through a green landscape at the bottom of the page.
 

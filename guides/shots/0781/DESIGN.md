@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0781)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1236567479)
 
-# Shots 0781 · Apple Arcade Splash Logo Animation
+# Shots 1236567479 · Apple Arcade Splash Logo Animation
 
 [<img src="../../../library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/video.mp4)
 

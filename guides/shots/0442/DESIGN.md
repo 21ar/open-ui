@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Thrum](../../apps/thrum-22ecb547/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0442)
+[Open UI](../../../README.md) · [Thrum](../../apps/thrum-22ecb547/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1430513115)
 
-# Shots 0442 · Thrum Browse Feelings Carousel
+# Shots 1430513115 · Thrum Browse Feelings Carousel
 
 [<img src="../../../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/image-0.png" width="260" alt="Reference">](../../../library/by-app/Thrum/shots/0442-thrum-browse-feelings-carousel/video.mp4)
 

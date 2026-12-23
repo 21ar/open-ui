@@ -2,4 +2,4 @@
 
 # Typefaces
 
-- Motion · [Rivian by Pentagram](motion-2.md#entry-077)
+- Motion · [Rivian by Pentagram](motion-2.md#entry-4889383569)

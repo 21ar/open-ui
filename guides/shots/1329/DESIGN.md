@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1329)
+[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1170852427)
 
-# Shots 1329 · I am Allow Notifications Bell Animation
+# Shots 1170852427 · I am Allow Notifications Bell Animation
 
 [<img src="../../../library/by-app/I%20am/shots/1329-i-am-allow-notifications-bell-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/I%20am/shots/1329-i-am-allow-notifications-bell-animation/video.mp4)
 

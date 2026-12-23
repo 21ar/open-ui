@@ -8,6 +8,8 @@
 
 Mindfulness is a health and fitness app that helps users pause and reflect throughout the day. The interface uses geometric flower animations that expand and contract to guide user respiration.
 
+**OpenUI reference:** 2899106664
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 20.83 s
@@ -16,7 +18,7 @@ Apple (1) · Fade (1) · Glow (1) · Grow (1) · Idle Animation (1) · Morph (1)
 
 ## Patterns to study
 
-### [Mindfulness Inhale Exhale Animation](../../shots/0452/DESIGN.md)
+### [Mindfulness Inhale Exhale Animation](../../references/1829105567/DESIGN.md)
 
 [<img src="../../../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000002` `#010002` `#B0B0B1`
 
 ## All examples
 
-- [Shots 0452 · Mindfulness Inhale Exhale Animation](../../shots/0452/DESIGN.md) · [Video](../../../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/video.mp4)
+- [Shots 1829105567 · Mindfulness Inhale Exhale Animation](../../references/1829105567/DESIGN.md) · [Video](../../../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/video.mp4)

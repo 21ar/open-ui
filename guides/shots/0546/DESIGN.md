@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Phantom](../../apps/phantom-023f16c0/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0546)
+[Open UI](../../../README.md) · [Phantom](../../apps/phantom-023f16c0/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1122319340)
 
-# Shots 0546 · Phantom Wallet Creation Successful Animation
+# Shots 1122319340 · Phantom Wallet Creation Successful Animation
 
 [<img src="../../../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4)
 

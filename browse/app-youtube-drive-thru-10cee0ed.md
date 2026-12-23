@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Youtube%20Drive-Thru/motion/128-youtube-drive-thru-by-saint-urbain/video.mp4"><img src="../library/by-app/Youtube%20Drive-Thru/motion/128-youtube-drive-thru-by-saint-urbain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-drive-thru-10cee0ed.md"><strong>Youtube Drive-Thru</strong></a><br><a href="../browse/motion-7.md#entry-128">Youtube Drive-Thru by Saint-Urbain</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Youtube%20Drive-Thru/motion/128-youtube-drive-thru-by-saint-urbain/video.mp4"><img src="../library/by-app/Youtube%20Drive-Thru/motion/128-youtube-drive-thru-by-saint-urbain/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-youtube-drive-thru-10cee0ed.md"><strong>Youtube Drive-Thru</strong></a><br><a href="../browse/motion-7.md#entry-4436059604">Youtube Drive-Thru by Saint-Urbain</a></td></tr>
 </table>
 

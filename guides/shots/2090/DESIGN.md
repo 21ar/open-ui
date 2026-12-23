@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2090)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1312717503)
 
-# Shots 2090 · Opal Border Glow Feature Highlight Interaction
+# Shots 1312717503 · Opal Border Glow Feature Highlight Interaction
 
 [<img src="../../../library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/2090-opal-border-glow-feature-highlight-interaction/video.mp4)
 

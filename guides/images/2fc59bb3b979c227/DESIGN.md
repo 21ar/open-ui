@@ -1,4 +1,4 @@
-# Shots 1463 · Fold Cash Calculator Morph from Sheet Interaction · Poster
+# Shots 1158667641 · Fold Cash Calculator Morph from Sheet Interaction · Poster
 
 <img src="../../../library/by-app/Fold/shots/1463-fold-cash-calculator-morph-from-sheet-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1463 · Fold Cash Calculator Morph from Sheet Interaction](../../shots/1463/DESIGN.md)
+- Poster · [Shots 1158667641 · Fold Cash Calculator Morph from Sheet Interaction](../../references/1158667641/DESIGN.md)
 
 Upon tapping the Enter Cash Balance CTA, the onboarding bottom sheet seamlessly morphs and expands into an active numeric input screen with a light spring bounce. The action buttons fade out as the custom keypad and formatted currency display fade in, maintaining direct spatial continuity. Tapping the keypad dynamically appends numbers to the live currency balance with real-time formatting.
 

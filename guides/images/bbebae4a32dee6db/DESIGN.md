@@ -1,4 +1,4 @@
-# Shots 1197 · Superlist Onboarding Create Task Animation · Poster
+# Shots 1136473951 · Superlist Onboarding Create Task Animation · Poster
 
 <img src="../../../library/by-app/Superlist/shots/1197-superlist-onboarding-create-task-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1197 · Superlist Onboarding Create Task Animation](../../shots/1197/DESIGN.md)
+- Poster · [Shots 1136473951 · Superlist Onboarding Create Task Animation](../../references/1136473951/DESIGN.md)
 
 This onboarding animation showcases Superlist&#x27;s rapid task creation. It simulates typing a new task, which triggers an inline assignee dropdown menu that smoothly slides and fades in. Once an assignee is selected, the menu collapses into a compact avatar badge. A second task is then typed, where a natural language date (&#x27;Today&#x27;) is parsed and morphs into a styled blue date badge.
 

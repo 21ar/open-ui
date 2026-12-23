@@ -1,4 +1,4 @@
-# Motion 190 · Northern Pasta Co. by Roleplay · Poster
+# Motion 4903759280 · Northern Pasta Co. by Roleplay · Poster
 
 <img src="../../../library/by-app/Northern%20Pasta%20Co/motion/190-northern-pasta-co-by-roleplay/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 190 · Northern Pasta Co. by Roleplay](../../motion/190/DESIGN.md)
+- Poster · [Motion 4903759280 · Northern Pasta Co. by Roleplay](../../references/4903759280/DESIGN.md)
 
 The motion identity pairs a bold, custom arched wordmark that reveals through horizontal cropping clips with rapid line-by-line typing for brand pillar messaging. Cycling badge graphics and patterned plaid tiles swap synchronously alongside package photography to establish a lively, artisanal visual cadence.
 

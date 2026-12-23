@@ -1,4 +1,4 @@
-# Shots 1458 · Jupiter Drag to Redeem Gold Drop Animation · Poster
+# Shots 1134210492 · Jupiter Drag to Redeem Gold Drop Animation · Poster
 
 <img src="../../../library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1458 · Jupiter Drag to Redeem Gold Drop Animation](../../shots/1458/DESIGN.md)
+- Poster · [Shots 1134210492 · Jupiter Drag to Redeem Gold Drop Animation](../../references/1134210492/DESIGN.md)
 
 The user drags a hexagonal jewel token down into a target receptacle zone. Upon release into the zone, the interface collapses into a futuristic particle dot transition with glowing ambient light. The scene expands to reveal 3D gold bars with a springy checkmark badge, followed by an itemized summary card and action button fading in at the bottom.
 

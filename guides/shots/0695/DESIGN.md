@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Luminar](../../apps/luminar-ff949288/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0695)
+[Open UI](../../../README.md) · [Luminar](../../apps/luminar-ff949288/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1364794449)
 
-# Shots 0695 · Luminar Saturation and Vibrance Graph Slider
+# Shots 1364794449 · Luminar Saturation and Vibrance Graph Slider
 
 [<img src="../../../library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/video.mp4)
 

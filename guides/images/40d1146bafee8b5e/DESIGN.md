@@ -1,4 +1,4 @@
-# Shots 2055 · Claude Voice Selection Border Pulse Interaction · Poster
+# Shots 1337818283 · Claude Voice Selection Border Pulse Interaction · Poster
 
 <img src="../../../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2055 · Claude Voice Selection Border Pulse Interaction](../../shots/2055/DESIGN.md)
+- Poster · [Shots 1337818283 · Claude Voice Selection Border Pulse Interaction](../../references/1337818283/DESIGN.md)
 
 In the Claude voice settings screen, swiping through the voice options centers each card with smooth carousel snapping. As each voice plays its preview snippet, the active card&#x27;s border pulses with a warm, organic terracotta glow synchronized to the speech cadence. Paginated dots underneath track the carousel position.
 

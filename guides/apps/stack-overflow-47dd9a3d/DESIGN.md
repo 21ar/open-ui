@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Stack Overflow by Koto](../../motion/032/DESIGN.md)
+### [Stack Overflow by Koto](../../references/4450103577/DESIGN.md)
 
 [<img src="../../../library/by-app/Stack%20Overflow/motion/032-stack-overflow-by-koto/image-2.png" width="184" alt="Reference">](../../../library/by-app/Stack%20Overflow/motion/032-stack-overflow-by-koto/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#1F1A1B` `#241617`
 
 ## All examples
 
-- [Motion 032 · Stack Overflow by Koto](../../motion/032/DESIGN.md) · [Video](../../../library/by-app/Stack%20Overflow/motion/032-stack-overflow-by-koto/video.mp4)
+- [Motion 4450103577 · Stack Overflow by Koto](../../references/4450103577/DESIGN.md) · [Video](../../../library/by-app/Stack%20Overflow/motion/032-stack-overflow-by-koto/video.mp4)

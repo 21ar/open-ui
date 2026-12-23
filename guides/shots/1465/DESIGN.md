@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wolt](../../apps/wolt-5e094862/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1465)
+[Open UI](../../../README.md) · [Wolt](../../apps/wolt-5e094862/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1661323237)
 
-# Shots 1465 · Wolt Timer Sheet to Map Zoom Interaction
+# Shots 1661323237 · Wolt Timer Sheet to Map Zoom Interaction
 
 [<img src="../../../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wolt/shots/1465-wolt-timer-sheet-to-map-zoom-interaction/video.mp4)
 

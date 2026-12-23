@@ -1,4 +1,4 @@
-# Motion 101 · Eden by Clay · Poster
+# Motion 4087423494 · Eden by Clay · Poster
 
 <img src="../../../library/by-app/Eden/motion/101-eden-by-clay/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 101 · Eden by Clay](../../motion/101/DESIGN.md)
+- Poster · [Motion 4087423494 · Eden by Clay](../../references/4087423494/DESIGN.md)
 
 The brand identity for Eden revolves around a versatile diamond-shaped logo that doubles as a house silhouette, appearing as both a 3D extrusion and a masked window for architectural photography. The motion design features a card-deck system where property cards and feature descriptions cycle through a stack with springy transitions, while secondary icons like a stylized bird animate with simple, clean movements to reinforce a sense of organic growth and modern real estate technology.
 

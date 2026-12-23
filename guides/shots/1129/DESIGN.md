@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Rive](../../apps/rive-94b0d1b1/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1129)
+[Open UI](../../../README.md) · [Rive](../../apps/rive-94b0d1b1/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1052417325)
 
-# Shots 1129 · Rive WavePad Slide Interaction
+# Shots 1052417325 · Rive WavePad Slide Interaction
 
 [<img src="../../../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/video.mp4)
 

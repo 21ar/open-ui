@@ -1,4 +1,4 @@
-# Shots 0603 · Spotify Swipe Up Tooltip · Poster
+# Shots 1551351976 · Spotify Swipe Up Tooltip · Poster
 
 <img src="../../../library/by-app/Spotify/shots/0603-spotify-swipe-up-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0603 · Spotify Swipe Up Tooltip](../../shots/0603/DESIGN.md)
+- Poster · [Shots 1551351976 · Spotify Swipe Up Tooltip](../../references/1551351976/DESIGN.md)
 
 When the podcast player is active, an onboarding tooltip appears near the bottom center of the screen to guide the user. The tooltip features a white pill-shaped container with the text &#x27;Swipe up to see more&#x27; and a hand icon. The hand icon performs a continuous looping animation: it appears, slides upward to simulate a swipe gesture, fades out, and resets. This micro-interaction effectively teaches the gesture-based navigation of the player interface before disappearing as the user interacts.
 

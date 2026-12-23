@@ -1,4 +1,4 @@
-# Shots 1414 · Zomato For You Toggle Animation · Poster
+# Shots 1911062095 · Zomato For You Toggle Animation · Poster
 
 <img src="../../../library/by-app/Zomato/shots/1414-zomato-for-you-toggle-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1414 · Zomato For You Toggle Animation](../../shots/1414/DESIGN.md)
+- Poster · [Shots 1911062095 · Zomato For You Toggle Animation](../../references/1911062095/DESIGN.md)
 
 This interaction introduces a personalized matching feature. A For You badge slides and scales into the header with a springy bounce. Simultaneously, the rating badges on the restaurant cards below perform a ticker-style counter animation, increasing or adjusting their values to reflect a perfect match. The cards themselves exhibit a subtle scale-up and spring effect as the ratings update, creating a cohesive sense of data being recalculated in real-time to delight the user.
 

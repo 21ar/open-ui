@@ -1,4 +1,4 @@
-# Shots 0644 · LinkedIn Videos Swipe Tooltip · Poster
+# Shots 1263413017 · LinkedIn Videos Swipe Tooltip · Poster
 
 <img src="../../../library/by-app/LinkedIn/shots/0644-linkedin-videos-swipe-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0644 · LinkedIn Videos Swipe Tooltip](../../shots/0644/DESIGN.md)
+- Poster · [Shots 1263413017 · LinkedIn Videos Swipe Tooltip](../../references/1263413017/DESIGN.md)
 
 A dark, semi-transparent tooltip card overlays the video player to onboard users to the swipe-up gesture. Inside the tooltip, a minimalist hand icon continuously animates, sliding upward and fading out to mimic a swipe gesture before looping. Below the icon, clear instructional text and a &#x27;Got it&#x27; button allow users to dismiss the tooltip.
 

@@ -8,6 +8,8 @@
 
 Flip Phone is a focus timer that automatically starts tracking when you place your device face down. Its motion uses 3D flipping transitions and physical orientation cues, fading the screen to black before revealing summary cards when picked back up.
 
+**OpenUI reference:** 2380081167
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 10.34 s
@@ -16,13 +18,13 @@ Bottom Sheet (2) · Card (2) · Fade (2) · Flip (2) · Orbit (2) · Slide (2) �
 
 ## Patterns to study
 
-### [Flip Phone Flipped State Interaction](../../shots/1764/DESIGN.md)
+### [Flip Phone Flipped State Interaction](../../references/1136045909/DESIGN.md)
 
 [<img src="../../../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/video.mp4)
 
 During an active focus session, the screen displays full-bleed vibrant purple gradients and a looping badge graphic. The display fades out completely to simulate phone flip or screen sleep mode. Upon reactivation, the screen fades in directly to reveal a dark modal card containing session stats, personal best badges, and action buttons.
 
-### [Flip Phone Splash to Home Spin Animation](../../shots/1755/DESIGN.md)
+### [Flip Phone Splash to Home Spin Animation](../../references/1981684072/DESIGN.md)
 
 [<img src="../../../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#000000` `#0E0E0E` `#FDFDFD`
 
 ## All examples
 
-- [Shots 1764 · Flip Phone Flipped State Interaction](../../shots/1764/DESIGN.md) · [Video](../../../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/video.mp4)
-- [Shots 1755 · Flip Phone Splash to Home Spin Animation](../../shots/1755/DESIGN.md) · [Video](../../../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/video.mp4)
+- [Shots 1136045909 · Flip Phone Flipped State Interaction](../../references/1136045909/DESIGN.md) · [Video](../../../library/by-app/Flip%20Phone/shots/1764-flip-phone-flipped-state-interaction/video.mp4)
+- [Shots 1981684072 · Flip Phone Splash to Home Spin Animation](../../references/1981684072/DESIGN.md) · [Video](../../../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-5.md#entry-096)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-5.md#entry-3083886282)
 
-# App Sites 096 · Apple HomeView Zoom Scroll Interaction
+# App Sites 3083886282 · Apple HomeView Zoom Scroll Interaction
 
 [<img src="../../../library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Apple/appsites/096-apple-homeview-zoom-scroll-interaction/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Sora is a photo and video app for generating visual content. The onboarding flow features an automated card stack carousel that previews video clips.
 
+**OpenUI reference:** 2208640424
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.32 s
@@ -16,7 +18,7 @@ AI (1) · Button (1) · Card (1) · Card Stack (1) · Carousel (1) · Get Starte
 
 ## Patterns to study
 
-### [Sora Feature Intro Video](../../shots/1635/DESIGN.md)
+### [Sora Feature Intro Video](../../references/1073280165/DESIGN.md)
 
 [<img src="../../../library/by-app/Sora/shots/1635-sora-feature-intro-video/image-0.png" width="184" alt="Reference">](../../../library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#08121A` `#04111B` `#04101A`
 
 ## All examples
 
-- [Shots 1635 · Sora Feature Intro Video](../../shots/1635/DESIGN.md) · [Video](../../../library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4)
+- [Shots 1073280165 · Sora Feature Intro Video](../../references/1073280165/DESIGN.md) · [Video](../../../library/by-app/Sora/shots/1635-sora-feature-intro-video/video.mp4)

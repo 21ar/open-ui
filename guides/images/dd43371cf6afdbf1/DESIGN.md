@@ -1,4 +1,4 @@
-# Shots 2091 · Recollect Pro Bottom Sheet to Page Interaction · Poster
+# Shots 1547541080 · Recollect Pro Bottom Sheet to Page Interaction · Poster
 
 <img src="../../../library/by-app/Recollect/shots/2091-recollect-pro-bottom-sheet-to-page-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2091 · Recollect Pro Bottom Sheet to Page Interaction](../../shots/2091/DESIGN.md)
+- Poster · [Shots 1547541080 · Recollect Pro Bottom Sheet to Page Interaction](../../references/1547541080/DESIGN.md)
 
 A compact paywall bottom sheet titled Recollect Pro transitions into a comprehensive full-screen paywall page. Upon tap, the container expands fluidly upward, morphing its bounds while keeping the header visually connected. The top graphic featuring floating bookmark icon cards adapts smoothly, while a detailed feature checklist, toggle pricing cards, and a primary CTA button stagger into view with slight vertical translation and fade opacity.
 

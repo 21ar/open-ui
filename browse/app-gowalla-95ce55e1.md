@@ -4,7 +4,7 @@
 
 # Gowalla
 
-[Read DESIGN.md](../guides/apps/gowalla-95ce55e1/DESIGN.md)
+**Reference 2500737448** · [Read DESIGN.md](../guides/references/2500737448/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4"><img src="../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gowalla-95ce55e1.md"><strong>Gowalla</strong></a><br><a href="../browse/shots-43.md#entry-0252">Gowalla Pointers Map Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4"><img src="../library/by-app/Gowalla/shots/0250-gowalla-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gowalla-95ce55e1.md"><strong>Gowalla</strong></a><br><a href="../browse/shots-43.md#entry-0250">Gowalla Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/video.mp4"><img src="../library/by-app/Gowalla/shots/0252-gowalla-pointers-map-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gowalla-95ce55e1.md"><strong>Gowalla</strong></a><br><a href="../browse/shots-43.md#entry-1251073157">Gowalla Pointers Map Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Gowalla/shots/0250-gowalla-splash/video.mp4"><img src="../library/by-app/Gowalla/shots/0250-gowalla-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gowalla-95ce55e1.md"><strong>Gowalla</strong></a><br><a href="../browse/shots-43.md#entry-1432854068">Gowalla Splash</a></td></tr>
 </table>
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/BMG/motion/143-bmg-by-wolff-olins/video.mp4"><img src="../library/by-app/BMG/motion/143-bmg-by-wolff-olins/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-bmg-1b698d6d.md"><strong>BMG</strong></a><br><a href="../browse/motion-7.md#entry-143">BMG by Wolff Olins</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/BMG/motion/143-bmg-by-wolff-olins/video.mp4"><img src="../library/by-app/BMG/motion/143-bmg-by-wolff-olins/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-bmg-1b698d6d.md"><strong>BMG</strong></a><br><a href="../browse/motion-7.md#entry-4590815740">BMG by Wolff Olins</a></td></tr>
 </table>
 

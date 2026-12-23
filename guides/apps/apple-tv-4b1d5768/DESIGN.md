@@ -8,6 +8,8 @@
 
 Apple TV is an entertainment app for watching original shows, movies, sports, and streaming content in one place. The interactions feature vector morph animations and auto-playing video previews with background blurs.
 
+**OpenUI reference:** 2800399464
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.69 s
@@ -16,17 +18,17 @@ Apple (2) · Blur (1) · Button (1) · Card (1) · Carousel (1) · Checkmark (1)
 
 ## Input and response
 
-- [Shots 1702](../../shots/1702/DESIGN.md) · When the user taps the add-to-watchlist button, the plus (&#x27;+&#x27;) icon smoothly morphs into a checkmark (&#x27;✓&#x27;).
+- [Shots 1060580978](../../references/1060580978/DESIGN.md) · When the user taps the add-to-watchlist button, the plus (&#x27;+&#x27;) icon smoothly morphs into a checkmark (&#x27;✓&#x27;).
 
 ## Patterns to study
 
-### [Apple TV Video Preview Interaction](../../shots/0073/DESIGN.md)
+### [Apple TV Video Preview Interaction](../../references/1712892259/DESIGN.md)
 
 [<img src="../../../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/video.mp4)
 
 This interaction showcases a featured content carousel on the Apple TV mobile app. When a card is focused, it transitions from a static poster image to an auto-playing video preview. The background of the screen dynamically blurs and stretches to match the dominant colors and motion of the video, creating an immersive ambient light effect. The transition between carousel items is a smooth horizontal slide with subtle crossfading text.
 
-### [Apple TV Add to Watchlist Check Path Animation](../../shots/1702/DESIGN.md)
+### [Apple TV Add to Watchlist Check Path Animation](../../references/1060580978/DESIGN.md)
 
 [<img src="../../../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#11100E` `#676D66` `#4A4F4B`
 
 ## All examples
 
-- [Shots 1702 · Apple TV Add to Watchlist Check Path Animation](../../shots/1702/DESIGN.md) · [Video](../../../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4)
-- [Shots 0073 · Apple TV Video Preview Interaction](../../shots/0073/DESIGN.md) · [Video](../../../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/video.mp4)
+- [Shots 1060580978 · Apple TV Add to Watchlist Check Path Animation](../../references/1060580978/DESIGN.md) · [Video](../../../library/by-app/Apple%20TV/shots/1702-apple-tv-add-to-watchlist-check-path-animation/video.mp4)
+- [Shots 1712892259 · Apple TV Video Preview Interaction](../../references/1712892259/DESIGN.md) · [Video](../../../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1735)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1555450376)
 
-# Shots 1735 · Spotify 2025 Wrapped Artist Message Video
+# Shots 1555450376 · Spotify 2025 Wrapped Artist Message Video
 
 [<img src="../../../library/by-app/Spotify/shots/1735-spotify-2025-wrapped-artist-message-video/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1735-spotify-2025-wrapped-artist-message-video/video.mp4)
 

@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [Motion 134](../../motion/134/DESIGN.md) · The motion mimics the tactile experience of a keyboard, using rapid-fire text transitions and window-dragging animations to bridge the gap between a physical bakery and a digital-first brand language.
+- [Motion 4953974251](../../references/4953974251/DESIGN.md) · The motion mimics the tactile experience of a keyboard, using rapid-fire text transitions and window-dragging animations to bridge the gap between a physical bakery and a digital-first brand language.
 
 ## Patterns to study
 
-### [Tabbbb by M-N Associates](../../motion/134/DESIGN.md)
+### [Tabbbb by M-N Associates](../../references/4953974251/DESIGN.md)
 
 [<img src="../../../library/by-app/Tabbbb/motion/134-tabbbb-by-m-n-associates/image-2.png" width="184" alt="Reference">](../../../library/by-app/Tabbbb/motion/134-tabbbb-by-m-n-associates/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#98B29A` `#E1DBBC` `#625950`
 
 ## All examples
 
-- [Motion 134 · Tabbbb by M-N Associates](../../motion/134/DESIGN.md) · [Video](../../../library/by-app/Tabbbb/motion/134-tabbbb-by-m-n-associates/video.mp4)
+- [Motion 4953974251 · Tabbbb by M-N Associates](../../references/4953974251/DESIGN.md) · [Video](../../../library/by-app/Tabbbb/motion/134-tabbbb-by-m-n-associates/video.mp4)

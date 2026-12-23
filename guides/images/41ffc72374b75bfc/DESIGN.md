@@ -1,4 +1,4 @@
-# Shots 1848 · Eimi Generating Card Preview Morph Pop Scale in Sheet Animation · Poster
+# Shots 1081295109 · Eimi Generating Card Preview Morph Pop Scale in Sheet Animation · Poster
 
 <img src="../../../library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1848 · Eimi Generating Card Preview Morph Pop Scale in Sheet Animation](../../shots/1848/DESIGN.md)
+- Poster · [Shots 1081295109 · Eimi Generating Card Preview Morph Pop Scale in Sheet Animation](../../references/1081295109/DESIGN.md)
 
 The interaction begins with a blue bottom sheet displaying a &#x27;Preparing&#x27; message and a dashed card outline that wiggles slightly. Upon completion, the sheet background instantly switches from blue to white. Simultaneously, a green preview card scales up from the center of the dashed area, overshooting its final size before settling with spring physics. The &#x27;STOP&#x27; button is replaced by a &#x27;DONE&#x27; button as the final success state is revealed.
 

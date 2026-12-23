@@ -1,4 +1,4 @@
-# Shots 1232 · Starbucks Sumatra Theme Splash · Poster
+# Shots 1786433659 · Starbucks Sumatra Theme Splash · Poster
 
 <img src="../../../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1232 · Starbucks Sumatra Theme Splash](../../shots/1232/DESIGN.md)
+- Poster · [Shots 1786433659 · Starbucks Sumatra Theme Splash](../../references/1786433659/DESIGN.md)
 
 Upon app launch, a full-screen Sumatra tiger illustration slides downward out of view. This transition reveals a dark background where the Starbucks Siren logo fades and scales into the center, accompanied by product text sliding up from the bottom.
 

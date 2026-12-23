@@ -1,4 +1,4 @@
-# Shots 0919 · Apple Messages Send With Confetti Animation · Poster
+# Shots 1540527720 · Apple Messages Send With Confetti Animation · Poster
 
 <img src="../../../library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0919 · Apple Messages Send With Confetti Animation](../../shots/0919/DESIGN.md)
+- Poster · [Shots 1540527720 · Apple Messages Send With Confetti Animation](../../references/1540527720/DESIGN.md)
 
 When previewing the Confetti screen effect, a vibrant burst of multi-colored confetti particles erupts from the center of the screen. The particles cascade downwards, simulating realistic physics with varying rotation speeds, sizes, and depths. Some particles flutter and drift sideways, creating a rich, layered 3D depth effect before gently fading out at the bottom of the viewport.
 

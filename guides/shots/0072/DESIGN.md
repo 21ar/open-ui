@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [JioHotstar](../../apps/jiohotstar-60a2e001/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-0072)
+[Open UI](../../../README.md) · [JioHotstar](../../apps/jiohotstar-60a2e001/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1795211849)
 
-# Shots 0072 · Hotstar Splash
+# Shots 1795211849 · Hotstar Splash
 
 [<img src="../../../library/by-app/JioHotstar/shots/0072-hotstar-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/JioHotstar/shots/0072-hotstar-splash/video.mp4)
 

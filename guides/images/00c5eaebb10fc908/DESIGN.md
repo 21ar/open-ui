@@ -1,4 +1,4 @@
-# Shots 0927 · Apple Widget Sheet Swipes · Poster
+# Shots 1628062630 · Apple Widget Sheet Swipes · Poster
 
 <img src="../../../library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0927 · Apple Widget Sheet Swipes](../../shots/0927/DESIGN.md)
+- Poster · [Shots 1628062630 · Apple Widget Sheet Swipes](../../references/1628062630/DESIGN.md)
 
 A horizontal swipe gesture navigates through different widget options within the Apple widget configuration sheet. As the user swipes, the active widget card slides into the center with a springy snap, while the previous card slides out and scales down slightly. The descriptive text above the widget fades and slides in tandem with the swipe, and the page indicator dots at the bottom transition smoothly to reflect the current page.
 

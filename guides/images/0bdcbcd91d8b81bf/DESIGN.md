@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [Browserbase](../../apps/browserbase-43f7313d/DESIGN.md)
-- Supporting image · [Motion 114 · Browserbase by Family Style](../../motion/114/DESIGN.md)
+- Supporting image · [Motion 4079131267 · Browserbase by Family Style](../../references/4079131267/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

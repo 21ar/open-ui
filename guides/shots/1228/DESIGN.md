@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zero](../../apps/zero-afc6c457/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1228)
+[Open UI](../../../README.md) · [Zero](../../apps/zero-afc6c457/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1598232294)
 
-# Shots 1228 · Zero Fasting Setup Sequence Animation
+# Shots 1598232294 · Zero Fasting Setup Sequence Animation
 
 [<img src="../../../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/video.mp4)
 

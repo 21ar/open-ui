@@ -8,6 +8,8 @@
 
 Artifact is a news application. The interface features a pixelated logo disintegration animation on the onboarding screen.
 
+**OpenUI reference:** 2339364793
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.40 s
@@ -16,7 +18,7 @@ Icon (1) · Idle Animation (1) · Illustration (1) · Intro (1) · Logo (1) · M
 
 ## Patterns to study
 
-### [Artifact Splash](../../shots/0051/DESIGN.md)
+### [Artifact Splash](../../references/1732843645/DESIGN.md)
 
 [<img src="../../../library/by-app/Artifact/shots/0051-artifact-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#151316` `#726F73`
 
 ## All examples
 
-- [Shots 0051 · Artifact Splash](../../shots/0051/DESIGN.md) · [Video](../../../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4)
+- [Shots 1732843645 · Artifact Splash](../../references/1732843645/DESIGN.md) · [Video](../../../library/by-app/Artifact/shots/0051-artifact-splash/video.mp4)

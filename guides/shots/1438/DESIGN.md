@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1438)
+[Open UI](../../../README.md) · [Google Photos](../../apps/google-photos-08d5a76a/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1230323638)
 
-# Shots 1438 · Google Photos Infinite Wiggly Circular Progress
+# Shots 1230323638 · Google Photos Infinite Wiggly Circular Progress
 
 [<img src="../../../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/video.mp4)
 

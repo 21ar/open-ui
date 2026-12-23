@@ -1,4 +1,4 @@
-# Shots 1990 · Grok Connect Tools Logo Carousel Spin Animation · Poster
+# Shots 1903072079 · Grok Connect Tools Logo Carousel Spin Animation · Poster
 
 <img src="../../../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1990 · Grok Connect Tools Logo Carousel Spin Animation](../../shots/1990/DESIGN.md)
+- Poster · [Shots 1903072079 · Grok Connect Tools Logo Carousel Spin Animation](../../references/1903072079/DESIGN.md)
 
 In the Grok app&#x27;s tool connection bottom sheet, a set of app logos (Gmail, Notion, GitHub, Google Drive) continuously rotates in a 3D-like orbital carousel. The logos scale up and gain full opacity as they move to the foreground, and shrink and fade slightly as they recede into the background, creating a sense of depth and active integration.
 

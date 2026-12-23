@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Calculator](../../apps/not-boring-calculator-430043ca/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0287)
+[Open UI](../../../README.md) · [Not Boring Calculator](../../apps/not-boring-calculator-430043ca/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1858910455)
 
-# Shots 0287 · Not Boring Calculator Interaction
+# Shots 1858910455 · Not Boring Calculator Interaction
 
 [<img src="../../../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/video.mp4)
 

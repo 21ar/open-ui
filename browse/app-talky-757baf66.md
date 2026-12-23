@@ -4,7 +4,7 @@
 
 # Talky
 
-[Read DESIGN.md](../guides/apps/talky-757baf66/DESIGN.md)
+**Reference 2235718882** · [Read DESIGN.md](../guides/references/2235718882/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4"><img src="../library/by-app/Talky/shots/0397-talky-swipes-tutorial/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-talky-757baf66.md"><strong>Talky</strong></a><br><a href="../browse/shots-47.md#entry-0397">Talky Swipes Tutorial</a></td><td width="33%" valign="top"><a href="../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4"><img src="../library/by-app/Talky/shots/0396-talky-onboarding-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-talky-757baf66.md"><strong>Talky</strong></a><br><a href="../browse/shots-47.md#entry-0396">Talky Onboarding Swipes</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4"><img src="../library/by-app/Talky/shots/0397-talky-swipes-tutorial/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-talky-757baf66.md"><strong>Talky</strong></a><br><a href="../browse/shots-47.md#entry-1935755279">Talky Swipes Tutorial</a></td><td width="33%" valign="top"><a href="../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4"><img src="../library/by-app/Talky/shots/0396-talky-onboarding-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-talky-757baf66.md"><strong>Talky</strong></a><br><a href="../browse/shots-47.md#entry-1191310570">Talky Onboarding Swipes</a></td></tr>
 </table>
 

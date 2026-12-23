@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Numo](../../apps/numo-21c064b0/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1123)
+[Open UI](../../../README.md) · [Numo](../../apps/numo-21c064b0/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1341175694)
 
-# Shots 1123 · Numo Task Complete Animation
+# Shots 1341175694 · Numo Task Complete Animation
 
 [<img src="../../../library/by-app/Numo/shots/1123-numo-task-complete-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Numo/shots/1123-numo-task-complete-animation/video.mp4)
 

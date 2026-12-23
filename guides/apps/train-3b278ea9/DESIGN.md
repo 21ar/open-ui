@@ -8,6 +8,8 @@
 
 Train is a fitness coach that tracks gym workouts automatically using motion sensors on your watch. Its interactions use looping instructional animations inside bottom sheets and horizontal swipe carousels.
 
+**OpenUI reference:** 2521354477
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 5.10 s
@@ -16,24 +18,24 @@ Bottom Sheet (2) · Onboarding (2) · Slide (2) · Swipe (2) · Workout (2) · C
 
 ## Input and response
 
-- [Shots 0538](../../shots/0538/DESIGN.md) · In this workout tracking app, users swipe horizontally to cycle through different muscle groups.
-- [Shots 0540](../../shots/0540/DESIGN.md) · Upon opening the unlogged sets bottom sheet, an educational tooltip displays a looping animation that guides the user on how to log a set.
+- [Shots 1643010002](../../references/1643010002/DESIGN.md) · In this workout tracking app, users swipe horizontally to cycle through different muscle groups.
+- [Shots 1385526326](../../references/1385526326/DESIGN.md) · Upon opening the unlogged sets bottom sheet, an educational tooltip displays a looping animation that guides the user on how to log a set.
 
 ## Patterns to study
 
-### [Train Workout Recovery Graph](../../shots/0538/DESIGN.md)
+### [Train Workout Recovery Graph](../../references/1643010002/DESIGN.md)
 
 [<img src="../../../library/by-app/Train/shots/0538-train-workout-recovery-graph/image-0.png" width="184" alt="Reference">](../../../library/by-app/Train/shots/0538-train-workout-recovery-graph/video.mp4)
 
 In this workout tracking app, users swipe horizontally to cycle through different muscle groups. Each swipe transitions to a new card featuring a circular recovery graph. As the new card enters, the circular progress bar dynamically draws itself to the corresponding percentage, changing color from green (fully recovered) to orange and red (needs recovery). Simultaneously, the background gradient shifts color to match the recovery state, and the text elements crossfade and slide into place, creating a highly responsive and visually cohesive tracking experience.
 
-### [Train Swipe to Log Set Tooltip](../../shots/0540/DESIGN.md)
+### [Train Swipe to Log Set Tooltip](../../references/1385526326/DESIGN.md)
 
 [<img src="../../../library/by-app/Train/shots/0540-train-swipe-to-log-set-tooltip/image-0.png" width="184" alt="Reference">](../../../library/by-app/Train/shots/0540-train-swipe-to-log-set-tooltip/video.mp4)
 
 Upon opening the unlogged sets bottom sheet, an educational tooltip displays a looping animation that guides the user on how to log a set. The animation simulates a swipe-to-log gesture, showing a green checkmark button sliding smoothly from left to right across a workout set row. As it slides, it reveals a green success state, teaching the user the physical gesture required in the main workout interface.
 
-### [Train Shake to Report Bug Animation](../../shots/1081/DESIGN.md)
+### [Train Shake to Report Bug Animation](../../references/1365528239/DESIGN.md)
 
 [<img src="../../../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#F0F0F0` `#272528` `#BCCFBE`
 
 ## All examples
 
-- [Shots 1081 · Train Shake to Report Bug Animation](../../shots/1081/DESIGN.md) · [Video](../../../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/video.mp4)
-- [Shots 0540 · Train Swipe to Log Set Tooltip](../../shots/0540/DESIGN.md) · [Video](../../../library/by-app/Train/shots/0540-train-swipe-to-log-set-tooltip/video.mp4)
-- [Shots 0538 · Train Workout Recovery Graph](../../shots/0538/DESIGN.md) · [Video](../../../library/by-app/Train/shots/0538-train-workout-recovery-graph/video.mp4)
+- [Shots 1365528239 · Train Shake to Report Bug Animation](../../references/1365528239/DESIGN.md) · [Video](../../../library/by-app/Train/shots/1081-train-shake-to-report-bug-animation/video.mp4)
+- [Shots 1385526326 · Train Swipe to Log Set Tooltip](../../references/1385526326/DESIGN.md) · [Video](../../../library/by-app/Train/shots/0540-train-swipe-to-log-set-tooltip/video.mp4)
+- [Shots 1643010002 · Train Workout Recovery Graph](../../references/1643010002/DESIGN.md) · [Video](../../../library/by-app/Train/shots/0538-train-workout-recovery-graph/video.mp4)

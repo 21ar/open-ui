@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2056)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1129711171)
 
-# Shots 2056 · X Create New Folder Sheet Interaction
+# Shots 1129711171 · X Create New Folder Sheet Interaction
 
 [<img src="../../../library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/2056-x-create-new-folder-sheet-interaction/video.mp4)
 

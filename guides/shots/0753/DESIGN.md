@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0753)
+[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1499201736)
 
-# Shots 0753 · Mist Messy Switch Interaction
+# Shots 1499201736 · Mist Messy Switch Interaction
 
 [<img src="../../../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mist/shots/0753-mist-messy-switch-interaction/video.mp4)
 

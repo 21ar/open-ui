@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1462)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1262971527)
 
-# Shots 1462 · Swiggy Juspay Auto Submit Button Progress Interaction
+# Shots 1262971527 · Swiggy Juspay Auto Submit Button Progress Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1462-swiggy-juspay-auto-submit-button-progress-interaction/video.mp4)
 

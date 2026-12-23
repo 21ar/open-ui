@@ -1,4 +1,4 @@
-# App Sites 025 · Apple Watch Morph Transition · Poster
+# App Sites 3035380924 · Apple Watch Morph Transition · Poster
 
 <img src="../../../library/by-app/Apple/appsites/025-apple-watch-morph-transition/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 025 · Apple Watch Morph Transition](../../appsites/025/DESIGN.md)
+- Poster · [App Sites 3035380924 · Apple Watch Morph Transition](../../references/3035380924/DESIGN.md)
 
 On Apple&#x27;s product landing page, a dynamic illustration featuring the Apple Watch Series 11 animates to highlight safety features. The initial watch face showing emergency call options rotates subtly in 3D space as a second watch frame glides out from behind it, showcasing the Fall Detection UI. The spatial displacement and depth transition create a polished multi-layered showcase of hardware and software.
 

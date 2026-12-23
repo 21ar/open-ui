@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0933)
+[Open UI](../../../README.md) · [Clear](../../apps/clear-719ea396/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1889047730)
 
-# Shots 0933 · Clear Support Mail Sheet Interaction
+# Shots 1889047730 · Clear Support Mail Sheet Interaction
 
 [<img src="../../../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Find My](../../apps/find-my-d0b5d1c1/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1893)
+[Open UI](../../../README.md) · [Find My](../../apps/find-my-d0b5d1c1/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1200150588)
 
-# Shots 1893 · Apple Find My Finding AirPods Case Gyroscope
+# Shots 1200150588 · Apple Find My Finding AirPods Case Gyroscope
 
 [<img src="../../../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/video.mp4)
 

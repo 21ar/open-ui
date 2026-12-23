@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Study Snacks](../../apps/study-snacks-ddc56215/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0293)
+[Open UI](../../../README.md) · [Study Snacks](../../apps/study-snacks-ddc56215/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1955065080)
 
-# Shots 0293 · Study Snacks Shop Interaction
+# Shots 1955065080 · Study Snacks Shop Interaction
 
 [<img src="../../../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/video.mp4)
 

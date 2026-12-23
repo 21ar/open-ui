@@ -14,11 +14,11 @@ Digital (1) · Editorial (1) · Identity (1) · Logo (1) · Minimalist (1) · Mo
 
 ## Input and response
 
-- [Motion 135](../../motion/135/DESIGN.md) · The motion showcase highlights a warm, memory-centric brand through vertical scrolling photo collages and clean, editorial typography.
+- [Motion 4285164902](../../references/4285164902/DESIGN.md) · The motion showcase highlights a warm, memory-centric brand through vertical scrolling photo collages and clean, editorial typography.
 
 ## Patterns to study
 
-### [Neveo by Nemesis Studio](../../motion/135/DESIGN.md)
+### [Neveo by Nemesis Studio](../../references/4285164902/DESIGN.md)
 
 [<img src="../../../library/by-app/Neveo/motion/135-neveo-by-nemesis-studio/image-1.png" width="184" alt="Reference">](../../../library/by-app/Neveo/motion/135-neveo-by-nemesis-studio/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F0ECE6` `#5E7671` `#AAA39B`
 
 ## All examples
 
-- [Motion 135 · Neveo by Nemesis Studio](../../motion/135/DESIGN.md) · [Video](../../../library/by-app/Neveo/motion/135-neveo-by-nemesis-studio/video.mp4)
+- [Motion 4285164902 · Neveo by Nemesis Studio](../../references/4285164902/DESIGN.md) · [Video](../../../library/by-app/Neveo/motion/135-neveo-by-nemesis-studio/video.mp4)

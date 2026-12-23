@@ -1,4 +1,4 @@
-# Shots 1746 · Atlys Roadmap Path Animation · Poster
+# Shots 1487478210 · Atlys Roadmap Path Animation · Poster
 
 <img src="../../../library/by-app/Atlys/shots/1746-atlys-roadmap-path-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1746 · Atlys Roadmap Path Animation](../../shots/1746/DESIGN.md)
+- Poster · [Shots 1487478210 · Atlys Roadmap Path Animation](../../references/1487478210/DESIGN.md)
 
 Upon selecting a travel date option, the application transitions to a personalized roadmap screen. A vertical timeline path smoothly draws itself downward, sequentially revealing numbered milestones with a subtle fade and slide animation. As the animation progresses, the screen automatically scrolls to keep the active drawing tip in view. Finally, a sticky &#x27;Continue&#x27; button slides up from the bottom, after which the user can freely scroll through the completed timeline.
 

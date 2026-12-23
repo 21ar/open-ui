@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Twodos](../../apps/twodos-b96cca6e/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0369)
+[Open UI](../../../README.md) · [Twodos](../../apps/twodos-b96cca6e/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1807617089)
 
-# Shots 0369 · Twodos Slide to Unlock Interaction
+# Shots 1807617089 · Twodos Slide to Unlock Interaction
 
 [<img src="../../../library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/video.mp4)
 

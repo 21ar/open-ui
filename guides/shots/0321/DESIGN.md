@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0321)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1266568882)
 
-# Shots 0321 · Amie Todo Actions
+# Shots 1266568882 · Amie Todo Actions
 
 [<img src="../../../library/by-app/Amie/shots/0321-amie-todo-actions/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0321-amie-todo-actions/video.mp4)
 

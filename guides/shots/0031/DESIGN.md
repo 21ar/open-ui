@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ElevenReader](../../apps/elevenreader-e0742d4c/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0031)
+[Open UI](../../../README.md) · [ElevenReader](../../apps/elevenreader-e0742d4c/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1475049737)
 
-# Shots 0031 · ElevenLabs Reader Splash
+# Shots 1475049737 · ElevenLabs Reader Splash
 
 [<img src="../../../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4)
 

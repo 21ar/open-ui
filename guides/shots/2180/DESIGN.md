@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2180)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1008909684)
 
-# Shots 2180 · Swiggy Gourmet Header Dish Carousel Animation
+# Shots 1008909684 · Swiggy Gourmet Header Dish Carousel Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/2180-swiggy-gourmet-header-dish-carousel-animation/video.mp4)
 

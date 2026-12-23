@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1586)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1875271590)
 
-# Shots 1586 · Swiggy Purchased Loader to Check Mark Animation
+# Shots 1875271590 · Swiggy Purchased Loader to Check Mark Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/video.mp4)
 

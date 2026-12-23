@@ -4,7 +4,7 @@
 
 # Marriott Bonvoy
 
-[Read DESIGN.md](../guides/apps/marriott-bonvoy-dbbf8c3a/DESIGN.md)
+**Reference 2507295666** · [Read DESIGN.md](../guides/references/2507295666/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4"><img src="../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marriott-bonvoy-dbbf8c3a.md"><strong>Marriott Bonvoy</strong></a><br><a href="../browse/shots-14.md#entry-0737">Marriott Bonvoy Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4"><img src="../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marriott-bonvoy-dbbf8c3a.md"><strong>Marriott Bonvoy</strong></a><br><a href="../browse/shots-14.md#entry-1436237587">Marriott Bonvoy Splash</a></td></tr>
 </table>
 

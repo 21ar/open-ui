@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0098)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1397339491)
 
-# Shots 0098 · Apple Music Play Pause Interaction
+# Shots 1397339491 · Apple Music Play Pause Interaction
 
 [<img src="../../../library/by-app/Music/shots/0098-apple-music-play-pause-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/0098-apple-music-play-pause-interaction/video.mp4)
 

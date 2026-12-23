@@ -1,4 +1,4 @@
-# Shots 0391 · Riveo Pricing Sheet · Poster
+# Shots 1046086833 · Riveo Pricing Sheet · Poster
 
 <img src="../../../library/by-app/Riveo/shots/0391-riveo-pricing-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0391 · Riveo Pricing Sheet](../../shots/0391/DESIGN.md)
+- Poster · [Shots 1046086833 · Riveo Pricing Sheet](../../references/1046086833/DESIGN.md)
 
 The pricing sheet displays subscription options over a dynamic, cinematic background. The background consists of high-quality video clips that seamlessly crossfade into one another, showcasing the app&#x27;s creative capabilities. The foreground UI elements, including the Apple Design Award badge, rating stars, trial toggle, and the primary &#x27;Start Free Trial&#x27; button, remain static and highly legible on top, aided by a dark gradient overlay that softens the video background.
 

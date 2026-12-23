@@ -1,4 +1,4 @@
-# Shots 1535 · Gentler Streak Steps Fill Pulse Animation · Poster
+# Shots 1611720064 · Gentler Streak Steps Fill Pulse Animation · Poster
 
 <img src="../../../library/by-app/Gentler%20Streak/shots/1535-gentler-streak-steps-fill-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1535 · Gentler Streak Steps Fill Pulse Animation](../../shots/1535/DESIGN.md)
+- Poster · [Shots 1611720064 · Gentler Streak Steps Fill Pulse Animation](../../references/1611720064/DESIGN.md)
 
 This interaction visualizes daily step progress through a large, vibrant circular element. The orange fill exhibits a gentle, rhythmic pulsing motion that mimics breathing or a heartbeat. The edges of the fill have a soft, slightly blurred quality, and the internal footprint icons remain centered while the background liquid subtly shifts and scales. This creates a sense of life and activity within the health tracking data, making a static metric feel dynamic.
 

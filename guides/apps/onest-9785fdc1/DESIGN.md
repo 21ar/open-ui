@@ -14,7 +14,7 @@ Black (1) · Bottle (1) · Colourful (1) · Consumer Brands (1) · Food (1) · G
 
 ## Patterns to study
 
-### [Onest by BR*Studio](../../motion/137/DESIGN.md)
+### [Onest by BR*Studio](../../references/4871256298/DESIGN.md)
 
 [<img src="../../../library/by-app/Onest/motion/137-onest-by-br-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Onest/motion/137-onest-by-br-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FEFEFE` `#4D2824` `#CBB7A9`
 
 ## All examples
 
-- [Motion 137 · Onest by BR*Studio](../../motion/137/DESIGN.md) · [Video](../../../library/by-app/Onest/motion/137-onest-by-br-studio/video.mp4)
+- [Motion 4871256298 · Onest by BR*Studio](../../references/4871256298/DESIGN.md) · [Video](../../../library/by-app/Onest/motion/137-onest-by-br-studio/video.mp4)

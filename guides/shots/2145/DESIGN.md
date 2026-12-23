@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2145)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1725869030)
 
-# Shots 2145 · Plasma Flags Infinite Path Rotation Animation
+# Shots 1725869030 · Plasma Flags Infinite Path Rotation Animation
 
 [<img src="../../../library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/video.mp4)
 

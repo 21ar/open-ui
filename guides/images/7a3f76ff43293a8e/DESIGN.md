@@ -1,4 +1,4 @@
-# Shots 2043 · Monogram Pulse Sweep Chat Response Reveal Interaction · Poster
+# Shots 1248673741 · Monogram Pulse Sweep Chat Response Reveal Interaction · Poster
 
 <img src="../../../library/by-app/Monogram/shots/2043-monogram-pulse-sweep-chat-response-reveal-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2043 · Monogram Pulse Sweep Chat Response Reveal Interaction](../../shots/2043/DESIGN.md)
+- Poster · [Shots 1248673741 · Monogram Pulse Sweep Chat Response Reveal Interaction](../../references/1248673741/DESIGN.md)
 
 Upon tapping a suggested question card, the interface initiates a loading state within the bottom mic pill. A soft, translucent pulse sweep effect then washes across the screen from the top-left, acting as a transition mask to clear the previous view. Simultaneously, the compact floating mic pill at the bottom expands horizontally to transform into a three-button dock containing a plus icon, the microphone, and a chat bubble icon. The new chat response content then slides up from the bottom with a subtle staggered entry for text blocks and iconography, creating a seamless transition from query to answer.
 

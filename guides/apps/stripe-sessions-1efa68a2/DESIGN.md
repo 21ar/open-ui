@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 053](../../appsites/053/DESIGN.md) · Cards shift depth and tilt dynamically based on swipe gesture distance before snapping cleanly into focus.
+- [App Sites 3248833128](../../references/3248833128/DESIGN.md) · Cards shift depth and tilt dynamically based on swipe gesture distance before snapping cleanly into focus.
 
 ## Patterns to study
 
-### [Stripe Sessions Speakers Card Swipe Tilt Interaction](../../appsites/053/DESIGN.md)
+### [Stripe Sessions Speakers Card Swipe Tilt Interaction](../../references/3248833128/DESIGN.md)
 
 [<img src="../../../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F4F2F3` `#C4BEC6` `#EEECEE`
 
 ## All examples
 
-- [App Sites 053 · Stripe Sessions Speakers Card Swipe Tilt Interaction](../../appsites/053/DESIGN.md) · [Video](../../../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4)
+- [App Sites 3248833128 · Stripe Sessions Speakers Card Swipe Tilt Interaction](../../references/3248833128/DESIGN.md) · [Video](../../../library/by-app/Stripe%20Sessions/appsites/053-stripe-sessions-speakers-card-swipe-tilt-interaction/video.mp4)

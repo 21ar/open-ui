@@ -1,4 +1,4 @@
-# Shots 1385 · Family Stealth Mode Shimmer Effect Interaction · Poster
+# Shots 1797695740 · Family Stealth Mode Shimmer Effect Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1385 · Family Stealth Mode Shimmer Effect Interaction](../../shots/1385/DESIGN.md)
+- Poster · [Shots 1797695740 · Family Stealth Mode Shimmer Effect Interaction](../../references/1797695740/DESIGN.md)
 
 This interaction demonstrates a stealth mode for a financial application. When the user taps the main balance, all sensitive numerical data, including the total balance and individual asset holdings, instantly transitions into masked asterisks. A continuous shimmer effect sweeps across the masked text to indicate the hidden state. Tapping again reveals the original values with a clean crossfade, ensuring the user&#x27;s financial privacy is easily manageable without leaving the main screen.
 

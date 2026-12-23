@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [1Password](../../apps/1password-08bc4be4/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0057)
+[Open UI](../../../README.md) · [1Password](../../apps/1password-08bc4be4/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1932119436)
 
-# Shots 0057 · 1Password Watchtower Meter
+# Shots 1932119436 · 1Password Watchtower Meter
 
 [<img src="../../../library/by-app/1Password/shots/0057-1password-watchtower-meter/image-0.png" width="260" alt="Reference">](../../../library/by-app/1Password/shots/0057-1password-watchtower-meter/video.mp4)
 

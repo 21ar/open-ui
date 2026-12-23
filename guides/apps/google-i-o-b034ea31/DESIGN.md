@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Google I/O by Little Troop](../../motion/074/DESIGN.md)
+### [Google I/O by Little Troop](../../references/4446505399/DESIGN.md)
 
 [<img src="../../../library/by-app/Google%20I-O/motion/074-google-i-o-by-little-troop/image-2.png" width="184" alt="Reference">](../../../library/by-app/Google%20I-O/motion/074-google-i-o-by-little-troop/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FCFCFC` `#FAB710` `#EBEBEB`
 
 ## All examples
 
-- [Motion 074 · Google I/O by Little Troop](../../motion/074/DESIGN.md) · [Video](../../../library/by-app/Google%20I-O/motion/074-google-i-o-by-little-troop/video.mp4)
+- [Motion 4446505399 · Google I/O by Little Troop](../../references/4446505399/DESIGN.md) · [Video](../../../library/by-app/Google%20I-O/motion/074-google-i-o-by-little-troop/video.mp4)

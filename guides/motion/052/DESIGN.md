@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [PayPal](../../apps/paypal-559ef554/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-052)
+[Open UI](../../../README.md) · [PayPal](../../apps/paypal-559ef554/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4740421785)
 
-# Motion 052 · PayPal by Pentagram
+# Motion 4740421785 · PayPal by Pentagram
 
 [<img src="../../../library/by-app/PayPal/motion/052-paypal-by-pentagram/image-2.png" width="260" alt="Reference">](../../../library/by-app/PayPal/motion/052-paypal-by-pentagram/video.mp4)
 

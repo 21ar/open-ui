@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Things 3](../../apps/things-3-27b318a2/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0775)
+[Open UI](../../../README.md) · [Things 3](../../apps/things-3-27b318a2/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1041588153)
 
-# Shots 0775 · Things 3 Intro Logo Animation
+# Shots 1041588153 · Things 3 Intro Logo Animation
 
 [<img src="../../../library/by-app/Things%203/shots/0775-things-3-intro-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Things%203/shots/0775-things-3-intro-logo-animation/video.mp4)
 

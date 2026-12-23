@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [De Koffiejongens by Never Thought Studio](../../motion/089/DESIGN.md)
+### [De Koffiejongens by Never Thought Studio](../../references/4367267234/DESIGN.md)
 
 [<img src="../../../library/by-app/De%20Koffiejongens/motion/089-de-koffiejongens-by-never-thought-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/De%20Koffiejongens/motion/089-de-koffiejongens-by-never-thought-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#542C2F` `#F3D6E5` `#D0C6DA`
 
 ## All examples
 
-- [Motion 089 · De Koffiejongens by Never Thought Studio](../../motion/089/DESIGN.md) · [Video](../../../library/by-app/De%20Koffiejongens/motion/089-de-koffiejongens-by-never-thought-studio/video.mp4)
+- [Motion 4367267234 · De Koffiejongens by Never Thought Studio](../../references/4367267234/DESIGN.md) · [Video](../../../library/by-app/De%20Koffiejongens/motion/089-de-koffiejongens-by-never-thought-studio/video.mp4)

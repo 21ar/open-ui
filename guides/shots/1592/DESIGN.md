@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Housewarming!](../../apps/housewarming-a583557c/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1592)
+[Open UI](../../../README.md) · [Housewarming!](../../apps/housewarming-a583557c/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1675133507)
 
-# Shots 1592 · Housewarming! Splash
+# Shots 1675133507 · Housewarming! Splash
 
 [<img src="../../../library/by-app/Housewarming%21/shots/1592-housewarming-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Housewarming%21/shots/1592-housewarming-splash/video.mp4)
 

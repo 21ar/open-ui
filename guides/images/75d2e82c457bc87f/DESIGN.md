@@ -1,4 +1,4 @@
-# Shots 0067 · Arc Search AI Generation Loader · Poster
+# Shots 1024906453 · Arc Search AI Generation Loader · Poster
 
 <img src="../../../library/by-app/Arc%20Search/shots/0067-arc-search-ai-generation-loader/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0067 · Arc Search AI Generation Loader](../../shots/0067/DESIGN.md)
+- Poster · [Shots 1024906453 · Arc Search AI Generation Loader](../../references/1024906453/DESIGN.md)
 
 Upon triggering an AI search query, the keyboard dismisses and the interface transitions into a full-screen, fluid gradient of deep blues, purples, and magentas. The gradient dynamically morphs and pulses to represent active processing. Progress text (&#x27;Reading 6 web pages&#x27;) fades in, accompanied by a staggered list of source URLs that gently scroll and fade. Once the generation is complete, the colorful loader smoothly fades out as the structured, card-based search results slide up into view.
 

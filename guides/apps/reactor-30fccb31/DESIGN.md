@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Reactor by Lovework Studio](../../motion/042/DESIGN.md)
+### [Reactor by Lovework Studio](../../references/4898517958/DESIGN.md)
 
 [<img src="../../../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#030303` `#BBB69A` `#2F2D28`
 
 ## All examples
 
-- [Motion 042 · Reactor by Lovework Studio](../../motion/042/DESIGN.md) · [Video](../../../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/video.mp4)
+- [Motion 4898517958 · Reactor by Lovework Studio](../../references/4898517958/DESIGN.md) · [Video](../../../library/by-app/Reactor/motion/042-reactor-by-lovework-studio/video.mp4)

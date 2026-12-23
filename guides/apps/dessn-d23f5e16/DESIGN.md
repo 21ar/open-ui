@@ -14,7 +14,7 @@ Book (1) · Colourful (1) · Envelope (1) · Identity (1) · Illustration (1) ·
 
 ## Patterns to study
 
-### [Dessn by HEX](../../motion/129/DESIGN.md)
+### [Dessn by HEX](../../references/4227035022/DESIGN.md)
 
 [<img src="../../../library/by-app/Dessn/motion/129-dessn-by-hex/image-2.png" width="184" alt="Reference">](../../../library/by-app/Dessn/motion/129-dessn-by-hex/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F2F0E4` `#108B4B` `#F1EFE3`
 
 ## All examples
 
-- [Motion 129 · Dessn by HEX](../../motion/129/DESIGN.md) · [Video](../../../library/by-app/Dessn/motion/129-dessn-by-hex/video.mp4)
+- [Motion 4227035022 · Dessn by HEX](../../references/4227035022/DESIGN.md) · [Video](../../../library/by-app/Dessn/motion/129-dessn-by-hex/video.mp4)

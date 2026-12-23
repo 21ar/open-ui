@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 069](../../appsites/069/DESIGN.md) · On the Avara mobile website grid, tapping any of the four brand/product sticker icons triggers a fluid focus transition.
+- [App Sites 3818276127](../../references/3818276127/DESIGN.md) · On the Avara mobile website grid, tapping any of the four brand/product sticker icons triggers a fluid focus transition.
 
 ## Patterns to study
 
-### [Avara Product Tap Scale Sheet Info Transition](../../appsites/069/DESIGN.md)
+### [Avara Product Tap Scale Sheet Info Transition](../../references/3818276127/DESIGN.md)
 
 [<img src="../../../library/by-app/Avara/appsites/069-avara-product-tap-scale-sheet-info-transition/image-1.png" width="184" alt="Reference">](../../../library/by-app/Avara/appsites/069-avara-product-tap-scale-sheet-info-transition/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#000000` `#030202` `#040404`
 
 ## All examples
 
-- [App Sites 069 · Avara Product Tap Scale Sheet Info Transition](../../appsites/069/DESIGN.md) · [Video](../../../library/by-app/Avara/appsites/069-avara-product-tap-scale-sheet-info-transition/video.mp4)
+- [App Sites 3818276127 · Avara Product Tap Scale Sheet Info Transition](../../references/3818276127/DESIGN.md) · [Video](../../../library/by-app/Avara/appsites/069-avara-product-tap-scale-sheet-info-transition/video.mp4)

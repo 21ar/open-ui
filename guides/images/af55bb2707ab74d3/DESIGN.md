@@ -1,4 +1,4 @@
-# Shots 1365 · Family Button to Sheet Button Morph Interaction · Poster
+# Shots 1911637659 · Family Button to Sheet Button Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1365-family-button-to-sheet-button-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1365 · Family Button to Sheet Button Morph Interaction](../../shots/1365/DESIGN.md)
+- Poster · [Shots 1911637659 · Family Button to Sheet Button Morph Interaction](../../references/1911637659/DESIGN.md)
 
 When the user taps the &#x27;Continue&#x27; button, the button&#x27;s shape expands and morphs into a centered modal dialog. This transition creates a seamless connection between the trigger and the resulting confirmation step. The background content is dimmed with a scrim, while the modal&#x27;s internal elements, including a warning icon, text, and secondary buttons, fade and slide into place with a subtle stagger. The motion is driven by spring physics, providing a responsive and high-quality feel characteristic of premium iOS applications.
 

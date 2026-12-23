@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mews/motion/011-mews-by-koto/video.mp4"><img src="../library/by-app/Mews/motion/011-mews-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-mews-99a29491.md"><strong>Mews</strong></a><br><a href="../browse/motion-9.md#entry-011">Mews by Koto</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mews/motion/011-mews-by-koto/video.mp4"><img src="../library/by-app/Mews/motion/011-mews-by-koto/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-mews-99a29491.md"><strong>Mews</strong></a><br><a href="../browse/motion-9.md#entry-4794935427">Mews by Koto</a></td></tr>
 </table>
 

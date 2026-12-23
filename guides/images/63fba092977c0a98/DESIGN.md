@@ -1,4 +1,4 @@
-# Shots 0431 · Nike Run Club Watch End Workout · Poster
+# Shots 1344618804 · Nike Run Club Watch End Workout · Poster
 
 <img src="../../../library/by-app/Nike%20Run%20Club/shots/0431-nike-run-club-watch-end-workout/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0431 · Nike Run Club Watch End Workout](../../shots/0431/DESIGN.md)
+- Poster · [Shots 1344618804 · Nike Run Club Watch End Workout](../../references/1344618804/DESIGN.md)
 
 The interaction begins with an active workout screen on Apple Watch. Swiping from left to right transitions to the pause menu, displaying prominent stop and resume buttons. Tapping the stop button triggers a bold, full-screen motivational message (&#x27;CRUSHED IT. HUNGRY FOR MORE?&#x27;) that fades in and out. This is followed by the post-run summary screen, which smoothly slides up from the bottom. The user then scrolls down through detailed run statistics including distance, pace, time, calories, and heart rate using standard watchOS scroll physics, ending with a &#x27;Done&#x27; button.
 

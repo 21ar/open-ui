@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1903)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1511792884)
 
-# Shots 1903 · CRED Swipe Unlock BG Scale Interaction
+# Shots 1511792884 · CRED Swipe Unlock BG Scale Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1903-cred-swipe-unlock-bg-scale-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1903-cred-swipe-unlock-bg-scale-interaction/video.mp4)
 

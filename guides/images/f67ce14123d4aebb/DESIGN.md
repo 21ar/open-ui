@@ -1,4 +1,4 @@
-# Shots 0199 · Airchat Audio View · Poster
+# Shots 1996783893 · Airchat Audio View · Poster
 
 <img src="../../../library/by-app/Airchat/shots/0199-airchat-audio-view/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0199 · Airchat Audio View](../../shots/0199/DESIGN.md)
+- Poster · [Shots 1996783893 · Airchat Audio View](../../references/1996783893/DESIGN.md)
 
 Tapping a feed card triggers a seamless morph transition into a full-screen audio player. The player auto-scrolls vertically through messages, displaying active waveforms. The background dynamically shifts between vibrant gradients matching each speaker, then shrinks back into the feed upon collapse.
 

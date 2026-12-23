@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1258)
+[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1301990984)
 
-# Shots 1258 · Finma Splash
+# Shots 1301990984 · Finma Splash
 
 [<img src="../../../library/by-app/Finma/shots/1258-finma-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Finma/shots/1258-finma-splash/video.mp4)
 

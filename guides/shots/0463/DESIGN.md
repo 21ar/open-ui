@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Open](../../apps/open-cf9b7706/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0463)
+[Open UI](../../../README.md) · [Open](../../apps/open-cf9b7706/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1265225544)
 
-# Shots 0463 · Open Enable Notifications Step
+# Shots 1265225544 · Open Enable Notifications Step
 
 [<img src="../../../library/by-app/Open/shots/0463-open-enable-notifications-step/image-0.png" width="260" alt="Reference">](../../../library/by-app/Open/shots/0463-open-enable-notifications-step/video.mp4)
 

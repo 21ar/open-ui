@@ -1,4 +1,4 @@
-# Shots 0326 · Amie Calendar View Picker Sheet · Poster
+# Shots 1551272824 · Amie Calendar View Picker Sheet · Poster
 
 <img src="../../../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0326 · Amie Calendar View Picker Sheet](../../shots/0326/DESIGN.md)
+- Poster · [Shots 1551272824 · Amie Calendar View Picker Sheet](../../references/1551272824/DESIGN.md)
 
 The interaction begins with a bottom sheet being pulled up to reveal additional calendar settings. Within this sheet, a segmented picker allows the user to choose between &#x27;Daily&#x27; and &#x27;Weekly&#x27; views. Tapping &#x27;Weekly&#x27; animates the selection capsule with a smooth slide, which immediately triggers the bottom sheet to slide back down and collapse, returning focus to the updated calendar grid.
 

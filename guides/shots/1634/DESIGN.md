@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fuse](../../apps/fuse-cdc25e51/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1634)
+[Open UI](../../../README.md) · [Fuse](../../apps/fuse-cdc25e51/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1266820628)
 
-# Shots 1634 · Fuse Delete Wallet Sheet Checkbox Interaction
+# Shots 1266820628 · Fuse Delete Wallet Sheet Checkbox Interaction
 
 [<img src="../../../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fuse/shots/1634-fuse-delete-wallet-sheet-checkbox-interaction/video.mp4)
 

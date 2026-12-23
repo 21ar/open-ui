@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atlys](../../apps/atlys-d469310d/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1717)
+[Open UI](../../../README.md) · [Atlys](../../apps/atlys-d469310d/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1101046437)
 
-# Shots 1717 · Atlys Infinity Scroll Story Animation
+# Shots 1101046437 · Atlys Infinity Scroll Story Animation
 
 [<img src="../../../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/video.mp4)
 

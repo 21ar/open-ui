@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1916)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1574176220)
 
-# Shots 1916 · CRED Induslnd Credit Card Swipe 3D Snap Interaction
+# Shots 1574176220 · CRED Induslnd Credit Card Swipe 3D Snap Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1916-cred-induslnd-credit-card-swipe-3d-snap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1916-cred-induslnd-credit-card-swipe-3d-snap-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1171 · Threads Add Interests Button Sparkle Animation · Poster
+# Shots 1611647251 · Threads Add Interests Button Sparkle Animation · Poster
 
 <img src="../../../library/by-app/Threads/shots/1171-threads-add-interests-button-sparkle-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1171 · Threads Add Interests Button Sparkle Animation](../../shots/1171/DESIGN.md)
+- Poster · [Shots 1611647251 · Threads Add Interests Button Sparkle Animation](../../references/1611647251/DESIGN.md)
 
 An ambient, looping idle animation on the Threads profile screen designed to highlight the &#x27;Add interests&#x27; button. Multiple four-pointed star sparkles gently fade in, scale up with a subtle spring, rotate slightly, and fade out in a staggered sequence around the button. This continuous, low-intensity animation serves as a delightful visual cue to encourage user interaction without being overly intrusive.
 

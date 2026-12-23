@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [DOOD](../../apps/dood-8267c8d1/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2144)
+[Open UI](../../../README.md) · [DOOD](../../apps/dood-8267c8d1/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1135064091)
 
-# Shots 2144 · DOOD Photo to Illustration Flip Interaction
+# Shots 1135064091 · DOOD Photo to Illustration Flip Interaction
 
 [<img src="../../../library/by-app/DOOD/shots/2144-dood-photo-to-illustration-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/DOOD/shots/2144-dood-photo-to-illustration-flip-interaction/video.mp4)
 

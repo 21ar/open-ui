@@ -1,4 +1,4 @@
-# Shots 1549 · Retro Premium Value Prop Carousel Swipe Interaction · Poster
+# Shots 1459543584 · Retro Premium Value Prop Carousel Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Retro/shots/1549-retro-premium-value-prop-carousel-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1549 · Retro Premium Value Prop Carousel Swipe Interaction](../../shots/1549/DESIGN.md)
+- Poster · [Shots 1459543584 · Retro Premium Value Prop Carousel Swipe Interaction](../../references/1459543584/DESIGN.md)
 
 This interaction demonstrates a premium value proposition screen where features are presented in a horizontal carousel. Each slide contains a specific animated illustration: a video clip with a pulsing recording indicator, a vertically scrolling calendar grid, avatars popping in with keys, a horizontal strip of app icons, photos flying into a polaroid frame, a lock unlocking to reveal content, a pulsing heart, and a numerical counter for subscriber count. The transitions between slides are smooth and springy, accompanied by a shifting gradient background that changes color to match the featured content.
 

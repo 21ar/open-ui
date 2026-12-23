@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1730)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1052694306)
 
-# Shots 1730 · Wabi Intro Swipe Up Interaction
+# Shots 1052694306 · Wabi Intro Swipe Up Interaction
 
 [<img src="../../../library/by-app/Wabi/shots/1730-wabi-intro-swipe-up-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/1730-wabi-intro-swipe-up-interaction/video.mp4)
 

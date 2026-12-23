@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0608)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1500162334)
 
-# Shots 0608 · CRED Referral Cashback Promo Animation
+# Shots 1500162334 · CRED Referral Cashback Promo Animation
 
 [<img src="../../../library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0608-cred-referral-cashback-promo-animation/video.mp4)
 

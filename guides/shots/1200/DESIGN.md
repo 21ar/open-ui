@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Coinbase Wallet](../../apps/coinbase-wallet-d7b9b0e3/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1200)
+[Open UI](../../../README.md) · [Coinbase Wallet](../../apps/coinbase-wallet-d7b9b0e3/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1885252925)
 
-# Shots 1200 · Coinbase Wallet Onboarding Assets Animation
+# Shots 1885252925 · Coinbase Wallet Onboarding Assets Animation
 
 [<img src="../../../library/by-app/Coinbase%20Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Coinbase%20Wallet/shots/1200-coinbase-wallet-onboarding-assets-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 2153 · Uber Year in Review 2026 Coin Reveal Animation · Poster
+# Shots 1168754672 · Uber Year in Review 2026 Coin Reveal Animation · Poster
 
 <img src="../../../library/by-app/Uber/shots/2153-uber-year-in-review-2026-coin-reveal-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2153 · Uber Year in Review 2026 Coin Reveal Animation](../../shots/2153/DESIGN.md)
+- Poster · [Shots 1168754672 · Uber Year in Review 2026 Coin Reveal Animation](../../references/1168754672/DESIGN.md)
 
 A year-in-review story card flips into focus before revealing a floating 3D metallic coin spinning smoothly above a plush velvet cushion amidst glowing clouds and stars.
 

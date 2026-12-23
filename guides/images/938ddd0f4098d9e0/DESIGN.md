@@ -1,4 +1,4 @@
-# Shots 1787 · Duolingo Quest Point Trail Animation · Poster
+# Shots 1599292056 · Duolingo Quest Point Trail Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1787-duolingo-quest-point-trail-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1787 · Duolingo Quest Point Trail Animation](../../shots/1787/DESIGN.md)
+- Poster · [Shots 1599292056 · Duolingo Quest Point Trail Animation](../../references/1599292056/DESIGN.md)
 
 Upon completing a quest, a blue gem icon scales up and follows an arched path from the quest card to the top-right currency counter. As it hits the counter, a subtle pulse occurs and the number increments. Simultaneously, a secondary quest progress bar at the bottom fills slightly, updating its text label from 9 to 10. Finally, a blue Continue button slides into view from the bottom edge with a springy settle.
 

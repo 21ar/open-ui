@@ -1,4 +1,4 @@
-# Shots 1594 · The Outsiders Get Started Text Animation · Poster
+# Shots 1916014710 · The Outsiders Get Started Text Animation · Poster
 
 <img src="../../../library/by-app/The%20Outsiders/shots/1594-the-outsiders-get-started-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1594 · The Outsiders Get Started Text Animation](../../shots/1594/DESIGN.md)
+- Poster · [Shots 1916014710 · The Outsiders Get Started Text Animation](../../references/1916014710/DESIGN.md)
 
 An elegant onboarding intro sequence that reveals content sequentially. First, the bold header text fades and unblurs word by word. Next, the body paragraph transitions in with a similar soft blur and fade effect. Finally, a vibrant pink CTA button slides up and fades in at the bottom.
 

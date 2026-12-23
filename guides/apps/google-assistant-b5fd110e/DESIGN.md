@@ -8,6 +8,8 @@
 
 Google Assistant is a utility tool for people on the go. It helps you manage everyday tasks, find directions, and set reminders. Its interactions feature shape-shifting vector graphics that transform between icons and controls.
 
+**OpenUI reference:** 2430972635
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.97 s
@@ -16,7 +18,7 @@ AI (1) · Assistant (1) · Bottom Sheet (1) · Button (1) · Fade (1) · Glow (1
 
 ## Patterns to study
 
-### [Google Assistant Mic Animation](../../shots/0344/DESIGN.md)
+### [Google Assistant Mic Animation](../../references/1180137445/DESIGN.md)
 
 [<img src="../../../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#171418` `#191418` `#211F23`
 
 ## All examples
 
-- [Shots 0344 · Google Assistant Mic Animation](../../shots/0344/DESIGN.md) · [Video](../../../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/video.mp4)
+- [Shots 1180137445 · Google Assistant Mic Animation](../../references/1180137445/DESIGN.md) · [Video](../../../library/by-app/Google%20Assistant/shots/0344-google-assistant-mic-animation/video.mp4)

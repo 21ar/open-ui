@@ -8,6 +8,8 @@
 
 MasterClass offers online courses taught by world renowned experts and industry leaders across various categories. Its interactions rely on horizontal swipe transitions with spring physics between onboarding cards.
 
+**OpenUI reference:** 2063275121
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.42 s
@@ -16,11 +18,11 @@ Card (1) · Carousel (1) · Fade (1) · Onboarding (1) · Progress (1) · Slide 
 
 ## Input and response
 
-- [Shots 0526](../../shots/0526/DESIGN.md) · Users swipe horizontally to transition between three distinct screens: a floating grid of instructor videos, a single mock video player card, and another grid of topic thumbnails.
+- [Shots 1892558489](../../references/1892558489/DESIGN.md) · Users swipe horizontally to transition between three distinct screens: a floating grid of instructor videos, a single mock video player card, and another grid of topic thumbnails.
 
 ## Patterns to study
 
-### [MasterClass Value Prop Story Swipe](../../shots/0526/DESIGN.md)
+### [MasterClass Value Prop Story Swipe](../../references/1892558489/DESIGN.md)
 
 [<img src="../../../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/image-0.png" width="184" alt="Reference">](../../../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#010002` `#000000` `#220E12`
 
 ## All examples
 
-- [Shots 0526 · MasterClass Value Prop Story Swipe](../../shots/0526/DESIGN.md) · [Video](../../../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4)
+- [Shots 1892558489 · MasterClass Value Prop Story Swipe](../../references/1892558489/DESIGN.md) · [Video](../../../library/by-app/MasterClass/shots/0526-masterclass-value-prop-story-swipe/video.mp4)

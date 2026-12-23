@@ -8,6 +8,8 @@
 
 Peloton is a health and fitness app for tracking workouts, taking yoga classes, and following running plans from home. The onboarding carousel features auto-playing progress cards, ticking stat counters, and radial icon reveals.
 
+**OpenUI reference:** 2376009739
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 17.12 s
@@ -16,7 +18,7 @@ Badge (1) · Card (1) · Carousel (1) · Counter (1) · Fade (1) · Gallery (1) 
 
 ## Patterns to study
 
-### [Peloton Intro Carousel Animation](../../shots/1633/DESIGN.md)
+### [Peloton Intro Carousel Animation](../../references/1028436678/DESIGN.md)
 
 [<img src="../../../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#1B191B` `#141316` `#745A44`
 
 ## All examples
 
-- [Shots 1633 · Peloton Intro Carousel Animation](../../shots/1633/DESIGN.md) · [Video](../../../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4)
+- [Shots 1028436678 · Peloton Intro Carousel Animation](../../references/1028436678/DESIGN.md) · [Video](../../../library/by-app/Peloton/shots/1633-peloton-intro-carousel-animation/video.mp4)

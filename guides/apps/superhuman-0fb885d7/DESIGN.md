@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Superhuman by Smith &amp; Diction](../../motion/050/DESIGN.md)
+### [Superhuman by Smith &amp; Diction](../../references/4570727402/DESIGN.md)
 
 [<img src="../../../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/image-2.png" width="184" alt="Reference">](../../../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FCFAF8` `#F7F5F3` `#FBFAF8`
 
 ## All examples
 
-- [Motion 050 · Superhuman by Smith &amp; Diction](../../motion/050/DESIGN.md) · [Video](../../../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4)
+- [Motion 4570727402 · Superhuman by Smith &amp; Diction](../../references/4570727402/DESIGN.md) · [Video](../../../library/by-app/Superhuman/motion/050-superhuman-by-smith-diction/video.mp4)

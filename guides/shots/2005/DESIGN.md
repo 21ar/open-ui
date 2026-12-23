@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2005)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1258575997)
 
-# Shots 2005 · Duolingo Tap Chest Open Card Spin Interaction
+# Shots 1258575997 · Duolingo Tap Chest Open Card Spin Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/2005-duolingo-tap-chest-open-card-spin-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2005-duolingo-tap-chest-open-card-spin-interaction/video.mp4)
 

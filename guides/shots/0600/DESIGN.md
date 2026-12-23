@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0600)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1212481100)
 
-# Shots 0600 · ChatGPT Choose Voice Swipe Interaction
+# Shots 1212481100 · ChatGPT Choose Voice Swipe Interaction
 
 [<img src="../../../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4)
 

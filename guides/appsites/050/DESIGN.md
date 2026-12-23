@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Agentic UI](../../apps/agentic-ui-95607f41/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-050)
+[Open UI](../../../README.md) · [Agentic UI](../../apps/agentic-ui-95607f41/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3912296678)
 
-# App Sites 050 · Agentic UI Logo Glitch Spin Animation
+# App Sites 3912296678 · Agentic UI Logo Glitch Spin Animation
 
 [<img src="../../../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Agentic%20UI/appsites/050-agentic-ui-logo-glitch-spin-animation/video.mp4)
 

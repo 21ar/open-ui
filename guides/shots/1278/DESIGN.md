@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clocks](../../apps/clocks-0dea3f5e/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1278)
+[Open UI](../../../README.md) · [Clocks](../../apps/clocks-0dea3f5e/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1929781390)
 
-# Shots 1278 · Clocks Card Screen Morph Interaction
+# Shots 1929781390 · Clocks Card Screen Morph Interaction
 
 [<img src="../../../library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [One Year](../../apps/one-year-f9241a88/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1109)
+[Open UI](../../../README.md) · [One Year](../../apps/one-year-f9241a88/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1599526615)
 
-# Shots 1109 · One Year Launch Pop Animation
+# Shots 1599526615 · One Year Launch Pop Animation
 
 [<img src="../../../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/video.mp4)
 

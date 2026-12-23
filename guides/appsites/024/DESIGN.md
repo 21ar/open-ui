@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sunflower](../../apps/sunflower-3a148039/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-024)
+[Open UI](../../../README.md) · [Sunflower](../../apps/sunflower-3a148039/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3049619419)
 
-# App Sites 024 · Sunflower 3D Footer Animation
+# App Sites 3049619419 · Sunflower 3D Footer Animation
 
 [<img src="../../../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Sunflower/appsites/024-sunflower-3d-footer-animation/video.mp4)
 

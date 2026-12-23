@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0862)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1033908836)
 
-# Shots 0862 · Blinkit Gift Box Pop Confetti Animation
+# Shots 1033908836 · Blinkit Gift Box Pop Confetti Animation
 
 [<img src="../../../library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/0862-blinkit-gift-box-pop-confetti-animation/video.mp4)
 

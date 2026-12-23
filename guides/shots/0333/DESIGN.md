@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0333)
+[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1384305483)
 
-# Shots 0333 · Duolingo ABC Get Started
+# Shots 1384305483 · Duolingo ABC Get Started
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0933 · Clear Support Mail Sheet Interaction · Poster
+# Shots 1889047730 · Clear Support Mail Sheet Interaction · Poster
 
 <img src="../../../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0933 · Clear Support Mail Sheet Interaction](../../shots/0933/DESIGN.md)
+- Poster · [Shots 1889047730 · Clear Support Mail Sheet Interaction](../../references/1889047730/DESIGN.md)
 
 When the user taps the Cancel button on the iOS mail compose sheet, the sheet slides down smoothly off-screen to reveal the Clear app&#x27;s main menu underneath. This standard system transition uses a clean vertical slide-down motion with a gentle ease-out, returning focus to the underlying menu where the &#x27;Support&#x27; item remains highlighted.
 

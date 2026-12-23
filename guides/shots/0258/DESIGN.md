@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Acute Calc](../../apps/acute-calc-572ae33c/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0258)
+[Open UI](../../../README.md) · [Acute Calc](../../apps/acute-calc-572ae33c/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1977389275)
 
-# Shots 0258 · Acute Calc Menu
+# Shots 1977389275 · Acute Calc Menu
 
 [<img src="../../../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/image-0.png" width="260" alt="Reference">](../../../library/by-app/Acute%20Calc/shots/0258-acute-calc-menu/video.mp4)
 

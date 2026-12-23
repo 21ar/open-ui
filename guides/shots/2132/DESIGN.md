@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Whatnot](../../apps/whatnot-4a427e2f/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2132)
+[Open UI](../../../README.md) · [Whatnot](../../apps/whatnot-4a427e2f/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1009572936)
 
-# Shots 2132 · Whatnot Splash Animation
+# Shots 1009572936 · Whatnot Splash Animation
 
 [<img src="../../../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Whatnot/shots/2132-whatnot-splash-animation/video.mp4)
 

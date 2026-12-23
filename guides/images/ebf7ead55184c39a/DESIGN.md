@@ -1,4 +1,4 @@
-# Shots 1190 · Lume Bottom Tab Interaction · Poster
+# Shots 1018397752 · Lume Bottom Tab Interaction · Poster
 
 <img src="../../../library/by-app/Lume/shots/1190-lume-bottom-tab-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1190 · Lume Bottom Tab Interaction](../../shots/1190/DESIGN.md)
+- Poster · [Shots 1018397752 · Lume Bottom Tab Interaction](../../references/1018397752/DESIGN.md)
 
 Tapping the icons in the bottom navigation bar triggers a seamless transition of the main weather card. The card&#x27;s background color morphs dynamically to match the selected weather metric (such as orange for temperature, blue for precipitation, and green for UV index). Simultaneously, the text and layout inside the card fade out and stagger back in with a subtle spring-loaded slide, creating a highly responsive and tactile feel.
 

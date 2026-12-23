@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Edits](../../apps/edits-d9ff972a/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1248)
+[Open UI](../../../README.md) · [Edits](../../apps/edits-d9ff972a/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1044706821)
 
-# Shots 1248 · Edits Stickies Fab Morph Interaction
+# Shots 1044706821 · Edits Stickies Fab Morph Interaction
 
 [<img src="../../../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/video.mp4)
 

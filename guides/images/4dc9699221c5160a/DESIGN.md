@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Vercel](../../apps/vercel-4a7b27e9/DESIGN.md)
-- Supporting image · [App Sites 086 · Vercel Sticker Darg and Drop Interaction](../../appsites/086/DESIGN.md)
+- Supporting image · [App Sites 3798036480 · Vercel Sticker Darg and Drop Interaction](../../references/3798036480/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

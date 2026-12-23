@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0958)
+[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1487648601)
 
-# Shots 0958 · Remy AI Health Permission Animation
+# Shots 1487648601 · Remy AI Health Permission Animation
 
 [<img src="../../../library/by-app/Remy%20AI/shots/0958-remy-ai-health-permission-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Remy%20AI/shots/0958-remy-ai-health-permission-animation/video.mp4)
 

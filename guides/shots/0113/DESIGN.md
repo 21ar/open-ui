@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monday](../../apps/monday-932eeb10/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-0113)
+[Open UI](../../../README.md) · [Monday](../../apps/monday-932eeb10/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1914830385)
 
-# Shots 0113 · Monday Splash
+# Shots 1914830385 · Monday Splash
 
 [<img src="../../../library/by-app/Monday/shots/0113-monday-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monday/shots/0113-monday-splash/video.mp4)
 

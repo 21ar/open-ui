@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1693)
+[Open UI](../../../README.md) · [Brilliant](../../apps/brilliant-44567405/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1988063869)
 
-# Shots 1693 · Brilliant Koji Mascot Welcome Back Animation
+# Shots 1988063869 · Brilliant Koji Mascot Welcome Back Animation
 
 [<img src="../../../library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Brilliant/shots/1693-brilliant-koji-mascot-welcome-back-animation/video.mp4)
 

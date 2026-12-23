@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1061)
+[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1717284817)
 
-# Shots 1061 · Stompers Baseball Bat Hit Jump Back Animation
+# Shots 1717284817 · Stompers Baseball Bat Hit Jump Back Animation
 
 [<img src="../../../library/by-app/Stompers/shots/1061-stompers-baseball-bat-hit-jump-back-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stompers/shots/1061-stompers-baseball-bat-hit-jump-back-animation/video.mp4)
 

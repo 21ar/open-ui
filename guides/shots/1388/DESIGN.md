@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1388)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1130598691)
 
-# Shots 1388 · Family Adding Tokens Collectibles to Trash Interaction
+# Shots 1130598691 · Family Adding Tokens Collectibles to Trash Interaction
 
 [<img src="../../../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/video.mp4)
 

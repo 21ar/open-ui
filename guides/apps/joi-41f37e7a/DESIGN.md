@@ -8,6 +8,8 @@
 
 Joi combines a calendar, task manager, and habit tracker into a single timeline for students and people looking to structure their daily routines. The interface features a pricing plan accordion where selected tiers expand in height to reveal details while inactive tiers collapse.
 
+**OpenUI reference:** 2683935343
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.05 s
@@ -16,11 +18,11 @@ Badge (1) · Card (1) · Fade (1) · Grow (1) · Morph (1) · Pricing (1) · Rev
 
 ## Input and response
 
-- [Shots 1686](../../shots/1686/DESIGN.md) · On the pricing screen of the Joi app, tapping a subscription tier (Monthly, Annual, or Lifetime) triggers a smooth accordion-style transition.
+- [Shots 1191553532](../../references/1191553532/DESIGN.md) · On the pricing screen of the Joi app, tapping a subscription tier (Monthly, Annual, or Lifetime) triggers a smooth accordion-style transition.
 
 ## Patterns to study
 
-### [Joi Pricing Plan Accordion Scale Interaction](../../shots/1686/DESIGN.md)
+### [Joi Pricing Plan Accordion Scale Interaction](../../references/1191553532/DESIGN.md)
 
 [<img src="../../../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FCFCFC` `#E9E9E9` `#121111`
 
 ## All examples
 
-- [Shots 1686 · Joi Pricing Plan Accordion Scale Interaction](../../shots/1686/DESIGN.md) · [Video](../../../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/video.mp4)
+- [Shots 1191553532 · Joi Pricing Plan Accordion Scale Interaction](../../references/1191553532/DESIGN.md) · [Video](../../../library/by-app/Joi/shots/1686-joi-pricing-plan-accordion-scale-interaction/video.mp4)

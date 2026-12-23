@@ -1,4 +1,4 @@
-# Shots 0628 · Emphasis Get Started Splash Animation · Poster
+# Shots 1887528965 · Emphasis Get Started Splash Animation · Poster
 
 <img src="../../../library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0628 · Emphasis Get Started Splash Animation](../../shots/0628/DESIGN.md)
+- Poster · [Shots 1887528965 · Emphasis Get Started Splash Animation](../../references/1887528965/DESIGN.md)
 
 Upon entering the onboarding flow, the minimalist outline logo centered on a dark background smoothly translates upward. As it moves, a bold headline and a block of body text fade and slide up into view directly beneath it. The &#x27;Get started&#x27; button remains anchored at the bottom, creating a clean, structured layout that introduces the app&#x27;s core value proposition with elegant, staggered motion.
 

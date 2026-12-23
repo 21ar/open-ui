@@ -33,10 +33,33 @@ for row in rows:
     row['reference_code']=reference_prefix[row['k']]+str(int(hashlib.sha256(key.encode()).hexdigest()[:16],16)%1000000000).zfill(9)
 if len({row['reference_code'] for row in rows})!=len(rows):
     raise ValueError('Reference code collision; resolve before building')
+code_by_key={(r['k'],r['id']):r['reference_code'] for r in rows}
+app_code={r['n']:r['reference_code'] for r in rows if r['k']=='apps'}
+for k in reference_prefix:
+    for record in data[k]:
+        record['reference_code']=code_by_key[k,record['id']]
+    # Preserve the stored raw records (Queue variants are normalized in memory only).
+    path=Path('library/index')/(k+'.json')
+    stored=json.loads(path.read_text())
+    for record in stored:
+        record['reference_code']=code_by_key[k,record['id']]
+    payload=json.dumps(stored,ensure_ascii=False,indent=1)+'\n'
+    if path.read_text()!=payload:path.write_text(payload)
+inventory_path=Path('library/index/inventory.csv')
+with inventory_path.open(newline='') as f:
+    reader=csv.DictReader(f)
+    fieldnames=reader.fieldnames or []
+    inventory=list(reader)
+if 'reference_code' not in fieldnames:fieldnames=['reference_code']+fieldnames
+for record in inventory:
+    record['reference_code']=code_by_key.get((record['section'],record['ID']),'')
+with inventory_path.open('w',newline='') as f:
+    writer=csv.DictWriter(f,fieldnames=fieldnames,lineterminator='\n')
+    writer.writeheader();writer.writerows(inventory)
 with Path('library/index/reference-codes.csv').open('w',newline='') as f:
     writer=csv.writer(f,lineterminator='\n')
-    writer.writerow(['reference_code','section','source_id'])
-    writer.writerows(sorted((r['reference_code'],r['k'],r['id']) for r in rows))
+    writer.writerow(['reference_code','section','source_id','guide_path'])
+    writer.writerows(sorted((r['reference_code'],r['k'],r['id'],f'guides/references/{r["reference_code"]}/DESIGN.md') for r in rows))
 sections={'shots':'Shots','apps':'Apps','appsites':'App Sites','motion':'Motion'}
 notes=['App interactions and transitions','Logos and categories','Website interactions','Brand and product animation']
 browse=Path('browse')
@@ -66,7 +89,7 @@ def card(r,prefix='../'):
     folder=prefix+'library/'
     return (f'<td width="33%" valign="top"><a href="{folder}{quote(r["v"])}">'+image(r['p'],240,prefix)+'</a><br>'
             +f'<a href="{prefix}browse/{appfile(r["n"])}"><strong>{html.escape(r["n"])}</strong></a><br>'
-            +f'<a href="{prefix}browse/{r["page"]}#entry-{r["id"]}">{html.escape(r["t"])}</a></td>')
+            +f'<a href="{prefix}browse/{r["page"]}#entry-{r["reference_code"]}">{html.escape(r["t"])}</a></td>')
 def grid(items,prefix='../'):
     return '<table>\n'+''.join('<tr>'+''.join(card(r,prefix) for r in items[i:i+3])+'</tr>\n' for i in range(0,len(items),3))+'</table>\n\n'
 groups=collections.defaultdict(list)
@@ -82,17 +105,17 @@ for k,group in groups.items():
     for i,r in enumerate(group):
         r['page']=k+(f'-{i//24+1}' if i>=24 else '')+'.md'
 def reference(r):
-    return f'[{html.escape(r["t"])}]({r["page"]}#entry-{r["id"]})'
+    return f'[{html.escape(r["t"])}]({r["page"]}#entry-{r["reference_code"]})'
 def entry(r):
     k=r['k']
-    extra=f' Review guides/{k}/{r["id"]}/DESIGN.md.'
+    extra=f' Review guides/references/{r["reference_code"]}/DESIGN.md.'
     if r['code']:extra+=' Review the Swift example in library/'+r['code']+'.'
     if r['frames']:extra+=' Compare the storyboard frames in library/'+str(Path(r['frames'][0]).parent)+' and map the visual states.'
-    out=f'## Entry {r["id"]}\n\n**{html.escape(r["t"])}**　 ·　 '+media(r['v'],'Play video')+f'　 ·　 {r["w"]} × {r["h"]}　 ·　 {r["s"]:.1f} s\n\n'
-    out+=f'[Design guide](../guides/{k}/{r["id"]}/DESIGN.md) · [App design](../guides/apps/{slug(r["n"])}/DESIGN.md)\n\n'
+    out=f'<a id="entry-{r["id"]}"></a>\n## Entry {r["reference_code"]}\n\n**{html.escape(r["t"])}**　 ·　 '+media(r['v'],'Play video')+f'　 ·　 {r["w"]} × {r["h"]}　 ·　 {r["s"]:.1f} s\n\n'
+    out+=f'[Design guide](../guides/references/{r["reference_code"]}/DESIGN.md) · [App design](../guides/apps/{slug(r["n"])}/DESIGN.md)\n\n'
     if r['code']:out+=media(r['code'],'View Swift source')+'\n\n'
     if r['frames']:out+=' '.join(media(p,image(p,90)) for p in r['frames'])+'\n\n'
-    out+=prompt(agent+f'Build an original version of “{r["t"]}” for my current project. Read {sections[k]} ID {r["id"]} in library/index/{k}.json and inspect library/{r["v"]}.'+extra+' Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.')
+    out+=prompt(agent+f'Build an original version of “{r["t"]}” for my current project. Look up OpenUI reference {r["reference_code"]} in library/index/{k}.json and inspect library/{r["v"]}.'+extra+' Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.')
     out+='<details><summary>Design notes and tags</summary>\n\n'
     for v in [r['d'],r['psy'],r['impact']]:
         if v:out+=html.escape(str(v))+'\n\n'
@@ -105,7 +128,7 @@ for k,group in groups.items():
         save(page,home+f'# {sections[k]}\n\n'+nav('../')+pager+'Select an image for the video or a title for its prompt.\n\n'+grid(chunk)+pager+''.join(map(entry,chunk))+pager)
 for n in sorted(set(names)|set(byapp)):
     text=home+logo(n,'../',76)+f'\n\n# {html.escape(n)}\n\n'
-    text+=f'[Read DESIGN.md](../guides/apps/{slug(n)}/DESIGN.md)\n\n'
+    text+=(f'**Reference {app_code[n]}** · [Read DESIGN.md](../guides/references/{app_code[n]}/DESIGN.md)\n\n' if n in app_code else f'[Read DESIGN.md](../guides/apps/{slug(n)}/DESIGN.md)\n\n')
     text+=prompt(agent+f'Use guides/apps/{slug(n)}/DESIGN.md as the design reference for my current task. Inspect the relevant clips, adapt their interactions to my project, implement the changes and test them. Ask what to build if my task is unclear.')
     text+=grid(byapp[n]) if byapp[n] else 'No linked clips yet.\n'
     save(appfile(n),text)
@@ -120,10 +143,10 @@ for n in sorted(names,key=str.casefold):
     letters[n[0].upper() if n[0].isascii() and n[0].isalpha() else 'Other'].append(n)
 directory='[Open UI](README.md)\n\n# Apps\n\n'+nav()+' · '.join(f'[{x}](#{x.lower()})' for x in sorted(letters))
 for x in sorted(letters):
-    directory+=f'\n\n## {x}\n\nIcon | App | Category | Design | Entries\n---|---|---|---|---:\n'
+    directory+=f'\n\n## {x}\n\nIcon | App | Reference | Category | Design | Entries\n---|---|---|---|---|---:\n'
     for n in letters[x]:
         target='browse/'+appfile(n)
-        directory+=f'[{logo(n)}]({target}) | [{html.escape(n)}]({target}) | {names[n]} | [Guide](guides/apps/{slug(n)}/DESIGN.md) | {count[n]}\n'
+        directory+=f'[{logo(n)}]({target}) | [{html.escape(n)}]({target}) | {app_code[n]} | {names[n]} | [Guide](guides/references/{app_code[n]}/DESIGN.md) | {count[n]}\n'
 Path('APPS.md').write_text(directory)
 featured=['ChatGPT','Instagram','YouTube','Spotify','Netflix','TikTok','WhatsApp','Uber','Airbnb','Duolingo','Pinterest','Slack','X']
 top=[n for n in featured if n in names]+sorted(set(names)-set(featured),key=str.casefold)
@@ -149,9 +172,9 @@ md+=f"""[![Browse Open UI recordings by app, interaction, or category](design/ga
 
 ### From recording to implementation
 
-See how [Bevel’s personality picker](guides/shots/2202/DESIGN.md) changes the avatar and its description with each swipe. Compare it with [other carousels](browse/tag-{slug('Carousel')}.md).
+See how [Bevel’s personality picker](guides/references/{code_by_key[("shots","2202")]}/DESIGN.md) changes the avatar and its description with each swipe. Compare it with [other carousels](browse/tag-{slug('Carousel')}.md).
 
-[All design guides](guides/index.json)　 ·　 [Full inventory](library/index/inventory.csv)
+[All design guides](guides/index.json)　 ·　 [Reference codes](library/index/reference-codes.csv)　 ·　 [Full inventory](library/index/inventory.csv)
 
 """
 md+=nav()

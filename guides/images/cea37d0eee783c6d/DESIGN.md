@@ -1,4 +1,4 @@
-# Motion 191 · Bite Back by Wolff Olins · Poster
+# Motion 4106130202 · Bite Back by Wolff Olins · Poster
 
 <img src="../../../library/by-app/Bite%20Back/motion/191-bite-back-by-brand-strategy-and-more/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 191 · Bite Back by Wolff Olins](../../motion/191/DESIGN.md)
+- Poster · [Motion 4106130202 · Bite Back by Wolff Olins](../../references/4106130202/DESIGN.md)
 
 The identity utilizes a bold, illustrative style with a primary &#x27;bite&#x27; mark that animates with a snappy, mechanical chomp. Motion is characterized by rapid cuts between 3D packaging renders, kinetic typography, and color-swatch tickers that use satirical names like &#x27;Deep-Fried Yellow&#x27; and &#x27;Unlicensed Mauve&#x27; to critique the food industry&#x27;s marketing tactics. The visual language combines 2D character illustrations with 3D product rotations to create a rebellious, youth-led aesthetic.
 

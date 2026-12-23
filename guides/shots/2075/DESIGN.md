@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2075)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1950248049)
 
-# Shots 2075 · District Spiderman Movie Feature Interstitial Animation
+# Shots 1950248049 · District Spiderman Movie Feature Interstitial Animation
 
 [<img src="../../../library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/video.mp4)
 

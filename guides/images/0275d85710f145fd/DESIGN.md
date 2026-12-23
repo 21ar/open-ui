@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [One Daydream](../../apps/one-daydream-42266db8/DESIGN.md)
-- Supporting image · [Motion 194 · One Daydream by Bandit® Branding &amp; Design Project](../../motion/194/DESIGN.md)
+- Supporting image · [Motion 4803380835 · One Daydream by Bandit® Branding &amp; Design Project](../../references/4803380835/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

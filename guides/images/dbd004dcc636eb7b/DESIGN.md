@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Superhuman](../../apps/superhuman-0fb885d7/DESIGN.md)
-- Supporting image · [Motion 050 · Superhuman by Smith &amp; Diction](../../motion/050/DESIGN.md)
+- Supporting image · [Motion 4570727402 · Superhuman by Smith &amp; Diction](../../references/4570727402/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

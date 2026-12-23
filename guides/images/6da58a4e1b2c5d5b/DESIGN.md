@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Ivo](../../apps/ivo-e22ae7a7/DESIGN.md)
-- Supporting image · [Motion 033 · Ivo by Motto®](../../motion/033/DESIGN.md)
+- Supporting image · [Motion 4497757408 · Ivo by Motto®](../../references/4497757408/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

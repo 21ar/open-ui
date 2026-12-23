@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [AltoPaint](../../apps/altopaint-b24da6ce/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2155)
+[Open UI](../../../README.md) · [AltoPaint](../../apps/altopaint-b24da6ce/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1799072805)
 
-# Shots 2155 · AltoPaint Water Paint Mixing Animation
+# Shots 1799072805 · AltoPaint Water Paint Mixing Animation
 
 [<img src="../../../library/by-app/AltoPaint/shots/2155-altopaint-water-paint-mixing-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/AltoPaint/shots/2155-altopaint-water-paint-mixing-animation/video.mp4)
 

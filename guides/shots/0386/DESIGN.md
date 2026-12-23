@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Seven](../../apps/seven-63abb565/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0386)
+[Open UI](../../../README.md) · [Seven](../../apps/seven-63abb565/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1064146878)
 
-# Shots 0386 · Seven Plan Creation Loader
+# Shots 1064146878 · Seven Plan Creation Loader
 
 [<img src="../../../library/by-app/Seven/shots/0386-seven-plan-creation-loader/image-0.png" width="260" alt="Reference">](../../../library/by-app/Seven/shots/0386-seven-plan-creation-loader/video.mp4)
 

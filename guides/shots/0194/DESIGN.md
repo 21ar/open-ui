@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0194)
+[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1364507553)
 
-# Shots 0194 · Not Boring Vibes Sleep Zoom
+# Shots 1364507553 · Not Boring Vibes Sleep Zoom
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/video.mp4)
 

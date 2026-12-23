@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/GrowHappy/motion/017-growhappy-by-wedge/video.mp4"><img src="../library/by-app/GrowHappy/motion/017-growhappy-by-wedge/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-growhappy-fd6e26ff.md"><strong>GrowHappy</strong></a><br><a href="../browse/motion-6.md#entry-017">GrowHappy by Wedge</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/GrowHappy/motion/017-growhappy-by-wedge/video.mp4"><img src="../library/by-app/GrowHappy/motion/017-growhappy-by-wedge/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-growhappy-fd6e26ff.md"><strong>GrowHappy</strong></a><br><a href="../browse/motion-6.md#entry-4793997841">GrowHappy by Wedge</a></td></tr>
 </table>
 

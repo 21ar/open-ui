@@ -1,4 +1,4 @@
-# Shots 0339 · Must Get Started · Poster
+# Shots 1156417595 · Must Get Started · Poster
 
 <img src="../../../library/by-app/Must/shots/0339-must-get-started/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0339 · Must Get Started](../../shots/0339/DESIGN.md)
+- Poster · [Shots 1156417595 · Must Get Started](../../references/1156417595/DESIGN.md)
 
 The onboarding screen features a looping montage of cinematic movie clips playing full-screen in the background. An overlay displays the app&#x27;s value proposition alongside a prominent Get Started button. Upon tapping the button, the video background, text, and button seamlessly fade out, transitioning to a clean white screen with a loading spinner that prepares the user for the main feed.
 

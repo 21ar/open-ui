@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Edits](../../apps/edits-d9ff972a/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1537)
+[Open UI](../../../README.md) · [Edits](../../apps/edits-d9ff972a/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1631015963)
 
-# Shots 1537 · Edits Share Video Progress Animation
+# Shots 1631015963 · Edits Share Video Progress Animation
 
 [<img src="../../../library/by-app/Edits/shots/1537-edits-share-video-progress-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Edits/shots/1537-edits-share-video-progress-animation/video.mp4)
 

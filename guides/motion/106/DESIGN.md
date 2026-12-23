@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [P.A.C.](../../apps/p-a-c-9bb0e345/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-106)
+[Open UI](../../../README.md) · [P.A.C.](../../apps/p-a-c-9bb0e345/DESIGN.md) · [Prompt](../../../browse/motion-8.md#entry-4560214465)
 
-# Motion 106 · P.A.C. by Polar
+# Motion 4560214465 · P.A.C. by Polar
 
 [<img src="../../../library/by-app/P.A.C/motion/106-p-a-c-by-polar/image-1.png" width="260" alt="Reference">](../../../library/by-app/P.A.C/motion/106-p-a-c-by-polar/video.mp4)
 

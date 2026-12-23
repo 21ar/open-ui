@@ -1,4 +1,4 @@
-# Shots 1951 · Google Chrome Customize Homepage Background Interaction · Poster
+# Shots 1149389086 · Google Chrome Customize Homepage Background Interaction · Poster
 
 <img src="../../../library/by-app/Chrome/shots/1951-google-chrome-customize-homepage-background-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1951 · Google Chrome Customize Homepage Background Interaction](../../shots/1951/DESIGN.md)
+- Poster · [Shots 1149389086 · Google Chrome Customize Homepage Background Interaction](../../references/1149389086/DESIGN.md)
 
 In the Google app, opening the homepage customization bottom sheet reveals a horizontal carousel of themes. Swiping horizontally snaps the carousel items into focus, triggering a smooth crossfade of the full-screen wallpaper background. As each theme is selected, key UI elements, including the Google logo, search bar tint, top action icons, and bottom sheet highlight borders, dynamically adapt their color palette to match the selected wallpaper.
 

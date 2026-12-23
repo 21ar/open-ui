@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Bellevue Noël](../../apps/bellevue-no-l-afd4b477/DESIGN.md)
-- Supporting image · [Motion 112 · Bellevue Noël by MADE Identity](../../motion/112/DESIGN.md)
+- Supporting image · [Motion 4591633932 · Bellevue Noël by MADE Identity](../../references/4591633932/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

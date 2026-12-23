@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0572)
+[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1489873740)
 
-# Shots 0572 · Shuffles Left Right Swipe
+# Shots 1489873740 · Shuffles Left Right Swipe
 
 [<img src="../../../library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shuffles/shots/0572-shuffles-left-right-swipe/video.mp4)
 

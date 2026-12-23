@@ -1,4 +1,4 @@
-# Shots 1586 · Swiggy Purchased Loader to Check Mark Animation · Poster
+# Shots 1875271590 · Swiggy Purchased Loader to Check Mark Animation · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/1586-swiggy-purchased-loader-to-check-mark-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1586 · Swiggy Purchased Loader to Check Mark Animation](../../shots/1586/DESIGN.md)
+- Poster · [Shots 1875271590 · Swiggy Purchased Loader to Check Mark Animation](../../references/1875271590/DESIGN.md)
 
 This transition represents a successful purchase flow. It starts with an active spinning circular loader in brand red, accompanied by the text &#x27;Hold On!&#x27;. Once the transaction completes, the open circular path morphs and fills into a solid red circle with a springy scale overshoot. Simultaneously, a white checkmark draws itself inside the circle, and the text below crossfades and shifts up to display &#x27;Yay! Plan Purchased&#x27;.
 

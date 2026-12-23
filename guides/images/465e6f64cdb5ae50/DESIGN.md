@@ -1,4 +1,4 @@
-# Shots 0087 · Unwind Breath In Out Interaction · Poster
+# Shots 1015285591 · Unwind Breath In Out Interaction · Poster
 
 <img src="../../../library/by-app/Unwind/shots/0087-unwind-breath-in-out-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0087 · Unwind Breath In Out Interaction](../../shots/0087/DESIGN.md)
+- Poster · [Shots 1015285591 · Unwind Breath In Out Interaction](../../references/1015285591/DESIGN.md)
 
 This interaction guides users through a box-breathing exercise using synchronized visual cues. A text carousel at the top smoothly slides and fades to highlight the current phase (Breathe in, Hold, Breathe out). Simultaneously, a dark blue water-level illustration rises and falls, submerging and revealing a sailboat to physically represent the lung&#x27;s expansion and contraction. The transitions are slow, deliberate, and calming, perfectly matching the pacing of a deep breathing cycle.
 

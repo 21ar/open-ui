@@ -1,4 +1,4 @@
-# Shots 1489 · Foodllama Intro Icons Hover Animation · Poster
+# Shots 1278777178 · Foodllama Intro Icons Hover Animation · Poster
 
 <img src="../../../library/by-app/Foodllama/shots/1489-foodllama-intro-icons-hover-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1489 · Foodllama Intro Icons Hover Animation](../../shots/1489/DESIGN.md)
+- Poster · [Shots 1278777178 · Foodllama Intro Icons Hover Animation](../../references/1278777178/DESIGN.md)
 
 The onboarding screen for Foodllama uses a gentle idle animation where various food icons, like tacos, avocados, and burgers, drift and rotate slowly in the background. This subtle parallax-like effect surrounds the central call-to-action, creating a dynamic and inviting atmosphere. The motion is continuous and looping, designed to engage the user immediately upon opening the app without requiring any direct interaction.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0785)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1461887963)
 
-# Shots 0785 · Family Graph Up Down Arrow Animation
+# Shots 1461887963 · Family Graph Up Down Arrow Animation
 
 [<img src="../../../library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0785-family-graph-up-down-arrow-animation/video.mp4)
 

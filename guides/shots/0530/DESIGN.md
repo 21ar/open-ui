@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Vitals](../../apps/vitals-3743df37/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0530)
+[Open UI](../../../README.md) · [Vitals](../../apps/vitals-3743df37/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1497644652)
 
-# Shots 0530 · Apple Vitals Watch Graph Animation
+# Shots 1497644652 · Apple Vitals Watch Graph Animation
 
 [<img src="../../../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/video.mp4)
 

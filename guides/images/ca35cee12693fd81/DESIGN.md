@@ -1,4 +1,4 @@
-# Shots 0784 · Family Pocket Card Subtle Character Animation · Poster
+# Shots 1745218704 · Family Pocket Card Subtle Character Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0784 · Family Pocket Card Subtle Character Animation](../../shots/0784/DESIGN.md)
+- Poster · [Shots 1745218704 · Family Pocket Card Subtle Character Animation](../../references/1745218704/DESIGN.md)
 
 A promotional card for &#x27;Pocket&#x27; features a delightful idle animation of two mascot characters. The main green mascot subtly squashes, stretches, and bounces up and down, while the smaller orange card companion tilts and rotates side-to-side. This continuous loop adds personality and visual interest to an otherwise static setup screen without distracting the user.
 

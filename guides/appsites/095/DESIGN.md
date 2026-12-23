@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-095)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3109192285)
 
-# App Sites 095 · Apple Safari 3D Perspective Logo Animation
+# App Sites 3109192285 · Apple Safari 3D Perspective Logo Animation
 
 [<img src="../../../library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Apple/appsites/095-apple-safari-3d-perspective-logo-animation/video.mp4)
 

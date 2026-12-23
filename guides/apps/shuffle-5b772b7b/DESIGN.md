@@ -14,7 +14,7 @@ App (1) · Billboard (1) · Bold (1) · Digital (1) · Food (1) · Geometric (1)
 
 ## Patterns to study
 
-### [Shuffle by Roleplay](../../motion/087/DESIGN.md)
+### [Shuffle by Roleplay](../../references/4625766313/DESIGN.md)
 
 [<img src="../../../library/by-app/Shuffle/motion/087-shuffle-by-roleplay/image-2.png" width="184" alt="Reference">](../../../library/by-app/Shuffle/motion/087-shuffle-by-roleplay/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#420020` `#41001E` `#601F2D`
 
 ## All examples
 
-- [Motion 087 · Shuffle by Roleplay](../../motion/087/DESIGN.md) · [Video](../../../library/by-app/Shuffle/motion/087-shuffle-by-roleplay/video.mp4)
+- [Motion 4625766313 · Shuffle by Roleplay](../../references/4625766313/DESIGN.md) · [Video](../../../library/by-app/Shuffle/motion/087-shuffle-by-roleplay/video.mp4)

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Weekend](../../apps/weekend-0a4171b1/DESIGN.md)
-- Supporting image · [Motion 138 · Weekend by Jekyll](../../motion/138/DESIGN.md)
+- Supporting image · [Motion 4357794771 · Weekend by Jekyll](../../references/4357794771/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

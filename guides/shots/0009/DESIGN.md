@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-0009)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1497118728)
 
-# Shots 0009 · Arc Search Long Press Assistant
+# Shots 1497118728 · Arc Search Long Press Assistant
 
 [<img src="../../../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/video.mp4)
 

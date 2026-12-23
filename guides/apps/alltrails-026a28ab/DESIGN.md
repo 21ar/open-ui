@@ -8,6 +8,8 @@
 
 AllTrails helps hikers, runners, and cyclists find outdoor routes and navigate along the way. Across its screens, views rely on responsive tap and swipe controls. Cards expand and collapse inline to show details, while navigation tabs morph their line icons and horizontal carousels snap cards into place as you swipe.
 
+**OpenUI reference:** 2988137717
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 15.92 s
@@ -16,24 +18,24 @@ Card (3) · Fade (3) · Scroll (3) · Slide (3) · Text (3) · Badge (2) · Butt
 
 ## Input and response
 
-- [Shots 1500](../../shots/1500/DESIGN.md) · As the user swipes, the central badge scales up to its full size while the adjacent badges scale down and recede.
-- [Shots 1559](../../shots/1559/DESIGN.md) · Users can toggle between two plans, Peak and Plus, using a tap gesture.
+- [Shots 1492781262](../../references/1492781262/DESIGN.md) · As the user swipes, the central badge scales up to its full size while the adjacent badges scale down and recede.
+- [Shots 1301484419](../../references/1301484419/DESIGN.md) · Users can toggle between two plans, Peak and Plus, using a tap gesture.
 
 ## Patterns to study
 
-### [AllTrails Achievements Badges Swipe Interaction](../../shots/1500/DESIGN.md)
+### [AllTrails Achievements Badges Swipe Interaction](../../references/1492781262/DESIGN.md)
 
 [<img src="../../../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4)
 
 This interaction features a horizontal carousel of achievement badges. As the user swipes, the central badge scales up to its full size while the adjacent badges scale down and recede. The movement is fluid, utilizing spring physics for a natural snapping feel. The text labels and statistics below the badges update dynamically to match the centered item, creating a cohesive showcase of user rewards.
 
-### [AllTrails Plan Selection Interaction](../../shots/1559/DESIGN.md)
+### [AllTrails Plan Selection Interaction](../../references/1301484419/DESIGN.md)
 
 [<img src="../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4)
 
 This interaction features a subscription selection screen for AllTrails. Users can toggle between two plans, Peak and Plus, using a tap gesture. Upon selection, the chosen card expands vertically with a smooth morphing animation to reveal a detailed trial timeline, while the previously selected card shrinks. The transition includes a subtle scale effect and a change in border prominence. Below the cards, a feature comparison table is accessible via scrolling, and the entire view can be dismissed with a downward slide or by tapping the close button.
 
-### [AllTrails Tab Icon Animation](../../shots/1558/DESIGN.md)
+### [AllTrails Tab Icon Animation](../../references/1888990315/DESIGN.md)
 
 [<img src="../../../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFAFD` `#FCFBFD`
 
 ## All examples
 
-- [Shots 1559 · AllTrails Plan Selection Interaction](../../shots/1559/DESIGN.md) · [Video](../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4)
-- [Shots 1558 · AllTrails Tab Icon Animation](../../shots/1558/DESIGN.md) · [Video](../../../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4)
-- [Shots 1500 · AllTrails Achievements Badges Swipe Interaction](../../shots/1500/DESIGN.md) · [Video](../../../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4)
+- [Shots 1301484419 · AllTrails Plan Selection Interaction](../../references/1301484419/DESIGN.md) · [Video](../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4)
+- [Shots 1888990315 · AllTrails Tab Icon Animation](../../references/1888990315/DESIGN.md) · [Video](../../../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4)
+- [Shots 1492781262 · AllTrails Achievements Badges Swipe Interaction](../../references/1492781262/DESIGN.md) · [Video](../../../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4)

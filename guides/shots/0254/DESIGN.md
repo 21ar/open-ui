@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Any Distance](../../apps/any-distance-b697d95f/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0254)
+[Open UI](../../../README.md) · [Any Distance](../../apps/any-distance-b697d95f/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1112298174)
 
-# Shots 0254 · Any Distance Splash
+# Shots 1112298174 · Any Distance Splash
 
 [<img src="../../../library/by-app/Any%20Distance/shots/0254-any-distance-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Any%20Distance/shots/0254-any-distance-splash/video.mp4)
 

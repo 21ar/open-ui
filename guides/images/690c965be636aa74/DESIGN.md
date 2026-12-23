@@ -1,4 +1,4 @@
-# Motion 140 · Byron by Interstate · Poster
+# Motion 4306189187 · Byron by Interstate · Poster
 
 <img src="../../../library/by-app/Byron/motion/140-byron-by-interstate/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 140 · Byron by Interstate](../../motion/140/DESIGN.md)
+- Poster · [Motion 4306189187 · Byron by Interstate](../../references/4306189187/DESIGN.md)
 
 Byron&#x27;s visual identity combines a clean, custom geometric wordmark with an electric blue graphic diamond pattern and a traditional blackletter monogram. In motion, text blocks reveal line-by-line in a rapid vertical stack mimicking burger ingredients, while branded collateral like coasters, patterned greaseproof wrapping, embroidered caps, and takeaway bags display across the layout.
 

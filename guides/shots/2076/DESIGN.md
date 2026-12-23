@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2076)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1382587954)
 
-# Shots 2076 · Airbnb Tactile Tab Button Interaction
+# Shots 1382587954 · Airbnb Tactile Tab Button Interaction
 
 [<img src="../../../library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/2076-airbnb-tactile-tab-button-interaction/video.mp4)
 

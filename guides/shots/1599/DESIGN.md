@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1599)
+[Open UI](../../../README.md) · [Walk the World](../../apps/walk-the-world-f96c857e/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1819855401)
 
-# Shots 1599 · Walk the World Steps on Map Hold Interaction
+# Shots 1819855401 · Walk the World Steps on Map Hold Interaction
 
 [<img src="../../../library/by-app/Walk%20the%20World/shots/1599-walk-the-world-steps-on-map-hold-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Walk%20the%20World/shots/1599-walk-the-world-steps-on-map-hold-interaction/video.mp4)
 

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Graphical](../../apps/graphical-f6ec1d00/DESIGN.md)
-- Supporting image · [App Sites 093 · Graphical Header Pill Tap Interaction](../../appsites/093/DESIGN.md)
+- Supporting image · [App Sites 3974087381 · Graphical Header Pill Tap Interaction](../../references/3974087381/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

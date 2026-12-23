@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0953)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1147176802)
 
-# Shots 0953 · Monopoly Go Spin Wheel Interaction
+# Shots 1147176802 · Monopoly Go Spin Wheel Interaction
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0953-monopoly-go-spin-wheel-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0953-monopoly-go-spin-wheel-interaction/video.mp4)
 

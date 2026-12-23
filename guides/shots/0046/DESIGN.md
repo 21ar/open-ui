@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0046)
+[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1182104007)
 
-# Shots 0046 · Must Movie Detail Sheet
+# Shots 1182104007 · Must Movie Detail Sheet
 
 [<img src="../../../library/by-app/Must/shots/0046-must-movie-detail-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Must/shots/0046-must-movie-detail-sheet/video.mp4)
 

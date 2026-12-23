@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Salesforce](../../apps/salesforce-5f4b3e9b/DESIGN.md)
-- Supporting image · [Motion 037 · Salesforce by Athletics](../../motion/037/DESIGN.md)
+- Supporting image · [Motion 4629180048 · Salesforce by Athletics](../../references/4629180048/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

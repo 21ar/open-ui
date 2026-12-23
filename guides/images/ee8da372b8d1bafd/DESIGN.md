@@ -1,4 +1,4 @@
-# Shots 1821 · Quartr Suggestion Expand on Click Interaction · Poster
+# Shots 1903973058 · Quartr Suggestion Expand on Click Interaction · Poster
 
 <img src="../../../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1821 · Quartr Suggestion Expand on Click Interaction](../../shots/1821/DESIGN.md)
+- Poster · [Shots 1903973058 · Quartr Suggestion Expand on Click Interaction](../../references/1903973058/DESIGN.md)
 
 During onboarding, the user selects companies from a 4-column logo grid. Tapping a card crossfades the logo to a checkmark icon while an accordion-style row of contextual suggestions smoothly slides open underneath, pushing subsequent grid rows downward. A brief circular spinner appears before new suggestion cards fade into view. Simultaneously, the bottom sticky action bar updates its primary action button from &#x27;Skip&#x27; to &#x27;Continue&#x27; and increments the &#x27;Following X companies&#x27; counter dynamically with each selected card.
 

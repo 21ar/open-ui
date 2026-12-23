@@ -1,4 +1,4 @@
-# Shots 0295 · Telegram Copy Link Toast · Poster
+# Shots 1412971450 · Telegram Copy Link Toast · Poster
 
 <img src="../../../library/by-app/Telegram/shots/0295-telegram-copy-link-toast/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0295 · Telegram Copy Link Toast](../../shots/0295/DESIGN.md)
+- Poster · [Shots 1412971450 · Telegram Copy Link Toast](../../references/1412971450/DESIGN.md)
 
 Upon tapping &#x27;Copy Link&#x27; from the long-press context menu, the menu quickly dismisses while a dark toast notification slides up from the bottom of the screen. The toast enters with a subtle springy overshoot, positioning itself perfectly above the chat input bar. It features a clean link icon and clear confirmation text, providing instant, non-disruptive feedback.
 

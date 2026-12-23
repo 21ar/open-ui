@@ -8,6 +8,8 @@
 
 Timepage is a calendar planner that combines events, maps, and weather into a personal schedule. The interface features pinch gestures for timeline density, horizontal scrubbing sliders, and organic color theme pickers.
 
+**OpenUI reference:** 2069188930
+
 ## Interaction vocabulary
 
 8 distinct recordings · median clip length 4.98 s
@@ -16,26 +18,26 @@ Slide (7) · Tap (5) · Calendar (4) · Color (4) · Fade (4) · Picker (4) · R
 
 ## Input and response
 
-- [Shots 0089](../../shots/0089/DESIGN.md) · When a user taps a day block in the calendar view, the block smoothly expands horizontally to fill the entire screen.
-- [Shots 0090](../../shots/0090/DESIGN.md) · Swiping horizontally drags the monthly calendar grid off-screen to the left while pulling in a stacked, vertical timeline of days from the right.
-- [Shots 0092](../../shots/0092/DESIGN.md) · Tapping a color swatch triggers a smooth, full-screen background color transition to match the selected hue.
-- [Shots 0095](../../shots/0095/DESIGN.md) · In Timepage, scrolling the bottom category slider scatters the color swatches across the screen before they reassemble into new configurations.
+- [Shots 1815092257](../../references/1815092257/DESIGN.md) · When a user taps a day block in the calendar view, the block smoothly expands horizontally to fill the entire screen.
+- [Shots 1728016180](../../references/1728016180/DESIGN.md) · Swiping horizontally drags the monthly calendar grid off-screen to the left while pulling in a stacked, vertical timeline of days from the right.
+- [Shots 1517384865](../../references/1517384865/DESIGN.md) · Tapping a color swatch triggers a smooth, full-screen background color transition to match the selected hue.
+- [Shots 1523750695](../../references/1523750695/DESIGN.md) · In Timepage, scrolling the bottom category slider scatters the color swatches across the screen before they reassemble into new configurations.
 
 ## Patterns to study
 
-### [Timepage Theme Selection Interaction](../../shots/0095/DESIGN.md)
+### [Timepage Theme Selection Interaction](../../references/1523750695/DESIGN.md)
 
 [<img src="../../../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4)
 
 In Timepage, scrolling the bottom category slider scatters the color swatches across the screen before they reassemble into new configurations. Tapping a swatch scales it up, reveals a checkmark, and updates the theme name and top text pill.
 
-### [Timepage Intro Bonobo App Icons Morph Animation](../../shots/1506/DESIGN.md)
+### [Timepage Intro Bonobo App Icons Morph Animation](../../references/1169770040/DESIGN.md)
 
 [<img src="../../../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4)
 
 This onboarding sequence features a central app icon that fluidly morphs between several distinct visual identities. It transitions from a simple teal split-screen to a detailed skeuomorphic flashlight, then to a red grid where dots scatter and reassemble, before finally landing on a teal success state with a checkmark. The animation is continuous and automatic, providing a high-polish introduction to the app&#x27;s brand and aesthetic.
 
-### [Timepage Date Time Slider](../../shots/0099/DESIGN.md)
+### [Timepage Date Time Slider](../../references/1071088588/DESIGN.md)
 
 [<img src="../../../library/by-app/Timepage/shots/0099-timepage-date-time-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4)
 
@@ -53,11 +55,11 @@ Frequently sampled colors across the clips include `#000001` `#3F3191` `#020002`
 
 ## All examples
 
-- [Shots 1530 · Timepage Rain Alert Umbrella Animation](../../shots/1530/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/video.mp4)
-- [Shots 1507 · Timepage Pinch to Resize Calendar Interaction](../../shots/1507/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/video.mp4)
-- [Shots 1506 · Timepage Intro Bonobo App Icons Morph Animation](../../shots/1506/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4)
-- [Shots 0099 · Timepage Date Time Slider](../../shots/0099/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4)
-- [Shots 0095 · Timepage Theme Selection Interaction](../../shots/0095/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4)
-- [Shots 0092 · Timepage Color Picker Interaction](../../shots/0092/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0092-timepage-color-picker-interaction/video.mp4)
-- [Shots 0090 · Timepage Slide to Calendar View](../../shots/0090/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4)
-- [Shots 0089 · Timepage Day View Expand](../../shots/0089/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4)
+- [Shots 1088232814 · Timepage Rain Alert Umbrella Animation](../../references/1088232814/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/video.mp4)
+- [Shots 1634000356 · Timepage Pinch to Resize Calendar Interaction](../../references/1634000356/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/1507-timepage-pinch-to-resize-calendar-interaction/video.mp4)
+- [Shots 1169770040 · Timepage Intro Bonobo App Icons Morph Animation](../../references/1169770040/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4)
+- [Shots 1071088588 · Timepage Date Time Slider](../../references/1071088588/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4)
+- [Shots 1523750695 · Timepage Theme Selection Interaction](../../references/1523750695/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/video.mp4)
+- [Shots 1517384865 · Timepage Color Picker Interaction](../../references/1517384865/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0092-timepage-color-picker-interaction/video.mp4)
+- [Shots 1728016180 · Timepage Slide to Calendar View](../../references/1728016180/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4)
+- [Shots 1815092257 · Timepage Day View Expand](../../references/1815092257/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4)

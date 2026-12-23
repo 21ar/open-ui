@@ -1,4 +1,4 @@
-# Motion 019 · Work With Island by Bruno · Supporting image
+# Motion 4417839212 · Work With Island by Bruno · Supporting image
 
 <img src="../../../library/by-app/Work%20With%20Island/motion/019-work-with-island-by-bruno/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 019 · Work With Island by Bruno](../../motion/019/DESIGN.md)
+- Supporting image · [Motion 4417839212 · Work With Island by Bruno](../../references/4417839212/DESIGN.md)
 
 The identity system translates modular office phone booths and meeting spaces into high-contrast visual shorthand, categorizing configurations into Solo, Duo, Quattro, and Desk. Motion sequences drive kinetic typographic loops, concentric soundwave pulses, and brisk graphic cuts synced between UI applications, social stories, and live architectural footage.
 

@@ -8,6 +8,8 @@
 
 Stoic is a mental health companion for tracking moods and journaling. The interactions rely on interactive sliders and grid transitions.
 
+**OpenUI reference:** 2709572877
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 8.95 s
@@ -16,25 +18,25 @@ Text (3) · Button (2) · Drag (2) · Fade (2) · Onboarding (2) · Picker (2) �
 
 ## Input and response
 
-- [Shots 0002](../../shots/0002/DESIGN.md) · The interaction begins with a tap on the &#x27;Unguided&#x27; meditation card, triggering a bottom sheet to slide up.
-- [Shots 0023](../../shots/0023/DESIGN.md) · In this onboarding or daily check-in screen, the user interacts with a minimalist slider to log their current mood.
-- [Shots 0026](../../shots/0026/DESIGN.md) · When a user selects a mood category using the face icons at the top, the corresponding grid of emotion tags animates in with a highly polished, staggered slide-up and fade-in effect.
+- [Shots 1743457924](../../references/1743457924/DESIGN.md) · The interaction begins with a tap on the &#x27;Unguided&#x27; meditation card, triggering a bottom sheet to slide up.
+- [Shots 1564101302](../../references/1564101302/DESIGN.md) · In this onboarding or daily check-in screen, the user interacts with a minimalist slider to log their current mood.
+- [Shots 1290719568](../../references/1290719568/DESIGN.md) · When a user selects a mood category using the face icons at the top, the corresponding grid of emotion tags animates in with a highly polished, staggered slide-up and fade-in effect.
 
 ## Patterns to study
 
-### [Stoic Feeling Story Interaction](../../shots/0026/DESIGN.md)
+### [Stoic Feeling Story Interaction](../../references/1290719568/DESIGN.md)
 
 [<img src="../../../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4)
 
 When a user selects a mood category using the face icons at the top, the corresponding grid of emotion tags animates in with a highly polished, staggered slide-up and fade-in effect. Tapping a specific emotion tag highlights it with a solid black fill and reveals a floating next button at the bottom right. Switching between mood categories morphs the face icons, slides the active indicator dot, and smoothly replaces the tag grid using a coordinated exit fade and staggered entrance.
 
-### [Stoic Slider](../../shots/0002/DESIGN.md)
+### [Stoic Slider](../../references/1743457924/DESIGN.md)
 
 [<img src="../../../library/by-app/Stoic/shots/0002-stoic-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Stoic/shots/0002-stoic-slider/video.mp4)
 
 The interaction begins with a tap on the &#x27;Unguided&#x27; meditation card, triggering a bottom sheet to slide up. Within this sheet, a horizontal ruler-style slider allows users to scrub and select their desired meditation duration. As the user drags, the tick marks glide smoothly with realistic inertia and snap cleanly to the nearest minute. The central numeric readout dynamically updates in real-time, providing clear and immediate visual feedback.
 
-### [Stoic Feeling Slider](../../shots/0023/DESIGN.md)
+### [Stoic Feeling Slider](../../references/1564101302/DESIGN.md)
 
 [<img src="../../../library/by-app/Stoic/shots/0023-stoic-feeling-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#EFEFF2` `#FDFDFD` `#434144`
 
 ## All examples
 
-- [Shots 0026 · Stoic Feeling Story Interaction](../../shots/0026/DESIGN.md) · [Video](../../../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4)
-- [Shots 0023 · Stoic Feeling Slider](../../shots/0023/DESIGN.md) · [Video](../../../library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4)
-- [Shots 0002 · Stoic Slider](../../shots/0002/DESIGN.md) · [Video](../../../library/by-app/Stoic/shots/0002-stoic-slider/video.mp4)
+- [Shots 1290719568 · Stoic Feeling Story Interaction](../../references/1290719568/DESIGN.md) · [Video](../../../library/by-app/Stoic/shots/0026-stoic-feeling-story-interaction/video.mp4)
+- [Shots 1564101302 · Stoic Feeling Slider](../../references/1564101302/DESIGN.md) · [Video](../../../library/by-app/Stoic/shots/0023-stoic-feeling-slider/video.mp4)
+- [Shots 1743457924 · Stoic Slider](../../references/1743457924/DESIGN.md) · [Video](../../../library/by-app/Stoic/shots/0002-stoic-slider/video.mp4)

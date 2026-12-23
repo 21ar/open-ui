@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0659)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1478166566)
 
-# Shots 0659 · Threads Swipe to Like Interaction
+# Shots 1478166566 · Threads Swipe to Like Interaction
 
 [<img src="../../../library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/video.mp4)
 

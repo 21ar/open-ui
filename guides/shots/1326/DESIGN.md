@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Snapseed](../../apps/snapseed-3cad0e0d/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1326)
+[Open UI](../../../README.md) · [Snapseed](../../apps/snapseed-3cad0e0d/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1409167746)
 
-# Shots 1326 · Snapseed Intro Photos Hover Effect
+# Shots 1409167746 · Snapseed Intro Photos Hover Effect
 
 [<img src="../../../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/image-0.png" width="260" alt="Reference">](../../../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/video.mp4)
 

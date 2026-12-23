@@ -1,4 +1,4 @@
-# Shots 0510 · Miles Graph Scroll Interaction · Poster
+# Shots 1175500111 · Miles Graph Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0510 · Miles Graph Scroll Interaction](../../shots/0510/DESIGN.md)
+- Poster · [Shots 1175500111 · Miles Graph Scroll Interaction](../../references/1175500111/DESIGN.md)
 
 This interaction showcases a highly polished stats view in a running app. Tapping individual bars in the weekly graph highlights them in red and updates the daily metrics above using a combination of vertical slide and directional blur. Swiping horizontally transitions between weeks, triggering a dramatic rolling odometer effect on the large kilometer display, accompanied by a heavy motion blur that makes the text feel liquid and physical. The bar charts fluidly morph heights and colors with organic spring physics.
 

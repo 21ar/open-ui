@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lampa](../../apps/lampa-914b3063/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1008)
+[Open UI](../../../README.md) · [Lampa](../../apps/lampa-914b3063/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1441847359)
 
-# Shots 1008 · Lampa Onboarding Image Toggle
+# Shots 1441847359 · Lampa Onboarding Image Toggle
 
 [<img src="../../../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lampa/shots/1008-lampa-onboarding-image-toggle/video.mp4)
 

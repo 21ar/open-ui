@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro Music Player](../../apps/retro-music-player-37524192/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1930)
+[Open UI](../../../README.md) · [Retro Music Player](../../apps/retro-music-player-37524192/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1650402480)
 
-# Shots 1930 · Retro Music Player iPod Scroll Interaction
+# Shots 1650402480 · Retro Music Player iPod Scroll Interaction
 
 [<img src="../../../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/video.mp4)
 

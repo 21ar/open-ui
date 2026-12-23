@@ -1,4 +1,4 @@
-# Shots 2189 · Threads Custom Reactions Preview Animation · Poster
+# Shots 1891140564 · Threads Custom Reactions Preview Animation · Poster
 
 <img src="../../../library/by-app/Threads/shots/2189-threads-custom-reactions-preview-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2189 · Threads Custom Reactions Preview Animation](../../shots/2189/DESIGN.md)
+- Poster · [Shots 1891140564 · Threads Custom Reactions Preview Animation](../../references/1891140564/DESIGN.md)
 
 Tapping the heart icon triggers a custom reaction animation where decorative flower petals burst outward in a subtle spring explosion. The icon morphs into a filled red state while the numeric counter increments with a slight scale bounce. Tapping it again smoothly reverses the action, resetting the count.
 

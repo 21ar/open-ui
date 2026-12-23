@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0149)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1072984144)
 
-# Shots 0149 · Monopoly Go Free Gift
+# Shots 1072984144 · Monopoly Go Free Gift
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0149-monopoly-go-free-gift/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0149-monopoly-go-free-gift/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google I/O](../../apps/google-i-o-b034ea31/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-074)
+[Open UI](../../../README.md) · [Google I/O](../../apps/google-i-o-b034ea31/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4446505399)
 
-# Motion 074 · Google I/O by Little Troop
+# Motion 4446505399 · Google I/O by Little Troop
 
 [<img src="../../../library/by-app/Google%20I-O/motion/074-google-i-o-by-little-troop/image-2.png" width="260" alt="Reference">](../../../library/by-app/Google%20I-O/motion/074-google-i-o-by-little-troop/video.mp4)
 

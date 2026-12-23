@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gusto](../../apps/gusto-175d2430/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-083)
+[Open UI](../../../README.md) · [Gusto](../../apps/gusto-175d2430/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4616690706)
 
-# Motion 083 · Gusto by Smith &amp; Diction
+# Motion 4616690706 · Gusto by Smith &amp; Diction
 
 [<img src="../../../library/by-app/Gusto/motion/083-gusto-by-smith-diction/image-2.png" width="260" alt="Reference">](../../../library/by-app/Gusto/motion/083-gusto-by-smith-diction/video.mp4)
 

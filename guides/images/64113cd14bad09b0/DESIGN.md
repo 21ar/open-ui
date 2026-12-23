@@ -1,4 +1,4 @@
-# Shots 1477 · Cobot Spinner Loader Animation · Poster
+# Shots 1594899153 · Cobot Spinner Loader Animation · Poster
 
 <img src="../../../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1477 · Cobot Spinner Loader Animation](../../shots/1477/DESIGN.md)
+- Poster · [Shots 1594899153 · Cobot Spinner Loader Animation](../../references/1594899153/DESIGN.md)
 
 Upon launching or completing a loading state, the centered robot brand icon seamlessly morphs into three orbiting loader dots. After spinning smoothly to indicate background processing, the loading indicator fades out while scaling open to reveal an early access subscription pricing card on a sleek dark background.
 

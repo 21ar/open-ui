@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1423)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1263006110)
 
-# Shots 1423 · CRED Deal Cards 3D Carousel Swipe Interaction
+# Shots 1263006110 · CRED Deal Cards 3D Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1423-cred-deal-cards-3d-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1423-cred-deal-cards-3d-carousel-swipe-interaction/video.mp4)
 

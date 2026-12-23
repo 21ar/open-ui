@@ -1,4 +1,4 @@
-# Shots 0029 · Ather Tutorial · Poster
+# Shots 1181002554 · Ather Tutorial · Poster
 
 <img src="../../../library/by-app/Ather/shots/0029-ather-tutorial/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0029 · Ather Tutorial](../../shots/0029/DESIGN.md)
+- Poster · [Shots 1181002554 · Ather Tutorial](../../references/1181002554/DESIGN.md)
 
 This onboarding tutorial sequence guides users through the app&#x27;s key features using dynamic transitions. It begins with vehicle status cards that slide and crossfade to display different alerts. Next, a map interface illustrates trip planning by drawing routes and popping up location pins. The experience then shifts to a dark theme, presenting ride statistics with a monthly calendar animation that transitions into full-screen cityscapes and 3D achievement badges. Finally, service icons stagger into a grid before settling on the main login screen with floating interactive cards.
 

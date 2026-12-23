@@ -8,6 +8,8 @@
 
 Scribe is a productivity tool that turns voice notes into text for notes and emails. A spinning CD disk morphs and scales between an expanded recording sheet and a compact top header.
 
+**OpenUI reference:** 2723791714
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.63 s
@@ -16,11 +18,11 @@ Scribe is a productivity tool that turns voice notes into text for notes and ema
 
 ## Input and response
 
-- [Shots 0938](../../shots/0938/DESIGN.md) · In this voice recording app, tapping to collapse the recording sheet triggers a smooth transition where the large, skeuomorphic spinning CD disk shrinks and morphs into a miniature spinning icon inside a compact top header.
+- [Shots 1210268173](../../references/1210268173/DESIGN.md) · In this voice recording app, tapping to collapse the recording sheet triggers a smooth transition where the large, skeuomorphic spinning CD disk shrinks and morphs into a miniature spinning icon inside a compact top header.
 
 ## Patterns to study
 
-### [Scribe Recording Sheet Disk Morph](../../shots/0938/DESIGN.md)
+### [Scribe Recording Sheet Disk Morph](../../references/1210268173/DESIGN.md)
 
 [<img src="../../../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/image-0.png" width="184" alt="Reference">](../../../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#C8C3C3` `#F2F0F1` `#FBFAFB`
 
 ## All examples
 
-- [Shots 0938 · Scribe Recording Sheet Disk Morph](../../shots/0938/DESIGN.md) · [Video](../../../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/video.mp4)
+- [Shots 1210268173 · Scribe Recording Sheet Disk Morph](../../references/1210268173/DESIGN.md) · [Video](../../../library/by-app/Scribe/shots/0938-scribe-recording-sheet-disk-morph/video.mp4)

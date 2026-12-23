@@ -1,4 +1,4 @@
-# Shots 0822 · Apple Swipe Up to Delete Wallpaper Interaction · Poster
+# Shots 1632610313 · Apple Swipe Up to Delete Wallpaper Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0822 · Apple Swipe Up to Delete Wallpaper Interaction](../../shots/0822/DESIGN.md)
+- Poster · [Shots 1632610313 · Apple Swipe Up to Delete Wallpaper Interaction](../../references/1632610313/DESIGN.md)
 
 In the iOS Lock Screen customization gallery, users can swipe up on a wallpaper card to delete it. As the card is dragged upward, a circular red trash icon scales up and fades in directly underneath. The motion is highly responsive, tracking the user&#x27;s finger with elastic resistance before snapping into place to reveal the delete action.
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4"><img src="../library/by-app/Lovable/motion/049-lovable-by-primary/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-lovable-8e519ea9.md"><strong>Lovable</strong></a><br><a href="../browse/motion-3.md#entry-049">Lovable by Primary</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lovable/motion/049-lovable-by-primary/video.mp4"><img src="../library/by-app/Lovable/motion/049-lovable-by-primary/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-lovable-8e519ea9.md"><strong>Lovable</strong></a><br><a href="../browse/motion-3.md#entry-4522886356">Lovable by Primary</a></td></tr>
 </table>
 

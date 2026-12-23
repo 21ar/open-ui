@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1853)
+[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1881948698)
 
-# Shots 1853 · Eimi Card Pull Down to Star Favourite Interaction
+# Shots 1881948698 · Eimi Card Pull Down to Star Favourite Interaction
 
 [<img src="../../../library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/video.mp4)
 

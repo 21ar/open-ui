@@ -1,4 +1,4 @@
-# Shots 1098 · Queue Dropdown Wiggle Animation · Poster
+# Shots 1555439028 · Queue Dropdown Wiggle Animation · Poster
 
 <img src="../../../library/by-app/Queue/shots/1098-queue-dropdown-wiggle-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1098 · Queue Dropdown Wiggle Animation](../../shots/1098/DESIGN.md)
+- Poster · [Shots 1555439028 · Queue Dropdown Wiggle Animation](../../references/1555439028/DESIGN.md)
 
 When the user taps the profile icon button in the top right corner, a dropdown menu containing podcast hosts/contributors slides and scales down. The menu exhibits a highly elastic, springy wiggle animation as it settles into place, giving it a playful, tactile feel.
 

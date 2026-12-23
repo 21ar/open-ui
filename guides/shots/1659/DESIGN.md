@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1659)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1876688200)
 
-# Shots 1659 · CRED Custom Amount Slider Interaction
+# Shots 1876688200 · CRED Custom Amount Slider Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/video.mp4)
 

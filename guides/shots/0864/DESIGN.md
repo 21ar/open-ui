@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unwind](../../apps/unwind-2396add8/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0864)
+[Open UI](../../../README.md) · [Unwind](../../apps/unwind-2396add8/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1850922091)
 
-# Shots 0864 · Unwind Dot Mandala Breathing Animation
+# Shots 1850922091 · Unwind Dot Mandala Breathing Animation
 
 [<img src="../../../library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unwind/shots/0864-unwind-dot-mandala-animation/video.mp4)
 

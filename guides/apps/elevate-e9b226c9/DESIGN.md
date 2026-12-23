@@ -8,6 +8,8 @@
 
 Elevate offers daily mental workouts and mini-games to help users practice math, memory, vocabulary, and focus. Interactions emphasize immediate typographic feedback, with text that morphs on correct answers or collapses downward after mistakes. Selection relies on elastic pull gestures, while score badges scale up and travel across the screen into counters.
 
+**OpenUI reference:** 2233509089
+
 ## Interaction vocabulary
 
 10 distinct recordings · median clip length 7.13 s
@@ -16,26 +18,26 @@ Gamification (10) · Fade (8) · Grow (8) · Button (7) · Color (7) · Sequence
 
 ## Input and response
 
-- [Shots 0358](../../shots/0358/DESIGN.md) · Upon tapping a workout card, the card morphs and expands to occupy the entire screen.
-- [Shots 0360](../../shots/0360/DESIGN.md) · Upon tapping submit on a correct answer, the input field flashes green before expanding into a full-screen green success state featuring a pulsing checkmark.
-- [Shots 0361](../../shots/0361/DESIGN.md) · Upon tapping the &#x27;Tell Me More&#x27; button, the dark purple game screen is replaced as a light grey full-screen chat interface expands to fill the viewport.
-- [Shots 0411](../../shots/0411/DESIGN.md) · In this vocabulary workout, players select answers by pulling down on elastic strings connected to three choices: wait, assign, and abandon.
+- [Shots 1473827573](../../references/1473827573/DESIGN.md) · Upon tapping a workout card, the card morphs and expands to occupy the entire screen.
+- [Shots 1075281309](../../references/1075281309/DESIGN.md) · Upon tapping submit on a correct answer, the input field flashes green before expanding into a full-screen green success state featuring a pulsing checkmark.
+- [Shots 1597478255](../../references/1597478255/DESIGN.md) · Upon tapping the &#x27;Tell Me More&#x27; button, the dark purple game screen is replaced as a light grey full-screen chat interface expands to fill the viewport.
+- [Shots 1669787052](../../references/1669787052/DESIGN.md) · In this vocabulary workout, players select answers by pulling down on elastic strings connected to three choices: wait, assign, and abandon.
 
 ## Patterns to study
 
-### [Elevate Correct Animation](../../shots/0360/DESIGN.md)
+### [Elevate Correct Animation](../../references/1075281309/DESIGN.md)
 
 [<img src="../../../library/by-app/Elevate/shots/0360-elevate-correct-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4)
 
 Upon tapping submit on a correct answer, the input field flashes green before expanding into a full-screen green success state featuring a pulsing checkmark. This state then transitions to a dark results screen where a purple hexagon scales up with a springy bounce. Inside the hexagon, the user&#x27;s score rapidly counts up to its final value, accompanied by staggered text fades for the remaining game statistics.
 
-### [Elevate Workout Pull String Interaction](../../shots/0411/DESIGN.md)
+### [Elevate Workout Pull String Interaction](../../references/1669787052/DESIGN.md)
 
 [<img src="../../../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4)
 
 In this vocabulary workout, players select answers by pulling down on elastic strings connected to three choices: wait, assign, and abandon. Dragging a string stretches the line with realistic physical resistance. Upon release, the selected option snaps back, triggering a subtle pulse and morphing the central word to the next challenge. When the round ends, a summary screen fades in, followed by a dynamic transition where a single vertical line draws down, expanding into the three-pronged string structure with a bouncy scale-in animation of the central node.
 
-### [Elevate Explain Sheet to Page Conversation](../../shots/0361/DESIGN.md)
+### [Elevate Explain Sheet to Page Conversation](../../references/1597478255/DESIGN.md)
 
 [<img src="../../../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4)
 
@@ -53,13 +55,13 @@ Frequently sampled colors across the clips include `#FDFBFE` `#E6DDE2` `#371737`
 
 ## All examples
 
-- [Shots 1890 · Elevate Correct Answer Words Morph Interaction](../../shots/1890/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/video.mp4)
-- [Shots 1889 · Elevate Wrong Answer Words Collapse Interaction](../../shots/1889/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/video.mp4)
-- [Shots 0411 · Elevate Workout Pull String Interaction](../../shots/0411/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4)
-- [Shots 0410 · Elevate Solved Tick Animation](../../shots/0410/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4)
-- [Shots 0409 · Elevate Streak Animation](../../shots/0409/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0409-elevate-streak-animation/video.mp4)
-- [Shots 0408 · Elevate Matched Tick Animation](../../shots/0408/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/video.mp4)
-- [Shots 0361 · Elevate Explain Sheet to Page Conversation](../../shots/0361/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4)
-- [Shots 0360 · Elevate Correct Animation](../../shots/0360/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4)
-- [Shots 0359 · Elevate Math Workout Input](../../shots/0359/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4)
-- [Shots 0358 · Elevate Workout Detail Morph](../../shots/0358/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4)
+- [Shots 1708496120 · Elevate Correct Answer Words Morph Interaction](../../references/1708496120/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/video.mp4)
+- [Shots 1630284011 · Elevate Wrong Answer Words Collapse Interaction](../../references/1630284011/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/1889-elevate-wrong-answer-words-collapse-interaction/video.mp4)
+- [Shots 1669787052 · Elevate Workout Pull String Interaction](../../references/1669787052/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4)
+- [Shots 1367164204 · Elevate Solved Tick Animation](../../references/1367164204/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4)
+- [Shots 1742829425 · Elevate Streak Animation](../../references/1742829425/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0409-elevate-streak-animation/video.mp4)
+- [Shots 1069916381 · Elevate Matched Tick Animation](../../references/1069916381/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/video.mp4)
+- [Shots 1597478255 · Elevate Explain Sheet to Page Conversation](../../references/1597478255/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4)
+- [Shots 1075281309 · Elevate Correct Animation](../../references/1075281309/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4)
+- [Shots 1384434801 · Elevate Math Workout Input](../../references/1384434801/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4)
+- [Shots 1473827573 · Elevate Workout Detail Morph](../../references/1473827573/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4)

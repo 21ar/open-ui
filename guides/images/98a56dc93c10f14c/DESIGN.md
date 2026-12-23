@@ -1,4 +1,4 @@
-# Shots 0363 · Pinterest Splash · Poster
+# Shots 1538239338 · Pinterest Splash · Poster
 
 <img src="../../../library/by-app/Pinterest/shots/0363-pinterest-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0363 · Pinterest Splash](../../shots/0363/DESIGN.md)
+- Poster · [Shots 1538239338 · Pinterest Splash](../../references/1538239338/DESIGN.md)
 
 Upon app launch, the Pinterest logo sits centered on a clean white background. It performs a brief, subtle shrink to build anticipation, then rapidly scales up. As the red circle expands to fill the viewport, the white &#x27;P&#x27; icon inside it scales up even faster, acting as a mask that opens up to seamlessly reveal the white background of the home feed.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1914)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1161899625)
 
-# Shots 1914 · CRED Deal Unlocked Card Animation
+# Shots 1161899625 · CRED Deal Unlocked Card Animation
 
 [<img src="../../../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/video.mp4)
 

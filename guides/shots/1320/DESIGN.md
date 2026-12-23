@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1320)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1002002448)
 
-# Shots 1320 · Honk Dashed Profile Outline Animation
+# Shots 1002002448 · Honk Dashed Profile Outline Animation
 
 [<img src="../../../library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1320-honk-dashed-profile-outline-animation/video.mp4)
 

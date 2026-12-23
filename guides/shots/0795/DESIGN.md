@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0795)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1879417727)
 
-# Shots 0795 · Apple Tap Touch and Hold Gesture
+# Shots 1879417727 · Apple Tap Touch and Hold Gesture
 
 [<img src="../../../library/by-app/Apple/shots/0795-apple-tap-touch-and-hold-gesture/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0795-apple-tap-touch-and-hold-gesture/video.mp4)
 

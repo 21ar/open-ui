@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0524)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1683964579)
 
-# Shots 0524 · [untitled] Pull Down to Record Interaction
+# Shots 1683964579 · [untitled] Pull Down to Record Interaction
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0524-untitled-pull-down-to-record-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0524-untitled-pull-down-to-record-interaction/video.mp4)
 

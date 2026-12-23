@@ -1,4 +1,4 @@
-# Motion 014 · Sky Money by Clay · Poster
+# Motion 4071822704 · Sky Money by Clay · Poster
 
 <img src="../../../library/by-app/Sky%20Money/motion/014-sky-money-by-clay/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 014 · Sky Money by Clay](../../motion/014/DESIGN.md)
+- Poster · [Motion 4071822704 · Sky Money by Clay](../../references/4071822704/DESIGN.md)
 
 Sky Money&#x27;s brand system pairs high-contrast sans-serif typography with a vibrant spectrum of dusk-to-dawn gradients spanning electric cyan, lavender, magenta, and deep indigo. The identity&#x27;s primary symbol, a multi-faceted radial token rendered in translucent, light-refracting glass, spins smoothly in continuous 3D space. Graphic applications translate between keynote stage screens, modular fintech dashboard widgets, and perspective-distorted cards that pivot along horizontal axes with snappy flip transitions.
 

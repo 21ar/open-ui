@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dunzo](../../apps/dunzo-7cd2eb70/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1271)
+[Open UI](../../../README.md) · [Dunzo](../../apps/dunzo-7cd2eb70/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1466999630)
 
-# Shots 1271 · Dunzo Splash
+# Shots 1466999630 · Dunzo Splash
 
 [<img src="../../../library/by-app/Dunzo/shots/1271-dunzo-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dunzo/shots/1271-dunzo-splash/video.mp4)
 

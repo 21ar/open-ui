@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [XChat](../../apps/xchat-7bc83212/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1961)
+[Open UI](../../../README.md) · [XChat](../../apps/xchat-7bc83212/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1373111596)
 
-# Shots 1961 · XChat Logo Color Change on Tap Interaction
+# Shots 1373111596 · XChat Logo Color Change on Tap Interaction
 
 [<img src="../../../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/XChat/shots/1961-xchat-logo-color-change-on-tap-interaction/video.mp4)
 

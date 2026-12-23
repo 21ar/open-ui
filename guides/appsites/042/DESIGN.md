@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shopify Winter 26](../../apps/shopify-winter-26-5d5efc15/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-042)
+[Open UI](../../../README.md) · [Shopify Winter 26](../../apps/shopify-winter-26-5d5efc15/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3880990910)
 
-# App Sites 042 · Shopify Winter 26 3D Records Pop In Out Interaction
+# App Sites 3880990910 · Shopify Winter 26 3D Records Pop In Out Interaction
 
 [<img src="../../../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Shopify%20Winter%2026/appsites/042-shopify-winter-26-3d-records-pop-in-out-interaction/video.mp4)
 

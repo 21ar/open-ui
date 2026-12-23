@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-0899)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1133674068)
 
-# Shots 0899 · CRED Claim Rewards Cashback Animation
+# Shots 1133674068 · CRED Claim Rewards Cashback Animation
 
 [<img src="../../../library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0899-cred-claim-rewards-cashback-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1158)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1795413884)
 
-# Shots 1158 · CRED Swipe Left Tooltip
+# Shots 1795413884 · CRED Swipe Left Tooltip
 
 [<img src="../../../library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1158-cred-swipe-left-tooltip/video.mp4)
 

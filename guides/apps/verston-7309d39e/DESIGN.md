@@ -14,7 +14,7 @@ App (1) · Black (1) · Blue (1) · Bold (1) · Digital (1) · Geometric (1) · 
 
 ## Patterns to study
 
-### [Verston by This Is Bond](../../motion/060/DESIGN.md)
+### [Verston by This Is Bond](../../references/4601526966/DESIGN.md)
 
 [<img src="../../../library/by-app/Verston/motion/060-verston-by-thisisbond/image-2.png" width="184" alt="Reference">](../../../library/by-app/Verston/motion/060-verston-by-thisisbond/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#001916` `#BFDBC4` `#66694E`
 
 ## All examples
 
-- [Motion 060 · Verston by This Is Bond](../../motion/060/DESIGN.md) · [Video](../../../library/by-app/Verston/motion/060-verston-by-thisisbond/video.mp4)
+- [Motion 4601526966 · Verston by This Is Bond](../../references/4601526966/DESIGN.md) · [Video](../../../library/by-app/Verston/motion/060-verston-by-thisisbond/video.mp4)

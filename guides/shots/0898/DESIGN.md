@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Photos](../../apps/photos-c8b2e864/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0898)
+[Open UI](../../../README.md) · [Photos](../../apps/photos-c8b2e864/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1930087106)
 
-# Shots 0898 · Apple Photos Clean Up Tooltip Icon Animation
+# Shots 1930087106 · Apple Photos Clean Up Tooltip Icon Animation
 
 [<img src="../../../library/by-app/Photos/shots/0898-apple-photos-clean-up-tooltip-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Photos/shots/0898-apple-photos-clean-up-tooltip-icon-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0422)
+[Open UI](../../../README.md) · [Mymind](../../apps/mymind-28680df2/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1048914910)
 
-# Shots 0422 · Mymind Tab Icon Animation
+# Shots 1048914910 · Mymind Tab Icon Animation
 
 [<img src="../../../library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mymind/shots/0422-mymind-tab-icon-animation/video.mp4)
 

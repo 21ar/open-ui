@@ -1,4 +1,4 @@
-# Shots 1464 · Nike Jordan Logo Scale Splash · Poster
+# Shots 1701994487 · Nike Jordan Logo Scale Splash · Poster
 
 <img src="../../../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1464 · Nike Jordan Logo Scale Splash](../../shots/1464/DESIGN.md)
+- Poster · [Shots 1701994487 · Nike Jordan Logo Scale Splash](../../references/1701994487/DESIGN.md)
 
 Upon launching the app, a crisp white Nike Swoosh logo rests in the center of a black background. The logo rapidly scales up towards the screen, expanding beyond the viewport bounds to reveal the main shop dashboard with navigation, featured highlight cards, and tabs.
 

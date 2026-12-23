@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0813)
+[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1425762318)
 
-# Shots 0813 · Airlearn Reward Scratch Confetti Animation
+# Shots 1425762318 · Airlearn Reward Scratch Confetti Animation
 
 [<img src="../../../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airlearn/shots/0813-airlearn-reward-scratch-confetti-animation/video.mp4)
 

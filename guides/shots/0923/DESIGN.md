@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0923)
+[Open UI](../../../README.md) · [Messages](../../apps/messages-f1702b46/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1958381528)
 
-# Shots 0923 · Apple Messages Send With Spotlight Animation
+# Shots 1958381528 · Apple Messages Send With Spotlight Animation
 
 [<img src="../../../library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/video.mp4)
 

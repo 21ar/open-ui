@@ -1,4 +1,4 @@
-# Shots 0154 · Clay Splash · Poster
+# Shots 1733302840 · Clay Splash · Poster
 
 <img src="../../../library/by-app/Clay/shots/0154-clay-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0154 · Clay Splash](../../shots/0154/DESIGN.md)
+- Poster · [Shots 1733302840 · Clay Splash](../../references/1733302840/DESIGN.md)
 
 This splash screen transition begins with a minimalist logo centered on a dark background. Upon app launch, the logo rapidly scales up and fades out, acting as a portal that reveals the main dashboard underneath. The dashboard elements fade in and settle with a subtle scale-down, creating a seamless sense of depth and entry into the application.
 

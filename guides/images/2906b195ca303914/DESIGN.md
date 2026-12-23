@@ -1,4 +1,4 @@
-# Shots 0723 · World App Intro Logo Pluse Animation · Poster
+# Shots 1853592515 · World App Intro Logo Pluse Animation · Poster
 
 <img src="../../../library/by-app/World%20App/shots/0723-world-app-intro-logo-pluse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0723 · World App Intro Logo Pluse Animation](../../shots/0723/DESIGN.md)
+- Poster · [Shots 1853592515 · World App Intro Logo Pluse Animation](../../references/1853592515/DESIGN.md)
 
 This onboarding screen features a central black circular logo with a soft, glowing green ring behind it. The ring continuously pulses outward, expanding in scale while fading in opacity to create a calm, breathing effect that draws focus to the successful migration status.
 

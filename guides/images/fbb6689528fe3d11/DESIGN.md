@@ -1,4 +1,4 @@
-# Motion 049 · Lovable by Primary · Poster
+# Motion 4522886356 · Lovable by Primary · Poster
 
 <img src="../../../library/by-app/Lovable/motion/049-lovable-by-primary/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 049 · Lovable by Primary](../../motion/049/DESIGN.md)
+- Poster · [Motion 4522886356 · Lovable by Primary](../../references/4522886356/DESIGN.md)
 
 Lovable pairs a soft multi-lobed heart emblem with vibrant red, violet, and amber grain gradients. Motion highlights generative UI prompts, staggered color swatch lists, and floating 3D glass-textured brand forms framed across mobile and desktop interfaces.
 

@@ -1,4 +1,4 @@
-# Motion 070 · Brandmelder by NEW STANDARD.S · Supporting image
+# Motion 4755896443 · Brandmelder by NEW STANDARD.S · Supporting image
 
 <img src="../../../library/by-app/Brandmelder/motion/070-brandmelder-by-new-standard-s/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 070 · Brandmelder by NEW STANDARD.S](../../motion/070/DESIGN.md)
+- Supporting image · [Motion 4755896443 · Brandmelder by NEW STANDARD.S](../../references/4755896443/DESIGN.md)
 
 Brandmelder visualizes climate communication through a high-contrast system of coarse halftone dot rasters, utilitarian iconography, and bold sans-serif headlines. The visual language translates photojournalism and iconography, such as megaphones, magnifying glasses, and satellite earth views, into dynamic, oversized dot patterns that cycle with rhythmic snap transitions. Across editorial digital cards and social banners, the identity maintains an urgent tempo using warm coral-red, cool cyan, crisp black, and off-white color blocking.
 

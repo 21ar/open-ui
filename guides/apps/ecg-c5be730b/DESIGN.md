@@ -8,6 +8,8 @@
 
 ECG is a health tool for Apple Watch users to record heart rhythms and check for signs of atrial fibrillation. Interactions feature graph drawing animations that transition into results screens.
 
+**OpenUI reference:** 2416724973
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 10.58 s
@@ -16,17 +18,17 @@ Apple (2) · Counter (2) · Draw (2) · Graph (2) · Morph (2) · Progress (2) �
 
 ## Input and response
 
-- [Shots 0634](../../shots/0634/DESIGN.md) · The interaction begins with a fluid, swirling heart shape made of red particles, prompting the user to hold their finger on the crown.
+- [Shots 1005110291](../../references/1005110291/DESIGN.md) · The interaction begins with a fluid, swirling heart shape made of red particles, prompting the user to hold their finger on the crown.
 
 ## Patterns to study
 
-### [Apple ECG Pulse Graph Animation](../../shots/0633/DESIGN.md)
+### [Apple ECG Pulse Graph Animation](../../references/1612005466/DESIGN.md)
 
 [<img src="../../../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/video.mp4)
 
 The interaction showcases a live ECG reading on an Apple Watch interface. A white dot traces a red pulse waveform from left to right, looping continuously while a large countdown timer ticks down from 9 seconds to 0. Simultaneously, the heart rate (BPM) dynamically updates in the top-left corner. Upon reaching 0 seconds, the active measurement screen smoothly blurs and fades out, transitioning into a static results screen (&#x27;Sinus Rhythm&#x27;) which fades in to display the final diagnostic summary.
 
-### [Apple ECG Heart Animation to Graph](../../shots/0634/DESIGN.md)
+### [Apple ECG Heart Animation to Graph](../../references/1005110291/DESIGN.md)
 
 [<img src="../../../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/image-0.png" width="184" alt="Reference">](../../../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#000000` `#150506` `#000001`
 
 ## All examples
 
-- [Shots 0634 · Apple ECG Heart Animation to Graph](../../shots/0634/DESIGN.md) · [Video](../../../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/video.mp4)
-- [Shots 0633 · Apple ECG Pulse Graph Animation](../../shots/0633/DESIGN.md) · [Video](../../../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/video.mp4)
+- [Shots 1005110291 · Apple ECG Heart Animation to Graph](../../references/1005110291/DESIGN.md) · [Video](../../../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/video.mp4)
+- [Shots 1612005466 · Apple ECG Pulse Graph Animation](../../references/1612005466/DESIGN.md) · [Video](../../../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/video.mp4)

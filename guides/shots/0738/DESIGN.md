@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0738)
+[Open UI](../../../README.md) · [Fitness](../../apps/fitness-aae59f9d/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1204714484)
 
-# Shots 0738 · Apple Fitness Activity on Phone
+# Shots 1204714484 · Apple Fitness Activity on Phone
 
 [<img src="../../../library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fitness/shots/0738-apple-fitness-activity-on-phone/video.mp4)
 

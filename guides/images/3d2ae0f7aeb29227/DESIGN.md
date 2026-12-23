@@ -1,4 +1,4 @@
-# Shots 1016 · X 2025 Celebration Balloon Slide Animation · Poster
+# Shots 1196187111 · X 2025 Celebration Balloon Slide Animation · Poster
 
 <img src="../../../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1016 · X 2025 Celebration Balloon Slide Animation](../../shots/1016/DESIGN.md)
+- Poster · [Shots 1196187111 · X 2025 Celebration Balloon Slide Animation](../../references/1196187111/DESIGN.md)
 
 When swiping horizontally to navigate between profile tabs, a delightful celebration animation is triggered. A cluster of colorful, semi-translucent vector balloons floats up from the bottom of the viewport. Each balloon rises at a slightly staggered rate, swaying gently left and right with realistic buoyancy before drifting off the top of the screen. This interactive easter egg adds a moment of unexpected joy to profile navigation.
 

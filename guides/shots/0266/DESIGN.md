@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0266)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1744778301)
 
-# Shots 0266 · Duolingo Loading Language
+# Shots 1744778301 · Duolingo Loading Language
 
 [<img src="../../../library/by-app/Duolingo/shots/0266-duolingo-loading-language/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0266-duolingo-loading-language/video.mp4)
 

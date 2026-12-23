@@ -1,4 +1,4 @@
-# Shots 1431 · Duolingo Welcome to Super Animation · Poster
+# Shots 1601166748 · Duolingo Welcome to Super Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1431-duolingo-welcome-to-super-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1431 · Duolingo Welcome to Super Animation](../../shots/1431/DESIGN.md)
+- Poster · [Shots 1601166748 · Duolingo Welcome to Super Animation](../../references/1601166748/DESIGN.md)
 
 The animation begins with the standard green Duo mascot centered in a white blob. A sudden flash and morphing effect transform Duo into a vibrant, iridescent Super Duo. This transformation is accompanied by radial light beams that sweep across the screen and a burst of sparkling particles. The mascot performs a celebratory bounce and spin before settling. Finally, a Let&#x27;s Go button appears, and upon interaction, Duo flies off the screen like a shooting star, leaving behind a trail of twinkling stars.
 

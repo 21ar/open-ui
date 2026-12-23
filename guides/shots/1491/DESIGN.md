@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Yume](../../apps/yume-eb6f93c9/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1491)
+[Open UI](../../../README.md) · [Yume](../../apps/yume-eb6f93c9/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1809100156)
 
-# Shots 1491 · Yume 3D Book Scale Interaction
+# Shots 1809100156 · Yume 3D Book Scale Interaction
 
 [<img src="../../../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Yume/shots/1491-yume-3d-book-scale-interaction/video.mp4)
 

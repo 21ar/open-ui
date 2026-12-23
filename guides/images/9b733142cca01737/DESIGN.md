@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Alter](../../apps/alter-f9e6b865/DESIGN.md)
-- Supporting image · [App Sites 017 · Alter 3D Book Interaction](../../appsites/017/DESIGN.md)
+- Supporting image · [App Sites 3186723102 · Alter 3D Book Interaction](../../references/3186723102/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

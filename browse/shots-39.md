@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0067-arc-search-ai-generation-loader/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0067-arc-search-ai-generation-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-39.md#entry-0067">Arc Search AI Generation Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0068-apple-watch-face-style-picker/video.mp4"><img src="../library/by-app/Apple/shots/0068-apple-watch-face-style-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-39.md#entry-0068">Apple Watch Face Style Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/video.mp4"><img src="../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-tv-4b1d5768.md"><strong>Apple TV</strong></a><br><a href="../browse/shots-39.md#entry-0073">Apple TV Video Preview Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-0077">Gentler Streak Daily Mood Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0078-gentler-streak-wellbeing-header/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0078-gentler-streak-wellbeing-header/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-0078">Gentler Streak Wellbeing Header</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0080-gentler-streak-activity-detail/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0080-gentler-streak-activity-detail/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-0080">Gentler Streak Activity Detail</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0081-gentler-streak-health-metrics-graph/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0081-gentler-streak-health-metrics-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-0081">Gentler Streak Health Metrics Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0082-gentler-streak-perceived-exertion-slider/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0082-gentler-streak-perceived-exertion-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-0082">Gentler Streak Perceived Exertion Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0083-gentler-streak-monthly-recap-detail/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0083-gentler-streak-monthly-recap-detail/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-0083">Gentler Streak Monthly Recap Detail</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0084-gentler-streak-pricing/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0084-gentler-streak-pricing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-0084">Gentler Streak Pricing</a></td><td width="33%" valign="top"><a href="../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/video.mp4"><img src="../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-globetrotter-0f453403.md"><strong>Globetrotter</strong></a><br><a href="../browse/shots-39.md#entry-0088">Globetrotter Search Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0098-apple-music-play-pause-interaction/video.mp4"><img src="../library/by-app/Music/shots/0098-apple-music-play-pause-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-39.md#entry-0098">Apple Music Play Pause Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/video.mp4"><img src="../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-39.md#entry-0106">Dropset Interval Slider Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/video.mp4"><img src="../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-citymapper-70858f32.md"><strong>Citymapper</strong></a><br><a href="../browse/shots-39.md#entry-0111">Citymapper Scroll to View Hidden Art</a></td><td width="33%" valign="top"><a href="../library/by-app/Gist/shots/0116-gist-onboarding/video.mp4"><img src="../library/by-app/Gist/shots/0116-gist-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gist-46f80905.md"><strong>Gist</strong></a><br><a href="../browse/shots-39.md#entry-0116">Gist Onboarding</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0118-creme-splash/video.mp4"><img src="../library/by-app/Creme/shots/0118-creme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-39.md#entry-0118">Creme Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0119-any-distance-badge-showcase/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0119-any-distance-badge-showcase/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-39.md#entry-0119">Any Distance Badge Showcase</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4"><img src="../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-39.md#entry-0120">Apple Fitness Metal Badge Showcase</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/video.mp4"><img src="../library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-39.md#entry-0121">Instagram Video Editor Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/video.mp4"><img src="../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunlitt-af97d34c.md"><strong>Sunlitt</strong></a><br><a href="../browse/shots-39.md#entry-0122">Sunlitt Gyroscope Sun Position Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4"><img src="../library/by-app/Rooms/shots/0124-rooms-canvas-explore/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rooms-3a28d6f0.md"><strong>Rooms</strong></a><br><a href="../browse/shots-39.md#entry-0124">Rooms Canvas Explore</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/video.mp4"><img src="../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-meditate-22230c3e.md"><strong>Meditate</strong></a><br><a href="../browse/shots-39.md#entry-0125">Meditate Earn Mandala Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0126-monopoly-go-daily-treats/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0126-monopoly-go-daily-treats/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-39.md#entry-0126">Monopoly Go Daily Treats</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0127-monopoly-go-free-cash/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0127-monopoly-go-free-cash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-39.md#entry-0127">Monopoly Go Free Cash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0067-arc-search-ai-generation-loader/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0067-arc-search-ai-generation-loader/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-39.md#entry-1024906453">Arc Search AI Generation Loader</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0068-apple-watch-face-style-picker/video.mp4"><img src="../library/by-app/Apple/shots/0068-apple-watch-face-style-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-39.md#entry-1043914462">Apple Watch Face Style Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/video.mp4"><img src="../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-tv-4b1d5768.md"><strong>Apple TV</strong></a><br><a href="../browse/shots-39.md#entry-1712892259">Apple TV Video Preview Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-1192156676">Gentler Streak Daily Mood Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0078-gentler-streak-wellbeing-header/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0078-gentler-streak-wellbeing-header/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-1664839028">Gentler Streak Wellbeing Header</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0080-gentler-streak-activity-detail/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0080-gentler-streak-activity-detail/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-1158524176">Gentler Streak Activity Detail</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0081-gentler-streak-health-metrics-graph/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0081-gentler-streak-health-metrics-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-1057392718">Gentler Streak Health Metrics Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0082-gentler-streak-perceived-exertion-slider/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0082-gentler-streak-perceived-exertion-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-1275927688">Gentler Streak Perceived Exertion Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0083-gentler-streak-monthly-recap-detail/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0083-gentler-streak-monthly-recap-detail/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-1928132682">Gentler Streak Monthly Recap Detail</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0084-gentler-streak-pricing/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0084-gentler-streak-pricing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-39.md#entry-1016164426">Gentler Streak Pricing</a></td><td width="33%" valign="top"><a href="../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/video.mp4"><img src="../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-globetrotter-0f453403.md"><strong>Globetrotter</strong></a><br><a href="../browse/shots-39.md#entry-1130451690">Globetrotter Search Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Music/shots/0098-apple-music-play-pause-interaction/video.mp4"><img src="../library/by-app/Music/shots/0098-apple-music-play-pause-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-39.md#entry-1397339491">Apple Music Play Pause Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/video.mp4"><img src="../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dropset-6e47ad73.md"><strong>Dropset</strong></a><br><a href="../browse/shots-39.md#entry-1613903768">Dropset Interval Slider Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/video.mp4"><img src="../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-citymapper-70858f32.md"><strong>Citymapper</strong></a><br><a href="../browse/shots-39.md#entry-1497370029">Citymapper Scroll to View Hidden Art</a></td><td width="33%" valign="top"><a href="../library/by-app/Gist/shots/0116-gist-onboarding/video.mp4"><img src="../library/by-app/Gist/shots/0116-gist-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gist-46f80905.md"><strong>Gist</strong></a><br><a href="../browse/shots-39.md#entry-1043615038">Gist Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Creme/shots/0118-creme-splash/video.mp4"><img src="../library/by-app/Creme/shots/0118-creme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-creme-130e3481.md"><strong>Creme</strong></a><br><a href="../browse/shots-39.md#entry-1215011262">Creme Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0119-any-distance-badge-showcase/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0119-any-distance-badge-showcase/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-39.md#entry-1251801025">Any Distance Badge Showcase</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4"><img src="../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-39.md#entry-1782614435">Apple Fitness Metal Badge Showcase</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/video.mp4"><img src="../library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-39.md#entry-1862182173">Instagram Video Editor Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/video.mp4"><img src="../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunlitt-af97d34c.md"><strong>Sunlitt</strong></a><br><a href="../browse/shots-39.md#entry-1432497754">Sunlitt Gyroscope Sun Position Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4"><img src="../library/by-app/Rooms/shots/0124-rooms-canvas-explore/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-rooms-3a28d6f0.md"><strong>Rooms</strong></a><br><a href="../browse/shots-39.md#entry-1055695433">Rooms Canvas Explore</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/video.mp4"><img src="../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-meditate-22230c3e.md"><strong>Meditate</strong></a><br><a href="../browse/shots-39.md#entry-1691415205">Meditate Earn Mandala Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0126-monopoly-go-daily-treats/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0126-monopoly-go-daily-treats/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-39.md#entry-1034846515">Monopoly Go Daily Treats</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0127-monopoly-go-free-cash/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0127-monopoly-go-free-cash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-39.md#entry-1712959032">Monopoly Go Free Cash</a></td></tr>
 </table>
 
 [1](shots.md)　 [36](shots-36.md)　 [37](shots-37.md)　 [38](shots-38.md)　 **39**　 [40](shots-40.md)　 [41](shots-41.md)　 [42](shots-42.md)　 [91](shots-91.md)
 
-## Entry 0067
+<a id="entry-0067"></a>
+## Entry 1024906453
 
 **Arc Search AI Generation Loader**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0067-arc-search-ai-generation-loader/video.mp4)　 ·　 2000 × 2000　 ·　 14.2 s
 
-[Design guide](../guides/shots/0067/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1024906453/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search AI Generation Loader” for my current project. Read Shots ID 0067 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0067-arc-search-ai-generation-loader/video.mp4. Review guides/shots/0067/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search AI Generation Loader” for my current project. Look up OpenUI reference 1024906453 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0067-arc-search-ai-generation-loader/video.mp4. Review guides/references/1024906453/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon triggering an AI search query, the keyboard dismisses and the interface tra
 
 </details>
 
-## Entry 0068
+<a id="entry-0068"></a>
+## Entry 1043914462
 
 **Apple Watch Face Style Picker**　 ·　 [Play video](../library/by-app/Apple/shots/0068-apple-watch-face-style-picker/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0068/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1043914462/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Watch Face Style Picker” for my current project. Read Shots ID 0068 in library/index/shots.json and inspect library/by-app/Apple/shots/0068-apple-watch-face-style-picker/video.mp4. Review guides/shots/0068/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Watch Face Style Picker” for my current project. Look up OpenUI reference 1043914462 in library/index/shots.json and inspect library/by-app/Apple/shots/0068-apple-watch-face-style-picker/video.mp4. Review guides/references/1043914462/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ When a user selects a different style option in the Apple Watch face customizati
 
 </details>
 
-## Entry 0073
+<a id="entry-0073"></a>
+## Entry 1712892259
 
 **Apple TV Video Preview Interaction**　 ·　 [Play video](../library/by-app/Apple%20TV/shots/0073-apple-tv-video-preview-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.3 s
 
-[Design guide](../guides/shots/0073/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md)
+[Design guide](../guides/references/1712892259/DESIGN.md) · [App design](../guides/apps/apple-tv-4b1d5768/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple TV Video Preview Interaction” for my current project. Read Shots ID 0073 in library/index/shots.json and inspect library/by-app/Apple TV/shots/0073-apple-tv-video-preview-interaction/video.mp4. Review guides/shots/0073/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple TV Video Preview Interaction” for my current project. Look up OpenUI reference 1712892259 in library/index/shots.json and inspect library/by-app/Apple TV/shots/0073-apple-tv-video-preview-interaction/video.mp4. Review guides/references/1712892259/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction showcases a featured content carousel on the Apple TV mobile ap
 
 </details>
 
-## Entry 0077
+<a id="entry-0077"></a>
+## Entry 1192156676
 
 **Gentler Streak Daily Mood Slider**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/video.mp4)　 ·　 2000 × 2000　 ·　 2.1 s
 
-[Design guide](../guides/shots/0077/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1192156676/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Daily Mood Slider” for my current project. Read Shots ID 0077 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0077-gentler-streak-daily-mood-slider/video.mp4. Review guides/shots/0077/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Daily Mood Slider” for my current project. Look up OpenUI reference 1192156676 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0077-gentler-streak-daily-mood-slider/video.mp4. Review guides/references/1192156676/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This interaction features a custom mood slider within the Gentler Streak app. As
 
 </details>
 
-## Entry 0078
+<a id="entry-0078"></a>
+## Entry 1664839028
 
 **Gentler Streak Wellbeing Header**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0078-gentler-streak-wellbeing-header/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0078/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1664839028/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Wellbeing Header” for my current project. Read Shots ID 0078 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0078-gentler-streak-wellbeing-header/video.mp4. Review guides/shots/0078/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Wellbeing Header” for my current project. Look up OpenUI reference 1664839028 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0078-gentler-streak-wellbeing-header/video.mp4. Review guides/references/1664839028/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon loading or state update, the header background transitions from a clean whi
 
 </details>
 
-## Entry 0080
+<a id="entry-0080"></a>
+## Entry 1158524176
 
 **Gentler Streak Activity Detail**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0080-gentler-streak-activity-detail/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0080/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1158524176/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Detail” for my current project. Read Shots ID 0080 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0080-gentler-streak-activity-detail/video.mp4. Review guides/shots/0080/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Activity Detail” for my current project. Look up OpenUI reference 1158524176 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0080-gentler-streak-activity-detail/video.mp4. Review guides/references/1158524176/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction showcases the expanding accordion menus in the Gentler Streak w
 
 </details>
 
-## Entry 0081
+<a id="entry-0081"></a>
+## Entry 1057392718
 
 **Gentler Streak Health Metrics Graph**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0081-gentler-streak-health-metrics-graph/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0081/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1057392718/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Health Metrics Graph” for my current project. Read Shots ID 0081 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0081-gentler-streak-health-metrics-graph/video.mp4. Review guides/shots/0081/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Health Metrics Graph” for my current project. Look up OpenUI reference 1057392718 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0081-gentler-streak-health-metrics-graph/video.mp4. Review guides/references/1057392718/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When interacting with the Sleeping Heart Rate line graph, tapping or scrubbing a
 
 </details>
 
-## Entry 0082
+<a id="entry-0082"></a>
+## Entry 1275927688
 
 **Gentler Streak Perceived Exertion Slider**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0082-gentler-streak-perceived-exertion-slider/video.mp4)　 ·　 2000 × 2000　 ·　 14.8 s
 
-[Design guide](../guides/shots/0082/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1275927688/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Perceived Exertion Slider” for my current project. Read Shots ID 0082 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0082-gentler-streak-perceived-exertion-slider/video.mp4. Review guides/shots/0082/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Perceived Exertion Slider” for my current project. Look up OpenUI reference 1275927688 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0082-gentler-streak-perceived-exertion-slider/video.mp4. Review guides/references/1275927688/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Users drag a slider to log workout intensity. The heart mascot morphs its expres
 
 </details>
 
-## Entry 0083
+<a id="entry-0083"></a>
+## Entry 1928132682
 
 **Gentler Streak Monthly Recap Detail**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0083-gentler-streak-monthly-recap-detail/video.mp4)　 ·　 2000 × 2000　 ·　 12.5 s
 
-[Design guide](../guides/shots/0083/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1928132682/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Monthly Recap Detail” for my current project. Read Shots ID 0083 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0083-gentler-streak-monthly-recap-detail/video.mp4. Review guides/shots/0083/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Monthly Recap Detail” for my current project. Look up OpenUI reference 1928132682 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0083-gentler-streak-monthly-recap-detail/video.mp4. Review guides/references/1928132682/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Upon tapping the monthly recap card, a smooth transition opens the detail view. 
 
 </details>
 
-## Entry 0084
+<a id="entry-0084"></a>
+## Entry 1016164426
 
 **Gentler Streak Pricing**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0084-gentler-streak-pricing/video.mp4)　 ·　 2000 × 2000　 ·　 10.5 s
 
-[Design guide](../guides/shots/0084/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1016164426/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Pricing” for my current project. Read Shots ID 0084 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0084-gentler-streak-pricing/video.mp4. Review guides/shots/0084/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Pricing” for my current project. Look up OpenUI reference 1016164426 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0084-gentler-streak-pricing/video.mp4. Review guides/references/1016164426/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ On this premium upgrade screen, users can drag an orange slider thumb to customi
 
 </details>
 
-## Entry 0088
+<a id="entry-0088"></a>
+## Entry 1130451690
 
 **Globetrotter Search Interaction**　 ·　 [Play video](../library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/0088/DESIGN.md) · [App design](../guides/apps/globetrotter-0f453403/DESIGN.md)
+[Design guide](../guides/references/1130451690/DESIGN.md) · [App design](../guides/apps/globetrotter-0f453403/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Globetrotter Search Interaction” for my current project. Read Shots ID 0088 in library/index/shots.json and inspect library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/video.mp4. Review guides/shots/0088/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Globetrotter Search Interaction” for my current project. Look up OpenUI reference 1130451690 in library/index/shots.json and inspect library/by-app/Globetrotter/shots/0088-globetrotter-search-interaction/video.mp4. Review guides/references/1130451690/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ When the user taps the search icon in the top-left corner, it smoothly expands h
 
 </details>
 
-## Entry 0098
+<a id="entry-0098"></a>
+## Entry 1397339491
 
 **Apple Music Play Pause Interaction**　 ·　 [Play video](../library/by-app/Music/shots/0098-apple-music-play-pause-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0098/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1397339491/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Play Pause Interaction” for my current project. Read Shots ID 0098 in library/index/shots.json and inspect library/by-app/Music/shots/0098-apple-music-play-pause-interaction/video.mp4. Review guides/shots/0098/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Play Pause Interaction” for my current project. Look up OpenUI reference 1397339491 in library/index/shots.json and inspect library/by-app/Music/shots/0098-apple-music-play-pause-interaction/video.mp4. Review guides/references/1397339491/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ When the user taps the play/pause button, the interface responds with highly tac
 
 </details>
 
-## Entry 0106
+<a id="entry-0106"></a>
+## Entry 1613903768
 
 **Dropset Interval Slider Picker**　 ·　 [Play video](../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/0106/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
+[Design guide](../guides/references/1613903768/DESIGN.md) · [App design](../guides/apps/dropset-6e47ad73/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Interval Slider Picker” for my current project. Read Shots ID 0106 in library/index/shots.json and inspect library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/video.mp4. Review guides/shots/0106/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dropset Interval Slider Picker” for my current project. Look up OpenUI reference 1613903768 in library/index/shots.json and inspect library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/video.mp4. Review guides/references/1613903768/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ In the Dropset workout setup screen, users configure interval parameters using v
 
 </details>
 
-## Entry 0111
+<a id="entry-0111"></a>
+## Entry 1497370029
 
 **Citymapper Scroll to View Hidden Art**　 ·　 [Play video](../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0111/DESIGN.md) · [App design](../guides/apps/citymapper-70858f32/DESIGN.md)
+[Design guide](../guides/references/1497370029/DESIGN.md) · [App design](../guides/apps/citymapper-70858f32/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Citymapper Scroll to View Hidden Art” for my current project. Read Shots ID 0111 in library/index/shots.json and inspect library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/video.mp4. Review guides/shots/0111/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Citymapper Scroll to View Hidden Art” for my current project. Look up OpenUI reference 1497370029 in library/index/shots.json and inspect library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/video.mp4. Review guides/references/1497370029/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ When scrolling down on the &#x27;outside our coverage&#x27; screen, the top head
 
 </details>
 
-## Entry 0116
+<a id="entry-0116"></a>
+## Entry 1043615038
 
 **Gist Onboarding**　 ·　 [Play video](../library/by-app/Gist/shots/0116-gist-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0116/DESIGN.md) · [App design](../guides/apps/gist-46f80905/DESIGN.md)
+[Design guide](../guides/references/1043615038/DESIGN.md) · [App design](../guides/apps/gist-46f80905/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gist Onboarding” for my current project. Read Shots ID 0116 in library/index/shots.json and inspect library/by-app/Gist/shots/0116-gist-onboarding/video.mp4. Review guides/shots/0116/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gist Onboarding” for my current project. Look up OpenUI reference 1043615038 in library/index/shots.json and inspect library/by-app/Gist/shots/0116-gist-onboarding/video.mp4. Review guides/references/1043615038/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The onboarding flow begins with scattered letters flying in and assembling to fo
 
 </details>
 
-## Entry 0118
+<a id="entry-0118"></a>
+## Entry 1215011262
 
 **Creme Splash**　 ·　 [Play video](../library/by-app/Creme/shots/0118-creme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0118/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md)
+[Design guide](../guides/references/1215011262/DESIGN.md) · [App design](../guides/apps/creme-130e3481/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Creme Splash” for my current project. Read Shots ID 0118 in library/index/shots.json and inspect library/by-app/Creme/shots/0118-creme-splash/video.mp4. Review guides/shots/0118/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Creme Splash” for my current project. Look up OpenUI reference 1215011262 in library/index/shots.json and inspect library/by-app/Creme/shots/0118-creme-splash/video.mp4. Review guides/references/1215011262/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ Upon launching the app, a black splash screen displays an abstract, organic whit
 
 </details>
 
-## Entry 0119
+<a id="entry-0119"></a>
+## Entry 1251801025
 
 **Any Distance Badge Showcase**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0119-any-distance-badge-showcase/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0119/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/references/1251801025/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance Badge Showcase” for my current project. Read Shots ID 0119 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0119-any-distance-badge-showcase/video.mp4. Review guides/shots/0119/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance Badge Showcase” for my current project. Look up OpenUI reference 1251801025 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0119-any-distance-badge-showcase/video.mp4. Review guides/references/1251801025/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ An interactive 3D showcase of an achievement badge. Users can flick or drag the 
 
 </details>
 
-## Entry 0120
+<a id="entry-0120"></a>
+## Entry 1782614435
 
 **Apple Fitness Metal Badge Showcase**　 ·　 [Play video](../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0120/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
+[Design guide](../guides/references/1782614435/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Metal Badge Showcase” for my current project. Read Shots ID 0120 in library/index/shots.json and inspect library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4. Review guides/shots/0120/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Metal Badge Showcase” for my current project. Look up OpenUI reference 1782614435 in library/index/shots.json and inspect library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4. Review guides/references/1782614435/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ Motivation, Elevates Perceived Value, Emotional Connection
 
 </details>
 
-## Entry 0121
+<a id="entry-0121"></a>
+## Entry 1862182173
 
 **Instagram Video Editor Tooltip**　 ·　 [Play video](../library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0121/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1862182173/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Video Editor Tooltip” for my current project. Read Shots ID 0121 in library/index/shots.json and inspect library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/video.mp4. Review guides/shots/0121/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Video Editor Tooltip” for my current project. Look up OpenUI reference 1862182173 in library/index/shots.json and inspect library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/video.mp4. Review guides/references/1862182173/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ In the Instagram video editor, an onboarding tooltip card guides users on how to
 
 </details>
 
-## Entry 0122
+<a id="entry-0122"></a>
+## Entry 1432497754
 
 **Sunlitt Gyroscope Sun Position Onboarding**　 ·　 [Play video](../library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0122/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
+[Design guide](../guides/references/1432497754/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sunlitt Gyroscope Sun Position Onboarding” for my current project. Read Shots ID 0122 in library/index/shots.json and inspect library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/video.mp4. Review guides/shots/0122/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sunlitt Gyroscope Sun Position Onboarding” for my current project. Look up OpenUI reference 1432497754 in library/index/shots.json and inspect library/by-app/Sunlitt/shots/0122-sunlitt-gyroscope-sun-position-onboarding/video.mp4. Review guides/references/1432497754/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This onboarding screen showcases the app&#x27;s sun-tracking capabilities throug
 
 </details>
 
-## Entry 0124
+<a id="entry-0124"></a>
+## Entry 1055695433
 
 **Rooms Canvas Explore**　 ·　 [Play video](../library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/0124/DESIGN.md) · [App design](../guides/apps/rooms-3a28d6f0/DESIGN.md)
+[Design guide](../guides/references/1055695433/DESIGN.md) · [App design](../guides/apps/rooms-3a28d6f0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rooms Canvas Explore” for my current project. Read Shots ID 0124 in library/index/shots.json and inspect library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4. Review guides/shots/0124/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Rooms Canvas Explore” for my current project. Look up OpenUI reference 1055695433 in library/index/shots.json and inspect library/by-app/Rooms/shots/0124-rooms-canvas-explore/video.mp4. Review guides/references/1055695433/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This interaction showcases a fluid transition between a high-level canvas map an
 
 </details>
 
-## Entry 0125
+<a id="entry-0125"></a>
+## Entry 1691415205
 
 **Meditate Earn Mandala Onboarding**　 ·　 [Play video](../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/0125/DESIGN.md) · [App design](../guides/apps/meditate-22230c3e/DESIGN.md)
+[Design guide](../guides/references/1691415205/DESIGN.md) · [App design](../guides/apps/meditate-22230c3e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Meditate Earn Mandala Onboarding” for my current project. Read Shots ID 0125 in library/index/shots.json and inspect library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/video.mp4. Review guides/shots/0125/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Meditate Earn Mandala Onboarding” for my current project. Look up OpenUI reference 1691415205 in library/index/shots.json and inspect library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/video.mp4. Review guides/references/1691415205/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ The onboarding flow begins on a dark screen with a single central dot and introd
 
 </details>
 
-## Entry 0126
+<a id="entry-0126"></a>
+## Entry 1034846515
 
 **Monopoly Go Daily Treats**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0126-monopoly-go-daily-treats/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0126/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1034846515/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Daily Treats” for my current project. Read Shots ID 0126 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0126-monopoly-go-daily-treats/video.mp4. Review guides/shots/0126/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Daily Treats” for my current project. Look up OpenUI reference 1034846515 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0126-monopoly-go-daily-treats/video.mp4. Review guides/references/1034846515/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ Upon opening the daily treats screen, the &#x27;Collect&#x27; button pulses gent
 
 </details>
 
-## Entry 0127
+<a id="entry-0127"></a>
+## Entry 1712959032
 
 **Monopoly Go Free Cash**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0127-monopoly-go-free-cash/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/0127/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1712959032/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Free Cash” for my current project. Read Shots ID 0127 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0127-monopoly-go-free-cash/video.mp4. Review guides/shots/0127/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Free Cash” for my current project. Look up OpenUI reference 1712959032 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0127-monopoly-go-free-cash/video.mp4. Review guides/references/1712959032/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

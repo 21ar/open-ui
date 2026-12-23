@@ -1,4 +1,4 @@
-# Shots 1140 · CRED Loan Amount Slider Interaction · Poster
+# Shots 1915569769 · CRED Loan Amount Slider Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1140-cred-loan-amount-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1140 · CRED Loan Amount Slider Interaction](../../shots/1140/DESIGN.md)
+- Poster · [Shots 1915569769 · CRED Loan Amount Slider Interaction](../../references/1915569769/DESIGN.md)
 
 This interaction showcases a highly tactile horizontal ruler slider used to select a loan amount. As the user drags or scrubs the ruler, the tick marks slide smoothly with physical inertia. A central blue badge highlights the current value, snapping to major increments with a subtle spring bounce. Simultaneously, the large primary currency display above updates dynamically, using a fast transition to reflect the selected amount instantly. The overall feel is premium, precise, and highly responsive.
 

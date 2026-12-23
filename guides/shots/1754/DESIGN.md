@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1754)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1866342686)
 
-# Shots 1754 · Swiggy Instamart Long Press Summarise Interaction
+# Shots 1866342686 · Swiggy Instamart Long Press Summarise Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/1754-swiggy-instamart-long-press-summarise-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1754-swiggy-instamart-long-press-summarise-interaction/video.mp4)
 

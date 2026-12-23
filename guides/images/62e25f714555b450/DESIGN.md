@@ -1,4 +1,4 @@
-# Shots 1052 · Not Boring Habits Reward Rage Click Interaction · Poster
+# Shots 1449411304 · Not Boring Habits Reward Rage Click Interaction · Poster
 
 <img src="../../../library/by-app/Not%20Boring/shots/1052-not-boring-habits-reward-rage-click-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1052 · Not Boring Habits Reward Rage Click Interaction](../../shots/1052/DESIGN.md)
+- Poster · [Shots 1449411304 · Not Boring Habits Reward Rage Click Interaction](../../references/1449411304/DESIGN.md)
 
 This interaction showcases a gamified reward screen where users can repeatedly tap (or rage click) a 3D trophy. Each tap triggers a rapid, springy rotation and side-to-side wiggle of the trophy, accompanied by a burst of red triangular confetti particles. The trophy behaves like a physical toy, bouncing on its platform with high-fidelity spring physics that decay smoothly when the tapping stops. The combination of 3D depth, energetic movement, and instant visual feedback creates an addictive, playful micro-interaction.
 

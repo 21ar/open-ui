@@ -1,4 +1,4 @@
-# Shots 1432 · Duolingo Lose Access Cry Animation · Poster
+# Shots 1433839678 · Duolingo Lose Access Cry Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1432-duolingo-lose-access-cry-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1432 · Duolingo Lose Access Cry Animation](../../shots/1432/DESIGN.md)
+- Poster · [Shots 1433839678 · Duolingo Lose Access Cry Animation](../../references/1433839678/DESIGN.md)
 
 In the Duolingo account management screen, a top subscription warning card features an animated icon of Duo the owl crying tears. Tears continuously accumulate and drip down liquidly from the owl&#x27;s eyes while the mascot sways slightly in a looping idle animation to evoke empathy and prompt the user to extend their plan.
 

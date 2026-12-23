@@ -8,6 +8,8 @@
 
 Saily is a travel app that provides prepaid eSIM data for international trips across multiple destinations. The auto top-up animation demonstrates data management with a draining progress bar and floating badges.
 
+**OpenUI reference:** 2020993662
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 12.37 s
@@ -16,7 +18,7 @@ Badge (1) · Card (1) · Checkmark (1) · Color (1) · Counter (1) · Fade (1) �
 
 ## Patterns to study
 
-### [Saily Auto Topup Animation](../../shots/1621/DESIGN.md)
+### [Saily Auto Topup Animation](../../references/1113934150/DESIGN.md)
 
 [<img src="../../../library/by-app/Saily/shots/1621-saily-auto-topup-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#EBECEC` `#7C8183` `#C8D3C5`
 
 ## All examples
 
-- [Shots 1621 · Saily Auto Topup Animation](../../shots/1621/DESIGN.md) · [Video](../../../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4)
+- [Shots 1113934150 · Saily Auto Topup Animation](../../references/1113934150/DESIGN.md) · [Video](../../../library/by-app/Saily/shots/1621-saily-auto-topup-animation/video.mp4)

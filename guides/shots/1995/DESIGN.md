@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1995)
+[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1020407035)
 
-# Shots 1995 · BurnBar Streak Flame Animation
+# Shots 1020407035 · BurnBar Streak Flame Animation
 
 [<img src="../../../library/by-app/BurnBar/shots/1995-burnbar-streak-flame-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BurnBar/shots/1995-burnbar-streak-flame-animation/video.mp4)
 

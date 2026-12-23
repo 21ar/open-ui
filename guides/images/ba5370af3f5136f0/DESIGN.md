@@ -1,4 +1,4 @@
-# Shots 2037 · Brilliant Choose Voice Interaction · Poster
+# Shots 1302854616 · Brilliant Choose Voice Interaction · Poster
 
 <img src="../../../library/by-app/Brilliant/shots/2037-brilliant-choose-voice-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2037 · Brilliant Choose Voice Interaction](../../shots/2037/DESIGN.md)
+- Poster · [Shots 1302854616 · Brilliant Choose Voice Interaction](../../references/1302854616/DESIGN.md)
 
 During onboarding, selecting a voice style causes the green animated mascot badge to spring and hop across to the selected option card. The selected card lights up with a subtle green gradient glow while an audio sample plays with character mouth and wave animations.
 

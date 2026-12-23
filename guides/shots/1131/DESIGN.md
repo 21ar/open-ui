@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1131)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1117357274)
 
-# Shots 1131 · Instagram Long Press Reaction Interaction
+# Shots 1117357274 · Instagram Long Press Reaction Interaction
 
 [<img src="../../../library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/1131-instagram-long-press-reaction-interaction/video.mp4)
 

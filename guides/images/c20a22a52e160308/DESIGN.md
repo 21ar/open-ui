@@ -1,4 +1,4 @@
-# Shots 1063 · Placify Intro Sequence · Poster
+# Shots 1592041499 · Placify Intro Sequence · Poster
 
 <img src="../../../library/by-app/Placify/shots/1063-placify-intro-sequence/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1063 · Placify Intro Sequence](../../shots/1063/DESIGN.md)
+- Poster · [Shots 1592041499 · Placify Intro Sequence](../../references/1592041499/DESIGN.md)
 
 The onboarding sequence begins with a serene splash screen that fades in a quote. It transitions into a dynamic screen where floating photo and map cards drift into view, accompanied by a staggered, colorful text reveal. Subsequent screens use self-drawing line illustrations and springy card-stacking animations to introduce key features.
 

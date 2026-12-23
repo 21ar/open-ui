@@ -1,4 +1,4 @@
-# Shots 2187 · Plasma Button Color Error Animation · Poster
+# Shots 1349471702 · Plasma Button Color Error Animation · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2187 · Plasma Button Color Error Animation](../../shots/2187/DESIGN.md)
+- Poster · [Shots 1349471702 · Plasma Button Color Error Animation](../../references/1349471702/DESIGN.md)
 
 This interaction features a primary call-to-action button that utilizes a &#x27;plasma&#x27; gradient animation to signal an error state. When the user enters an amount that exceeds their available balance, the button background transforms from a static state into a fluid, moving gradient of deep reds and oranges. The internal motion is slow and organic, creating a &#x27;living&#x27; UI element that feels urgent yet premium. This approach replaces traditional static error colors with a more dynamic visual cue, effectively guiding the user toward the &#x27;Add more funds&#x27; action.
 

@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-64.md#entry-0936">Swiggy How India Swiggy&#x27;d Wrong Answer Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-64.md#entry-0939">Swiggy How India Swiggy&#x27;d Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-0943">ShutEye Health Risks Analysis Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0944-shuteye-sleep-report-creation-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0944-shuteye-sleep-report-creation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-0944">ShutEye Sleep Report Creation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0954-monopoly-go-select-an-emoji-sheet/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0954-monopoly-go-select-an-emoji-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-64.md#entry-0954">Monopoly Go Select an Emoji Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0947-shuteye-sleep-demo-recordings-and-patterns-tip-overlay/video.mp4"><img src="../library/by-app/ShutEye/shots/0947-shuteye-sleep-demo-recordings-and-patterns-tip-overlay/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-0947">ShutEye Sleep Demo Recordings and Patterns Tip Overlay</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/video.mp4"><img src="../library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-0948">ShutEye Time Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0953-monopoly-go-spin-wheel-interaction/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0953-monopoly-go-spin-wheel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-64.md#entry-0953">Monopoly Go Spin Wheel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-0950">ShutEye Sleep Recorder Waveform Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0952-shuteye-white-noise-sound-effects/video.mp4"><img src="../library/by-app/ShutEye/shots/0952-shuteye-white-noise-sound-effects/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-0952">ShutEye White Noise Sound Effects</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0949-shuteye-storied-cover-carousel-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0949-shuteye-storied-cover-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-0949">ShutEye Storied Cover Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0946-shuteye-splash/video.mp4"><img src="../library/by-app/ShutEye/shots/0946-shuteye-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-0946">ShutEye Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-0955">Remy AI Bedroom Items Sheet Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-0956">Remy AI Bedroom Tap Dots Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0958-remy-ai-health-permission-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0958-remy-ai-health-permission-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-0958">Remy AI Health Permission Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0960-remy-ai-sleep-debt-to-energy-hours-bubble-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0960-remy-ai-sleep-debt-to-energy-hours-bubble-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-0960">Remy AI Sleep Debt to Energy Hours Bubble Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0961-remy-ai-analysis-chat-interaction/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0961-remy-ai-analysis-chat-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-0961">Remy AI Analysis Chat Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-0962">Remy AI Sleep Quality Time Bar Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0963-remy-ai-energy-graph-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0963-remy-ai-energy-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-0963">Remy AI Energy Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4"><img src="../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aby-ae61fb02.md"><strong>ABY</strong></a><br><a href="../browse/shots-64.md#entry-0964">ABY Scratch Interaction Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/video.mp4"><img src="../library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stocks-a037c2c3.md"><strong>Stocks</strong></a><br><a href="../browse/shots-64.md#entry-0965">Apple Stocks Ticker Tape Scroll Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/video.mp4"><img src="../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-safari-424dd456.md"><strong>Safari</strong></a><br><a href="../browse/shots-64.md#entry-0967">Apple Safari Tab Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-64.md#entry-0968">Arc Search Pinch to Summarize Interaction Tip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/video.mp4"><img src="../library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-64.md#entry-0970">Pinterest Shared Sheet Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-64.md#entry-1142558956">Swiggy How India Swiggy&#x27;d Wrong Answer Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-64.md#entry-1277151593">Swiggy How India Swiggy&#x27;d Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-1273060172">ShutEye Health Risks Analysis Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0944-shuteye-sleep-report-creation-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0944-shuteye-sleep-report-creation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-1456807895">ShutEye Sleep Report Creation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0954-monopoly-go-select-an-emoji-sheet/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0954-monopoly-go-select-an-emoji-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-64.md#entry-1044756734">Monopoly Go Select an Emoji Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0947-shuteye-sleep-demo-recordings-and-patterns-tip-overlay/video.mp4"><img src="../library/by-app/ShutEye/shots/0947-shuteye-sleep-demo-recordings-and-patterns-tip-overlay/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-1707855712">ShutEye Sleep Demo Recordings and Patterns Tip Overlay</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/video.mp4"><img src="../library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-1096602624">ShutEye Time Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0953-monopoly-go-spin-wheel-interaction/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0953-monopoly-go-spin-wheel-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-64.md#entry-1147176802">Monopoly Go Spin Wheel Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-1442337896">ShutEye Sleep Recorder Waveform Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0952-shuteye-white-noise-sound-effects/video.mp4"><img src="../library/by-app/ShutEye/shots/0952-shuteye-white-noise-sound-effects/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-1642545654">ShutEye White Noise Sound Effects</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0949-shuteye-storied-cover-carousel-animation/video.mp4"><img src="../library/by-app/ShutEye/shots/0949-shuteye-storied-cover-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-1400444969">ShutEye Storied Cover Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ShutEye/shots/0946-shuteye-splash/video.mp4"><img src="../library/by-app/ShutEye/shots/0946-shuteye-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuteye-d6de1b1a.md"><strong>ShutEye</strong></a><br><a href="../browse/shots-64.md#entry-1233169595">ShutEye Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-1275182783">Remy AI Bedroom Items Sheet Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-1502531612">Remy AI Bedroom Tap Dots Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0958-remy-ai-health-permission-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0958-remy-ai-health-permission-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-1487648601">Remy AI Health Permission Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0960-remy-ai-sleep-debt-to-energy-hours-bubble-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0960-remy-ai-sleep-debt-to-energy-hours-bubble-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-1881312909">Remy AI Sleep Debt to Energy Hours Bubble Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0961-remy-ai-analysis-chat-interaction/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0961-remy-ai-analysis-chat-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-1715697715">Remy AI Analysis Chat Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-1281056453">Remy AI Sleep Quality Time Bar Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Remy%20AI/shots/0963-remy-ai-energy-graph-animation/video.mp4"><img src="../library/by-app/Remy%20AI/shots/0963-remy-ai-energy-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-remy-ai-9254788b.md"><strong>Remy AI</strong></a><br><a href="../browse/shots-64.md#entry-1608547876">Remy AI Energy Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4"><img src="../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aby-ae61fb02.md"><strong>ABY</strong></a><br><a href="../browse/shots-64.md#entry-1427616630">ABY Scratch Interaction Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/video.mp4"><img src="../library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-stocks-a037c2c3.md"><strong>Stocks</strong></a><br><a href="../browse/shots-64.md#entry-1900297151">Apple Stocks Ticker Tape Scroll Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/video.mp4"><img src="../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-safari-424dd456.md"><strong>Safari</strong></a><br><a href="../browse/shots-64.md#entry-1282639889">Apple Safari Tab Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-64.md#entry-1279711866">Arc Search Pinch to Summarize Interaction Tip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/video.mp4"><img src="../library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-64.md#entry-1937503809">Pinterest Shared Sheet Swipe Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [61](shots-61.md)　 [62](shots-62.md)　 [63](shots-63.md)　 **64**　 [65](shots-65.md)　 [66](shots-66.md)　 [67](shots-67.md)　 [91](shots-91.md)
 
-## Entry 0936
+<a id="entry-0936"></a>
+## Entry 1142558956
 
 **Swiggy How India Swiggy&#x27;d Wrong Answer Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0936/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1142558956/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy How India Swiggy'd Wrong Answer Interaction” for my current project. Read Shots ID 0936 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/video.mp4. Review guides/shots/0936/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy How India Swiggy'd Wrong Answer Interaction” for my current project. Look up OpenUI reference 1142558956 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/video.mp4. Review guides/references/1142558956/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon selecting the wrong answer in this year-in-review quiz, the chosen button f
 
 </details>
 
-## Entry 0939
+<a id="entry-0939"></a>
+## Entry 1277151593
 
 **Swiggy How India Swiggy&#x27;d Intro Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0939/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1277151593/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy How India Swiggy'd Intro Animation” for my current project. Read Shots ID 0939 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/video.mp4. Review guides/shots/0939/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy How India Swiggy'd Intro Animation” for my current project. Look up OpenUI reference 1277151593 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0939-swiggy-how-india-swiggy-d-intro-animation/video.mp4. Review guides/references/1277151593/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This intro screen for Swiggy&#x27;s yearly recap features a rich, layered illust
 
 </details>
 
-## Entry 0943
+<a id="entry-0943"></a>
+## Entry 1273060172
 
 **ShutEye Health Risks Analysis Animation**　 ·　 [Play video](../library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/video.mp4)　 ·　 2000 × 2000　 ·　 14.6 s
 
-[Design guide](../guides/shots/0943/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1273060172/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Health Risks Analysis Animation” for my current project. Read Shots ID 0943 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/video.mp4. Review guides/shots/0943/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Health Risks Analysis Animation” for my current project. Look up OpenUI reference 1273060172 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0943-shuteye-health-risks-analysis-animation/video.mp4. Review guides/references/1273060172/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This multi-stage onboarding sequence simulates a personalized health analysis. I
 
 </details>
 
-## Entry 0944
+<a id="entry-0944"></a>
+## Entry 1456807895
 
 **ShutEye Sleep Report Creation Animation**　 ·　 [Play video](../library/by-app/ShutEye/shots/0944-shuteye-sleep-report-creation-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.0 s
 
-[Design guide](../guides/shots/0944/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1456807895/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Sleep Report Creation Animation” for my current project. Read Shots ID 0944 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0944-shuteye-sleep-report-creation-animation/video.mp4. Review guides/shots/0944/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Sleep Report Creation Animation” for my current project. Look up OpenUI reference 1456807895 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0944-shuteye-sleep-report-creation-animation/video.mp4. Review guides/references/1456807895/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ During the sleep report creation loading sequence, a circular progress ring dyna
 
 </details>
 
-## Entry 0954
+<a id="entry-0954"></a>
+## Entry 1044756734
 
 **Monopoly Go Select an Emoji Sheet**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0954-monopoly-go-select-an-emoji-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/0954/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1044756734/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Select an Emoji Sheet” for my current project. Read Shots ID 0954 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0954-monopoly-go-select-an-emoji-sheet/video.mp4. Review guides/shots/0954/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Select an Emoji Sheet” for my current project. Look up OpenUI reference 1044756734 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0954-monopoly-go-select-an-emoji-sheet/video.mp4. Review guides/references/1044756734/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ The interaction begins with a scrollable bottom sheet containing a grid of emoji
 
 </details>
 
-## Entry 0947
+<a id="entry-0947"></a>
+## Entry 1707855712
 
 **ShutEye Sleep Demo Recordings and Patterns Tip Overlay**　 ·　 [Play video](../library/by-app/ShutEye/shots/0947-shuteye-sleep-demo-recordings-and-patterns-tip-overlay/video.mp4)　 ·　 2000 × 2000　 ·　 28.2 s
 
-[Design guide](../guides/shots/0947/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1707855712/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Sleep Demo Recordings and Patterns Tip Overlay” for my current project. Read Shots ID 0947 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0947-shuteye-sleep-demo-recordings-and-patterns-tip-overlay/video.mp4. Review guides/shots/0947/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Sleep Demo Recordings and Patterns Tip Overlay” for my current project. Look up OpenUI reference 1707855712 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0947-shuteye-sleep-demo-recordings-and-patterns-tip-overlay/video.mp4. Review guides/references/1707855712/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ In the ShutEye app, a demo mode tip overlay is anchored at the bottom of the scr
 
 </details>
 
-## Entry 0948
+<a id="entry-0948"></a>
+## Entry 1096602624
 
 **ShutEye Time Picker Interaction**　 ·　 [Play video](../library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0948/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1096602624/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Time Picker Interaction” for my current project. Read Shots ID 0948 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/video.mp4. Review guides/shots/0948/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Time Picker Interaction” for my current project. Look up OpenUI reference 1096602624 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0948-shuteye-time-picker-interaction/video.mp4. Review guides/references/1096602624/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ This interaction showcases a custom time picker designed for setting an alarm. U
 
 </details>
 
-## Entry 0953
+<a id="entry-0953"></a>
+## Entry 1147176802
 
 **Monopoly Go Spin Wheel Interaction**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0953-monopoly-go-spin-wheel-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/0953/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1147176802/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Spin Wheel Interaction” for my current project. Read Shots ID 0953 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0953-monopoly-go-spin-wheel-interaction/video.mp4. Review guides/shots/0953/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Spin Wheel Interaction” for my current project. Look up OpenUI reference 1147176802 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0953-monopoly-go-spin-wheel-interaction/video.mp4. Review guides/references/1147176802/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Upon tapping the central spin button, the wheel rotates rapidly before decelerat
 
 </details>
 
-## Entry 0950
+<a id="entry-0950"></a>
+## Entry 1442337896
 
 **ShutEye Sleep Recorder Waveform Animation**　 ·　 [Play video](../library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.9 s
 
-[Design guide](../guides/shots/0950/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1442337896/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Sleep Recorder Waveform Animation” for my current project. Read Shots ID 0950 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/video.mp4. Review guides/shots/0950/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Sleep Recorder Waveform Animation” for my current project. Look up OpenUI reference 1442337896 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/video.mp4. Review guides/references/1442337896/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ A list of sleep recordings plays sequentially. As each item becomes active, the 
 
 </details>
 
-## Entry 0952
+<a id="entry-0952"></a>
+## Entry 1642545654
 
 **ShutEye White Noise Sound Effects**　 ·　 [Play video](../library/by-app/ShutEye/shots/0952-shuteye-white-noise-sound-effects/video.mp4)　 ·　 2000 × 2000　 ·　 15.1 s
 
-[Design guide](../guides/shots/0952/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1642545654/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye White Noise Sound Effects” for my current project. Read Shots ID 0952 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0952-shuteye-white-noise-sound-effects/video.mp4. Review guides/shots/0952/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye White Noise Sound Effects” for my current project. Look up OpenUI reference 1642545654 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0952-shuteye-white-noise-sound-effects/video.mp4. Review guides/references/1642545654/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ In this white noise mixer, tapping individual sound icons (such as Campfire, Rai
 
 </details>
 
-## Entry 0949
+<a id="entry-0949"></a>
+## Entry 1400444969
 
 **ShutEye Storied Cover Carousel Animation**　 ·　 [Play video](../library/by-app/ShutEye/shots/0949-shuteye-storied-cover-carousel-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0949/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1400444969/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Storied Cover Carousel Animation” for my current project. Read Shots ID 0949 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0949-shuteye-storied-cover-carousel-animation/video.mp4. Review guides/shots/0949/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Storied Cover Carousel Animation” for my current project. Look up OpenUI reference 1400444969 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0949-shuteye-storied-cover-carousel-animation/video.mp4. Review guides/references/1400444969/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Upon loading the onboarding screen, a grid of story book covers fades in with a 
 
 </details>
 
-## Entry 0946
+<a id="entry-0946"></a>
+## Entry 1233169595
 
 **ShutEye Splash**　 ·　 [Play video](../library/by-app/ShutEye/shots/0946-shuteye-splash/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/0946/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
+[Design guide](../guides/references/1233169595/DESIGN.md) · [App design](../guides/apps/shuteye-d6de1b1a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Splash” for my current project. Read Shots ID 0946 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0946-shuteye-splash/video.mp4. Review guides/shots/0946/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ShutEye Splash” for my current project. Look up OpenUI reference 1233169595 in library/index/shots.json and inspect library/by-app/ShutEye/shots/0946-shuteye-splash/video.mp4. Review guides/references/1233169595/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The onboarding sequence begins automatically upon app launch. It steps through a
 
 </details>
 
-## Entry 0955
+<a id="entry-0955"></a>
+## Entry 1275182783
 
 **Remy AI Bedroom Items Sheet Swipe Interaction**　 ·　 [Play video](../library/by-app/Remy%20AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 20.8 s
 
-[Design guide](../guides/shots/0955/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
+[Design guide](../guides/references/1275182783/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Bedroom Items Sheet Swipe Interaction” for my current project. Read Shots ID 0955 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/video.mp4. Review guides/shots/0955/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Bedroom Items Sheet Swipe Interaction” for my current project. Look up OpenUI reference 1275182783 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/video.mp4. Review guides/references/1275182783/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ Users swipe horizontally to cycle through bedroom items presented on a bottom sh
 
 </details>
 
-## Entry 0956
+<a id="entry-0956"></a>
+## Entry 1502531612
 
 **Remy AI Bedroom Tap Dots Interaction**　 ·　 [Play video](../library/by-app/Remy%20AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0956/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
+[Design guide](../guides/references/1502531612/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Bedroom Tap Dots Interaction” for my current project. Read Shots ID 0956 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/video.mp4. Review guides/shots/0956/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Bedroom Tap Dots Interaction” for my current project. Look up OpenUI reference 1502531612 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0956-remy-ai-bedroom-tap-dots-interaction/video.mp4. Review guides/references/1502531612/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ In this onboarding flow, users are presented with a dark, isometric illustration
 
 </details>
 
-## Entry 0958
+<a id="entry-0958"></a>
+## Entry 1487648601
 
 **Remy AI Health Permission Animation**　 ·　 [Play video](../library/by-app/Remy%20AI/shots/0958-remy-ai-health-permission-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/0958/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
+[Design guide](../guides/references/1487648601/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Health Permission Animation” for my current project. Read Shots ID 0958 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0958-remy-ai-health-permission-animation/video.mp4. Review guides/shots/0958/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Health Permission Animation” for my current project. Look up OpenUI reference 1487648601 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0958-remy-ai-health-permission-animation/video.mp4. Review guides/references/1487648601/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The interaction begins in a chat interface where a mascot, represented by two gl
 
 </details>
 
-## Entry 0960
+<a id="entry-0960"></a>
+## Entry 1881312909
 
 **Remy AI Sleep Debt to Energy Hours Bubble Animation**　 ·　 [Play video](../library/by-app/Remy%20AI/shots/0960-remy-ai-sleep-debt-to-energy-hours-bubble-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0960/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
+[Design guide](../guides/references/1881312909/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Sleep Debt to Energy Hours Bubble Animation” for my current project. Read Shots ID 0960 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0960-remy-ai-sleep-debt-to-energy-hours-bubble-animation/video.mp4. Review guides/shots/0960/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Sleep Debt to Energy Hours Bubble Animation” for my current project. Look up OpenUI reference 1881312909 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0960-remy-ai-sleep-debt-to-energy-hours-bubble-animation/video.mp4. Review guides/references/1881312909/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ Upon advancing from the onboarding chat, a transition reveals a screen with two 
 
 </details>
 
-## Entry 0961
+<a id="entry-0961"></a>
+## Entry 1715697715
 
 **Remy AI Analysis Chat Interaction**　 ·　 [Play video](../library/by-app/Remy%20AI/shots/0961-remy-ai-analysis-chat-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 17.8 s
 
-[Design guide](../guides/shots/0961/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
+[Design guide](../guides/references/1715697715/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Analysis Chat Interaction” for my current project. Read Shots ID 0961 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0961-remy-ai-analysis-chat-interaction/video.mp4. Review guides/shots/0961/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Analysis Chat Interaction” for my current project. Look up OpenUI reference 1715697715 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0961-remy-ai-analysis-chat-interaction/video.mp4. Review guides/references/1715697715/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ Tapping &#x27;Start the analysis&#x27; triggers a staggered, automated reveal of
 
 </details>
 
-## Entry 0962
+<a id="entry-0962"></a>
+## Entry 1281056453
 
 **Remy AI Sleep Quality Time Bar Animation**　 ·　 [Play video](../library/by-app/Remy%20AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0962/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
+[Design guide](../guides/references/1281056453/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Sleep Quality Time Bar Animation” for my current project. Read Shots ID 0962 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/video.mp4. Review guides/shots/0962/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Sleep Quality Time Bar Animation” for my current project. Look up OpenUI reference 1281056453 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0962-remy-ai-sleep-quality-time-bar-animation/video.mp4. Review guides/references/1281056453/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ The animation begins with a &#x27;Preparing...&#x27; loading state. Horizontal g
 
 </details>
 
-## Entry 0963
+<a id="entry-0963"></a>
+## Entry 1608547876
 
 **Remy AI Energy Graph Animation**　 ·　 [Play video](../library/by-app/Remy%20AI/shots/0963-remy-ai-energy-graph-animation/video.mp4)　 ·　 2000 × 2000　 ·　 34.8 s
 
-[Design guide](../guides/shots/0963/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
+[Design guide](../guides/references/1608547876/DESIGN.md) · [App design](../guides/apps/remy-ai-9254788b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Energy Graph Animation” for my current project. Read Shots ID 0963 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0963-remy-ai-energy-graph-animation/video.mp4. Review guides/shots/0963/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Remy AI Energy Graph Animation” for my current project. Look up OpenUI reference 1608547876 in library/index/shots.json and inspect library/by-app/Remy AI/shots/0963-remy-ai-energy-graph-animation/video.mp4. Review guides/references/1608547876/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ The interaction begins with an ambient intro where stars connect via curved path
 
 </details>
 
-## Entry 0964
+<a id="entry-0964"></a>
+## Entry 1427616630
 
 **ABY Scratch Interaction Splash**　 ·　 [Play video](../library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4)　 ·　 2000 × 2000　 ·　 12.8 s
 
-[Design guide](../guides/shots/0964/DESIGN.md) · [App design](../guides/apps/aby-ae61fb02/DESIGN.md)
+[Design guide](../guides/references/1427616630/DESIGN.md) · [App design](../guides/apps/aby-ae61fb02/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ABY Scratch Interaction Splash” for my current project. Read Shots ID 0964 in library/index/shots.json and inspect library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4. Review guides/shots/0964/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ABY Scratch Interaction Splash” for my current project. Look up OpenUI reference 1427616630 in library/index/shots.json and inspect library/by-app/ABY/shots/0964-aby-scratch-interaction-splash/video.mp4. Review guides/references/1427616630/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ The onboarding flow begins with a heavily blurred screen prompting the user to &
 
 </details>
 
-## Entry 0965
+<a id="entry-0965"></a>
+## Entry 1900297151
 
 **Apple Stocks Ticker Tape Scroll Interaction**　 ·　 [Play video](../library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0965/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
+[Design guide](../guides/references/1900297151/DESIGN.md) · [App design](../guides/apps/stocks-a037c2c3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Stocks Ticker Tape Scroll Interaction” for my current project. Read Shots ID 0965 in library/index/shots.json and inspect library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/video.mp4. Review guides/shots/0965/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Stocks Ticker Tape Scroll Interaction” for my current project. Look up OpenUI reference 1900297151 in library/index/shots.json and inspect library/by-app/Stocks/shots/0965-apple-stocks-ticker-tape-scroll-interaction/video.mp4. Review guides/references/1900297151/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ A horizontal scrolling ticker tape at the top of the screen displays stock symbo
 
 </details>
 
-## Entry 0967
+<a id="entry-0967"></a>
+## Entry 1282639889
 
 **Apple Safari Tab Switch Interaction**　 ·　 [Play video](../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.7 s
 
-[Design guide](../guides/shots/0967/DESIGN.md) · [App design](../guides/apps/safari-424dd456/DESIGN.md)
+[Design guide](../guides/references/1282639889/DESIGN.md) · [App design](../guides/apps/safari-424dd456/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Safari Tab Switch Interaction” for my current project. Read Shots ID 0967 in library/index/shots.json and inspect library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/video.mp4. Review guides/shots/0967/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Safari Tab Switch Interaction” for my current project. Look up OpenUI reference 1282639889 in library/index/shots.json and inspect library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/video.mp4. Review guides/references/1282639889/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This interaction showcases Apple Safari&#x27;s fluid tab switcher on iOS. Tappin
 
 </details>
 
-## Entry 0968
+<a id="entry-0968"></a>
+## Entry 1279711866
 
 **Arc Search Pinch to Summarize Interaction Tip Animation**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0968/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1279711866/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Pinch to Summarize Interaction Tip Animation” for my current project. Read Shots ID 0968 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/video.mp4. Review guides/shots/0968/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Pinch to Summarize Interaction Tip Animation” for my current project. Look up OpenUI reference 1279711866 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0968-arc-search-pinch-to-summarize-interaction-tip-animation/video.mp4. Review guides/references/1279711866/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ This onboarding animation guides users on how to use Arc Search&#x27;s &#x27;Pin
 
 </details>
 
-## Entry 0970
+<a id="entry-0970"></a>
+## Entry 1937503809
 
 **Pinterest Shared Sheet Swipe Interaction**　 ·　 [Play video](../library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/0970/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/references/1937503809/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Shared Sheet Swipe Interaction” for my current project. Read Shots ID 0970 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/video.mp4. Review guides/shots/0970/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Shared Sheet Swipe Interaction” for my current project. Look up OpenUI reference 1937503809 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0970-pinterest-shared-sheet-swipe-interaction/video.mp4. Review guides/references/1937503809/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

@@ -1,4 +1,4 @@
-# Shots 1723 · Apple Music Replay 2025 Genre Stack Animation · Poster
+# Shots 1756856940 · Apple Music Replay 2025 Genre Stack Animation · Poster
 
 <img src="../../../library/by-app/Music/shots/1723-apple-music-replay-2025-genre-stack-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1723 · Apple Music Replay 2025 Genre Stack Animation](../../shots/1723/DESIGN.md)
+- Poster · [Shots 1756856940 · Apple Music Replay 2025 Genre Stack Animation](../../references/1756856940/DESIGN.md)
 
 During Apple Music&#x27;s Replay year-in-review story format, graphics and album art cards smoothly animate between distinct stats slides. When transitioning from the prompt card to the &#x27;Top Genre: Alternative&#x27; slide, layered music album artwork cards fly upwards with rotation and scale changes, settling into a brand-new composition with staggered spring physics.
 

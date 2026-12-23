@@ -1,4 +1,4 @@
-# Shots 1988 · BurnBar Glass Fill Up Animation · Poster
+# Shots 1937919535 · BurnBar Glass Fill Up Animation · Poster
 
 <img src="../../../library/by-app/BurnBar/shots/1988-burnbar-glass-fill-up-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1988 · BurnBar Glass Fill Up Animation](../../shots/1988/DESIGN.md)
+- Poster · [Shots 1937919535 · BurnBar Glass Fill Up Animation](../../references/1937919535/DESIGN.md)
 
 In this drink selection interface, tapping an icon in the bottom picker triggers a series of coordinated animations. The central glass illustration morphs its silhouette to match the selected beverage type while the liquid level rises from the base with a bouncy spring effect. Simultaneously, the large numerical counter at the top updates its value using a vertical spring-loaded transition. A small flame icon adjacent to the glass flickers continuously to indicate activity, all set against a vibrant blue background with a 3D grid perspective.
 

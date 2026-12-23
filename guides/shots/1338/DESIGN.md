@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1338)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1930576085)
 
-# Shots 1338 · Duolingo Share Badge Sheet Interaction
+# Shots 1930576085 · Duolingo Share Badge Sheet Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1338-duolingo-share-badge-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1338-duolingo-share-badge-sheet-interaction/video.mp4)
 

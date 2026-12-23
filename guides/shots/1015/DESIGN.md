@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1015)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1127289636)
 
-# Shots 1015 · Grok Chat Menu Interaction
+# Shots 1127289636 · Grok Chat Menu Interaction
 
 [<img src="../../../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4)
 

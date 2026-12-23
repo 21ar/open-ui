@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Kinetik/motion/093-kinetik-by-afternow/video.mp4"><img src="../library/by-app/Kinetik/motion/093-kinetik-by-afternow/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-kinetik-28282131.md"><strong>Kinetik</strong></a><br><a href="../browse/motion.md#entry-093">Kinetik by Afternow</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Kinetik/motion/093-kinetik-by-afternow/video.mp4"><img src="../library/by-app/Kinetik/motion/093-kinetik-by-afternow/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-kinetik-28282131.md"><strong>Kinetik</strong></a><br><a href="../browse/motion.md#entry-4678920310">Kinetik by Afternow</a></td></tr>
 </table>
 

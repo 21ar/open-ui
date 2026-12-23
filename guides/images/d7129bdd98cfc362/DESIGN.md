@@ -1,4 +1,4 @@
-# Shots 1822 · Quartr Chapter Progress Fill Interaction · Poster
+# Shots 1843614415 · Quartr Chapter Progress Fill Interaction · Poster
 
 <img src="../../../library/by-app/Quartr/shots/1822-quartr-chapter-progress-fill-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1822 · Quartr Chapter Progress Fill Interaction](../../shots/1822/DESIGN.md)
+- Poster · [Shots 1843614415 · Quartr Chapter Progress Fill Interaction](../../references/1843614415/DESIGN.md)
 
 In the chapters list of the audio player, the currently playing chapter is highlighted with a subtle background fill that acts as a progress bar. As the audio plays, this background fills from left to right. Tapping a different chapter instantly shifts the active state, resetting the progress fill to the newly selected item and continuing the real-time horizontal fill animation.
 

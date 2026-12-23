@@ -1,4 +1,4 @@
-# Shots 0012 · Bevel Energy Bank Indicator · Poster
+# Shots 1961521810 · Bevel Energy Bank Indicator · Poster
 
 <img src="../../../library/by-app/Bevel/shots/0012-bevel-energy-bank-indicator/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0012 · Bevel Energy Bank Indicator](../../shots/0012/DESIGN.md)
+- Poster · [Shots 1961521810 · Bevel Energy Bank Indicator](../../references/1961521810/DESIGN.md)
 
 The interaction begins with a minimal loading state featuring a grayed-out battery outline and a spinning loading indicator. Once the data loads, the battery icon smoothly fills with a vibrant green gradient and a bold percentage readout. Simultaneously, the background behind the battery glows with a soft green light. Below, the loading card is replaced by detailed stat cards (&#x27;Total Charged&#x27; and &#x27;Total Drained&#x27;) and a coaching card, which fade and slide up into place with a subtle staggered spring motion.
 

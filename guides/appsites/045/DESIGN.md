@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Interface Craft](../../apps/interface-craft-d6ebb53b/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-045)
+[Open UI](../../../README.md) · [Interface Craft](../../apps/interface-craft-d6ebb53b/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3925722292)
 
-# App Sites 045 · Interface Craft Card Stack Swipe Interaction
+# App Sites 3925722292 · Interface Craft Card Stack Swipe Interaction
 
 [<img src="../../../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/video.mp4)
 

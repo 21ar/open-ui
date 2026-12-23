@@ -8,6 +8,8 @@
 
 Quartr is a finance app for professionals and investors to monitor live earnings calls, transcripts, and financial reports. The interface relies on horizontal progress bars that track audio playback, expanding tiles that reveal stock suggestions, and springy toggles for preferences.
 
+**OpenUI reference:** 2156593564
+
 ## Interaction vocabulary
 
 6 distinct recordings · median clip length 10.36 s
@@ -16,26 +18,26 @@ Fade (4) · Tap (4) · Bottom Sheet (3) · Button (3) · Checkmark (3) · Icon (
 
 ## Input and response
 
-- [Shots 1704](../../shots/1704/DESIGN.md) · Tapping on notification category toggles triggers a springy micro-interaction.
-- [Shots 1748](../../shots/1748/DESIGN.md) · The slider thumb responds to the drag gesture, gliding fluidly across the segmented timeline bar.
-- [Shots 1819](../../shots/1819/DESIGN.md) · During the onboarding flow, a bottom sheet prompts the user to personalize their experience.
-- [Shots 1820](../../shots/1820/DESIGN.md) · When a user taps a list item to select it, the checkbox icon performs a quick pulse animation with a subtle spring overshoot.
+- [Shots 1860547486](../../references/1860547486/DESIGN.md) · Tapping on notification category toggles triggers a springy micro-interaction.
+- [Shots 1872124092](../../references/1872124092/DESIGN.md) · The slider thumb responds to the drag gesture, gliding fluidly across the segmented timeline bar.
+- [Shots 1258437977](../../references/1258437977/DESIGN.md) · During the onboarding flow, a bottom sheet prompts the user to personalize their experience.
+- [Shots 1455614462](../../references/1455614462/DESIGN.md) · When a user taps a list item to select it, the checkbox icon performs a quick pulse animation with a subtle spring overshoot.
 
 ## Patterns to study
 
-### [Quartr Suggestion Expand on Click Interaction](../../shots/1821/DESIGN.md)
+### [Quartr Suggestion Expand on Click Interaction](../../references/1903973058/DESIGN.md)
 
 [<img src="../../../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/video.mp4)
 
 During onboarding, the user selects companies from a 4-column logo grid. Tapping a card crossfades the logo to a checkmark icon while an accordion-style row of contextual suggestions smoothly slides open underneath, pushing subsequent grid rows downward. A brief circular spinner appears before new suggestion cards fade into view. Simultaneously, the bottom sticky action bar updates its primary action button from &#x27;Skip&#x27; to &#x27;Continue&#x27; and increments the &#x27;Following X companies&#x27; counter dynamically with each selected card.
 
-### [Quartr Selection Liquid Glass Pulse Interaction](../../shots/1820/DESIGN.md)
+### [Quartr Selection Liquid Glass Pulse Interaction](../../references/1455614462/DESIGN.md)
 
 [<img src="../../../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4)
 
 When a user taps a list item to select it, the checkbox icon performs a quick pulse animation with a subtle spring overshoot. Simultaneously, a liquid glass effect, a soft, blurred glow, appears behind the selected row, providing high-end visual feedback. The interaction is fast and responsive, using subtle spring physics to make the selection feel tactile and premium within a dark-themed bottom sheet.
 
-### [Quartr Scrub Timeline Chapter Text Interaction](../../shots/1748/DESIGN.md)
+### [Quartr Scrub Timeline Chapter Text Interaction](../../references/1872124092/DESIGN.md)
 
 [<img src="../../../library/by-app/Quartr/shots/1748-quartr-scrub-timeline-chapter-text-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Quartr/shots/1748-quartr-scrub-timeline-chapter-text-interaction/video.mp4)
 
@@ -53,9 +55,9 @@ Frequently sampled colors across the clips include `#121212` `#000000` `#2A2A2D`
 
 ## All examples
 
-- [Shots 1822 · Quartr Chapter Progress Fill Interaction](../../shots/1822/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1822-quartr-chapter-progress-fill-interaction/video.mp4)
-- [Shots 1821 · Quartr Suggestion Expand on Click Interaction](../../shots/1821/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/video.mp4)
-- [Shots 1820 · Quartr Selection Liquid Glass Pulse Interaction](../../shots/1820/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4)
-- [Shots 1819 · Quartr Logo Auto Carousel in Sheet Animation](../../shots/1819/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/video.mp4)
-- [Shots 1748 · Quartr Scrub Timeline Chapter Text Interaction](../../shots/1748/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1748-quartr-scrub-timeline-chapter-text-interaction/video.mp4)
-- [Shots 1704 · Quartr Preferences Checkbox Pulse Interaction](../../shots/1704/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/video.mp4)
+- [Shots 1843614415 · Quartr Chapter Progress Fill Interaction](../../references/1843614415/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1822-quartr-chapter-progress-fill-interaction/video.mp4)
+- [Shots 1903973058 · Quartr Suggestion Expand on Click Interaction](../../references/1903973058/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1821-quartr-suggestion-expand-on-click-interaction/video.mp4)
+- [Shots 1455614462 · Quartr Selection Liquid Glass Pulse Interaction](../../references/1455614462/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4)
+- [Shots 1258437977 · Quartr Logo Auto Carousel in Sheet Animation](../../references/1258437977/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/video.mp4)
+- [Shots 1872124092 · Quartr Scrub Timeline Chapter Text Interaction](../../references/1872124092/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1748-quartr-scrub-timeline-chapter-text-interaction/video.mp4)
+- [Shots 1860547486 · Quartr Preferences Checkbox Pulse Interaction](../../references/1860547486/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/video.mp4)

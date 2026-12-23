@@ -1,4 +1,4 @@
-# Motion 088 · Reci by OB Studio · Poster
+# Motion 4722148460 · Reci by OB Studio · Poster
 
 <img src="../../../library/by-app/Reci/motion/088-reci-by-ob-studio/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 088 · Reci by OB Studio](../../motion/088/DESIGN.md)
+- Poster · [Motion 4722148460 · Reci by OB Studio](../../references/4722148460/DESIGN.md)
 
 The identity centers on a bold, lowercase &#x27;reci&#x27; wordmark paired with delicate, hand-drawn starburst motifs that animate with a jittery, organic feel. The motion alternates between static typographic statements in high-contrast serif and rapid cycling of sub-brand categories like Wellness, Beauty, and Home, all set against a sophisticated palette of cream, charcoal, and muted earth tones.
 

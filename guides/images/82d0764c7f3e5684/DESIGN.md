@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Net](../../apps/net-9bb81c2e/DESIGN.md)
-- Supporting image · [App Sites 032 · Net Contextual Elements Text Animation](../../appsites/032/DESIGN.md)
+- Supporting image · [App Sites 3862826177 · Net Contextual Elements Text Animation](../../references/3862826177/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1205)
+[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1309555990)
 
-# Shots 1205 · Jupiter 10 Scale Feedback Interaction
+# Shots 1309555990 · Jupiter 10 Scale Feedback Interaction
 
 [<img src="../../../library/by-app/Jupiter/shots/1205-jupiter-10-scale-feedback-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Jupiter/shots/1205-jupiter-10-scale-feedback-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1225)
+[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1138712057)
 
-# Shots 1225 · CapWords Splash
+# Shots 1138712057 · CapWords Splash
 
 [<img src="../../../library/by-app/CapWords/shots/1225-capwords-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/CapWords/shots/1225-capwords-splash/video.mp4)
 

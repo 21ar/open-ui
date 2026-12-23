@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1427)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1488237605)
 
-# Shots 1427 · Duolingo Super Pitch Story Stepper Interaction
+# Shots 1488237605 · Duolingo Super Pitch Story Stepper Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1427-duolingo-super-pitch-story-stepper-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1427-duolingo-super-pitch-story-stepper-interaction/video.mp4)
 

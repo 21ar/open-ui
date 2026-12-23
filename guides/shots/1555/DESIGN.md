@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1555)
+[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1351666229)
 
-# Shots 1555 · FocusFlight Onboarding Sequence Scale Back Interaction
+# Shots 1351666229 · FocusFlight Onboarding Sequence Scale Back Interaction
 
 [<img src="../../../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4)
 

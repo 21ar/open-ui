@@ -1,4 +1,4 @@
-# Shots 0236 · Tiimo Splash · Poster
+# Shots 1374599206 · Tiimo Splash · Poster
 
 <img src="../../../library/by-app/Tiimo/shots/0236-tiimo-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0236 · Tiimo Splash](../../shots/0236/DESIGN.md)
+- Poster · [Shots 1374599206 · Tiimo Splash](../../references/1374599206/DESIGN.md)
 
 Upon opening the app, two colored circles (orange and purple) on a soft peach gradient background merge together with a liquid metaball effect. Once merged, they shrink and fade away, triggering a smooth background color transition to a purple gradient. Simultaneously, the onboarding content, including a stylized illustration, headline, body text, and action buttons, slides up and fades in with a subtle staggered timing, creating a welcoming and polished first-time user experience.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Oppie](../../apps/oppie-03f0a2ca/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-0021)
+[Open UI](../../../README.md) · [Oppie](../../apps/oppie-03f0a2ca/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1824277118)
 
-# Shots 0021 · Oppie Translate Card Interaction
+# Shots 1824277118 · Oppie Translate Card Interaction
 
 [<img src="../../../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4)
 

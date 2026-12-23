@@ -4,7 +4,7 @@
 
 # Pika
 
-[Read DESIGN.md](../guides/apps/pika-59a3960b/DESIGN.md)
+**Reference 2851458014** · [Read DESIGN.md](../guides/references/2851458014/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4"><img src="../library/by-app/Pika/shots/1644-pika-video-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pika-59a3960b.md"><strong>Pika</strong></a><br><a href="../browse/shots-15.md#entry-1644">Pika Video Onboarding</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Pika/shots/1644-pika-video-onboarding/video.mp4"><img src="../library/by-app/Pika/shots/1644-pika-video-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pika-59a3960b.md"><strong>Pika</strong></a><br><a href="../browse/shots-15.md#entry-1382985478">Pika Video Onboarding</a></td></tr>
 </table>
 

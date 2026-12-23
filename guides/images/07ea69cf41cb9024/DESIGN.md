@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Ferrari Luce](../../apps/ferrari-luce-7306039f/DESIGN.md)
-- Supporting image · [App Sites 067 · Ferrari Luce Multigraph Tabs Fade Interaction](../../appsites/067/DESIGN.md)
+- Supporting image · [App Sites 3325970406 · Ferrari Luce Multigraph Tabs Fade Interaction](../../references/3325970406/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

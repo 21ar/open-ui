@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-0925)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1714041425)
 
-# Shots 0925 · Blinkit Christmas Section Animation
+# Shots 1714041425 · Blinkit Christmas Section Animation
 
 [<img src="../../../library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/0925-blinkit-christmas-section-animation/video.mp4)
 

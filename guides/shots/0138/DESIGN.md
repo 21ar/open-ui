@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Trading View](../../apps/trading-view-39fca635/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0138)
+[Open UI](../../../README.md) · [Trading View](../../apps/trading-view-39fca635/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1991653654)
 
-# Shots 0138 · Trading View Stock Graph
+# Shots 1991653654 · Trading View Stock Graph
 
 [<img src="../../../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sortd](../../apps/sortd-671110f1/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1045)
+[Open UI](../../../README.md) · [Sortd](../../apps/sortd-671110f1/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1913210082)
 
-# Shots 1045 · Sortd Intro Logo Vacuum Animation
+# Shots 1913210082 · Sortd Intro Logo Vacuum Animation
 
 [<img src="../../../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sortd/shots/1045-sortd-intro-logo-vacuum-animation/video.mp4)
 

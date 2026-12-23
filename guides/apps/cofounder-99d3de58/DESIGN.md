@@ -14,7 +14,7 @@ Blue (1) · Digital (1) · Editorial (1) · Green (1) · Identity (1) · Illustr
 
 ## Patterns to study
 
-### [Cofounder by Altalogy](../../motion/045/DESIGN.md)
+### [Cofounder by Altalogy](../../references/4613500951/DESIGN.md)
 
 [<img src="../../../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/image-2.png" width="184" alt="Reference">](../../../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F3F3F0` `#F3F3F1` `#50797B`
 
 ## All examples
 
-- [Motion 045 · Cofounder by Altalogy](../../motion/045/DESIGN.md) · [Video](../../../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4)
+- [Motion 4613500951 · Cofounder by Altalogy](../../references/4613500951/DESIGN.md) · [Video](../../../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4)

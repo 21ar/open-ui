@@ -1,4 +1,4 @@
-# Shots 1545 · Retro Share Profile Interaction · Poster
+# Shots 1745585929 · Retro Share Profile Interaction · Poster
 
 <img src="../../../library/by-app/Retro/shots/1545-retro-share-profile-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1545 · Retro Share Profile Interaction](../../shots/1545/DESIGN.md)
+- Poster · [Shots 1745585929 · Retro Share Profile Interaction](../../references/1745585929/DESIGN.md)
 
 When the user taps the Share Profile button, the button area morphs into a high-fidelity profile preview card. This card scales up and centers itself as the background blurs, providing focus. Concurrently, the native iOS share sheet slides up from the bottom. The transition uses spring physics to create a snappy yet fluid feeling of expansion, maintaining a clear spatial relationship between the trigger and the result.
 

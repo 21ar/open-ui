@@ -1,4 +1,4 @@
-# Shots 1084 · Ultrahuman Room Score Ring Animation · Poster
+# Shots 1314768063 · Ultrahuman Room Score Ring Animation · Poster
 
 <img src="../../../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1084 · Ultrahuman Room Score Ring Animation](../../shots/1084/DESIGN.md)
+- Poster · [Shots 1314768063 · Ultrahuman Room Score Ring Animation](../../references/1314768063/DESIGN.md)
 
 The circular progress ring and central score counter transition from green (91) to orange (79). The background radial glow shifts color in sync, and a status message fades in below the score.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Edits](../../apps/edits-d9ff972a/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1250)
+[Open UI](../../../README.md) · [Edits](../../apps/edits-d9ff972a/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1138814873)
 
-# Shots 1250 · Edits Discard Menu Interaction
+# Shots 1138814873 · Edits Discard Menu Interaction
 
 [<img src="../../../library/by-app/Edits/shots/1250-edits-discard-menu-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Edits/shots/1250-edits-discard-menu-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1337)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1209619499)
 
-# Shots 1337 · Duolingo Gold League Reveal Animation
+# Shots 1209619499 · Duolingo Gold League Reveal Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1337-duolingo-gold-league-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1337-duolingo-gold-league-reveal-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0674)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1284191804)
 
-# Shots 0674 · Duolingo Leaderboard Move up Interaction
+# Shots 1284191804 · Duolingo Leaderboard Move up Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/0674-duolingo-leaderboard-move-up-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0674-duolingo-leaderboard-move-up-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0518)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1129121708)
 
-# Shots 0518 · [untitled] Disk Picker Interaction
+# Shots 1129121708 · [untitled] Disk Picker Interaction
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0518-untitled-disk-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0518-untitled-disk-picker-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-0251)
+[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1403790185)
 
-# Shots 0251 · Bump Scratch Map Intro
+# Shots 1403790185 · Bump Scratch Map Intro
 
 [<img src="../../../library/by-app/Bump/shots/0251-bump-scratch-map-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bump/shots/0251-bump-scratch-map-intro/video.mp4)
 

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Indicium AI by Justified Studio](../../motion/010/DESIGN.md)
+### [Indicium AI by Justified Studio](../../references/4464665723/DESIGN.md)
 
 [<img src="../../../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E9E9E9` `#F7F7F7` `#E7E7E7`
 
 ## All examples
 
-- [Motion 010 · Indicium AI by Justified Studio](../../motion/010/DESIGN.md) · [Video](../../../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/video.mp4)
+- [Motion 4464665723 · Indicium AI by Justified Studio](../../references/4464665723/DESIGN.md) · [Video](../../../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/video.mp4)

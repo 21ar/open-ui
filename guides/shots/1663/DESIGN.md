@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runbuds](../../apps/runbuds-45d89db4/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1663)
+[Open UI](../../../README.md) · [Runbuds](../../apps/runbuds-45d89db4/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1789200185)
 
-# Shots 1663 · Runbuds Splash with Onboarding Animation
+# Shots 1789200185 · Runbuds Splash with Onboarding Animation
 
 [<img src="../../../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runbuds/shots/1663-runbuds-splash-with-onboarding-animation/video.mp4)
 

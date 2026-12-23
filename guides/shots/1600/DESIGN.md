@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1600)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1376352273)
 
-# Shots 1600 · Duolingo Chest Open Interaction
+# Shots 1376352273 · Duolingo Chest Open Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1600-duolingo-chest-open-interaction/video.mp4)
 

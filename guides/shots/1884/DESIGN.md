@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lost Post](../../apps/lost-post-e65caf90/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1884)
+[Open UI](../../../README.md) · [Lost Post](../../apps/lost-post-e65caf90/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1185497639)
 
-# Shots 1884 · Lost Post 3D Card Flip Interaction
+# Shots 1185497639 · Lost Post 3D Card Flip Interaction
 
 [<img src="../../../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/video.mp4)
 

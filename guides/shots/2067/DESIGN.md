@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Okuri](../../apps/okuri-a7441cb2/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2067)
+[Open UI](../../../README.md) · [Okuri](../../apps/okuri-a7441cb2/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1130605887)
 
-# Shots 2067 · Okuri Share Selection Swipe Run Dots Animation
+# Shots 1130605887 · Okuri Share Selection Swipe Run Dots Animation
 
 [<img src="../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4)
 

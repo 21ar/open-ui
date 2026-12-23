@@ -1,4 +1,4 @@
-# Shots 1178 · Moonlitt Gestures Tooltip · Poster
+# Shots 1236667765 · Moonlitt Gestures Tooltip · Poster
 
 <img src="../../../library/by-app/Moonlitt/shots/1178-moonlitt-gestures-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1178 · Moonlitt Gestures Tooltip](../../shots/1178/DESIGN.md)
+- Poster · [Shots 1236667765 · Moonlitt Gestures Tooltip](../../references/1236667765/DESIGN.md)
 
 This interaction guides users through a time-travel feature during onboarding. Tapping &#x27;Continue&#x27; reveals a tooltip with a hand gesture indicator and a time badge. Dragging vertically scrubs through the day, which rotates a 3D moon along its dotted orbital path around a stylized central landmass. As the moon moves, the background color smoothly transitions between a deep night sky and a vibrant daylight purple-blue, reflecting the selected time. The time badge follows the vertical drag position, updating its text in real-time.
 

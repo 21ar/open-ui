@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1923)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1071088605)
 
-# Shots 1923 · Spotify BTS ARMY Campaign Popover Modal Carousel Interaction
+# Shots 1071088605 · Spotify BTS ARMY Campaign Popover Modal Carousel Interaction
 
 [<img src="../../../library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1923-spotify-bts-army-campaign-popover-modal-carousel-interaction/video.mp4)
 

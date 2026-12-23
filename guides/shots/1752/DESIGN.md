@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1752)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1378157725)
 
-# Shots 1752 · ChatGPT Your Year Scribble Interaction
+# Shots 1378157725 · ChatGPT Your Year Scribble Interaction
 
 [<img src="../../../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/1752-chatgpt-your-year-scribble-interaction/video.mp4)
 

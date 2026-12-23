@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1458)
+[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1134210492)
 
-# Shots 1458 · Jupiter Drag to Redeem Gold Drop Animation
+# Shots 1134210492 · Jupiter Drag to Redeem Gold Drop Animation
 
 [<img src="../../../library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Jupiter/shots/1458-jupiter-drag-to-redeem-gold-drop-animation/video.mp4)
 

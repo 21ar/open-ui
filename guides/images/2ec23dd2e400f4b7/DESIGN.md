@@ -1,4 +1,4 @@
-# Shots 1718 · Mymind Splash Intro Animation · Poster
+# Shots 1699436839 · Mymind Splash Intro Animation · Poster
 
 <img src="../../../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1718 · Mymind Splash Intro Animation](../../shots/1718/DESIGN.md)
+- Poster · [Shots 1699436839 · Mymind Splash Intro Animation](../../references/1699436839/DESIGN.md)
 
 Upon app launch, a soft pastel gradient mesh background displays the top logo and bottom sign-in link. The screen then transitions into onboarding by smoothly sliding and fading upward the main title &#x27;Create a new account&#x27; along with Apple and Google sign-up buttons, settling gently with spring-damped motion into a centered layout.
 

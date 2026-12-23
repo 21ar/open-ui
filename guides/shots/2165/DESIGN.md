@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2165)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1316930259)
 
-# Shots 2165 · Plasma Transaction Detail Sheet Open Interaction
+# Shots 1316930259 · Plasma Transaction Detail Sheet Open Interaction
 
 [<img src="../../../library/by-app/Plasma/shots/2165-plasma-transaction-detail-sheet-open-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2165-plasma-transaction-detail-sheet-open-interaction/video.mp4)
 

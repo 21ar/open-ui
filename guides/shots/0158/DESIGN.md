@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alfread](../../apps/alfread-44f9e176/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0158)
+[Open UI](../../../README.md) · [Alfread](../../apps/alfread-44f9e176/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1854383270)
 
-# Shots 0158 · Alfread Streak Sheet
+# Shots 1854383270 · Alfread Streak Sheet
 
 [<img src="../../../library/by-app/Alfread/shots/0158-alfread-streak-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alfread/shots/0158-alfread-streak-sheet/video.mp4)
 

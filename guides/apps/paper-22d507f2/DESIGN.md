@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Paper Mono Specimen Book Page Flip Animation](../../appsites/097/DESIGN.md)
+### [Paper Mono Specimen Book Page Flip Animation](../../references/3879972764/DESIGN.md)
 
 [<img src="../../../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F1F1EF` `#ECEEEE` `#EDEEEE`
 
 ## All examples
 
-- [App Sites 097 · Paper Mono Specimen Book Page Flip Animation](../../appsites/097/DESIGN.md) · [Video](../../../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/video.mp4)
+- [App Sites 3879972764 · Paper Mono Specimen Book Page Flip Animation](../../references/3879972764/DESIGN.md) · [Video](../../../library/by-app/Paper/appsites/097-paper-mono-specimen-book-page-flip-animation/video.mp4)

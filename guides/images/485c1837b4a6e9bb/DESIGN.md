@@ -1,4 +1,4 @@
-# Shots 0511 · Linear Splash Gyroscope · Poster
+# Shots 1231284127 · Linear Splash Gyroscope · Poster
 
 <img src="../../../library/by-app/Linear/shots/0511-linear-splash-gyroscope/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0511 · Linear Splash Gyroscope](../../shots/0511/DESIGN.md)
+- Poster · [Shots 1231284127 · Linear Splash Gyroscope](../../references/1231284127/DESIGN.md)
 
 On the welcome screen of the Linear app, the central 3D-like metallic logo responds to physical device tilt. As the user rotates or tilts the phone, the metallic sheen, highlights, and underlying shadow shift dynamically to simulate physical depth and realistic light reflection. This subtle gyroscope-driven interaction elevates a standard static splash screen into a tactile, premium brand experience.
 

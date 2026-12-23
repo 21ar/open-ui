@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Stripe/motion/057-stripe-by-play-studio/video.mp4"><img src="../library/by-app/Stripe/motion/057-stripe-by-play-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-stripe-4d08ec58.md"><strong>Stripe</strong></a><br><a href="../browse/motion-2.md#entry-057">Stripe by Play Studio</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Stripe/motion/057-stripe-by-play-studio/video.mp4"><img src="../library/by-app/Stripe/motion/057-stripe-by-play-studio/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-stripe-4d08ec58.md"><strong>Stripe</strong></a><br><a href="../browse/motion-2.md#entry-4761887645">Stripe by Play Studio</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 1503 · Waymo Pulse Animation · Poster
+# Shots 1103703644 · Waymo Pulse Animation · Poster
 
 <img src="../../../library/by-app/Waymo/shots/1503-waymo-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1503 · Waymo Pulse Animation](../../shots/1503/DESIGN.md)
+- Poster · [Shots 1103703644 · Waymo Pulse Animation](../../references/1103703644/DESIGN.md)
 
 This idle animation features a 3D Waymo vehicle positioned on a dark, hexagonal grid. A soft, circular light pulse originates from the center of the car&#x27;s base, expanding outward across the grid while simultaneously fading in opacity. The motion is slow and rhythmic, creating a sense of active scanning or system presence on a screen informing the user that service is currently unavailable in their area.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-2192)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1729999327)
 
-# Shots 2192 · ChatGPT Dot 3D Mascot Dark Onboarding Animation
+# Shots 1729999327 · ChatGPT Dot 3D Mascot Dark Onboarding Animation
 
 [<img src="../../../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/2192-chatgpt-dot-3d-mascot-dark-onboarding-animation/video.mp4)
 

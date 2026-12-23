@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1026)
+[Open UI](../../../README.md) · [Zomato](../../apps/zomato-10667b92/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1247708814)
 
-# Shots 1026 · Zomato 2025 Splash
+# Shots 1247708814 · Zomato 2025 Splash
 
 [<img src="../../../library/by-app/Zomato/shots/1026-zomato-2025-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Zomato/shots/1026-zomato-2025-splash/video.mp4)
 

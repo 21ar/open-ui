@@ -1,4 +1,4 @@
-# Shots 0125 · Meditate Earn Mandala Onboarding · Poster
+# Shots 1691415205 · Meditate Earn Mandala Onboarding · Poster
 
 <img src="../../../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0125 · Meditate Earn Mandala Onboarding](../../shots/0125/DESIGN.md)
+- Poster · [Shots 1691415205 · Meditate Earn Mandala Onboarding](../../references/1691415205/DESIGN.md)
 
 The onboarding flow begins on a dark screen with a single central dot and introductory text. The dot blossoms into an intricate, glowing green vector mandala through a detailed drawing and expansion animation. Once fully formed, the mandala scales up dramatically to fill the screen, accompanied by a soft background glow, while the text smoothly crossfades to introduce a goal-oriented message.
 

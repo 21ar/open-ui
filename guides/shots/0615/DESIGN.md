@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0615)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1464991234)
 
-# Shots 0615 · CRED Travel Story Swipes
+# Shots 1464991234 · CRED Travel Story Swipes
 
 [<img src="../../../library/by-app/CRED/shots/0615-cred-travel-story-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0615-cred-travel-story-swipes/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [YES](../../apps/yes-8fff0398/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-193)
+[Open UI](../../../README.md) · [YES](../../apps/yes-8fff0398/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4729671159)
 
-# Motion 193 · YES by We Want More Studio
+# Motion 4729671159 · YES by We Want More Studio
 
 [<img src="../../../library/by-app/YES/motion/193-yes-by-we-want-more-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/YES/motion/193-yes-by-we-want-more-studio/video.mp4)
 

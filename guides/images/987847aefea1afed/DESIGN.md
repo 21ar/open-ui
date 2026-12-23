@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Peaches](../../apps/peaches-659d1060/DESIGN.md)
-- Supporting image · [Motion 104 · Peaches by Bandit Design Group](../../motion/104/DESIGN.md)
+- Supporting image · [Motion 4571137449 · Peaches by Bandit Design Group](../../references/4571137449/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

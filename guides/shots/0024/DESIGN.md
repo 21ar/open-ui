@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Globetrotter](../../apps/globetrotter-0f453403/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0024)
+[Open UI](../../../README.md) · [Globetrotter](../../apps/globetrotter-0f453403/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1822927345)
 
-# Shots 0024 · Globetrotter Onboarding
+# Shots 1822927345 · Globetrotter Onboarding
 
 [<img src="../../../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Globetrotter/shots/0024-globetrotter-onboarding/video.mp4)
 

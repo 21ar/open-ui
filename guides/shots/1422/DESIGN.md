@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [World Clock Master](../../apps/world-clock-master-0403639d/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1422)
+[Open UI](../../../README.md) · [World Clock Master](../../apps/world-clock-master-0403639d/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1336657483)
 
-# Shots 1422 · World Clock Master Slide Coachmark Interaction
+# Shots 1336657483 · World Clock Master Slide Coachmark Interaction
 
 [<img src="../../../library/by-app/World%20Clock%20Master/shots/1422-world-clock-master-slide-coachmark-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/World%20Clock%20Master/shots/1422-world-clock-master-slide-coachmark-interaction/video.mp4)
 

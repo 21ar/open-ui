@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1377)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1940261900)
 
-# Shots 1377 · Family Fluid Price Charts Animation
+# Shots 1940261900 · Family Fluid Price Charts Animation
 
 [<img src="../../../library/by-app/Family/shots/1377-family-fluid-price-charts-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1377-family-fluid-price-charts-animation/video.mp4)
 

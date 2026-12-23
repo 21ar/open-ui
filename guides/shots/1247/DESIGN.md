@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Edits](../../apps/edits-d9ff972a/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1247)
+[Open UI](../../../README.md) · [Edits](../../apps/edits-d9ff972a/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1125356806)
 
-# Shots 1247 · Edits Resolution Menu Tab Interaction
+# Shots 1125356806 · Edits Resolution Menu Tab Interaction
 
 [<img src="../../../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/video.mp4)
 

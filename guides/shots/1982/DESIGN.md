@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wallet](../../apps/wallet-b60862f4/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1982)
+[Open UI](../../../README.md) · [Wallet](../../apps/wallet-b60862f4/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1880957501)
 
-# Shots 1982 · Apple Wallet Card Gyro Pattern Color Change Interaction
+# Shots 1880957501 · Apple Wallet Card Gyro Pattern Color Change Interaction
 
 [<img src="../../../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wallet/shots/1982-apple-wallet-card-gyro-pattern-color-change-interaction/video.mp4)
 

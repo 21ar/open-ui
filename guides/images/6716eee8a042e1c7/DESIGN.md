@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [THE O2 ARENA](../../apps/the-o2-arena-33917f7f/DESIGN.md)
-- Supporting image · [Motion 172 · THE O2 ARENA by Art&amp;Graft](../../motion/172/DESIGN.md)
+- Supporting image · [Motion 4758517988 · THE O2 ARENA by Art&amp;Graft](../../references/4758517988/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

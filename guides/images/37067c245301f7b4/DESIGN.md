@@ -1,4 +1,4 @@
-# Shots 1399 · Duolingo Streak Society Progress and Shimmer Animation · Poster
+# Shots 1491541098 · Duolingo Streak Society Progress and Shimmer Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1399-duolingo-streak-society-progress-and-shimmer-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1399 · Duolingo Streak Society Progress and Shimmer Animation](../../shots/1399/DESIGN.md)
+- Poster · [Shots 1491541098 · Duolingo Streak Society Progress and Shimmer Animation](../../references/1491541098/DESIGN.md)
 
 Upon landing on the Streak Society screen, the progress bar fills from left to right to reflect the user&#x27;s current status. A bright shimmer effect sweeps across both the progress bar and the golden mascot illustration. The mascot remains in a continuous idle state, with its wings flapping and body wiggling subtly to maintain visual interest and celebrate the user&#x27;s achievement.
 

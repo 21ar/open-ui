@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1256)
+[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1237915529)
 
-# Shots 1256 · Finma Auto Categorize Transactions Onboarding Animation
+# Shots 1237915529 · Finma Auto Categorize Transactions Onboarding Animation
 
 [<img src="../../../library/by-app/Finma/shots/1256-finma-auto-categorize-transactions-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Finma/shots/1256-finma-auto-categorize-transactions-onboarding-animation/video.mp4)
 

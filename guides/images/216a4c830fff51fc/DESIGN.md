@@ -1,4 +1,4 @@
-# Shots 1039 · BLKJCK Intro Hit Action Animation · Poster
+# Shots 1830951149 · BLKJCK Intro Hit Action Animation · Poster
 
 <img src="../../../library/by-app/BLKJCK/shots/1039-blkjck-intro-hit-action-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1039 · BLKJCK Intro Hit Action Animation](../../shots/1039/DESIGN.md)
+- Poster · [Shots 1830951149 · BLKJCK Intro Hit Action Animation](../../references/1830951149/DESIGN.md)
 
 During a blackjack onboarding sequence, a text block explaining card values smoothly slides up and fades into view between the dealer and player cards.
 

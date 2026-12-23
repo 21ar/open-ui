@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1165)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1723550587)
 
-# Shots 1165 · Duolingo Came Back Animation
+# Shots 1723550587 · Duolingo Came Back Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1165-duolingo-came-back-animation/video.mp4)
 

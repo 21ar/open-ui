@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Sunflower](../../apps/sunflower-3a148039/DESIGN.md)
-- Supporting image · [App Sites 024 · Sunflower 3D Footer Animation](../../appsites/024/DESIGN.md)
+- Supporting image · [App Sites 3049619419 · Sunflower 3D Footer Animation](../../references/3049619419/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

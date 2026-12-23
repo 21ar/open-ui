@@ -1,4 +1,4 @@
-# Shots 0352 · OK Video Timer Action · Poster
+# Shots 1312816386 · OK Video Timer Action · Poster
 
 <img src="../../../library/by-app/OK%20Video/shots/0352-ok-video-timer-action/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0352 · OK Video Timer Action](../../shots/0352/DESIGN.md)
+- Poster · [Shots 1312816386 · OK Video Timer Action](../../references/1312816386/DESIGN.md)
 
 When the timer is activated, the camera UI transitions into a countdown state. Large, bold numbers (3, 2, 1) appear sequentially in the center of the screen, counting down to the start of the recording. Once the countdown completes, the interface shifts to active recording, highlighted by a prominent red border framing the viewfinder and a set of recording speed controls appearing at the bottom.
 

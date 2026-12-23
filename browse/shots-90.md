@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1620-duolingo-anime-lesson-complete-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1620-duolingo-anime-lesson-complete-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-90.md#entry-1620">Duolingo Anime Lesson Complete Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-90.md#entry-1615">The Outsiders Sleep Respiratory Rate Graph Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-90.md#entry-1607">Revolut RevPoints Circular Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-90.md#entry-1579">The Outsiders Progress Graph Color Change Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Nothing%20X/shots/0115-nothing-theme-picker-interaction/video.mp4"><img src="../library/by-app/Nothing%20X/shots/0115-nothing-theme-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nothing-x-a1b53132.md"><strong>Nothing X</strong></a><br><a href="../browse/shots-90.md#entry-0115">Nothing Theme Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/video.mp4"><img src="../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lost-post-e65caf90.md"><strong>Lost Post</strong></a><br><a href="../browse/shots-90.md#entry-1884">Lost Post 3D Card Flip Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1790-duolingo-happy-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1790-duolingo-happy-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-90.md#entry-1790">Duolingo Happy Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4"><img src="../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-binge-a2c34933.md"><strong>Binge</strong></a><br><a href="../browse/shots-90.md#entry-1966">Binge Movie Cover Gyro Glare Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/video.mp4"><img src="../library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-90.md#entry-1964">Threads Play Audio Vinyl Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/video.mp4"><img src="../library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-90.md#entry-1751">Retro Rewind Feature Intro Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/video.mp4"><img src="../library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-90.md#entry-0010">Instagram Reels Long Press Quick Actions</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/0060-jupiter-splash/video.mp4"><img src="../library/by-app/Jupiter/shots/0060-jupiter-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-90.md#entry-0060">Jupiter Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4"><img src="../library/by-app/Comet/shots/1927-comet-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-comet-524a6de9.md"><strong>Comet</strong></a><br><a href="../browse/shots-90.md#entry-1927">Comet Splash Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/video.mp4"><img src="../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flashback-34434a4a.md"><strong>Flashback</strong></a><br><a href="../browse/shots-90.md#entry-1880">Flashback Zip Unlock Splash Get Started Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1594-the-outsiders-get-started-text-animation/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1594-the-outsiders-get-started-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-90.md#entry-1594">The Outsiders Get Started Text Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Xbox/shots/0107-xbox-splash/video.mp4"><img src="../library/by-app/Xbox/shots/0107-xbox-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xbox-288e674a.md"><strong>Xbox</strong></a><br><a href="../browse/shots-90.md#entry-0107">Xbox Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/video.mp4"><img src="../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlys-d469310d.md"><strong>Atlys</strong></a><br><a href="../browse/shots-90.md#entry-1717">Atlys Infinity Scroll Story Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/video.mp4"><img src="../library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-90.md#entry-1712">Wabi Animated App Icons in Featured Cards</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/video.mp4"><img src="../library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-90.md#entry-1902">CRED Voucher Icon Pop Translate Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/1876-google-gemini-loader-animation/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/1876-google-gemini-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-90.md#entry-1876">Google Gemini Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-90.md#entry-1841">Duolingo Offer Timer Fab Pop Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/video.mp4"><img src="../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-90.md#entry-1825">Corner Map Getting Ready Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0087-unwind-breath-in-out-interaction/video.mp4"><img src="../library/by-app/Unwind/shots/0087-unwind-breath-in-out-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-90.md#entry-0087">Unwind Breath In Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/video.mp4"><img src="../library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shazam-dc3fb878.md"><strong>Shazam</strong></a><br><a href="../browse/shots-90.md#entry-0069">Shazam Listening to Music Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1620-duolingo-anime-lesson-complete-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1620-duolingo-anime-lesson-complete-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-90.md#entry-1188759515">Duolingo Anime Lesson Complete Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-90.md#entry-1626096961">The Outsiders Sleep Respiratory Rate Graph Slide Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-90.md#entry-1329335136">Revolut RevPoints Circular Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-90.md#entry-1011564941">The Outsiders Progress Graph Color Change Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Nothing%20X/shots/0115-nothing-theme-picker-interaction/video.mp4"><img src="../library/by-app/Nothing%20X/shots/0115-nothing-theme-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nothing-x-a1b53132.md"><strong>Nothing X</strong></a><br><a href="../browse/shots-90.md#entry-1785809512">Nothing Theme Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/video.mp4"><img src="../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lost-post-e65caf90.md"><strong>Lost Post</strong></a><br><a href="../browse/shots-90.md#entry-1185497639">Lost Post 3D Card Flip Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1790-duolingo-happy-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1790-duolingo-happy-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-90.md#entry-1066664730">Duolingo Happy Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4"><img src="../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-binge-a2c34933.md"><strong>Binge</strong></a><br><a href="../browse/shots-90.md#entry-1961148014">Binge Movie Cover Gyro Glare Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/video.mp4"><img src="../library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-90.md#entry-1746725157">Threads Play Audio Vinyl Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/video.mp4"><img src="../library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-90.md#entry-1471013161">Retro Rewind Feature Intro Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/video.mp4"><img src="../library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-90.md#entry-1286017638">Instagram Reels Long Press Quick Actions</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/0060-jupiter-splash/video.mp4"><img src="../library/by-app/Jupiter/shots/0060-jupiter-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-90.md#entry-1369211201">Jupiter Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4"><img src="../library/by-app/Comet/shots/1927-comet-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-comet-524a6de9.md"><strong>Comet</strong></a><br><a href="../browse/shots-90.md#entry-1847179417">Comet Splash Logo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/video.mp4"><img src="../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flashback-34434a4a.md"><strong>Flashback</strong></a><br><a href="../browse/shots-90.md#entry-1089894401">Flashback Zip Unlock Splash Get Started Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/The%20Outsiders/shots/1594-the-outsiders-get-started-text-animation/video.mp4"><img src="../library/by-app/The%20Outsiders/shots/1594-the-outsiders-get-started-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-outsiders-39f92498.md"><strong>The Outsiders</strong></a><br><a href="../browse/shots-90.md#entry-1916014710">The Outsiders Get Started Text Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Xbox/shots/0107-xbox-splash/video.mp4"><img src="../library/by-app/Xbox/shots/0107-xbox-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xbox-288e674a.md"><strong>Xbox</strong></a><br><a href="../browse/shots-90.md#entry-1085911833">Xbox Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/video.mp4"><img src="../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atlys-d469310d.md"><strong>Atlys</strong></a><br><a href="../browse/shots-90.md#entry-1101046437">Atlys Infinity Scroll Story Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/video.mp4"><img src="../library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-wabi-f3eff5a7.md"><strong>Wabi</strong></a><br><a href="../browse/shots-90.md#entry-1851637143">Wabi Animated App Icons in Featured Cards</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/video.mp4"><img src="../library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-90.md#entry-1290918651">CRED Voucher Icon Pop Translate Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Gemini/shots/1876-google-gemini-loader-animation/video.mp4"><img src="../library/by-app/Google%20Gemini/shots/1876-google-gemini-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-gemini-2f9610fe.md"><strong>Google Gemini</strong></a><br><a href="../browse/shots-90.md#entry-1212567141">Google Gemini Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-90.md#entry-1030734787">Duolingo Offer Timer Fab Pop Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/video.mp4"><img src="../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-corner-fb4cc55a.md"><strong>Corner</strong></a><br><a href="../browse/shots-90.md#entry-1947666006">Corner Map Getting Ready Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Unwind/shots/0087-unwind-breath-in-out-interaction/video.mp4"><img src="../library/by-app/Unwind/shots/0087-unwind-breath-in-out-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-unwind-2396add8.md"><strong>Unwind</strong></a><br><a href="../browse/shots-90.md#entry-1015285591">Unwind Breath In Out Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/video.mp4"><img src="../library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shazam-dc3fb878.md"><strong>Shazam</strong></a><br><a href="../browse/shots-90.md#entry-1171895100">Shazam Listening to Music Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [87](shots-87.md)　 [88](shots-88.md)　 [89](shots-89.md)　 **90**　 [91](shots-91.md)
 
-## Entry 1620
+<a id="entry-1620"></a>
+## Entry 1188759515
 
 **Duolingo Anime Lesson Complete Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1620-duolingo-anime-lesson-complete-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.3 s
 
-[Design guide](../guides/shots/1620/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1188759515/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Anime Lesson Complete Animation” for my current project. Read Shots ID 1620 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1620-duolingo-anime-lesson-complete-animation/video.mp4. Review guides/shots/1620/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Anime Lesson Complete Animation” for my current project. Look up OpenUI reference 1188759515 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1620-duolingo-anime-lesson-complete-animation/video.mp4. Review guides/references/1188759515/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon lesson completion, the background stripes fade as the anime mascot shrinks 
 
 </details>
 
-## Entry 1615
+<a id="entry-1615"></a>
+## Entry 1626096961
 
 **The Outsiders Sleep Respiratory Rate Graph Slide Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.9 s
 
-[Design guide](../guides/shots/1615/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1626096961/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Respiratory Rate Graph Slide Interaction” for my current project. Read Shots ID 1615 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/video.mp4. Review guides/shots/1615/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Sleep Respiratory Rate Graph Slide Interaction” for my current project. Look up OpenUI reference 1626096961 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1615-the-outsiders-sleep-respiratory-rate-graph-slide-interaction/video.mp4. Review guides/references/1626096961/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The interaction begins with a tap on the segmented tabs to switch from Sleep Sta
 
 </details>
 
-## Entry 1607
+<a id="entry-1607"></a>
+## Entry 1329335136
 
 **Revolut RevPoints Circular Slider Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.0 s
 
-[Design guide](../guides/shots/1607/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1329335136/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut RevPoints Circular Slider Interaction” for my current project. Read Shots ID 1607 in library/index/shots.json and inspect library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/video.mp4. Review guides/shots/1607/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut RevPoints Circular Slider Interaction” for my current project. Look up OpenUI reference 1329335136 in library/index/shots.json and inspect library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/video.mp4. Review guides/references/1329335136/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction features a circular slider used to select a spare change multip
 
 </details>
 
-## Entry 1579
+<a id="entry-1579"></a>
+## Entry 1011564941
 
 **The Outsiders Progress Graph Color Change Interaction**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.9 s
 
-[Design guide](../guides/shots/1579/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1011564941/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Progress Graph Color Change Interaction” for my current project. Read Shots ID 1579 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/video.mp4. Review guides/shots/1579/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Progress Graph Color Change Interaction” for my current project. Look up OpenUI reference 1011564941 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/video.mp4. Review guides/references/1011564941/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This interaction showcases a seamless accent color transition across multiple UI
 
 </details>
 
-## Entry 0115
+<a id="entry-0115"></a>
+## Entry 1785809512
 
 **Nothing Theme Picker Interaction**　 ·　 [Play video](../library/by-app/Nothing%20X/shots/0115-nothing-theme-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.3 s
 
-[Design guide](../guides/shots/0115/DESIGN.md) · [App design](../guides/apps/nothing-x-a1b53132/DESIGN.md)
+[Design guide](../guides/references/1785809512/DESIGN.md) · [App design](../guides/apps/nothing-x-a1b53132/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nothing Theme Picker Interaction” for my current project. Read Shots ID 0115 in library/index/shots.json and inspect library/by-app/Nothing X/shots/0115-nothing-theme-picker-interaction/video.mp4. Review guides/shots/0115/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nothing Theme Picker Interaction” for my current project. Look up OpenUI reference 1785809512 in library/index/shots.json and inspect library/by-app/Nothing X/shots/0115-nothing-theme-picker-interaction/video.mp4. Review guides/references/1785809512/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ When a user taps a different theme option, the red circular selection ring smoot
 
 </details>
 
-## Entry 1884
+<a id="entry-1884"></a>
+## Entry 1185497639
 
 **Lost Post 3D Card Flip Interaction**　 ·　 [Play video](../library/by-app/Lost%20Post/shots/1884-lost-post-3d-card-flip-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.4 s
 
-[Design guide](../guides/shots/1884/DESIGN.md) · [App design](../guides/apps/lost-post-e65caf90/DESIGN.md)
+[Design guide](../guides/references/1185497639/DESIGN.md) · [App design](../guides/apps/lost-post-e65caf90/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lost Post 3D Card Flip Interaction” for my current project. Read Shots ID 1884 in library/index/shots.json and inspect library/by-app/Lost Post/shots/1884-lost-post-3d-card-flip-interaction/video.mp4. Review guides/shots/1884/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lost Post 3D Card Flip Interaction” for my current project. Look up OpenUI reference 1185497639 in library/index/shots.json and inspect library/by-app/Lost Post/shots/1884-lost-post-3d-card-flip-interaction/video.mp4. Review guides/references/1185497639/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction demonstrates a seamless transition between a dashboard card and
 
 </details>
 
-## Entry 1790
+<a id="entry-1790"></a>
+## Entry 1066664730
 
 **Duolingo Happy Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1790-duolingo-happy-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1790/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1066664730/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Happy Mascot Animation” for my current project. Read Shots ID 1790 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1790-duolingo-happy-mascot-animation/video.mp4. Review guides/shots/1790/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Happy Mascot Animation” for my current project. Look up OpenUI reference 1066664730 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1790-duolingo-happy-mascot-animation/video.mp4. Review guides/references/1066664730/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When the user successfully completes a puzzle, the mascot character dynamically 
 
 </details>
 
-## Entry 1966
+<a id="entry-1966"></a>
+## Entry 1961148014
 
 **Binge Movie Cover Gyro Glare Interaction**　 ·　 [Play video](../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/1966/DESIGN.md) · [App design](../guides/apps/binge-a2c34933/DESIGN.md)
+[Design guide](../guides/references/1961148014/DESIGN.md) · [App design](../guides/apps/binge-a2c34933/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Binge Movie Cover Gyro Glare Interaction” for my current project. Read Shots ID 1966 in library/index/shots.json and inspect library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4. Review guides/shots/1966/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Binge Movie Cover Gyro Glare Interaction” for my current project. Look up OpenUI reference 1961148014 in library/index/shots.json and inspect library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4. Review guides/references/1961148014/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ This interaction showcases a premium movie detail screen where the movie poster 
 
 </details>
 
-## Entry 1964
+<a id="entry-1964"></a>
+## Entry 1746725157
 
 **Threads Play Audio Vinyl Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.7 s
 
-[Design guide](../guides/shots/1964/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1746725157/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Play Audio Vinyl Interaction” for my current project. Read Shots ID 1964 in library/index/shots.json and inspect library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/video.mp4. Review guides/shots/1964/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Play Audio Vinyl Interaction” for my current project. Look up OpenUI reference 1746725157 in library/index/shots.json and inspect library/by-app/Threads/shots/1964-threads-play-audio-vinyl-interaction/video.mp4. Review guides/references/1746725157/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ When the user taps the play button on a music thread card, the play icon transit
 
 </details>
 
-## Entry 1751
+<a id="entry-1751"></a>
+## Entry 1471013161
 
 **Retro Rewind Feature Intro Sheet Animation**　 ·　 [Play video](../library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.1 s
 
-[Design guide](../guides/shots/1751/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/references/1471013161/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Rewind Feature Intro Sheet Animation” for my current project. Read Shots ID 1751 in library/index/shots.json and inspect library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/video.mp4. Review guides/shots/1751/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Rewind Feature Intro Sheet Animation” for my current project. Look up OpenUI reference 1471013161 in library/index/shots.json and inspect library/by-app/Retro/shots/1751-retro-rewind-feature-intro-sheet-animation/video.mp4. Review guides/references/1471013161/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ An onboarding bottom sheet introduces the &#x27;Rewind&#x27; feature with a nest
 
 </details>
 
-## Entry 0010
+<a id="entry-0010"></a>
+## Entry 1286017638
 
 **Instagram Reels Long Press Quick Actions**　 ·　 [Play video](../library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0010/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1286017638/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Reels Long Press Quick Actions” for my current project. Read Shots ID 0010 in library/index/shots.json and inspect library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/video.mp4. Review guides/shots/0010/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Reels Long Press Quick Actions” for my current project. Look up OpenUI reference 1286017638 in library/index/shots.json and inspect library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/video.mp4. Review guides/references/1286017638/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ When a user long-presses on an Instagram Reel, a radial quick-actions menu sprin
 
 </details>
 
-## Entry 0060
+<a id="entry-0060"></a>
+## Entry 1369211201
 
 **Jupiter Splash**　 ·　 [Play video](../library/by-app/Jupiter/shots/0060-jupiter-splash/video.mp4)　 ·　 2000 × 2000　 ·　 12.7 s
 
-[Design guide](../guides/shots/0060/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
+[Design guide](../guides/references/1369211201/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Splash” for my current project. Read Shots ID 0060 in library/index/shots.json and inspect library/by-app/Jupiter/shots/0060-jupiter-splash/video.mp4. Review guides/shots/0060/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Splash” for my current project. Look up OpenUI reference 1369211201 in library/index/shots.json and inspect library/by-app/Jupiter/shots/0060-jupiter-splash/video.mp4. Review guides/references/1369211201/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interaction begins with a minimalist splash screen displaying the red &#x27;
 
 </details>
 
-## Entry 1927
+<a id="entry-1927"></a>
+## Entry 1847179417
 
 **Comet Splash Logo Animation**　 ·　 [Play video](../library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.5 s
 
-[Design guide](../guides/shots/1927/DESIGN.md) · [App design](../guides/apps/comet-524a6de9/DESIGN.md)
+[Design guide](../guides/references/1847179417/DESIGN.md) · [App design](../guides/apps/comet-524a6de9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Comet Splash Logo Animation” for my current project. Read Shots ID 1927 in library/index/shots.json and inspect library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4. Review guides/shots/1927/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Comet Splash Logo Animation” for my current project. Look up OpenUI reference 1847179417 in library/index/shots.json and inspect library/by-app/Comet/shots/1927-comet-splash-logo-animation/video.mp4. Review guides/references/1847179417/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ Upon launching the app, a vibrant cosmic nebula animation plays against a starry
 
 </details>
 
-## Entry 1880
+<a id="entry-1880"></a>
+## Entry 1089894401
 
 **Flashback Zip Unlock Splash Get Started Interaction**　 ·　 [Play video](../library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.6 s
 
-[Design guide](../guides/shots/1880/DESIGN.md) · [App design](../guides/apps/flashback-34434a4a/DESIGN.md)
+[Design guide](../guides/references/1089894401/DESIGN.md) · [App design](../guides/apps/flashback-34434a4a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flashback Zip Unlock Splash Get Started Interaction” for my current project. Read Shots ID 1880 in library/index/shots.json and inspect library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/video.mp4. Review guides/shots/1880/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flashback Zip Unlock Splash Get Started Interaction” for my current project. Look up OpenUI reference 1089894401 in library/index/shots.json and inspect library/by-app/Flashback/shots/1880-flashback-zip-unlock-splash-get-started-interaction/video.mp4. Review guides/references/1089894401/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ The interaction begins with a full-screen denim texture featuring a central zipp
 
 </details>
 
-## Entry 1594
+<a id="entry-1594"></a>
+## Entry 1916014710
 
 **The Outsiders Get Started Text Animation**　 ·　 [Play video](../library/by-app/The%20Outsiders/shots/1594-the-outsiders-get-started-text-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.0 s
 
-[Design guide](../guides/shots/1594/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
+[Design guide](../guides/references/1916014710/DESIGN.md) · [App design](../guides/apps/the-outsiders-39f92498/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Get Started Text Animation” for my current project. Read Shots ID 1594 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1594-the-outsiders-get-started-text-animation/video.mp4. Review guides/shots/1594/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “The Outsiders Get Started Text Animation” for my current project. Look up OpenUI reference 1916014710 in library/index/shots.json and inspect library/by-app/The Outsiders/shots/1594-the-outsiders-get-started-text-animation/video.mp4. Review guides/references/1916014710/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ An elegant onboarding intro sequence that reveals content sequentially. First, t
 
 </details>
 
-## Entry 0107
+<a id="entry-0107"></a>
+## Entry 1085911833
 
 **Xbox Splash**　 ·　 [Play video](../library/by-app/Xbox/shots/0107-xbox-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0107/DESIGN.md) · [App design](../guides/apps/xbox-288e674a/DESIGN.md)
+[Design guide](../guides/references/1085911833/DESIGN.md) · [App design](../guides/apps/xbox-288e674a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Xbox Splash” for my current project. Read Shots ID 0107 in library/index/shots.json and inspect library/by-app/Xbox/shots/0107-xbox-splash/video.mp4. Review guides/shots/0107/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Xbox Splash” for my current project. Look up OpenUI reference 1085911833 in library/index/shots.json and inspect library/by-app/Xbox/shots/0107-xbox-splash/video.mp4. Review guides/references/1085911833/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ Upon launching the app, the iconic white Xbox logo smoothly fades into the cente
 
 </details>
 
-## Entry 1717
+<a id="entry-1717"></a>
+## Entry 1101046437
 
 **Atlys Infinity Scroll Story Animation**　 ·　 [Play video](../library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/video.mp4)　 ·　 2160 × 2160　 ·　 25.6 s
 
-[Design guide](../guides/shots/1717/DESIGN.md) · [App design](../guides/apps/atlys-d469310d/DESIGN.md)
+[Design guide](../guides/references/1101046437/DESIGN.md) · [App design](../guides/apps/atlys-d469310d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlys Infinity Scroll Story Animation” for my current project. Read Shots ID 1717 in library/index/shots.json and inspect library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/video.mp4. Review guides/shots/1717/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atlys Infinity Scroll Story Animation” for my current project. Look up OpenUI reference 1101046437 in library/index/shots.json and inspect library/by-app/Atlys/shots/1717-atlys-infinity-scroll-story-animation/video.mp4. Review guides/references/1101046437/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This onboarding sequence uses scroll-driven (scrubbed) 3D animations to tell a p
 
 </details>
 
-## Entry 1712
+<a id="entry-1712"></a>
+## Entry 1851637143
 
 **Wabi Animated App Icons in Featured Cards**　 ·　 [Play video](../library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/video.mp4)　 ·　 2160 × 2160　 ·　 12.1 s
 
-[Design guide](../guides/shots/1712/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
+[Design guide](../guides/references/1851637143/DESIGN.md) · [App design](../guides/apps/wabi-f3eff5a7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Animated App Icons in Featured Cards” for my current project. Read Shots ID 1712 in library/index/shots.json and inspect library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/video.mp4. Review guides/shots/1712/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Wabi Animated App Icons in Featured Cards” for my current project. Look up OpenUI reference 1851637143 in library/index/shots.json and inspect library/by-app/Wabi/shots/1712-wabi-animated-app-icons-in-featured-cards/video.mp4. Review guides/references/1851637143/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ A horizontal carousel of featured cards showcases 3D glass-morphic icons. As the
 
 </details>
 
-## Entry 1902
+<a id="entry-1902"></a>
+## Entry 1290918651
 
 **CRED Voucher Icon Pop Translate Animation**　 ·　 [Play video](../library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.1 s
 
-[Design guide](../guides/shots/1902/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1290918651/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Voucher Icon Pop Translate Animation” for my current project. Read Shots ID 1902 in library/index/shots.json and inspect library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/video.mp4. Review guides/shots/1902/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Voucher Icon Pop Translate Animation” for my current project. Look up OpenUI reference 1290918651 in library/index/shots.json and inspect library/by-app/CRED/shots/1902-cred-voucher-icon-pop-translate-animation/video.mp4. Review guides/references/1290918651/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Upon claiming a reward, the green voucher icon floating above the 3D mystery box
 
 </details>
 
-## Entry 1876
+<a id="entry-1876"></a>
+## Entry 1212567141
 
 **Google Gemini Loader Animation**　 ·　 [Play video](../library/by-app/Google%20Gemini/shots/1876-google-gemini-loader-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.2 s
 
-[Design guide](../guides/shots/1876/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
+[Design guide](../guides/references/1212567141/DESIGN.md) · [App design](../guides/apps/google-gemini-2f9610fe/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Loader Animation” for my current project. Read Shots ID 1876 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/1876-google-gemini-loader-animation/video.mp4. Review guides/shots/1876/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Gemini Loader Animation” for my current project. Look up OpenUI reference 1212567141 in library/index/shots.json and inspect library/by-app/Google Gemini/shots/1876-google-gemini-loader-animation/video.mp4. Review guides/references/1212567141/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ Upon launching the app, a single geometric icon undergoes a continuous morphing 
 
 </details>
 
-## Entry 1841
+<a id="entry-1841"></a>
+## Entry 1030734787
 
 **Duolingo Offer Timer Fab Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1841/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1030734787/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Offer Timer Fab Pop Animation” for my current project. Read Shots ID 1841 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/video.mp4. Review guides/shots/1841/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Offer Timer Fab Pop Animation” for my current project. Look up OpenUI reference 1030734787 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/video.mp4. Review guides/references/1030734787/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ A promotional timer widget anchored to the bottom-left of the screen features a 
 
 </details>
 
-## Entry 1825
+<a id="entry-1825"></a>
+## Entry 1947666006
 
 **Corner Map Getting Ready Animation**　 ·　 [Play video](../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/video.mp4)　 ·　 2160 × 2160　 ·　 14.8 s
 
-[Design guide](../guides/shots/1825/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md)
+[Design guide](../guides/references/1947666006/DESIGN.md) · [App design](../guides/apps/corner-fb4cc55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Corner Map Getting Ready Animation” for my current project. Read Shots ID 1825 in library/index/shots.json and inspect library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/video.mp4. Review guides/shots/1825/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Corner Map Getting Ready Animation” for my current project. Look up OpenUI reference 1947666006 in library/index/shots.json and inspect library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/video.mp4. Review guides/references/1947666006/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This onboarding animation showcases a map being personalized in real-time. A bot
 
 </details>
 
-## Entry 0087
+<a id="entry-0087"></a>
+## Entry 1015285591
 
 **Unwind Breath In Out Interaction**　 ·　 [Play video](../library/by-app/Unwind/shots/0087-unwind-breath-in-out-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.7 s
 
-[Design guide](../guides/shots/0087/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
+[Design guide](../guides/references/1015285591/DESIGN.md) · [App design](../guides/apps/unwind-2396add8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Breath In Out Interaction” for my current project. Read Shots ID 0087 in library/index/shots.json and inspect library/by-app/Unwind/shots/0087-unwind-breath-in-out-interaction/video.mp4. Review guides/shots/0087/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Unwind Breath In Out Interaction” for my current project. Look up OpenUI reference 1015285591 in library/index/shots.json and inspect library/by-app/Unwind/shots/0087-unwind-breath-in-out-interaction/video.mp4. Review guides/references/1015285591/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ This interaction guides users through a box-breathing exercise using synchronize
 
 </details>
 
-## Entry 0069
+<a id="entry-0069"></a>
+## Entry 1171895100
 
 **Shazam Listening to Music Interaction**　 ·　 [Play video](../library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/0069/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
+[Design guide](../guides/references/1171895100/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shazam Listening to Music Interaction” for my current project. Read Shots ID 0069 in library/index/shots.json and inspect library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/video.mp4. Review guides/shots/0069/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shazam Listening to Music Interaction” for my current project. Look up OpenUI reference 1171895100 in library/index/shots.json and inspect library/by-app/Shazam/shots/0069-shazam-listening-to-music-interaction/video.mp4. Review guides/references/1171895100/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

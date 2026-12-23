@@ -1,4 +1,4 @@
-# Shots 1611 · The Outsiders Sleep Duration Graph Slide Interaction · Poster
+# Shots 1715803092 · The Outsiders Sleep Duration Graph Slide Interaction · Poster
 
 <img src="../../../library/by-app/The%20Outsiders/shots/1611-the-outsiders-sleep-duration-graph-slide-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1611 · The Outsiders Sleep Duration Graph Slide Interaction](../../shots/1611/DESIGN.md)
+- Poster · [Shots 1715803092 · The Outsiders Sleep Duration Graph Slide Interaction](../../references/1715803092/DESIGN.md)
 
 This interaction showcases a sleep duration bar graph where scrubbing horizontally across the chart updates the active data point. As the user drags, a floating tooltip containing the sleep duration slides horizontally and snaps vertically to the top of each bar with a subtle spring bounce. Simultaneously, a pill-shaped highlight capsule at the bottom of the graph slides smoothly to highlight the corresponding day of the week, providing clear and responsive visual feedback.
 

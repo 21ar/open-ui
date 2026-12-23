@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Agora](../../apps/agora-809cae57/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0461)
+[Open UI](../../../README.md) · [Agora](../../apps/agora-809cae57/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1129464228)
 
-# Shots 0461 · Agora Podcast Card Details Expand
+# Shots 1129464228 · Agora Podcast Card Details Expand
 
 [<img src="../../../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/image-0.png" width="260" alt="Reference">](../../../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/video.mp4)
 

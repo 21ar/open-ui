@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Rapido](../../apps/rapido-bd4dcfbe/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1206)
+[Open UI](../../../README.md) · [Rapido](../../apps/rapido-bd4dcfbe/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1632817038)
 
-# Shots 1206 · Rapido Set Price Slider Interaction
+# Shots 1632817038 · Rapido Set Price Slider Interaction
 
 [<img src="../../../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/video.mp4)
 

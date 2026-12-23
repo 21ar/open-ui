@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1727)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1650698619)
 
-# Shots 1727 · Apple Music Replay 2025 Loading Text Pulse Animation
+# Shots 1650698619 · Apple Music Replay 2025 Loading Text Pulse Animation
 
 [<img src="../../../library/by-app/Music/shots/1727-apple-music-replay-2025-loading-text-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/1727-apple-music-replay-2025-loading-text-pulse-animation/video.mp4)
 

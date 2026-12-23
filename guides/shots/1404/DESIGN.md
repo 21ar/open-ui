@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1404)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1745892282)
 
-# Shots 1404 · Duolingo Chess Section Complete Interaction
+# Shots 1745892282 · Duolingo Chess Section Complete Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/video.mp4)
 

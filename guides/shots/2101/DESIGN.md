@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2101)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1883073791)
 
-# Shots 2101 · Apple Customize Control Center How to Animation
+# Shots 1883073791 · Apple Customize Control Center How to Animation
 
 [<img src="../../../library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/2101-apple-customize-control-center-how-to-animation/video.mp4)
 

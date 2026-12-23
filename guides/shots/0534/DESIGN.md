@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0534)
+[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1207918743)
 
-# Shots 0534 · Google Find Song Animation
+# Shots 1207918743 · Google Find Song Animation
 
 [<img src="../../../library/by-app/Google/shots/0534-google-find-song-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google/shots/0534-google-find-song-animation/video.mp4)
 

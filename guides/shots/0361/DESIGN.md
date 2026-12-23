@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0361)
+[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1597478255)
 
-# Shots 0361 · Elevate Explain Sheet to Page Conversation
+# Shots 1597478255 · Elevate Explain Sheet to Page Conversation
 
 [<img src="../../../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4)
 

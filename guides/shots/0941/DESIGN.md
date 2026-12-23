@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0941)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1705620890)
 
-# Shots 0941 · ShutEye Smart Alarm Graph Animation
+# Shots 1705620890 · ShutEye Smart Alarm Graph Animation
 
 [<img src="../../../library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0941-shuteye-smart-alarm-graph-animation/video.mp4)
 

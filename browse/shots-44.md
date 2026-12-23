@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0259-nike-run-club-distance-input-sheet/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0259-nike-run-club-distance-input-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-44.md#entry-0259">Nike Run Club Distance Input Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0261-nike-run-club-difficult-slider/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0261-nike-run-club-difficult-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-44.md#entry-0261">Nike Run Club Difficult Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0263-instagram-achievement/video.mp4"><img src="../library/by-app/Instagram/shots/0263-instagram-achievement/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-44.md#entry-0263">Instagram Achievement</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0264-fold-intro-story/video.mp4"><img src="../library/by-app/Fold/shots/0264-fold-intro-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-44.md#entry-0264">Fold Intro Story</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/video.mp4"><img src="../library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0265">Duolingo Loading Music Course</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0266-duolingo-loading-language/video.mp4"><img src="../library/by-app/Duolingo/shots/0266-duolingo-loading-language/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0266">Duolingo Loading Language</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0268-duolingo-try-super-page/video.mp4"><img src="../library/by-app/Duolingo/shots/0268-duolingo-try-super-page/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0268">Duolingo Try Super Page</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/video.mp4"><img src="../library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0269">Duolingo Loading Math Course</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/video.mp4"><img src="../library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0270">Duolingo Create Avatar Page</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/video.mp4"><img src="../library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0272">Duolingo Create Avatar Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/video.mp4"><img src="../library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0273">Duolingo Lesson Complete State</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/video.mp4"><img src="../library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0274">Duolingo Streak Commit and Rewards</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/video.mp4"><img src="../library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0275">Duolingo Allow Notifications Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0276-duolingo-5-in-a-row/video.mp4"><img src="../library/by-app/Duolingo/shots/0276-duolingo-5-in-a-row/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0276">Duolingo 5 in a Row</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0277-duolingo-math-slider/video.mp4"><img src="../library/by-app/Duolingo/shots/0277-duolingo-math-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0277">Duolingo Math Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/video.mp4"><img src="../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vantage-edeabd85.md"><strong>Vantage</strong></a><br><a href="../browse/shots-44.md#entry-0284">Vantage Calendar Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Vantage/shots/0285-vantage-splash/video.mp4"><img src="../library/by-app/Vantage/shots/0285-vantage-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vantage-edeabd85.md"><strong>Vantage</strong></a><br><a href="../browse/shots-44.md#entry-0285">Vantage Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-calculator-430043ca.md"><strong>Not Boring Calculator</strong></a><br><a href="../browse/shots-44.md#entry-0287">Not Boring Calculator Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-0288">Duolingo Play Notes Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0289-monopoly-go-community-chest/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0289-monopoly-go-community-chest/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-44.md#entry-0289">Monopoly Go Community Chest</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0290-monopoly-go-fix-property/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0290-monopoly-go-fix-property/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-44.md#entry-0290">Monopoly Go Fix Property</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0291-telegram-emoji-menu/video.mp4"><img src="../library/by-app/Telegram/shots/0291-telegram-emoji-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-44.md#entry-0291">Telegram Emoji Menu</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/video.mp4"><img src="../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-44.md#entry-0292">Telegram Chat Emoji Reaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/video.mp4"><img src="../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-study-snacks-ddc56215.md"><strong>Study Snacks</strong></a><br><a href="../browse/shots-44.md#entry-0293">Study Snacks Shop Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0259-nike-run-club-distance-input-sheet/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0259-nike-run-club-distance-input-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-44.md#entry-1609210713">Nike Run Club Distance Input Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0261-nike-run-club-difficult-slider/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0261-nike-run-club-difficult-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-44.md#entry-1180743761">Nike Run Club Difficult Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0263-instagram-achievement/video.mp4"><img src="../library/by-app/Instagram/shots/0263-instagram-achievement/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-44.md#entry-1825805006">Instagram Achievement</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0264-fold-intro-story/video.mp4"><img src="../library/by-app/Fold/shots/0264-fold-intro-story/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-44.md#entry-1840190716">Fold Intro Story</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/video.mp4"><img src="../library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1161884402">Duolingo Loading Music Course</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0266-duolingo-loading-language/video.mp4"><img src="../library/by-app/Duolingo/shots/0266-duolingo-loading-language/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1744778301">Duolingo Loading Language</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0268-duolingo-try-super-page/video.mp4"><img src="../library/by-app/Duolingo/shots/0268-duolingo-try-super-page/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1716544442">Duolingo Try Super Page</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/video.mp4"><img src="../library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1790045725">Duolingo Loading Math Course</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/video.mp4"><img src="../library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1969370664">Duolingo Create Avatar Page</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/video.mp4"><img src="../library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1817390042">Duolingo Create Avatar Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/video.mp4"><img src="../library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1591048691">Duolingo Lesson Complete State</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/video.mp4"><img src="../library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1362835624">Duolingo Streak Commit and Rewards</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/video.mp4"><img src="../library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1693923315">Duolingo Allow Notifications Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0276-duolingo-5-in-a-row/video.mp4"><img src="../library/by-app/Duolingo/shots/0276-duolingo-5-in-a-row/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1426146809">Duolingo 5 in a Row</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0277-duolingo-math-slider/video.mp4"><img src="../library/by-app/Duolingo/shots/0277-duolingo-math-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1857928936">Duolingo Math Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/video.mp4"><img src="../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vantage-edeabd85.md"><strong>Vantage</strong></a><br><a href="../browse/shots-44.md#entry-1137626008">Vantage Calendar Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Vantage/shots/0285-vantage-splash/video.mp4"><img src="../library/by-app/Vantage/shots/0285-vantage-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vantage-edeabd85.md"><strong>Vantage</strong></a><br><a href="../browse/shots-44.md#entry-1500809521">Vantage Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-calculator-430043ca.md"><strong>Not Boring Calculator</strong></a><br><a href="../browse/shots-44.md#entry-1858910455">Not Boring Calculator Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-44.md#entry-1354987105">Duolingo Play Notes Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0289-monopoly-go-community-chest/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0289-monopoly-go-community-chest/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-44.md#entry-1951888103">Monopoly Go Community Chest</a></td><td width="33%" valign="top"><a href="../library/by-app/Monopoly%20Go/shots/0290-monopoly-go-fix-property/video.mp4"><img src="../library/by-app/Monopoly%20Go/shots/0290-monopoly-go-fix-property/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monopoly-go-1463762d.md"><strong>Monopoly Go</strong></a><br><a href="../browse/shots-44.md#entry-1237249311">Monopoly Go Fix Property</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0291-telegram-emoji-menu/video.mp4"><img src="../library/by-app/Telegram/shots/0291-telegram-emoji-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-44.md#entry-1007910161">Telegram Emoji Menu</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/video.mp4"><img src="../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-44.md#entry-1419652751">Telegram Chat Emoji Reaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/video.mp4"><img src="../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-study-snacks-ddc56215.md"><strong>Study Snacks</strong></a><br><a href="../browse/shots-44.md#entry-1955065080">Study Snacks Shop Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [41](shots-41.md)　 [42](shots-42.md)　 [43](shots-43.md)　 **44**　 [45](shots-45.md)　 [46](shots-46.md)　 [47](shots-47.md)　 [91](shots-91.md)
 
-## Entry 0259
+<a id="entry-0259"></a>
+## Entry 1609210713
 
 **Nike Run Club Distance Input Sheet**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0259-nike-run-club-distance-input-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0259/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/references/1609210713/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Distance Input Sheet” for my current project. Read Shots ID 0259 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0259-nike-run-club-distance-input-sheet/video.mp4. Review guides/shots/0259/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Distance Input Sheet” for my current project. Look up OpenUI reference 1609210713 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0259-nike-run-club-distance-input-sheet/video.mp4. Review guides/references/1609210713/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Tapping the distance input field triggers a full-screen bottom sheet that slides
 
 </details>
 
-## Entry 0261
+<a id="entry-0261"></a>
+## Entry 1180743761
 
 **Nike Run Club Difficult Slider**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0261-nike-run-club-difficult-slider/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/0261/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/references/1180743761/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Difficult Slider” for my current project. Read Shots ID 0261 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0261-nike-run-club-difficult-slider/video.mp4. Review guides/shots/0261/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Difficult Slider” for my current project. Look up OpenUI reference 1180743761 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0261-nike-run-club-difficult-slider/video.mp4. Review guides/references/1180743761/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interaction features a horizontal slider at the bottom of the screen used t
 
 </details>
 
-## Entry 0263
+<a id="entry-0263"></a>
+## Entry 1825805006
 
 **Instagram Achievement**　 ·　 [Play video](../library/by-app/Instagram/shots/0263-instagram-achievement/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0263/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1825805006/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Achievement” for my current project. Read Shots ID 0263 in library/index/shots.json and inspect library/by-app/Instagram/shots/0263-instagram-achievement/video.mp4. Review guides/shots/0263/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Achievement” for my current project. Look up OpenUI reference 1825805006 in library/index/shots.json and inspect library/by-app/Instagram/shots/0263-instagram-achievement/video.mp4. Review guides/references/1825805006/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ A bottom sheet displays an Instagram achievement badge for sharing 20 reels. The
 
 </details>
 
-## Entry 0264
+<a id="entry-0264"></a>
+## Entry 1840190716
 
 **Fold Intro Story**　 ·　 [Play video](../library/by-app/Fold/shots/0264-fold-intro-story/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0264/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1840190716/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Intro Story” for my current project. Read Shots ID 0264 in library/index/shots.json and inspect library/by-app/Fold/shots/0264-fold-intro-story/video.mp4. Review guides/shots/0264/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Intro Story” for my current project. Look up OpenUI reference 1840190716 in library/index/shots.json and inspect library/by-app/Fold/shots/0264-fold-intro-story/video.mp4. Review guides/references/1840190716/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This onboarding flow uses a horizontal carousel transition to guide users throug
 
 </details>
 
-## Entry 0265
+<a id="entry-0265"></a>
+## Entry 1161884402
 
 **Duolingo Loading Music Course**　 ·　 [Play video](../library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/video.mp4)　 ·　 2000 × 2000　 ·　 6.3 s
 
-[Design guide](../guides/shots/0265/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1161884402/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Loading Music Course” for my current project. Read Shots ID 0265 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/video.mp4. Review guides/shots/0265/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Loading Music Course” for my current project. Look up OpenUI reference 1161884402 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/video.mp4. Review guides/references/1161884402/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon tapping the Music course card, the app transitions to a dark loading screen
 
 </details>
 
-## Entry 0266
+<a id="entry-0266"></a>
+## Entry 1744778301
 
 **Duolingo Loading Language**　 ·　 [Play video](../library/by-app/Duolingo/shots/0266-duolingo-loading-language/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0266/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1744778301/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Loading Language” for my current project. Read Shots ID 0266 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0266-duolingo-loading-language/video.mp4. Review guides/shots/0266/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Loading Language” for my current project. Look up OpenUI reference 1744778301 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0266-duolingo-loading-language/video.mp4. Review guides/references/1744778301/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ Upon tapping a course card, the app transitions to a dark loading screen. The ce
 
 </details>
 
-## Entry 0268
+<a id="entry-0268"></a>
+## Entry 1716544442
 
 **Duolingo Try Super Page**　 ·　 [Play video](../library/by-app/Duolingo/shots/0268-duolingo-try-super-page/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0268/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1716544442/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Try Super Page” for my current project. Read Shots ID 0268 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0268-duolingo-try-super-page/video.mp4. Review guides/shots/0268/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Try Super Page” for my current project. Look up OpenUI reference 1716544442 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0268-duolingo-try-super-page/video.mp4. Review guides/references/1716544442/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ This interaction showcases the Duolingo Super subscription upsell screen. The la
 
 </details>
 
-## Entry 0269
+<a id="entry-0269"></a>
+## Entry 1790045725
 
 **Duolingo Loading Math Course**　 ·　 [Play video](../library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/0269/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1790045725/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Loading Math Course” for my current project. Read Shots ID 0269 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/video.mp4. Review guides/shots/0269/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Loading Math Course” for my current project. Look up OpenUI reference 1790045725 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0269-duolingo-loading-math-course/video.mp4. Review guides/references/1790045725/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ Upon tapping the Math course icon, the app transitions to a dark loading screen.
 
 </details>
 
-## Entry 0270
+<a id="entry-0270"></a>
+## Entry 1969370664
 
 **Duolingo Create Avatar Page**　 ·　 [Play video](../library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0270/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1969370664/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Create Avatar Page” for my current project. Read Shots ID 0270 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/video.mp4. Review guides/shots/0270/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Create Avatar Page” for my current project. Look up OpenUI reference 1969370664 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/video.mp4. Review guides/references/1969370664/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ This interaction showcases Duolingo&#x27;s avatar creator. Tapping different cus
 
 </details>
 
-## Entry 0272
+<a id="entry-0272"></a>
+## Entry 1817390042
 
 **Duolingo Create Avatar Sheet**　 ·　 [Play video](../library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0272/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1817390042/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Create Avatar Sheet” for my current project. Read Shots ID 0272 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/video.mp4. Review guides/shots/0272/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Create Avatar Sheet” for my current project. Look up OpenUI reference 1817390042 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0272-duolingo-create-avatar-sheet/video.mp4. Review guides/references/1817390042/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ When the user taps the empty avatar silhouette on their profile page, a bottom s
 
 </details>
 
-## Entry 0273
+<a id="entry-0273"></a>
+## Entry 1591048691
 
 **Duolingo Lesson Complete State**　 ·　 [Play video](../library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0273/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1591048691/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Lesson Complete State” for my current project. Read Shots ID 0273 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/video.mp4. Review guides/shots/0273/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Lesson Complete State” for my current project. Look up OpenUI reference 1591048691 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0273-duolingo-lesson-complete-state/video.mp4. Review guides/references/1591048691/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Upon completing a lesson, the screen transitions to a celebratory state. The mai
 
 </details>
 
-## Entry 0274
+<a id="entry-0274"></a>
+## Entry 1362835624
 
 **Duolingo Streak Commit and Rewards**　 ·　 [Play video](../library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/video.mp4)　 ·　 2000 × 2000　 ·　 16.9 s
 
-[Design guide](../guides/shots/0274/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1362835624/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Streak Commit and Rewards” for my current project. Read Shots ID 0274 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/video.mp4. Review guides/shots/0274/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Streak Commit and Rewards” for my current project. Look up OpenUI reference 1362835624 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0274-duolingo-streak-commit-and-rewards/video.mp4. Review guides/references/1362835624/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ This flow guides users through confirming their daily streak, setting a commitme
 
 </details>
 
-## Entry 0275
+<a id="entry-0275"></a>
+## Entry 1693923315
 
 **Duolingo Allow Notifications Sheet**　 ·　 [Play video](../library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0275/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1693923315/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Allow Notifications Sheet” for my current project. Read Shots ID 0275 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/video.mp4. Review guides/shots/0275/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Allow Notifications Sheet” for my current project. Look up OpenUI reference 1693923315 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/video.mp4. Review guides/references/1693923315/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ Upon tapping a lesson node, a bottom sheet slides up from the bottom of the scre
 
 </details>
 
-## Entry 0276
+<a id="entry-0276"></a>
+## Entry 1426146809
 
 **Duolingo 5 in a Row**　 ·　 [Play video](../library/by-app/Duolingo/shots/0276-duolingo-5-in-a-row/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/0276/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1426146809/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 5 in a Row” for my current project. Read Shots ID 0276 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0276-duolingo-5-in-a-row/video.mp4. Review guides/shots/0276/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 5 in a Row” for my current project. Look up OpenUI reference 1426146809 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0276-duolingo-5-in-a-row/video.mp4. Review guides/references/1426146809/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ The Duolingo mascot, Duo, performs a joyful celebratory jump in the center of th
 
 </details>
 
-## Entry 0277
+<a id="entry-0277"></a>
+## Entry 1857928936
 
 **Duolingo Math Slider**　 ·　 [Play video](../library/by-app/Duolingo/shots/0277-duolingo-math-slider/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0277/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1857928936/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Math Slider” for my current project. Read Shots ID 0277 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0277-duolingo-math-slider/video.mp4. Review guides/shots/0277/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Math Slider” for my current project. Look up OpenUI reference 1857928936 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0277-duolingo-math-slider/video.mp4. Review guides/references/1857928936/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The interaction begins with a user dragging a custom pointer-shaped slider along
 
 </details>
 
-## Entry 0284
+<a id="entry-0284"></a>
+## Entry 1137626008
 
 **Vantage Calendar Swipes**　 ·　 [Play video](../library/by-app/Vantage/shots/0284-vantage-calendar-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 15.6 s
 
-[Design guide](../guides/shots/0284/DESIGN.md) · [App design](../guides/apps/vantage-edeabd85/DESIGN.md)
+[Design guide](../guides/references/1137626008/DESIGN.md) · [App design](../guides/apps/vantage-edeabd85/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vantage Calendar Swipes” for my current project. Read Shots ID 0284 in library/index/shots.json and inspect library/by-app/Vantage/shots/0284-vantage-calendar-swipes/video.mp4. Review guides/shots/0284/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vantage Calendar Swipes” for my current project. Look up OpenUI reference 1137626008 in library/index/shots.json and inspect library/by-app/Vantage/shots/0284-vantage-calendar-swipes/video.mp4. Review guides/references/1137626008/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ This interaction showcases a unique 3D calendar interface where days are stacked
 
 </details>
 
-## Entry 0285
+<a id="entry-0285"></a>
+## Entry 1500809521
 
 **Vantage Splash**　 ·　 [Play video](../library/by-app/Vantage/shots/0285-vantage-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/0285/DESIGN.md) · [App design](../guides/apps/vantage-edeabd85/DESIGN.md)
+[Design guide](../guides/references/1500809521/DESIGN.md) · [App design](../guides/apps/vantage-edeabd85/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vantage Splash” for my current project. Read Shots ID 0285 in library/index/shots.json and inspect library/by-app/Vantage/shots/0285-vantage-splash/video.mp4. Review guides/shots/0285/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Vantage Splash” for my current project. Look up OpenUI reference 1500809521 in library/index/shots.json and inspect library/by-app/Vantage/shots/0285-vantage-splash/video.mp4. Review guides/references/1500809521/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ Upon launching the app, a sleek black splash screen initiates a staggered fade-i
 
 </details>
 
-## Entry 0287
+<a id="entry-0287"></a>
+## Entry 1858910455
 
 **Not Boring Calculator Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Calculator/shots/0287-not-boring-calculator-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.8 s
 
-[Design guide](../guides/shots/0287/DESIGN.md) · [App design](../guides/apps/not-boring-calculator-430043ca/DESIGN.md)
+[Design guide](../guides/references/1858910455/DESIGN.md) · [App design](../guides/apps/not-boring-calculator-430043ca/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Calculator Interaction” for my current project. Read Shots ID 0287 in library/index/shots.json and inspect library/by-app/Not Boring Calculator/shots/0287-not-boring-calculator-interaction/video.mp4. Review guides/shots/0287/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Calculator Interaction” for my current project. Look up OpenUI reference 1858910455 in library/index/shots.json and inspect library/by-app/Not Boring Calculator/shots/0287-not-boring-calculator-interaction/video.mp4. Review guides/references/1858910455/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ This interaction showcases a playful and bold calculator display. When the user 
 
 </details>
 
-## Entry 0288
+<a id="entry-0288"></a>
+## Entry 1354987105
 
 **Duolingo Play Notes Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 73.3 s
 
-[Design guide](../guides/shots/0288/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1354987105/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Play Notes Interaction” for my current project. Read Shots ID 0288 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/video.mp4. Review guides/shots/0288/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Play Notes Interaction” for my current project. Look up OpenUI reference 1354987105 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/video.mp4. Review guides/references/1354987105/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ An interactive music lesson in Duolingo. Users tap piano keys, drag notes, and p
 
 </details>
 
-## Entry 0289
+<a id="entry-0289"></a>
+## Entry 1951888103
 
 **Monopoly Go Community Chest**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0289-monopoly-go-community-chest/video.mp4)　 ·　 2000 × 2000　 ·　 32.4 s
 
-[Design guide](../guides/shots/0289/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1951888103/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Community Chest” for my current project. Read Shots ID 0289 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0289-monopoly-go-community-chest/video.mp4. Review guides/shots/0289/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Community Chest” for my current project. Look up OpenUI reference 1951888103 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0289-monopoly-go-community-chest/video.mp4. Review guides/references/1951888103/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ The interaction begins when the player taps the Community Chest tile on the boar
 
 </details>
 
-## Entry 0290
+<a id="entry-0290"></a>
+## Entry 1237249311
 
 **Monopoly Go Fix Property**　 ·　 [Play video](../library/by-app/Monopoly%20Go/shots/0290-monopoly-go-fix-property/video.mp4)　 ·　 2000 × 2000　 ·　 31.0 s
 
-[Design guide](../guides/shots/0290/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
+[Design guide](../guides/references/1237249311/DESIGN.md) · [App design](../guides/apps/monopoly-go-1463762d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Fix Property” for my current project. Read Shots ID 0290 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0290-monopoly-go-fix-property/video.mp4. Review guides/shots/0290/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monopoly Go Fix Property” for my current project. Look up OpenUI reference 1237249311 in library/index/shots.json and inspect library/by-app/Monopoly Go/shots/0290-monopoly-go-fix-property/video.mp4. Review guides/references/1237249311/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ When the player taps a &#x27;FIX&#x27; button at the bottom of the screen, the c
 
 </details>
 
-## Entry 0291
+<a id="entry-0291"></a>
+## Entry 1007910161
 
 **Telegram Emoji Menu**　 ·　 [Play video](../library/by-app/Telegram/shots/0291-telegram-emoji-menu/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0291/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1007910161/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Emoji Menu” for my current project. Read Shots ID 0291 in library/index/shots.json and inspect library/by-app/Telegram/shots/0291-telegram-emoji-menu/video.mp4. Review guides/shots/0291/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Emoji Menu” for my current project. Look up OpenUI reference 1007910161 in library/index/shots.json and inspect library/by-app/Telegram/shots/0291-telegram-emoji-menu/video.mp4. Review guides/references/1007910161/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This interaction showcases Telegram&#x27;s context menu and reaction system. A l
 
 </details>
 
-## Entry 0292
+<a id="entry-0292"></a>
+## Entry 1419652751
 
 **Telegram Chat Emoji Reaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0292/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1419652751/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Chat Emoji Reaction” for my current project. Read Shots ID 0292 in library/index/shots.json and inspect library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/video.mp4. Review guides/shots/0292/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Chat Emoji Reaction” for my current project. Look up OpenUI reference 1419652751 in library/index/shots.json and inspect library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/video.mp4. Review guides/references/1419652751/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ When a user long-presses a chat message, the background dims and blurs while a c
 
 </details>
 
-## Entry 0293
+<a id="entry-0293"></a>
+## Entry 1955065080
 
 **Study Snacks Shop Interaction**　 ·　 [Play video](../library/by-app/Study%20Snacks/shots/0293-study-snacks-shop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.8 s
 
-[Design guide](../guides/shots/0293/DESIGN.md) · [App design](../guides/apps/study-snacks-ddc56215/DESIGN.md)
+[Design guide](../guides/references/1955065080/DESIGN.md) · [App design](../guides/apps/study-snacks-ddc56215/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Study Snacks Shop Interaction” for my current project. Read Shots ID 0293 in library/index/shots.json and inspect library/by-app/Study Snacks/shots/0293-study-snacks-shop-interaction/video.mp4. Review guides/shots/0293/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Study Snacks Shop Interaction” for my current project. Look up OpenUI reference 1955065080 in library/index/shots.json and inspect library/by-app/Study Snacks/shots/0293-study-snacks-shop-interaction/video.mp4. Review guides/references/1955065080/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

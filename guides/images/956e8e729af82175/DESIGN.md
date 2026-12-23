@@ -1,4 +1,4 @@
-# Shots 0190 · Supersonic Run Level Picker · Poster
+# Shots 1814184799 · Supersonic Run Level Picker · Poster
 
 <img src="../../../library/by-app/Supersonic/shots/0190-supersonic-run-level-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0190 · Supersonic Run Level Picker](../../shots/0190/DESIGN.md)
+- Poster · [Shots 1814184799 · Supersonic Run Level Picker](../../references/1814184799/DESIGN.md)
 
 This onboarding screen features a horizontal swipe gesture to select a running level. Swiping between &#x27;Starting out&#x27; and &#x27;Experienced&#x27; triggers a smooth slide transition of the character illustrations, accompanied by crossfading text descriptions. The primary CTA button at the bottom dynamically updates its label to match the selected level with a clean text transition.
 

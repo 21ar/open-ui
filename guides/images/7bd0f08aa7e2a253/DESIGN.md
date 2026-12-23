@@ -1,4 +1,4 @@
-# Shots 1992 · Cosmos No Internet Spot Illustration Animation · Poster
+# Shots 1523494527 · Cosmos No Internet Spot Illustration Animation · Poster
 
 <img src="../../../library/by-app/Cosmos/shots/1992-cosmos-no-internet-spot-illustration-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1992 · Cosmos No Internet Spot Illustration Animation](../../shots/1992/DESIGN.md)
+- Poster · [Shots 1523494527 · Cosmos No Internet Spot Illustration Animation](../../references/1523494527/DESIGN.md)
 
 When a network disconnection occurs, a modal overlay appears containing a spot illustration made of black dots moving along a 3D elliptical orbit. The dots continuously trace the elliptical path around a central focal point, creating depth and smooth motion to indicate an offline state.
 

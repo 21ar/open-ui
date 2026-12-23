@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Talky](../../apps/talky-757baf66/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0396)
+[Open UI](../../../README.md) · [Talky](../../apps/talky-757baf66/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1191310570)
 
-# Shots 0396 · Talky Onboarding Swipes
+# Shots 1191310570 · Talky Onboarding Swipes
 
 [<img src="../../../library/by-app/Talky/shots/0396-talky-onboarding-swipes/image-0.png" width="260" alt="Reference">](../../../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4)
 

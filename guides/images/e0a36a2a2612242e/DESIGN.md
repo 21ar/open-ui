@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Inbox Monster](../../apps/inbox-monster-78b03429/DESIGN.md)
-- Supporting image · [Motion 123 · Inbox Monster by Verve](../../motion/123/DESIGN.md)
+- Supporting image · [Motion 4010899628 · Inbox Monster by Verve](../../references/4010899628/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

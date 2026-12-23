@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [All](../../apps/all-6a720856/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0884)
+[Open UI](../../../README.md) · [All](../../apps/all-6a720856/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1882315221)
 
-# Shots 0884 · All Year In Review Story Swipes Animation
+# Shots 1882315221 · All Year In Review Story Swipes Animation
 
 [<img src="../../../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/video.mp4)
 

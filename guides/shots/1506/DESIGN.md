@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1506)
+[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1169770040)
 
-# Shots 1506 · Timepage Intro Bonobo App Icons Morph Animation
+# Shots 1169770040 · Timepage Intro Bonobo App Icons Morph Animation
 
 [<img src="../../../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Timepage/shots/1506-timepage-intro-bonobo-app-icons-morph-animation/video.mp4)
 

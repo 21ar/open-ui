@@ -8,6 +8,8 @@
 
 Yazio is a nutrition and food tracking app for people managing their weight or counting calories. The interface uses looping idle animations to support setup flows and permission requests. Small details like pulsing icons and slowly rotating character graphics give visual feedback while keeping the focus on simple user choices.
 
+**OpenUI reference:** 2026319135
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 8.61 s
@@ -16,13 +18,13 @@ Illustration (2) · App (1) · Apple (1) · Black (1) · Bold (1) · Cartoon (1)
 
 ## Patterns to study
 
-### [Yazio by Koto](../../motion/039/DESIGN.md)
+### [Yazio by Koto](../../references/4237786072/DESIGN.md)
 
 [<img src="../../../library/by-app/Yazio/motion/039-yazio-by-koto/image-2.png" width="184" alt="Reference">](../../../library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4)
 
 Koto rebrands nutrition app Yazio around an energetic monster mascot that bounces, eats, and lifts weights across mobile UI, dynamic app icons, and promotional graphics. The motion system pairs squashing and stretching character animation with snappy numeric counters, weight-scrubbing sliders, and lively typography transitions in warm cream, mint, and vivid teal palettes.
 
-### [Yazio Mascot Apple Health Permission Animation](../../shots/2059/DESIGN.md)
+### [Yazio Mascot Apple Health Permission Animation](../../references/1405705674/DESIGN.md)
 
 [<img src="../../../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#F7F6EF` `#FDFDFD` `#63847B`
 
 ## All examples
 
-- [Shots 2059 · Yazio Mascot Apple Health Permission Animation](../../shots/2059/DESIGN.md) · [Video](../../../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4)
-- [Motion 039 · Yazio by Koto](../../motion/039/DESIGN.md) · [Video](../../../library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4)
+- [Shots 1405705674 · Yazio Mascot Apple Health Permission Animation](../../references/1405705674/DESIGN.md) · [Video](../../../library/by-app/Yazio/shots/2059-yazio-mascot-apple-health-permission-animation/video.mp4)
+- [Motion 4237786072 · Yazio by Koto](../../references/4237786072/DESIGN.md) · [Video](../../../library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4)

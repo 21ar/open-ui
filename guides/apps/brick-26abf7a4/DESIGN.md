@@ -8,6 +8,8 @@
 
 Brick is a digital wellness tool designed to help people limit phone distractions by pairing with a physical device. Its onboarding flow uses a vertical sliding text ticker to cycle through action verbs.
 
+**OpenUI reference:** 2422930534
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 8.20 s
@@ -16,11 +18,11 @@ Fade (1) · Get Started (1) · Idle Animation (1) · Intro (1) · Onboarding (1)
 
 ## Input and response
 
-- [Shots 2130](../../shots/2130/DESIGN.md) · Each verb smoothly slides upward and fades out behind a clipping boundary while the next verb slides in from below, creating an engaging, rhythmic idle animation that communicates app versatility without requiring user interaction.
+- [Shots 1682315104](../../references/1682315104/DESIGN.md) · Each verb smoothly slides upward and fades out behind a clipping boundary while the next verb slides in from below, creating an engaging, rhythmic idle animation that communicates app versatility without requiring user interaction.
 
 ## Patterns to study
 
-### [Brick Intro Value Prop Text Flip Interaction](../../shots/2130/DESIGN.md)
+### [Brick Intro Value Prop Text Flip Interaction](../../references/1682315104/DESIGN.md)
 
 [<img src="../../../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#373B25` `#242521` `#1E1C1B`
 
 ## All examples
 
-- [Shots 2130 · Brick Intro Value Prop Text Flip Interaction](../../shots/2130/DESIGN.md) · [Video](../../../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4)
+- [Shots 1682315104 · Brick Intro Value Prop Text Flip Interaction](../../references/1682315104/DESIGN.md) · [Video](../../../library/by-app/Brick/shots/2130-brick-intro-value-prop-text-flip-interaction/video.mp4)

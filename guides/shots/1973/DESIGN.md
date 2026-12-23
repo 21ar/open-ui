@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1973)
+[Open UI](../../../README.md) · [Google Gemini](../../apps/google-gemini-2f9610fe/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1636643394)
 
-# Shots 1973 · Google Gemini Input Gradient Pulse Animation
+# Shots 1636643394 · Google Gemini Input Gradient Pulse Animation
 
 [<img src="../../../library/by-app/Google%20Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Gemini/shots/1973-google-gemini-input-gradient-pulse-animation/video.mp4)
 

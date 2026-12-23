@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0270)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1969370664)
 
-# Shots 0270 · Duolingo Create Avatar Page
+# Shots 1969370664 · Duolingo Create Avatar Page
 
 [<img src="../../../library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0270-duolingo-create-avatar-page/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unsplash](../../apps/unsplash-3dbf566e/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0805)
+[Open UI](../../../README.md) · [Unsplash](../../apps/unsplash-3dbf566e/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1687563344)
 
-# Shots 0805 · Unsplash Long Press Actions Interaction
+# Shots 1687563344 · Unsplash Long Press Actions Interaction
 
 [<img src="../../../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unsplash/shots/0805-unsplash-long-press-actions-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0246 · Tilt Notification Gallery · Poster
+# Shots 1072570001 · Tilt Notification Gallery · Poster
 
 <img src="../../../library/by-app/Tilt/shots/0246-tilt-notification-gallery/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0246 · Tilt Notification Gallery](../../shots/0246/DESIGN.md)
+- Poster · [Shots 1072570001 · Tilt Notification Gallery](../../references/1072570001/DESIGN.md)
 
 This interaction showcases a custom notification lock screen that transitions into an artist gallery. Upon entering the gallery, text-based artist names dynamically expand into rich, colorful illustrations. Tapping on an artist card opens a detailed bio view where a collection of custom-designed icons springs outward and scatters across the screen with bouncy physics. Tapping an individual icon scales it up to full screen, demonstrating a morphing transition between different states of the artwork before returning to the detail view.
 

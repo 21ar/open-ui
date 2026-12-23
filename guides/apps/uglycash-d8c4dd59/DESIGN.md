@@ -8,6 +8,8 @@
 
 Uglycash provides global financial services like high rewards on balances, free domestic and cross border payments, and a Visa card with cashback for everyday users. Its interactions feature sticker style interface elements that shift in response to device tilt.
 
+**OpenUI reference:** 2119387948
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 4.87 s
@@ -16,11 +18,11 @@ Uglycash provides global financial services like high rewards on balances, free 
 
 ## Input and response
 
-- [Shots 1276](../../shots/1276/DESIGN.md) · As the user tilts their phone, various sticker-like graphic elements, including a credit card, a butterfly, and colorful labels, shift dynamically.
+- [Shots 1651993846](../../references/1651993846/DESIGN.md) · As the user tilts their phone, various sticker-like graphic elements, including a credit card, a butterfly, and colorful labels, shift dynamically.
 
 ## Patterns to study
 
-### [Uglycash Get Started Gyroscope Interaction](../../shots/1276/DESIGN.md)
+### [Uglycash Get Started Gyroscope Interaction](../../references/1651993846/DESIGN.md)
 
 [<img src="../../../library/by-app/Uglycash/shots/1276-uglycash-get-started-gyroscope-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Uglycash/shots/1276-uglycash-get-started-gyroscope-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#DCDDE5` `#C2D2DF` `#513839`
 
 ## All examples
 
-- [Shots 1276 · Uglycash Get Started Gyroscope Interaction](../../shots/1276/DESIGN.md) · [Video](../../../library/by-app/Uglycash/shots/1276-uglycash-get-started-gyroscope-interaction/video.mp4)
+- [Shots 1651993846 · Uglycash Get Started Gyroscope Interaction](../../references/1651993846/DESIGN.md) · [Video](../../../library/by-app/Uglycash/shots/1276-uglycash-get-started-gyroscope-interaction/video.mp4)

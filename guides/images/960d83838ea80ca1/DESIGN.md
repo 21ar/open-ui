@@ -1,4 +1,4 @@
-# Shots 1713 · Runbuds App Icon Lock Animation · Poster
+# Shots 1031019737 · Runbuds App Icon Lock Animation · Poster
 
 <img src="../../../library/by-app/Runbuds/shots/1713-runbuds-app-icon-lock-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1713 · Runbuds App Icon Lock Animation](../../shots/1713/DESIGN.md)
+- Poster · [Shots 1031019737 · Runbuds App Icon Lock Animation](../../references/1031019737/DESIGN.md)
 
 This interaction features a central app icon with a colorful gradient background on an onboarding screen. Inside the icon, a white padlock undergoes a looping animation: the shackle slides up and rotates open with springy physics, while the body of the lock wiggles slightly. This playful micro-interaction visually reinforces the concept of unlocking a reward (a special app icon) by inviting friends, making the achievement feel tangible and engaging.
 

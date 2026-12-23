@@ -1,4 +1,4 @@
-# Shots 2142 · Runmo Enable Notifications Nudge Animation · Poster
+# Shots 1529150351 · Runmo Enable Notifications Nudge Animation · Poster
 
 <img src="../../../library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2142 · Runmo Enable Notifications Nudge Animation](../../shots/2142/DESIGN.md)
+- Poster · [Shots 1529150351 · Runmo Enable Notifications Nudge Animation](../../references/1529150351/DESIGN.md)
 
 During an onboarding setup step requesting notification permissions, a simulated push notification banner smoothly scales and slides into position inside a dark preview frame. The card highlights key app updates with a vibrant yellow accent, showing users exactly how alerts will look. The smooth spring animation draws focus to the value proposition before the user taps the primary Continue button.
 

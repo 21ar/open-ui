@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Banam](../../apps/banam-ef0c75ab/DESIGN.md)
-- Supporting image · [Motion 124 · Banam by White Bear](../../motion/124/DESIGN.md)
+- Supporting image · [Motion 4069680508 · Banam by White Bear](../../references/4069680508/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

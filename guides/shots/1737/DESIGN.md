@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1737)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1856229615)
 
-# Shots 1737 · Spotify 2025 Wrapped Highlights Transition Text Animation
+# Shots 1856229615 · Spotify 2025 Wrapped Highlights Transition Text Animation
 
 [<img src="../../../library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1737-spotify-2025-wrapped-highlights-transition-text-animation/video.mp4)
 

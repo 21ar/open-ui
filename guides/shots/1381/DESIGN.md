@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1381)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-11.md#entry-1185122968)
 
-# Shots 1381 · Family Backup Card Scale on Button Click Transition
+# Shots 1185122968 · Family Backup Card Scale on Button Click Transition
 
 [<img src="../../../library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1381-family-backup-card-scale-on-button-click-transition/video.mp4)
 

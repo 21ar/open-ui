@@ -1,4 +1,4 @@
-# Shots 0174 · Waterllama Recommended Goal · Poster
+# Shots 1895537174 · Waterllama Recommended Goal · Poster
 
 <img src="../../../library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0174 · Waterllama Recommended Goal](../../shots/0174/DESIGN.md)
+- Poster · [Shots 1895537174 · Waterllama Recommended Goal](../../references/1895537174/DESIGN.md)
 
 Upon tapping the recommended goal card, a vibrant teal liquid wave rises from the bottom to flood the screen. As the wave recedes to form a clean background, the hydration goal details and configuration options slide and fade in with a staggered, springy animation. To complete the playful onboarding experience, a cute llama mascot floating on a cloud gently drifts in from the top left, bobbing with a soft idle motion.
 

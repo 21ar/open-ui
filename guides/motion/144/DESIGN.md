@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [The Whisky Exchange](../../apps/the-whisky-exchange-4e5f6cf6/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-144)
+[Open UI](../../../README.md) · [The Whisky Exchange](../../apps/the-whisky-exchange-4e5f6cf6/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4915779110)
 
-# Motion 144 · The Whisky Exchange by Otherway
+# Motion 4915779110 · The Whisky Exchange by Otherway
 
 [<img src="../../../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/image-2.png" width="260" alt="Reference">](../../../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/video.mp4)
 

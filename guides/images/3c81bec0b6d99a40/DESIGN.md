@@ -1,4 +1,4 @@
-# Shots 1699 · Google Chrome Close Tabs Pulse Animation · Poster
+# Shots 1273267264 · Google Chrome Close Tabs Pulse Animation · Poster
 
 <img src="../../../library/by-app/Chrome/shots/1699-google-chrome-close-tabs-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1699 · Google Chrome Close Tabs Pulse Animation](../../shots/1699/DESIGN.md)
+- Poster · [Shots 1273267264 · Google Chrome Close Tabs Pulse Animation](../../references/1273267264/DESIGN.md)
 
 When the user taps &#x27;Close Incognito tabs&#x27; on the incognito landing screen, the regular tab switcher icon in the top navigation bar pulses with a blue glow to draw attention. Simultaneously, the screen transitions with a smooth horizontal slide, bringing the active regular tab card into view from the right side while the incognito view slides out to the left.
 

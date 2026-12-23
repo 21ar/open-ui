@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stack Overflow](../../apps/stack-overflow-47dd9a3d/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-032)
+[Open UI](../../../README.md) · [Stack Overflow](../../apps/stack-overflow-47dd9a3d/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4450103577)
 
-# Motion 032 · Stack Overflow by Koto
+# Motion 4450103577 · Stack Overflow by Koto
 
 [<img src="../../../library/by-app/Stack%20Overflow/motion/032-stack-overflow-by-koto/image-2.png" width="260" alt="Reference">](../../../library/by-app/Stack%20Overflow/motion/032-stack-overflow-by-koto/video.mp4)
 

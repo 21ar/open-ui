@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1936)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1931259042)
 
-# Shots 1936 · X Stock Graph Interaction
+# Shots 1931259042 · X Stock Graph Interaction
 
 [<img src="../../../library/by-app/X/shots/1936-x-stock-graph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/1936-x-stock-graph-interaction/video.mp4)
 

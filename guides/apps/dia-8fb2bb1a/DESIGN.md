@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 081](../../appsites/081/DESIGN.md) · As the page scrolls, the fluid gradient visual morphs, swells, and responds smoothly, acting as an expressive visual signature at the conclusion of the page.
+- [App Sites 3637010134](../../references/3637010134/DESIGN.md) · As the page scrolls, the fluid gradient visual morphs, swells, and responds smoothly, acting as an expressive visual signature at the conclusion of the page.
 
 ## Patterns to study
 
-### [Dia Footer Gradient on Scroll Interaction](../../appsites/081/DESIGN.md)
+### [Dia Footer Gradient on Scroll Interaction](../../references/3637010134/DESIGN.md)
 
 [<img src="../../../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#F4F4F4` `#D5D4D4` `#EAEAEA`
 
 ## All examples
 
-- [App Sites 081 · Dia Footer Gradient on Scroll Interaction](../../appsites/081/DESIGN.md) · [Video](../../../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/video.mp4)
+- [App Sites 3637010134 · Dia Footer Gradient on Scroll Interaction](../../references/3637010134/DESIGN.md) · [Video](../../../library/by-app/Dia/appsites/081-dia-footer-gradient-on-scroll-interaction/video.mp4)

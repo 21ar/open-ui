@@ -8,6 +8,8 @@
 
 ATC lets users listen to live airport radio communications, read transcripts, and track planes across airport maps. Its onboarding sequence pairs audio cues with animated visuals. A plane descends across the display in step with incoming voice controller instructions to introduce the listening workflow.
 
+**OpenUI reference:** 2698726049
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.52 s
@@ -16,7 +18,7 @@ Button (1) · Fade (1) · Get Started (1) · Illustration (1) · Intro (1) · On
 
 ## Patterns to study
 
-### [ATC Interactive Flight Onboarding Interaction](../../shots/2024/DESIGN.md)
+### [ATC Interactive Flight Onboarding Interaction](../../references/1375552997/DESIGN.md)
 
 [<img src="../../../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000000` `#AEAEAE` `#1C1C1C`
 
 ## All examples
 
-- [Shots 2024 · ATC Interactive Flight Onboarding Interaction](../../shots/2024/DESIGN.md) · [Video](../../../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/video.mp4)
+- [Shots 1375552997 · ATC Interactive Flight Onboarding Interaction](../../references/1375552997/DESIGN.md) · [Video](../../../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/video.mp4)

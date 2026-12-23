@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0392)
+[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1957303253)
 
-# Shots 0392 · Riveo What&#x27;s New Swipe
+# Shots 1957303253 · Riveo What&#x27;s New Swipe
 
 [<img src="../../../library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/image-0.png" width="260" alt="Reference">](../../../library/by-app/Riveo/shots/0392-riveo-what-s-new-swipe/video.mp4)
 

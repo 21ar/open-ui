@@ -1,4 +1,4 @@
-# Shots 1495 · Fold Calculator Morph In Out of Sheet Interaction · Poster
+# Shots 1648312633 · Fold Calculator Morph In Out of Sheet Interaction · Poster
 
 <img src="../../../library/by-app/Fold/shots/1495-fold-calculator-morph-in-out-of-sheet-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1495 · Fold Calculator Morph In Out of Sheet Interaction](../../shots/1495/DESIGN.md)
+- Poster · [Shots 1648312633 · Fold Calculator Morph In Out of Sheet Interaction](../../references/1648312633/DESIGN.md)
 
 Upon tapping the primary action button, the initial bottom sheet container expands vertically to fill more of the screen using a container transform. The numeric keypad, already present in the initial state, smoothly transitions to its new position in the expanded view as a shared element. New elements like the currency display and navigation buttons fade and slide into place. The transition uses spring physics to give the expansion a tactile, responsive feel, maintaining visual continuity of the keypad throughout the state change.
 

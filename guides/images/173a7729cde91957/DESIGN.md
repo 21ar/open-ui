@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Subframe](../../apps/subframe-d1e189b5/DESIGN.md)
-- Supporting image · [App Sites 075 · Subframe Hero Illustration Scroll Animation](../../appsites/075/DESIGN.md)
+- Supporting image · [App Sites 3267399674 · Subframe Hero Illustration Scroll Animation](../../references/3267399674/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

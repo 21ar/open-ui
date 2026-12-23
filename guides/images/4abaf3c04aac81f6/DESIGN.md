@@ -1,4 +1,4 @@
-# Shots 1326 · Snapseed Intro Photos Hover Effect · Poster
+# Shots 1409167746 · Snapseed Intro Photos Hover Effect · Poster
 
 <img src="../../../library/by-app/Snapseed/shots/1326-snapseed-intro-photos-hover-effect/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1326 · Snapseed Intro Photos Hover Effect](../../shots/1326/DESIGN.md)
+- Poster · [Shots 1409167746 · Snapseed Intro Photos Hover Effect](../../references/1409167746/DESIGN.md)
 
 On the Snapseed welcome screen, a collage of overlapping photos floats above a clean white background. As the device tilts, the photos shift and rotate independently at slightly different depths, creating a subtle 3D parallax effect. This idle, gyroscope-driven motion adds a tactile, premium feel to the onboarding experience, drawing the user&#x27;s eye to the central photo collage and the Snapseed branding.
 

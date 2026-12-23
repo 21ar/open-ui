@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2064)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1874926392)
 
-# Shots 2064 · ChatGPT Plus Get Started Value Prop Story Interaction
+# Shots 1874926392 · ChatGPT Plus Get Started Value Prop Story Interaction
 
 [<img src="../../../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/video.mp4)
 

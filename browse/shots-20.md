@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0316-apple-messages-plus-menu/video.mp4"><img src="../library/by-app/Messages/shots/0316-apple-messages-plus-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-20.md#entry-0316">Apple Messages Plus Menu</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/video.mp4"><img src="../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-20.md#entry-0304">Fold Fetch Accounts Card Reveal</a></td><td width="33%" valign="top"><a href="../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/video.mp4"><img src="../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-app-store-c3e07342.md"><strong>App Store</strong></a><br><a href="../browse/shots-20.md#entry-0296">Apple App Store Arcade Previews</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-20.md#entry-2187">Plasma Button Color Error Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/video.mp4"><img src="../library/by-app/Arc%20Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-20.md#entry-2173">Arc Search Sign Up On Computer Smiley Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/video.mp4"><img src="../library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aave-0df21ad0.md"><strong>Aave</strong></a><br><a href="../browse/shots-20.md#entry-2162">Aave Notification Permission Bell Ring Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0267-duolingo-splash/video.mp4"><img src="../library/by-app/Duolingo/shots/0267-duolingo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-20.md#entry-0267">Duolingo Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0262-any-distance-create-shoes-sheet/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0262-any-distance-create-shoes-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-20.md#entry-0262">Any Distance Create Shoes Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0241-tilt-permission-popup/video.mp4"><img src="../library/by-app/Tilt/shots/0241-tilt-permission-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-20.md#entry-0241">Tilt Permission Popup</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0238-tilt-splash/video.mp4"><img src="../library/by-app/Tilt/shots/0238-tilt-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-20.md#entry-0238">Tilt Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4"><img src="../library/by-app/Whoop/shots/0223-whoop-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whoop-b5725eab.md"><strong>Whoop</strong></a><br><a href="../browse/shots-20.md#entry-0223">Whoop Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/video.mp4"><img src="../library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dood-8267c8d1.md"><strong>DOOD</strong></a><br><a href="../browse/shots-20.md#entry-2147">DOOD Features Pitch Illustration Swipe Up Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-20.md#entry-2145">Plasma Flags Infinite Path Rotation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/video.mp4"><img src="../library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-20.md#entry-2095">Zomato No Internet Offline Game Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-20.md#entry-2073">Opal Tap to Reveal Gem Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/video.mp4"><img src="../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lego-db1439f4.md"><strong>LEGO</strong></a><br><a href="../browse/shots-20.md#entry-2070">LEGO Timelapse Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-20.md#entry-2064">ChatGPT Plus Get Started Value Prop Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0210-mindllama-choose-goals/video.mp4"><img src="../library/by-app/Mindllama/shots/0210-mindllama-choose-goals/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-20.md#entry-0210">Mindllama Choose Goals</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/video.mp4"><img src="../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sabbath-ec97f77c.md"><strong>Sabbath</strong></a><br><a href="../browse/shots-20.md#entry-2062">Sabbath Intro Video Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4"><img src="../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-everyday-bdcc12ca.md"><strong>Everyday</strong></a><br><a href="../browse/shots-20.md#entry-2052">Everyday Splash Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2047-monogram-pulse-calendar-connect-reveal-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2047-monogram-pulse-calendar-connect-reveal-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots-20.md#entry-2047">Monogram Pulse Calendar Connect Reveal Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-20.md#entry-2036">Opal Hold to Commit Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/video.mp4"><img src="../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatsapp-b336fc55.md"><strong>WhatsApp</strong></a><br><a href="../browse/shots-20.md#entry-2035">WhatsApp Usernames Features Intro Illustration Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-20.md#entry-2034">Opal Hold to Leave Button Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0316-apple-messages-plus-menu/video.mp4"><img src="../library/by-app/Messages/shots/0316-apple-messages-plus-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-20.md#entry-1741398777">Apple Messages Plus Menu</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/video.mp4"><img src="../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-20.md#entry-1066783716">Fold Fetch Accounts Card Reveal</a></td><td width="33%" valign="top"><a href="../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/video.mp4"><img src="../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-app-store-c3e07342.md"><strong>App Store</strong></a><br><a href="../browse/shots-20.md#entry-1607622919">Apple App Store Arcade Previews</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-20.md#entry-1349471702">Plasma Button Color Error Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/video.mp4"><img src="../library/by-app/Arc%20Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-20.md#entry-1310750876">Arc Search Sign Up On Computer Smiley Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/video.mp4"><img src="../library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-aave-0df21ad0.md"><strong>Aave</strong></a><br><a href="../browse/shots-20.md#entry-1601782438">Aave Notification Permission Bell Ring Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0267-duolingo-splash/video.mp4"><img src="../library/by-app/Duolingo/shots/0267-duolingo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-20.md#entry-1716019328">Duolingo Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Any%20Distance/shots/0262-any-distance-create-shoes-sheet/video.mp4"><img src="../library/by-app/Any%20Distance/shots/0262-any-distance-create-shoes-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-any-distance-b697d95f.md"><strong>Any Distance</strong></a><br><a href="../browse/shots-20.md#entry-1992442754">Any Distance Create Shoes Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0241-tilt-permission-popup/video.mp4"><img src="../library/by-app/Tilt/shots/0241-tilt-permission-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-20.md#entry-1294317020">Tilt Permission Popup</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tilt/shots/0238-tilt-splash/video.mp4"><img src="../library/by-app/Tilt/shots/0238-tilt-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tilt-e7f61791.md"><strong>Tilt</strong></a><br><a href="../browse/shots-20.md#entry-1904611572">Tilt Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4"><img src="../library/by-app/Whoop/shots/0223-whoop-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whoop-b5725eab.md"><strong>Whoop</strong></a><br><a href="../browse/shots-20.md#entry-1974816740">Whoop Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/video.mp4"><img src="../library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dood-8267c8d1.md"><strong>DOOD</strong></a><br><a href="../browse/shots-20.md#entry-1463729067">DOOD Features Pitch Illustration Swipe Up Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/video.mp4"><img src="../library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-plasma-4c79f34b.md"><strong>Plasma</strong></a><br><a href="../browse/shots-20.md#entry-1725869030">Plasma Flags Infinite Path Rotation Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/video.mp4"><img src="../library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-20.md#entry-1563704783">Zomato No Internet Offline Game Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-20.md#entry-1144201000">Opal Tap to Reveal Gem Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/video.mp4"><img src="../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lego-db1439f4.md"><strong>LEGO</strong></a><br><a href="../browse/shots-20.md#entry-1643463131">LEGO Timelapse Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/video.mp4"><img src="../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-20.md#entry-1874926392">ChatGPT Plus Get Started Value Prop Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0210-mindllama-choose-goals/video.mp4"><img src="../library/by-app/Mindllama/shots/0210-mindllama-choose-goals/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-20.md#entry-1597036688">Mindllama Choose Goals</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/video.mp4"><img src="../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sabbath-ec97f77c.md"><strong>Sabbath</strong></a><br><a href="../browse/shots-20.md#entry-1228019258">Sabbath Intro Video Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4"><img src="../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-everyday-bdcc12ca.md"><strong>Everyday</strong></a><br><a href="../browse/shots-20.md#entry-1047879152">Everyday Splash Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Monogram/shots/2047-monogram-pulse-calendar-connect-reveal-interaction/video.mp4"><img src="../library/by-app/Monogram/shots/2047-monogram-pulse-calendar-connect-reveal-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-monogram-8aa7c8f8.md"><strong>Monogram</strong></a><br><a href="../browse/shots-20.md#entry-1694551487">Monogram Pulse Calendar Connect Reveal Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-20.md#entry-1590015945">Opal Hold to Commit Button Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/video.mp4"><img src="../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-whatsapp-b336fc55.md"><strong>WhatsApp</strong></a><br><a href="../browse/shots-20.md#entry-1522811099">WhatsApp Usernames Features Intro Illustration Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-20.md#entry-1171175552">Opal Hold to Leave Button Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [17](shots-17.md)　 [18](shots-18.md)　 [19](shots-19.md)　 **20**　 [21](shots-21.md)　 [22](shots-22.md)　 [23](shots-23.md)　 [91](shots-91.md)
 
-## Entry 0316
+<a id="entry-0316"></a>
+## Entry 1741398777
 
 **Apple Messages Plus Menu**　 ·　 [Play video](../library/by-app/Messages/shots/0316-apple-messages-plus-menu/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0316/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1741398777/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Plus Menu” for my current project. Read Shots ID 0316 in library/index/shots.json and inspect library/by-app/Messages/shots/0316-apple-messages-plus-menu/video.mp4. Review guides/shots/0316/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Plus Menu” for my current project. Look up OpenUI reference 1741398777 in library/index/shots.json and inspect library/by-app/Messages/shots/0316-apple-messages-plus-menu/video.mp4. Review guides/references/1741398777/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ When the user taps the plus button next to the text input, the keyboard slides d
 
 </details>
 
-## Entry 0304
+<a id="entry-0304"></a>
+## Entry 1066783716
 
 **Fold Fetch Accounts Card Reveal**　 ·　 [Play video](../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/0304/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1066783716/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Fetch Accounts Card Reveal” for my current project. Read Shots ID 0304 in library/index/shots.json and inspect library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/video.mp4. Review guides/shots/0304/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Fetch Accounts Card Reveal” for my current project. Look up OpenUI reference 1066783716 in library/index/shots.json and inspect library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/video.mp4. Review guides/references/1066783716/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The interaction begins with a horizontal card carousel. Swiping left dismisses t
 
 </details>
 
-## Entry 0296
+<a id="entry-0296"></a>
+## Entry 1607622919
 
 **Apple App Store Arcade Previews**　 ·　 [Play video](../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/0296/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
+[Design guide](../guides/references/1607622919/DESIGN.md) · [App design](../guides/apps/app-store-c3e07342/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple App Store Arcade Previews” for my current project. Read Shots ID 0296 in library/index/shots.json and inspect library/by-app/App Store/shots/0296-apple-app-store-arcade-previews/video.mp4. Review guides/shots/0296/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple App Store Arcade Previews” for my current project. Look up OpenUI reference 1607622919 in library/index/shots.json and inspect library/by-app/App Store/shots/0296-apple-app-store-arcade-previews/video.mp4. Review guides/references/1607622919/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The hero carousel at the top of the Apple App Store Arcade tab automatically tra
 
 </details>
 
-## Entry 2187
+<a id="entry-2187"></a>
+## Entry 1349471702
 
 **Plasma Button Color Error Animation**　 ·　 [Play video](../library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.4 s
 
-[Design guide](../guides/shots/2187/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1349471702/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Button Color Error Animation” for my current project. Read Shots ID 2187 in library/index/shots.json and inspect library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/video.mp4. Review guides/shots/2187/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Button Color Error Animation” for my current project. Look up OpenUI reference 1349471702 in library/index/shots.json and inspect library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/video.mp4. Review guides/references/1349471702/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This interaction features a primary call-to-action button that utilizes a &#x27;
 
 </details>
 
-## Entry 2173
+<a id="entry-2173"></a>
+## Entry 1310750876
 
 **Arc Search Sign Up On Computer Smiley Animation**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.9 s
 
-[Design guide](../guides/shots/2173/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1310750876/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Sign Up On Computer Smiley Animation” for my current project. Read Shots ID 2173 in library/index/shots.json and inspect library/by-app/Arc Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/video.mp4. Review guides/shots/2173/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Sign Up On Computer Smiley Animation” for my current project. Look up OpenUI reference 1310750876 in library/index/shots.json and inspect library/by-app/Arc Search/shots/2173-arc-search-sign-up-on-computer-smiley-animation/video.mp4. Review guides/references/1310750876/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ A minimalist onboarding screen displaying a blue smiley face logo above the main
 
 </details>
 
-## Entry 2162
+<a id="entry-2162"></a>
+## Entry 1601782438
 
 **Aave Notification Permission Bell Ring Animation**　 ·　 [Play video](../library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.3 s
 
-[Design guide](../guides/shots/2162/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
+[Design guide](../guides/references/1601782438/DESIGN.md) · [App design](../guides/apps/aave-0df21ad0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Aave Notification Permission Bell Ring Animation” for my current project. Read Shots ID 2162 in library/index/shots.json and inspect library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/video.mp4. Review guides/shots/2162/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Aave Notification Permission Bell Ring Animation” for my current project. Look up OpenUI reference 1601782438 in library/index/shots.json and inspect library/by-app/Aave/shots/2162-aave-notification-permission-bell-ring-animation/video.mp4. Review guides/references/1601782438/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ In this notification permission modal for the Aave app, a prominent 3D purple be
 
 </details>
 
-## Entry 0267
+<a id="entry-0267"></a>
+## Entry 1716019328
 
 **Duolingo Splash**　 ·　 [Play video](../library/by-app/Duolingo/shots/0267-duolingo-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/0267/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1716019328/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Splash” for my current project. Read Shots ID 0267 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0267-duolingo-splash/video.mp4. Review guides/shots/0267/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Splash” for my current project. Look up OpenUI reference 1716019328 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0267-duolingo-splash/video.mp4. Review guides/references/1716019328/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ Upon launching the app, the vibrant green splash screen displays the Duolingo lo
 
 </details>
 
-## Entry 0262
+<a id="entry-0262"></a>
+## Entry 1992442754
 
 **Any Distance Create Shoes Sheet**　 ·　 [Play video](../library/by-app/Any%20Distance/shots/0262-any-distance-create-shoes-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 38.6 s
 
-[Design guide](../guides/shots/0262/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
+[Design guide](../guides/references/1992442754/DESIGN.md) · [App design](../guides/apps/any-distance-b697d95f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance Create Shoes Sheet” for my current project. Read Shots ID 0262 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0262-any-distance-create-shoes-sheet/video.mp4. Review guides/shots/0262/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Any Distance Create Shoes Sheet” for my current project. Look up OpenUI reference 1992442754 in library/index/shots.json and inspect library/by-app/Any Distance/shots/0262-any-distance-create-shoes-sheet/video.mp4. Review guides/references/1992442754/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The interaction begins by tapping the &#x27;+ New&#x27; button in the Shoes sect
 
 </details>
 
-## Entry 0241
+<a id="entry-0241"></a>
+## Entry 1294317020
 
 **Tilt Permission Popup**　 ·　 [Play video](../library/by-app/Tilt/shots/0241-tilt-permission-popup/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/0241/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
+[Design guide](../guides/references/1294317020/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Permission Popup” for my current project. Read Shots ID 0241 in library/index/shots.json and inspect library/by-app/Tilt/shots/0241-tilt-permission-popup/video.mp4. Review guides/shots/0241/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Permission Popup” for my current project. Look up OpenUI reference 1294317020 in library/index/shots.json and inspect library/by-app/Tilt/shots/0241-tilt-permission-popup/video.mp4. Review guides/references/1294317020/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ During the onboarding flow, the app requests system permissions sequentially. Wh
 
 </details>
 
-## Entry 0238
+<a id="entry-0238"></a>
+## Entry 1904611572
 
 **Tilt Splash**　 ·　 [Play video](../library/by-app/Tilt/shots/0238-tilt-splash/video.mp4)　 ·　 2000 × 2000　 ·　 17.9 s
 
-[Design guide](../guides/shots/0238/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
+[Design guide](../guides/references/1904611572/DESIGN.md) · [App design](../guides/apps/tilt-e7f61791/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Splash” for my current project. Read Shots ID 0238 in library/index/shots.json and inspect library/by-app/Tilt/shots/0238-tilt-splash/video.mp4. Review guides/shots/0238/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tilt Splash” for my current project. Look up OpenUI reference 1904611572 in library/index/shots.json and inspect library/by-app/Tilt/shots/0238-tilt-splash/video.mp4. Review guides/references/1904611572/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ This auto-playing splash sequence begins with blue geometric bars morphing into 
 
 </details>
 
-## Entry 0223
+<a id="entry-0223"></a>
+## Entry 1974816740
 
 **Whoop Splash**　 ·　 [Play video](../library/by-app/Whoop/shots/0223-whoop-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0223/DESIGN.md) · [App design](../guides/apps/whoop-b5725eab/DESIGN.md)
+[Design guide](../guides/references/1974816740/DESIGN.md) · [App design](../guides/apps/whoop-b5725eab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whoop Splash” for my current project. Read Shots ID 0223 in library/index/shots.json and inspect library/by-app/Whoop/shots/0223-whoop-splash/video.mp4. Review guides/shots/0223/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Whoop Splash” for my current project. Look up OpenUI reference 1974816740 in library/index/shots.json and inspect library/by-app/Whoop/shots/0223-whoop-splash/video.mp4. Review guides/references/1974816740/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The splash screen begins with a dark background featuring a stylized &#x27;W&#x2
 
 </details>
 
-## Entry 2147
+<a id="entry-2147"></a>
+## Entry 1463729067
 
 **DOOD Features Pitch Illustration Swipe Up Animation**　 ·　 [Play video](../library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.7 s
 
-[Design guide](../guides/shots/2147/DESIGN.md) · [App design](../guides/apps/dood-8267c8d1/DESIGN.md)
+[Design guide](../guides/references/1463729067/DESIGN.md) · [App design](../guides/apps/dood-8267c8d1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “DOOD Features Pitch Illustration Swipe Up Animation” for my current project. Read Shots ID 2147 in library/index/shots.json and inspect library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/video.mp4. Review guides/shots/2147/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “DOOD Features Pitch Illustration Swipe Up Animation” for my current project. Look up OpenUI reference 1463729067 in library/index/shots.json and inspect library/by-app/DOOD/shots/2147-dood-features-pitch-illustration-swipe-up-animation/video.mp4. Review guides/references/1463729067/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ When tapping the feature promotion banner in settings, a modal paywall sheet sli
 
 </details>
 
-## Entry 2145
+<a id="entry-2145"></a>
+## Entry 1725869030
 
 **Plasma Flags Infinite Path Rotation Animation**　 ·　 [Play video](../library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.9 s
 
-[Design guide](../guides/shots/2145/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
+[Design guide](../guides/references/1725869030/DESIGN.md) · [App design](../guides/apps/plasma-4c79f34b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Flags Infinite Path Rotation Animation” for my current project. Read Shots ID 2145 in library/index/shots.json and inspect library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/video.mp4. Review guides/shots/2145/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Plasma Flags Infinite Path Rotation Animation” for my current project. Look up OpenUI reference 1725869030 in library/index/shots.json and inspect library/by-app/Plasma/shots/2145-plasma-flags-infinite-path-rotation-animation/video.mp4. Review guides/references/1725869030/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ An automated hero graphic animation where heart-shaped flag icons continuously t
 
 </details>
 
-## Entry 2095
+<a id="entry-2095"></a>
+## Entry 1563704783
 
 **Zomato No Internet Offline Game Interaction**　 ·　 [Play video](../library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.0 s
 
-[Design guide](../guides/shots/2095/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1563704783/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato No Internet Offline Game Interaction” for my current project. Read Shots ID 2095 in library/index/shots.json and inspect library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/video.mp4. Review guides/shots/2095/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato No Internet Offline Game Interaction” for my current project. Look up OpenUI reference 1563704783 in library/index/shots.json and inspect library/by-app/Zomato/shots/2095-zomato-no-internet-offline-game-interaction/video.mp4. Review guides/references/1563704783/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ An offline fallback mini-game titled &#x27;Breaking Bread&#x27; within the Zomat
 
 </details>
 
-## Entry 2073
+<a id="entry-2073"></a>
+## Entry 1144201000
 
 **Opal Tap to Reveal Gem Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 9.4 s
 
-[Design guide](../guides/shots/2073/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1144201000/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Tap to Reveal Gem Interaction” for my current project. Read Shots ID 2073 in library/index/shots.json and inspect library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/video.mp4. Review guides/shots/2073/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Tap to Reveal Gem Interaction” for my current project. Look up OpenUI reference 1144201000 in library/index/shots.json and inspect library/by-app/Opal/shots/2073-opal-tap-to-reveal-gem-interaction/video.mp4. Review guides/references/1144201000/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The interaction begins with a tap on an Unlock button, transitioning the user in
 
 </details>
 
-## Entry 2070
+<a id="entry-2070"></a>
+## Entry 1643463131
 
 **LEGO Timelapse Slider Interaction**　 ·　 [Play video](../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 19.3 s
 
-[Design guide](../guides/shots/2070/DESIGN.md) · [App design](../guides/apps/lego-db1439f4/DESIGN.md)
+[Design guide](../guides/references/1643463131/DESIGN.md) · [App design](../guides/apps/lego-db1439f4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LEGO Timelapse Slider Interaction” for my current project. Read Shots ID 2070 in library/index/shots.json and inspect library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/video.mp4. Review guides/shots/2070/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LEGO Timelapse Slider Interaction” for my current project. Look up OpenUI reference 1643463131 in library/index/shots.json and inspect library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/video.mp4. Review guides/references/1643463131/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ A horizontal timeline slider allows users to scrub back and forth through a comp
 
 </details>
 
-## Entry 2064
+<a id="entry-2064"></a>
+## Entry 1874926392
 
 **ChatGPT Plus Get Started Value Prop Story Interaction**　 ·　 [Play video](../library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 5.3 s
 
-[Design guide](../guides/shots/2064/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1874926392/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Plus Get Started Value Prop Story Interaction” for my current project. Read Shots ID 2064 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/video.mp4. Review guides/shots/2064/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Plus Get Started Value Prop Story Interaction” for my current project. Look up OpenUI reference 1874926392 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/2064-chatgpt-plus-get-started-value-prop-story-interaction/video.mp4. Review guides/references/1874926392/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ A full-screen value proposition walkthrough introduces ChatGPT Plus features acr
 
 </details>
 
-## Entry 0210
+<a id="entry-0210"></a>
+## Entry 1597036688
 
 **Mindllama Choose Goals**　 ·　 [Play video](../library/by-app/Mindllama/shots/0210-mindllama-choose-goals/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0210/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
+[Design guide](../guides/references/1597036688/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Choose Goals” for my current project. Read Shots ID 0210 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0210-mindllama-choose-goals/video.mp4. Review guides/shots/0210/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Choose Goals” for my current project. Look up OpenUI reference 1597036688 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0210-mindllama-choose-goals/video.mp4. Review guides/references/1597036688/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ In this onboarding goal-selection flow, unselected goals are displayed as dark, 
 
 </details>
 
-## Entry 2062
+<a id="entry-2062"></a>
+## Entry 1228019258
 
 **Sabbath Intro Video Animation**　 ·　 [Play video](../library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/video.mp4)　 ·　 2160 × 2160　 ·　 38.3 s
 
-[Design guide](../guides/shots/2062/DESIGN.md) · [App design](../guides/apps/sabbath-ec97f77c/DESIGN.md)
+[Design guide](../guides/references/1228019258/DESIGN.md) · [App design](../guides/apps/sabbath-ec97f77c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sabbath Intro Video Animation” for my current project. Read Shots ID 2062 in library/index/shots.json and inspect library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/video.mp4. Review guides/shots/2062/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sabbath Intro Video Animation” for my current project. Look up OpenUI reference 1228019258 in library/index/shots.json and inspect library/by-app/Sabbath/shots/2062-sabbath-intro-video-animation/video.mp4. Review guides/references/1228019258/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ An evocative onboarding video sequence introduces the app&#x27;s philosophy thro
 
 </details>
 
-## Entry 2052
+<a id="entry-2052"></a>
+## Entry 1047879152
 
 **Everyday Splash Intro Animation**　 ·　 [Play video](../library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 9.0 s
 
-[Design guide](../guides/shots/2052/DESIGN.md) · [App design](../guides/apps/everyday-bdcc12ca/DESIGN.md)
+[Design guide](../guides/references/1047879152/DESIGN.md) · [App design](../guides/apps/everyday-bdcc12ca/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Everyday Splash Intro Animation” for my current project. Read Shots ID 2052 in library/index/shots.json and inspect library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4. Review guides/shots/2052/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Everyday Splash Intro Animation” for my current project. Look up OpenUI reference 1047879152 in library/index/shots.json and inspect library/by-app/Everyday/shots/2052-everyday-splash-intro-animation/video.mp4. Review guides/references/1047879152/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ On launch, a horizontal filmstrip of rounded photo snapshots slides across a dar
 
 </details>
 
-## Entry 2047
+<a id="entry-2047"></a>
+## Entry 1694551487
 
 **Monogram Pulse Calendar Connect Reveal Interaction**　 ·　 [Play video](../library/by-app/Monogram/shots/2047-monogram-pulse-calendar-connect-reveal-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.8 s
 
-[Design guide](../guides/shots/2047/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
+[Design guide](../guides/references/1694551487/DESIGN.md) · [App design](../guides/apps/monogram-8aa7c8f8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Pulse Calendar Connect Reveal Interaction” for my current project. Read Shots ID 2047 in library/index/shots.json and inspect library/by-app/Monogram/shots/2047-monogram-pulse-calendar-connect-reveal-interaction/video.mp4. Review guides/shots/2047/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Monogram Pulse Calendar Connect Reveal Interaction” for my current project. Look up OpenUI reference 1694551487 in library/index/shots.json and inspect library/by-app/Monogram/shots/2047-monogram-pulse-calendar-connect-reveal-interaction/video.mp4. Review guides/references/1694551487/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ An AI assistant interface begins with a greeting message and a bottom status pil
 
 </details>
 
-## Entry 2036
+<a id="entry-2036"></a>
+## Entry 1590015945
 
 **Opal Hold to Commit Button Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.0 s
 
-[Design guide](../guides/shots/2036/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1590015945/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Hold to Commit Button Interaction” for my current project. Read Shots ID 2036 in library/index/shots.json and inspect library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/video.mp4. Review guides/shots/2036/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Hold to Commit Button Interaction” for my current project. Look up OpenUI reference 1590015945 in library/index/shots.json and inspect library/by-app/Opal/shots/2036-opal-hold-to-commit-button-interaction/video.mp4. Review guides/references/1590015945/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ In the Opal app screen, holding the bottom action button initiates a continuous 
 
 </details>
 
-## Entry 2035
+<a id="entry-2035"></a>
+## Entry 1522811099
 
 **WhatsApp Usernames Features Intro Illustration Animation**　 ·　 [Play video](../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.4 s
 
-[Design guide](../guides/shots/2035/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
+[Design guide](../guides/references/1522811099/DESIGN.md) · [App design](../guides/apps/whatsapp-b336fc55/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WhatsApp Usernames Features Intro Illustration Animation” for my current project. Read Shots ID 2035 in library/index/shots.json and inspect library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/video.mp4. Review guides/shots/2035/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “WhatsApp Usernames Features Intro Illustration Animation” for my current project. Look up OpenUI reference 1522811099 in library/index/shots.json and inspect library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/video.mp4. Review guides/references/1522811099/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ On a feature announcement screen introducing username reservations, the header v
 
 </details>
 
-## Entry 2034
+<a id="entry-2034"></a>
+## Entry 1171175552
 
 **Opal Hold to Leave Button Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.9 s
 
-[Design guide](../guides/shots/2034/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1171175552/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Hold to Leave Button Interaction” for my current project. Read Shots ID 2034 in library/index/shots.json and inspect library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/video.mp4. Review guides/shots/2034/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Hold to Leave Button Interaction” for my current project. Look up OpenUI reference 1171175552 in library/index/shots.json and inspect library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/video.mp4. Review guides/references/1171175552/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

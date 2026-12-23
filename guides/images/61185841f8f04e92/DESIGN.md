@@ -1,4 +1,4 @@
-# Shots 0316 · Apple Messages Plus Menu · Poster
+# Shots 1741398777 · Apple Messages Plus Menu · Poster
 
 <img src="../../../library/by-app/Messages/shots/0316-apple-messages-plus-menu/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0316 · Apple Messages Plus Menu](../../shots/0316/DESIGN.md)
+- Poster · [Shots 1741398777 · Apple Messages Plus Menu](../../references/1741398777/DESIGN.md)
 
 When the user taps the plus button next to the text input, the keyboard slides down and fades out while a full-width menu of app icons slides up from the bottom. The menu items enter with a pronounced staggered spring animation, sliding up into place. Tapping &#x27;More&#x27; smoothly scrolls and reveals additional items. Tapping the close button reverses the transition, sliding the menu down and bringing the keyboard back up with matching spring physics.
 

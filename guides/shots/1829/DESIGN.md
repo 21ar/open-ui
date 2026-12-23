@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1829)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1626009217)
 
-# Shots 1829 · Duolingo Chess Play with Player Interaction
+# Shots 1626009217 · Duolingo Chess Play with Player Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1829-duolingo-chess-play-with-player-interaction/video.mp4)
 

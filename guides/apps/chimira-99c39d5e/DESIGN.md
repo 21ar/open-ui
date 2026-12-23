@@ -14,7 +14,7 @@ Art & Design (1) · Black (1) · Brand Identity (1) · Geometric (1) · Icons (1
 
 ## Patterns to study
 
-### [CHIMiRA by Lovework Studio](../../motion/82/DESIGN.md)
+### [CHIMiRA by Lovework Studio](../../references/4939670596/DESIGN.md)
 
 [<img src="../../../library/by-app/CHIMiRA/motion/82-chimira-by-lovework-studio/image-1.png" width="184" alt="Reference">](../../../library/by-app/CHIMiRA/motion/82-chimira-by-lovework-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#CEF6ED` `#50574E` `#D2F8F2`
 
 ## All examples
 
-- [Motion 82 · CHIMiRA by Lovework Studio](../../motion/82/DESIGN.md) · [Video](../../../library/by-app/CHIMiRA/motion/82-chimira-by-lovework-studio/video.mp4)
+- [Motion 4939670596 · CHIMiRA by Lovework Studio](../../references/4939670596/DESIGN.md) · [Video](../../../library/by-app/CHIMiRA/motion/82-chimira-by-lovework-studio/video.mp4)

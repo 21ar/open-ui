@@ -8,6 +8,8 @@
 
 Art of Fauna is a puzzle game featuring natural history illustrations and educational facts about animals. The interactions use multi-step drag gestures and 3D horizontal flips to transform puzzle pieces into readable text blocks.
 
+**OpenUI reference:** 2573016689
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 10.07 s
@@ -16,18 +18,18 @@ Button (2) · Flip (2) · Illustration (2) · Reveal (2) · Skeuomorphic (2) · 
 
 ## Input and response
 
-- [Shots 1117](../../shots/1117/DESIGN.md) · Upon tapping, the image, which is divided into horizontal strips, flips 180 degrees along the horizontal axis in a cascading, top-to-bottom sequence.
-- [Shots 1120](../../shots/1120/DESIGN.md) · The user drags these slices horizontally to align them.
+- [Shots 1735919567](../../references/1735919567/DESIGN.md) · Upon tapping, the image, which is divided into horizontal strips, flips 180 degrees along the horizontal axis in a cascading, top-to-bottom sequence.
+- [Shots 1758680064](../../references/1758680064/DESIGN.md) · The user drags these slices horizontally to align them.
 
 ## Patterns to study
 
-### [Art of Fauna Image Puzzle Drag Drop Interaction](../../shots/1120/DESIGN.md)
+### [Art of Fauna Image Puzzle Drag Drop Interaction](../../references/1758680064/DESIGN.md)
 
 [<img src="../../../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/video.mp4)
 
 This interaction showcases a gamified educational experience. It begins with an image split into four horizontal slices. The user drags these slices horizontally to align them. Upon correct alignment, the dividing lines disappear, and the slices seamlessly merge into a cohesive illustration. This illustration then scales down and transitions into a rounded card. Tapping &#x27;Description&#x27; triggers a smooth 3D flip animation, revealing text details on the back. Tapping &#x27;Image&#x27; flips it back to the front. Finally, tapping &#x27;Next&#x27; transitions the screen to the next puzzle level.
 
-### [Art of Fauna Image Text Flip Animation](../../shots/1117/DESIGN.md)
+### [Art of Fauna Image Text Flip Animation](../../references/1735919567/DESIGN.md)
 
 [<img src="../../../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#F2E5DD` `#775E4A` `#B29D84`
 
 ## All examples
 
-- [Shots 1120 · Art of Fauna Image Puzzle Drag Drop Interaction](../../shots/1120/DESIGN.md) · [Video](../../../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/video.mp4)
-- [Shots 1117 · Art of Fauna Image Text Flip Animation](../../shots/1117/DESIGN.md) · [Video](../../../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/video.mp4)
+- [Shots 1758680064 · Art of Fauna Image Puzzle Drag Drop Interaction](../../references/1758680064/DESIGN.md) · [Video](../../../library/by-app/Art%20of%20Fauna/shots/1120-art-of-fauna-image-puzzle-drag-drop-interaction/video.mp4)
+- [Shots 1735919567 · Art of Fauna Image Text Flip Animation](../../references/1735919567/DESIGN.md) · [Video](../../../library/by-app/Art%20of%20Fauna/shots/1117-art-of-fauna-image-text-flip-animation/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 0168 · Zerocam Splash · Poster
+# Shots 1760634963 · Zerocam Splash · Poster
 
 <img src="../../../library/by-app/Zerocam/shots/0168-zerocam-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0168 · Zerocam Splash](../../shots/0168/DESIGN.md)
+- Poster · [Shots 1760634963 · Zerocam Splash](../../references/1760634963/DESIGN.md)
 
 The splash screen begins with a black canvas featuring two subtle stars. Colorful neon strokes in red, pink, blue, and yellow rapidly draw in, swirling to outline an abstract camera lens. These strokes quickly collapse and morph into a solid, rounded yellow pill. The pill then flattens and fades away as the minimalist onboarding text smoothly fades in from the center.
 

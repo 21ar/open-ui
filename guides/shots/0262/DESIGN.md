@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Any Distance](../../apps/any-distance-b697d95f/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-0262)
+[Open UI](../../../README.md) · [Any Distance](../../apps/any-distance-b697d95f/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1992442754)
 
-# Shots 0262 · Any Distance Create Shoes Sheet
+# Shots 1992442754 · Any Distance Create Shoes Sheet
 
 [<img src="../../../library/by-app/Any%20Distance/shots/0262-any-distance-create-shoes-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Any%20Distance/shots/0262-any-distance-create-shoes-sheet/video.mp4)
 

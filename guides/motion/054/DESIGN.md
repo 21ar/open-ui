@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OpenAI](../../apps/openai-a19ee5a9/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-054)
+[Open UI](../../../README.md) · [OpenAI](../../apps/openai-a19ee5a9/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4890946454)
 
-# Motion 054 · OpenAI by Studio Dumbar
+# Motion 4890946454 · OpenAI by Studio Dumbar
 
 [<img src="../../../library/by-app/OpenAI/motion/054-openai-by-studiodumbar/image-2.png" width="260" alt="Reference">](../../../library/by-app/OpenAI/motion/054-openai-by-studiodumbar/video.mp4)
 

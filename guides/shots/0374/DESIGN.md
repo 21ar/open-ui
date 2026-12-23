@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [NowPlaying](../../apps/nowplaying-11f32d5c/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-0374)
+[Open UI](../../../README.md) · [NowPlaying](../../apps/nowplaying-11f32d5c/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1437603915)
 
-# Shots 0374 · NowPlaying Loader Animation
+# Shots 1437603915 · NowPlaying Loader Animation
 
 [<img src="../../../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/NowPlaying/shots/0374-nowplaying-loader-animation/video.mp4)
 

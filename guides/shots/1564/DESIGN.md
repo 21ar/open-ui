@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1564)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1898572494)
 
-# Shots 1564 · Perplexity Model Selection Sheet Morph Interaction
+# Shots 1898572494 · Perplexity Model Selection Sheet Morph Interaction
 
 [<img src="../../../library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/1564-perplexity-model-selection-sheet-morph-interaction/video.mp4)
 

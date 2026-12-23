@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0873)
+[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1895437136)
 
-# Shots 0873 · Pokémon TCG Pocket Swipe Packet to Reveal Card Interaction
+# Shots 1895437136 · Pokémon TCG Pocket Swipe Packet to Reveal Card Interaction
 
 [<img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0873-poke-mon-tcg-pocket-swipe-packet-to-reveal-card-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0873-poke-mon-tcg-pocket-swipe-packet-to-reveal-card-interaction/video.mp4)
 

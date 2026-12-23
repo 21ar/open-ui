@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/video.mp4"><img src="../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-antimetal-ad5548ea.md"><strong>Antimetal</strong></a><br><a href="../browse/appsites-4.md#entry-074">Antimetal Hero Pixel Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/video.mp4"><img src="../library/by-app/Antimetal/appsites/074-antimetal-hero-pixel-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-antimetal-ad5548ea.md"><strong>Antimetal</strong></a><br><a href="../browse/appsites-4.md#entry-3397542101">Antimetal Hero Pixel Animation</a></td></tr>
 </table>
 

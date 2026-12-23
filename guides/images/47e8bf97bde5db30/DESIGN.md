@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Composio](../../apps/composio-e4a478ba/DESIGN.md)
-- Supporting image · [Motion 026 · Composio by HEX](../../motion/026/DESIGN.md)
+- Supporting image · [Motion 4466292462 · Composio by HEX](../../references/4466292462/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1418)
+[Open UI](../../../README.md) · [MD Vinyl](../../apps/md-vinyl-d8be9c39/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1435196038)
 
-# Shots 1418 · MD Vinyl Tab Switch Queue List Transition
+# Shots 1435196038 · MD Vinyl Tab Switch Queue List Transition
 
 [<img src="../../../library/by-app/MD%20Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/MD%20Vinyl/shots/1418-md-vinyl-tab-switch-queue-list-transition/video.mp4)
 

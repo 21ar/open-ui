@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WallpaperZ](../../apps/wallpaperz-c6b4810e/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0618)
+[Open UI](../../../README.md) · [WallpaperZ](../../apps/wallpaperz-c6b4810e/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1670940352)
 
-# Shots 0618 · WallpaperZ 3D Circular Slider Interaction
+# Shots 1670940352 · WallpaperZ 3D Circular Slider Interaction
 
 [<img src="../../../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4)
 

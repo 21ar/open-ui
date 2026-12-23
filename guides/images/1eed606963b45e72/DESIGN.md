@@ -1,4 +1,4 @@
-# Shots 0044 · Apple Music Lyrics Interaction · Poster
+# Shots 1136715592 · Apple Music Lyrics Interaction · Poster
 
 <img src="../../../library/by-app/Music/shots/0044-apple-music-lyrics-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0044 · Apple Music Lyrics Interaction](../../shots/0044/DESIGN.md)
+- Poster · [Shots 1136715592 · Apple Music Lyrics Interaction](../../references/1136715592/DESIGN.md)
 
 Tapping the lyrics button smoothly transitions the player interface. The album artwork shrinks and slides to the top-left header, while the lyrics fade and slide up into view. When scrolling through the lyrics, the text lines dynamically scale up and brighten to full white when centered (focused), while non-focused lines scale down, dim, and blur. The background features a rich, animated blur derived from the album art.
 

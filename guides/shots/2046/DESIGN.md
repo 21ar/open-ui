@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ZEE5](../../apps/zee5-c2b9fc5c/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2046)
+[Open UI](../../../README.md) · [ZEE5](../../apps/zee5-c2b9fc5c/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1437135911)
 
-# Shots 2046 · ZEE5 Splash FIFA Logo Morph Animation
+# Shots 1437135911 · ZEE5 Splash FIFA Logo Morph Animation
 
 [<img src="../../../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ZEE5/shots/2046-zee5-splash-fifa-logo-morph-animation/video.mp4)
 

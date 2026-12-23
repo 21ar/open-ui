@@ -8,6 +8,8 @@
 
 Monday is a work platform for teams to manage projects, share updates, and sync tools. The app uses a splash screen logo morph that expands into the interface through a circular reveal.
 
+**OpenUI reference:** 2404182250
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 4.22 s
@@ -16,7 +18,7 @@ Fade (1) · Icon (1) · Logo (1) · Morph (1) · Reveal (1) · Splash (1) · Spr
 
 ## Patterns to study
 
-### [Monday Splash](../../shots/0113/DESIGN.md)
+### [Monday Splash](../../references/1914830385/DESIGN.md)
 
 [<img src="../../../library/by-app/Monday/shots/0113-monday-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Monday/shots/0113-monday-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#131114` `#6F573A` `#29191C`
 
 ## All examples
 
-- [Shots 0113 · Monday Splash](../../shots/0113/DESIGN.md) · [Video](../../../library/by-app/Monday/shots/0113-monday-splash/video.mp4)
+- [Shots 1914830385 · Monday Splash](../../references/1914830385/DESIGN.md) · [Video](../../../library/by-app/Monday/shots/0113-monday-splash/video.mp4)

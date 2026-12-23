@@ -1,4 +1,4 @@
-# Shots 0327 · Duolingo ABC Onboarding · Poster
+# Shots 1281765302 · Duolingo ABC Onboarding · Poster
 
 <img src="../../../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0327 · Duolingo ABC Onboarding](../../shots/0327/DESIGN.md)
+- Poster · [Shots 1281765302 · Duolingo ABC Onboarding](../../references/1281765302/DESIGN.md)
 
 The onboarding flow begins with an age input field that activates the primary action button upon entry. Tapping &#x27;Continue&#x27; triggers a slide-left transition to a character selection grid, followed by a horizontal carousel of illustrated learning locations. Swiping through the carousel updates the central building illustration, conversational tooltip text, and the primary button label in sync. Finally, selecting a starting point slides up a friendly permission modal featuring the brand mascot.
 

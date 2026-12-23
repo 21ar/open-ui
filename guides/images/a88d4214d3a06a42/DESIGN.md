@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Modern Chemistry](../../apps/modern-chemistry-cafdb55a/DESIGN.md)
-- Supporting image · [Motion 133 · Modern Chemistry by SOCIO](../../motion/133/DESIGN.md)
+- Supporting image · [Motion 4687223035 · Modern Chemistry by SOCIO](../../references/4687223035/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

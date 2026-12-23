@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1841)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1030734787)
 
-# Shots 1841 · Duolingo Offer Timer Fab Pop Animation
+# Shots 1030734787 · Duolingo Offer Timer Fab Pop Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1841-duolingo-offer-timer-fab-pop-animation/video.mp4)
 

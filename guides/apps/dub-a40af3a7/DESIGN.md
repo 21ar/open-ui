@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 018](../../appsites/018/DESIGN.md) · Users can drag the floating slider handle across the screen to reveal a side-by-side or masked comparison, as well as toggle between &#x27;Links&#x27;, &#x27;Analytics&#x27;, and &#x27;API&#x27; tabs with smooth spring motion.
+- [App Sites 3693817377](../../references/3693817377/DESIGN.md) · Users can drag the floating slider handle across the screen to reveal a side-by-side or masked comparison, as well as toggle between &#x27;Links&#x27;, &#x27;Analytics&#x27;, and &#x27;API&#x27; tabs with smooth spring motion.
 
 ## Patterns to study
 
-### [Dub Slide to Compare Interaction](../../appsites/018/DESIGN.md)
+### [Dub Slide to Compare Interaction](../../references/3693817377/DESIGN.md)
 
 [<img src="../../../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#EAEDF1` `#EFEFF3`
 
 ## All examples
 
-- [App Sites 018 · Dub Slide to Compare Interaction](../../appsites/018/DESIGN.md) · [Video](../../../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/video.mp4)
+- [App Sites 3693817377 · Dub Slide to Compare Interaction](../../references/3693817377/DESIGN.md) · [Video](../../../library/by-app/Dub/appsites/018-dub-slide-to-compare-interaction/video.mp4)

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Rube](../../apps/rube-17e711e8/DESIGN.md)
-- Supporting image · [App Sites 013 · Rube Header Text Animation](../../appsites/013/DESIGN.md)
+- Supporting image · [App Sites 3822594452 · Rube Header Text Animation](../../references/3822594452/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -8,6 +8,8 @@
 
 Kraken is a finance app for buying and managing cryptocurrencies and stocks on the go. Its onboarding features automated slideshows with staggered text reveals and morphing 3D illustrations.
 
+**OpenUI reference:** 2485991436
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 16.02 s
@@ -16,7 +18,7 @@ Kraken is a finance app for buying and managing cryptocurrencies and stocks on t
 
 ## Patterns to study
 
-### [Kraken Welcome Value Prop](../../shots/0486/DESIGN.md)
+### [Kraken Welcome Value Prop](../../references/1188200184/DESIGN.md)
 
 [<img src="../../../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/image-0.png" width="184" alt="Reference">](../../../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#1C173C` `#151130` `#221945`
 
 ## All examples
 
-- [Shots 0486 · Kraken Welcome Value Prop](../../shots/0486/DESIGN.md) · [Video](../../../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4)
+- [Shots 1188200184 · Kraken Welcome Value Prop](../../references/1188200184/DESIGN.md) · [Video](../../../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4)

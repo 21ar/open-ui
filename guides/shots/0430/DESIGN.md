@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Medium](../../apps/medium-d404968e/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0430)
+[Open UI](../../../README.md) · [Medium](../../apps/medium-d404968e/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1033339314)
 
-# Shots 0430 · Medium Splash
+# Shots 1033339314 · Medium Splash
 
 [<img src="../../../library/by-app/Medium/shots/0430-medium-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Medium/shots/0430-medium-splash/video.mp4)
 

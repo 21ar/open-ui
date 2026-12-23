@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/video.mp4"><img src="../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-fundable-6fbe68f6.md"><strong>Fundable</strong></a><br><a href="../browse/appsites-4.md#entry-059">Fundable Header Logos Reveal Spin Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/video.mp4"><img src="../library/by-app/Fundable/appsites/059-fundable-header-logos-reveal-spin-animation/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-fundable-6fbe68f6.md"><strong>Fundable</strong></a><br><a href="../browse/appsites-4.md#entry-3780109292">Fundable Header Logos Reveal Spin Animation</a></td></tr>
 </table>
 

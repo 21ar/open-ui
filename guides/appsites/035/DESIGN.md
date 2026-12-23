@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cursor](../../apps/cursor-2239943c/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-035)
+[Open UI](../../../README.md) · [Cursor](../../apps/cursor-2239943c/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3487210426)
 
-# App Sites 035 · Cursor Year in Review Timeline Animations
+# App Sites 3487210426 · Cursor Year in Review Timeline Animations
 
 [<img src="../../../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/image-1.png" width="260" alt="Reference">](../../../library/by-app/Cursor/appsites/035-cursor-year-in-review-timeline-animations/video.mp4)
 

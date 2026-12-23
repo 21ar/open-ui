@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Olla/motion/021-olla-by-recent/video.mp4"><img src="../library/by-app/Olla/motion/021-olla-by-recent/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-olla-f1234c2d.md"><strong>Olla</strong></a><br><a href="../browse/motion-5.md#entry-021">Olla by Recent</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Olla/motion/021-olla-by-recent/video.mp4"><img src="../library/by-app/Olla/motion/021-olla-by-recent/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-olla-f1234c2d.md"><strong>Olla</strong></a><br><a href="../browse/motion-5.md#entry-4763188253">Olla by Recent</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 0114 · Klook Splash · Poster
+# Shots 1596382742 · Klook Splash · Poster
 
 <img src="../../../library/by-app/Klook/shots/0114-klook-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0114 · Klook Splash](../../shots/0114/DESIGN.md)
+- Poster · [Shots 1596382742 · Klook Splash](../../references/1596382742/DESIGN.md)
 
 Upon launching the app, the Klook splash screen displays a white background with its signature colorful logo elements. Initially, the abstract petal-like shapes are oversized and slightly scattered. They quickly shrink, rotate, and pull inward with a springy, elastic motion to assemble into the final, cohesive circular brand mark above the &#x27;klook&#x27; wordmark. This transition is fast and energetic, instantly establishing a playful and welcoming brand identity.
 

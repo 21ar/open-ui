@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atoms](../../apps/atoms-f53a9828/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1648)
+[Open UI](../../../README.md) · [Atoms](../../apps/atoms-f53a9828/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1467895491)
 
-# Shots 1648 · Atoms Onboarding Animation
+# Shots 1467895491 · Atoms Onboarding Animation
 
 [<img src="../../../library/by-app/Atoms/shots/1648-atoms-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Atoms/shots/1648-atoms-onboarding-animation/video.mp4)
 

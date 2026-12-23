@@ -8,6 +8,8 @@
 
 Rive is a health and fitness app for users who want to use binaural beats and soundscapes for relaxation and sleep. The interactions feature organic morphing gradients and 2D coordinate pads that warp visualizer lines in real time.
 
+**OpenUI reference:** 2086567682
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 15.73 s
@@ -16,17 +18,17 @@ Color (2) · Glow (2) · Morph (2) · AI (1) · Bottom Sheet (1) · Button (1) �
 
 ## Input and response
 
-- [Shots 1129](../../shots/1129/DESIGN.md) · Dragging the glowing orange handle across the coordinate space warps the underlying grid lines dynamically, creating an elastic, magnetic field effect.
+- [Shots 1052417325](../../references/1052417325/DESIGN.md) · Dragging the glowing orange handle across the coordinate space warps the underlying grid lines dynamically, creating an elastic, magnetic field effect.
 
 ## Patterns to study
 
-### [Rive Create Program Animation](../../shots/1142/DESIGN.md)
+### [Rive Create Program Animation](../../references/1860447345/DESIGN.md)
 
 [<img src="../../../library/by-app/Rive/shots/1142-rive-create-program-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Rive/shots/1142-rive-create-program-animation/video.mp4)
 
 The interaction begins with a circular menu of program options that fades out, leaving a central, four-lobed colorful star. This vector shape continuously morphs, rotates, and pulses with fluid, organic motion while tiny colorful particles orbit around it on circular paths. After several seconds of this processing state, the star fades out and is replaced by a morphing green outline of a brainwave shape that scales up and dissolves. Finally, the screen transitions to the completed program details screen, featuring a list of brainwave types and a confirmation button.
 
-### [Rive WavePad Slide Interaction](../../shots/1129/DESIGN.md)
+### [Rive WavePad Slide Interaction](../../references/1052417325/DESIGN.md)
 
 [<img src="../../../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#141417` `#171918` `#232424`
 
 ## All examples
 
-- [Shots 1142 · Rive Create Program Animation](../../shots/1142/DESIGN.md) · [Video](../../../library/by-app/Rive/shots/1142-rive-create-program-animation/video.mp4)
-- [Shots 1129 · Rive WavePad Slide Interaction](../../shots/1129/DESIGN.md) · [Video](../../../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/video.mp4)
+- [Shots 1860447345 · Rive Create Program Animation](../../references/1860447345/DESIGN.md) · [Video](../../../library/by-app/Rive/shots/1142-rive-create-program-animation/video.mp4)
+- [Shots 1052417325 · Rive WavePad Slide Interaction](../../references/1052417325/DESIGN.md) · [Video](../../../library/by-app/Rive/shots/1129-rive-wavepad-slide-interaction/video.mp4)

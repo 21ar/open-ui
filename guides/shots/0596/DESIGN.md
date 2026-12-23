@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0596)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1541738303)
 
-# Shots 0596 · Monopoly Go Age Slider
+# Shots 1541738303 · Monopoly Go Age Slider
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0596-monopoly-go-age-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0596-monopoly-go-age-slider/video.mp4)
 

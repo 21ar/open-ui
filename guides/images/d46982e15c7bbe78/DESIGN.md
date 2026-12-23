@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Kester Black](../../apps/kester-black-f6981e59/DESIGN.md)
-- Supporting image · [Motion 177 · Kester Black by Bandit® Branding &amp; Design Project](../../motion/177/DESIGN.md)
+- Supporting image · [Motion 4516701199 · Kester Black by Bandit® Branding &amp; Design Project](../../references/4516701199/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -14,7 +14,7 @@ Brand Identity (1) · Cream (1) · Editorial (1) · Identity (1) · Interior Des
 
 ## Patterns to study
 
-### [Sage Space by Bandit® Branding &amp; Design Project](../../motion/188/DESIGN.md)
+### [Sage Space by Bandit® Branding &amp; Design Project](../../references/4880563207/DESIGN.md)
 
 [<img src="../../../library/by-app/Sage%20Space/motion/188-sage-space-by-bandit-branding-design-project/image-2.png" width="184" alt="Reference">](../../../library/by-app/Sage%20Space/motion/188-sage-space-by-bandit-branding-design-project/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#344B71` `#9B9084` `#AFB0AE`
 
 ## All examples
 
-- [Motion 188 · Sage Space by Bandit® Branding &amp; Design Project](../../motion/188/DESIGN.md) · [Video](../../../library/by-app/Sage%20Space/motion/188-sage-space-by-bandit-branding-design-project/video.mp4)
+- [Motion 4880563207 · Sage Space by Bandit® Branding &amp; Design Project](../../references/4880563207/DESIGN.md) · [Video](../../../library/by-app/Sage%20Space/motion/188-sage-space-by-bandit-branding-design-project/video.mp4)

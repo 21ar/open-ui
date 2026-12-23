@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0896)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1737610889)
 
-# Shots 0896 · Instagram Story Question Slider Interaction
+# Shots 1737610889 · Instagram Story Question Slider Interaction
 
 [<img src="../../../library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/video.mp4)
 

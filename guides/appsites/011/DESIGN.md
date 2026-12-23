@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Collins](../../apps/collins-8eac2fbe/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-011)
+[Open UI](../../../README.md) · [Collins](../../apps/collins-8eac2fbe/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3725261252)
 
-# App Sites 011 · Collins Tab Icon Animation
+# App Sites 3725261252 · Collins Tab Icon Animation
 
 [<img src="../../../library/by-app/Collins/appsites/011-collins-tab-icon-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Collins/appsites/011-collins-tab-icon-animation/video.mp4)
 

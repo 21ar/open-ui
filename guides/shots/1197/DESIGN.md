@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1197)
+[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1136473951)
 
-# Shots 1197 · Superlist Onboarding Create Task Animation
+# Shots 1136473951 · Superlist Onboarding Create Task Animation
 
 [<img src="../../../library/by-app/Superlist/shots/1197-superlist-onboarding-create-task-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superlist/shots/1197-superlist-onboarding-create-task-animation/video.mp4)
 

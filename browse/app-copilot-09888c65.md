@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/video.mp4"><img src="../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-copilot-09888c65.md"><strong>Copilot</strong></a><br><a href="../browse/motion-6.md#entry-167">Copilot by Microsoft Design</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/video.mp4"><img src="../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-copilot-09888c65.md"><strong>Copilot</strong></a><br><a href="../browse/motion-6.md#entry-4381230126">Copilot by Microsoft Design</a></td></tr>
 </table>
 

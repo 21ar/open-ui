@@ -8,6 +8,8 @@
 
 Walk the World is a health and fitness app that turns daily steps into progress on virtual trails across different countries. The interactions include rolling step tickers, drawing map paths, and expanding share cards.
 
+**OpenUI reference:** 2604087555
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 6.40 s
@@ -16,26 +18,26 @@ Counter (5) · Text (5) · Gamification (4) · Grow (4) · Shrink (4) · Slide (
 
 ## Input and response
 
-- [Shots 1574](../../shots/1574/DESIGN.md) · Once the path is fully drawn, the map smoothly transitions into the background as a beautifully illustrated &#x27;Walk Complete&#x27; share card scales up from the center with a pronounced springy overshoot, presenting the user&#x27;s walk statistics and a completion badge.
-- [Shots 1576](../../shots/1576/DESIGN.md) · Upon loading the screen, a floating dark badge at the bottom of the viewport displays the user&#x27;s step count.
-- [Shots 1581](../../shots/1581/DESIGN.md) · Upon tapping a city walk card, a shared-element transition expands the card into a detailed map view.
-- [Shots 1582](../../shots/1582/DESIGN.md) · Upon tapping &#x27;Purchase&#x27; in the confirmation dialog, the modal shrinks and fades out alongside the background dimming overlay.
+- [Shots 1028511712](../../references/1028511712/DESIGN.md) · Once the path is fully drawn, the map smoothly transitions into the background as a beautifully illustrated &#x27;Walk Complete&#x27; share card scales up from the center with a pronounced springy overshoot, presenting the user&#x27;s walk statistics and a completion badge.
+- [Shots 1441320184](../../references/1441320184/DESIGN.md) · Upon loading the screen, a floating dark badge at the bottom of the viewport displays the user&#x27;s step count.
+- [Shots 1393881219](../../references/1393881219/DESIGN.md) · Upon tapping a city walk card, a shared-element transition expands the card into a detailed map view.
+- [Shots 1808013602](../../references/1808013602/DESIGN.md) · Upon tapping &#x27;Purchase&#x27; in the confirmation dialog, the modal shrinks and fades out alongside the background dimming overlay.
 
 ## Patterns to study
 
-### [Walk the World Walk Complete Share Card Interaction](../../shots/1574/DESIGN.md)
+### [Walk the World Walk Complete Share Card Interaction](../../references/1028511712/DESIGN.md)
 
 [<img src="../../../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/video.mp4)
 
 The interaction begins with an animated recap of a completed walk. A yellow route line draws itself along the gold-toned map of Paris, synchronized with a rapidly counting-down step ticker at the bottom. As the path progresses, polaroid-style photo markers pop up along the route with a subtle spring bounce. Once the path is fully drawn, the map smoothly transitions into the background as a beautifully illustrated &#x27;Walk Complete&#x27; share card scales up from the center with a pronounced springy overshoot, presenting the user&#x27;s walk statistics and a completion badge.
 
-### [Walk the World Steps on Map Path Animation](../../shots/1581/DESIGN.md)
+### [Walk the World Steps on Map Path Animation](../../references/1393881219/DESIGN.md)
 
 [<img src="../../../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/video.mp4)
 
 Upon tapping a city walk card, a shared-element transition expands the card into a detailed map view. A yellow path line immediately begins drawing itself along the route, tracing the user&#x27;s progress. Simultaneously, a step counter at the bottom left rapidly counts down to zero with a fast-paced ticker animation and subtle vertical wiggling, while the walking avatar icon slides along the path to its destination.
 
-### [Walk the World Steps Count Up Text Animation](../../shots/1576/DESIGN.md)
+### [Walk the World Steps Count Up Text Animation](../../references/1441320184/DESIGN.md)
 
 [<img src="../../../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/video.mp4)
 
@@ -53,8 +55,8 @@ Frequently sampled colors across the clips include `#F0F0F6` `#D98D17` `#F0F0F4`
 
 ## All examples
 
-- [Shots 1599 · Walk the World Steps on Map Hold Interaction](../../shots/1599/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1599-walk-the-world-steps-on-map-hold-interaction/video.mp4)
-- [Shots 1582 · Walk the World Purchase Steps Interaction](../../shots/1582/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1582-walk-the-world-purchase-steps-interaction/video.mp4)
-- [Shots 1581 · Walk the World Steps on Map Path Animation](../../shots/1581/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/video.mp4)
-- [Shots 1576 · Walk the World Steps Count Up Text Animation](../../shots/1576/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/video.mp4)
-- [Shots 1574 · Walk the World Walk Complete Share Card Interaction](../../shots/1574/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/video.mp4)
+- [Shots 1819855401 · Walk the World Steps on Map Hold Interaction](../../references/1819855401/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1599-walk-the-world-steps-on-map-hold-interaction/video.mp4)
+- [Shots 1808013602 · Walk the World Purchase Steps Interaction](../../references/1808013602/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1582-walk-the-world-purchase-steps-interaction/video.mp4)
+- [Shots 1393881219 · Walk the World Steps on Map Path Animation](../../references/1393881219/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1581-walk-the-world-steps-on-map-path-animation/video.mp4)
+- [Shots 1441320184 · Walk the World Steps Count Up Text Animation](../../references/1441320184/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1576-walk-the-world-steps-count-up-text-animation/video.mp4)
+- [Shots 1028511712 · Walk the World Walk Complete Share Card Interaction](../../references/1028511712/DESIGN.md) · [Video](../../../library/by-app/Walk%20the%20World/shots/1574-walk-the-world-walk-complete-share-card-interaction/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Liquid Cats](../../apps/liquid-cats-5db4bf91/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1676)
+[Open UI](../../../README.md) · [Liquid Cats](../../apps/liquid-cats-5db4bf91/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1787678392)
 
-# Shots 1676 · Liquid Cats Onboarding Story Interaction
+# Shots 1787678392 · Liquid Cats Onboarding Story Interaction
 
 [<img src="../../../library/by-app/Liquid%20Cats/shots/1676-liquid-cats-onboarding-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Liquid%20Cats/shots/1676-liquid-cats-onboarding-story-interaction/video.mp4)
 

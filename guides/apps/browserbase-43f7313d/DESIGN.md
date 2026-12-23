@@ -14,7 +14,7 @@ Apparel (1) · Black (1) · Bold (1) · Brand Identity (1) · Digital (1) · Geo
 
 ## Patterns to study
 
-### [Browserbase by Family Style](../../motion/114/DESIGN.md)
+### [Browserbase by Family Style](../../references/4079131267/DESIGN.md)
 
 [<img src="../../../library/by-app/Browserbase/motion/114-browserbase-by-family-style/image-2.png" width="184" alt="Reference">](../../../library/by-app/Browserbase/motion/114-browserbase-by-family-style/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FFFEFE` `#63696D` `#C23E0F`
 
 ## All examples
 
-- [Motion 114 · Browserbase by Family Style](../../motion/114/DESIGN.md) · [Video](../../../library/by-app/Browserbase/motion/114-browserbase-by-family-style/video.mp4)
+- [Motion 4079131267 · Browserbase by Family Style](../../references/4079131267/DESIGN.md) · [Video](../../../library/by-app/Browserbase/motion/114-browserbase-by-family-style/video.mp4)

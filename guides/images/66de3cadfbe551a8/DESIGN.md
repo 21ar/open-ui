@@ -1,4 +1,4 @@
-# Shots 1645 · Things 3 Drag to Create To-Do Interaction · Poster
+# Shots 1926076783 · Things 3 Drag to Create To-Do Interaction · Poster
 
 <img src="../../../library/by-app/Things%203/shots/1645-things-3-drag-to-create-to-do-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1645 · Things 3 Drag to Create To-Do Interaction](../../shots/1645/DESIGN.md)
+- Poster · [Shots 1926076783 · Things 3 Drag to Create To-Do Interaction](../../references/1926076783/DESIGN.md)
 
 The floating action button (FAB) in the bottom right corner morphs into a structured to-do card. When triggered, the button expands dynamically, transitioning its circular shape into a rounded rectangle card while simultaneously sliding up the keyboard. Once the to-do is saved, the card smoothly collapses into a standard list item, and the FAB returns to its resting position.
 

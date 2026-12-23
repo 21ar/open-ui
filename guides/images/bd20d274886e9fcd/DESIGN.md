@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Premier League](../../apps/premier-league-9d72afc4/DESIGN.md)
-- Supporting image · [Motion 056 · Premier League by Nomad Studio](../../motion/056/DESIGN.md)
+- Supporting image · [Motion 4619533048 · Premier League by Nomad Studio](../../references/4619533048/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

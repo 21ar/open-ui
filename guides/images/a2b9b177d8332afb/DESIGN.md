@@ -1,4 +1,4 @@
-# Shots 1795 · Duolingo Combo 5 Thunder Mascot Animation · Poster
+# Shots 1984572948 · Duolingo Combo 5 Thunder Mascot Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1795-duolingo-combo-5-thunder-mascot-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1795 · Duolingo Combo 5 Thunder Mascot Animation](../../shots/1795/DESIGN.md)
+- Poster · [Shots 1984572948 · Duolingo Combo 5 Thunder Mascot Animation](../../references/1984572948/DESIGN.md)
 
 Upon completing a correct chess puzzle move, a multi-layered reward animation triggers. The progress bar at the top fills with a vibrant orange gradient, displaying a &#x27;COMBO x5&#x27; badge while lightning sparks crackle. Simultaneously, the mascot character instantly transforms into an energized &#x27;thunder&#x27; state with pink hair, glowing eyes, and electrical sparks. A success bottom sheet slides up from the bottom of the screen with a bouncy spring, presenting a green &#x27;CONTINUE&#x27; button and a checkmark icon to celebrate the user&#x27;s progress.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0803)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1126826291)
 
-# Shots 0803 · CRED Pop Challenge Wrong Pop Tooltip
+# Shots 1126826291 · CRED Pop Challenge Wrong Pop Tooltip
 
 [<img src="../../../library/by-app/CRED/shots/0803-cred-pop-challenge-wrong-pop-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0803-cred-pop-challenge-wrong-pop-tooltip/video.mp4)
 

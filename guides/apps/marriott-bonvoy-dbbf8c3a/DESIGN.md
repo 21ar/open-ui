@@ -8,6 +8,8 @@
 
 Marriott Bonvoy is a travel app for finding and booking hotel stays. The interface features a vector line-drawing splash screen that transitions into the home screen.
 
+**OpenUI reference:** 2507295666
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.80 s
@@ -16,7 +18,7 @@ Draw (1) · Fade (1) · Intro (1) · Loading (1) · Logo (1) · Reveal (1) · Sp
 
 ## Patterns to study
 
-### [Marriott Bonvoy Splash](../../shots/0737/DESIGN.md)
+### [Marriott Bonvoy Splash](../../references/1436237587/DESIGN.md)
 
 [<img src="../../../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#F9F6F7` `#F9F6F5` `#F7F7F5`
 
 ## All examples
 
-- [Shots 0737 · Marriott Bonvoy Splash](../../shots/0737/DESIGN.md) · [Video](../../../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4)
+- [Shots 1436237587 · Marriott Bonvoy Splash](../../references/1436237587/DESIGN.md) · [Video](../../../library/by-app/Marriott%20Bonvoy/shots/0737-marriott-bonvoy-splash/video.mp4)

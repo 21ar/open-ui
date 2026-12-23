@@ -1,4 +1,4 @@
-# Shots 0871 · Tiimo Circular Swipe to Finish Focus Timer · Poster
+# Shots 1661250810 · Tiimo Circular Swipe to Finish Focus Timer · Poster
 
 <img src="../../../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0871 · Tiimo Circular Swipe to Finish Focus Timer](../../shots/0871/DESIGN.md)
+- Poster · [Shots 1661250810 · Tiimo Circular Swipe to Finish Focus Timer](../../references/1661250810/DESIGN.md)
 
 The user drags a checkmark handle clockwise along a circular progress ring to manually complete a focus timer. As the handle is scrubbed, the progress ring fills. Upon reaching the 12 o&#x27;clock position to complete the circle, the timer interface smoothly scales up and fades out, while a task summary card slides up from the bottom with a subtle spring, revealing the next steps.
 

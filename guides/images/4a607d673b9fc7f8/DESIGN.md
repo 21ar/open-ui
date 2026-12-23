@@ -1,4 +1,4 @@
-# Shots 1728 · Duolingo 2025 Recap Animation · Poster
+# Shots 1542422528 · Duolingo 2025 Recap Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1728-duolingo-2025-recap-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1728 · Duolingo 2025 Recap Animation](../../shots/1728/DESIGN.md)
+- Poster · [Shots 1542422528 · Duolingo 2025 Recap Animation](../../references/1542422528/DESIGN.md)
 
 The Duolingo year-in-review experience presents learner statistics through a vertical swipe-based story format. Each milestone screen introduces custom animated mascot vignettes, thematic background color transitions, and contextual stats. Notable interaction moments include a trophy carousel transitioning between league ranks into a focused spotlight, a grand finale gate reveal where Duo ascends like a shooting star, and a bottom share sheet presenting customizable social recap cards.
 

@@ -4,7 +4,7 @@
 
 # Zero
 
-[Read DESIGN.md](../guides/apps/zero-afc6c457/DESIGN.md)
+**Reference 2214844920** · [Read DESIGN.md](../guides/references/2214844920/DESIGN.md)
 
 
 ```text
@@ -12,7 +12,7 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/video.mp4"><img src="../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-72.md#entry-1228">Zero Fasting Setup Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/video.mp4"><img src="../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-42.md#entry-0207">Zero Break Your Fast Timer</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/0179-zero-weight-slider/video.mp4"><img src="../library/by-app/Zero/shots/0179-zero-weight-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-41.md#entry-0179">Zero Weight Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/video.mp4"><img src="../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/appsites-3.md#entry-084">Zero Interactive Story Scroll Tap Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/video.mp4"><img src="../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-72.md#entry-1598232294">Zero Fasting Setup Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/video.mp4"><img src="../library/by-app/Zero/shots/0207-zero-break-your-fast-timer/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-42.md#entry-1748257577">Zero Break Your Fast Timer</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/0179-zero-weight-slider/video.mp4"><img src="../library/by-app/Zero/shots/0179-zero-weight-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-41.md#entry-1620188987">Zero Weight Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/video.mp4"><img src="../library/by-app/Zero/appsites/084-zero-interactive-story-scroll-tap-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/appsites-3.md#entry-3322050537">Zero Interactive Story Scroll Tap Interaction</a></td></tr>
 </table>
 

@@ -14,7 +14,7 @@ Billboard (1) · Black (1) · Editorial (1) · Geometric (1) · Green (1) · Ide
 
 ## Patterns to study
 
-### [Aptos by Ashfall Studio](../../motion/163/DESIGN.md)
+### [Aptos by Ashfall Studio](../../references/4612260317/DESIGN.md)
 
 [<img src="../../../library/by-app/Aptos/motion/163-aptos-by-asfall-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Aptos/motion/163-aptos-by-asfall-studio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F8F8F2` `#918275` `#312A26`
 
 ## All examples
 
-- [Motion 163 · Aptos by Ashfall Studio](../../motion/163/DESIGN.md) · [Video](../../../library/by-app/Aptos/motion/163-aptos-by-asfall-studio/video.mp4)
+- [Motion 4612260317 · Aptos by Ashfall Studio](../../references/4612260317/DESIGN.md) · [Video](../../../library/by-app/Aptos/motion/163-aptos-by-asfall-studio/video.mp4)

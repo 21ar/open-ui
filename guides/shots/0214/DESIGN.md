@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0214)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1031833567)
 
-# Shots 0214 · Swiggy Splash
+# Shots 1031833567 · Swiggy Splash
 
 [<img src="../../../library/by-app/Swiggy/shots/0214-swiggy-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0214-swiggy-splash/video.mp4)
 

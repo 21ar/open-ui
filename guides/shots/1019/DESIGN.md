@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1019)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1801631493)
 
-# Shots 1019 · Swiggy 2025 Countdown Dance Animation
+# Shots 1801631493 · Swiggy 2025 Countdown Dance Animation
 
 [<img src="../../../library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1079 · WhatsApp Illustration Morph Animation · Poster
+# Shots 1830744372 · WhatsApp Illustration Morph Animation · Poster
 
 <img src="../../../library/by-app/WhatsApp/shots/1079-whatsapp-illustration-morph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1079 · WhatsApp Illustration Morph Animation](../../shots/1079/DESIGN.md)
+- Poster · [Shots 1830744372 · WhatsApp Illustration Morph Animation](../../references/1830744372/DESIGN.md)
 
 On the WhatsApp &quot;About&quot; screen, the central green circular illustration is interactive. Tapping it triggers a delightful Easter egg animation. The entire circular cluster of hand-drawn icons briefly shrinks and rotates clockwise, while the individual internal icons scale down to zero and are replaced by a new set of icons that scale up with a springy overshoot. This sequence can be repeated indefinitely, cycling through different thematic icon sets. The motion is highly responsive, bouncy, and serves as a hidden moment of delight for curious users.
 

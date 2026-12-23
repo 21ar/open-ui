@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [MachineX](../../apps/machinex-bfe9d521/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-081)
+[Open UI](../../../README.md) · [MachineX](../../apps/machinex-bfe9d521/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4722159544)
 
-# Motion 081 · MachineX by Koto
+# Motion 4722159544 · MachineX by Koto
 
 [<img src="../../../library/by-app/MachineX/motion/081-machinex-by-koto/image-2.png" width="260" alt="Reference">](../../../library/by-app/MachineX/motion/081-machinex-by-koto/video.mp4)
 

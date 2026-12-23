@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2042)
+[Open UI](../../../README.md) · [Monogram](../../apps/monogram-8aa7c8f8/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1465563938)
 
-# Shots 2042 · Monogram Rich Chat Response Card Swipe Interaction
+# Shots 1465563938 · Monogram Rich Chat Response Card Swipe Interaction
 
 [<img src="../../../library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monogram/shots/2042-monogram-rich-chat-response-card-swipe-interaction/video.mp4)
 

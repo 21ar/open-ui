@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Aptos](../../apps/aptos-4690926a/DESIGN.md)
-- Supporting image · [Motion 163 · Aptos by Ashfall Studio](../../motion/163/DESIGN.md)
+- Supporting image · [Motion 4612260317 · Aptos by Ashfall Studio](../../references/4612260317/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

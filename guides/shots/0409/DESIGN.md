@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0409)
+[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1742829425)
 
-# Shots 0409 · Elevate Streak Animation
+# Shots 1742829425 · Elevate Streak Animation
 
 [<img src="../../../library/by-app/Elevate/shots/0409-elevate-streak-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Elevate/shots/0409-elevate-streak-animation/video.mp4)
 

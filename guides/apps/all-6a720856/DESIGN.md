@@ -8,6 +8,8 @@
 
 All is a travel app for booking hotels, resorts, and apartments across multiple brands and countries. A year-in-review sequence features card stacks, odometer counters, and a spinning 3D coin.
 
+**OpenUI reference:** 2071498517
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 67.30 s
@@ -16,7 +18,7 @@ All is a travel app for booking hotels, resorts, and apartments across multiple 
 
 ## Patterns to study
 
-### [All Year In Review Story Swipes Animation](../../shots/0884/DESIGN.md)
+### [All Year In Review Story Swipes Animation](../../references/1882315221/DESIGN.md)
 
 [<img src="../../../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#21184F` `#20174E` `#2A9990`
 
 ## All examples
 
-- [Shots 0884 · All Year In Review Story Swipes Animation](../../shots/0884/DESIGN.md) · [Video](../../../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/video.mp4)
+- [Shots 1882315221 · All Year In Review Story Swipes Animation](../../references/1882315221/DESIGN.md) · [Video](../../../library/by-app/All/shots/0884-all-year-in-review-story-swipes-animation/video.mp4)

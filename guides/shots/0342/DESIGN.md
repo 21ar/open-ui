@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0342)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1304148941)
 
-# Shots 0342 · Apple AirPods Pro Noise Control Slider
+# Shots 1304148941 · Apple AirPods Pro Noise Control Slider
 
 [<img src="../../../library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/video.mp4)
 

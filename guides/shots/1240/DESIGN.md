@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1240)
+[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1131124016)
 
-# Shots 1240 · Smallcase Credit Loader Animation
+# Shots 1131124016 · Smallcase Credit Loader Animation
 
 [<img src="../../../library/by-app/Smallcase/shots/1240-smallcase-credit-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Smallcase/shots/1240-smallcase-credit-loader-animation/video.mp4)
 

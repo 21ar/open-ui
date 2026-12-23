@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ATC](../../apps/atc-8f375509/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-2024)
+[Open UI](../../../README.md) · [ATC](../../apps/atc-8f375509/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1375552997)
 
-# Shots 2024 · ATC Interactive Flight Onboarding Interaction
+# Shots 1375552997 · ATC Interactive Flight Onboarding Interaction
 
 [<img src="../../../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ATC/shots/2024-atc-interactive-flight-onboarding-interaction/video.mp4)
 

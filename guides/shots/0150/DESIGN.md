@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-0150)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1163638599)
 
-# Shots 0150 · Monopoly Go Multiplier to Auto Dice to Shield
+# Shots 1163638599 · Monopoly Go Multiplier to Auto Dice to Shield
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0150-monopoly-go-multiplier-to-auto-dice-to-shield/video.mp4)
 

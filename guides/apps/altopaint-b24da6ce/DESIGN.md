@@ -8,6 +8,8 @@
 
 AltoPaint is a digital painting app for creating small artworks using realistic pigments and mixing tools.
 
+**OpenUI reference:** 2868898407
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.87 s
@@ -16,7 +18,7 @@ AltoPaint is a digital painting app for creating small artworks using realistic 
 
 ## Patterns to study
 
-### [AltoPaint Water Paint Mixing Animation](../../shots/2155/DESIGN.md)
+### [AltoPaint Water Paint Mixing Animation](../../references/1799072805/DESIGN.md)
 
 [<img src="../../../library/by-app/AltoPaint/shots/2155-altopaint-water-paint-mixing-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/AltoPaint/shots/2155-altopaint-water-paint-mixing-animation/video.mp4)
 
@@ -32,4 +34,4 @@ Frequently sampled colors across the clips include `#F2EFEE` `#F3F0EF` `#A6A7A9`
 
 ## All examples
 
-- [Shots 2155 · AltoPaint Water Paint Mixing Animation](../../shots/2155/DESIGN.md) · [Video](../../../library/by-app/AltoPaint/shots/2155-altopaint-water-paint-mixing-animation/video.mp4)
+- [Shots 1799072805 · AltoPaint Water Paint Mixing Animation](../../references/1799072805/DESIGN.md) · [Video](../../../library/by-app/AltoPaint/shots/2155-altopaint-water-paint-mixing-animation/video.mp4)

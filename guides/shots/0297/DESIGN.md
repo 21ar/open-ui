@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Study Snacks](../../apps/study-snacks-ddc56215/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0297)
+[Open UI](../../../README.md) · [Study Snacks](../../apps/study-snacks-ddc56215/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1781442942)
 
-# Shots 0297 · Study Snacks Word Bubble Interaction
+# Shots 1781442942 · Study Snacks Word Bubble Interaction
 
 [<img src="../../../library/by-app/Study%20Snacks/shots/0297-study-snacks-word-bubble-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Study%20Snacks/shots/0297-study-snacks-word-bubble-interaction/video.mp4)
 

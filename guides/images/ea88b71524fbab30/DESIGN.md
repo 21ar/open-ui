@@ -1,4 +1,4 @@
-# Shots 1635 · Sora Feature Intro Video · Poster
+# Shots 1073280165 · Sora Feature Intro Video · Poster
 
 <img src="../../../library/by-app/Sora/shots/1635-sora-feature-intro-video/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1635 · Sora Feature Intro Video](../../shots/1635/DESIGN.md)
+- Poster · [Shots 1073280165 · Sora Feature Intro Video](../../references/1073280165/DESIGN.md)
 
 An onboarding screen featuring an automated carousel of video cards. The cards transition in a depth-based stack sequence: the front card scales down and recedes to the back, while the next card slides forward, scales up, and springs into focus.
 

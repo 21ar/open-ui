@@ -4,7 +4,7 @@
 
 # Haptic
 
-[Read DESIGN.md](../guides/apps/haptic-1d9a36b5/DESIGN.md)
+**Reference 2739109408** · [Read DESIGN.md](../guides/references/2739109408/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4"><img src="../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-haptic-1d9a36b5.md"><strong>Haptic</strong></a><br><a href="../browse/shots-49.md#entry-0434">Haptic Onboarding Cards</a></td><td width="33%" valign="top"><a href="../library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4"><img src="../library/by-app/Haptic/shots/0006-haptic-top-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-haptic-1d9a36b5.md"><strong>Haptic</strong></a><br><a href="../browse/shots-75.md#entry-0006">Haptic Top Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/video.mp4"><img src="../library/by-app/Haptic/shots/0434-haptic-onboarding-cards/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-haptic-1d9a36b5.md"><strong>Haptic</strong></a><br><a href="../browse/shots-49.md#entry-1176663592">Haptic Onboarding Cards</a></td><td width="33%" valign="top"><a href="../library/by-app/Haptic/shots/0006-haptic-top-sheet/video.mp4"><img src="../library/by-app/Haptic/shots/0006-haptic-top-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-haptic-1d9a36b5.md"><strong>Haptic</strong></a><br><a href="../browse/shots-75.md#entry-1023212120">Haptic Top Sheet</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1443)
+[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1231817132)
 
-# Shots 1443 · Sudoku Pull Down to Close Interaction
+# Shots 1231817132 · Sudoku Pull Down to Close Interaction
 
 [<img src="../../../library/by-app/Sudoku/shots/1443-sudoku-pull-down-to-close-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sudoku/shots/1443-sudoku-pull-down-to-close-interaction/video.mp4)
 

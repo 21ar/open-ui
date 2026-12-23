@@ -1,4 +1,4 @@
-# Shots 0896 · Instagram Story Question Slider Interaction · Poster
+# Shots 1737610889 · Instagram Story Question Slider Interaction · Poster
 
 <img src="../../../library/by-app/Instagram/shots/0896-instagram-story-question-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0896 · Instagram Story Question Slider Interaction](../../shots/0896/DESIGN.md)
+- Poster · [Shots 1737610889 · Instagram Story Question Slider Interaction](../../references/1737610889/DESIGN.md)
 
 This interaction features a question slider sticker. When the user drags or taps the emoji slider handle, a giant version of the emoji scales up dynamically with bouncy spring physics, providing real-time visual feedback before shrinking back down upon release.
 

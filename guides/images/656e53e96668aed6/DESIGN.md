@@ -1,4 +1,4 @@
-# Shots 1835 · Apple Wallet Autofill Intro Animation · Poster
+# Shots 1888712259 · Apple Wallet Autofill Intro Animation · Poster
 
 <img src="../../../library/by-app/Wallet/shots/1835-apple-wallet-autofill-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1835 · Apple Wallet Autofill Intro Animation](../../shots/1835/DESIGN.md)
+- Poster · [Shots 1888712259 · Apple Wallet Autofill Intro Animation](../../references/1888712259/DESIGN.md)
 
 The animation begins with three individual card representations, dark rectangles displaying card icons and digits, scaling and fading into view with a subtle stagger. These elements then fluidly morph into a colorful card stack illustration (blue, yellow, and red). In the final stage of the sequence, the card stack transforms into a circular blue badge containing a white checkmark icon, signifying a successful setup state. The entire sequence uses spring physics to create a smooth, organic feel.
 

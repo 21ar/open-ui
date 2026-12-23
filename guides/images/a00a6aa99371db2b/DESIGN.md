@@ -1,4 +1,4 @@
-# Shots 1383 · Family Token List Item Morph to Send Screen Transition · Poster
+# Shots 1093833219 · Family Token List Item Morph to Send Screen Transition · Poster
 
 <img src="../../../library/by-app/Family/shots/1383-family-token-list-item-morph-to-send-screen-transition/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1383 · Family Token List Item Morph to Send Screen Transition](../../shots/1383/DESIGN.md)
+- Poster · [Shots 1093833219 · Family Token List Item Morph to Send Screen Transition](../../references/1093833219/DESIGN.md)
 
 When a user taps a token from the list, the selected item morphs into a compact, centered token selector badge. The remaining list items fade and slide out of view. Simultaneously, a numeric keypad slides up from the bottom, and the transaction amount ($0) scales and fades into the center. Tapping the token badge reverses this animation, gracefully sliding the keypad away and restoring the full token list with a subtle staggered spring effect.
 

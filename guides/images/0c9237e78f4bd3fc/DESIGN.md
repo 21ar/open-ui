@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [The Rampant Club](../../apps/the-rampant-club-339d2d3a/DESIGN.md)
-- Supporting image · [Motion 183 · The Rampant Club by M-N Associates](../../motion/183/DESIGN.md)
+- Supporting image · [Motion 4297158418 · The Rampant Club by M-N Associates](../../references/4297158418/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

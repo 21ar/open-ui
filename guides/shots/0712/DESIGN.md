@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0712)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1505408890)
 
-# Shots 0712 · Revolut Coin Lightspeed Animation
+# Shots 1505408890 · Revolut Coin Lightspeed Animation
 
 [<img src="../../../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/video.mp4)
 

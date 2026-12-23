@@ -1,4 +1,4 @@
-# Shots 0828 · Pokémon TCG Pocket Cards Acquired Drop Animation · Poster
+# Shots 1181087494 · Pokémon TCG Pocket Cards Acquired Drop Animation · Poster
 
 <img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0828-poke-mon-tcg-pocket-cards-acquired-drop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0828 · Pokémon TCG Pocket Cards Acquired Drop Animation](../../shots/0828/DESIGN.md)
+- Poster · [Shots 1181087494 · Pokémon TCG Pocket Cards Acquired Drop Animation](../../references/1181087494/DESIGN.md)
 
 In this animation, two miniature card backs drop from the center of the screen down towards the collection icon on the bottom navigation bar. As they reach the icon, they shrink and disappear, simulating a physical drop into a slot. Immediately following this, a rounded tooltip pops up above the navigation bar with a springy bounce. The tooltip displays &#x27;Grand total cards acquired&#x27; with a large, bold &#x27;5&#x27; that scales up slightly to draw attention to the updated count.
 

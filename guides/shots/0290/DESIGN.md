@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0290)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1237249311)
 
-# Shots 0290 · Monopoly Go Fix Property
+# Shots 1237249311 · Monopoly Go Fix Property
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0290-monopoly-go-fix-property/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0290-monopoly-go-fix-property/video.mp4)
 

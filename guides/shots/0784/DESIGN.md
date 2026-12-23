@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0784)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1745218704)
 
-# Shots 0784 · Family Pocket Card Subtle Character Animation
+# Shots 1745218704 · Family Pocket Card Subtle Character Animation
 
 [<img src="../../../library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0784-family-pocket-card-subtle-character-animation/video.mp4)
 

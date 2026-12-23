@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1226)
+[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1123114046)
 
-# Shots 1226 · CapWords Snap Mask Interaction
+# Shots 1123114046 · CapWords Snap Mask Interaction
 
 [<img src="../../../library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/video.mp4)
 

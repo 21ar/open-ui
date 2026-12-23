@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0766)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1471417131)
 
-# Shots 0766 · CRED Wallet Card Morph
+# Shots 1471417131 · CRED Wallet Card Morph
 
 [<img src="../../../library/by-app/CRED/shots/0766-cred-wallet-card-morph/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0766-cred-wallet-card-morph/video.mp4)
 

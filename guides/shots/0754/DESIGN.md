@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0754)
+[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1483671594)
 
-# Shots 0754 · Mist Void Switch Interaction
+# Shots 1483671594 · Mist Void Switch Interaction
 
 [<img src="../../../library/by-app/Mist/shots/0754-mist-void-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mist/shots/0754-mist-void-switch-interaction/video.mp4)
 

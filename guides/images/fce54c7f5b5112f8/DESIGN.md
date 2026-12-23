@@ -1,4 +1,4 @@
-# Shots 1937 · Netflix Clips Feature Intro Animation · Poster
+# Shots 1739527520 · Netflix Clips Feature Intro Animation · Poster
 
 <img src="../../../library/by-app/Netflix/shots/1937-netflix-clips-feature-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1937 · Netflix Clips Feature Intro Animation](../../shots/1937/DESIGN.md)
+- Poster · [Shots 1739527520 · Netflix Clips Feature Intro Animation](../../references/1739527520/DESIGN.md)
 
 A feature introduction card for Netflix Clips showcases a 3D phone mockup that gently tilts and rotates in 3D space. A vibrant pink and purple neon gradient glows and sweeps across the phone&#x27;s glass surface and outer bezel. The background features soft, vertical neon light bars that subtly pulse, creating a rich, cinematic depth that draws attention to the new feature without requiring user interaction.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0537)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1011567249)
 
-# Shots 0537 · CRED Campaign Title Animation
+# Shots 1011567249 · CRED Campaign Title Animation
 
 [<img src="../../../library/by-app/CRED/shots/0537-cred-campaign-title-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0537-cred-campaign-title-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sixtep](../../apps/sixtep-da18f155/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1750)
+[Open UI](../../../README.md) · [Sixtep](../../apps/sixtep-da18f155/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1527116173)
 
-# Shots 1750 · Sixtep Game Complete Animation
+# Shots 1527116173 · Sixtep Game Complete Animation
 
 [<img src="../../../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/video.mp4)
 

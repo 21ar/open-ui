@@ -1,4 +1,4 @@
-# Shots 0196 · Waze Roadside Help · Poster
+# Shots 1435237620 · Waze Roadside Help · Poster
 
 <img src="../../../library/by-app/Waze/shots/0196-waze-roadside-help/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0196 · Waze Roadside Help](../../shots/0196/DESIGN.md)
+- Poster · [Shots 1435237620 · Waze Roadside Help](../../references/1435237620/DESIGN.md)
 
 The interaction begins with a tap on the map reporting button, which slides up a bottom sheet containing a grid of report categories. Tapping on the &#x27;Roadside help&#x27; option collapses the initial sheet back down to the map, followed immediately by a full-height bottom sheet sliding up to present specific roadside assistance options. The transition features springy physics, subtle icon scaling, and staggered text fades that make the flow feel responsive and friendly.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-0015)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1324942783)
 
-# Shots 0015 · Instagram Post Slide Interaction
+# Shots 1324942783 · Instagram Post Slide Interaction
 
 [<img src="../../../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/video.mp4)
 

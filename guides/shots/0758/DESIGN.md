@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Solos](../../apps/solos-29f14a94/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-0758)
+[Open UI](../../../README.md) · [Solos](../../apps/solos-29f14a94/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1260626167)
 
-# Shots 0758 · Solos Tactic Player Controls
+# Shots 1260626167 · Solos Tactic Player Controls
 
 [<img src="../../../library/by-app/Solos/shots/0758-solos-tactic-player-controls/image-0.png" width="260" alt="Reference">](../../../library/by-app/Solos/shots/0758-solos-tactic-player-controls/video.mp4)
 

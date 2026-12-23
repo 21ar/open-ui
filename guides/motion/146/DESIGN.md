@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cadmus](../../apps/cadmus-3be26189/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-146)
+[Open UI](../../../README.md) · [Cadmus](../../apps/cadmus-3be26189/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4790664550)
 
-# Motion 146 · Cadmus by Lovework Studio
+# Motion 4790664550 · Cadmus by Lovework Studio
 
 [<img src="../../../library/by-app/Cadmus/motion/146-cadmus-by-lovework-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/Cadmus/motion/146-cadmus-by-lovework-studio/video.mp4)
 

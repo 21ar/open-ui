@@ -1,4 +1,4 @@
-# Shots 1554 · Namma Yatri Book Metro 3D Animation · Poster
+# Shots 1564182425 · Namma Yatri Book Metro 3D Animation · Poster
 
 <img src="../../../library/by-app/Namma%20Yatri/shots/1554-namma-yatri-book-metro-3d-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1554 · Namma Yatri Book Metro 3D Animation](../../shots/1554/DESIGN.md)
+- Poster · [Shots 1564182425 · Namma Yatri Book Metro 3D Animation](../../references/1564182425/DESIGN.md)
 
 The interaction features a looped 3D isometric illustration at the top of a metro booking screen. A futuristic metro train slides into the station from the left, comes to a smooth stop at the platform, pauses briefly, and then accelerates out of the frame to the right. This idle animation provides visual interest and context while the user interacts with the bottom sheet form to select their source and destination stations.
 

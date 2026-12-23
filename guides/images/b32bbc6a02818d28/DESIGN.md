@@ -1,4 +1,4 @@
-# Shots 0450 · Apple Watch Close Apps Interaction · Poster
+# Shots 1117556766 · Apple Watch Close Apps Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/0450-apple-watch-close-apps-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0450 · Apple Watch Close Apps Interaction](../../shots/0450/DESIGN.md)
+- Poster · [Shots 1117556766 · Apple Watch Close Apps Interaction](../../references/1117556766/DESIGN.md)
 
 In the watchOS app switcher, swiping left on an app card reveals a red delete button. Tapping this button triggers a smooth dismissal animation where the closed card shrinks and fades away, while the card directly behind it scales up and slides forward to fill the space with a subtle spring bounce.
 

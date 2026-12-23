@@ -4,7 +4,7 @@
 
 # Waymo
 
-[Read DESIGN.md](../guides/apps/waymo-ab3d54dd/DESIGN.md)
+**Reference 2517697561** · [Read DESIGN.md](../guides/references/2517697561/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Waymo/shots/1505-waymo-intro-video/video.mp4"><img src="../library/by-app/Waymo/shots/1505-waymo-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waymo-ab3d54dd.md"><strong>Waymo</strong></a><br><a href="../browse/shots-4.md#entry-1505">Waymo Intro Video</a></td><td width="33%" valign="top"><a href="../library/by-app/Waymo/shots/1503-waymo-pulse-animation/video.mp4"><img src="../library/by-app/Waymo/shots/1503-waymo-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waymo-ab3d54dd.md"><strong>Waymo</strong></a><br><a href="../browse/shots-24.md#entry-1503">Waymo Pulse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Waymo/shots/1505-waymo-intro-video/video.mp4"><img src="../library/by-app/Waymo/shots/1505-waymo-intro-video/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waymo-ab3d54dd.md"><strong>Waymo</strong></a><br><a href="../browse/shots-4.md#entry-1444067855">Waymo Intro Video</a></td><td width="33%" valign="top"><a href="../library/by-app/Waymo/shots/1503-waymo-pulse-animation/video.mp4"><img src="../library/by-app/Waymo/shots/1503-waymo-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-waymo-ab3d54dd.md"><strong>Waymo</strong></a><br><a href="../browse/shots-24.md#entry-1103703644">Waymo Pulse Animation</a></td></tr>
 </table>
 

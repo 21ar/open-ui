@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GOAT](../../apps/goat-a54d16be/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1573)
+[Open UI](../../../README.md) · [GOAT](../../apps/goat-a54d16be/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1754656754)
 
-# Shots 1573 · GOAT Top Tabs Swipe Interaction
+# Shots 1754656754 · GOAT Top Tabs Swipe Interaction
 
 [<img src="../../../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/GOAT/shots/1573-goat-top-tabs-swipe-interaction/video.mp4)
 

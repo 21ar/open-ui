@@ -1,4 +1,4 @@
-# Shots 1290 · Honk Profile Moments Stack Scale Swipe Play Interaction · Poster
+# Shots 1899138391 · Honk Profile Moments Stack Scale Swipe Play Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1290-honk-profile-moments-stack-scale-swipe-play-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1290 · Honk Profile Moments Stack Scale Swipe Play Interaction](../../shots/1290/DESIGN.md)
+- Poster · [Shots 1899138391 · Honk Profile Moments Stack Scale Swipe Play Interaction](../../references/1899138391/DESIGN.md)
 
 This interaction showcases a seamless navigation flow. Tapping the profile icon opens the profile page. Selecting the &#x27;Moments&#x27; card stack triggers a shared-element transition that scales and expands the stack into a horizontal carousel. Swiping between cards uses a scale-and-fade focus effect. Tapping an audio card morphs it into a full-screen player with an active waveform. Closing the player and carousel collapses them back to their original states with springy physics.
 

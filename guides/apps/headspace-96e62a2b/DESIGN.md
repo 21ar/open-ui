@@ -8,6 +8,8 @@
 
 Headspace guides users through meditation, sleep exercises, and mental health practices. Its screens use character animations and breathing exercises.
 
+**OpenUI reference:** 2274913835
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 12.03 s
@@ -16,24 +18,24 @@ Illustration (3) · Button (2) · Card (2) · Fade (2) · Get Started (2) · Gro
 
 ## Input and response
 
-- [Shots 0030](../../shots/0030/DESIGN.md) · Upon launching, the splash screen displays a large orange mascot that slowly expands and contracts to guide the user through a quick breathing exercise.
-- [Shots 1013](../../shots/1013/DESIGN.md) · A hand-drawn illustration holds a phone, introducing the brand mascot.
+- [Shots 1152887922](../../references/1152887922/DESIGN.md) · Upon launching, the splash screen displays a large orange mascot that slowly expands and contracts to guide the user through a quick breathing exercise.
+- [Shots 1091627124](../../references/1091627124/DESIGN.md) · A hand-drawn illustration holds a phone, introducing the brand mascot.
 
 ## Patterns to study
 
-### [Headspace Getting Started Video Sequence](../../shots/1013/DESIGN.md)
+### [Headspace Getting Started Video Sequence](../../references/1091627124/DESIGN.md)
 
 [<img src="../../../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/image-0.png" width="184" alt="Reference">](../../../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4)
 
 Starts with a loading spinner fading into an animated splash screen. A hand-drawn illustration holds a phone, introducing the brand mascot. The video transitions through features like meditation, sleep casts, therapist booking, and an AI companion. UI elements like cards, chat bubbles, and audio players animate with springy, organic motion.
 
-### [Headspace by Metalab](../../motion/063/DESIGN.md)
+### [Headspace by Metalab](../../references/4841128188/DESIGN.md)
 
 [<img src="../../../library/by-app/Headspace/motion/063-headspace-by-metalab/image-2.png" width="184" alt="Reference">](../../../library/by-app/Headspace/motion/063-headspace-by-metalab/video.mp4)
 
 Headspace&#x27;s visual identity, designed by Metalab, comes alive through soft pastel yellows, rich orange tones, and playful rounded UI components. Charming vector characters, including a gently breathing sun and a bobbing balancing bird, express the brand&#x27;s calm and approachable tone across mobile application screens, navigation menus, and category pill tags.
 
-### [Headspace Splash](../../shots/0030/DESIGN.md)
+### [Headspace Splash](../../references/1152887922/DESIGN.md)
 
 [<img src="../../../library/by-app/Headspace/shots/0030-headspace-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Headspace/shots/0030-headspace-splash/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#FDFBFE` `#000001` `#0A2031`
 
 ## All examples
 
-- [Shots 1013 · Headspace Getting Started Video Sequence](../../shots/1013/DESIGN.md) · [Video](../../../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4)
-- [Shots 0030 · Headspace Splash](../../shots/0030/DESIGN.md) · [Video](../../../library/by-app/Headspace/shots/0030-headspace-splash/video.mp4)
-- [Motion 063 · Headspace by Metalab](../../motion/063/DESIGN.md) · [Video](../../../library/by-app/Headspace/motion/063-headspace-by-metalab/video.mp4)
+- [Shots 1091627124 · Headspace Getting Started Video Sequence](../../references/1091627124/DESIGN.md) · [Video](../../../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4)
+- [Shots 1152887922 · Headspace Splash](../../references/1152887922/DESIGN.md) · [Video](../../../library/by-app/Headspace/shots/0030-headspace-splash/video.mp4)
+- [Motion 4841128188 · Headspace by Metalab](../../references/4841128188/DESIGN.md) · [Video](../../../library/by-app/Headspace/motion/063-headspace-by-metalab/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1037)
+[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1967027743)
 
-# Shots 1037 · BLKJCK Busted Sequence Animation
+# Shots 1967027743 · BLKJCK Busted Sequence Animation
 
 [<img src="../../../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/video.mp4)
 

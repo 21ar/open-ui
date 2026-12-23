@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1157)
+[Open UI](../../../README.md) · [Grok](../../apps/grok-3096a55a/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1559466497)
 
-# Shots 1157 · Grok Voice Gradient Animation
+# Shots 1559466497 · Grok Voice Gradient Animation
 
 [<img src="../../../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Grok/shots/1157-grok-voice-gradient-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1485)
+[Open UI](../../../README.md) · [Google](../../apps/google-2b681c0a/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1621433459)
 
-# Shots 1485 · Google Lens Border Gradient Pulse Animation
+# Shots 1621433459 · Google Lens Border Gradient Pulse Animation
 
 [<img src="../../../library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/video.mp4)
 

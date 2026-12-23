@@ -1,4 +1,4 @@
-# Shots 1695 · Hinge Intro Background Video · Poster
+# Shots 1304638179 · Hinge Intro Background Video · Poster
 
 <img src="../../../library/by-app/Hinge/shots/1695-hinge-intro-background-video/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1695 · Hinge Intro Background Video](../../shots/1695/DESIGN.md)
+- Poster · [Shots 1304638179 · Hinge Intro Background Video](../../references/1304638179/DESIGN.md)
 
 Upon launching the app, a warm, cinematic video montage plays continuously in the background of the welcome screen. The video features quick, emotional cuts of diverse couples sharing intimate and joyful moments. To maintain readability of the white typography and call-to-action buttons, a dark, semi-transparent overlay is applied over the video. The clips transition smoothly, establishing an immediate emotional connection and reinforcing the brand&#x27;s relationship-focused identity before the user even interacts with the interface.
 

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Barq by This Is Bond](../../motion/096/DESIGN.md)
+### [Barq by This Is Bond](../../references/4261609663/DESIGN.md)
 
 [<img src="../../../library/by-app/Barq/motion/096-barq-by-bond/image-2.png" width="184" alt="Reference">](../../../library/by-app/Barq/motion/096-barq-by-bond/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#C5C4A8` `#53554A`
 
 ## All examples
 
-- [Motion 096 · Barq by This Is Bond](../../motion/096/DESIGN.md) · [Video](../../../library/by-app/Barq/motion/096-barq-by-bond/video.mp4)
+- [Motion 4261609663 · Barq by This Is Bond](../../references/4261609663/DESIGN.md) · [Video](../../../library/by-app/Barq/motion/096-barq-by-bond/video.mp4)

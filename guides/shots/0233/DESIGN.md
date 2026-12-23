@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shortcuts](../../apps/shortcuts-90c93523/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0233)
+[Open UI](../../../README.md) · [Shortcuts](../../apps/shortcuts-90c93523/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1074063651)
 
-# Shots 0233 · Apple Shortcuts Select Wiggle
+# Shots 1074063651 · Apple Shortcuts Select Wiggle
 
 [<img src="../../../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shortcuts/shots/0233-apple-shortcuts-select-wiggle/video.mp4)
 

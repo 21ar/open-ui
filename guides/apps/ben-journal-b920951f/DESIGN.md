@@ -8,6 +8,8 @@
 
 Ben Journal is a digital diary that combines text, photos, and voice memos to capture daily life. The interface relies on springy scale animations, pull-down gestures that transform layouts, and full-screen background transitions.
 
+**OpenUI reference:** 2989259312
+
 ## Interaction vocabulary
 
 5 distinct recordings · median clip length 6.95 s
@@ -16,26 +18,26 @@ Card (4) · Fade (4) · Button (3) · Shrink (3) · Slide (3) · Spring Physics 
 
 ## Input and response
 
-- [Shots 1811](../../shots/1811/DESIGN.md) · When the keyboard is dismissed, a drag handle and &#x27;Drag to close&#x27; prompt appear at the top.
-- [Shots 1812](../../shots/1812/DESIGN.md) · Initiated by a pull-down gesture, the scattered, playful widgets (a note, a photo frame, and a tape recorder) scale down, rotate back to straight alignment, and morph into a single grouped card row.
-- [Shots 1813](../../shots/1813/DESIGN.md) · The onboarding flow begins with a dynamic splash screen where a logo, text, and a collage of journal cards (Note, Tape, Photo, Map) spring up from the bottom with a bouncy, overlapping stagger.
-- [Shots 1814](../../shots/1814/DESIGN.md) · Upon opening the app, a blurred and scaled-down layout of journal widgets (a note, a tape recorder, and a photo frame) rapidly scales up and unblurs with a springy overshoot.
+- [Shots 1862119436](../../references/1862119436/DESIGN.md) · When the keyboard is dismissed, a drag handle and &#x27;Drag to close&#x27; prompt appear at the top.
+- [Shots 1547576687](../../references/1547576687/DESIGN.md) · Initiated by a pull-down gesture, the scattered, playful widgets (a note, a photo frame, and a tape recorder) scale down, rotate back to straight alignment, and morph into a single grouped card row.
+- [Shots 1634729193](../../references/1634729193/DESIGN.md) · The onboarding flow begins with a dynamic splash screen where a logo, text, and a collage of journal cards (Note, Tape, Photo, Map) spring up from the bottom with a bouncy, overlapping stagger.
+- [Shots 1544233876](../../references/1544233876/DESIGN.md) · Upon opening the app, a blurred and scaled-down layout of journal widgets (a note, a tape recorder, and a photo frame) rapidly scales up and unblurs with a springy overshoot.
 
 ## Patterns to study
 
-### [Ben Journal Splash Elements Pop Interaction](../../shots/1813/DESIGN.md)
+### [Ben Journal Splash Elements Pop Interaction](../../references/1634729193/DESIGN.md)
 
 [<img src="../../../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/video.mp4)
 
 The onboarding flow begins with a dynamic splash screen where a logo, text, and a collage of journal cards (Note, Tape, Photo, Map) spring up from the bottom with a bouncy, overlapping stagger. Tapping the &#x27;Continue&#x27; button triggers a step-by-step sequence: the collage disperses, and individual cards (first the Note, then Photos, then the Tape recorder) take turns sliding to the top center, accompanied by corresponding text sliding and fading in. Each transition features highly elastic spring physics, making the physical-like cards feel tactile and responsive.
 
-### [Ben Journal Intro Hello Widget Scale Blur Animation](../../shots/1814/DESIGN.md)
+### [Ben Journal Intro Hello Widget Scale Blur Animation](../../references/1544233876/DESIGN.md)
 
 [<img src="../../../library/by-app/Ben%20Journal/shots/1814-ben-journal-intro-hello-widget-scale-blur-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ben%20Journal/shots/1814-ben-journal-intro-hello-widget-scale-blur-animation/video.mp4)
 
 Upon opening the app, a blurred and scaled-down layout of journal widgets (a note, a tape recorder, and a photo frame) rapidly scales up and unblurs with a springy overshoot. Simultaneously, a stylized, hand-drawn &#x27;hello&#x27; text is animatedly sketched onto the screen. Once settled, the bottom navigation bar icons fade in. After a brief pause, the &#x27;hello&#x27; text transitions into the current date, &#x27;Dec 2 Tuesday&#x27;, using a similar hand-drawn stroke reveal.
 
-### [Ben Journal Weather Toggle Background Animation](../../shots/1815/DESIGN.md)
+### [Ben Journal Weather Toggle Background Animation](../../references/1591455220/DESIGN.md)
 
 [<img src="../../../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/video.mp4)
 
@@ -53,8 +55,8 @@ Frequently sampled colors across the clips include `#FCFCFC` `#FDFDFD` `#393C53`
 
 ## All examples
 
-- [Shots 1815 · Ben Journal Weather Toggle Background Animation](../../shots/1815/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/video.mp4)
-- [Shots 1814 · Ben Journal Intro Hello Widget Scale Blur Animation](../../shots/1814/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1814-ben-journal-intro-hello-widget-scale-blur-animation/video.mp4)
-- [Shots 1813 · Ben Journal Splash Elements Pop Interaction](../../shots/1813/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/video.mp4)
-- [Shots 1812 · Ben Journal Pull Down Morph to List Interaction](../../shots/1812/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/video.mp4)
-- [Shots 1811 · Ben Journal Pull Down to Close Interaction](../../shots/1811/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1811-ben-journal-pull-down-to-close-interaction/video.mp4)
+- [Shots 1591455220 · Ben Journal Weather Toggle Background Animation](../../references/1591455220/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1815-ben-journal-weather-toggle-background-animation/video.mp4)
+- [Shots 1544233876 · Ben Journal Intro Hello Widget Scale Blur Animation](../../references/1544233876/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1814-ben-journal-intro-hello-widget-scale-blur-animation/video.mp4)
+- [Shots 1634729193 · Ben Journal Splash Elements Pop Interaction](../../references/1634729193/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1813-ben-journal-splash-elements-pop-interaction/video.mp4)
+- [Shots 1547576687 · Ben Journal Pull Down Morph to List Interaction](../../references/1547576687/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/video.mp4)
+- [Shots 1862119436 · Ben Journal Pull Down to Close Interaction](../../references/1862119436/DESIGN.md) · [Video](../../../library/by-app/Ben%20Journal/shots/1811-ben-journal-pull-down-to-close-interaction/video.mp4)

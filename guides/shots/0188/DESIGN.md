@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0188)
+[Open UI](../../../README.md) · [Supersonic](../../apps/supersonic-e19b5304/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1193273854)
 
-# Shots 0188 · Supersonic Steps Picker
+# Shots 1193273854 · Supersonic Steps Picker
 
 [<img src="../../../library/by-app/Supersonic/shots/0188-supersonic-steps-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Supersonic/shots/0188-supersonic-steps-picker/video.mp4)
 

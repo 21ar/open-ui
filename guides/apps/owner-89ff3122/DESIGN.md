@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Owner by Primary](../../motion/195/DESIGN.md)
+### [Owner by Primary](../../references/4146967707/DESIGN.md)
 
 [<img src="../../../library/by-app/Owner/motion/195-owner-by-primary/image-2.png" width="184" alt="Reference">](../../../library/by-app/Owner/motion/195-owner-by-primary/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FCFCFB` `#0D110D` `#59B2BB`
 
 ## All examples
 
-- [Motion 195 · Owner by Primary](../../motion/195/DESIGN.md) · [Video](../../../library/by-app/Owner/motion/195-owner-by-primary/video.mp4)
+- [Motion 4146967707 · Owner by Primary](../../references/4146967707/DESIGN.md) · [Video](../../../library/by-app/Owner/motion/195-owner-by-primary/video.mp4)

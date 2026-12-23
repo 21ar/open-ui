@@ -1,4 +1,4 @@
-# Shots 2121 · CRED Printing Tickets Shuffle Interaction · Poster
+# Shots 1719717383 · CRED Printing Tickets Shuffle Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2121 · CRED Printing Tickets Shuffle Interaction](../../shots/2121/DESIGN.md)
+- Poster · [Shots 1719717383 · CRED Printing Tickets Shuffle Interaction](../../references/1719717383/DESIGN.md)
 
 Upon completing a ticket transaction on CRED, the primary action button transitions from a printing state to confirm the purchase. Ticket cards animate upward with smooth spring dynamics and slide into a horizontal gallery arrangement. Simultaneously, a countdown timer ticks into view above the tickets, accompanied by a subtle success toast confirmation pill at the bottom of the screen.
 

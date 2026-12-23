@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1819)
+[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1258437977)
 
-# Shots 1819 · Quartr Logo Auto Carousel in Sheet Animation
+# Shots 1258437977 · Quartr Logo Auto Carousel in Sheet Animation
 
 [<img src="../../../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/video.mp4)
 

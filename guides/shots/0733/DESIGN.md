@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Droplay](../../apps/droplay-bc904b87/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0733)
+[Open UI](../../../README.md) · [Droplay](../../apps/droplay-bc904b87/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1133702058)
 
-# Shots 0733 · Droplay Album Seek Interaction
+# Shots 1133702058 · Droplay Album Seek Interaction
 
 [<img src="../../../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4)
 

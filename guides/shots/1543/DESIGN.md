@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1543)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1683741663)
 
-# Shots 1543 · Apple AirPods Live Translation Setup Sheet Interaction
+# Shots 1683741663 · Apple AirPods Live Translation Setup Sheet Interaction
 
 [<img src="../../../library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/1543-apple-airpods-live-translation-setup-sheet-interaction/video.mp4)
 

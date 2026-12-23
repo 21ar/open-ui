@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Exoplan](../../apps/exoplan-2c466e3c/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1700)
+[Open UI](../../../README.md) · [Exoplan](../../apps/exoplan-2c466e3c/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1978419650)
 
-# Shots 1700 · Exoplan Rate Experience Gradient Slider Interaction
+# Shots 1978419650 · Exoplan Rate Experience Gradient Slider Interaction
 
 [<img src="../../../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4)
 

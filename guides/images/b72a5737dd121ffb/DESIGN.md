@@ -1,4 +1,4 @@
-# Shots 0157 · Google Search Gemini Toggle · Poster
+# Shots 1803750432 · Google Search Gemini Toggle · Poster
 
 <img src="../../../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0157 · Google Search Gemini Toggle](../../shots/0157/DESIGN.md)
+- Poster · [Shots 1803750432 · Google Search Gemini Toggle](../../references/1803750432/DESIGN.md)
 
 Tapping the top toggle switch transitions the app between the standard Google Search feed and the Gemini AI assistant interface. The active state pill inside the toggle slides smoothly to the selected option with a subtle stretching effect. Simultaneously, the main content area performs a clean horizontal slide and crossfade, moving left or right depending on the direction of the toggle, creating a clear spatial relationship between the two modes.
 

@@ -8,6 +8,8 @@
 
 Placify is a personal map and trip planner that turns your saved travel ideas into routes. Its onboarding sequence uses staggered text reveals, floating cards, and self-drawing illustrations.
 
+**OpenUI reference:** 2289547486
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 30.77 s
@@ -16,7 +18,7 @@ Button (1) · Card (1) · Draw (1) · Fade (1) · Get Started (1) · Grow (1) ·
 
 ## Patterns to study
 
-### [Placify Intro Sequence](../../shots/1063/DESIGN.md)
+### [Placify Intro Sequence](../../references/1592041499/DESIGN.md)
 
 [<img src="../../../library/by-app/Placify/shots/1063-placify-intro-sequence/image-0.png" width="184" alt="Reference">](../../../library/by-app/Placify/shots/1063-placify-intro-sequence/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#01080A` `#000608`
 
 ## All examples
 
-- [Shots 1063 · Placify Intro Sequence](../../shots/1063/DESIGN.md) · [Video](../../../library/by-app/Placify/shots/1063-placify-intro-sequence/video.mp4)
+- [Shots 1592041499 · Placify Intro Sequence](../../references/1592041499/DESIGN.md) · [Video](../../../library/by-app/Placify/shots/1063-placify-intro-sequence/video.mp4)

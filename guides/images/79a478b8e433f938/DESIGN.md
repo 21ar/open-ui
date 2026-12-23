@@ -1,4 +1,4 @@
-# Shots 2000 · Run Receipt Image Pixel Effect Interaction · Poster
+# Shots 1462190254 · Run Receipt Image Pixel Effect Interaction · Poster
 
 <img src="../../../library/by-app/Run%20Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2000 · Run Receipt Image Pixel Effect Interaction](../../shots/2000/DESIGN.md)
+- Poster · [Shots 1462190254 · Run Receipt Image Pixel Effect Interaction](../../references/1462190254/DESIGN.md)
 
 Tapping the mode badge on the receipt card cycles the central illustration through distinct retro pixel rendering styles. The artwork transitions smoothly via a pixel crossfade effect, switching between monochromatic dithering, a DETAIL image mode, colorful pixel patterns, and an OUTLINE layout.
 

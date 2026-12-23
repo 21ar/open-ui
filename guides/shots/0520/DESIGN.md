@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0520)
+[Open UI](../../../README.md) · [[untitled]](../../apps/untitled-66eb94ab/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1296325987)
 
-# Shots 0520 · [untitled] Player Disk Peak Interaction
+# Shots 1296325987 · [untitled] Player Disk Peak Interaction
 
 [<img src="../../../library/by-app/%5Buntitled%5D/shots/0520-untitled-player-disk-peak-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/%5Buntitled%5D/shots/0520-untitled-player-disk-peak-interaction/video.mp4)
 

@@ -4,7 +4,7 @@
 
 # Blood Oxygen
 
-[Read DESIGN.md](../guides/apps/blood-oxygen-a8ad9ff5/DESIGN.md)
+**Reference 2444949528** · [Read DESIGN.md](../guides/references/2444949528/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4"><img src="../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blood-oxygen-a8ad9ff5.md"><strong>Blood Oxygen</strong></a><br><a href="../browse/shots.md#entry-0636">Apple Blood Oxygen Vein Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/video.mp4"><img src="../library/by-app/Blood%20Oxygen/shots/0636-apple-blood-oxygen-vein-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blood-oxygen-a8ad9ff5.md"><strong>Blood Oxygen</strong></a><br><a href="../browse/shots.md#entry-1487595089">Apple Blood Oxygen Vein Animation</a></td></tr>
 </table>
 

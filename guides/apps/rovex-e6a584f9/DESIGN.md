@@ -14,7 +14,7 @@ Inspect the linked image for color and proportion. · [Image notes](../../images
 
 ## Patterns to study
 
-### [Rovex by Red Antler](../../motion/171/DESIGN.md)
+### [Rovex by Red Antler](../../references/4475554448/DESIGN.md)
 
 [<img src="../../../library/by-app/Rovex/motion/171-rovex-by-red-antler/image-2.png" width="184" alt="Reference">](../../../library/by-app/Rovex/motion/171-rovex-by-red-antler/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F8F7F4` `#969084` `#DBD8CD`
 
 ## All examples
 
-- [Motion 171 · Rovex by Red Antler](../../motion/171/DESIGN.md) · [Video](../../../library/by-app/Rovex/motion/171-rovex-by-red-antler/video.mp4)
+- [Motion 4475554448 · Rovex by Red Antler](../../references/4475554448/DESIGN.md) · [Video](../../../library/by-app/Rovex/motion/171-rovex-by-red-antler/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-0552)
+[Open UI](../../../README.md) · [Chrome](../../apps/chrome-218e75c7/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1010904590)
 
-# Shots 0552 · Google Chrome Voice Search Animation
+# Shots 1010904590 · Google Chrome Voice Search Animation
 
 [<img src="../../../library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Chrome/shots/0552-google-chrome-voice-search-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1561)
+[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1772219988)
 
-# Shots 1561 · Whistle Value Prop Animation
+# Shots 1772219988 · Whistle Value Prop Animation
 
 [<img src="../../../library/by-app/Whistle/shots/1561-whistle-value-prop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Whistle/shots/1561-whistle-value-prop-animation/video.mp4)
 

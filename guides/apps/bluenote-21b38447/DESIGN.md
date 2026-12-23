@@ -8,6 +8,8 @@
 
 BlueNote is a music app designed to help users learn songs by ear using audio isolation and speed controls. Its interface features spinning orbital graphics and tactile vertical wheel sliders with springy snapping.
 
+**OpenUI reference:** 2892141039
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 7.27 s
@@ -16,23 +18,23 @@ Bottom Sheet (2) · Icon (2) · Sequence (2) · Spin (2) · Bounce (1) · Confet
 
 ## Input and response
 
-- [Shots 0066](../../shots/0066/DESIGN.md) · Dragging vertically scrolls the values up and down with a physical, drum-like rolling effect.
+- [Shots 1635426817](../../references/1635426817/DESIGN.md) · Dragging vertically scrolls the values up and down with a physical, drum-like rolling effect.
 
 ## Patterns to study
 
-### [BlueNote Review Sheet Stars Animation](../../shots/0762/DESIGN.md)
+### [BlueNote Review Sheet Stars Animation](../../references/1424941860/DESIGN.md)
 
 [<img src="../../../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4)
 
 When the review bottom sheet is presented, the five rating stars animate in a staggered sequence from left to right. Each star performs a 3D-like spin along its vertical axis, accompanied by a springy bounce that overshoots and settles. The dark background of the sheet features subtle, drifting sparkle particles that enhance the celebratory and rewarding feel of the interface.
 
-### [BlueNote Small Sliders](../../shots/0066/DESIGN.md)
+### [BlueNote Small Sliders](../../references/1635426817/DESIGN.md)
 
 [<img src="../../../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/image-0.png" width="184" alt="Reference">](../../../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4)
 
 A set of three compact, vertical wheel sliders (&#x27;CENTS&#x27;, &#x27;SEMITONES&#x27;, and &#x27;SPEED&#x27;) in a dark-themed audio app. Dragging vertically scrolls the values up and down with a physical, drum-like rolling effect. The numbers fade out as they move away from the active center line, and the wheel snaps cleanly to the nearest value with a subtle spring bounce when released, providing a highly tactile and responsive tuning experience.
 
-### [BlueNote Pro Icon Galaxy Animation in Sheet](../../shots/0767/DESIGN.md)
+### [BlueNote Pro Icon Galaxy Animation in Sheet](../../references/1336288923/DESIGN.md)
 
 [<img src="../../../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4)
 
@@ -50,6 +52,6 @@ Frequently sampled colors across the clips include `#1A181C` `#0B090C` `#100F12`
 
 ## All examples
 
-- [Shots 0767 · BlueNote Pro Icon Galaxy Animation in Sheet](../../shots/0767/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4)
-- [Shots 0762 · BlueNote Review Sheet Stars Animation](../../shots/0762/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4)
-- [Shots 0066 · BlueNote Small Sliders](../../shots/0066/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4)
+- [Shots 1336288923 · BlueNote Pro Icon Galaxy Animation in Sheet](../../references/1336288923/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4)
+- [Shots 1424941860 · BlueNote Review Sheet Stars Animation](../../references/1424941860/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4)
+- [Shots 1635426817 · BlueNote Small Sliders](../../references/1635426817/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4)

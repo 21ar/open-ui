@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1455)
+[Open UI](../../../README.md) · [Uber](../../apps/uber-f1905b7e/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1778985105)
 
-# Shots 1455 · Uber Ride Verified Tick in Sheet Animation
+# Shots 1778985105 · Uber Ride Verified Tick in Sheet Animation
 
 [<img src="../../../library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Uber/shots/1455-uber-ride-verified-tick-in-sheet-animation/video.mp4)
 

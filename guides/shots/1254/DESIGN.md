@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1254)
+[Open UI](../../../README.md) · [Finma](../../apps/finma-860b7d9b/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1060160754)
 
-# Shots 1254 · Finma Import Transactions Onboarding Animation
+# Shots 1060160754 · Finma Import Transactions Onboarding Animation
 
 [<img src="../../../library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/video.mp4)
 

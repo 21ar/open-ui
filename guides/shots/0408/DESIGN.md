@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0408)
+[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1069916381)
 
-# Shots 0408 · Elevate Matched Tick Animation
+# Shots 1069916381 · Elevate Matched Tick Animation
 
 [<img src="../../../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Elevate/shots/0408-elevate-matched-tick-animation/video.mp4)
 

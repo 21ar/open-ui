@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0731)
+[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1098989607)
 
-# Shots 0731 · Reddit Username Confirm Confetti
+# Shots 1098989607 · Reddit Username Confirm Confetti
 
 [<img src="../../../library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/image-0.png" width="260" alt="Reference">](../../../library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/video.mp4)
 

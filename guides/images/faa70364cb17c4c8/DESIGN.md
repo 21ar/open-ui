@@ -1,4 +1,4 @@
-# Shots 1977 · ChatGPT Intelligence Picker Long Press Slider Interaction · Poster
+# Shots 1784350657 · ChatGPT Intelligence Picker Long Press Slider Interaction · Poster
 
 <img src="../../../library/by-app/ChatGPT/shots/1977-chatgpt-intelligence-picker-long-press-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1977 · ChatGPT Intelligence Picker Long Press Slider Interaction](../../shots/1977/DESIGN.md)
+- Poster · [Shots 1784350657 · ChatGPT Intelligence Picker Long Press Slider Interaction](../../references/1784350657/DESIGN.md)
 
 In the ChatGPT app, interacting with the intelligence level selector triggers a fluid vertical slider. As the user drags, the circular thumb containing an arrow icon stretches elastically and morphs as it glides between &#x27;Extended&#x27;, &#x27;Thinking&#x27;, and &#x27;Instant&#x27; options. The slider uses highly responsive spring physics to snap to each discrete step, providing tactile visual feedback that matches the physical gesture of sliding.
 

@@ -1,4 +1,4 @@
-# Shots 0206 · Instagram Account Setup Step Complete · Poster
+# Shots 1764712813 · Instagram Account Setup Step Complete · Poster
 
 <img src="../../../library/by-app/Instagram/shots/0206-instagram-account-setup-step-complete/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0206 · Instagram Account Setup Step Complete](../../shots/0206/DESIGN.md)
+- Poster · [Shots 1764712813 · Instagram Account Setup Step Complete](../../references/1764712813/DESIGN.md)
 
 Upon completing a task, the user returns to the setup checklist. The progress text increments, colorful confetti rains down, and the completed task item animates down into the &#x27;Completed&#x27; section with a green checkmark.
 

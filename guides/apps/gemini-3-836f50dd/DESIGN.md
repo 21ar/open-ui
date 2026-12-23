@@ -14,7 +14,7 @@ Black (1) · Blue (1) · Colourful (1) · Geometric (1) · Gradient (1) · Green
 
 ## Patterns to study
 
-### [Gemini 3 by Art&amp;Graft](../../motion/005/DESIGN.md)
+### [Gemini 3 by Art&amp;Graft](../../references/4793157958/DESIGN.md)
 
 [<img src="../../../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/image-2.png" width="184" alt="Reference">](../../../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#000002` `#F2F6F9`
 
 ## All examples
 
-- [Motion 005 · Gemini 3 by Art&amp;Graft](../../motion/005/DESIGN.md) · [Video](../../../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/video.mp4)
+- [Motion 4793157958 · Gemini 3 by Art&amp;Graft](../../references/4793157958/DESIGN.md) · [Video](../../../library/by-app/Gemini%203/motion/005-gemini-3-by-art-graft/video.mp4)

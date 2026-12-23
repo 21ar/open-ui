@@ -1,4 +1,4 @@
-# Motion 003 · Etsy by SYLVAIN · Supporting image
+# Motion 4722604293 · Etsy by SYLVAIN · Supporting image
 
 <img src="../../../library/by-app/Etsy/motion/003-etsy-by-sylvain/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 003 · Etsy by SYLVAIN](../../motion/003/DESIGN.md)
+- Supporting image · [Motion 4722604293 · Etsy by SYLVAIN](../../references/4722604293/DESIGN.md)
 
 SYLVAIN&#x27;s visual identity for Etsy pairs the core orange badge with dynamic cutout frames, pinched squares, scallops, and starbursts, that house maker photography and artisan objects. Motion leverages crisp snap-cuts and quick shape transitions across responsive digital interfaces, promo tags, and curated product layouts.
 

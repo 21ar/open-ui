@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Nothing%20to%20Watch/appsites/009-nothing-to-watch-voronoi-diagram-swipe-interaction/video.mp4"><img src="../library/by-app/Nothing%20to%20Watch/appsites/009-nothing-to-watch-voronoi-diagram-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-nothing-to-watch-1b779565.md"><strong>Nothing to Watch</strong></a><br><a href="../browse/appsites-2.md#entry-009">Nothing to Watch Voronoi Diagram Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Nothing%20to%20Watch/appsites/009-nothing-to-watch-voronoi-diagram-swipe-interaction/video.mp4"><img src="../library/by-app/Nothing%20to%20Watch/appsites/009-nothing-to-watch-voronoi-diagram-swipe-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-nothing-to-watch-1b779565.md"><strong>Nothing to Watch</strong></a><br><a href="../browse/appsites-2.md#entry-3796786302">Nothing to Watch Voronoi Diagram Swipe Interaction</a></td></tr>
 </table>
 

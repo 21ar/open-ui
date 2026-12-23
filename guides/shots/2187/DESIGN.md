@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2187)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1349471702)
 
-# Shots 2187 · Plasma Button Color Error Animation
+# Shots 1349471702 · Plasma Button Color Error Animation
 
 [<img src="../../../library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2187-plasma-button-color-error-animation/video.mp4)
 

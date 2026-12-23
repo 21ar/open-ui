@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0750)
+[Open UI](../../../README.md) · [Mist](../../apps/mist-609d7298/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1301959726)
 
-# Shots 0750 · Mist Peace Switch Interaction
+# Shots 1301959726 · Mist Peace Switch Interaction
 
 [<img src="../../../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mist/shots/0750-mist-peace-switch-interaction/video.mp4)
 

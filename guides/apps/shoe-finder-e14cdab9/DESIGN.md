@@ -10,11 +10,11 @@
 
 ## Input and response
 
-- [App Sites 064](../../appsites/064/DESIGN.md) · Tapping category and price filters smoothly re-indexes and animates the grid of shoe thumbnails.
+- [App Sites 3764183039](../../references/3764183039/DESIGN.md) · Tapping category and price filters smoothly re-indexes and animates the grid of shoe thumbnails.
 
 ## Patterns to study
 
-### [Shoe Finder 3D Space Grid Scroll Interaction](../../appsites/064/DESIGN.md)
+### [Shoe Finder 3D Space Grid Scroll Interaction](../../references/3764183039/DESIGN.md)
 
 [<img src="../../../library/by-app/Shoe%20Finder/appsites/064-shoe-finder-3d-space-grid-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Shoe%20Finder/appsites/064-shoe-finder-3d-space-grid-scroll-interaction/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E9E9E9` `#E9E9E7` `#E8E8E8`
 
 ## All examples
 
-- [App Sites 064 · Shoe Finder 3D Space Grid Scroll Interaction](../../appsites/064/DESIGN.md) · [Video](../../../library/by-app/Shoe%20Finder/appsites/064-shoe-finder-3d-space-grid-scroll-interaction/video.mp4)
+- [App Sites 3764183039 · Shoe Finder 3D Space Grid Scroll Interaction](../../references/3764183039/DESIGN.md) · [Video](../../../library/by-app/Shoe%20Finder/appsites/064-shoe-finder-3d-space-grid-scroll-interaction/video.mp4)

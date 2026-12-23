@@ -1,4 +1,4 @@
-# Shots 1807 · Tiempo Watch Screen Animation · Poster
+# Shots 1963894149 · Tiempo Watch Screen Animation · Poster
 
 <img src="../../../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1807 · Tiempo Watch Screen Animation](../../shots/1807/DESIGN.md)
+- Poster · [Shots 1963894149 · Tiempo Watch Screen Animation](../../references/1963894149/DESIGN.md)
 
 This showcase screen features a realistic Apple Watch mockup displaying an active workout interface. The timer counts up second-by-second with smooth digit transitions, while a circular progress ring gradually fills. Simultaneously, a heart icon pulses dynamically alongside fluctuating heart rate stats, all set against a subtle, flowing smoke background that adds depth to the presentation.
 

@@ -1,4 +1,4 @@
-# Shots 0303 · Super Story Slides Picker Sheet · Poster
+# Shots 1975280723 · Super Story Slides Picker Sheet · Poster
 
 <img src="../../../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0303 · Super Story Slides Picker Sheet](../../shots/0303/DESIGN.md)
+- Poster · [Shots 1975280723 · Super Story Slides Picker Sheet](../../references/1975280723/DESIGN.md)
 
 When the user taps the grid icon, a bottom sheet slides up from the bottom of the screen with a springy, responsive motion, revealing a scrollable grid of story slide thumbnails. The sheet features a dark, semi-transparent background with rounded corners. Inside, the thumbnails are arranged in a grid that can be scrolled vertically with natural momentum and springy edge resistance. Tapping the close &#x27;X&#x27; button slides the sheet back down smoothly, returning the user to the active story slide.
 

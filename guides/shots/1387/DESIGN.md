@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1387)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1802864217)
 
-# Shots 1387 · Family Browser Animated Arrow Empty State
+# Shots 1802864217 · Family Browser Animated Arrow Empty State
 
 [<img src="../../../library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1387-family-browser-animated-arrow-empty-state/video.mp4)
 

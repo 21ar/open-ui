@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1111)
+[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1554372308)
 
-# Shots 1111 · GO Club Splash
+# Shots 1554372308 · GO Club Splash
 
 [<img src="../../../library/by-app/GO%20Club/shots/1111-go-club-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/GO%20Club/shots/1111-go-club-splash/video.mp4)
 

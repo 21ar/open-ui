@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-2015)
+[Open UI](../../../README.md) · [Pool](../../apps/pool-77862741/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1407024099)
 
-# Shots 2015 · Pool Intro Features Carousel Swipe Interaction
+# Shots 1407024099 · Pool Intro Features Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pool/shots/2015-pool-intro-features-carousel-swipe-interaction/video.mp4)
 

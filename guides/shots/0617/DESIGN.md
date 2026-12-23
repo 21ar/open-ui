@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0617)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1590755623)
 
-# Shots 0617 · Apple iOS Mic Options Visualiser
+# Shots 1590755623 · Apple iOS Mic Options Visualiser
 
 [<img src="../../../library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0617-apple-ios-mic-options-visualiser/video.mp4)
 

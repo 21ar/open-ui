@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Omnui/motion/108-omnui-by-velvele/video.mp4"><img src="../library/by-app/Omnui/motion/108-omnui-by-velvele/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-omnui-5f2197b8.md"><strong>Omnui</strong></a><br><a href="../browse/motion-8.md#entry-108">Omnui by Velvele</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Omnui/motion/108-omnui-by-velvele/video.mp4"><img src="../library/by-app/Omnui/motion/108-omnui-by-velvele/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-omnui-5f2197b8.md"><strong>Omnui</strong></a><br><a href="../browse/motion-8.md#entry-4002852962">Omnui by Velvele</a></td></tr>
 </table>
 

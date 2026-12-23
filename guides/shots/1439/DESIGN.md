@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1439)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1203570100)
 
-# Shots 1439 · CRED Jackpot Spin Interaction
+# Shots 1203570100 · CRED Jackpot Spin Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1439-cred-jackpot-spin-interaction/video.mp4)
 

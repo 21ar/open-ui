@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Creme](../../apps/creme-130e3481/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0118)
+[Open UI](../../../README.md) · [Creme](../../apps/creme-130e3481/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1215011262)
 
-# Shots 0118 · Creme Splash
+# Shots 1215011262 · Creme Splash
 
 [<img src="../../../library/by-app/Creme/shots/0118-creme-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Creme/shots/0118-creme-splash/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1480 · CRED Tab Icons Animation · Poster
+# Shots 1262924467 · CRED Tab Icons Animation · Poster
 
 <img src="../../../library/by-app/CRED/shots/1480-cred-tab-icons-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1480 · CRED Tab Icons Animation](../../shots/1480/DESIGN.md)
+- Poster · [Shots 1262924467 · CRED Tab Icons Animation](../../references/1262924467/DESIGN.md)
 
 Switching tabs in the bottom navigation bar activates tailored micro-interactions for each destination. The Home icon springs with an architectural outline shift, Cards fans out layered credit card shapes, the central UPI button illuminates with a glowing camera/scanner pulse, Rewards triggers a bouncy 3D gift-box spin, and More rearranges its modular grid elements with quick spring physics.
 

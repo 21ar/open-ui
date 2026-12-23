@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bop](../../apps/bop-d0d08781/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1639)
+[Open UI](../../../README.md) · [Bop](../../apps/bop-d0d08781/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1526404840)
 
-# Shots 1639 · Bop Custom Music Instruments Drag and Drop Interaction
+# Shots 1526404840 · Bop Custom Music Instruments Drag and Drop Interaction
 
 [<img src="../../../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bop/shots/1639-bop-custom-music-instruments-drag-and-drop-interaction/video.mp4)
 

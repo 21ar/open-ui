@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [Motion 125](../../motion/125/DESIGN.md) · The SŌM brand identity is built around a geometric wireframe globe icon and a clean, spaced sans-serif wordmark, &#x27;SŌM State of Mind.&#x27; The motion design employs high-energy, rhythmic cuts that alternate between 3D product visualizations, macro textures of eyes and liquid, and physical applications like branded tape and embroidered apparel.
+- [Motion 4492474929](../../references/4492474929/DESIGN.md) · The SŌM brand identity is built around a geometric wireframe globe icon and a clean, spaced sans-serif wordmark, &#x27;SŌM State of Mind.&#x27; The motion design employs high-energy, rhythmic cuts that alternate between 3D product visualizations, macro textures of eyes and liquid, and physical applications like branded tape and embroidered apparel.
 
 ## Patterns to study
 
-### [SŌM by .raw](../../motion/125/DESIGN.md)
+### [SŌM by .raw](../../references/4492474929/DESIGN.md)
 
 [<img src="../../../library/by-app/S%C5%8CM/motion/125-som-by-raw/image-2.png" width="184" alt="Reference">](../../../library/by-app/S%C5%8CM/motion/125-som-by-raw/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#47413C` `#DF6650` `#E9D2D0`
 
 ## All examples
 
-- [Motion 125 · SŌM by .raw](../../motion/125/DESIGN.md) · [Video](../../../library/by-app/S%C5%8CM/motion/125-som-by-raw/video.mp4)
+- [Motion 4492474929 · SŌM by .raw](../../references/4492474929/DESIGN.md) · [Video](../../../library/by-app/S%C5%8CM/motion/125-som-by-raw/video.mp4)

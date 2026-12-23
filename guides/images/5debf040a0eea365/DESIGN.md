@@ -1,4 +1,4 @@
-# Shots 2067 · Okuri Share Selection Swipe Run Dots Animation · Poster
+# Shots 1130605887 · Okuri Share Selection Swipe Run Dots Animation · Poster
 
 <img src="../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2067 · Okuri Share Selection Swipe Run Dots Animation](../../shots/2067/DESIGN.md)
+- Poster · [Shots 1130605887 · Okuri Share Selection Swipe Run Dots Animation](../../references/1130605887/DESIGN.md)
 
 Tapping the share button triggers a full-screen modal transition accompanied by a dark background dimming effect. Within the modal, a horizontal carousel lets users swipe between different card aesthetic skins (ASCII, Dots, Clear) that snap into place with a subtle spring. The focused item receives a crisp red selection border. Tapping the Copy button instantly updates its state and text feedback before fading and sliding the modal out to reveal the main screen.
 

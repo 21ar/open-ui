@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Platen](../../apps/platen-2753abd2/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2109)
+[Open UI](../../../README.md) · [Platen](../../apps/platen-2753abd2/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1576477528)
 
-# Shots 2109 · Platen Typewriter Intro How to Interaction
+# Shots 1576477528 · Platen Typewriter Intro How to Interaction
 
 [<img src="../../../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Platen/shots/2109-platen-typewriter-intro-how-to-interaction/video.mp4)
 

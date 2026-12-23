@@ -8,6 +8,8 @@
 
 Retro Music Player is a music player application for iPhone users. It features a skeuomorphic interface with a 3D Cover Flow carousel controlled by a virtual click wheel.
 
+**OpenUI reference:** 2626047785
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.15 s
@@ -16,11 +18,11 @@ Retro Music Player is a music player application for iPhone users. It features a
 
 ## Input and response
 
-- [Shots 1930](../../shots/1930/DESIGN.md) · As the user scrubs the virtual click wheel, album covers glide horizontally across the screen.
+- [Shots 1650402480](../../references/1650402480/DESIGN.md) · As the user scrubs the virtual click wheel, album covers glide horizontally across the screen.
 
 ## Patterns to study
 
-### [Retro Music Player iPod Scroll Interaction](../../shots/1930/DESIGN.md)
+### [Retro Music Player iPod Scroll Interaction](../../references/1650402480/DESIGN.md)
 
 [<img src="../../../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FCFCFC` `#C2BBB2` `#939095`
 
 ## All examples
 
-- [Shots 1930 · Retro Music Player iPod Scroll Interaction](../../shots/1930/DESIGN.md) · [Video](../../../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/video.mp4)
+- [Shots 1650402480 · Retro Music Player iPod Scroll Interaction](../../references/1650402480/DESIGN.md) · [Video](../../../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/video.mp4)

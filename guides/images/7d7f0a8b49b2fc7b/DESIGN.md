@@ -1,4 +1,4 @@
-# Shots 2001 · Run Receipt Connect Data Interaction · Poster
+# Shots 1187720920 · Run Receipt Connect Data Interaction · Poster
 
 <img src="../../../library/by-app/Run%20Receipt/shots/2001-run-receipt-connect-data-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2001 · Run Receipt Connect Data Interaction](../../shots/2001/DESIGN.md)
+- Poster · [Shots 1187720920 · Run Receipt Connect Data Interaction](../../references/1187720920/DESIGN.md)
 
 An update pop-up dismisses to trigger a receipt paper printing reveal from the top edge. Scrolling reveals run metrics and a Connect Data prompt. Selecting Apple Health triggers system permission toggles, leading to a staggered sync grid transition.
 

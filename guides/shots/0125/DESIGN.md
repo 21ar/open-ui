@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Meditate](../../apps/meditate-22230c3e/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0125)
+[Open UI](../../../README.md) · [Meditate](../../apps/meditate-22230c3e/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1691415205)
 
-# Shots 0125 · Meditate Earn Mandala Onboarding
+# Shots 1691415205 · Meditate Earn Mandala Onboarding
 
 [<img src="../../../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Meditate/shots/0125-meditate-earn-mandala-onboarding/video.mp4)
 

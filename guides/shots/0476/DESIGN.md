@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-0476)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1994763422)
 
-# Shots 0476 · Telegram Pull Down Story Interaction
+# Shots 1994763422 · Telegram Pull Down Story Interaction
 
 [<img src="../../../library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0476-telegram-pull-down-story-interaction/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Talky is a conversation game for two people or small groups of friends. The interactions feature card swiping tutorials with tactile physics and springy transitions.
 
+**OpenUI reference:** 2235718882
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 11.79 s
@@ -16,18 +18,18 @@ Card (2) · Get Started (2) · Illustration (2) · Onboarding (2) · Slide (2) �
 
 ## Input and response
 
-- [Shots 0396](../../shots/0396/DESIGN.md) · This onboarding sequence guides the user through the app&#x27;s core value proposition using a series of interactive steps triggered by tapping a next button.
-- [Shots 0397](../../shots/0397/DESIGN.md) · This interaction demonstrates a card-deck tutorial where users learn to swipe left or right.
+- [Shots 1191310570](../../references/1191310570/DESIGN.md) · This onboarding sequence guides the user through the app&#x27;s core value proposition using a series of interactive steps triggered by tapping a next button.
+- [Shots 1935755279](../../references/1935755279/DESIGN.md) · This interaction demonstrates a card-deck tutorial where users learn to swipe left or right.
 
 ## Patterns to study
 
-### [Talky Onboarding Swipes](../../shots/0396/DESIGN.md)
+### [Talky Onboarding Swipes](../../references/1191310570/DESIGN.md)
 
 [<img src="../../../library/by-app/Talky/shots/0396-talky-onboarding-swipes/image-0.png" width="184" alt="Reference">](../../../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4)
 
 This onboarding sequence guides the user through the app&#x27;s core value proposition using a series of interactive steps triggered by tapping a next button. The first transition moves from an illustrated card stack to a single text card, utilizing smooth sliding and rotating animations. The second transition introduces the brand logo surrounded by playful, floating icons (emojis, hearts, and mini-cards) that spring into place with a bouncy, energetic feel. Throughout the flow, the supporting text below crossfades and slides vertically with a subtle stagger, while the page indicator dots update dynamically.
 
-### [Talky Swipes Tutorial](../../shots/0397/DESIGN.md)
+### [Talky Swipes Tutorial](../../references/1935755279/DESIGN.md)
 
 [<img src="../../../library/by-app/Talky/shots/0397-talky-swipes-tutorial/image-0.png" width="184" alt="Reference">](../../../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#000001` `#FDFBFE` `#95A1A1`
 
 ## All examples
 
-- [Shots 0397 · Talky Swipes Tutorial](../../shots/0397/DESIGN.md) · [Video](../../../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4)
-- [Shots 0396 · Talky Onboarding Swipes](../../shots/0396/DESIGN.md) · [Video](../../../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4)
+- [Shots 1935755279 · Talky Swipes Tutorial](../../references/1935755279/DESIGN.md) · [Video](../../../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4)
+- [Shots 1191310570 · Talky Onboarding Swipes](../../references/1191310570/DESIGN.md) · [Video](../../../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4)

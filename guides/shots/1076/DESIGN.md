@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1076)
+[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1232903934)
 
-# Shots 1076 · Ultrahuman Something&#x27;s Wrong Mascot Animation
+# Shots 1232903934 · Ultrahuman Something&#x27;s Wrong Mascot Animation
 
 [<img src="../../../library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1076-ultrahuman-something-s-wrong-mascot-animation/video.mp4)
 

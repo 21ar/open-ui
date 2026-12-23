@@ -4,7 +4,7 @@
 
 # Heart Rate
 
-[Read DESIGN.md](../guides/apps/heart-rate-dde6e8f7/DESIGN.md)
+**Reference 2055220638** · [Read DESIGN.md](../guides/references/2055220638/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4"><img src="../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-heart-rate-dde6e8f7.md"><strong>Heart Rate</strong></a><br><a href="../browse/shots-18.md#entry-0635">Apple Heart Rate Pulse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4"><img src="../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-heart-rate-dde6e8f7.md"><strong>Heart Rate</strong></a><br><a href="../browse/shots-18.md#entry-1437312329">Apple Heart Rate Pulse Animation</a></td></tr>
 </table>
 

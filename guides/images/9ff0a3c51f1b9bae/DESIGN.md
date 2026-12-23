@@ -1,4 +1,4 @@
-# Motion 196 · Circuit by The Collected Works · Poster
+# Motion 4273533652 · Circuit by The Collected Works · Poster
 
 <img src="../../../library/by-app/Circuit/motion/196-circuit-by-the-collected-works/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 196 · Circuit by The Collected Works](../../motion/196/DESIGN.md)
+- Poster · [Motion 4273533652 · Circuit by The Collected Works](../../references/4273533652/DESIGN.md)
 
 Built around a distinctive &#x27;Circuit @ [City]&#x27; pill badge and an energetic palette of deep green, mint, and safety orange, the identity frames on-demand electric transit as both civic and contemporary. Motion centers on a stepped destination roll that indexes service hubs, contrasted against continuous studio turntable rotations of the vehicle fleet and breezy live-action drive-bys.
 

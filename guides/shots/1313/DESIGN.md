@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1313)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1028090405)
 
-# Shots 1313 · Honk True or False Game Shake for Feedback Interaction
+# Shots 1028090405 · Honk True or False Game Shake for Feedback Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1313-honk-true-or-false-game-shake-for-feedback-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1313-honk-true-or-false-game-shake-for-feedback-interaction/video.mp4)
 

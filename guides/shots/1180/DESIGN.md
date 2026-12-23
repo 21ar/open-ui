@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1180)
+[Open UI](../../../README.md) · [Polaroid](../../apps/polaroid-31795d24/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1334787506)
 
-# Shots 1180 · Polaroid Self Timer Circular Slider Interaction
+# Shots 1334787506 · Polaroid Self Timer Circular Slider Interaction
 
 [<img src="../../../library/by-app/Polaroid/shots/1180-polaroid-self-timer-circular-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Polaroid/shots/1180-polaroid-self-timer-circular-slider-interaction/video.mp4)
 

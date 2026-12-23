@@ -10,8 +10,8 @@
 
 - App or product icon · [FreeGame](../../apps/freegame-57b8a6d4/DESIGN.md)
 - App or product icon · [Meadowell](../../apps/meadowell-b6cec698/DESIGN.md)
-- Supporting image · [Motion 157 · Meadowell by TinyWins](../../motion/157/DESIGN.md)
-- Supporting image · [Motion 132 · FreeGame by TinyWins](../../motion/132/DESIGN.md)
-- Supporting image · [Motion 130 · Tony Robbins by TinyWins](../../motion/130/DESIGN.md)
+- Supporting image · [Motion 4492358516 · Meadowell by TinyWins](../../references/4492358516/DESIGN.md)
+- Supporting image · [Motion 4880680191 · FreeGame by TinyWins](../../references/4880680191/DESIGN.md)
+- Supporting image · [Motion 4898784912 · Tony Robbins by TinyWins](../../references/4898784912/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,4 +1,4 @@
-# App Sites 004 · Skiper UI Accordion Interaction · Poster
+# App Sites 3474951791 · Skiper UI Accordion Interaction · Poster
 
 <img src="../../../library/by-app/Skiper%20UI/appsites/004-skiper-ui-accordion-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 004 · Skiper UI Accordion Interaction](../../appsites/004/DESIGN.md)
+- Poster · [App Sites 3474951791 · Skiper UI Accordion Interaction](../../references/3474951791/DESIGN.md)
 
 A clean mobile UI accordion list where tapping or selecting an item expands its content area vertically while collapsing any previously open item. The motion uses fluid height layout transitions accompanied by chevron rotation and subtle fade-in of descriptive body copy.
 

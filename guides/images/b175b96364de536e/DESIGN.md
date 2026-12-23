@@ -1,4 +1,4 @@
-# Shots 0671 · Apple Torch Interaction · Poster
+# Shots 1777971264 · Apple Torch Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/0671-apple-torch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0671 · Apple Torch Interaction](../../shots/0671/DESIGN.md)
+- Poster · [Shots 1777971264 · Apple Torch Interaction](../../references/1777971264/DESIGN.md)
 
 This interaction showcases the iOS flashlight control within the Dynamic Island interface. Tapping toggles the flashlight on and off, accompanied by a fluid spring animation that expands or collapses a glowing light beam. Dragging or scrubbing horizontally adjusts the beam&#x27;s width, while dragging vertically alters its brightness. The light beam shape morphs dynamically in real-time, paired with a curved arc slider that scales to match the beam&#x27;s width, providing highly responsive and tactile visual feedback.
 

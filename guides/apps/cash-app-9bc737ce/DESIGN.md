@@ -8,6 +8,8 @@
 
 Cash App is a finance tool for sending money, buying bitcoin, and managing a debit card. Tapping screen elements triggers direct state changes and subtle authentication feedback.
 
+**OpenUI reference:** 2858088679
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 10.03 s
@@ -16,25 +18,25 @@ Cash App is a finance tool for sending money, buying bitcoin, and managing a deb
 
 ## Input and response
 
-- [App Sites 033](../../appsites/033/DESIGN.md) · On Cash App&#x27;s brand website (design.cash.app), scrolling through the page seamlessly translates a rich grid of mixed-media brand assets, icons, interactive widgets, and artwork up and down the screen.
-- [App Sites 037](../../appsites/037/DESIGN.md) · On design.cash.app, scrolling vertically navigates through a stack of custom Cash App debit cards.
-- [Shots 2182](../../shots/2182/DESIGN.md) · Tapping the card lock button dims the card surface and displays a centered lock badge.
+- [App Sites 3197234573](../../references/3197234573/DESIGN.md) · On Cash App&#x27;s brand website (design.cash.app), scrolling through the page seamlessly translates a rich grid of mixed-media brand assets, icons, interactive widgets, and artwork up and down the screen.
+- [App Sites 3213771819](../../references/3213771819/DESIGN.md) · On design.cash.app, scrolling vertically navigates through a stack of custom Cash App debit cards.
+- [Shots 1183069635](../../references/1183069635/DESIGN.md) · Tapping the card lock button dims the card surface and displays a centered lock badge.
 
 ## Patterns to study
 
-### [Cash App](../../motion/061/DESIGN.md)
+### [Cash App](../../references/4010567736/DESIGN.md)
 
 [<img src="../../../library/by-app/Cash%20App/motion/061-cash-app/image-1.png" width="184" alt="Reference">](../../../library/by-app/Cash%20App/motion/061-cash-app/video.mp4)
 
 Cash App showcases personalized card designs rotating seamlessly in 3D space alongside kinetic typography and fluid $ symbol variations. High-contrast neon green and black palettes pair with fast-paced visual cuts to highlight continuous financial customization.
 
-### [Cash App Lock Card Interaction](../../shots/2182/DESIGN.md)
+### [Cash App Lock Card Interaction](../../references/1183069635/DESIGN.md)
 
 [<img src="../../../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4)
 
 Tapping the card lock button dims the card surface and displays a centered lock badge. Simultaneously, the iOS Dynamic Island expands into a circular progress spinner that completes with a green checkmark icon, confirming the security state change before restoring the card view.
 
-### [Cash App Canvas Scroll Interaction](../../appsites/033/DESIGN.md)
+### [Cash App Canvas Scroll Interaction](../../references/3197234573/DESIGN.md)
 
 [<img src="../../../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4)
 
@@ -52,7 +54,7 @@ Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#FAFAFA`
 
 ## All examples
 
-- [Shots 2182 · Cash App Lock Card Interaction](../../shots/2182/DESIGN.md) · [Video](../../../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4)
-- [App Sites 037 · Cash App 3D Card Spin on Scroll Interaction](../../appsites/037/DESIGN.md) · [Video](../../../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4)
-- [App Sites 033 · Cash App Canvas Scroll Interaction](../../appsites/033/DESIGN.md) · [Video](../../../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4)
-- [Motion 061 · Cash App](../../motion/061/DESIGN.md) · [Video](../../../library/by-app/Cash%20App/motion/061-cash-app/video.mp4)
+- [Shots 1183069635 · Cash App Lock Card Interaction](../../references/1183069635/DESIGN.md) · [Video](../../../library/by-app/Cash%20App/shots/2182-cash-app-lock-card-interaction/video.mp4)
+- [App Sites 3213771819 · Cash App 3D Card Spin on Scroll Interaction](../../references/3213771819/DESIGN.md) · [Video](../../../library/by-app/Cash%20App/appsites/037-cash-app-3d-card-spin-on-scroll-interaction/video.mp4)
+- [App Sites 3197234573 · Cash App Canvas Scroll Interaction](../../references/3197234573/DESIGN.md) · [Video](../../../library/by-app/Cash%20App/appsites/033-cash-app-canvas-scroll-interaction/video.mp4)
+- [Motion 4010567736 · Cash App](../../references/4010567736/DESIGN.md) · [Video](../../../library/by-app/Cash%20App/motion/061-cash-app/video.mp4)

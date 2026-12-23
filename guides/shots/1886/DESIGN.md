@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1886)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1385991072)
 
-# Shots 1886 · CRED Order Purchased Offer Card Expand Interaction
+# Shots 1385991072 · CRED Order Purchased Offer Card Expand Interaction
 
 [<img src="../../../library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1886-cred-order-purchased-offer-card-expand-interaction/video.mp4)
 

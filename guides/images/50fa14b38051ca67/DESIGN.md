@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Digs](../../apps/digs-ca304276/DESIGN.md)
-- Supporting image · [Motion 006 · Digs by Saint Urbain](../../motion/006/DESIGN.md)
+- Supporting image · [Motion 4840683733 · Digs by Saint Urbain](../../references/4840683733/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

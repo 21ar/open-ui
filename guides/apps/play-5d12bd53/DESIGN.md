@@ -8,6 +8,8 @@
 
 Play is a design tool for creators to build mobile interfaces directly on their phones. Its interactions rely on edge swipes, canvas scaling, and gyroscope tilt effects that respond to physical movement with spring physics.
 
+**OpenUI reference:** 2522779561
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 15.06 s
@@ -16,24 +18,24 @@ Drag (3) · Swipe (3) · Card (2) · Grow (2) · Shrink (2) · Spring Physics (2
 
 ## Input and response
 
-- [Shots 0203](../../shots/0203/DESIGN.md) · As the user drags the slider handle, a green pill-shaped tooltip badge floats directly above the handle, dynamically updating its text or numerical value in real-time.
-- [Shots 1446](../../shots/1446/DESIGN.md) · A hand cursor performs a series of swipes, left, center, and right, on a stylized phone graphic.
+- [Shots 1467686379](../../references/1467686379/DESIGN.md) · As the user drags the slider handle, a green pill-shaped tooltip badge floats directly above the handle, dynamically updating its text or numerical value in real-time.
+- [Shots 1285734569](../../references/1285734569/DESIGN.md) · A hand cursor performs a series of swipes, left, center, and right, on a stylized phone graphic.
 
 ## Patterns to study
 
-### [Play Editor Welcome Gesture Animation](../../shots/1446/DESIGN.md)
+### [Play Editor Welcome Gesture Animation](../../references/1285734569/DESIGN.md)
 
 [<img src="../../../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4)
 
 This onboarding sequence uses an animated illustration to teach users how to navigate the app&#x27;s editor. A hand cursor performs a series of swipes, left, center, and right, on a stylized phone graphic. As the hand swipes, the internal components of the phone illustration, representing layers and pages, slide and snap into place using spring physics. A progress bar at the bottom tracks the tutorial steps while instructional text updates to guide the user. The motion is fluid and educational, using visual cues to bridge the gap between abstract gestures and UI behavior.
 
-### [Play Swipe to Add and View Layers](../../shots/0200/DESIGN.md)
+### [Play Swipe to Add and View Layers](../../references/1411490498/DESIGN.md)
 
 [<img src="../../../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/image-0.png" width="184" alt="Reference">](../../../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4)
 
 In this mobile design editor, swiping from the right edge of the screen scales down and shifts the main canvas to the left, revealing a comprehensive Add component menu. Swiping from the left edge performs a symmetrical transition, scaling and shifting the canvas to the right to reveal the Layers panel. The transition features a highly responsive spring animation where the canvas morphs into a smaller preview card, maintaining context while maximizing space for the utility panels.
 
-### [Play Spatial Card Gyroscope](../../shots/0593/DESIGN.md)
+### [Play Spatial Card Gyroscope](../../references/1805503993/DESIGN.md)
 
 [<img src="../../../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/image-0.png" width="184" alt="Reference">](../../../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4)
 
@@ -51,7 +53,7 @@ Frequently sampled colors across the clips include `#222023` `#FDFDFD` `#151417`
 
 ## All examples
 
-- [Shots 1446 · Play Editor Welcome Gesture Animation](../../shots/1446/DESIGN.md) · [Video](../../../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4)
-- [Shots 0593 · Play Spatial Card Gyroscope](../../shots/0593/DESIGN.md) · [Video](../../../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4)
-- [Shots 0203 · Play Page Settings Slider](../../shots/0203/DESIGN.md) · [Video](../../../library/by-app/Play/shots/0203-play-page-settings-slider/video.mp4)
-- [Shots 0200 · Play Swipe to Add and View Layers](../../shots/0200/DESIGN.md) · [Video](../../../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4)
+- [Shots 1285734569 · Play Editor Welcome Gesture Animation](../../references/1285734569/DESIGN.md) · [Video](../../../library/by-app/Play/shots/1446-play-editor-welcome-gesture-animation/video.mp4)
+- [Shots 1805503993 · Play Spatial Card Gyroscope](../../references/1805503993/DESIGN.md) · [Video](../../../library/by-app/Play/shots/0593-play-spatial-card-gyroscope/video.mp4)
+- [Shots 1467686379 · Play Page Settings Slider](../../references/1467686379/DESIGN.md) · [Video](../../../library/by-app/Play/shots/0203-play-page-settings-slider/video.mp4)
+- [Shots 1411490498 · Play Swipe to Add and View Layers](../../references/1411490498/DESIGN.md) · [Video](../../../library/by-app/Play/shots/0200-play-swipe-to-add-and-view-layers/video.mp4)

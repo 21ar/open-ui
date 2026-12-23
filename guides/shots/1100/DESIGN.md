@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1100)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1912445398)
 
-# Shots 1100 · Bevel Onboarding Continue Page Transition
+# Shots 1912445398 · Bevel Onboarding Continue Page Transition
 
 [<img src="../../../library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/1100-bevel-onboarding-continue-page-transition/video.mp4)
 

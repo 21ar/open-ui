@@ -8,6 +8,8 @@
 
 Bear is a text editor for writers, professionals, and students to take notes, write journals, and organize tasks. The interface uses a tactile pull-down gesture to reveal a search icon before sliding up a search bar and keyboard from the bottom.
 
+**OpenUI reference:** 2777764125
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.87 s
@@ -16,11 +18,11 @@ Color (1) · Drag (1) · Grow (1) · Icon (1) · Input (1) · Pull (1) · Reveal
 
 ## Input and response
 
-- [Shots 0679](../../shots/0679/DESIGN.md) · In the Bear app, pulling down on a note triggers a search interface.
+- [Shots 1841361384](../../references/1841361384/DESIGN.md) · In the Bear app, pulling down on a note triggers a search interface.
 
 ## Patterns to study
 
-### [Bear Pull Down to Search Interaction](../../shots/0679/DESIGN.md)
+### [Bear Pull Down to Search Interaction](../../references/1841361384/DESIGN.md)
 
 [<img src="../../../library/by-app/Bear/shots/0679-bear-pull-down-to-search-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Bear/shots/0679-bear-pull-down-to-search-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#DAD8D8` `#EEEDED`
 
 ## All examples
 
-- [Shots 0679 · Bear Pull Down to Search Interaction](../../shots/0679/DESIGN.md) · [Video](../../../library/by-app/Bear/shots/0679-bear-pull-down-to-search-interaction/video.mp4)
+- [Shots 1841361384 · Bear Pull Down to Search Interaction](../../references/1841361384/DESIGN.md) · [Video](../../../library/by-app/Bear/shots/0679-bear-pull-down-to-search-interaction/video.mp4)

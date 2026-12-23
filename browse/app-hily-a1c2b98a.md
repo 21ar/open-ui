@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Hily/motion/154-hily-by-o0/video.mp4"><img src="../library/by-app/Hily/motion/154-hily-by-o0/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-hily-a1c2b98a.md"><strong>Hily</strong></a><br><a href="../browse/motion-6.md#entry-154">Hily by O0</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Hily/motion/154-hily-by-o0/video.mp4"><img src="../library/by-app/Hily/motion/154-hily-by-o0/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-hily-a1c2b98a.md"><strong>Hily</strong></a><br><a href="../browse/motion-6.md#entry-4096410236">Hily by O0</a></td></tr>
 </table>
 

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4"><img src="../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-todd-hamilton-e0610c8d.md"><strong>Todd Hamilton</strong></a><br><a href="../browse/appsites.md#entry-034">Todd Hamilton Retro Mac Page Zoom Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/video.mp4"><img src="../library/by-app/Todd%20Hamilton/appsites/034-todd-hamilton-retro-mac-page-zoom-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-todd-hamilton-e0610c8d.md"><strong>Todd Hamilton</strong></a><br><a href="../browse/appsites.md#entry-3275713340">Todd Hamilton Retro Mac Page Zoom Interaction</a></td></tr>
 </table>
 

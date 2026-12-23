@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Headspace](../../apps/headspace-96e62a2b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1013)
+[Open UI](../../../README.md) · [Headspace](../../apps/headspace-96e62a2b/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1091627124)
 
-# Shots 1013 · Headspace Getting Started Video Sequence
+# Shots 1091627124 · Headspace Getting Started Video Sequence
 
 [<img src="../../../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/image-0.png" width="260" alt="Reference">](../../../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4)
 

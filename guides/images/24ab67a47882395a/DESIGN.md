@@ -1,4 +1,4 @@
-# Shots 1351 · Cobot Get Started Value Props Carousel Swipe Interaction · Poster
+# Shots 1050602659 · Cobot Get Started Value Props Carousel Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Cobot/shots/1351-cobot-get-started-value-props-carousel-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1351 · Cobot Get Started Value Props Carousel Swipe Interaction](../../shots/1351/DESIGN.md)
+- Poster · [Shots 1050602659 · Cobot Get Started Value Props Carousel Swipe Interaction](../../references/1050602659/DESIGN.md)
 
 The onboarding sequence begins with a glossy 3D metallic logo animating above a Continue button. Tapping through or swiping transitions the screen into a value proposition carousel showcasing Tasks, Chat, and Library feature cards. Each card transition features smooth horizontal sliding, staggered text fade-ins, and soft icon updates. Upon reaching the end, tapping the action button opens a high-contrast blueprint-style modal setting expectations for upcoming features.
 

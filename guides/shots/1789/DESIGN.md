@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1789)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1247123667)
 
-# Shots 1789 · Duolingo Friends Streak Celebration Emoji Scale Sheet Animation
+# Shots 1247123667 · Duolingo Friends Streak Celebration Emoji Scale Sheet Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1789-duolingo-friends-streak-celebration-emoji-scale-sheet-animation/video.mp4)
 

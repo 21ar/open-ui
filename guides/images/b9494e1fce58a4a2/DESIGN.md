@@ -1,4 +1,4 @@
-# Shots 1661 · TikTok Background Color Pulse Change on Tap Interaction · Poster
+# Shots 1124640381 · TikTok Background Color Pulse Change on Tap Interaction · Poster
 
 <img src="../../../library/by-app/TikTok/shots/1661-tiktok-background-color-pulse-change-on-tap-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1661 · TikTok Background Color Pulse Change on Tap Interaction](../../shots/1661/DESIGN.md)
+- Poster · [Shots 1124640381 · TikTok Background Color Pulse Change on Tap Interaction](../../references/1124640381/DESIGN.md)
 
 Tapping the background of the QR code screen triggers a smooth, radial color transition. A new vibrant gradient expands outwards, seamlessly blending and replacing the previous color palette. The motion is soft and fluid, creating a delightful, playful, and interactive customization experience without distracting from the central QR code card.
 

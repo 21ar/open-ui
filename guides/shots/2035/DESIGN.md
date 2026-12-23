@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2035)
+[Open UI](../../../README.md) · [WhatsApp](../../apps/whatsapp-b336fc55/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1522811099)
 
-# Shots 2035 · WhatsApp Usernames Features Intro Illustration Animation
+# Shots 1522811099 · WhatsApp Usernames Features Intro Illustration Animation
 
 [<img src="../../../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/WhatsApp/shots/2035-whatsapp-usernames-features-intro-illustration-animation/video.mp4)
 

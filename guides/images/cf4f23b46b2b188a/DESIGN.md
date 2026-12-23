@@ -1,4 +1,4 @@
-# Motion 098 · Dough Eyes by Love and Money · Poster
+# Motion 4963435899 · Dough Eyes by Love and Money · Poster
 
 <img src="../../../library/by-app/Dough%20Eyes/motion/098-dough-eyes-by-loveandmoney/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 098 · Dough Eyes by Love and Money](../../motion/098/DESIGN.md)
+- Poster · [Motion 4963435899 · Dough Eyes by Love and Money](../../references/4963435899/DESIGN.md)
 
 This brand identity showcase highlights a custom display typeface with organic, melting letterforms that assemble through a staggered reveal. The visual system is extended to physical products like acrylic keychains and die-cut stickers, utilizing a warm, appetizing palette of deep red, vibrant orange, and doughy cream to create a whimsical, character-driven brand.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0332)
+[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1542722999)
 
-# Shots 0332 · Duolingo ABC Reaction
+# Shots 1542722999 · Duolingo ABC Reaction
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/video.mp4)
 

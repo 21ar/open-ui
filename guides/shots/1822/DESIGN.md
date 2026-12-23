@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1822)
+[Open UI](../../../README.md) · [Quartr](../../apps/quartr-c6ae5f53/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1843614415)
 
-# Shots 1822 · Quartr Chapter Progress Fill Interaction
+# Shots 1843614415 · Quartr Chapter Progress Fill Interaction
 
 [<img src="../../../library/by-app/Quartr/shots/1822-quartr-chapter-progress-fill-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Quartr/shots/1822-quartr-chapter-progress-fill-interaction/video.mp4)
 

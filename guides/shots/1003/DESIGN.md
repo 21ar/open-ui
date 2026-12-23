@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1003)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1959978224)
 
-# Shots 1003 · Gentler Streak Pause Wellbeing Sad Reaction
+# Shots 1959978224 · Gentler Streak Pause Wellbeing Sad Reaction
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/1003-gentler-streak-pause-wellbeing-sad-reaction/video.mp4)
 

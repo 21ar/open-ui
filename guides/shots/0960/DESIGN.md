@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0960)
+[Open UI](../../../README.md) · [Remy AI](../../apps/remy-ai-9254788b/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1881312909)
 
-# Shots 0960 · Remy AI Sleep Debt to Energy Hours Bubble Animation
+# Shots 1881312909 · Remy AI Sleep Debt to Energy Hours Bubble Animation
 
 [<img src="../../../library/by-app/Remy%20AI/shots/0960-remy-ai-sleep-debt-to-energy-hours-bubble-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Remy%20AI/shots/0960-remy-ai-sleep-debt-to-energy-hours-bubble-animation/video.mp4)
 

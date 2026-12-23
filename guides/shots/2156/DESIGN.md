@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-2156)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1331000747)
 
-# Shots 2156 · Duolingo Year in Review Learning Minutes Card Animation
+# Shots 1331000747 · Duolingo Year in Review Learning Minutes Card Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2156-duolingo-year-in-review-learning-minutes-card-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0961 · Remy AI Analysis Chat Interaction · Poster
+# Shots 1715697715 · Remy AI Analysis Chat Interaction · Poster
 
 <img src="../../../library/by-app/Remy%20AI/shots/0961-remy-ai-analysis-chat-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0961 · Remy AI Analysis Chat Interaction](../../shots/0961/DESIGN.md)
+- Poster · [Shots 1715697715 · Remy AI Analysis Chat Interaction](../../references/1715697715/DESIGN.md)
 
 Tapping &#x27;Start the analysis&#x27; triggers a staggered, automated reveal of sleep data. Message bubbles, line graphs, and stats cards slide up and fade in sequentially while the screen auto-scrolls to keep new content in focus.
 

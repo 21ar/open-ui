@@ -1,4 +1,4 @@
-# App Sites 041 · Shopify Winter 26 Text Animation · Poster
+# App Sites 3799672752 · Shopify Winter 26 Text Animation · Poster
 
 <img src="../../../library/by-app/Shopify%20Winter%2026/appsites/041-shopify-winter-26-text-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 041 · Shopify Winter 26 Text Animation](../../appsites/041/DESIGN.md)
+- Poster · [App Sites 3799672752 · Shopify Winter 26 Text Animation](../../references/3799672752/DESIGN.md)
 
 In this promotional hero screen for Shopify Editions Winter &#x27;26, the headline text dynamically expands from &#x27;The Edition&#x27; to &#x27;The Ren//ssance Edition&#x27;. As &#x27;Ren//ssance&#x27; pushes into place, a vertical list of sub-navigation items (Sideskick, Agentic, B2B, POS, Marketing, Checkout, Operations, Shop app) staggers into view below with fluid opacity and positioning transitions against a classical visual backdrop.
 

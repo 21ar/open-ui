@@ -1,4 +1,4 @@
-# Shots 1049 · Stompers Add Widget Setup · Poster
+# Shots 1867714047 · Stompers Add Widget Setup · Poster
 
 <img src="../../../library/by-app/Stompers/shots/1049-stompers-add-widget-setup/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1049 · Stompers Add Widget Setup](../../shots/1049/DESIGN.md)
+- Poster · [Shots 1867714047 · Stompers Add Widget Setup](../../references/1867714047/DESIGN.md)
 
 This onboarding flow guides users through setting up a home screen widget. Tapping the &#x27;Continue&#x27; button triggers a smooth horizontal slide and crossfade transition to the next step. Each step features a custom animated illustration: the first shows a static widget preview, the second mimics the iOS home screen jiggle mode with wiggling icons, the third zooms in on the top-left &#x27;+&#x27; button, and the fourth simulates typing &#x27;Stompers&#x27; in the widget search bar. The sequential progression uses clean, fast transitions to make the setup process feel intuitive and easy to follow.
 

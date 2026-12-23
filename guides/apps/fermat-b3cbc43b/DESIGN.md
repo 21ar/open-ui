@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Fermat by Office of Overview](../../motion/174/DESIGN.md)
+### [Fermat by Office of Overview](../../references/4650652686/DESIGN.md)
 
 [<img src="../../../library/by-app/Fermat/motion/174-fermat-by-office-of-overview/image-2.png" width="184" alt="Reference">](../../../library/by-app/Fermat/motion/174-fermat-by-office-of-overview/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#171514` `#EDEFEF` `#151211`
 
 ## All examples
 
-- [Motion 174 · Fermat by Office of Overview](../../motion/174/DESIGN.md) · [Video](../../../library/by-app/Fermat/motion/174-fermat-by-office-of-overview/video.mp4)
+- [Motion 4650652686 · Fermat by Office of Overview](../../references/4650652686/DESIGN.md) · [Video](../../../library/by-app/Fermat/motion/174-fermat-by-office-of-overview/video.mp4)

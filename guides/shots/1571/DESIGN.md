@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1571)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1176461381)
 
-# Shots 1571 · CRED Invite Members Animation
+# Shots 1176461381 · CRED Invite Members Animation
 
 [<img src="../../../library/by-app/CRED/shots/1571-cred-invite-members-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1571-cred-invite-members-animation/video.mp4)
 

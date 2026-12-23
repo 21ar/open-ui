@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/video.mp4"><img src="../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cathay-pacific-f4398140.md"><strong>Cathay Pacific</strong></a><br><a href="../browse/shots-72.md#entry-1203">Cathay Pacific Scan Passport Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4"><img src="../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lg-thinq-a5512c49.md"><strong>LG ThinQ</strong></a><br><a href="../browse/shots-72.md#entry-1204">LG ThinQ Remote Drag Coachmark Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/1205-jupiter-10-scale-feedback-interaction/video.mp4"><img src="../library/by-app/Jupiter/shots/1205-jupiter-10-scale-feedback-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-72.md#entry-1205">Jupiter 10 Scale Feedback Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/video.mp4"><img src="../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-72.md#entry-1207">Queue Update Button Shimmer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/video.mp4"><img src="../library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-72.md#entry-1213">Sudoku Board Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1222-family-accounts-mascot-animation/video.mp4"><img src="../library/by-app/Family/shots/1222-family-accounts-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-72.md#entry-1222">Family Accounts Mascot Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1221-sudoku-daily-reminder-time-picker-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1221-sudoku-daily-reminder-time-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-72.md#entry-1221">Sudoku Daily Reminder Time Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Toss/shots/1220-toss-otp-successful-animation/video.mp4"><img src="../library/by-app/Toss/shots/1220-toss-otp-successful-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-toss-94a4ce7d.md"><strong>Toss</strong></a><br><a href="../browse/shots-72.md#entry-1220">Toss OTP Successful Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-72.md#entry-1214">Sudoku Learn to Play Onboarding Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/video.mp4"><img src="../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1219">CapWords Onboarding Capture Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/video.mp4"><img src="../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1215">CapWords Swipe Cards Gesture Tip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1218-sudoku-level-picker-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1218-sudoku-level-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-72.md#entry-1218">Sudoku Level Picker Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/video.mp4"><img src="../library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1217">CapWords Intro Dots Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/video.mp4"><img src="../library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1223">CapWords Feature Sheet Card Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1225-capwords-splash/video.mp4"><img src="../library/by-app/CapWords/shots/1225-capwords-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1225">CapWords Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/video.mp4"><img src="../library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1226">CapWords Snap Mask Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/video.mp4"><img src="../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-72.md#entry-1228">Zero Fasting Setup Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-72.md#entry-1230">Starbucks Kenya Theme Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-72.md#entry-1241">Starbucks India Estates Theme Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-72.md#entry-1231">Starbucks Italian Theme Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-72.md#entry-1232">Starbucks Sumatra Theme Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/video.mp4"><img src="../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-72.md#entry-1233">Abode Shuffle Names Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/video.mp4"><img src="../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-72.md#entry-1242">Abode Tap to Create Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4"><img src="../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-72.md#entry-1234">Abode Theme Picker Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/video.mp4"><img src="../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cathay-pacific-f4398140.md"><strong>Cathay Pacific</strong></a><br><a href="../browse/shots-72.md#entry-1159151982">Cathay Pacific Scan Passport Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4"><img src="../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lg-thinq-a5512c49.md"><strong>LG ThinQ</strong></a><br><a href="../browse/shots-72.md#entry-1391931485">LG ThinQ Remote Drag Coachmark Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/1205-jupiter-10-scale-feedback-interaction/video.mp4"><img src="../library/by-app/Jupiter/shots/1205-jupiter-10-scale-feedback-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-72.md#entry-1309555990">Jupiter 10 Scale Feedback Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/video.mp4"><img src="../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-72.md#entry-1010749802">Queue Update Button Shimmer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/video.mp4"><img src="../library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-72.md#entry-1056271344">Sudoku Board Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1222-family-accounts-mascot-animation/video.mp4"><img src="../library/by-app/Family/shots/1222-family-accounts-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-72.md#entry-1699324748">Family Accounts Mascot Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1221-sudoku-daily-reminder-time-picker-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1221-sudoku-daily-reminder-time-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-72.md#entry-1765289078">Sudoku Daily Reminder Time Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Toss/shots/1220-toss-otp-successful-animation/video.mp4"><img src="../library/by-app/Toss/shots/1220-toss-otp-successful-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-toss-94a4ce7d.md"><strong>Toss</strong></a><br><a href="../browse/shots-72.md#entry-1625659006">Toss OTP Successful Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-72.md#entry-1898659903">Sudoku Learn to Play Onboarding Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/video.mp4"><img src="../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1330714692">CapWords Onboarding Capture Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/video.mp4"><img src="../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1067419187">CapWords Swipe Cards Gesture Tip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1218-sudoku-level-picker-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1218-sudoku-level-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-72.md#entry-1711195258">Sudoku Level Picker Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/video.mp4"><img src="../library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1876701575">CapWords Intro Dots Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/video.mp4"><img src="../library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1936985035">CapWords Feature Sheet Card Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1225-capwords-splash/video.mp4"><img src="../library/by-app/CapWords/shots/1225-capwords-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1138712057">CapWords Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/video.mp4"><img src="../library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-capwords-1bd62ca5.md"><strong>CapWords</strong></a><br><a href="../browse/shots-72.md#entry-1123114046">CapWords Snap Mask Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/video.mp4"><img src="../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zero-afc6c457.md"><strong>Zero</strong></a><br><a href="../browse/shots-72.md#entry-1598232294">Zero Fasting Setup Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-72.md#entry-1196617290">Starbucks Kenya Theme Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-72.md#entry-1099390711">Starbucks India Estates Theme Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-72.md#entry-1208751768">Starbucks Italian Theme Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/video.mp4"><img src="../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-starbucks-cb232a7a.md"><strong>Starbucks</strong></a><br><a href="../browse/shots-72.md#entry-1786433659">Starbucks Sumatra Theme Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/video.mp4"><img src="../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-72.md#entry-1019682318">Abode Shuffle Names Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/video.mp4"><img src="../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-72.md#entry-1794444263">Abode Tap to Create Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4"><img src="../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-72.md#entry-1831620286">Abode Theme Picker Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [69](shots-69.md)　 [70](shots-70.md)　 [71](shots-71.md)　 **72**　 [73](shots-73.md)　 [74](shots-74.md)　 [75](shots-75.md)　 [91](shots-91.md)
 
-## Entry 1203
+<a id="entry-1203"></a>
+## Entry 1159151982
 
 **Cathay Pacific Scan Passport Animation**　 ·　 [Play video](../library/by-app/Cathay%20Pacific/shots/1203-cathay-pacific-scan-passport-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1203/DESIGN.md) · [App design](../guides/apps/cathay-pacific-f4398140/DESIGN.md)
+[Design guide](../guides/references/1159151982/DESIGN.md) · [App design](../guides/apps/cathay-pacific-f4398140/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cathay Pacific Scan Passport Animation” for my current project. Read Shots ID 1203 in library/index/shots.json and inspect library/by-app/Cathay Pacific/shots/1203-cathay-pacific-scan-passport-animation/video.mp4. Review guides/shots/1203/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cathay Pacific Scan Passport Animation” for my current project. Look up OpenUI reference 1159151982 in library/index/shots.json and inspect library/by-app/Cathay Pacific/shots/1203-cathay-pacific-scan-passport-animation/video.mp4. Review guides/references/1159151982/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This onboarding screen features a looping vector illustration demonstrating the 
 
 </details>
 
-## Entry 1204
+<a id="entry-1204"></a>
+## Entry 1391931485
 
 **LG ThinQ Remote Drag Coachmark Animation**　 ·　 [Play video](../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/1204/DESIGN.md) · [App design](../guides/apps/lg-thinq-a5512c49/DESIGN.md)
+[Design guide](../guides/references/1391931485/DESIGN.md) · [App design](../guides/apps/lg-thinq-a5512c49/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LG ThinQ Remote Drag Coachmark Animation” for my current project. Read Shots ID 1204 in library/index/shots.json and inspect library/by-app/LG ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4. Review guides/shots/1204/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LG ThinQ Remote Drag Coachmark Animation” for my current project. Look up OpenUI reference 1391931485 in library/index/shots.json and inspect library/by-app/LG ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4. Review guides/references/1391931485/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ An onboarding coachmark card displays a 3D hand illustration that loops a horizo
 
 </details>
 
-## Entry 1205
+<a id="entry-1205"></a>
+## Entry 1309555990
 
 **Jupiter 10 Scale Feedback Interaction**　 ·　 [Play video](../library/by-app/Jupiter/shots/1205-jupiter-10-scale-feedback-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.7 s
 
-[Design guide](../guides/shots/1205/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
+[Design guide](../guides/references/1309555990/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter 10 Scale Feedback Interaction” for my current project. Read Shots ID 1205 in library/index/shots.json and inspect library/by-app/Jupiter/shots/1205-jupiter-10-scale-feedback-interaction/video.mp4. Review guides/shots/1205/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter 10 Scale Feedback Interaction” for my current project. Look up OpenUI reference 1309555990 in library/index/shots.json and inspect library/by-app/Jupiter/shots/1205-jupiter-10-scale-feedback-interaction/video.mp4. Review guides/references/1309555990/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction showcases a Net Promoter Score (NPS) feedback form housed in a 
 
 </details>
 
-## Entry 1207
+<a id="entry-1207"></a>
+## Entry 1010749802
 
 **Queue Update Button Shimmer Animation**　 ·　 [Play video](../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/1207/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1010749802/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Update Button Shimmer Animation” for my current project. Read Shots ID 1207 in library/index/shots.json and inspect library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/video.mp4. Review guides/shots/1207/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Update Button Shimmer Animation” for my current project. Look up OpenUI reference 1010749802 in library/index/shots.json and inspect library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/video.mp4. Review guides/references/1010749802/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ An idle animation on a pill-shaped blue &#x27;Update&#x27; button where a soft, 
 
 </details>
 
-## Entry 1213
+<a id="entry-1213"></a>
+## Entry 1056271344
 
 **Sudoku Board Intro Animation**　 ·　 [Play video](../library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1213/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
+[Design guide](../guides/references/1056271344/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Board Intro Animation” for my current project. Read Shots ID 1213 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/video.mp4. Review guides/shots/1213/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Board Intro Animation” for my current project. Look up OpenUI reference 1056271344 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/video.mp4. Review guides/references/1056271344/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon loading the onboarding screen, the Sudoku board&#x27;s numbers animate into
 
 </details>
 
-## Entry 1222
+<a id="entry-1222"></a>
+## Entry 1699324748
 
 **Family Accounts Mascot Animation**　 ·　 [Play video](../library/by-app/Family/shots/1222-family-accounts-mascot-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/1222/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1699324748/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Accounts Mascot Animation” for my current project. Read Shots ID 1222 in library/index/shots.json and inspect library/by-app/Family/shots/1222-family-accounts-mascot-animation/video.mp4. Review guides/shots/1222/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Accounts Mascot Animation” for my current project. Look up OpenUI reference 1699324748 in library/index/shots.json and inspect library/by-app/Family/shots/1222-family-accounts-mascot-animation/video.mp4. Review guides/references/1699324748/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction features a delightful idle animation loop designed for a featur
 
 </details>
 
-## Entry 1221
+<a id="entry-1221"></a>
+## Entry 1765289078
 
 **Sudoku Daily Reminder Time Picker Interaction**　 ·　 [Play video](../library/by-app/Sudoku/shots/1221-sudoku-daily-reminder-time-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.0 s
 
-[Design guide](../guides/shots/1221/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
+[Design guide](../guides/references/1765289078/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Daily Reminder Time Picker Interaction” for my current project. Read Shots ID 1221 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1221-sudoku-daily-reminder-time-picker-interaction/video.mp4. Review guides/shots/1221/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Daily Reminder Time Picker Interaction” for my current project. Look up OpenUI reference 1765289078 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1221-sudoku-daily-reminder-time-picker-interaction/video.mp4. Review guides/references/1765289078/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ This onboarding screen features a custom time picker for setting a daily reminde
 
 </details>
 
-## Entry 1220
+<a id="entry-1220"></a>
+## Entry 1625659006
 
 **Toss OTP Successful Animation**　 ·　 [Play video](../library/by-app/Toss/shots/1220-toss-otp-successful-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/1220/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
+[Design guide](../guides/references/1625659006/DESIGN.md) · [App design](../guides/apps/toss-94a4ce7d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Toss OTP Successful Animation” for my current project. Read Shots ID 1220 in library/index/shots.json and inspect library/by-app/Toss/shots/1220-toss-otp-successful-animation/video.mp4. Review guides/shots/1220/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Toss OTP Successful Animation” for my current project. Look up OpenUI reference 1625659006 in library/index/shots.json and inspect library/by-app/Toss/shots/1220-toss-otp-successful-animation/video.mp4. Review guides/references/1625659006/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ Speed, Accessibility
 
 </details>
 
-## Entry 1214
+<a id="entry-1214"></a>
+## Entry 1898659903
 
 **Sudoku Learn to Play Onboarding Interaction**　 ·　 [Play video](../library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 45.5 s
 
-[Design guide](../guides/shots/1214/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
+[Design guide](../guides/references/1898659903/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Learn to Play Onboarding Interaction” for my current project. Read Shots ID 1214 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/video.mp4. Review guides/shots/1214/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Learn to Play Onboarding Interaction” for my current project. Look up OpenUI reference 1898659903 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/video.mp4. Review guides/references/1898659903/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ This onboarding flow guides users through Sudoku basics. It uses animated highli
 
 </details>
 
-## Entry 1219
+<a id="entry-1219"></a>
+## Entry 1330714692
 
 **CapWords Onboarding Capture Interaction**　 ·　 [Play video](../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.9 s
 
-[Design guide](../guides/shots/1219/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/references/1330714692/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Onboarding Capture Interaction” for my current project. Read Shots ID 1219 in library/index/shots.json and inspect library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/video.mp4. Review guides/shots/1219/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Onboarding Capture Interaction” for my current project. Look up OpenUI reference 1330714692 in library/index/shots.json and inspect library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/video.mp4. Review guides/references/1330714692/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ This onboarding flow guides users through the app&#x27;s core value proposition.
 
 </details>
 
-## Entry 1215
+<a id="entry-1215"></a>
+## Entry 1067419187
 
 **CapWords Swipe Cards Gesture Tip Interaction**　 ·　 [Play video](../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.6 s
 
-[Design guide](../guides/shots/1215/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/references/1067419187/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Swipe Cards Gesture Tip Interaction” for my current project. Read Shots ID 1215 in library/index/shots.json and inspect library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/video.mp4. Review guides/shots/1215/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Swipe Cards Gesture Tip Interaction” for my current project. Look up OpenUI reference 1067419187 in library/index/shots.json and inspect library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/video.mp4. Review guides/references/1067419187/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This onboarding tutorial uses an animated hand cursor to guide users through the
 
 </details>
 
-## Entry 1218
+<a id="entry-1218"></a>
+## Entry 1711195258
 
 **Sudoku Level Picker Interaction**　 ·　 [Play video](../library/by-app/Sudoku/shots/1218-sudoku-level-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/1218/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
+[Design guide](../guides/references/1711195258/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Level Picker Interaction” for my current project. Read Shots ID 1218 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1218-sudoku-level-picker-interaction/video.mp4. Review guides/shots/1218/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Level Picker Interaction” for my current project. Look up OpenUI reference 1711195258 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1218-sudoku-level-picker-interaction/video.mp4. Review guides/references/1711195258/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ In this onboarding level selection screen, tapping any difficulty card triggers 
 
 </details>
 
-## Entry 1217
+<a id="entry-1217"></a>
+## Entry 1876701575
 
 **CapWords Intro Dots Animation**　 ·　 [Play video](../library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.3 s
 
-[Design guide](../guides/shots/1217/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/references/1876701575/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Intro Dots Animation” for my current project. Read Shots ID 1217 in library/index/shots.json and inspect library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/video.mp4. Review guides/shots/1217/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Intro Dots Animation” for my current project. Look up OpenUI reference 1876701575 in library/index/shots.json and inspect library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/video.mp4. Review guides/references/1876701575/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ Upon launching, a single green dot on a grid background ripples outward into a c
 
 </details>
 
-## Entry 1223
+<a id="entry-1223"></a>
+## Entry 1936985035
 
 **CapWords Feature Sheet Card Pop Animation**　 ·　 [Play video](../library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1223/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/references/1936985035/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Feature Sheet Card Pop Animation” for my current project. Read Shots ID 1223 in library/index/shots.json and inspect library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/video.mp4. Review guides/shots/1223/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Feature Sheet Card Pop Animation” for my current project. Look up OpenUI reference 1936985035 in library/index/shots.json and inspect library/by-app/CapWords/shots/1223-capwords-feature-sheet-card-pop-animation/video.mp4. Review guides/references/1936985035/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ Upon triggering the feature sheet, a bottom sheet slides up smoothly from the bo
 
 </details>
 
-## Entry 1225
+<a id="entry-1225"></a>
+## Entry 1138712057
 
 **CapWords Splash**　 ·　 [Play video](../library/by-app/CapWords/shots/1225-capwords-splash/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/1225/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/references/1138712057/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Splash” for my current project. Read Shots ID 1225 in library/index/shots.json and inspect library/by-app/CapWords/shots/1225-capwords-splash/video.mp4. Review guides/shots/1225/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Splash” for my current project. Look up OpenUI reference 1138712057 in library/index/shots.json and inspect library/by-app/CapWords/shots/1225-capwords-splash/video.mp4. Review guides/references/1138712057/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The app starts with a central line-art logo on a grid. The logo scales down and 
 
 </details>
 
-## Entry 1226
+<a id="entry-1226"></a>
+## Entry 1123114046
 
 **CapWords Snap Mask Interaction**　 ·　 [Play video](../library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/1226/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
+[Design guide](../guides/references/1123114046/DESIGN.md) · [App design](../guides/apps/capwords-1bd62ca5/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Snap Mask Interaction” for my current project. Read Shots ID 1226 in library/index/shots.json and inspect library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/video.mp4. Review guides/shots/1226/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CapWords Snap Mask Interaction” for my current project. Look up OpenUI reference 1123114046 in library/index/shots.json and inspect library/by-app/CapWords/shots/1226-capwords-snap-mask-interaction/video.mp4. Review guides/references/1123114046/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ Upon tapping the shutter button, the camera interface transitions into a selecti
 
 </details>
 
-## Entry 1228
+<a id="entry-1228"></a>
+## Entry 1598232294
 
 **Zero Fasting Setup Sequence Animation**　 ·　 [Play video](../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/1228/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
+[Design guide](../guides/references/1598232294/DESIGN.md) · [App design](../guides/apps/zero-afc6c457/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zero Fasting Setup Sequence Animation” for my current project. Read Shots ID 1228 in library/index/shots.json and inspect library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/video.mp4. Review guides/shots/1228/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zero Fasting Setup Sequence Animation” for my current project. Look up OpenUI reference 1598232294 in library/index/shots.json and inspect library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/video.mp4. Review guides/references/1598232294/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Upon entering the summary screen, the app sequentially reveals the user&#x27;s c
 
 </details>
 
-## Entry 1230
+<a id="entry-1230"></a>
+## Entry 1196617290
 
 **Starbucks Kenya Theme Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/1230/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/references/1196617290/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks Kenya Theme Splash” for my current project. Read Shots ID 1230 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4. Review guides/shots/1230/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks Kenya Theme Splash” for my current project. Look up OpenUI reference 1196617290 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4. Review guides/references/1196617290/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ The interaction begins with a full-screen illustration of an elephant in a jungl
 
 </details>
 
-## Entry 1241
+<a id="entry-1241"></a>
+## Entry 1099390711
 
 **Starbucks India Estates Theme Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.8 s
 
-[Design guide](../guides/shots/1241/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/references/1099390711/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks India Estates Theme Splash” for my current project. Read Shots ID 1241 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4. Review guides/shots/1241/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks India Estates Theme Splash” for my current project. Look up OpenUI reference 1099390711 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4. Review guides/references/1099390711/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ Upon launching the app, a vibrant splash screen displays Indian-themed mandalas 
 
 </details>
 
-## Entry 1231
+<a id="entry-1231"></a>
+## Entry 1208751768
 
 **Starbucks Italian Theme Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1231/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/references/1208751768/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks Italian Theme Splash” for my current project. Read Shots ID 1231 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/video.mp4. Review guides/shots/1231/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks Italian Theme Splash” for my current project. Look up OpenUI reference 1208751768 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1231-starbucks-italian-theme-splash/video.mp4. Review guides/references/1208751768/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ This app launch sequence begins with a warm, illustrated splash screen featuring
 
 </details>
 
-## Entry 1232
+<a id="entry-1232"></a>
+## Entry 1786433659
 
 **Starbucks Sumatra Theme Splash**　 ·　 [Play video](../library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1232/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
+[Design guide](../guides/references/1786433659/DESIGN.md) · [App design](../guides/apps/starbucks-cb232a7a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks Sumatra Theme Splash” for my current project. Read Shots ID 1232 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/video.mp4. Review guides/shots/1232/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Starbucks Sumatra Theme Splash” for my current project. Look up OpenUI reference 1786433659 in library/index/shots.json and inspect library/by-app/Starbucks/shots/1232-starbucks-sumatra-theme-splash/video.mp4. Review guides/references/1786433659/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ Upon app launch, a full-screen Sumatra tiger illustration slides downward out of
 
 </details>
 
-## Entry 1233
+<a id="entry-1233"></a>
+## Entry 1019682318
 
 **Abode Shuffle Names Interaction**　 ·　 [Play video](../library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/1233/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/references/1019682318/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Shuffle Names Interaction” for my current project. Read Shots ID 1233 in library/index/shots.json and inspect library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/video.mp4. Review guides/shots/1233/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Shuffle Names Interaction” for my current project. Look up OpenUI reference 1019682318 in library/index/shots.json and inspect library/by-app/Abode/shots/1233-abode-shuffle-names-interaction/video.mp4. Review guides/references/1019682318/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ This interaction demonstrates a fun and engaging way to generate name suggestion
 
 </details>
 
-## Entry 1242
+<a id="entry-1242"></a>
+## Entry 1794444263
 
 **Abode Tap to Create Interaction**　 ·　 [Play video](../library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.2 s
 
-[Design guide](../guides/shots/1242/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/references/1794444263/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Tap to Create Interaction” for my current project. Read Shots ID 1242 in library/index/shots.json and inspect library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/video.mp4. Review guides/shots/1242/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Tap to Create Interaction” for my current project. Look up OpenUI reference 1794444263 in library/index/shots.json and inspect library/by-app/Abode/shots/1242-abode-tap-to-create-interaction/video.mp4. Review guides/references/1794444263/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ A multi-tap onboarding flow featuring a blue mascot. Tapping the mascot triggers
 
 </details>
 
-## Entry 1234
+<a id="entry-1234"></a>
+## Entry 1831620286
 
 **Abode Theme Picker Interaction**　 ·　 [Play video](../library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.9 s
 
-[Design guide](../guides/shots/1234/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/references/1831620286/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Theme Picker Interaction” for my current project. Read Shots ID 1234 in library/index/shots.json and inspect library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4. Review guides/shots/1234/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Theme Picker Interaction” for my current project. Look up OpenUI reference 1831620286 in library/index/shots.json and inspect library/by-app/Abode/shots/1234-abode-theme-picker-interaction/video.mp4. Review guides/references/1831620286/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

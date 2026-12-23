@@ -4,7 +4,7 @@
 
 # OpenTable
 
-[Read DESIGN.md](../guides/apps/opentable-1b1d779e/DESIGN.md)
+**Reference 2722102982** · [Read DESIGN.md](../guides/references/2722102982/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4"><img src="../library/by-app/OpenTable/shots/1534-opentable-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opentable-1b1d779e.md"><strong>OpenTable</strong></a><br><a href="../browse/shots-31.md#entry-1534">OpenTable Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/OpenTable/shots/1534-opentable-splash/video.mp4"><img src="../library/by-app/OpenTable/shots/1534-opentable-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opentable-1b1d779e.md"><strong>OpenTable</strong></a><br><a href="../browse/shots-31.md#entry-1479657722">OpenTable Splash</a></td></tr>
 </table>
 

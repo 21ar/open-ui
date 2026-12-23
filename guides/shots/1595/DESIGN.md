@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lumy](../../apps/lumy-8e5d1cbd/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1595)
+[Open UI](../../../README.md) · [Lumy](../../apps/lumy-8e5d1cbd/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1352015940)
 
-# Shots 1595 · Lumy Time Slider Interaction
+# Shots 1352015940 · Lumy Time Slider Interaction
 
 [<img src="../../../library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lumy/shots/1595-lumy-time-slider-interaction/video.mp4)
 

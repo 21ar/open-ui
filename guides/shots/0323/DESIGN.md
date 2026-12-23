@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-0323)
+[Open UI](../../../README.md) · [Amie](../../apps/amie-d9d84d01/DESIGN.md) · [Prompt](../../../browse/shots-45.md#entry-1317709420)
 
-# Shots 0323 · Amie List Accordion and Menu Sheet
+# Shots 1317709420 · Amie List Accordion and Menu Sheet
 
 [<img src="../../../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1826)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1331010684)
 
-# Shots 1826 · Duolingo Like Feed Heart Pop Animation
+# Shots 1331010684 · Duolingo Like Feed Heart Pop Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1826-duolingo-like-feed-heart-pop-animation/video.mp4)
 

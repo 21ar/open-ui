@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [CardNexus](../../apps/cardnexus-d6ef4597/DESIGN.md)
-- Supporting image · [Motion 159 · CardNexus by Call Me Lord](../../motion/159/DESIGN.md)
+- Supporting image · [Motion 4665060611 · CardNexus by Call Me Lord](../../references/4665060611/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

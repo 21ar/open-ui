@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/La%20Balise/motion/197-la-balise-by-owmel/video.mp4"><img src="../library/by-app/La%20Balise/motion/197-la-balise-by-owmel/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-la-balise-2eb4ab1a.md"><strong>La Balise</strong></a><br><a href="../browse/motion-4.md#entry-197">La Balise by Owmel</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/La%20Balise/motion/197-la-balise-by-owmel/video.mp4"><img src="../library/by-app/La%20Balise/motion/197-la-balise-by-owmel/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-la-balise-2eb4ab1a.md"><strong>La Balise</strong></a><br><a href="../browse/motion-4.md#entry-4953127653">La Balise by Owmel</a></td></tr>
 </table>
 

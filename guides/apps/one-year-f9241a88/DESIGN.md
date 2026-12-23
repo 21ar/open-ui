@@ -8,6 +8,8 @@
 
 One Year is a daily journal app that helps users track memories, photos, and moods which grow into a visual garden over time. The interactions feature full-screen dark mode crossfades and staggered spring animations that reveal hand-drawn illustrations.
 
+**OpenUI reference:** 2625185451
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 3.19 s
@@ -16,17 +18,17 @@ Button (2) · Icon (2) · Illustration (2) · Tap (2) · Bounce (1) · Color (1)
 
 ## Input and response
 
-- [Shots 1096](../../shots/1096/DESIGN.md) · When the user taps the theme toggle button in the floating bottom dock, the entire interface transitions seamlessly between light and dark modes.
+- [Shots 1124047234](../../references/1124047234/DESIGN.md) · When the user taps the theme toggle button in the floating bottom dock, the entire interface transitions seamlessly between light and dark modes.
 
 ## Patterns to study
 
-### [One Year Launch Pop Animation](../../shots/1109/DESIGN.md)
+### [One Year Launch Pop Animation](../../references/1599526615/DESIGN.md)
 
 [<img src="../../../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/video.mp4)
 
 Upon launching the app, a dense row of hand-drawn purple illustrations pops into view at the top of the screen. The elements animate using a staggered spring physics model, scaling up from zero with a subtle bounce. This playful entrance is synchronized with the text fade-in, creating a delightful and friendly onboarding or daily launch experience that feels organic and hand-crafted.
 
-### [One Year Dark Mode Toggle Interaction](../../shots/1096/DESIGN.md)
+### [One Year Dark Mode Toggle Interaction](../../references/1124047234/DESIGN.md)
 
 [<img src="../../../library/by-app/One%20Year/shots/1096-one-year-dark-mode-toggle-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/One%20Year/shots/1096-one-year-dark-mode-toggle-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#D2D0D3` `#D1CED2` `#D2D0D4`
 
 ## All examples
 
-- [Shots 1109 · One Year Launch Pop Animation](../../shots/1109/DESIGN.md) · [Video](../../../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/video.mp4)
-- [Shots 1096 · One Year Dark Mode Toggle Interaction](../../shots/1096/DESIGN.md) · [Video](../../../library/by-app/One%20Year/shots/1096-one-year-dark-mode-toggle-interaction/video.mp4)
+- [Shots 1599526615 · One Year Launch Pop Animation](../../references/1599526615/DESIGN.md) · [Video](../../../library/by-app/One%20Year/shots/1109-one-year-launch-pop-animation/video.mp4)
+- [Shots 1124047234 · One Year Dark Mode Toggle Interaction](../../references/1124047234/DESIGN.md) · [Video](../../../library/by-app/One%20Year/shots/1096-one-year-dark-mode-toggle-interaction/video.mp4)

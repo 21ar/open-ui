@@ -1,4 +1,4 @@
-# Shots 2139 · Runmo Lab Pulse Heart ECG Interaction · Poster
+# Shots 1929545699 · Runmo Lab Pulse Heart ECG Interaction · Poster
 
 <img src="../../../library/by-app/Runmo/shots/2139-runmo-lab-pulse-heart-ecg-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2139 · Runmo Lab Pulse Heart ECG Interaction](../../shots/2139/DESIGN.md)
+- Poster · [Shots 1929545699 · Runmo Lab Pulse Heart ECG Interaction](../../references/1929545699/DESIGN.md)
 
 On the Lab screen of a running fitness app, an ECG heartbeat waveform traces smoothly across a dark red grid. A glowing cursor pulse leads the stroke horizontally across the monitor area, simulating live cardiac telemetry while surrounding health metrics and stats remain static.
 

@@ -8,6 +8,8 @@
 
 Swypn is a game that challenges users to distinguish between real photography and artificial intelligence images. The interactions rely on swipe gestures and button taps to sort cards with spring loaded transitions.
 
+**OpenUI reference:** 2232434099
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 14.53 s
@@ -16,11 +18,11 @@ AI (1) · Button (1) · Card (1) · Card Stack (1) · Checkmark (1) · Counter (
 
 ## Input and response
 
-- [Shots 1959](../../shots/1959/DESIGN.md) · Users categorize images as &#x27;Real&#x27; or &#x27;AI&#x27; by either swiping cards left or right, or by tapping the corresponding buttons at the bottom.
+- [Shots 1783809856](../../references/1783809856/DESIGN.md) · Users categorize images as &#x27;Real&#x27; or &#x27;AI&#x27; by either swiping cards left or right, or by tapping the corresponding buttons at the bottom.
 
 ## Patterns to study
 
-### [Swypn Left Right Card Swipe Interaction](../../shots/1959/DESIGN.md)
+### [Swypn Left Right Card Swipe Interaction](../../references/1783809856/DESIGN.md)
 
 [<img src="../../../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#1B1512` `#784E36` `#D9E4D0`
 
 ## All examples
 
-- [Shots 1959 · Swypn Left Right Card Swipe Interaction](../../shots/1959/DESIGN.md) · [Video](../../../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/video.mp4)
+- [Shots 1783809856 · Swypn Left Right Card Swipe Interaction](../../references/1783809856/DESIGN.md) · [Video](../../../library/by-app/Swypn/shots/1959-swypn-left-right-card-swipe-interaction/video.mp4)

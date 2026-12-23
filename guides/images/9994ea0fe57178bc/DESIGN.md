@@ -1,4 +1,4 @@
-# Motion 107 · Omega Yeast by Love and Money · Supporting image
+# Motion 4894027840 · Omega Yeast by Love and Money · Supporting image
 
 <img src="../../../library/by-app/Omega%20Yeast/motion/107-omega-yeast-by-love-money/image-1.jpg" width="320" alt="Reference">
 
@@ -8,8 +8,8 @@
 
 ## Context
 
-- Supporting image · [Motion 107 · Omega Yeast by Love and Money](../../motion/107/DESIGN.md)
-- Supporting image · [Motion 098 · Dough Eyes by Love and Money](../../motion/098/DESIGN.md)
+- Supporting image · [Motion 4894027840 · Omega Yeast by Love and Money](../../references/4894027840/DESIGN.md)
+- Supporting image · [Motion 4963435899 · Dough Eyes by Love and Money](../../references/4963435899/DESIGN.md)
 
 Omega Yeast&#x27;s visual system highlights the biological craft of brewing through generative cellular patterns, organic blob illustrations, and vibrant color palettes paired with bold sans-serif typography. The motion rapidly steps through pattern iterations, label packaging mockups, and typeface specimens with sharp, synchronized cuts that evoke microscopic activity.
 

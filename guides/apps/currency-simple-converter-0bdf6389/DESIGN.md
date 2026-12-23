@@ -8,6 +8,8 @@
 
 Currency Simple Converter is a travel utility app for converting money and calculating exchange rates on iPhone. Users can interact with a search interface by drawing currency symbols directly on the screen to filter the list.
 
+**OpenUI reference:** 2403554856
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.03 s
@@ -16,11 +18,11 @@ Card (1) · Drag (1) · Draw (1) · Fade (1) · Input (1) · Picker (1) · Revea
 
 ## Input and response
 
-- [Shots 1885](../../shots/1885/DESIGN.md) · As the user draws with a textured, pencil-like stroke, the background placeholder fades.
+- [Shots 1879570296](../../references/1879570296/DESIGN.md) · As the user draws with a textured, pencil-like stroke, the background placeholder fades.
 
 ## Patterns to study
 
-### [Currency Simple Converter Draw Symbol Interaction](../../shots/1885/DESIGN.md)
+### [Currency Simple Converter Draw Symbol Interaction](../../references/1879570296/DESIGN.md)
 
 [<img src="../../../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#EFEFF3` `#E8E8EC`
 
 ## All examples
 
-- [Shots 1885 · Currency Simple Converter Draw Symbol Interaction](../../shots/1885/DESIGN.md) · [Video](../../../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4)
+- [Shots 1879570296 · Currency Simple Converter Draw Symbol Interaction](../../references/1879570296/DESIGN.md) · [Video](../../../library/by-app/Currency%20Simple%20Converter/shots/1885-currency-simple-converter-draw-symbol-interaction/video.mp4)

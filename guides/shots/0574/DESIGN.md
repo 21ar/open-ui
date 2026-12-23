@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Days](../../apps/days-f6bb0f46/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0574)
+[Open UI](../../../README.md) · [Days](../../apps/days-f6bb0f46/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1078654213)
 
-# Shots 0574 · Days Splash
+# Shots 1078654213 · Days Splash
 
 [<img src="../../../library/by-app/Days/shots/0574-days-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Days/shots/0574-days-splash/video.mp4)
 

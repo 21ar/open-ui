@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1527)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1332260464)
 
-# Shots 1527 · Instagram Hold Drag Gesture Tooltip Animation
+# Shots 1332260464 · Instagram Hold Drag Gesture Tooltip Animation
 
 [<img src="../../../library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/1527-instagram-hold-drag-gesture-tooltip-animation/video.mp4)
 

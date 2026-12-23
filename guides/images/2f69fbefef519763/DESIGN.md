@@ -1,4 +1,4 @@
-# Shots 0011 · Cosmos Intro · Poster
+# Shots 1757181188 · Cosmos Intro · Poster
 
 <img src="../../../library/by-app/Cosmos/shots/0011-cosmos-intro/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0011 · Cosmos Intro](../../shots/0011/DESIGN.md)
+- Poster · [Shots 1757181188 · Cosmos Intro](../../references/1757181188/DESIGN.md)
 
 This auto-playing onboarding sequence introduces the app using kinetic typography and rapid feature showcases. It starts with falling 3D image cards, transitions through sliced text reveals, displays simulated UI interactions, and concludes with a multiplying text explosion that resolves into a floating 3D sphere cluster above a Get Started button.
 

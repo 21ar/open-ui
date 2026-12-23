@@ -1,4 +1,4 @@
-# Shots 0068 · Apple Watch Face Style Picker · Poster
+# Shots 1043914462 · Apple Watch Face Style Picker · Poster
 
 <img src="../../../library/by-app/Apple/shots/0068-apple-watch-face-style-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0068 · Apple Watch Face Style Picker](../../shots/0068/DESIGN.md)
+- Poster · [Shots 1043914462 · Apple Watch Face Style Picker](../../references/1043914462/DESIGN.md)
 
 When a user selects a different style option in the Apple Watch face customization screen, the green selection ring dynamically slides and snaps from the previous option to the newly tapped option with a springy, physical feel. Simultaneously, the large watch face preview at the top of the screen smoothly transitions its visual representation to match the selected style, creating a highly responsive and cohesive configuration experience.
 

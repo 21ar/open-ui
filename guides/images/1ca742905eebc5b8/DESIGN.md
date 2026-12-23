@@ -1,4 +1,4 @@
-# Shots 0937 · Swiggy How India Swiggy&#x27;d Correct Answer Interaction · Poster
+# Shots 1087496861 · Swiggy How India Swiggy&#x27;d Correct Answer Interaction · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/0937-swiggy-how-india-swiggy-d-correct-answer-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0937 · Swiggy How India Swiggy&#x27;d Correct Answer Interaction](../../shots/0937/DESIGN.md)
+- Poster · [Shots 1087496861 · Swiggy How India Swiggy&#x27;d Correct Answer Interaction](../../references/1087496861/DESIGN.md)
 
 Upon tapping the correct answer button, the selected option seamlessly morphs and expands into a vibrant green success card while the incorrect option fades away. Simultaneously, a burst of colorful confetti erupts, the progress indicator at the top updates to a green checkmark, and the mascot at the bottom of the screen changes expression to a joyful smile with flushed cheeks. A &#x27;Next&#x27; button slides up from below to guide the user forward. Tapping &#x27;Next&#x27; smoothly slides the current card out of view to introduce the next question&#x27;s options.
 

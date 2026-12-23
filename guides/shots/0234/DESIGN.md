@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Babbel](../../apps/babbel-a2a4d008/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-0234)
+[Open UI](../../../README.md) · [Babbel](../../apps/babbel-a2a4d008/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1155399520)
 
-# Shots 0234 · Babbel Find Level Quiz
+# Shots 1155399520 · Babbel Find Level Quiz
 
 [<img src="../../../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/image-0.png" width="260" alt="Reference">](../../../library/by-app/Babbel/shots/0234-babbel-find-level-quiz/video.mp4)
 

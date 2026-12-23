@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/video.mp4"><img src="../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-munchie-stash-bc924cc0.md"><strong>Munchie Stash</strong></a><br><a href="../browse/motion-4.md#entry-198">Munchie Stash by Bandit® Branding &amp; Design Project</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/video.mp4"><img src="../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-munchie-stash-bc924cc0.md"><strong>Munchie Stash</strong></a><br><a href="../browse/motion-4.md#entry-4755201841">Munchie Stash by Bandit® Branding &amp; Design Project</a></td></tr>
 </table>
 

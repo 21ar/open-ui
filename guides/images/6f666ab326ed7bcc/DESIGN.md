@@ -1,4 +1,4 @@
-# Motion 160 · Likeweiß by Olssøn Barbieri · Poster
+# Motion 4606717684 · Likeweiß by Olssøn Barbieri · Poster
 
 <img src="../../../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 160 · Likeweiß by Olssøn Barbieri](../../motion/160/DESIGN.md)
+- Poster · [Motion 4606717684 · Likeweiß by Olssøn Barbieri](../../references/4606717684/DESIGN.md)
 
 The identity for Likeweiß Chardonnay centers on a casual cursive wordmark and a series of charming, thin-stroke illustrations. These illustrations use a limited palette of black, white, and a vibrant lime green, transitioning through scenes of grape harvesting, cellar work, and table service. The motion is driven by the rhythmic cycling of these narrative vignettes alongside live-action footage of the bag-in-box packaging in use, creating an approachable yet sophisticated brand story.
 

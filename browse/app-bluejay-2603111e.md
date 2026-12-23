@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bluejay/motion/150-bluejay-by-anagram-london/video.mp4"><img src="../library/by-app/Bluejay/motion/150-bluejay-by-anagram-london/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluejay-2603111e.md"><strong>Bluejay</strong></a><br><a href="../browse/motion-6.md#entry-150">Bluejay by Anagram London</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bluejay/motion/150-bluejay-by-anagram-london/video.mp4"><img src="../library/by-app/Bluejay/motion/150-bluejay-by-anagram-london/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-bluejay-2603111e.md"><strong>Bluejay</strong></a><br><a href="../browse/motion-6.md#entry-4604349911">Bluejay by Anagram London</a></td></tr>
 </table>
 

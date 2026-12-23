@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1670)
+[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1432322636)
 
-# Shots 1670 · Alma Nutrition Score Progress Animation
+# Shots 1432322636 · Alma Nutrition Score Progress Animation
 
 [<img src="../../../library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alma/shots/1670-alma-nutrition-score-progress-animation/video.mp4)
 

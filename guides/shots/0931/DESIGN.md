@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0931)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1224681200)
 
-# Shots 0931 · Threads Snow Gyroscope Interaction
+# Shots 1224681200 · Threads Snow Gyroscope Interaction
 
 [<img src="../../../library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/video.mp4)
 

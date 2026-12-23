@@ -1,4 +1,4 @@
-# Shots 2051 · Microsoft Teams Catch up Feature Intro Sheet Animation · Poster
+# Shots 1109991401 · Microsoft Teams Catch up Feature Intro Sheet Animation · Poster
 
 <img src="../../../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2051 · Microsoft Teams Catch up Feature Intro Sheet Animation](../../shots/2051/DESIGN.md)
+- Poster · [Shots 1109991401 · Microsoft Teams Catch up Feature Intro Sheet Animation](../../references/1109991401/DESIGN.md)
 
 Within a presentation bottom sheet titled &#x27;Catch up on key messages&#x27;, an automated looping graphic demonstrates how the feature works. The graphic shows a stack of message cards with a simulated touch indicator. The top card flicks away to the left with a subtle tilt, followed by a second card flicking away to the right. Once the stack is cleared, the placeholder card transforms into a completion state where a teal checkmark icon scales in alongside popping celebratory confetti hearts and sparkles.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FocusPomo](../../apps/focuspomo-192937f0/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0558)
+[Open UI](../../../README.md) · [FocusPomo](../../apps/focuspomo-192937f0/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1769857224)
 
-# Shots 0558 · FocusPomo Hold to Stop Interaction
+# Shots 1769857224 · FocusPomo Hold to Stop Interaction
 
 [<img src="../../../library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/FocusPomo/shots/0558-focuspomo-hold-to-stop-interaction/video.mp4)
 

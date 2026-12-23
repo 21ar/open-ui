@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1984">Duolingo Score Increased Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4"><img src="../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-getyourguide-5cf0596b.md"><strong>GetYourGuide</strong></a><br><a href="../browse/shots-89.md#entry-1976">GetYourGuide Logo Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1969">Duolingo Mega Chest Unlock Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/video.mp4"><img src="../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-avec-1c71daf7.md"><strong>Avec</strong></a><br><a href="../browse/shots-89.md#entry-1950">Avec How to Card Left Right Wrong Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/video.mp4"><img src="../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-avec-1c71daf7.md"><strong>Avec</strong></a><br><a href="../browse/shots-89.md#entry-1946">Avec How to Card Left Right Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/1933-district-something-went-wrong-empty-state-animation/video.mp4"><img src="../library/by-app/District/shots/1933-district-something-went-wrong-empty-state-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-89.md#entry-1933">District Something Went Wrong Empty State Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4"><img src="../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oura-08991236.md"><strong>Oura</strong></a><br><a href="../browse/shots-89.md#entry-1921">Oura Splash Morph to Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/video.mp4"><img src="../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-biscuit-camera-800c38a4.md"><strong>Biscuit Camera</strong></a><br><a href="../browse/shots-89.md#entry-1877">Biscuit Camera Intro Note from Creator Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/video.mp4"><img src="../library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-smallcase-7fbd36ad.md"><strong>Smallcase</strong></a><br><a href="../browse/shots-89.md#entry-1870">Smallcase Wealth Office Setup Check Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1823-duolingo-150-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1823-duolingo-150-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1823">Duolingo 150 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-89.md#entry-1794">Swiggy Blck Order Placed to Welcome Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1793">Duolingo Shock Mascot Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-89.md#entry-1769">Blinkit Light Dark Mode Toggle Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/video.mp4"><img src="../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flip-phone-2589f262.md"><strong>Flip Phone</strong></a><br><a href="../browse/shots-89.md#entry-1755">Flip Phone Splash to Home Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/video.mp4"><img src="../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sixtep-da18f155.md"><strong>Sixtep</strong></a><br><a href="../browse/shots-89.md#entry-1750">Sixtep Game Complete Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1749-duolingo-play-a-person-match-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1749-duolingo-play-a-person-match-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1749">Duolingo Play a Person Match Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/video.mp4"><img src="../library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mirror-74adc578.md"><strong>Mirror</strong></a><br><a href="../browse/shots-89.md#entry-1742">Mirror Invite Friends Sheet Gradient Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/video.mp4"><img src="../library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-89.md#entry-1694">Brilliant Swipe Levels Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1687-duolingo-127-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1687-duolingo-127-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1687">Duolingo 127 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/video.mp4"><img src="../library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-89.md#entry-1664">Alma Intro Image Auto Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-89.md#entry-1659">CRED Custom Amount Slider Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Atoms/shots/1648-atoms-onboarding-animation/video.mp4"><img src="../library/by-app/Atoms/shots/1648-atoms-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atoms-f53a9828.md"><strong>Atoms</strong></a><br><a href="../browse/shots-89.md#entry-1648">Atoms Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/video.mp4"><img src="../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strong-cf846870.md"><strong>Strong</strong></a><br><a href="../browse/shots-89.md#entry-1626">Strong Set Input Add Delete Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1622">Duolingo Streak Freeze Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1534253324">Duolingo Score Increased Mascot Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4"><img src="../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-getyourguide-5cf0596b.md"><strong>GetYourGuide</strong></a><br><a href="../browse/shots-89.md#entry-1380898383">GetYourGuide Logo Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1036706732">Duolingo Mega Chest Unlock Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/video.mp4"><img src="../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-avec-1c71daf7.md"><strong>Avec</strong></a><br><a href="../browse/shots-89.md#entry-1369090170">Avec How to Card Left Right Wrong Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/video.mp4"><img src="../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-avec-1c71daf7.md"><strong>Avec</strong></a><br><a href="../browse/shots-89.md#entry-1303477407">Avec How to Card Left Right Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/1933-district-something-went-wrong-empty-state-animation/video.mp4"><img src="../library/by-app/District/shots/1933-district-something-went-wrong-empty-state-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-89.md#entry-1446448606">District Something Went Wrong Empty State Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4"><img src="../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-oura-08991236.md"><strong>Oura</strong></a><br><a href="../browse/shots-89.md#entry-1489534613">Oura Splash Morph to Intro Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/video.mp4"><img src="../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-biscuit-camera-800c38a4.md"><strong>Biscuit Camera</strong></a><br><a href="../browse/shots-89.md#entry-1816529011">Biscuit Camera Intro Note from Creator Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/video.mp4"><img src="../library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-smallcase-7fbd36ad.md"><strong>Smallcase</strong></a><br><a href="../browse/shots-89.md#entry-1223918576">Smallcase Wealth Office Setup Check Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1823-duolingo-150-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1823-duolingo-150-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1540444434">Duolingo 150 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-89.md#entry-1233178369">Swiggy Blck Order Placed to Welcome Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1912144819">Duolingo Shock Mascot Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-89.md#entry-1121011513">Blinkit Light Dark Mode Toggle Pulse Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/video.mp4"><img src="../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-flip-phone-2589f262.md"><strong>Flip Phone</strong></a><br><a href="../browse/shots-89.md#entry-1981684072">Flip Phone Splash to Home Spin Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/video.mp4"><img src="../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sixtep-da18f155.md"><strong>Sixtep</strong></a><br><a href="../browse/shots-89.md#entry-1527116173">Sixtep Game Complete Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1749-duolingo-play-a-person-match-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1749-duolingo-play-a-person-match-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1355173816">Duolingo Play a Person Match Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/video.mp4"><img src="../library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mirror-74adc578.md"><strong>Mirror</strong></a><br><a href="../browse/shots-89.md#entry-1579871032">Mirror Invite Friends Sheet Gradient Background Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/video.mp4"><img src="../library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="../browse/shots-89.md#entry-1363581504">Brilliant Swipe Levels Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1687-duolingo-127-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1687-duolingo-127-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1934708420">Duolingo 127 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/video.mp4"><img src="../library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-alma-25a3c173.md"><strong>Alma</strong></a><br><a href="../browse/shots-89.md#entry-1307969559">Alma Intro Image Auto Carousel Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-89.md#entry-1876688200">CRED Custom Amount Slider Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Atoms/shots/1648-atoms-onboarding-animation/video.mp4"><img src="../library/by-app/Atoms/shots/1648-atoms-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-atoms-f53a9828.md"><strong>Atoms</strong></a><br><a href="../browse/shots-89.md#entry-1467895491">Atoms Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/video.mp4"><img src="../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-strong-cf846870.md"><strong>Strong</strong></a><br><a href="../browse/shots-89.md#entry-1502040981">Strong Set Input Add Delete Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-89.md#entry-1642390365">Duolingo Streak Freeze Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [86](shots-86.md)　 [87](shots-87.md)　 [88](shots-88.md)　 **89**　 [90](shots-90.md)　 [91](shots-91.md)
 
-## Entry 1984
+<a id="entry-1984"></a>
+## Entry 1534253324
 
 **Duolingo Score Increased Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.7 s
 
-[Design guide](../guides/shots/1984/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1534253324/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Score Increased Mascot Animation” for my current project. Read Shots ID 1984 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/video.mp4. Review guides/shots/1984/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Score Increased Mascot Animation” for my current project. Look up OpenUI reference 1534253324 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1984-duolingo-score-increased-mascot-animation/video.mp4. Review guides/references/1534253324/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This celebratory animation triggers upon completing a lesson. The Duolingo masco
 
 </details>
 
-## Entry 1976
+<a id="entry-1976"></a>
+## Entry 1380898383
 
 **GetYourGuide Logo Splash Animation**　 ·　 [Play video](../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.3 s
 
-[Design guide](../guides/shots/1976/DESIGN.md) · [App design](../guides/apps/getyourguide-5cf0596b/DESIGN.md)
+[Design guide](../guides/references/1380898383/DESIGN.md) · [App design](../guides/apps/getyourguide-5cf0596b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GetYourGuide Logo Splash Animation” for my current project. Read Shots ID 1976 in library/index/shots.json and inspect library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4. Review guides/shots/1976/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GetYourGuide Logo Splash Animation” for my current project. Look up OpenUI reference 1380898383 in library/index/shots.json and inspect library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4. Review guides/references/1380898383/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Upon launch, the white logo morphs into brand text, condenses into a dot, and ra
 
 </details>
 
-## Entry 1969
+<a id="entry-1969"></a>
+## Entry 1036706732
 
 **Duolingo Mega Chest Unlock Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.4 s
 
-[Design guide](../guides/shots/1969/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1036706732/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Mega Chest Unlock Interaction” for my current project. Read Shots ID 1969 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/video.mp4. Review guides/shots/1969/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Mega Chest Unlock Interaction” for my current project. Look up OpenUI reference 1036706732 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1969-duolingo-mega-chest-unlock-interaction/video.mp4. Review guides/references/1036706732/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ Tapping the chest triggers a bouncy scale-up as it pops open. A reward card shoo
 
 </details>
 
-## Entry 1950
+<a id="entry-1950"></a>
+## Entry 1369090170
 
 **Avec How to Card Left Right Wrong Swipe Interaction**　 ·　 [Play video](../library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 7.2 s
 
-[Design guide](../guides/shots/1950/DESIGN.md) · [App design](../guides/apps/avec-1c71daf7/DESIGN.md)
+[Design guide](../guides/references/1369090170/DESIGN.md) · [App design](../guides/apps/avec-1c71daf7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Avec How to Card Left Right Wrong Swipe Interaction” for my current project. Read Shots ID 1950 in library/index/shots.json and inspect library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/video.mp4. Review guides/shots/1950/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Avec How to Card Left Right Wrong Swipe Interaction” for my current project. Look up OpenUI reference 1369090170 in library/index/shots.json and inspect library/by-app/Avec/shots/1950-avec-how-to-card-left-right-wrong-swipe-interaction/video.mp4. Review guides/references/1369090170/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This onboarding flow guides users on how to swipe cards. Swiping in the wrong di
 
 </details>
 
-## Entry 1946
+<a id="entry-1946"></a>
+## Entry 1303477407
 
 **Avec How to Card Left Right Swipe Interaction**　 ·　 [Play video](../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 13.1 s
 
-[Design guide](../guides/shots/1946/DESIGN.md) · [App design](../guides/apps/avec-1c71daf7/DESIGN.md)
+[Design guide](../guides/references/1303477407/DESIGN.md) · [App design](../guides/apps/avec-1c71daf7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Avec How to Card Left Right Swipe Interaction” for my current project. Read Shots ID 1946 in library/index/shots.json and inspect library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/video.mp4. Review guides/shots/1946/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Avec How to Card Left Right Swipe Interaction” for my current project. Look up OpenUI reference 1303477407 in library/index/shots.json and inspect library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/video.mp4. Review guides/references/1303477407/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ This interaction showcases an onboarding tutorial card stack where users learn g
 
 </details>
 
-## Entry 1933
+<a id="entry-1933"></a>
+## Entry 1446448606
 
 **District Something Went Wrong Empty State Animation**　 ·　 [Play video](../library/by-app/District/shots/1933-district-something-went-wrong-empty-state-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.2 s
 
-[Design guide](../guides/shots/1933/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1446448606/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Something Went Wrong Empty State Animation” for my current project. Read Shots ID 1933 in library/index/shots.json and inspect library/by-app/District/shots/1933-district-something-went-wrong-empty-state-animation/video.mp4. Review guides/shots/1933/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Something Went Wrong Empty State Animation” for my current project. Look up OpenUI reference 1446448606 in library/index/shots.json and inspect library/by-app/District/shots/1933-district-something-went-wrong-empty-state-animation/video.mp4. Review guides/references/1446448606/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This empty state animation for a network error features a stylized purple car dr
 
 </details>
 
-## Entry 1921
+<a id="entry-1921"></a>
+## Entry 1489534613
 
 **Oura Splash Morph to Intro Animation**　 ·　 [Play video](../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/1921/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
+[Design guide](../guides/references/1489534613/DESIGN.md) · [App design](../guides/apps/oura-08991236/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Oura Splash Morph to Intro Animation” for my current project. Read Shots ID 1921 in library/index/shots.json and inspect library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4. Review guides/shots/1921/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Oura Splash Morph to Intro Animation” for my current project. Look up OpenUI reference 1489534613 in library/index/shots.json and inspect library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4. Review guides/references/1489534613/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ Recognition, Curiosity, Immersion, Trust, Delight.
 
 </details>
 
-## Entry 1877
+<a id="entry-1877"></a>
+## Entry 1816529011
 
 **Biscuit Camera Intro Note from Creator Interaction**　 ·　 [Play video](../library/by-app/Biscuit%20Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 12.9 s
 
-[Design guide](../guides/shots/1877/DESIGN.md) · [App design](../guides/apps/biscuit-camera-800c38a4/DESIGN.md)
+[Design guide](../guides/references/1816529011/DESIGN.md) · [App design](../guides/apps/biscuit-camera-800c38a4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Biscuit Camera Intro Note from Creator Interaction” for my current project. Read Shots ID 1877 in library/index/shots.json and inspect library/by-app/Biscuit Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/video.mp4. Review guides/shots/1877/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Biscuit Camera Intro Note from Creator Interaction” for my current project. Look up OpenUI reference 1816529011 in library/index/shots.json and inspect library/by-app/Biscuit Camera/shots/1877-biscuit-camera-intro-note-from-creator-interaction/video.mp4. Review guides/references/1816529011/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ On the intro screen of Biscuit Camera, a vertical scroll gesture is linked to a 
 
 </details>
 
-## Entry 1870
+<a id="entry-1870"></a>
+## Entry 1223918576
 
 **Smallcase Wealth Office Setup Check Animation**　 ·　 [Play video](../library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1870/DESIGN.md) · [App design](../guides/apps/smallcase-7fbd36ad/DESIGN.md)
+[Design guide](../guides/references/1223918576/DESIGN.md) · [App design](../guides/apps/smallcase-7fbd36ad/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Smallcase Wealth Office Setup Check Animation” for my current project. Read Shots ID 1870 in library/index/shots.json and inspect library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/video.mp4. Review guides/shots/1870/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Smallcase Wealth Office Setup Check Animation” for my current project. Look up OpenUI reference 1223918576 in library/index/shots.json and inspect library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/video.mp4. Review guides/references/1223918576/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -200,15 +209,16 @@ Trust, Progress, Clarity, Reassurance, Delight.
 
 </details>
 
-## Entry 1823
+<a id="entry-1823"></a>
+## Entry 1540444434
 
 **Duolingo 150 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1823-duolingo-150-day-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 12.9 s
 
-[Design guide](../guides/shots/1823/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1540444434/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 150 Day Streak Animation” for my current project. Read Shots ID 1823 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1823-duolingo-150-day-streak-animation/video.mp4. Review guides/shots/1823/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 150 Day Streak Animation” for my current project. Look up OpenUI reference 1540444434 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1823-duolingo-150-day-streak-animation/video.mp4. Review guides/references/1540444434/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -219,15 +229,16 @@ The interaction begins with a shaking egg that cracks open to reveal Duo the owl
 
 </details>
 
-## Entry 1794
+<a id="entry-1794"></a>
+## Entry 1233178369
 
 **Swiggy Blck Order Placed to Welcome Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/video.mp4)　 ·　 2160 × 2160　 ·　 11.4 s
 
-[Design guide](../guides/shots/1794/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1233178369/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Blck Order Placed to Welcome Animation” for my current project. Read Shots ID 1794 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/video.mp4. Review guides/shots/1794/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Blck Order Placed to Welcome Animation” for my current project. Look up OpenUI reference 1233178369 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1794-swiggy-blck-order-placed-to-welcome-animation/video.mp4. Review guides/references/1233178369/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -238,15 +249,16 @@ The transition begins with a white order confirmation screen featuring a central
 
 </details>
 
-## Entry 1793
+<a id="entry-1793"></a>
+## Entry 1912144819
 
 **Duolingo Shock Mascot Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.2 s
 
-[Design guide](../guides/shots/1793/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1912144819/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Shock Mascot Animation” for my current project. Read Shots ID 1793 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/video.mp4. Review guides/shots/1793/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Shock Mascot Animation” for my current project. Look up OpenUI reference 1912144819 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1793-duolingo-shock-mascot-animation/video.mp4. Review guides/references/1912144819/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -257,15 +269,16 @@ Upon successfully solving a puzzle, Duo the owl mascot dynamically pops up from 
 
 </details>
 
-## Entry 1769
+<a id="entry-1769"></a>
+## Entry 1121011513
 
 **Blinkit Light Dark Mode Toggle Pulse Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.4 s
 
-[Design guide](../guides/shots/1769/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1121011513/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Light Dark Mode Toggle Pulse Animation” for my current project. Read Shots ID 1769 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/video.mp4. Review guides/shots/1769/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Light Dark Mode Toggle Pulse Animation” for my current project. Look up OpenUI reference 1121011513 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1769-blinkit-light-dark-mode-toggle-pulse-animation/video.mp4. Review guides/references/1121011513/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -276,15 +289,16 @@ When the user selects a different theme (Light, Dark, or System Default) from th
 
 </details>
 
-## Entry 1755
+<a id="entry-1755"></a>
+## Entry 1981684072
 
 **Flip Phone Splash to Home Spin Animation**　 ·　 [Play video](../library/by-app/Flip%20Phone/shots/1755-flip-phone-splash-to-home-spin-animation/video.mp4)　 ·　 2160 × 2160　 ·　 5.7 s
 
-[Design guide](../guides/shots/1755/DESIGN.md) · [App design](../guides/apps/flip-phone-2589f262/DESIGN.md)
+[Design guide](../guides/references/1981684072/DESIGN.md) · [App design](../guides/apps/flip-phone-2589f262/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flip Phone Splash to Home Spin Animation” for my current project. Read Shots ID 1755 in library/index/shots.json and inspect library/by-app/Flip Phone/shots/1755-flip-phone-splash-to-home-spin-animation/video.mp4. Review guides/shots/1755/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Flip Phone Splash to Home Spin Animation” for my current project. Look up OpenUI reference 1981684072 in library/index/shots.json and inspect library/by-app/Flip Phone/shots/1755-flip-phone-splash-to-home-spin-animation/video.mp4. Review guides/references/1981684072/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -295,15 +309,16 @@ Upon launching the app, the centered &#x27;FLIP PHONE&#x27; logo undergoes a dra
 
 </details>
 
-## Entry 1750
+<a id="entry-1750"></a>
+## Entry 1527116173
 
 **Sixtep Game Complete Animation**　 ·　 [Play video](../library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.8 s
 
-[Design guide](../guides/shots/1750/DESIGN.md) · [App design](../guides/apps/sixtep-da18f155/DESIGN.md)
+[Design guide](../guides/references/1527116173/DESIGN.md) · [App design](../guides/apps/sixtep-da18f155/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sixtep Game Complete Animation” for my current project. Read Shots ID 1750 in library/index/shots.json and inspect library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/video.mp4. Review guides/shots/1750/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sixtep Game Complete Animation” for my current project. Look up OpenUI reference 1527116173 in library/index/shots.json and inspect library/by-app/Sixtep/shots/1750-sixtep-game-complete-animation/video.mp4. Review guides/references/1527116173/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -314,15 +329,16 @@ Upon typing the final letter to complete the word puzzle, a burst of confetti sh
 
 </details>
 
-## Entry 1749
+<a id="entry-1749"></a>
+## Entry 1355173816
 
 **Duolingo Play a Person Match Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1749-duolingo-play-a-person-match-animation/video.mp4)　 ·　 2160 × 2160　 ·　 10.8 s
 
-[Design guide](../guides/shots/1749/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1355173816/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Play a Person Match Animation” for my current project. Read Shots ID 1749 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1749-duolingo-play-a-person-match-animation/video.mp4. Review guides/shots/1749/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Play a Person Match Animation” for my current project. Look up OpenUI reference 1355173816 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1749-duolingo-play-a-person-match-animation/video.mp4. Review guides/references/1355173816/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -333,15 +349,16 @@ The interaction begins on a vibrant green loading screen where a mascot sits at 
 
 </details>
 
-## Entry 1742
+<a id="entry-1742"></a>
+## Entry 1579871032
 
 **Mirror Invite Friends Sheet Gradient Background Animation**　 ·　 [Play video](../library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/video.mp4)　 ·　 2160 × 2160　 ·　 4.4 s
 
-[Design guide](../guides/shots/1742/DESIGN.md) · [App design](../guides/apps/mirror-74adc578/DESIGN.md)
+[Design guide](../guides/references/1579871032/DESIGN.md) · [App design](../guides/apps/mirror-74adc578/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mirror Invite Friends Sheet Gradient Background Animation” for my current project. Read Shots ID 1742 in library/index/shots.json and inspect library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/video.mp4. Review guides/shots/1742/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mirror Invite Friends Sheet Gradient Background Animation” for my current project. Look up OpenUI reference 1579871032 in library/index/shots.json and inspect library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/video.mp4. Review guides/references/1579871032/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -352,15 +369,16 @@ The interaction begins with a loading state featuring a rotating ring of circles
 
 </details>
 
-## Entry 1694
+<a id="entry-1694"></a>
+## Entry 1363581504
 
 **Brilliant Swipe Levels Interaction**　 ·　 [Play video](../library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.3 s
 
-[Design guide](../guides/shots/1694/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
+[Design guide](../guides/references/1363581504/DESIGN.md) · [App design](../guides/apps/brilliant-44567405/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Swipe Levels Interaction” for my current project. Read Shots ID 1694 in library/index/shots.json and inspect library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/video.mp4. Review guides/shots/1694/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Brilliant Swipe Levels Interaction” for my current project. Look up OpenUI reference 1363581504 in library/index/shots.json and inspect library/by-app/Brilliant/shots/1694-brilliant-swipe-levels-interaction/video.mp4. Review guides/references/1363581504/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -371,15 +389,16 @@ This interaction showcases a seamless horizontal swipe gesture to navigate betwe
 
 </details>
 
-## Entry 1687
+<a id="entry-1687"></a>
+## Entry 1934708420
 
 **Duolingo 127 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1687-duolingo-127-day-streak-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.6 s
 
-[Design guide](../guides/shots/1687/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1934708420/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 127 Day Streak Animation” for my current project. Read Shots ID 1687 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1687-duolingo-127-day-streak-animation/video.mp4. Review guides/shots/1687/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 127 Day Streak Animation” for my current project. Look up OpenUI reference 1934708420 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1687-duolingo-127-day-streak-animation/video.mp4. Review guides/references/1934708420/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -390,15 +409,16 @@ The animation begins with an inactive grey flame and &#x27;126&#x27; streak coun
 
 </details>
 
-## Entry 1664
+<a id="entry-1664"></a>
+## Entry 1307969559
 
 **Alma Intro Image Auto Carousel Animation**　 ·　 [Play video](../library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/video.mp4)　 ·　 2160 × 2160　 ·　 6.9 s
 
-[Design guide](../guides/shots/1664/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
+[Design guide](../guides/references/1307969559/DESIGN.md) · [App design](../guides/apps/alma-25a3c173/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Intro Image Auto Carousel Animation” for my current project. Read Shots ID 1664 in library/index/shots.json and inspect library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/video.mp4. Review guides/shots/1664/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Alma Intro Image Auto Carousel Animation” for my current project. Look up OpenUI reference 1307969559 in library/index/shots.json and inspect library/by-app/Alma/shots/1664-alma-intro-image-auto-carousel-animation/video.mp4. Review guides/references/1307969559/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -409,15 +429,16 @@ An onboarding screen features a 3x3 grid of colorful food illustrations. The gri
 
 </details>
 
-## Entry 1659
+<a id="entry-1659"></a>
+## Entry 1876688200
 
 **CRED Custom Amount Slider Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.8 s
 
-[Design guide](../guides/shots/1659/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1876688200/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Custom Amount Slider Interaction” for my current project. Read Shots ID 1659 in library/index/shots.json and inspect library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/video.mp4. Review guides/shots/1659/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Custom Amount Slider Interaction” for my current project. Look up OpenUI reference 1876688200 in library/index/shots.json and inspect library/by-app/CRED/shots/1659-cred-custom-amount-slider-interaction/video.mp4. Review guides/references/1876688200/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -428,15 +449,16 @@ This interaction features a custom amount slider designed as a horizontal ruler.
 
 </details>
 
-## Entry 1648
+<a id="entry-1648"></a>
+## Entry 1467895491
 
 **Atoms Onboarding Animation**　 ·　 [Play video](../library/by-app/Atoms/shots/1648-atoms-onboarding-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.7 s
 
-[Design guide](../guides/shots/1648/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md)
+[Design guide](../guides/references/1467895491/DESIGN.md) · [App design](../guides/apps/atoms-f53a9828/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atoms Onboarding Animation” for my current project. Read Shots ID 1648 in library/index/shots.json and inspect library/by-app/Atoms/shots/1648-atoms-onboarding-animation/video.mp4. Review guides/shots/1648/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Atoms Onboarding Animation” for my current project. Look up OpenUI reference 1467895491 in library/index/shots.json and inspect library/by-app/Atoms/shots/1648-atoms-onboarding-animation/video.mp4. Review guides/references/1467895491/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ The onboarding flow automatically transitions between three distinct screens. Ea
 
 </details>
 
-## Entry 1626
+<a id="entry-1626"></a>
+## Entry 1502040981
 
 **Strong Set Input Add Delete Interaction**　 ·　 [Play video](../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 29.2 s
 
-[Design guide](../guides/shots/1626/DESIGN.md) · [App design](../guides/apps/strong-cf846870/DESIGN.md)
+[Design guide](../guides/references/1502040981/DESIGN.md) · [App design](../guides/apps/strong-cf846870/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Strong Set Input Add Delete Interaction” for my current project. Read Shots ID 1626 in library/index/shots.json and inspect library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/video.mp4. Review guides/shots/1626/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Strong Set Input Add Delete Interaction” for my current project. Look up OpenUI reference 1502040981 in library/index/shots.json and inspect library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/video.mp4. Review guides/references/1502040981/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ This interaction showcases the fluid entry and management of workout sets. When 
 
 </details>
 
-## Entry 1622
+<a id="entry-1622"></a>
+## Entry 1642390365
 
 **Duolingo Streak Freeze Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/video.mp4)　 ·　 2160 × 2160　 ·　 8.4 s
 
-[Design guide](../guides/shots/1622/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1642390365/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Streak Freeze Animation” for my current project. Read Shots ID 1622 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/video.mp4. Review guides/shots/1622/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Streak Freeze Animation” for my current project. Look up OpenUI reference 1642390365 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1622-duolingo-streak-freeze-animation/video.mp4. Review guides/references/1642390365/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1241)
+[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1099390711)
 
-# Shots 1241 · Starbucks India Estates Theme Splash
+# Shots 1099390711 · Starbucks India Estates Theme Splash
 
 [<img src="../../../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Starbucks/shots/1241-starbucks-india-estates-theme-splash/video.mp4)
 

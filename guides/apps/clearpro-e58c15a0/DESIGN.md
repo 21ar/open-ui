@@ -8,6 +8,8 @@
 
 ClearPro is a client collaboration and productivity tool designed for tax experts and professionals to monitor compliance.
 
+**OpenUI reference:** 2090931668
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 2.30 s
@@ -16,7 +18,7 @@ Checkmark (1) · Color (1) · Draw (1) · Fade (1) · Icon (1) · Logo (1) · Re
 
 ## Patterns to study
 
-### [ClearPro Splash](../../shots/0085/DESIGN.md)
+### [ClearPro Splash](../../references/1237294897/DESIGN.md)
 
 [<img src="../../../library/by-app/ClearPro/shots/0085-clearpro-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/ClearPro/shots/0085-clearpro-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#040206` `#0D0A0F`
 
 ## All examples
 
-- [Shots 0085 · ClearPro Splash](../../shots/0085/DESIGN.md) · [Video](../../../library/by-app/ClearPro/shots/0085-clearpro-splash/video.mp4)
+- [Shots 1237294897 · ClearPro Splash](../../references/1237294897/DESIGN.md) · [Video](../../../library/by-app/ClearPro/shots/0085-clearpro-splash/video.mp4)

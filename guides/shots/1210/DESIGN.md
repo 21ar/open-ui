@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1210)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1503147311)
 
-# Shots 1210 · Perplexity Voice Ask Anything Dot Pattern Interaction
+# Shots 1503147311 · Perplexity Voice Ask Anything Dot Pattern Interaction
 
 [<img src="../../../library/by-app/Perplexity/shots/1210-perplexity-voice-ask-anything-dot-pattern-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/1210-perplexity-voice-ask-anything-dot-pattern-interaction/video.mp4)
 

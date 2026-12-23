@@ -14,11 +14,11 @@ Billboard (1) · Blue (1) · Bold (1) · Brand Guidelines (1) · Coated Paper (1
 
 ## Input and response
 
-- [Motion 018](../../motion/018/DESIGN.md) · Kinetic kinetic typography cascades into repeating typographic patterns, horizontal tickers, and rapid cuts across social formats, swipe badges, and editorial imagery.
+- [Motion 4184192848](../../references/4184192848/DESIGN.md) · Kinetic kinetic typography cascades into repeating typographic patterns, horizontal tickers, and rapid cuts across social formats, swipe badges, and editorial imagery.
 
 ## Patterns to study
 
-### [Talq by Area Studio](../../motion/018/DESIGN.md)
+### [Talq by Area Studio](../../references/4184192848/DESIGN.md)
 
 [<img src="../../../library/by-app/Talq/motion/018-talq-by-area-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Talq/motion/018-talq-by-area-studio/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#0065FC` `#0066FD` `#2D613E`
 
 ## All examples
 
-- [Motion 018 · Talq by Area Studio](../../motion/018/DESIGN.md) · [Video](../../../library/by-app/Talq/motion/018-talq-by-area-studio/video.mp4)
+- [Motion 4184192848 · Talq by Area Studio](../../references/4184192848/DESIGN.md) · [Video](../../../library/by-app/Talq/motion/018-talq-by-area-studio/video.mp4)

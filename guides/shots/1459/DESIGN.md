@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1459)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-25.md#entry-1476622516)
 
-# Shots 1459 · X New Messaging Experience Text Fade Transition
+# Shots 1476622516 · X New Messaging Experience Text Fade Transition
 
 [<img src="../../../library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/video.mp4)
 

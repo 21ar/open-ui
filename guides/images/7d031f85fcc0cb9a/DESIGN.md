@@ -1,4 +1,4 @@
-# Shots 1515 · Duolingo 53 Day Streak Animation · Poster
+# Shots 1940173378 · Duolingo 53 Day Streak Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1515-duolingo-53-day-streak-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1515 · Duolingo 53 Day Streak Animation](../../shots/1515/DESIGN.md)
+- Poster · [Shots 1940173378 · Duolingo 53 Day Streak Animation](../../references/1940173378/DESIGN.md)
 
 Upon completing a daily activity, the app presents a vibrant full-screen streak celebration. The dark interface transforms into dynamic bright orange while a central circular icon spins and increments the streak number from 52 to 53. The spinner morphs into a lively fire icon with floating sparkle particles. Text elements, a calendar streak bar, and a primary action button stagger up from the bottom with playful spring physics.
 

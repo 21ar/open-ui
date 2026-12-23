@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1788)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1091053095)
 
-# Shots 1788 · Instagram Story Caption Animation
+# Shots 1091053095 · Instagram Story Caption Animation
 
 [<img src="../../../library/by-app/Instagram/shots/1788-instagram-story-caption-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/1788-instagram-story-caption-animation/video.mp4)
 

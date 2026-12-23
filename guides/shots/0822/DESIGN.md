@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0822)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1632610313)
 
-# Shots 0822 · Apple Swipe Up to Delete Wallpaper Interaction
+# Shots 1632610313 · Apple Swipe Up to Delete Wallpaper Interaction
 
 [<img src="../../../library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0822-apple-swipe-up-to-delete-wallpaper-interaction/video.mp4)
 

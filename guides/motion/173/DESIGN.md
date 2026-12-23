@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [air up](../../apps/air-up-3b5328b4/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-173)
+[Open UI](../../../README.md) · [air up](../../apps/air-up-3b5328b4/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-4362889138)
 
-# Motion 173 · air up by Mother Design
+# Motion 4362889138 · air up by Mother Design
 
 [<img src="../../../library/by-app/air%20up/motion/173-air-up-by-mother-design/image-2.png" width="260" alt="Reference">](../../../library/by-app/air%20up/motion/173-air-up-by-mother-design/video.mp4)
 

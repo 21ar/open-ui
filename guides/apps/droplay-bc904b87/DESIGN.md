@@ -8,6 +8,8 @@
 
 Droplay is a music app for browsing and playing albums with physical record player metaphors. The interactions center on swiping through pages, dragging discs into the player, and scrubbing through an alphabetical list.
 
+**OpenUI reference:** 2431150156
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 7.03 s
@@ -16,26 +18,26 @@ Carousel (3) · Drag (3) · Player (3) · Scroll (3) · Skeuomorphic (3) · Spin
 
 ## Input and response
 
-- [Shots 0732](../../shots/0732/DESIGN.md) · Users scroll through a curved, dial-like horizontal carousel of CDs at the bottom of the screen.
-- [Shots 0733](../../shots/0733/DESIGN.md) · As the user drags their finger along the alphabet, the horizontal carousel of CD covers scrolls dynamically to match the selected letter.
-- [Shots 0734](../../shots/0734/DESIGN.md) · In the Droplay music player, users can change the currently playing track by dragging a vinyl disc from the bottom carousel and dropping it onto the main player.
-- [Shots 0735](../../shots/0735/DESIGN.md) · This onboarding flow uses a bottom sheet with horizontal swipe gestures to navigate instructions.
+- [Shots 1216973108](../../references/1216973108/DESIGN.md) · Users scroll through a curved, dial-like horizontal carousel of CDs at the bottom of the screen.
+- [Shots 1133702058](../../references/1133702058/DESIGN.md) · As the user drags their finger along the alphabet, the horizontal carousel of CD covers scrolls dynamically to match the selected letter.
+- [Shots 1989009952](../../references/1989009952/DESIGN.md) · In the Droplay music player, users can change the currently playing track by dragging a vinyl disc from the bottom carousel and dropping it onto the main player.
+- [Shots 1728161258](../../references/1728161258/DESIGN.md) · This onboarding flow uses a bottom sheet with horizontal swipe gestures to navigate instructions.
 
 ## Patterns to study
 
-### [Droplay Drag and Drop Swap Album Interaction](../../shots/0734/DESIGN.md)
+### [Droplay Drag and Drop Swap Album Interaction](../../references/1989009952/DESIGN.md)
 
 [<img src="../../../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4)
 
 In the Droplay music player, users can change the currently playing track by dragging a vinyl disc from the bottom carousel and dropping it onto the main player. As the user drags, the selected disc scales up and follows the touch gesture. Upon release over the main player, the old disc scales down and fades out while the new disc smoothly snaps into place, scales up to full size, and begins spinning. The track metadata crossfades to display the new song information.
 
-### [Droplay How to Use Sheet Swipes](../../shots/0735/DESIGN.md)
+### [Droplay How to Use Sheet Swipes](../../references/1728161258/DESIGN.md)
 
 [<img src="../../../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/image-0.png" width="184" alt="Reference">](../../../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4)
 
 This onboarding flow uses a bottom sheet with horizontal swipe gestures to navigate instructions. As the user swipes between pages, the primary accent color (seen in the &#x27;Enjoy Droplay!&#x27; button and the step badge) dynamically morphs and crossfades between pink, purple, and orange. The transition is directly mapped to the swipe gesture, providing real-time visual feedback. The page content slides horizontally with a subtle parallax or standard slide, while the page indicator dots transition their active states.
 
-### [Droplay Drag and Drop Album Interaction](../../shots/0732/DESIGN.md)
+### [Droplay Drag and Drop Album Interaction](../../references/1216973108/DESIGN.md)
 
 [<img src="../../../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4)
 
@@ -53,7 +55,7 @@ Frequently sampled colors across the clips include `#29292C` `#17171C` `#2A2A2D`
 
 ## All examples
 
-- [Shots 0735 · Droplay How to Use Sheet Swipes](../../shots/0735/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4)
-- [Shots 0734 · Droplay Drag and Drop Swap Album Interaction](../../shots/0734/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4)
-- [Shots 0733 · Droplay Album Seek Interaction](../../shots/0733/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4)
-- [Shots 0732 · Droplay Drag and Drop Album Interaction](../../shots/0732/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4)
+- [Shots 1728161258 · Droplay How to Use Sheet Swipes](../../references/1728161258/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0735-droplay-how-to-use-sheet-swipes/video.mp4)
+- [Shots 1989009952 · Droplay Drag and Drop Swap Album Interaction](../../references/1989009952/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4)
+- [Shots 1133702058 · Droplay Album Seek Interaction](../../references/1133702058/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4)
+- [Shots 1216973108 · Droplay Drag and Drop Album Interaction](../../references/1216973108/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4)

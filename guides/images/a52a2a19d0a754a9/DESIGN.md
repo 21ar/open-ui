@@ -1,4 +1,4 @@
-# Shots 1601 · Dropset Subscription Tabs Switch Interaction · Poster
+# Shots 1912069618 · Dropset Subscription Tabs Switch Interaction · Poster
 
 <img src="../../../library/by-app/Dropset/shots/1601-dropset-subscription-tabs-switch-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1601 · Dropset Subscription Tabs Switch Interaction](../../shots/1601/DESIGN.md)
+- Poster · [Shots 1912069618 · Dropset Subscription Tabs Switch Interaction](../../references/1912069618/DESIGN.md)
 
 On the subscription screen of the Dropset app, tapping different billing cycles (Monthly, Yearly, Lifetime) triggers a fluid transition. The active tab indicator, a subtle background pill, slides horizontally to the selected tab with a springy easing. Simultaneously, the price, description text, and primary button label (&#x27;Subscribe&#x27; or &#x27;Purchase&#x27;) crossfade and shift slightly to reflect the selected tier, providing clear and responsive feedback.
 

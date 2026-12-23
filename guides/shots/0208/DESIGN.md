@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-0208)
+[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1813268301)
 
-# Shots 0208 · Mindllama Mindful Reminders
+# Shots 1813268301 · Mindllama Mindful Reminders
 
 [<img src="../../../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/video.mp4)
 

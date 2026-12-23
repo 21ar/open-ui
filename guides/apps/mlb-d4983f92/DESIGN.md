@@ -14,7 +14,7 @@ Advertising (1) · Black (1) · Bold (1) · Brand Identity (1) · Custom Typefac
 
 ## Patterns to study
 
-### [MLB by Mother Design](../../motion/142/DESIGN.md)
+### [MLB by Mother Design](../../references/4251409533/DESIGN.md)
 
 [<img src="../../../library/by-app/MLB/motion/142-mlb-by-mother-design/image-2.png" width="184" alt="Reference">](../../../library/by-app/MLB/motion/142-mlb-by-mother-design/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#B7BCC2` `#1E3166` `#EFEBE6`
 
 ## All examples
 
-- [Motion 142 · MLB by Mother Design](../../motion/142/DESIGN.md) · [Video](../../../library/by-app/MLB/motion/142-mlb-by-mother-design/video.mp4)
+- [Motion 4251409533 · MLB by Mother Design](../../references/4251409533/DESIGN.md) · [Video](../../../library/by-app/MLB/motion/142-mlb-by-mother-design/video.mp4)

@@ -1,4 +1,4 @@
-# Shots 0509 · Apple Fitness Slide to Unlock Controls · Poster
+# Shots 1988487703 · Apple Fitness Slide to Unlock Controls · Poster
 
 <img src="../../../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0509 · Apple Fitness Slide to Unlock Controls](../../shots/0509/DESIGN.md)
+- Poster · [Shots 1988487703 · Apple Fitness Slide to Unlock Controls](../../references/1988487703/DESIGN.md)
 
 In the Apple Fitness app, the &#x27;Unlock Controls&#x27; button requires a deliberate slide gesture to prevent accidental taps during workouts. As the user drags the padlock icon from left to right, the &#x27;Unlock Controls&#x27; text smoothly fades out in response to the drag distance. Upon reaching the rightmost threshold, the padlock icon morphs into an open state, flashes a brief visual confirmation, and the entire slider element fades out to reveal the active workout controls.
 

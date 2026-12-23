@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0641)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1224711593)
 
-# Shots 0641 · Music Replay Select Year Menu Transition
+# Shots 1224711593 · Music Replay Select Year Menu Transition
 
 [<img src="../../../library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/0641-music-replay-select-year-menu-transition/video.mp4)
 

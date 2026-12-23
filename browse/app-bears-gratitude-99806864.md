@@ -4,7 +4,7 @@
 
 # Bears Gratitude
 
-[Read DESIGN.md](../guides/apps/bears-gratitude-99806864/DESIGN.md)
+**Reference 2874516876** · [Read DESIGN.md](../guides/references/2874516876/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4"><img src="../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bears-gratitude-99806864.md"><strong>Bears Gratitude</strong></a><br><a href="../browse/shots-40.md#entry-0134">Bears Gratitude Tap Left Right Tips</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/video.mp4"><img src="../library/by-app/Bears%20Gratitude/shots/0134-bears-gratitude-tap-left-right-tips/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-bears-gratitude-99806864.md"><strong>Bears Gratitude</strong></a><br><a href="../browse/shots-40.md#entry-1892988982">Bears Gratitude Tap Left Right Tips</a></td></tr>
 </table>
 

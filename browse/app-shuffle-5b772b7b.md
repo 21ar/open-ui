@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shuffle/motion/087-shuffle-by-roleplay/video.mp4"><img src="../library/by-app/Shuffle/motion/087-shuffle-by-roleplay/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffle-5b772b7b.md"><strong>Shuffle</strong></a><br><a href="../browse/motion.md#entry-087">Shuffle by Roleplay</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shuffle/motion/087-shuffle-by-roleplay/video.mp4"><img src="../library/by-app/Shuffle/motion/087-shuffle-by-roleplay/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffle-5b772b7b.md"><strong>Shuffle</strong></a><br><a href="../browse/motion.md#entry-4625766313">Shuffle by Roleplay</a></td></tr>
 </table>
 

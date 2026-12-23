@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Citymapper](../../apps/citymapper-70858f32/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0111)
+[Open UI](../../../README.md) · [Citymapper](../../apps/citymapper-70858f32/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1497370029)
 
-# Shots 0111 · Citymapper Scroll to View Hidden Art
+# Shots 1497370029 · Citymapper Scroll to View Hidden Art
 
 [<img src="../../../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/image-0.png" width="260" alt="Reference">](../../../library/by-app/Citymapper/shots/0111-citymapper-scroll-to-view-hidden-art/video.mp4)
 

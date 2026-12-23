@@ -4,7 +4,7 @@
 
 # Retro Music Player
 
-[Read DESIGN.md](../guides/apps/retro-music-player-37524192/DESIGN.md)
+**Reference 2626047785** · [Read DESIGN.md](../guides/references/2626047785/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/video.mp4"><img src="../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-music-player-37524192.md"><strong>Retro Music Player</strong></a><br><a href="../browse/shots-34.md#entry-1930">Retro Music Player iPod Scroll Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/video.mp4"><img src="../library/by-app/Retro%20Music%20Player/shots/1930-retro-music-player-ipod-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-music-player-37524192.md"><strong>Retro Music Player</strong></a><br><a href="../browse/shots-34.md#entry-1650402480">Retro Music Player iPod Scroll Interaction</a></td></tr>
 </table>
 

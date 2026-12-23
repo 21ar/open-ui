@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Adidas](../../apps/adidas-a968db3c/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1895)
+[Open UI](../../../README.md) · [Adidas](../../apps/adidas-a968db3c/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1938604008)
 
-# Shots 1895 · Adidas Logo Splash to Intro Message Swipe Animation
+# Shots 1938604008 · Adidas Logo Splash to Intro Message Swipe Animation
 
 [<img src="../../../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Adidas/shots/1895-adidas-logo-splash-to-intro-message-swipe-animation/video.mp4)
 

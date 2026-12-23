@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/video.mp4"><img src="../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-qsam-4d4eb03a.md"><strong>QSAM</strong></a><br><a href="../browse/motion.md#entry-186">QSAM by M-N Associates</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/video.mp4"><img src="../library/by-app/QSAM/motion/186-qsam-by-m-n-associates/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-qsam-4d4eb03a.md"><strong>QSAM</strong></a><br><a href="../browse/motion.md#entry-4981306672">QSAM by M-N Associates</a></td></tr>
 </table>
 

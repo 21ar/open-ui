@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bluesky](../../apps/bluesky-daf16c03/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1007)
+[Open UI](../../../README.md) · [Bluesky](../../apps/bluesky-daf16c03/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1749119085)
 
-# Shots 1007 · Bluesky Splash
+# Shots 1749119085 · Bluesky Splash
 
 [<img src="../../../library/by-app/Bluesky/shots/1007-bluesky-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bluesky/shots/1007-bluesky-splash/video.mp4)
 

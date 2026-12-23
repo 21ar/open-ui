@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [JioHotstar](../../apps/jiohotstar-60a2e001/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1911)
+[Open UI](../../../README.md) · [JioHotstar](../../apps/jiohotstar-60a2e001/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1060482617)
 
-# Shots 1911 · JioHotstar Bottom Filter Tab Interaction
+# Shots 1060482617 · JioHotstar Bottom Filter Tab Interaction
 
 [<img src="../../../library/by-app/JioHotstar/shots/1911-jiohotstar-bottom-filter-tab-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/JioHotstar/shots/1911-jiohotstar-bottom-filter-tab-interaction/video.mp4)
 

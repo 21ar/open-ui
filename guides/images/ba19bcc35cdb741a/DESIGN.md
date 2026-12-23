@@ -1,4 +1,4 @@
-# Shots 0413 · Daylights Color Picker · Poster
+# Shots 1019454266 · Daylights Color Picker · Poster
 
 <img src="../../../library/by-app/Daylights/shots/0413-daylights-color-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0413 · Daylights Color Picker](../../shots/0413/DESIGN.md)
+- Poster · [Shots 1019454266 · Daylights Color Picker](../../references/1019454266/DESIGN.md)
 
 When the user taps a color option in the theme picker, a checkmark animates to the selected color circle. Simultaneously, the grid of 24 swatches above transitions to the new color palette. This color change is executed with a pronounced diagonal stagger, flowing from the top-left to the bottom-right, creating a wave-like ripple effect. Tapping the next arrow slides the entire view up to reveal the main calendar interface.
 

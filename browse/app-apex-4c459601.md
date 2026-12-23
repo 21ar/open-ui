@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apex/motion/164-apex-by-gold-front/video.mp4"><img src="../library/by-app/Apex/motion/164-apex-by-gold-front/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apex-4c459601.md"><strong>Apex</strong></a><br><a href="../browse/motion-6.md#entry-164">Apex by Gold Front</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apex/motion/164-apex-by-gold-front/video.mp4"><img src="../library/by-app/Apex/motion/164-apex-by-gold-front/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-apex-4c459601.md"><strong>Apex</strong></a><br><a href="../browse/motion-6.md#entry-4026602654">Apex by Gold Front</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FitWoody](../../apps/fitwoody-9d6ddba0/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1673)
+[Open UI](../../../README.md) · [FitWoody](../../apps/fitwoody-9d6ddba0/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1502536767)
 
-# Shots 1673 · FitWoody Onboarding Progress Text Slide In Animation
+# Shots 1502536767 · FitWoody Onboarding Progress Text Slide In Animation
 
 [<img src="../../../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/FitWoody/shots/1673-fitwoody-onboarding-progress-text-slide-in-animation/video.mp4)
 

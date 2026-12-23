@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1812)
+[Open UI](../../../README.md) · [Ben Journal](../../apps/ben-journal-b920951f/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1547576687)
 
-# Shots 1812 · Ben Journal Pull Down Morph to List Interaction
+# Shots 1547576687 · Ben Journal Pull Down Morph to List Interaction
 
 [<img src="../../../library/by-app/Ben%20Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ben%20Journal/shots/1812-ben-journal-pull-down-morph-to-list-interaction/video.mp4)
 

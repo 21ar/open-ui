@@ -14,11 +14,11 @@ Art & Design (1) · Brand Identity (1) · Colourful (1) · Consumer Brands (1) �
 
 ## Input and response
 
-- [Motion 194](../../motion/194/DESIGN.md) · Digital applications demonstrate fluid vertical scrolling through mobile lookbooks and packaging showcases, complemented by desktop cursor tracking across interactive typographic headlines.
+- [Motion 4803380835](../../references/4803380835/DESIGN.md) · Digital applications demonstrate fluid vertical scrolling through mobile lookbooks and packaging showcases, complemented by desktop cursor tracking across interactive typographic headlines.
 
 ## Patterns to study
 
-### [One Daydream by Bandit® Branding &amp; Design Project](../../motion/194/DESIGN.md)
+### [One Daydream by Bandit® Branding &amp; Design Project](../../references/4803380835/DESIGN.md)
 
 [<img src="../../../library/by-app/One%20Daydream/motion/194-one-daydream-by-bandit-branding-design-project/image-2.png" width="184" alt="Reference">](../../../library/by-app/One%20Daydream/motion/194-one-daydream-by-bandit-branding-design-project/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#000000` `#AEA2A0` `#A8A5A2`
 
 ## All examples
 
-- [Motion 194 · One Daydream by Bandit® Branding &amp; Design Project](../../motion/194/DESIGN.md) · [Video](../../../library/by-app/One%20Daydream/motion/194-one-daydream-by-bandit-branding-design-project/video.mp4)
+- [Motion 4803380835 · One Daydream by Bandit® Branding &amp; Design Project](../../references/4803380835/DESIGN.md) · [Video](../../../library/by-app/One%20Daydream/motion/194-one-daydream-by-bandit-branding-design-project/video.mp4)

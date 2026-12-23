@@ -1,4 +1,4 @@
-# Motion 174 · Fermat by Office of Overview · Poster
+# Motion 4650652686 · Fermat by Office of Overview · Poster
 
 <img src="../../../library/by-app/Fermat/motion/174-fermat-by-office-of-overview/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 174 · Fermat by Office of Overview](../../motion/174/DESIGN.md)
+- Poster · [Motion 4650652686 · Fermat by Office of Overview](../../references/4650652686/DESIGN.md)
 
 The brand system centers on a metallic tubular asterisk symbol that rotates in full 3D against a natural sky backdrop, paired with high-contrast editorial typography applied to subway digital screens. The motion contrast pairs smooth, continuous 3D object rotation with quick crossfading typography posters featuring censored character replacements. Supporting elements include 3D product cases rotating in dark environments and floating window UI primitives scattered over surreal landscapes.
 

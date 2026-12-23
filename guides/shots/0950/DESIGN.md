@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0950)
+[Open UI](../../../README.md) · [ShutEye](../../apps/shuteye-d6de1b1a/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1442337896)
 
-# Shots 0950 · ShutEye Sleep Recorder Waveform Animation
+# Shots 1442337896 · ShutEye Sleep Recorder Waveform Animation
 
 [<img src="../../../library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ShutEye/shots/0950-shuteye-sleep-recorder-waveform-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0886)
+[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1335719668)
 
-# Shots 0886 · Jupiter 3 in 1 Credit Card Animation
+# Shots 1335719668 · Jupiter 3 in 1 Credit Card Animation
 
 [<img src="../../../library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Jupiter/shots/0886-jupiter-3-in-1-credit-card-animation/video.mp4)
 

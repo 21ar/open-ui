@@ -8,6 +8,8 @@
 
 Safari is a web browser with privacy protections and customization options. Its interactions utilize grid zoom transitions for switching tabs and particle disintegration effects for hiding items.
 
+**OpenUI reference:** 2933162243
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.84 s
@@ -16,18 +18,18 @@ Apple (2) · Shrink (2) · Tap (2) · Bottom Sheet (1) · Button (1) · Card (1)
 
 ## Input and response
 
-- [Shots 0528](../../shots/0528/DESIGN.md) · When a user selects &#x27;Hide Distracting Items&#x27; in Safari and taps an element to hide, the selected element dissolves into a highly detailed cloud of tiny particles that disperse and fade away, mimicking a dusting or disintegration effect.
-- [Shots 0967](../../shots/0967/DESIGN.md) · Tapping the tab switcher button in the bottom-right corner triggers a spring-loaded transition where the active webpage smoothly shrinks and morphs into a card within a 2x2 grid layout.
+- [Shots 1619147948](../../references/1619147948/DESIGN.md) · When a user selects &#x27;Hide Distracting Items&#x27; in Safari and taps an element to hide, the selected element dissolves into a highly detailed cloud of tiny particles that disperse and fade away, mimicking a dusting or disintegration effect.
+- [Shots 1282639889](../../references/1282639889/DESIGN.md) · Tapping the tab switcher button in the bottom-right corner triggers a spring-loaded transition where the active webpage smoothly shrinks and morphs into a card within a 2x2 grid layout.
 
 ## Patterns to study
 
-### [Apple Safari Hide Items Animation](../../shots/0528/DESIGN.md)
+### [Apple Safari Hide Items Animation](../../references/1619147948/DESIGN.md)
 
 [<img src="../../../library/by-app/Safari/shots/0528-safari-hide-items-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Safari/shots/0528-safari-hide-items-animation/video.mp4)
 
 When a user selects &#x27;Hide Distracting Items&#x27; in Safari and taps an element to hide, the selected element dissolves into a highly detailed cloud of tiny particles that disperse and fade away, mimicking a dusting or disintegration effect. Once the element vanishes, the surrounding webpage content smoothly shifts to fill the vacant space, and the bottom toolbar updates to show the count of hidden items.
 
-### [Apple Safari Tab Switch Interaction](../../shots/0967/DESIGN.md)
+### [Apple Safari Tab Switch Interaction](../../references/1282639889/DESIGN.md)
 
 [<img src="../../../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#F3F0F4` `#23232F` `#F3F1F4`
 
 ## All examples
 
-- [Shots 0967 · Apple Safari Tab Switch Interaction](../../shots/0967/DESIGN.md) · [Video](../../../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/video.mp4)
-- [Shots 0528 · Apple Safari Hide Items Animation](../../shots/0528/DESIGN.md) · [Video](../../../library/by-app/Safari/shots/0528-safari-hide-items-animation/video.mp4)
+- [Shots 1282639889 · Apple Safari Tab Switch Interaction](../../references/1282639889/DESIGN.md) · [Video](../../../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/video.mp4)
+- [Shots 1619147948 · Apple Safari Hide Items Animation](../../references/1619147948/DESIGN.md) · [Video](../../../library/by-app/Safari/shots/0528-safari-hide-items-animation/video.mp4)

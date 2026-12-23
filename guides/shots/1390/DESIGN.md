@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1390)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1098358670)
 
-# Shots 1390 · Family Number Input Commas Shift Place Interaction
+# Shots 1098358670 · Family Number Input Commas Shift Place Interaction
 
 [<img src="../../../library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1390-family-number-input-commas-shift-place-interaction/video.mp4)
 

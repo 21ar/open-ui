@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0363)
+[Open UI](../../../README.md) · [Pinterest](../../apps/pinterest-a45a7994/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1538239338)
 
-# Shots 0363 · Pinterest Splash
+# Shots 1538239338 · Pinterest Splash
 
 [<img src="../../../library/by-app/Pinterest/shots/0363-pinterest-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Pinterest/shots/0363-pinterest-splash/video.mp4)
 

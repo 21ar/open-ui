@@ -1,4 +1,4 @@
-# Shots 0100 · Honk Feeling Lucky Match Interaction · Poster
+# Shots 1759067963 · Honk Feeling Lucky Match Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/0100-honk-feeling-lucky-match-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0100 · Honk Feeling Lucky Match Interaction](../../shots/0100/DESIGN.md)
+- Poster · [Shots 1759067963 · Honk Feeling Lucky Match Interaction](../../references/1759067963/DESIGN.md)
 
 The interaction begins with a swipe on a bottom slider button. This action triggers a rapid, vertical slot-machine-style spinning animation of colorful themed icons inside a central circular frame. The spin decelerates with a satisfying springy bounce, landing on a final icon before seamlessly transitioning via a scale and fade reveal into a detailed user profile card for a chat match.
 

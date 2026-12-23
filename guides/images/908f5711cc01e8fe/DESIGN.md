@@ -1,4 +1,4 @@
-# Shots 1009 · UNO Shuffle Cards Animation · Poster
+# Shots 1002800680 · UNO Shuffle Cards Animation · Poster
 
 <img src="../../../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1009 · UNO Shuffle Cards Animation](../../shots/1009/DESIGN.md)
+- Poster · [Shots 1002800680 · UNO Shuffle Cards Animation](../../references/1002800680/DESIGN.md)
 
 The animation initiates the game setup by dealing cards to four players around a picnic blanket. Cards fly out from a central deck, spinning and sliding into position in front of each player&#x27;s avatar. The user&#x27;s cards at the bottom fan out with a staggered, springy motion, revealing their faces, while other players&#x27; cards remain face-down. A single starter card is dealt face-up in the center of the play area.
 

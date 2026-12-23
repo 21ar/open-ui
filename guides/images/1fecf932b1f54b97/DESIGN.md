@@ -1,4 +1,4 @@
-# Shots 2199 · Baristro Grind Dial Adjustment Interaction · Poster
+# Shots 1370275260 · Baristro Grind Dial Adjustment Interaction · Poster
 
 <img src="../../../library/by-app/Baristro/shots/2199-baristro-grind-dial-adjustment-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2199 · Baristro Grind Dial Adjustment Interaction](../../shots/2199/DESIGN.md)
+- Poster · [Shots 1370275260 · Baristro Grind Dial Adjustment Interaction](../../references/1370275260/DESIGN.md)
 
 Interacting with the coffee grinder dial control rotates the realistic metallic dial knob smoothly in direct response to dragging. As the dial spins rapidly between grind settings, the numeric clicks counter above accelerates with a pronounced vertical motion blur and ticker-like transition. Once the rotation slows and settles, the counter snaps cleanly back to a sharp, crisp number, accurately echoing the tactile precision of a physical hand grinder.
 

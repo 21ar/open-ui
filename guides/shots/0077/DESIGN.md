@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0077)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1192156676)
 
-# Shots 0077 · Gentler Streak Daily Mood Slider
+# Shots 1192156676 · Gentler Streak Daily Mood Slider
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/video.mp4)
 

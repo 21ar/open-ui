@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1963)
+[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1639797736)
 
-# Shots 1963 · BurnBar Drinks Counter Animation
+# Shots 1639797736 · BurnBar Drinks Counter Animation
 
 [<img src="../../../library/by-app/BurnBar/shots/1963-burnbar-drinks-counter-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BurnBar/shots/1963-burnbar-drinks-counter-animation/video.mp4)
 

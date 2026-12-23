@@ -1,4 +1,4 @@
-# Shots 2080 · Grok Bot Splash Mascot Expression Animation · Poster
+# Shots 1316700653 · Grok Bot Splash Mascot Expression Animation · Poster
 
 <img src="../../../library/by-app/Grok%20Bot/shots/2080-grok-bot-splash-mascot-expression-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2080 · Grok Bot Splash Mascot Expression Animation](../../shots/2080/DESIGN.md)
+- Poster · [Shots 1316700653 · Grok Bot Splash Mascot Expression Animation](../../references/1316700653/DESIGN.md)
 
 On the splash screen for Grok Bot, stylized geometric mascots representing agent bots are arranged in an orbit around the central headline and copy. While resting in an idle state, each colorful mascot performs subtle, personality-driven micro-animations at desynchronized intervals. Elements blink, glance sideways, and subtly tilt or squish, creating a warm, living illustration loop without distracting from the primary &#x27;Sign in&#x27; action.
 

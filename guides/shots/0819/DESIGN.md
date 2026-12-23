@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0819)
+[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1294929518)
 
-# Shots 0819 · Airlearn How to Add Widgets Animation
+# Shots 1294929518 · Airlearn How to Add Widgets Animation
 
 [<img src="../../../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airlearn/shots/0819-airlearn-how-to-add-widgets-animation/video.mp4)
 

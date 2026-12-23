@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-2148)
+[Open UI](../../../README.md) · [Plasma](../../apps/plasma-4c79f34b/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1152978417)
 
-# Shots 2148 · Plasma Flags Circle Shuffle Spin Interaction
+# Shots 1152978417 · Plasma Flags Circle Shuffle Spin Interaction
 
 [<img src="../../../library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Plasma/shots/2148-plasma-flags-circle-shuffle-spin-interaction/video.mp4)
 

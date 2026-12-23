@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0292)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1419652751)
 
-# Shots 0292 · Telegram Chat Emoji Reaction
+# Shots 1419652751 · Telegram Chat Emoji Reaction
 
 [<img src="../../../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/video.mp4)
 

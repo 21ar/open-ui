@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Mintlify](../../apps/mintlify-4b46859b/DESIGN.md)
-- Supporting image · [App Sites 078 · Mintlify Hero Background Pattern Animation](../../appsites/078/DESIGN.md)
+- Supporting image · [App Sites 3753565459 · Mintlify Hero Background Pattern Animation](../../references/3753565459/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

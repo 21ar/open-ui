@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0647)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1729790067)
 
-# Shots 0647 · Telegram Clear Cache Animation
+# Shots 1729790067 · Telegram Clear Cache Animation
 
 [<img src="../../../library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0647-telegram-clear-cache-animation/video.mp4)
 

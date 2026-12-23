@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Barq](../../apps/barq-e667b6e8/DESIGN.md)
-- Supporting image · [Motion 096 · Barq by This Is Bond](../../motion/096/DESIGN.md)
+- Supporting image · [Motion 4261609663 · Barq by This Is Bond](../../references/4261609663/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

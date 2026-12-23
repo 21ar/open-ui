@@ -1,4 +1,4 @@
-# Shots 0727 · Queue Podcast Timeline Scroll · Poster
+# Shots 1436989863 · Queue Podcast Timeline Scroll · Poster
 
 <img src="../../../library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0727 · Queue Podcast Timeline Scroll](../../shots/0727/DESIGN.md)
+- Poster · [Shots 1436989863 · Queue Podcast Timeline Scroll](../../references/1436989863/DESIGN.md)
 
 The interaction begins with a horizontal timeline ruler at the top of the screen. As the user scrubs horizontally, the years glide and snap into place. Selecting a specific year (2005) triggers a fluid transition where the corresponding article content slides up from the bottom of the viewport while fading in. The user then scrolls vertically through the rich-text article, which features embedded images, quotes, and links, while the timeline header gracefully fades out of view.
 

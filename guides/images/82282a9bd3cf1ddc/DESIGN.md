@@ -1,4 +1,4 @@
-# Shots 0614 · Zomato Image Preview Slider · Poster
+# Shots 1934107458 · Zomato Image Preview Slider · Poster
 
 <img src="../../../library/by-app/Zomato/shots/0614-zomato-image-preview-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0614 · Zomato Image Preview Slider](../../shots/0614/DESIGN.md)
+- Poster · [Shots 1934107458 · Zomato Image Preview Slider](../../references/1934107458/DESIGN.md)
 
 This interaction showcases Zomato&#x27;s image previewer. Tapping an image expands it to a larger preview, smoothly hiding the top category tabs. Users can swipe horizontally to browse images with snappy spring physics. A bottom thumbnail carousel automatically scrolls to keep the active image centered, highlighted by a sharp white border. Swiping down on the active image scales it back down to its inline position, restoring the original gallery view.
 

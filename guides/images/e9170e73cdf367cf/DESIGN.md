@@ -1,4 +1,4 @@
-# Shots 1013 · Headspace Getting Started Video Sequence · Poster
+# Shots 1091627124 · Headspace Getting Started Video Sequence · Poster
 
 <img src="../../../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1013 · Headspace Getting Started Video Sequence](../../shots/1013/DESIGN.md)
+- Poster · [Shots 1091627124 · Headspace Getting Started Video Sequence](../../references/1091627124/DESIGN.md)
 
 Starts with a loading spinner fading into an animated splash screen. A hand-drawn illustration holds a phone, introducing the brand mascot. The video transitions through features like meditation, sleep casts, therapist booking, and an AI companion. UI elements like cards, chat bubbles, and audio players animate with springy, organic motion.
 

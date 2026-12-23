@@ -4,7 +4,7 @@
 
 # Lugg
 
-[Read DESIGN.md](../guides/apps/lugg-6f74dbca/DESIGN.md)
+**Reference 2747162671** · [Read DESIGN.md](../guides/references/2747162671/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4"><img src="../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lugg-6f74dbca.md"><strong>Lugg</strong></a><br><a href="../browse/shots-73.md#entry-1270">Lugg Get Started Icons Slide Up Transition</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4"><img src="../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lugg-6f74dbca.md"><strong>Lugg</strong></a><br><a href="../browse/shots-73.md#entry-1200822474">Lugg Get Started Icons Slide Up Transition</a></td></tr>
 </table>
 

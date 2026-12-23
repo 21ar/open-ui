@@ -1,4 +1,4 @@
-# Shots 0219 · Apple Music Sing · Poster
+# Shots 1087415773 · Apple Music Sing · Poster
 
 <img src="../../../library/by-app/Music/shots/0219-apple-music-sing/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0219 · Apple Music Sing](../../shots/0219/DESIGN.md)
+- Poster · [Shots 1087415773 · Apple Music Sing](../../references/1087415773/DESIGN.md)
 
 When the user taps the microphone icon in Apple Music Sing, the button smoothly morphs and expands upwards into a vertical pill-shaped slider. Dragging the slider adjusts the vocal volume, accompanied by a responsive spring-like stretch. After a period of inactivity or another tap, the slider collapses back into the compact microphone icon button, maintaining a fluid, organic transition throughout.
 

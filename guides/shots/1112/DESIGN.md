@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Arts &amp; Culture](../../apps/google-arts-culture-05d46d4a/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1112)
+[Open UI](../../../README.md) · [Google Arts &amp; Culture](../../apps/google-arts-culture-05d46d4a/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1436485413)
 
-# Shots 1112 · Google Arts &amp; Culture Logo Stroke Animation
+# Shots 1436485413 · Google Arts &amp; Culture Logo Stroke Animation
 
 [<img src="../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/video.mp4)
 

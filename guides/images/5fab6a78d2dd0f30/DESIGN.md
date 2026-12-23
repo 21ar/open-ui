@@ -1,4 +1,4 @@
-# Shots 0202 · Posts Swipe Tabs · Poster
+# Shots 1656900372 · Posts Swipe Tabs · Poster
 
 <img src="../../../library/by-app/Posts/shots/0202-posts-swipe-tabs/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0202 · Posts Swipe Tabs](../../shots/0202/DESIGN.md)
+- Poster · [Shots 1656900372 · Posts Swipe Tabs](../../references/1656900372/DESIGN.md)
 
 A horizontal swipe gesture navigates between three feed tabs: Highlights, Following, and Everyone. As the user swipes, the entire page content slides horizontally with a springy, responsive transition. Simultaneously, the tab header labels slide and crossfade their active states, ensuring the selected tab remains centered in the viewport. If a tab&#x27;s content is not yet loaded, a loading spinner is displayed before the feed items fade and slide up into view.
 

@@ -1,4 +1,4 @@
-# Shots 2149 · Plasma Feature Onboarding Value Props Swipe Interaction · Poster
+# Shots 1647747428 · Plasma Feature Onboarding Value Props Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Plasma/shots/2149-plasma-feature-onboarding-value-props-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2149 · Plasma Feature Onboarding Value Props Swipe Interaction](../../shots/2149/DESIGN.md)
+- Poster · [Shots 1647747428 · Plasma Feature Onboarding Value Props Swipe Interaction](../../references/1647747428/DESIGN.md)
 
 Tapping into the feature onboarding opens a modal walkthrough that guides users through core value propositions. Each screen transition slides content horizontally in a paginated carousel, accompanied by synced dot indicators and primary CTA updates (&#x27;Next&#x27; to &#x27;Got it&#x27;). The second card features a staggered vertical roll of APY rate pill tags, simulating variable market rates, while the final screen illustrates instant withdrawal before smoothly dismissing back to the home dashboard.
 

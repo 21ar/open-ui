@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-51.md#entry-0495">Blinkit Tab Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0499-instagram-heart-like-animation/video.mp4"><img src="../library/by-app/Instagram/shots/0499-instagram-heart-like-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-51.md#entry-0499">Instagram Heart Like Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/video.mp4"><img src="../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-51.md#entry-0498">Fold Widget Into Vertical Story Swipe</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/video.mp4"><img src="../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-up-ahead-85d5e50e.md"><strong>Up Ahead</strong></a><br><a href="../browse/shots-51.md#entry-0496">Up Ahead Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/video.mp4"><img src="../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-51.md#entry-0501">Fold Recurring Tab Coming Soon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4"><img src="../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunlitt-af97d34c.md"><strong>Sunlitt</strong></a><br><a href="../browse/shots-51.md#entry-0502">Sunlit Watch Dial Scroll</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Linear/shots/0511-linear-splash-gyroscope/video.mp4"><img src="../library/by-app/Linear/shots/0511-linear-splash-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-linear-af502f2b.md"><strong>Linear</strong></a><br><a href="../browse/shots-51.md#entry-0511">Linear Splash Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4"><img src="../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-speechify-e748ffd0.md"><strong>Speechify</strong></a><br><a href="../browse/shots-51.md#entry-0503">Speechify Add Document Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/video.mp4"><img src="../library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-51.md#entry-0506">Breathwrk Loading Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0507-breathwrk-onboarding-commit-interaction/video.mp4"><img src="../library/by-app/Breathwrk/shots/0507-breathwrk-onboarding-commit-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-51.md#entry-0507">Breathwrk Onboarding Commit Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4"><img src="../library/by-app/Speechify/shots/0508-speechify-speed-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-speechify-e748ffd0.md"><strong>Speechify</strong></a><br><a href="../browse/shots-51.md#entry-0508">Speechify Speed Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/video.mp4"><img src="../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-51.md#entry-0509">Apple Fitness Slide to Unlock Controls</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/video.mp4"><img src="../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-calculator-b7d0123a.md"><strong>MD Calculator</strong></a><br><a href="../browse/shots-51.md#entry-0512">MD Calculator Customize Slider Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0513-pinterest-reorder-interaction-onboarding/video.mp4"><img src="../library/by-app/Pinterest/shots/0513-pinterest-reorder-interaction-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-51.md#entry-0513">Pinterest Reorder Interaction Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/video.mp4"><img src="../library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-51.md#entry-0514">Pinterest Background Color Picker</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/video.mp4"><img src="../library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-51.md#entry-0515">Pinterest Onboarding Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0518-untitled-disk-picker-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0518-untitled-disk-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-0518">[untitled] Disk Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0519-untitled-hold-drag-add-to-folder-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0519-untitled-hold-drag-add-to-folder-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-0519">[untitled] Hold Drag Add to Folder Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0520-untitled-player-disk-peak-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0520-untitled-player-disk-peak-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-0520">[untitled] Player Disk Peak Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-0521">[untitled] Browse Cards 3D Transform</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0522-untitled-cancel-recording-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0522-untitled-cancel-recording-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-0522">[untitled] Cancel Recording Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0523-untitled-mini-player-seek-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0523-untitled-mini-player-seek-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-0523">[untitled] Mini Player Seek Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0524-untitled-pull-down-to-record-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0524-untitled-pull-down-to-record-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-0524">[untitled] Pull Down to Record Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0525-untitled-mini-player-to-popup-morph/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0525-untitled-mini-player-to-popup-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-0525">[untitled] Mini Player to Popup Morph</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-51.md#entry-1119296000">Blinkit Tab Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0499-instagram-heart-like-animation/video.mp4"><img src="../library/by-app/Instagram/shots/0499-instagram-heart-like-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-51.md#entry-1445887131">Instagram Heart Like Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/video.mp4"><img src="../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-51.md#entry-1673958614">Fold Widget Into Vertical Story Swipe</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/video.mp4"><img src="../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-up-ahead-85d5e50e.md"><strong>Up Ahead</strong></a><br><a href="../browse/shots-51.md#entry-1062286417">Up Ahead Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/video.mp4"><img src="../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="../browse/shots-51.md#entry-1099730465">Fold Recurring Tab Coming Soon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4"><img src="../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sunlitt-af97d34c.md"><strong>Sunlitt</strong></a><br><a href="../browse/shots-51.md#entry-1960830538">Sunlit Watch Dial Scroll</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Linear/shots/0511-linear-splash-gyroscope/video.mp4"><img src="../library/by-app/Linear/shots/0511-linear-splash-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-linear-af502f2b.md"><strong>Linear</strong></a><br><a href="../browse/shots-51.md#entry-1231284127">Linear Splash Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4"><img src="../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-speechify-e748ffd0.md"><strong>Speechify</strong></a><br><a href="../browse/shots-51.md#entry-1084018176">Speechify Add Document Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/video.mp4"><img src="../library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-51.md#entry-1904342573">Breathwrk Loading Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Breathwrk/shots/0507-breathwrk-onboarding-commit-interaction/video.mp4"><img src="../library/by-app/Breathwrk/shots/0507-breathwrk-onboarding-commit-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-breathwrk-c71323d9.md"><strong>Breathwrk</strong></a><br><a href="../browse/shots-51.md#entry-1907181865">Breathwrk Onboarding Commit Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4"><img src="../library/by-app/Speechify/shots/0508-speechify-speed-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-speechify-e748ffd0.md"><strong>Speechify</strong></a><br><a href="../browse/shots-51.md#entry-1284835893">Speechify Speed Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/video.mp4"><img src="../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-51.md#entry-1988487703">Apple Fitness Slide to Unlock Controls</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/video.mp4"><img src="../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-md-calculator-b7d0123a.md"><strong>MD Calculator</strong></a><br><a href="../browse/shots-51.md#entry-1721186042">MD Calculator Customize Slider Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0513-pinterest-reorder-interaction-onboarding/video.mp4"><img src="../library/by-app/Pinterest/shots/0513-pinterest-reorder-interaction-onboarding/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-51.md#entry-1853222737">Pinterest Reorder Interaction Onboarding</a></td><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/video.mp4"><img src="../library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-51.md#entry-1834998467">Pinterest Background Color Picker</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/video.mp4"><img src="../library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-51.md#entry-1694157082">Pinterest Onboarding Tooltip</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0518-untitled-disk-picker-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0518-untitled-disk-picker-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-1129121708">[untitled] Disk Picker Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0519-untitled-hold-drag-add-to-folder-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0519-untitled-hold-drag-add-to-folder-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-1130535931">[untitled] Hold Drag Add to Folder Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0520-untitled-player-disk-peak-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0520-untitled-player-disk-peak-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-1296325987">[untitled] Player Disk Peak Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-1159301164">[untitled] Browse Cards 3D Transform</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0522-untitled-cancel-recording-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0522-untitled-cancel-recording-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-1022591751">[untitled] Cancel Recording Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0523-untitled-mini-player-seek-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0523-untitled-mini-player-seek-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-1532562713">[untitled] Mini Player Seek Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0524-untitled-pull-down-to-record-interaction/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0524-untitled-pull-down-to-record-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-1683964579">[untitled] Pull Down to Record Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/%5Buntitled%5D/shots/0525-untitled-mini-player-to-popup-morph/video.mp4"><img src="../library/by-app/%5Buntitled%5D/shots/0525-untitled-mini-player-to-popup-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-untitled-66eb94ab.md"><strong>[untitled]</strong></a><br><a href="../browse/shots-51.md#entry-1748499886">[untitled] Mini Player to Popup Morph</a></td></tr>
 </table>
 
 [1](shots.md)　 [48](shots-48.md)　 [49](shots-49.md)　 [50](shots-50.md)　 **51**　 [52](shots-52.md)　 [53](shots-53.md)　 [54](shots-54.md)　 [91](shots-91.md)
 
-## Entry 0495
+<a id="entry-0495"></a>
+## Entry 1119296000
 
 **Blinkit Tab Icon Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0495/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1119296000/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Tab Icon Animation” for my current project. Read Shots ID 0495 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/video.mp4. Review guides/shots/0495/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Tab Icon Animation” for my current project. Look up OpenUI reference 1119296000 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/video.mp4. Review guides/references/1119296000/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ A set of delightful micro-interactions for a bottom navigation bar. When a tab i
 
 </details>
 
-## Entry 0499
+<a id="entry-0499"></a>
+## Entry 1445887131
 
 **Instagram Heart Like Animation**　 ·　 [Play video](../library/by-app/Instagram/shots/0499-instagram-heart-like-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.0 s
 
-[Design guide](../guides/shots/0499/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1445887131/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Heart Like Animation” for my current project. Read Shots ID 0499 in library/index/shots.json and inspect library/by-app/Instagram/shots/0499-instagram-heart-like-animation/video.mp4. Review guides/shots/0499/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Heart Like Animation” for my current project. Look up OpenUI reference 1445887131 in library/index/shots.json and inspect library/by-app/Instagram/shots/0499-instagram-heart-like-animation/video.mp4. Review guides/references/1445887131/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Double-tapping a post triggers a large, gradient-filled pink heart to burst from
 
 </details>
 
-## Entry 0498
+<a id="entry-0498"></a>
+## Entry 1673958614
 
 **Fold Widget Into Vertical Story Swipe**　 ·　 [Play video](../library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/video.mp4)　 ·　 2000 × 2000　 ·　 11.7 s
 
-[Design guide](../guides/shots/0498/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1673958614/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Widget Into Vertical Story Swipe” for my current project. Read Shots ID 0498 in library/index/shots.json and inspect library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/video.mp4. Review guides/shots/0498/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Widget Into Vertical Story Swipe” for my current project. Look up OpenUI reference 1673958614 in library/index/shots.json and inspect library/by-app/Fold/shots/0498-fold-widget-into-vertical-story-swipe/video.mp4. Review guides/references/1673958614/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This onboarding flow introduces personal finance widgets using a vertical story-
 
 </details>
 
-## Entry 0496
+<a id="entry-0496"></a>
+## Entry 1062286417
 
 **Up Ahead Onboarding**　 ·　 [Play video](../library/by-app/Up%20Ahead/shots/0496-up-ahead-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0496/DESIGN.md) · [App design](../guides/apps/up-ahead-85d5e50e/DESIGN.md)
+[Design guide](../guides/references/1062286417/DESIGN.md) · [App design](../guides/apps/up-ahead-85d5e50e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Up Ahead Onboarding” for my current project. Read Shots ID 0496 in library/index/shots.json and inspect library/by-app/Up Ahead/shots/0496-up-ahead-onboarding/video.mp4. Review guides/shots/0496/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Up Ahead Onboarding” for my current project. Look up OpenUI reference 1062286417 in library/index/shots.json and inspect library/by-app/Up Ahead/shots/0496-up-ahead-onboarding/video.mp4. Review guides/references/1062286417/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This onboarding flow introduces the app through a timed, sequential text animati
 
 </details>
 
-## Entry 0501
+<a id="entry-0501"></a>
+## Entry 1099730465
 
 **Fold Recurring Tab Coming Soon Animation**　 ·　 [Play video](../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0501/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
+[Design guide](../guides/references/1099730465/DESIGN.md) · [App design](../guides/apps/fold-b6ba0db1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Recurring Tab Coming Soon Animation” for my current project. Read Shots ID 0501 in library/index/shots.json and inspect library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/video.mp4. Review guides/shots/0501/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fold Recurring Tab Coming Soon Animation” for my current project. Look up OpenUI reference 1099730465 in library/index/shots.json and inspect library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/video.mp4. Review guides/references/1099730465/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In the &#x27;Recurring&#x27; tab empty state, an arch of 3D coins serves as an e
 
 </details>
 
-## Entry 0502
+<a id="entry-0502"></a>
+## Entry 1960830538
 
 **Sunlit Watch Dial Scroll**　 ·　 [Play video](../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4)　 ·　 948 × 960　 ·　 7.0 s
 
-[Design guide](../guides/shots/0502/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
+[Design guide](../guides/references/1960830538/DESIGN.md) · [App design](../guides/apps/sunlitt-af97d34c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sunlit Watch Dial Scroll” for my current project. Read Shots ID 0502 in library/index/shots.json and inspect library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4. Review guides/shots/0502/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sunlit Watch Dial Scroll” for my current project. Look up OpenUI reference 1960830538 in library/index/shots.json and inspect library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4. Review guides/references/1960830538/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction showcases a watchOS interface where scrolling or scrubbing thro
 
 </details>
 
-## Entry 0511
+<a id="entry-0511"></a>
+## Entry 1231284127
 
 **Linear Splash Gyroscope**　 ·　 [Play video](../library/by-app/Linear/shots/0511-linear-splash-gyroscope/video.mp4)　 ·　 2000 × 2000　 ·　 11.0 s
 
-[Design guide](../guides/shots/0511/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
+[Design guide](../guides/references/1231284127/DESIGN.md) · [App design](../guides/apps/linear-af502f2b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Linear Splash Gyroscope” for my current project. Read Shots ID 0511 in library/index/shots.json and inspect library/by-app/Linear/shots/0511-linear-splash-gyroscope/video.mp4. Review guides/shots/0511/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Linear Splash Gyroscope” for my current project. Look up OpenUI reference 1231284127 in library/index/shots.json and inspect library/by-app/Linear/shots/0511-linear-splash-gyroscope/video.mp4. Review guides/references/1231284127/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ On the welcome screen of the Linear app, the central 3D-like metallic logo respo
 
 </details>
 
-## Entry 0503
+<a id="entry-0503"></a>
+## Entry 1084018176
 
 **Speechify Add Document Sheet**　 ·　 [Play video](../library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/0503/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md)
+[Design guide](../guides/references/1084018176/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Speechify Add Document Sheet” for my current project. Read Shots ID 0503 in library/index/shots.json and inspect library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4. Review guides/shots/0503/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Speechify Add Document Sheet” for my current project. Look up OpenUI reference 1084018176 in library/index/shots.json and inspect library/by-app/Speechify/shots/0503-speechify-add-document-sheet/video.mp4. Review guides/references/1084018176/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The interaction showcases a bottom sheet containing document creation and import
 
 </details>
 
-## Entry 0506
+<a id="entry-0506"></a>
+## Entry 1904342573
 
 **Breathwrk Loading Animation**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.4 s
 
-[Design guide](../guides/shots/0506/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/references/1904342573/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Loading Animation” for my current project. Read Shots ID 0506 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/video.mp4. Review guides/shots/0506/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Loading Animation” for my current project. Look up OpenUI reference 1904342573 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0506-breathwrk-loading-animation/video.mp4. Review guides/references/1904342573/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ This loading screen features an organic, fluid animation of four vertical green 
 
 </details>
 
-## Entry 0507
+<a id="entry-0507"></a>
+## Entry 1907181865
 
 **Breathwrk Onboarding Commit Interaction**　 ·　 [Play video](../library/by-app/Breathwrk/shots/0507-breathwrk-onboarding-commit-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/0507/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
+[Design guide](../guides/references/1907181865/DESIGN.md) · [App design](../guides/apps/breathwrk-c71323d9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Onboarding Commit Interaction” for my current project. Read Shots ID 0507 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0507-breathwrk-onboarding-commit-interaction/video.mp4. Review guides/shots/0507/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Breathwrk Onboarding Commit Interaction” for my current project. Look up OpenUI reference 1907181865 in library/index/shots.json and inspect library/by-app/Breathwrk/shots/0507-breathwrk-onboarding-commit-interaction/video.mp4. Review guides/references/1907181865/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ In the Breathwrk onboarding flow, selecting a preferred time of day smoothly tra
 
 </details>
 
-## Entry 0508
+<a id="entry-0508"></a>
+## Entry 1284835893
 
 **Speechify Speed Slider**　 ·　 [Play video](../library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4)　 ·　 2000 × 2000　 ·　 23.3 s
 
-[Design guide](../guides/shots/0508/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md)
+[Design guide](../guides/references/1284835893/DESIGN.md) · [App design](../guides/apps/speechify-e748ffd0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Speechify Speed Slider” for my current project. Read Shots ID 0508 in library/index/shots.json and inspect library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4. Review guides/shots/0508/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Speechify Speed Slider” for my current project. Look up OpenUI reference 1284835893 in library/index/shots.json and inspect library/by-app/Speechify/shots/0508-speechify-speed-slider/video.mp4. Review guides/references/1284835893/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ When the user taps the speed badge in the player, a bottom sheet slides up to re
 
 </details>
 
-## Entry 0509
+<a id="entry-0509"></a>
+## Entry 1988487703
 
 **Apple Fitness Slide to Unlock Controls**　 ·　 [Play video](../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0509/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
+[Design guide](../guides/references/1988487703/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Slide to Unlock Controls” for my current project. Read Shots ID 0509 in library/index/shots.json and inspect library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/video.mp4. Review guides/shots/0509/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Slide to Unlock Controls” for my current project. Look up OpenUI reference 1988487703 in library/index/shots.json and inspect library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/video.mp4. Review guides/references/1988487703/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ In the Apple Fitness app, the &#x27;Unlock Controls&#x27; button requires a deli
 
 </details>
 
-## Entry 0512
+<a id="entry-0512"></a>
+## Entry 1721186042
 
 **MD Calculator Customize Slider Picker**　 ·　 [Play video](../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/video.mp4)　 ·　 2000 × 2000　 ·　 14.6 s
 
-[Design guide](../guides/shots/0512/DESIGN.md) · [App design](../guides/apps/md-calculator-b7d0123a/DESIGN.md)
+[Design guide](../guides/references/1721186042/DESIGN.md) · [App design](../guides/apps/md-calculator-b7d0123a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Calculator Customize Slider Picker” for my current project. Read Shots ID 0512 in library/index/shots.json and inspect library/by-app/MD Calculator/shots/0512-md-calculator-customize-slider-picker/video.mp4. Review guides/shots/0512/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “MD Calculator Customize Slider Picker” for my current project. Look up OpenUI reference 1721186042 in library/index/shots.json and inspect library/by-app/MD Calculator/shots/0512-md-calculator-customize-slider-picker/video.mp4. Review guides/references/1721186042/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ A customization screen where dragging a horizontal slider dynamically updates th
 
 </details>
 
-## Entry 0513
+<a id="entry-0513"></a>
+## Entry 1853222737
 
 **Pinterest Reorder Interaction Onboarding**　 ·　 [Play video](../library/by-app/Pinterest/shots/0513-pinterest-reorder-interaction-onboarding/video.mp4)　 ·　 2000 × 2000　 ·　 7.9 s
 
-[Design guide](../guides/shots/0513/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/references/1853222737/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Reorder Interaction Onboarding” for my current project. Read Shots ID 0513 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0513-pinterest-reorder-interaction-onboarding/video.mp4. Review guides/shots/0513/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Reorder Interaction Onboarding” for my current project. Look up OpenUI reference 1853222737 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0513-pinterest-reorder-interaction-onboarding/video.mp4. Review guides/references/1853222737/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This onboarding flow guides users through reordering layered assets (cutouts) in
 
 </details>
 
-## Entry 0514
+<a id="entry-0514"></a>
+## Entry 1834998467
 
 **Pinterest Background Color Picker**　 ·　 [Play video](../library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 17.1 s
 
-[Design guide](../guides/shots/0514/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/references/1834998467/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Background Color Picker” for my current project. Read Shots ID 0514 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/video.mp4. Review guides/shots/0514/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Background Color Picker” for my current project. Look up OpenUI reference 1834998467 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0514-pinterest-background-color-picker/video.mp4. Review guides/references/1834998467/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ This onboarding interaction guides users through changing their background color
 
 </details>
 
-## Entry 0515
+<a id="entry-0515"></a>
+## Entry 1694157082
 
 **Pinterest Onboarding Tooltip**　 ·　 [Play video](../library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0515/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/references/1694157082/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Onboarding Tooltip” for my current project. Read Shots ID 0515 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/video.mp4. Review guides/shots/0515/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Onboarding Tooltip” for my current project. Look up OpenUI reference 1694157082 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0515-pinterest-onboarding-tooltip/video.mp4. Review guides/references/1694157082/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ This onboarding guide uses an animated hand illustration to demonstrate a long-p
 
 </details>
 
-## Entry 0518
+<a id="entry-0518"></a>
+## Entry 1129121708
 
 **[untitled] Disk Picker Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0518-untitled-disk-picker-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0518/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1129121708/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Disk Picker Interaction” for my current project. Read Shots ID 0518 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0518-untitled-disk-picker-interaction/video.mp4. Review guides/shots/0518/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Disk Picker Interaction” for my current project. Look up OpenUI reference 1129121708 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0518-untitled-disk-picker-interaction/video.mp4. Review guides/references/1129121708/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ In this onboarding flow, the user is prompted to choose a disc. Tapping one of t
 
 </details>
 
-## Entry 0519
+<a id="entry-0519"></a>
+## Entry 1130535931
 
 **[untitled] Hold Drag Add to Folder Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0519-untitled-hold-drag-add-to-folder-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0519/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1130535931/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Hold Drag Add to Folder Interaction” for my current project. Read Shots ID 0519 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0519-untitled-hold-drag-add-to-folder-interaction/video.mp4. Review guides/shots/0519/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Hold Drag Add to Folder Interaction” for my current project. Look up OpenUI reference 1130535931 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0519-untitled-hold-drag-add-to-folder-interaction/video.mp4. Review guides/references/1130535931/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ This interaction showcases how a user can combine two items into a folder. Long-
 
 </details>
 
-## Entry 0520
+<a id="entry-0520"></a>
+## Entry 1296325987
 
 **[untitled] Player Disk Peak Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0520-untitled-player-disk-peak-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.5 s
 
-[Design guide](../guides/shots/0520/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1296325987/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Player Disk Peak Interaction” for my current project. Read Shots ID 0520 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0520-untitled-player-disk-peak-interaction/video.mp4. Review guides/shots/0520/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Player Disk Peak Interaction” for my current project. Look up OpenUI reference 1296325987 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0520-untitled-player-disk-peak-interaction/video.mp4. Review guides/references/1296325987/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ When the user taps the play button, a circular vinyl-like disk slides out from b
 
 </details>
 
-## Entry 0521
+<a id="entry-0521"></a>
+## Entry 1159301164
 
 **[untitled] Browse Cards 3D Transform**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/video.mp4)　 ·　 2000 × 2000　 ·　 5.3 s
 
-[Design guide](../guides/shots/0521/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1159301164/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Browse Cards 3D Transform” for my current project. Read Shots ID 0521 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/video.mp4. Review guides/shots/0521/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Browse Cards 3D Transform” for my current project. Look up OpenUI reference 1159301164 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0521-untitled-browse-feature-cards-swipe-3d-transform/video.mp4. Review guides/references/1159301164/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ This interaction showcases an onboarding carousel where cards transform in 3D sp
 
 </details>
 
-## Entry 0522
+<a id="entry-0522"></a>
+## Entry 1022591751
 
 **[untitled] Cancel Recording Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0522-untitled-cancel-recording-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0522/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1022591751/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Cancel Recording Interaction” for my current project. Read Shots ID 0522 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0522-untitled-cancel-recording-interaction/video.mp4. Review guides/shots/0522/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Cancel Recording Interaction” for my current project. Look up OpenUI reference 1022591751 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0522-untitled-cancel-recording-interaction/video.mp4. Review guides/references/1022591751/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ Upon tapping the Cancel button during an active voice recording, the interface t
 
 </details>
 
-## Entry 0523
+<a id="entry-0523"></a>
+## Entry 1532562713
 
 **[untitled] Mini Player Seek Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0523-untitled-mini-player-seek-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.9 s
 
-[Design guide](../guides/shots/0523/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1532562713/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Mini Player Seek Interaction” for my current project. Read Shots ID 0523 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0523-untitled-mini-player-seek-interaction/video.mp4. Review guides/shots/0523/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Mini Player Seek Interaction” for my current project. Look up OpenUI reference 1532562713 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0523-untitled-mini-player-seek-interaction/video.mp4. Review guides/references/1532562713/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This interaction showcases a compact bottom mini-player. Tapping the play and pa
 
 </details>
 
-## Entry 0524
+<a id="entry-0524"></a>
+## Entry 1683964579
 
 **[untitled] Pull Down to Record Interaction**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0524-untitled-pull-down-to-record-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 13.4 s
 
-[Design guide](../guides/shots/0524/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1683964579/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Pull Down to Record Interaction” for my current project. Read Shots ID 0524 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0524-untitled-pull-down-to-record-interaction/video.mp4. Review guides/shots/0524/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Pull Down to Record Interaction” for my current project. Look up OpenUI reference 1683964579 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0524-untitled-pull-down-to-record-interaction/video.mp4. Review guides/references/1683964579/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ This interaction showcases a highly tactile pull-to-record gesture. From the emp
 
 </details>
 
-## Entry 0525
+<a id="entry-0525"></a>
+## Entry 1748499886
 
 **[untitled] Mini Player to Popup Morph**　 ·　 [Play video](../library/by-app/%5Buntitled%5D/shots/0525-untitled-mini-player-to-popup-morph/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0525/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
+[Design guide](../guides/references/1748499886/DESIGN.md) · [App design](../guides/apps/untitled-66eb94ab/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Mini Player to Popup Morph” for my current project. Read Shots ID 0525 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0525-untitled-mini-player-to-popup-morph/video.mp4. Review guides/shots/0525/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “[untitled] Mini Player to Popup Morph” for my current project. Look up OpenUI reference 1748499886 in library/index/shots.json and inspect library/by-app/[untitled]/shots/0525-untitled-mini-player-to-popup-morph/video.mp4. Review guides/references/1748499886/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

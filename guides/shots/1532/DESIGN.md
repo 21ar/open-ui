@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Moleskine Planner](../../apps/moleskine-planner-68dcc1a6/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1532)
+[Open UI](../../../README.md) · [Moleskine Planner](../../apps/moleskine-planner-68dcc1a6/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1794152408)
 
-# Shots 1532 · Moleskine Planner Expired Feature Video
+# Shots 1794152408 · Moleskine Planner Expired Feature Video
 
 [<img src="../../../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/image-0.png" width="260" alt="Reference">](../../../library/by-app/Moleskine%20Planner/shots/1532-moleskine-planner-expired-feature-video/video.mp4)
 

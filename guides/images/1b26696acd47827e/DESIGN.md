@@ -1,4 +1,4 @@
-# Shots 0548 · Family Star Animation · Poster
+# Shots 1284269262 · Family Star Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/0548-family-star-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0548 · Family Star Animation](../../shots/0548/DESIGN.md)
+- Poster · [Shots 1284269262 · Family Star Animation](../../references/1284269262/DESIGN.md)
 
 When tapped to favorite, the grey outline star icon scales up, rotates, and fills with a vibrant yellow color. When tapped again to unfavorite, the icon spins, temporarily morphs into a three-line sparkle burst, and transitions back to its original grey outline state. The animation uses a bouncy spring physics model that makes the interaction feel tactile, responsive, and delightful.
 

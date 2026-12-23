@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Verston](../../apps/verston-7309d39e/DESIGN.md)
-- Supporting image · [Motion 060 · Verston by This Is Bond](../../motion/060/DESIGN.md)
+- Supporting image · [Motion 4601526966 · Verston by This Is Bond](../../references/4601526966/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

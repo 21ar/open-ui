@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Eventbrite](../../apps/eventbrite-e9e40074/DESIGN.md)
-- Supporting image · [Motion 064 · Eventbrite by BUCK](../../motion/064/DESIGN.md)
+- Supporting image · [Motion 4869709005 · Eventbrite by BUCK](../../references/4869709005/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

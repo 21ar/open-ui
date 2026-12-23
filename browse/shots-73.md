@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4"><img src="../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-73.md#entry-1235">Abode Invite Friends Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/video.mp4"><img src="../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-73.md#entry-1236">Abode Enable Contacts Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4"><img src="../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-73.md#entry-1237">Abode Swipe Widgets Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4"><img src="../library/by-app/Slice/shots/1239-slice-splash-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slice-0c8525a3.md"><strong>Slice</strong></a><br><a href="../browse/shots-73.md#entry-1239">Slice Splash Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4"><img src="../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-julienne-e65bca3d.md"><strong>Julienne</strong></a><br><a href="../browse/shots-73.md#entry-1244">Julienne Swipe Cards Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-73.md#entry-1245">Edits Timer Slider Sheet Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-73.md#entry-1246">Edits Zoom Curve Tab Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4"><img src="../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xiaomi-home-c8dffa53.md"><strong>Xiaomi Home</strong></a><br><a href="../browse/shots-73.md#entry-1249">Xiaomi Home Device Card Rearrange Tip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1250-edits-discard-menu-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1250-edits-discard-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-73.md#entry-1250">Edits Discard Menu Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1251-finma-create-budgets-progress-text-onboarding-animation/video.mp4"><img src="../library/by-app/Finma/shots/1251-finma-create-budgets-progress-text-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1251">Finma Create Budgets Progress Text Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/video.mp4"><img src="../library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1252">Finma Account Numbers Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/video.mp4"><img src="../library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1253">Finma Private Secure Lock Onboarding Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/video.mp4"><img src="../library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1255">Finma Transactions Sorting Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/video.mp4"><img src="../library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1257">Finma Demo Account Setup Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1258-finma-splash/video.mp4"><img src="../library/by-app/Finma/shots/1258-finma-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1258">Finma Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1259-finma-pattern-progress-slide-onboarding-animation/video.mp4"><img src="../library/by-app/Finma/shots/1259-finma-pattern-progress-slide-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1259">Finma Pattern Progress Slide Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-73.md#entry-1262">Airbnb Identity Verification Card Flip Scan Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Clocks/shots/1263-clocks-splash-get-started/video.mp4"><img src="../library/by-app/Clocks/shots/1263-clocks-splash-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clocks-0dea3f5e.md"><strong>Clocks</strong></a><br><a href="../browse/shots-73.md#entry-1263">Clocks Splash Get Started</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/video.mp4"><img src="../library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clocks-0dea3f5e.md"><strong>Clocks</strong></a><br><a href="../browse/shots-73.md#entry-1278">Clocks Card Screen Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/video.mp4"><img src="../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-notion-486af5da.md"><strong>Notion</strong></a><br><a href="../browse/shots-73.md#entry-1277">Notion AI Sheet Intro Action Trail Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/video.mp4"><img src="../library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-73.md#entry-1267">Apple iCloud Storage Icon Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-73.md#entry-1269">Airbnb Quality Seal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4"><img src="../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lugg-6f74dbca.md"><strong>Lugg</strong></a><br><a href="../browse/shots-73.md#entry-1270">Lugg Get Started Icons Slide Up Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Dunzo/shots/1271-dunzo-splash/video.mp4"><img src="../library/by-app/Dunzo/shots/1271-dunzo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dunzo-7cd2eb70.md"><strong>Dunzo</strong></a><br><a href="../browse/shots-73.md#entry-1271">Dunzo Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4"><img src="../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-73.md#entry-1138185379">Abode Invite Friends Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/video.mp4"><img src="../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-73.md#entry-1525975733">Abode Enable Contacts Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4"><img src="../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-abode-07b94c50.md"><strong>Abode</strong></a><br><a href="../browse/shots-73.md#entry-1028537421">Abode Swipe Widgets Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4"><img src="../library/by-app/Slice/shots/1239-slice-splash-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slice-0c8525a3.md"><strong>Slice</strong></a><br><a href="../browse/shots-73.md#entry-1397623368">Slice Splash Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4"><img src="../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-julienne-e65bca3d.md"><strong>Julienne</strong></a><br><a href="../browse/shots-73.md#entry-1984773191">Julienne Swipe Cards Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-73.md#entry-1902100962">Edits Timer Slider Sheet Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-73.md#entry-1160340539">Edits Zoom Curve Tab Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4"><img src="../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-xiaomi-home-c8dffa53.md"><strong>Xiaomi Home</strong></a><br><a href="../browse/shots-73.md#entry-1357381731">Xiaomi Home Device Card Rearrange Tip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1250-edits-discard-menu-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1250-edits-discard-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-73.md#entry-1138814873">Edits Discard Menu Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1251-finma-create-budgets-progress-text-onboarding-animation/video.mp4"><img src="../library/by-app/Finma/shots/1251-finma-create-budgets-progress-text-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1270242084">Finma Create Budgets Progress Text Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/video.mp4"><img src="../library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1378347611">Finma Account Numbers Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/video.mp4"><img src="../library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1407630939">Finma Private Secure Lock Onboarding Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/video.mp4"><img src="../library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1408119370">Finma Transactions Sorting Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/video.mp4"><img src="../library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1030083020">Finma Demo Account Setup Check Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1258-finma-splash/video.mp4"><img src="../library/by-app/Finma/shots/1258-finma-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1301990984">Finma Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Finma/shots/1259-finma-pattern-progress-slide-onboarding-animation/video.mp4"><img src="../library/by-app/Finma/shots/1259-finma-pattern-progress-slide-onboarding-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="../browse/shots-73.md#entry-1175953977">Finma Pattern Progress Slide Onboarding Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-73.md#entry-1273273291">Airbnb Identity Verification Card Flip Scan Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Clocks/shots/1263-clocks-splash-get-started/video.mp4"><img src="../library/by-app/Clocks/shots/1263-clocks-splash-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clocks-0dea3f5e.md"><strong>Clocks</strong></a><br><a href="../browse/shots-73.md#entry-1288320452">Clocks Splash Get Started</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/video.mp4"><img src="../library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clocks-0dea3f5e.md"><strong>Clocks</strong></a><br><a href="../browse/shots-73.md#entry-1929781390">Clocks Card Screen Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/video.mp4"><img src="../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-notion-486af5da.md"><strong>Notion</strong></a><br><a href="../browse/shots-73.md#entry-1135733445">Notion AI Sheet Intro Action Trail Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/video.mp4"><img src="../library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-73.md#entry-1685187948">Apple iCloud Storage Icon Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-73.md#entry-1923201041">Airbnb Quality Seal Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4"><img src="../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lugg-6f74dbca.md"><strong>Lugg</strong></a><br><a href="../browse/shots-73.md#entry-1200822474">Lugg Get Started Icons Slide Up Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Dunzo/shots/1271-dunzo-splash/video.mp4"><img src="../library/by-app/Dunzo/shots/1271-dunzo-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dunzo-7cd2eb70.md"><strong>Dunzo</strong></a><br><a href="../browse/shots-73.md#entry-1466999630">Dunzo Splash</a></td></tr>
 </table>
 
 [1](shots.md)　 [70](shots-70.md)　 [71](shots-71.md)　 [72](shots-72.md)　 **73**　 [74](shots-74.md)　 [75](shots-75.md)　 [76](shots-76.md)　 [91](shots-91.md)
 
-## Entry 1235
+<a id="entry-1235"></a>
+## Entry 1138185379
 
 **Abode Invite Friends Pop Animation**　 ·　 [Play video](../library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.2 s
 
-[Design guide](../guides/shots/1235/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/references/1138185379/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Invite Friends Pop Animation” for my current project. Read Shots ID 1235 in library/index/shots.json and inspect library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4. Review guides/shots/1235/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Invite Friends Pop Animation” for my current project. Look up OpenUI reference 1138185379 in library/index/shots.json and inspect library/by-app/Abode/shots/1235-abode-invite-friends-pop-animation/video.mp4. Review guides/references/1138185379/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon transitioning, a bottom sheet slides up from the bottom of the screen. Insi
 
 </details>
 
-## Entry 1236
+<a id="entry-1236"></a>
+## Entry 1525975733
 
 **Abode Enable Contacts Animation**　 ·　 [Play video](../library/by-app/Abode/shots/1236-abode-enable-contacts-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/1236/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/references/1525975733/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Enable Contacts Animation” for my current project. Read Shots ID 1236 in library/index/shots.json and inspect library/by-app/Abode/shots/1236-abode-enable-contacts-animation/video.mp4. Review guides/shots/1236/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Enable Contacts Animation” for my current project. Look up OpenUI reference 1525975733 in library/index/shots.json and inspect library/by-app/Abode/shots/1236-abode-enable-contacts-animation/video.mp4. Review guides/references/1525975733/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This onboarding screen features a looping idle animation designed to encourage u
 
 </details>
 
-## Entry 1237
+<a id="entry-1237"></a>
+## Entry 1028537421
 
 **Abode Swipe Widgets Interaction**　 ·　 [Play video](../library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.8 s
 
-[Design guide](../guides/shots/1237/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
+[Design guide](../guides/references/1028537421/DESIGN.md) · [App design](../guides/apps/abode-07b94c50/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Swipe Widgets Interaction” for my current project. Read Shots ID 1237 in library/index/shots.json and inspect library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4. Review guides/shots/1237/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Abode Swipe Widgets Interaction” for my current project. Look up OpenUI reference 1028537421 in library/index/shots.json and inspect library/by-app/Abode/shots/1237-abode-swipe-widgets-interaction/video.mp4. Review guides/references/1028537421/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ During the onboarding setup, users swipe through starting widget packs designed 
 
 </details>
 
-## Entry 1239
+<a id="entry-1239"></a>
+## Entry 1397623368
 
 **Slice Splash Intro**　 ·　 [Play video](../library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4)　 ·　 2000 × 2000　 ·　 10.4 s
 
-[Design guide](../guides/shots/1239/DESIGN.md) · [App design](../guides/apps/slice-0c8525a3/DESIGN.md)
+[Design guide](../guides/references/1397623368/DESIGN.md) · [App design](../guides/apps/slice-0c8525a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slice Splash Intro” for my current project. Read Shots ID 1239 in library/index/shots.json and inspect library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4. Review guides/shots/1239/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slice Splash Intro” for my current project. Look up OpenUI reference 1397623368 in library/index/shots.json and inspect library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4. Review guides/references/1397623368/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ This intro sequence for the slice app automatically cycles through key value pro
 
 </details>
 
-## Entry 1244
+<a id="entry-1244"></a>
+## Entry 1984773191
 
 **Julienne Swipe Cards Interaction**　 ·　 [Play video](../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.3 s
 
-[Design guide](../guides/shots/1244/DESIGN.md) · [App design](../guides/apps/julienne-e65bca3d/DESIGN.md)
+[Design guide](../guides/references/1984773191/DESIGN.md) · [App design](../guides/apps/julienne-e65bca3d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Julienne Swipe Cards Interaction” for my current project. Read Shots ID 1244 in library/index/shots.json and inspect library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4. Review guides/shots/1244/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Julienne Swipe Cards Interaction” for my current project. Look up OpenUI reference 1984773191 in library/index/shots.json and inspect library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4. Review guides/references/1984773191/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ This interaction showcases a recipe discovery card stack where users swipe cards
 
 </details>
 
-## Entry 1245
+<a id="entry-1245"></a>
+## Entry 1902100962
 
 **Edits Timer Slider Sheet Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1245/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/references/1902100962/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Timer Slider Sheet Interaction” for my current project. Read Shots ID 1245 in library/index/shots.json and inspect library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/video.mp4. Review guides/shots/1245/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Timer Slider Sheet Interaction” for my current project. Look up OpenUI reference 1902100962 in library/index/shots.json and inspect library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/video.mp4. Review guides/references/1902100962/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction showcases a camera timer setup inside a bottom sheet. Users can
 
 </details>
 
-## Entry 1246
+<a id="entry-1246"></a>
+## Entry 1160340539
 
 **Edits Zoom Curve Tab Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.7 s
 
-[Design guide](../guides/shots/1246/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/references/1160340539/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Zoom Curve Tab Interaction” for my current project. Read Shots ID 1246 in library/index/shots.json and inspect library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/video.mp4. Review guides/shots/1246/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Zoom Curve Tab Interaction” for my current project. Look up OpenUI reference 1160340539 in library/index/shots.json and inspect library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/video.mp4. Review guides/references/1160340539/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ In this camera interface, the zoom selection is designed as a curved arc above t
 
 </details>
 
-## Entry 1249
+<a id="entry-1249"></a>
+## Entry 1357381731
 
 **Xiaomi Home Device Card Rearrange Tip Animation**　 ·　 [Play video](../library/by-app/Xiaomi%20Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/1249/DESIGN.md) · [App design](../guides/apps/xiaomi-home-c8dffa53/DESIGN.md)
+[Design guide](../guides/references/1357381731/DESIGN.md) · [App design](../guides/apps/xiaomi-home-c8dffa53/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Xiaomi Home Device Card Rearrange Tip Animation” for my current project. Read Shots ID 1249 in library/index/shots.json and inspect library/by-app/Xiaomi Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4. Review guides/shots/1249/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Xiaomi Home Device Card Rearrange Tip Animation” for my current project. Look up OpenUI reference 1357381731 in library/index/shots.json and inspect library/by-app/Xiaomi Home/shots/1249-xiaomi-home-device-card-rearrange-tip-animation/video.mp4. Review guides/references/1357381731/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ An instructional loop animation on an onboarding screen demonstrating card rearr
 
 </details>
 
-## Entry 1250
+<a id="entry-1250"></a>
+## Entry 1138814873
 
 **Edits Discard Menu Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1250-edits-discard-menu-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1250/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/references/1138814873/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Discard Menu Interaction” for my current project. Read Shots ID 1250 in library/index/shots.json and inspect library/by-app/Edits/shots/1250-edits-discard-menu-interaction/video.mp4. Review guides/shots/1250/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Discard Menu Interaction” for my current project. Look up OpenUI reference 1138814873 in library/index/shots.json and inspect library/by-app/Edits/shots/1250-edits-discard-menu-interaction/video.mp4. Review guides/references/1138814873/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Tapping the close button reveals a contextual discard menu. The menu scales up a
 
 </details>
 
-## Entry 1251
+<a id="entry-1251"></a>
+## Entry 1270242084
 
 **Finma Create Budgets Progress Text Onboarding Animation**　 ·　 [Play video](../library/by-app/Finma/shots/1251-finma-create-budgets-progress-text-onboarding-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/1251/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
+[Design guide](../guides/references/1270242084/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Create Budgets Progress Text Onboarding Animation” for my current project. Read Shots ID 1251 in library/index/shots.json and inspect library/by-app/Finma/shots/1251-finma-create-budgets-progress-text-onboarding-animation/video.mp4. Review guides/shots/1251/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Create Budgets Progress Text Onboarding Animation” for my current project. Look up OpenUI reference 1270242084 in library/index/shots.json and inspect library/by-app/Finma/shots/1251-finma-create-budgets-progress-text-onboarding-animation/video.mp4. Review guides/references/1270242084/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ Tapping &#x27;Next&#x27; slides in a budget creation card. The progress bar auto
 
 </details>
 
-## Entry 1252
+<a id="entry-1252"></a>
+## Entry 1378347611
 
 **Finma Account Numbers Flip Animation**　 ·　 [Play video](../library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/1252/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
+[Design guide](../guides/references/1378347611/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Account Numbers Flip Animation” for my current project. Read Shots ID 1252 in library/index/shots.json and inspect library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/video.mp4. Review guides/shots/1252/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Account Numbers Flip Animation” for my current project. Look up OpenUI reference 1378347611 in library/index/shots.json and inspect library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/video.mp4. Review guides/references/1378347611/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ Upon loading the account details screen, the numerical values for Total Debits a
 
 </details>
 
-## Entry 1253
+<a id="entry-1253"></a>
+## Entry 1407630939
 
 **Finma Private Secure Lock Onboarding Animation**　 ·　 [Play video](../library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1253/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
+[Design guide](../guides/references/1407630939/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Private Secure Lock Onboarding Animation” for my current project. Read Shots ID 1253 in library/index/shots.json and inspect library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/video.mp4. Review guides/shots/1253/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Private Secure Lock Onboarding Animation” for my current project. Look up OpenUI reference 1407630939 in library/index/shots.json and inspect library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/video.mp4. Review guides/references/1407630939/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ In this onboarding screen, a list of transaction cards representing user financi
 
 </details>
 
-## Entry 1255
+<a id="entry-1255"></a>
+## Entry 1408119370
 
 **Finma Transactions Sorting Onboarding Animation**　 ·　 [Play video](../library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/video.mp4)　 ·　 2000 × 2000　 ·　 14.2 s
 
-[Design guide](../guides/shots/1255/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
+[Design guide](../guides/references/1408119370/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Transactions Sorting Onboarding Animation” for my current project. Read Shots ID 1255 in library/index/shots.json and inspect library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/video.mp4. Review guides/shots/1255/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Transactions Sorting Onboarding Animation” for my current project. Look up OpenUI reference 1408119370 in library/index/shots.json and inspect library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/video.mp4. Review guides/references/1408119370/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ This onboarding sequence demonstrates automated transaction categorization. Tran
 
 </details>
 
-## Entry 1257
+<a id="entry-1257"></a>
+## Entry 1030083020
 
 **Finma Demo Account Setup Check Animation**　 ·　 [Play video](../library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.5 s
 
-[Design guide](../guides/shots/1257/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
+[Design guide](../guides/references/1030083020/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Demo Account Setup Check Animation” for my current project. Read Shots ID 1257 in library/index/shots.json and inspect library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/video.mp4. Review guides/shots/1257/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Demo Account Setup Check Animation” for my current project. Look up OpenUI reference 1030083020 in library/index/shots.json and inspect library/by-app/Finma/shots/1257-finma-demo-account-setup-check-animation/video.mp4. Review guides/references/1030083020/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This interaction showcases a setup sequence for a demo account. It begins with a
 
 </details>
 
-## Entry 1258
+<a id="entry-1258"></a>
+## Entry 1301990984
 
 **Finma Splash**　 ·　 [Play video](../library/by-app/Finma/shots/1258-finma-splash/video.mp4)　 ·　 2000 × 2000　 ·　 7.3 s
 
-[Design guide](../guides/shots/1258/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
+[Design guide](../guides/references/1301990984/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Splash” for my current project. Read Shots ID 1258 in library/index/shots.json and inspect library/by-app/Finma/shots/1258-finma-splash/video.mp4. Review guides/shots/1258/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Splash” for my current project. Look up OpenUI reference 1301990984 in library/index/shots.json and inspect library/by-app/Finma/shots/1258-finma-splash/video.mp4. Review guides/references/1301990984/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ The interaction begins with a monochrome app icon in the center of a dark screen
 
 </details>
 
-## Entry 1259
+<a id="entry-1259"></a>
+## Entry 1175953977
 
 **Finma Pattern Progress Slide Onboarding Animation**　 ·　 [Play video](../library/by-app/Finma/shots/1259-finma-pattern-progress-slide-onboarding-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/1259/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
+[Design guide](../guides/references/1175953977/DESIGN.md) · [App design](../guides/apps/finma-860b7d9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Pattern Progress Slide Onboarding Animation” for my current project. Read Shots ID 1259 in library/index/shots.json and inspect library/by-app/Finma/shots/1259-finma-pattern-progress-slide-onboarding-animation/video.mp4. Review guides/shots/1259/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Finma Pattern Progress Slide Onboarding Animation” for my current project. Look up OpenUI reference 1175953977 in library/index/shots.json and inspect library/by-app/Finma/shots/1259-finma-pattern-progress-slide-onboarding-animation/video.mp4. Review guides/references/1175953977/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ Upon tapping the next button during onboarding, the interface transitions seamle
 
 </details>
 
-## Entry 1262
+<a id="entry-1262"></a>
+## Entry 1273273291
 
 **Airbnb Identity Verification Card Flip Scan Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/1262/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1273273291/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Identity Verification Card Flip Scan Interaction” for my current project. Read Shots ID 1262 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/video.mp4. Review guides/shots/1262/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Identity Verification Card Flip Scan Interaction” for my current project. Look up OpenUI reference 1273273291 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1262-airbnb-identity-verification-card-flip-scan-interaction/video.mp4. Review guides/references/1273273291/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ When a user taps the identity verification badge on a host profile, it opens a d
 
 </details>
 
-## Entry 1263
+<a id="entry-1263"></a>
+## Entry 1288320452
 
 **Clocks Splash Get Started**　 ·　 [Play video](../library/by-app/Clocks/shots/1263-clocks-splash-get-started/video.mp4)　 ·　 2000 × 2000　 ·　 11.6 s
 
-[Design guide](../guides/shots/1263/DESIGN.md) · [App design](../guides/apps/clocks-0dea3f5e/DESIGN.md)
+[Design guide](../guides/references/1288320452/DESIGN.md) · [App design](../guides/apps/clocks-0dea3f5e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clocks Splash Get Started” for my current project. Read Shots ID 1263 in library/index/shots.json and inspect library/by-app/Clocks/shots/1263-clocks-splash-get-started/video.mp4. Review guides/shots/1263/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clocks Splash Get Started” for my current project. Look up OpenUI reference 1288320452 in library/index/shots.json and inspect library/by-app/Clocks/shots/1263-clocks-splash-get-started/video.mp4. Review guides/references/1288320452/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ Brand Recognition, Attention, Memorable
 
 </details>
 
-## Entry 1278
+<a id="entry-1278"></a>
+## Entry 1929781390
 
 **Clocks Card Screen Morph Interaction**　 ·　 [Play video](../library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1278/DESIGN.md) · [App design](../guides/apps/clocks-0dea3f5e/DESIGN.md)
+[Design guide](../guides/references/1929781390/DESIGN.md) · [App design](../guides/apps/clocks-0dea3f5e/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clocks Card Screen Morph Interaction” for my current project. Read Shots ID 1278 in library/index/shots.json and inspect library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/video.mp4. Review guides/shots/1278/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clocks Card Screen Morph Interaction” for my current project. Look up OpenUI reference 1929781390 in library/index/shots.json and inspect library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/video.mp4. Review guides/references/1929781390/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ Upon tapping the &#x27;Display Clock&#x27; button, the central clock preview car
 
 </details>
 
-## Entry 1277
+<a id="entry-1277"></a>
+## Entry 1135733445
 
 **Notion AI Sheet Intro Action Trail Transition**　 ·　 [Play video](../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1277/DESIGN.md) · [App design](../guides/apps/notion-486af5da/DESIGN.md)
+[Design guide](../guides/references/1135733445/DESIGN.md) · [App design](../guides/apps/notion-486af5da/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Notion AI Sheet Intro Action Trail Transition” for my current project. Read Shots ID 1277 in library/index/shots.json and inspect library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/video.mp4. Review guides/shots/1277/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Notion AI Sheet Intro Action Trail Transition” for my current project. Look up OpenUI reference 1135733445 in library/index/shots.json and inspect library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/video.mp4. Review guides/references/1135733445/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ An onboarding bottom sheet introduces Notion AI with a continuous, vertically sc
 
 </details>
 
-## Entry 1267
+<a id="entry-1267"></a>
+## Entry 1685187948
 
 **Apple iCloud Storage Icon Animation**　 ·　 [Play video](../library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/1267/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1685187948/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iCloud Storage Icon Animation” for my current project. Read Shots ID 1267 in library/index/shots.json and inspect library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/video.mp4. Review guides/shots/1267/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iCloud Storage Icon Animation” for my current project. Look up OpenUI reference 1685187948 in library/index/shots.json and inspect library/by-app/Apple/shots/1267-apple-icloud-storage-icon-animation/video.mp4. Review guides/references/1685187948/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This interaction showcases a delightful idle animation on the iOS iCloud Manage 
 
 </details>
 
-## Entry 1269
+<a id="entry-1269"></a>
+## Entry 1923201041
 
 **Airbnb Quality Seal Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/1269/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1923201041/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Quality Seal Animation” for my current project. Read Shots ID 1269 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/video.mp4. Review guides/shots/1269/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Quality Seal Animation” for my current project. Look up OpenUI reference 1923201041 in library/index/shots.json and inspect library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/video.mp4. Review guides/references/1923201041/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ Brand Recognition, Emotional Reassurance &amp; Trust Signals
 
 </details>
 
-## Entry 1270
+<a id="entry-1270"></a>
+## Entry 1200822474
 
 **Lugg Get Started Icons Slide Up Transition**　 ·　 [Play video](../library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1270/DESIGN.md) · [App design](../guides/apps/lugg-6f74dbca/DESIGN.md)
+[Design guide](../guides/references/1200822474/DESIGN.md) · [App design](../guides/apps/lugg-6f74dbca/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lugg Get Started Icons Slide Up Transition” for my current project. Read Shots ID 1270 in library/index/shots.json and inspect library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4. Review guides/shots/1270/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lugg Get Started Icons Slide Up Transition” for my current project. Look up OpenUI reference 1200822474 in library/index/shots.json and inspect library/by-app/Lugg/shots/1270-lugg-get-started-icons-slide-up-transition/video.mp4. Review guides/references/1200822474/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ On the get-started screen of the Lugg app, a playful idle animation showcases va
 
 </details>
 
-## Entry 1271
+<a id="entry-1271"></a>
+## Entry 1466999630
 
 **Dunzo Splash**　 ·　 [Play video](../library/by-app/Dunzo/shots/1271-dunzo-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1271/DESIGN.md) · [App design](../guides/apps/dunzo-7cd2eb70/DESIGN.md)
+[Design guide](../guides/references/1466999630/DESIGN.md) · [App design](../guides/apps/dunzo-7cd2eb70/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dunzo Splash” for my current project. Read Shots ID 1271 in library/index/shots.json and inspect library/by-app/Dunzo/shots/1271-dunzo-splash/video.mp4. Review guides/shots/1271/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Dunzo Splash” for my current project. Look up OpenUI reference 1466999630 in library/index/shots.json and inspect library/by-app/Dunzo/shots/1271-dunzo-splash/video.mp4. Review guides/references/1466999630/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

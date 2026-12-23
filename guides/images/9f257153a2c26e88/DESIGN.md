@@ -1,4 +1,4 @@
-# Shots 0688 · Duolingo Practice Reminders Notification Nudge · Poster
+# Shots 1841990521 · Duolingo Practice Reminders Notification Nudge · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0688-duolingo-practice-reminders-notification-nudge/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0688 · Duolingo Practice Reminders Notification Nudge](../../shots/0688/DESIGN.md)
+- Poster · [Shots 1841990521 · Duolingo Practice Reminders Notification Nudge](../../references/1841990521/DESIGN.md)
 
 An onboarding or feature-introduction screen showcases a simulated push notification. The notification card animates into view inside a stylized phone frame, scaling up from a smaller size while fading in. It utilizes a spring easing that overshoots slightly before settling, drawing immediate attention to the mock notification and demonstrating how the app&#x27;s reminders will appear on the user&#x27;s lock screen.
 

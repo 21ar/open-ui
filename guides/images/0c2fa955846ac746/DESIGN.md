@@ -1,4 +1,4 @@
-# App Sites 076 · Bread Daily Points Card Scratch Interaction · Poster
+# App Sites 3291901830 · Bread Daily Points Card Scratch Interaction · Poster
 
 <img src="../../../library/by-app/Bread/appsites/076-bread-daily-points-card-scratch-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 076 · Bread Daily Points Card Scratch Interaction](../../appsites/076/DESIGN.md)
+- Poster · [App Sites 3291901830 · Bread Daily Points Card Scratch Interaction](../../references/3291901830/DESIGN.md)
 
 On the mobile web presentation of Bread, a card feature titled &#x27;Get your daily bread&#x27; showcases a scratchcard mechanic. As the user scrubs across the surface (or during an automated demo trigger), the green textured scratch layer is masked away in fluid strokes to uncover a &#x27;+50&#x27; points reward on a matte black card underneath. Simultaneously, tiny green confetti-like flecks break away from the scratch trajectory, bursting beyond the card boundaries into the white layout background before fading out.
 

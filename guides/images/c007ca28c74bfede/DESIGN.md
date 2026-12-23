@@ -1,4 +1,4 @@
-# Shots 1993 · District Best Seats Feature Intro Animation · Poster
+# Shots 1807474958 · District Best Seats Feature Intro Animation · Poster
 
 <img src="../../../library/by-app/District/shots/1993-district-best-seats-feature-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1993 · District Best Seats Feature Intro Animation](../../shots/1993/DESIGN.md)
+- Poster · [Shots 1807474958 · District Best Seats Feature Intro Animation](../../references/1807474958/DESIGN.md)
 
 A dark-mode centered modal card displays an electric blue glow while walking through key seating features. Inside the card, animated 3D neon wireframe graphics seamlessly morph between seat rows, sound waves, and visual projection cones, pairing each state with short titles. Once the feature sequence finishes, the card scales down and fades out to reveal the interactive seating screen underneath.
 

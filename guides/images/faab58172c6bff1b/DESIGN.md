@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Superlocal](../../apps/superlocal-601295dc/DESIGN.md)
-- Supporting image · [App Sites 002 · Superlocal Playful Footer Elements Flick Interaction](../../appsites/002/DESIGN.md)
+- Supporting image · [App Sites 3883806761 · Superlocal Playful Footer Elements Flick Interaction](../../references/3883806761/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,4 +1,4 @@
-# Shots 1796 · Tesseract 3D Swirl Scroll Interaction · Poster
+# Shots 1816402264 · Tesseract 3D Swirl Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Tesseract/shots/1796-tesseract-3d-swirl-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1796 · Tesseract 3D Swirl Scroll Interaction](../../shots/1796/DESIGN.md)
+- Poster · [Shots 1816402264 · Tesseract 3D Swirl Scroll Interaction](../../references/1816402264/DESIGN.md)
 
 This interaction features a series of overlapping monochromatic cards arranged in a 3D spiral. As the user drags or scrolls vertically, the cards rotate and fan out along a curved 3D trajectory, mimicking a physical rolodex or paper fan. The text labels on the edges of the cards dynamically rotate to remain readable, and the entire stack collapses or expands fluidly with subtle spring physics upon release.
 

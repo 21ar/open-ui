@@ -1,4 +1,4 @@
-# Shots 0623 · Airbnb Listing Onboarding Setup Home Animation · Poster
+# Shots 1034788183 · Airbnb Listing Onboarding Setup Home Animation · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/0623-airbnb-listing-onboarding-setup-home-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0623 · Airbnb Listing Onboarding Setup Home Animation](../../shots/0623/DESIGN.md)
+- Poster · [Shots 1034788183 · Airbnb Listing Onboarding Setup Home Animation](../../references/1034788183/DESIGN.md)
 
 Upon loading the onboarding step, a 3D isometric floor plan sequentially builds itself. It starts with a bare floor slab, followed by the ground floor walls and furniture sliding up, and finishes with the loft stairs and second-floor bedroom elements dropping into place.
 

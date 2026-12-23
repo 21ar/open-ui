@@ -14,7 +14,7 @@ App (1) · Billboard (1) · Colourful (1) · Digital (1) · Identity (1) · Logo
 
 ## Patterns to study
 
-### [Hily by O0](../../motion/154/DESIGN.md)
+### [Hily by O0](../../references/4096410236/DESIGN.md)
 
 [<img src="../../../library/by-app/Hily/motion/154-hily-by-o0/image-2.png" width="184" alt="Reference">](../../../library/by-app/Hily/motion/154-hily-by-o0/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#BBABDD` `#875FAD`
 
 ## All examples
 
-- [Motion 154 · Hily by O0](../../motion/154/DESIGN.md) · [Video](../../../library/by-app/Hily/motion/154-hily-by-o0/video.mp4)
+- [Motion 4096410236 · Hily by O0](../../references/4096410236/DESIGN.md) · [Video](../../../library/by-app/Hily/motion/154-hily-by-o0/video.mp4)

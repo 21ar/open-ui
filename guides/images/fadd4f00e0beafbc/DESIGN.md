@@ -1,4 +1,4 @@
-# Shots 1976 · GetYourGuide Logo Splash Animation · Poster
+# Shots 1380898383 · GetYourGuide Logo Splash Animation · Poster
 
 <img src="../../../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1976 · GetYourGuide Logo Splash Animation](../../shots/1976/DESIGN.md)
+- Poster · [Shots 1380898383 · GetYourGuide Logo Splash Animation](../../references/1380898383/DESIGN.md)
 
 Upon launch, the white logo morphs into brand text, condenses into a dot, and rapidly expands to mask-reveal the home screen.
 

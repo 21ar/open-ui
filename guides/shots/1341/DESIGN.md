@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1341)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1298270209)
 
-# Shots 1341 · Duolingo Chess Oscar Mascot Animation
+# Shots 1298270209 · Duolingo Chess Oscar Mascot Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1341-duolingo-chess-oscar-mascot-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1341-duolingo-chess-oscar-mascot-animation/video.mp4)
 

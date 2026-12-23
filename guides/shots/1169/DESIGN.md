@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1169)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1938281374)
 
-# Shots 1169 · Spotify Swipe Up Tip Animation
+# Shots 1938281374 · Spotify Swipe Up Tip Animation
 
 [<img src="../../../library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/1169-spotify-swipe-up-tip-animation/video.mp4)
 

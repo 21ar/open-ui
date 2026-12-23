@@ -1,4 +1,4 @@
-# Shots 1638 · Longevity Deck Swipe Cards Down Stack Interaction · Poster
+# Shots 1358077458 · Longevity Deck Swipe Cards Down Stack Interaction · Poster
 
 <img src="../../../library/by-app/Longevity%20Deck/shots/1638-longevity-deck-swipe-cards-down-stack-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1638 · Longevity Deck Swipe Cards Down Stack Interaction](../../shots/1638/DESIGN.md)
+- Poster · [Shots 1358077458 · Longevity Deck Swipe Cards Down Stack Interaction](../../references/1358077458/DESIGN.md)
 
 This interaction showcases a card-stack deck-building mechanic. Swiping a card downward triggers a fluid transition where the card shrinks, rotates slightly, and slides into a bottom deck container. Simultaneously, the bottom deck expands to show the collected stack, updating its counter badge with a springy bounce. The background ambient glow dynamically morphs in color to match the incoming card&#x27;s theme. The next card in the stack smoothly scales up and settles into the foreground, ready for the next swipe.
 

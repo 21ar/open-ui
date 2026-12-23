@@ -14,7 +14,7 @@ App (1) · Billboard (1) · Blue (1) · Finance (1) · Geometric (1) · Icons (1
 
 ## Patterns to study
 
-### [Caixa by Tátil](../../motion/094/DESIGN.md)
+### [Caixa by Tátil](../../references/4090835260/DESIGN.md)
 
 [<img src="../../../library/by-app/Caixa/motion/094-caixa-by-tatil/image-2.png" width="184" alt="Reference">](../../../library/by-app/Caixa/motion/094-caixa-by-tatil/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#0232FB` `#0033FC` `#EFF2F8`
 
 ## All examples
 
-- [Motion 094 · Caixa by Tátil](../../motion/094/DESIGN.md) · [Video](../../../library/by-app/Caixa/motion/094-caixa-by-tatil/video.mp4)
+- [Motion 4090835260 · Caixa by Tátil](../../references/4090835260/DESIGN.md) · [Video](../../../library/by-app/Caixa/motion/094-caixa-by-tatil/video.mp4)

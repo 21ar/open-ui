@@ -1,4 +1,4 @@
-# Shots 0156 · Alfread Left Right Cards Swipe Tooltip · Poster
+# Shots 1748810498 · Alfread Left Right Cards Swipe Tooltip · Poster
 
 <img src="../../../library/by-app/Alfread/shots/0156-alfread-left-right-cards-swipe-tooltip/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0156 · Alfread Left Right Cards Swipe Tooltip](../../shots/0156/DESIGN.md)
+- Poster · [Shots 1748810498 · Alfread Left Right Cards Swipe Tooltip](../../references/1748810498/DESIGN.md)
 
 An onboarding sequence guiding users through core gestures using animated cards. Cards slide horizontally off-screen to transition, mimicking the swipe gestures being taught while the bottom navigation updates in sync.
 

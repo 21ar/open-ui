@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0936)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1142558956)
 
-# Shots 0936 · Swiggy How India Swiggy&#x27;d Wrong Answer Interaction
+# Shots 1142558956 · Swiggy How India Swiggy&#x27;d Wrong Answer Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0936-swiggy-how-india-swiggy-d-wrong-answer-interaction/video.mp4)
 

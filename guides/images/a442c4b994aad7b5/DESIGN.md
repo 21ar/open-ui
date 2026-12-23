@@ -1,4 +1,4 @@
-# Shots 1546 · Retro Profile Member Since Circular Text Animation · Poster
+# Shots 1688949229 · Retro Profile Member Since Circular Text Animation · Poster
 
 <img src="../../../library/by-app/Retro/shots/1546-retro-profile-member-since-circular-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1546 · Retro Profile Member Since Circular Text Animation](../../shots/1546/DESIGN.md)
+- Poster · [Shots 1688949229 · Retro Profile Member Since Circular Text Animation](../../references/1688949229/DESIGN.md)
 
 Upon tapping the &quot;Claim&quot; button in the settings menu, a bottom sheet slides up with a springy transition. The focal point is a circular badge containing the user&#x27;s avatar and a ring of text that rotates continuously. The avatar within the ring exhibits a gentle pulsing scale effect. The background uses a vibrant, blurred gradient, and the content fades in as the sheet settles. This interaction serves to celebrate the user&#x27;s referral status with dynamic, idle animations.
 

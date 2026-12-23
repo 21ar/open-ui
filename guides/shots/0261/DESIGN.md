@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0261)
+[Open UI](../../../README.md) · [Nike Run Club](../../apps/nike-run-club-5dfab6be/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1180743761)
 
-# Shots 0261 · Nike Run Club Difficult Slider
+# Shots 1180743761 · Nike Run Club Difficult Slider
 
 [<img src="../../../library/by-app/Nike%20Run%20Club/shots/0261-nike-run-club-difficult-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Nike%20Run%20Club/shots/0261-nike-run-club-difficult-slider/video.mp4)
 

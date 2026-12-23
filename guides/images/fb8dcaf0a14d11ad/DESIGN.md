@@ -1,4 +1,4 @@
-# Shots 1286 · Airbnb Host Pop Animation · Poster
+# Shots 1278156442 · Airbnb Host Pop Animation · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1286-airbnb-host-pop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1286 · Airbnb Host Pop Animation](../../shots/1286/DESIGN.md)
+- Poster · [Shots 1278156442 · Airbnb Host Pop Animation](../../references/1278156442/DESIGN.md)
 
 Upon entering the referral screen, the central 3D illustration of hosts animates in with a playful, springy scale-up that overshoots before settling. Simultaneously, the header text fades in, while the &#x27;How it works&#x27; steps and the primary call-to-action buttons at the bottom slide up and fade in with a subtle staggered delay, creating a structured and engaging entry sequence.
 

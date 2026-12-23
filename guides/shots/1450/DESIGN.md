@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1450)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1854314348)
 
-# Shots 1450 · Airbnb Services Empty State Tab Transistion
+# Shots 1854314348 · Airbnb Services Empty State Tab Transistion
 
 [<img src="../../../library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/1450-airbnb-services-empty-state-tab-transistion/video.mp4)
 

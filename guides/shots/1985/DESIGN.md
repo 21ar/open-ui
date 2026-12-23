@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sixtep](../../apps/sixtep-da18f155/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1985)
+[Open UI](../../../README.md) · [Sixtep](../../apps/sixtep-da18f155/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1624819440)
 
-# Shots 1985 · Sixtep Logo Splash Animation
+# Shots 1624819440 · Sixtep Logo Splash Animation
 
 [<img src="../../../library/by-app/Sixtep/shots/1985-sixtep-logo-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sixtep/shots/1985-sixtep-logo-splash-animation/video.mp4)
 

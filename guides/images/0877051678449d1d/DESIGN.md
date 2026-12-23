@@ -1,4 +1,4 @@
-# Shots 0466 · Google Fit Sleep Clock Ring Animation · Poster
+# Shots 1734920950 · Google Fit Sleep Clock Ring Animation · Poster
 
 <img src="../../../library/by-app/Google%20Fit/shots/0466-google-fit-sleep-clock-ring-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0466 · Google Fit Sleep Clock Ring Animation](../../shots/0466/DESIGN.md)
+- Poster · [Shots 1734920950 · Google Fit Sleep Clock Ring Animation](../../references/1734920950/DESIGN.md)
 
 When navigating between days using the arrow buttons, the circular sleep clock ring dynamically redraws itself. The concentric arcs representing &#x27;In bed&#x27; and &#x27;Asleep&#x27; smoothly animate to their new start and end times on the 12-hour dial. Simultaneously, the central duration text and the detailed stats below crossfade to display the new metrics, providing a cohesive and visually satisfying transition.
 

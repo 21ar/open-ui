@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Talq](../../apps/talq-01d3c7b9/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-018)
+[Open UI](../../../README.md) · [Talq](../../apps/talq-01d3c7b9/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4184192848)
 
-# Motion 018 · Talq by Area Studio
+# Motion 4184192848 · Talq by Area Studio
 
 [<img src="../../../library/by-app/Talq/motion/018-talq-by-area-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/Talq/motion/018-talq-by-area-studio/video.mp4)
 

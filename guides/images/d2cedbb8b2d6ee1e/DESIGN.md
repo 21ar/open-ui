@@ -1,4 +1,4 @@
-# Shots 0744 · Any Distance 3D Map · Poster
+# Shots 1824293906 · Any Distance 3D Map · Poster
 
 <img src="../../../library/by-app/Any%20Distance/shots/0744-any-distance-3d-map/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0744 · Any Distance 3D Map](../../shots/0744/DESIGN.md)
+- Poster · [Shots 1824293906 · Any Distance 3D Map](../../references/1824293906/DESIGN.md)
 
 In the Any Distance app, users can interact with a 3D visualization of their workout route. Dragging across the map rotates the path in 3D space, allowing it to be viewed from different angles. The start and finish markers remain anchored to the route, dynamically adjusting their orientation to stay readable. The rotation has a high-fidelity feel with smooth inertia and subtle spring physics when the drag is released, creating a tactile and premium experience.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0590)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1371539789)
 
-# Shots 0590 · CRED Scanning Loader
+# Shots 1371539789 · CRED Scanning Loader
 
 [<img src="../../../library/by-app/CRED/shots/0590-cred-scanning-loader/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0590-cred-scanning-loader/video.mp4)
 

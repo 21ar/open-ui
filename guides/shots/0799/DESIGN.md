@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unsplash](../../apps/unsplash-3dbf566e/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0799)
+[Open UI](../../../README.md) · [Unsplash](../../apps/unsplash-3dbf566e/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1857614114)
 
-# Shots 0799 · Unsplash Intro Animated Carousel
+# Shots 1857614114 · Unsplash Intro Animated Carousel
 
 [<img src="../../../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unsplash/shots/0799-unsplash-intro-animated-carousel/video.mp4)
 

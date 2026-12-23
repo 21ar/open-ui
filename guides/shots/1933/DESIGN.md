@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1933)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1446448606)
 
-# Shots 1933 · District Something Went Wrong Empty State Animation
+# Shots 1446448606 · District Something Went Wrong Empty State Animation
 
 [<img src="../../../library/by-app/District/shots/1933-district-something-went-wrong-empty-state-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/1933-district-something-went-wrong-empty-state-animation/video.mp4)
 

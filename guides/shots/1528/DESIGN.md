@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [TravelPerk](../../apps/travelperk-6f940e9b/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1528)
+[Open UI](../../../README.md) · [TravelPerk](../../apps/travelperk-6f940e9b/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1163669225)
 
-# Shots 1528 · TravelPerk Splash
+# Shots 1163669225 · TravelPerk Splash
 
 [<img src="../../../library/by-app/TravelPerk/shots/1528-travelperk-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4)
 

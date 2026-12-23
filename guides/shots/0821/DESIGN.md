@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-0821)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1962132772)
 
-# Shots 0821 · Apple Pull Down for Spotlight Interaction
+# Shots 1962132772 · Apple Pull Down for Spotlight Interaction
 
 [<img src="../../../library/by-app/Apple/shots/0821-apple-pull-down-for-spotlight-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0821-apple-pull-down-for-spotlight-interaction/video.mp4)
 

@@ -8,6 +8,8 @@
 
 Oppie uses language flashcards to help users memorize and improve their vocabulary in multiple languages. The interface features a card that morphs into a full screen translation view with a vibrant color transition on tap.
 
+**OpenUI reference:** 2540394143
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.30 s
@@ -16,11 +18,11 @@ Button (1) · Card (1) · Color (1) · Fade (1) · Grow (1) · Morph (1) · Show
 
 ## Input and response
 
-- [Shots 0021](../../shots/0021/DESIGN.md) · Tapping the card triggers a fluid morph transition.
+- [Shots 1824277118](../../references/1824277118/DESIGN.md) · Tapping the card triggers a fluid morph transition.
 
 ## Patterns to study
 
-### [Oppie Translate Card Interaction](../../shots/0021/DESIGN.md)
+### [Oppie Translate Card Interaction](../../references/1824277118/DESIGN.md)
 
 [<img src="../../../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#F3F0F4` `#181619` `#E7E5E8`
 
 ## All examples
 
-- [Shots 0021 · Oppie Translate Card Interaction](../../shots/0021/DESIGN.md) · [Video](../../../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4)
+- [Shots 1824277118 · Oppie Translate Card Interaction](../../references/1824277118/DESIGN.md) · [Video](../../../library/by-app/Oppie/shots/0021-oppie-translate-card-interaction/video.mp4)

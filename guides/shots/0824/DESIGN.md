@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0824)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1802124761)
 
-# Shots 0824 · Apple Delete Wallpaper Dismiss Animation
+# Shots 1802124761 · Apple Delete Wallpaper Dismiss Animation
 
 [<img src="../../../library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0824-apple-delete-wallpaper-dismiss-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0978)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1804998150)
 
-# Shots 0978 · CRED 3D Card Swipe Interaction
+# Shots 1804998150 · CRED 3D Card Swipe Interaction
 
 [<img src="../../../library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0978-cred-3d-card-swipe-interaction/video.mp4)
 

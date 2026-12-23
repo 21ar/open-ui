@@ -1,4 +1,4 @@
-# Shots 0231 · Spoil Me Loading · Poster
+# Shots 1631094328 · Spoil Me Loading · Poster
 
 <img src="../../../library/by-app/Spoil%20Me/shots/0231-spoil-me-loading/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0231 · Spoil Me Loading](../../shots/0231/DESIGN.md)
+- Poster · [Shots 1631094328 · Spoil Me Loading](../../references/1631094328/DESIGN.md)
 
 A minimalist loading screen featuring a central geometric logo composed of a triangle surrounded by concentric wavy lines. When loading, the logo rotates while its individual lines dynamically peel away and reform in a continuous, fluid loop. This custom spinner provides a sophisticated and premium waiting experience, replacing a standard system loading indicator.
 

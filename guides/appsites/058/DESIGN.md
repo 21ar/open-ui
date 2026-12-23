@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-058)
+[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3832711057)
 
-# App Sites 058 · Cosmos Landing Section Scroll Interaction
+# App Sites 3832711057 · Cosmos Landing Section Scroll Interaction
 
 [<img src="../../../library/by-app/Cosmos/appsites/058-cosmos-landing-section-scroll-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Cosmos/appsites/058-cosmos-landing-section-scroll-interaction/video.mp4)
 

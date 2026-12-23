@@ -8,6 +8,8 @@
 
 Castle is a social platform for creating and playing games. Users build their own projects with editor tools and explore community games. The interactions feature hand-drawn cards that fan out and respond to taps with playful micro-animations.
 
+**OpenUI reference:** 2972061524
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 16.70 s
@@ -16,11 +18,11 @@ Bounce (1) · Button (1) · Card (1) · Card Stack (1) · Color (1) · Get Start
 
 ## Input and response
 
-- [Shots 1285](../../shots/1285/DESIGN.md) · Tapping the card triggers a fan-out animation, revealing five distinct hand-drawn cards arranged in an arc.
+- [Shots 1065885703](../../references/1065885703/DESIGN.md) · Tapping the card triggers a fan-out animation, revealing five distinct hand-drawn cards arranged in an arc.
 
 ## Patterns to study
 
-### [Castle Interactive Cards Tap Interaction](../../shots/1285/DESIGN.md)
+### [Castle Interactive Cards Tap Interaction](../../references/1065885703/DESIGN.md)
 
 [<img src="../../../library/by-app/Castle/shots/1285-castle-interactive-cards-tap-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Castle/shots/1285-castle-interactive-cards-tap-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000001` `#FDFBFE` `#EDEBEF`
 
 ## All examples
 
-- [Shots 1285 · Castle Interactive Cards Tap Interaction](../../shots/1285/DESIGN.md) · [Video](../../../library/by-app/Castle/shots/1285-castle-interactive-cards-tap-interaction/video.mp4)
+- [Shots 1065885703 · Castle Interactive Cards Tap Interaction](../../references/1065885703/DESIGN.md) · [Video](../../../library/by-app/Castle/shots/1285-castle-interactive-cards-tap-interaction/video.mp4)

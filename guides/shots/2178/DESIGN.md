@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2178)
+[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1904771538)
 
-# Shots 2178 · Bump Friend Bump Intro Animation
+# Shots 1904771538 · Bump Friend Bump Intro Animation
 
 [<img src="../../../library/by-app/Bump/shots/2178-bump-friend-bump-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bump/shots/2178-bump-friend-bump-intro-animation/video.mp4)
 

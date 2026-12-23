@@ -8,6 +8,8 @@
 
 ElevenReader is a productivity app that reads books, PDFs, and articles aloud in natural voices. The interaction features an ambient morphing 3D sphere that rotates and shifts colors on the splash screen.
 
+**OpenUI reference:** 2680034895
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.47 s
@@ -16,7 +18,7 @@ ElevenReader is a productivity app that reads books, PDFs, and articles aloud in
 
 ## Patterns to study
 
-### [ElevenLabs Reader Splash](../../shots/0031/DESIGN.md)
+### [ElevenLabs Reader Splash](../../references/1475049737/DESIGN.md)
 
 [<img src="../../../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#EADDEA` `#8D757F`
 
 ## All examples
 
-- [Shots 0031 · ElevenLabs Reader Splash](../../shots/0031/DESIGN.md) · [Video](../../../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4)
+- [Shots 1475049737 · ElevenLabs Reader Splash](../../references/1475049737/DESIGN.md) · [Video](../../../library/by-app/ElevenReader/shots/0031-elevenlabs-reader-splash/video.mp4)

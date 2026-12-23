@@ -8,6 +8,8 @@
 
 Heart Rate is a health app for Apple Watch users to track measurements. Interactions feature a rhythmic pulsing heart animation with expanding concentric waves.
 
+**OpenUI reference:** 2055220638
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 19.50 s
@@ -16,7 +18,7 @@ Heart Rate is a health app for Apple Watch users to track measurements. Interact
 
 ## Patterns to study
 
-### [Apple Heart Rate Pulse Animation](../../shots/0635/DESIGN.md)
+### [Apple Heart Rate Pulse Animation](../../references/1437312329/DESIGN.md)
 
 [<img src="../../../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000000` `#000001` `#D2D2D2`
 
 ## All examples
 
-- [Shots 0635 · Apple Heart Rate Pulse Animation](../../shots/0635/DESIGN.md) · [Video](../../../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4)
+- [Shots 1437312329 · Apple Heart Rate Pulse Animation](../../references/1437312329/DESIGN.md) · [Video](../../../library/by-app/Heart%20Rate/shots/0635-apple-heart-rate-pulse-animation/video.mp4)

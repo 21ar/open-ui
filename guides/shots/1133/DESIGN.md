@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1133)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1497970727)
 
-# Shots 1133 · Family Continuity Interaction
+# Shots 1497970727 · Family Continuity Interaction
 
 [<img src="../../../library/by-app/Family/shots/1133-family-continuity-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1133-family-continuity-interaction/video.mp4)
 

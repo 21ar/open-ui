@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Four Seasons](../../apps/four-seasons-d3f1b2e6/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0745)
+[Open UI](../../../README.md) · [Four Seasons](../../apps/four-seasons-d3f1b2e6/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1964063703)
 
-# Shots 0745 · Four Seasons Navigation Gestures Tip
+# Shots 1964063703 · Four Seasons Navigation Gestures Tip
 
 [<img src="../../../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Four%20Seasons/shots/0745-four-seasons-navigation-gestures-tip/video.mp4)
 

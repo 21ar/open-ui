@@ -1,4 +1,4 @@
-# Shots 1092 · Ultrahuman Movement Score Pulse Animation · Poster
+# Shots 1106832318 · Ultrahuman Movement Score Pulse Animation · Poster
 
 <img src="../../../library/by-app/Ultrahuman/shots/1092-ultrahuman-movement-score-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1092 · Ultrahuman Movement Score Pulse Animation](../../shots/1092/DESIGN.md)
+- Poster · [Shots 1106832318 · Ultrahuman Movement Score Pulse Animation](../../references/1106832318/DESIGN.md)
 
 The movement score card updates from 91 to 100. The old score increments while a vibrant green glow radiates from the progress arc and text before settling into a clean, completed state.
 

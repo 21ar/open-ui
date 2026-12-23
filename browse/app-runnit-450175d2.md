@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Runnit/motion/001-runnit-by-robert-james-powell/video.mp4"><img src="../library/by-app/Runnit/motion/001-runnit-by-robert-james-powell/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-runnit-450175d2.md"><strong>Runnit</strong></a><br><a href="../browse/motion-9.md#entry-001">Runnit by Robert James Powell</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Runnit/motion/001-runnit-by-robert-james-powell/video.mp4"><img src="../library/by-app/Runnit/motion/001-runnit-by-robert-james-powell/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-runnit-450175d2.md"><strong>Runnit</strong></a><br><a href="../browse/motion-9.md#entry-4102978638">Runnit by Robert James Powell</a></td></tr>
 </table>
 

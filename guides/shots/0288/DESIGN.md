@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0288)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1354987105)
 
-# Shots 0288 · Duolingo Play Notes Interaction
+# Shots 1354987105 · Duolingo Play Notes Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/video.mp4)
 

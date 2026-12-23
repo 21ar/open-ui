@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1671)
+[Open UI](../../../README.md) · [Alma](../../apps/alma-25a3c173/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1416197260)
 
-# Shots 1671 · Alma Personalized Taste Pills Scale Interaction
+# Shots 1416197260 · Alma Personalized Taste Pills Scale Interaction
 
 [<img src="../../../library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alma/shots/1671-alma-personalized-taste-pills-scale-interaction/video.mp4)
 

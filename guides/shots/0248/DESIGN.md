@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Surreal](../../apps/surreal-2a4885cf/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0248)
+[Open UI](../../../README.md) · [Surreal](../../apps/surreal-2a4885cf/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1760251649)
 
-# Shots 0248 · Surreal Splash Animation
+# Shots 1760251649 · Surreal Splash Animation
 
 [<img src="../../../library/by-app/Surreal/shots/0248-surreal-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Surreal/shots/0248-surreal-splash-animation/video.mp4)
 

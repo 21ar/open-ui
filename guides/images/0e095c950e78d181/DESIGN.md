@@ -1,4 +1,4 @@
-# Shots 0367 · Apple Music Animated Favourite Icon · Poster
+# Shots 1352194170 · Apple Music Animated Favourite Icon · Poster
 
 <img src="../../../library/by-app/Music/shots/0367-apple-music-animated-favourite-icon/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0367 · Apple Music Animated Favourite Icon](../../shots/0367/DESIGN.md)
+- Poster · [Shots 1352194170 · Apple Music Animated Favourite Icon](../../references/1352194170/DESIGN.md)
 
 When the user taps the star icon to favorite a song, the icon scales down slightly before springing upward into a filled state. Simultaneously, a ring of vibrant, multi-colored particle sparks shoots outward from behind the star, scaling down and fading away quickly. When untapped, the star smoothly scales down, loses its fill, and springs back to its default outlined state. This micro-interaction provides delightful, tactile feedback for a key user action.
 

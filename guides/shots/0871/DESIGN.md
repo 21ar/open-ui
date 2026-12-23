@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0871)
+[Open UI](../../../README.md) · [Tiimo](../../apps/tiimo-cbd74337/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1661250810)
 
-# Shots 0871 · Tiimo Circular Swipe to Finish Focus Timer
+# Shots 1661250810 · Tiimo Circular Swipe to Finish Focus Timer
 
 [<img src="../../../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4)
 

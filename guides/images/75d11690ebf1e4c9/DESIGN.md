@@ -1,4 +1,4 @@
-# Shots 0487 · Meshing Splash Animation · Poster
+# Shots 1691481741 · Meshing Splash Animation · Poster
 
 <img src="../../../library/by-app/Meshing/shots/0487-meshing-splash-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0487 · Meshing Splash Animation](../../shots/0487/DESIGN.md)
+- Poster · [Shots 1691481741 · Meshing Splash Animation](../../references/1691481741/DESIGN.md)
 
 The animation begins with a series of descriptive words (&#x27;Dramatic&#x27;, &#x27;Wireframed&#x27;, &#x27;Blurred&#x27;, &#x27;Animated&#x27;) fading and unblurring sequentially onto a colorful, grainy mesh gradient background. Once the list is complete, the text smoothly fades out as the main onboarding header &#x27;Welcome to Meshing&#x27; scales up and unblurs. This is followed by a staggered, bottom-up reveal of feature list items (&#x27;Create&#x27;, &#x27;Transform&#x27;, &#x27;Imagine&#x27;, &#x27;Share&#x27;), each sliding up slightly as they fade in, culminating in a complete onboarding screen with a call-to-action button.
 

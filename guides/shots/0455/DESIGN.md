@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mimo](../../apps/mimo-b03d802b/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0455)
+[Open UI](../../../README.md) · [Mimo](../../apps/mimo-b03d802b/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1046264606)
 
-# Shots 0455 · Mimo Onboarding Step Progress Animation
+# Shots 1046264606 · Mimo Onboarding Step Progress Animation
 
 [<img src="../../../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Asana](../../apps/asana-409f3527/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0362)
+[Open UI](../../../README.md) · [Asana](../../apps/asana-409f3527/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1394493437)
 
-# Shots 0362 · Asana Animated Emoji in Comments
+# Shots 1394493437 · Asana Animated Emoji in Comments
 
 [<img src="../../../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/image-0.png" width="260" alt="Reference">](../../../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4)
 

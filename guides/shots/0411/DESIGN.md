@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0411)
+[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1669787052)
 
-# Shots 0411 · Elevate Workout Pull String Interaction
+# Shots 1669787052 · Elevate Workout Pull String Interaction
 
 [<img src="../../../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Elevate/shots/0411-elevate-workout-pull-string-interaction/video.mp4)
 

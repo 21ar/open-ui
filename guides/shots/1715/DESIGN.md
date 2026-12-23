@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Insight Timer](../../apps/insight-timer-13093953/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1715)
+[Open UI](../../../README.md) · [Insight Timer](../../apps/insight-timer-13093953/DESIGN.md) · [Prompt](../../../browse/shots-35.md#entry-1614613445)
 
-# Shots 1715 · Insight Timer Notification Permission Arrow Pulse Animation
+# Shots 1614613445 · Insight Timer Notification Permission Arrow Pulse Animation
 
 [<img src="../../../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Insight%20Timer/shots/1715-insight-timer-notification-permission-arrow-pulse-animation/video.mp4)
 

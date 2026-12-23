@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0902)
+[Open UI](../../../README.md) · [Reddit](../../apps/reddit-4af26436/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1974009319)
 
-# Shots 0902 · Reddit Recap Story Interaction
+# Shots 1974009319 · Reddit Recap Story Interaction
 
 [<img src="../../../library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Reddit/shots/0902-reddit-recap-story-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1570 · Queue Swipe Up to Spin Interaction · Poster
+# Shots 1421888499 · Queue Swipe Up to Spin Interaction · Poster
 
 <img src="../../../library/by-app/Queue/shots/1570-queue-swipe-up-to-spin-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1570 · Queue Swipe Up to Spin Interaction](../../shots/1570/DESIGN.md)
+- Poster · [Shots 1421888499 · Queue Swipe Up to Spin Interaction](../../references/1421888499/DESIGN.md)
 
 The interaction centers on a theater-inspired wheel at the bottom of the screen. A swipe-up gesture initiates a high-velocity spin animation characterized by motion blur and rapid cycling of movie posters. As the wheel loses momentum, it uses spring physics to snap precisely onto a selected movie card. Following the selection, a video player and movie metadata fade and slide into the center of the frame. The UI is enhanced by glowing button states and a spotlight effect on the chosen card, creating a polished, gamified discovery experience.
 

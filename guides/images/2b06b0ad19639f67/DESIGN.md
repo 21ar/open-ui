@@ -1,4 +1,4 @@
-# Shots 0208 · Mindllama Mindful Reminders · Poster
+# Shots 1813268301 · Mindllama Mindful Reminders · Poster
 
 <img src="../../../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0208 · Mindllama Mindful Reminders](../../shots/0208/DESIGN.md)
+- Poster · [Shots 1813268301 · Mindllama Mindful Reminders](../../references/1813268301/DESIGN.md)
 
 The onboarding experience of Mindllama features a card carousel with cute mascot illustrations and mindful quotes. Swiping between cards triggers a smooth, springy horizontal slide. Tapping the primary button prompts the iOS system notification permission. Upon interaction, a paywall screen slides up from the bottom with a bouncy spring overshoot, introducing pricing options and character previews.
 

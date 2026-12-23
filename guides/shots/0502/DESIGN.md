@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0502)
+[Open UI](../../../README.md) · [Sunlitt](../../apps/sunlitt-af97d34c/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1960830538)
 
-# Shots 0502 · Sunlit Watch Dial Scroll
+# Shots 1960830538 · Sunlit Watch Dial Scroll
 
 [<img src="../../../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sunlitt/shots/0502-sunlit-watch-dial-scroll/video.mp4)
 

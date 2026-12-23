@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1188)
+[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1276908872)
 
-# Shots 1188 · Lume Location Picker Pulse Interaction
+# Shots 1276908872 · Lume Location Picker Pulse Interaction
 
 [<img src="../../../library/by-app/Lume/shots/1188-lume-location-picker-pulse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lume/shots/1188-lume-location-picker-pulse-interaction/video.mp4)
 

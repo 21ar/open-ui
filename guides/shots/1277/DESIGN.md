@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Notion](../../apps/notion-486af5da/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1277)
+[Open UI](../../../README.md) · [Notion](../../apps/notion-486af5da/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1135733445)
 
-# Shots 1277 · Notion AI Sheet Intro Action Trail Transition
+# Shots 1135733445 · Notion AI Sheet Intro Action Trail Transition
 
 [<img src="../../../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/image-0.png" width="260" alt="Reference">](../../../library/by-app/Notion/shots/1277-notion-ai-sheet-intro-action-trail-transition/video.mp4)
 

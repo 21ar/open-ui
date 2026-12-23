@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1861)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1517645632)
 
-# Shots 1861 · District Ask AI Intro Sheet Animation
+# Shots 1517645632 · District Ask AI Intro Sheet Animation
 
 [<img src="../../../library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/1861-district-ask-ai-intro-sheet-animation/video.mp4)
 

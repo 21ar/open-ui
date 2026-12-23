@@ -4,7 +4,7 @@
 
 # ElevenLabs
 
-[Read DESIGN.md](../guides/apps/elevenlabs-fc64b48c/DESIGN.md)
+**Reference 2077258548** · [Read DESIGN.md](../guides/references/2077258548/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/video.mp4"><img src="../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevenlabs-fc64b48c.md"><strong>ElevenLabs</strong></a><br><a href="../browse/shots-25.md#entry-1470">ElevenLabs Model Values Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ElevenLabs/motion/059-elevenlabs-by-thru/video.mp4"><img src="../library/by-app/ElevenLabs/motion/059-elevenlabs-by-thru/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevenlabs-fc64b48c.md"><strong>ElevenLabs</strong></a><br><a href="../browse/motion-2.md#entry-059">ElevenLabs by THRU</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/video.mp4"><img src="../library/by-app/ElevenLabs/shots/1470-elevenlabs-model-values-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevenlabs-fc64b48c.md"><strong>ElevenLabs</strong></a><br><a href="../browse/shots-25.md#entry-1539108185">ElevenLabs Model Values Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/ElevenLabs/motion/059-elevenlabs-by-thru/video.mp4"><img src="../library/by-app/ElevenLabs/motion/059-elevenlabs-by-thru/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevenlabs-fc64b48c.md"><strong>ElevenLabs</strong></a><br><a href="../browse/motion-2.md#entry-4270661345">ElevenLabs by THRU</a></td></tr>
 </table>
 

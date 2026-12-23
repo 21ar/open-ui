@@ -1,4 +1,4 @@
-# Shots 1206 · Rapido Set Price Slider Interaction · Poster
+# Shots 1632817038 · Rapido Set Price Slider Interaction · Poster
 
 <img src="../../../library/by-app/Rapido/shots/1206-rapido-set-price-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1206 · Rapido Set Price Slider Interaction](../../shots/1206/DESIGN.md)
+- Poster · [Shots 1632817038 · Rapido Set Price Slider Interaction](../../references/1632817038/DESIGN.md)
 
 A price bidding slider where tapping increments snaps the thumb with springy physics. The main price, CTA button, and helper text update dynamically, while a reset button fades and scales in when the price changes from the base.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Xbox](../../apps/xbox-288e674a/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-0107)
+[Open UI](../../../README.md) · [Xbox](../../apps/xbox-288e674a/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1085911833)
 
-# Shots 0107 · Xbox Splash
+# Shots 1085911833 · Xbox Splash
 
 [<img src="../../../library/by-app/Xbox/shots/0107-xbox-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Xbox/shots/0107-xbox-splash/video.mp4)
 

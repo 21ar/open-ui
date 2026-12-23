@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Box Box Club](../../apps/box-box-club-f80e5d85/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1201)
+[Open UI](../../../README.md) · [Box Box Club](../../apps/box-box-club-f80e5d85/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1008867889)
 
-# Shots 1201 · Box Box Club Splash Logo Animation
+# Shots 1008867889 · Box Box Club Splash Logo Animation
 
 [<img src="../../../library/by-app/Box%20Box%20Club/shots/1201-box-box-club-splash-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Box%20Box%20Club/shots/1201-box-box-club-splash-logo-animation/video.mp4)
 

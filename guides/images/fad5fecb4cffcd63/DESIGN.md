@@ -1,4 +1,4 @@
-# Motion 199 · LG Electronics by Wolff Olins · Poster
+# Motion 4425726747 · LG Electronics by Wolff Olins · Poster
 
 <img src="../../../library/by-app/LG%20Electronics/motion/199-lg-electronics-by-brand-strategy-and-more/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 199 · LG Electronics by Wolff Olins](../../motion/199/DESIGN.md)
+- Poster · [Motion 4425726747 · LG Electronics by Wolff Olins](../../references/4425726747/DESIGN.md)
 
 The iconic LG circle mark transforms into a playful character that winks, tilts, and nods, anchored by a rich red hero color and clean sans-serif typography. Across the sequence, high-tempo scene cuts demonstrate the identity applied to 3D environmental signage, transit advertisements, physical stickers, and mobile app screens with springy micro-interactions.
 

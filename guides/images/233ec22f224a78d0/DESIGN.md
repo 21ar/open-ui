@@ -1,4 +1,4 @@
-# Shots 1291 · Honk Call Chat Suggestions Bubble Chat Interaction · Poster
+# Shots 1464548611 · Honk Call Chat Suggestions Bubble Chat Interaction · Poster
 
 <img src="../../../library/by-app/Honk/shots/1291-honk-call-chat-suggestions-bubble-chat-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1291 · Honk Call Chat Suggestions Bubble Chat Interaction](../../shots/1291/DESIGN.md)
+- Poster · [Shots 1464548611 · Honk Call Chat Suggestions Bubble Chat Interaction](../../references/1464548611/DESIGN.md)
 
 Upon tapping a quick-reply suggestion from the bottom sheet, the sheet instantly slides down out of view. Simultaneously, a speech bubble containing the selected text springs out directly from the user&#x27;s circular avatar. The bubble scales up with a bouncy overshoot, rests briefly to remain readable, and then shrinks and fades back into the avatar.
 

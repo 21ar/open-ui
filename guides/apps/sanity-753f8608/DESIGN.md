@@ -14,11 +14,11 @@ App (1) · Billboard (1) · Colourful (1) · Geometric (1) · Green (1) · Ident
 
 ## Input and response
 
-- [Motion 116](../../motion/116/DESIGN.md) · This aesthetic is applied across fast-paced scenes including digital dashboards, environmental signage, and monochromatic packaging, utilizing rhythmic cuts and scrolling tickers to convey a sense of data-driven speed.
+- [Motion 4717748589](../../references/4717748589/DESIGN.md) · This aesthetic is applied across fast-paced scenes including digital dashboards, environmental signage, and monochromatic packaging, utilizing rhythmic cuts and scrolling tickers to convey a sense of data-driven speed.
 
 ## Patterns to study
 
-### [Sanity by Bleed](../../motion/116/DESIGN.md)
+### [Sanity by Bleed](../../references/4717748589/DESIGN.md)
 
 [<img src="../../../library/by-app/Sanity/motion/116-sanity-by-bleed/image-2.png" width="184" alt="Reference">](../../../library/by-app/Sanity/motion/116-sanity-by-bleed/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#D4D4D3` `#0E0C0B` `#F6F7F6`
 
 ## All examples
 
-- [Motion 116 · Sanity by Bleed](../../motion/116/DESIGN.md) · [Video](../../../library/by-app/Sanity/motion/116-sanity-by-bleed/video.mp4)
+- [Motion 4717748589 · Sanity by Bleed](../../references/4717748589/DESIGN.md) · [Video](../../../library/by-app/Sanity/motion/116-sanity-by-bleed/video.mp4)

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Sequence](../../apps/sequence-5c8f4e0e/DESIGN.md)
-- Supporting image · [App Sites 014 · Sequence Polaroid Photos Expand Interaction](../../appsites/014/DESIGN.md)
+- Supporting image · [App Sites 3141988644 · Sequence Polaroid Photos Expand Interaction](../../references/3141988644/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,4 +1,4 @@
-# Shots 1497 · Fi Money Splash · Poster
+# Shots 1487012690 · Fi Money Splash · Poster
 
 <img src="../../../library/by-app/Fi%20Money/shots/1497-fi-money-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1497 · Fi Money Splash](../../shots/1497/DESIGN.md)
+- Poster · [Shots 1487012690 · Fi Money Splash](../../references/1487012690/DESIGN.md)
 
 The interaction features a central neon green logo that gently pulses in scale and brightness. A faint, circuit-like background pattern also exhibits a soft, rhythmic glow. This idle animation occurs during the app&#x27;s initial loading phase, providing a sense of activity and brand personality while the user waits for the main interface to appear.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Copilot](../../apps/copilot-09888c65/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-167)
+[Open UI](../../../README.md) · [Copilot](../../apps/copilot-09888c65/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4381230126)
 
-# Motion 167 · Copilot by Microsoft Design
+# Motion 4381230126 · Copilot by Microsoft Design
 
 [<img src="../../../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/image-2.png" width="260" alt="Reference">](../../../library/by-app/Copilot/motion/167-microsoft-design-by-copilot/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ui.sh](../../apps/ui-sh-876102ec/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-062)
+[Open UI](../../../README.md) · [ui.sh](../../apps/ui-sh-876102ec/DESIGN.md) · [Prompt](../../../browse/appsites-4.md#entry-3068990068)
 
-# App Sites 062 · ui.sh Header Text Animation
+# App Sites 3068990068 · ui.sh Header Text Animation
 
 [<img src="../../../library/by-app/ui.sh/appsites/062-ui.sh-header-text-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/ui.sh/appsites/062-ui.sh-header-text-animation/video.mp4)
 

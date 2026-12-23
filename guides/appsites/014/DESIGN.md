@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sequence](../../apps/sequence-5c8f4e0e/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-014)
+[Open UI](../../../README.md) · [Sequence](../../apps/sequence-5c8f4e0e/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3141988644)
 
-# App Sites 014 · Sequence Polaroid Photos Expand Interaction
+# App Sites 3141988644 · Sequence Polaroid Photos Expand Interaction
 
 [<img src="../../../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/video.mp4)
 

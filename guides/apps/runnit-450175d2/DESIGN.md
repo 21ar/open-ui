@@ -14,7 +14,7 @@ App (1) · Bag (1) · Black (1) · Bold (1) · Brand Guidelines (1) · Brown (1)
 
 ## Patterns to study
 
-### [Runnit by Robert James Powell](../../motion/001/DESIGN.md)
+### [Runnit by Robert James Powell](../../references/4102978638/DESIGN.md)
 
 [<img src="../../../library/by-app/Runnit/motion/001-runnit-by-robert-james-powell/image-2.png" width="184" alt="Reference">](../../../library/by-app/Runnit/motion/001-runnit-by-robert-james-powell/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#F74DA5` `#020202` `#DAD1E6`
 
 ## All examples
 
-- [Motion 001 · Runnit by Robert James Powell](../../motion/001/DESIGN.md) · [Video](../../../library/by-app/Runnit/motion/001-runnit-by-robert-james-powell/video.mp4)
+- [Motion 4102978638 · Runnit by Robert James Powell](../../references/4102978638/DESIGN.md) · [Video](../../../library/by-app/Runnit/motion/001-runnit-by-robert-james-powell/video.mp4)

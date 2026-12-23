@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mozi](../../apps/mozi-2b7daa33/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1539)
+[Open UI](../../../README.md) · [Mozi](../../apps/mozi-2b7daa33/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1935423164)
 
-# Shots 1539 · Mozi Onboarding Carousel Tabs Pulse Interaction
+# Shots 1935423164 · Mozi Onboarding Carousel Tabs Pulse Interaction
 
 [<img src="../../../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mozi/shots/1539-mozi-onboarding-carousel-tabs-pulse-interaction/video.mp4)
 

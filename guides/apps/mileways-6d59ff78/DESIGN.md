@@ -8,6 +8,8 @@
 
 Mileways is a travel companion app for passengers to track live flights and gate changes. The interface features synchronized carousels and a three-dimensional card flip for boarding passes.
 
+**OpenUI reference:** 2810163275
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.56 s
@@ -16,18 +18,18 @@ Card (2) · 3D (1) · Button (1) · Carousel (1) · Easter Egg (1) · Flip (1) �
 
 ## Input and response
 
-- [Shots 0049](../../shots/0049/DESIGN.md) · This interaction showcases a digital flight pass card that flips horizontally with a realistic 3D perspective when tapped.
-- [Shots 0050](../../shots/0050/DESIGN.md) · This pricing screen features a dual-carousel layout where the top feature showcase and the bottom subscription tier selector scroll horizontally in perfect synchronization.
+- [Shots 1991526257](../../references/1991526257/DESIGN.md) · This interaction showcases a digital flight pass card that flips horizontally with a realistic 3D perspective when tapped.
+- [Shots 1691649778](../../references/1691649778/DESIGN.md) · This pricing screen features a dual-carousel layout where the top feature showcase and the bottom subscription tier selector scroll horizontally in perfect synchronization.
 
 ## Patterns to study
 
-### [Mileways Pricing](../../shots/0050/DESIGN.md)
+### [Mileways Pricing](../../references/1691649778/DESIGN.md)
 
 [<img src="../../../library/by-app/Mileways/shots/0050-mileways-pricing/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mileways/shots/0050-mileways-pricing/video.mp4)
 
 This pricing screen features a dual-carousel layout where the top feature showcase and the bottom subscription tier selector scroll horizontally in perfect synchronization. As the top gallery slides to highlight a new feature (such as Live Activities, Real-time Flight Alerts, Find My Plane, or Detailed Statistics), the bottom pricing options (Yearly, Weekly, Family) slide in tandem to highlight the corresponding plan. The movement is smooth and fluid, utilizing a snappy spring-like easing that settles each card into place with minimal overshoot.
 
-### [Mileways Passbook](../../shots/0049/DESIGN.md)
+### [Mileways Passbook](../../references/1991526257/DESIGN.md)
 
 [<img src="../../../library/by-app/Mileways/shots/0049-mileways-passbook/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mileways/shots/0049-mileways-passbook/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#E2E5D9` `#E4EBDF` `#FBF9FC`
 
 ## All examples
 
-- [Shots 0050 · Mileways Pricing](../../shots/0050/DESIGN.md) · [Video](../../../library/by-app/Mileways/shots/0050-mileways-pricing/video.mp4)
-- [Shots 0049 · Mileways Passbook](../../shots/0049/DESIGN.md) · [Video](../../../library/by-app/Mileways/shots/0049-mileways-passbook/video.mp4)
+- [Shots 1691649778 · Mileways Pricing](../../references/1691649778/DESIGN.md) · [Video](../../../library/by-app/Mileways/shots/0050-mileways-pricing/video.mp4)
+- [Shots 1991526257 · Mileways Passbook](../../references/1991526257/DESIGN.md) · [Video](../../../library/by-app/Mileways/shots/0049-mileways-passbook/video.mp4)

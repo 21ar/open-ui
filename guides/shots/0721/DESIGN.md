@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0721)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1246765491)
 
-# Shots 0721 · Gentler Streak Sleep Goal Slider and Button Color Change Interaction
+# Shots 1246765491 · Gentler Streak Sleep Goal Slider and Button Color Change Interaction
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mileways](../../apps/mileways-6d59ff78/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-0049)
+[Open UI](../../../README.md) · [Mileways](../../apps/mileways-6d59ff78/DESIGN.md) · [Prompt](../../../browse/shots-88.md#entry-1991526257)
 
-# Shots 0049 · Mileways Passbook
+# Shots 1991526257 · Mileways Passbook
 
 [<img src="../../../library/by-app/Mileways/shots/0049-mileways-passbook/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mileways/shots/0049-mileways-passbook/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BlueNote](../../apps/bluenote-21b38447/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0767)
+[Open UI](../../../README.md) · [BlueNote](../../apps/bluenote-21b38447/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1336288923)
 
-# Shots 0767 · BlueNote Pro Icon Galaxy Animation in Sheet
+# Shots 1336288923 · BlueNote Pro Icon Galaxy Animation in Sheet
 
 [<img src="../../../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/image-0.png" width="260" alt="Reference">](../../../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Toss](../../apps/toss-94a4ce7d/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1167)
+[Open UI](../../../README.md) · [Toss](../../apps/toss-94a4ce7d/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1025110028)
 
-# Shots 1167 · Toss Accept Terms Check Interaction
+# Shots 1025110028 · Toss Accept Terms Check Interaction
 
 [<img src="../../../library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/video.mp4)
 

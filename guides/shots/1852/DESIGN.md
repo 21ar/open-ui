@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1852)
+[Open UI](../../../README.md) · [Eimi](../../apps/eimi-60e77c9e/DESIGN.md) · [Prompt](../../../browse/shots-5.md#entry-1825355648)
 
-# Shots 1852 · Eimi Card Scale Screen Morph Interaction
+# Shots 1825355648 · Eimi Card Scale Screen Morph Interaction
 
 [<img src="../../../library/by-app/Eimi/shots/1852-eimi-card-scale-screen-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Eimi/shots/1852-eimi-card-scale-screen-morph-interaction/video.mp4)
 

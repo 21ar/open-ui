@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0905)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1300099451)
 
-# Shots 0905 · ChatGPT Choose Santa Voice Animation
+# Shots 1300099451 · ChatGPT Choose Santa Voice Animation
 
 [<img src="../../../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4)
 

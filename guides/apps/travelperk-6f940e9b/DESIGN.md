@@ -8,6 +8,8 @@
 
 TravelPerk is a business app for planning, booking, and managing work travel and expenses on the go. The interface uses a dynamic splash screen where a central icon morphs into the brand logo before opening the main view.
 
+**OpenUI reference:** 2272661464
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 1.40 s
@@ -16,7 +18,7 @@ Color (1) · Fade (1) · Grow (1) · Intro (1) · Logo (1) · Morph (1) · Revea
 
 ## Patterns to study
 
-### [TravelPerk Splash](../../shots/1528/DESIGN.md)
+### [TravelPerk Splash](../../references/1163669225/DESIGN.md)
 
 [<img src="../../../library/by-app/TravelPerk/shots/1528-travelperk-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#B3FD42` `#B3FD3F` `#B0F445`
 
 ## All examples
 
-- [Shots 1528 · TravelPerk Splash](../../shots/1528/DESIGN.md) · [Video](../../../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4)
+- [Shots 1163669225 · TravelPerk Splash](../../references/1163669225/DESIGN.md) · [Video](../../../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4)

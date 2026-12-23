@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Happn](../../apps/happn-07c7f4bd/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1152)
+[Open UI](../../../README.md) · [Happn](../../apps/happn-07c7f4bd/DESIGN.md) · [Prompt](../../../browse/shots-70.md#entry-1426835374)
 
-# Shots 1152 · Happn Daily Feature Intro Animation
+# Shots 1426835374 · Happn Daily Feature Intro Animation
 
 [<img src="../../../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Happn/shots/1152-happn-daily-feature-intro-animation/video.mp4)
 

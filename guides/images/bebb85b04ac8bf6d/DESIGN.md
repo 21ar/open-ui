@@ -1,4 +1,4 @@
-# Shots 0600 · ChatGPT Choose Voice Swipe Interaction · Poster
+# Shots 1212481100 · ChatGPT Choose Voice Swipe Interaction · Poster
 
 <img src="../../../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0600 · ChatGPT Choose Voice Swipe Interaction](../../shots/0600/DESIGN.md)
+- Poster · [Shots 1212481100 · ChatGPT Choose Voice Swipe Interaction](../../references/1212481100/DESIGN.md)
 
 In the ChatGPT onboarding flow, users select an assistant voice by swiping horizontally. Each voice option is represented by a beautiful, fluid 3D-like orb that dynamically morphs, undulates, and pulses to simulate vocal energy while the corresponding audio sample plays. Swiping triggers a smooth horizontal slide transition for the orb, accompanied by a clean crossfade for the voice name and description. The page indicator dots update in sync with the swipe gesture, providing clear spatial feedback during the selection process.
 

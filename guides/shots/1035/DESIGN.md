@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1035)
+[Open UI](../../../README.md) · [BLKJCK](../../apps/blkjck-5654c21b/DESIGN.md) · [Prompt](../../../browse/shots-13.md#entry-1027769892)
 
-# Shots 1035 · BLKJCK Winner Sequence Animation
+# Shots 1027769892 · BLKJCK Winner Sequence Animation
 
 [<img src="../../../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/video.mp4)
 

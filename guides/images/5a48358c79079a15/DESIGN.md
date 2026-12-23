@@ -1,4 +1,4 @@
-# Shots 0519 · [untitled] Hold Drag Add to Folder Interaction · Poster
+# Shots 1130535931 · [untitled] Hold Drag Add to Folder Interaction · Poster
 
 <img src="../../../library/by-app/%5Buntitled%5D/shots/0519-untitled-hold-drag-add-to-folder-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0519 · [untitled] Hold Drag Add to Folder Interaction](../../shots/0519/DESIGN.md)
+- Poster · [Shots 1130535931 · [untitled] Hold Drag Add to Folder Interaction](../../references/1130535931/DESIGN.md)
 
 This interaction showcases how a user can combine two items into a folder. Long-pressing a card shrinks it slightly before lifting it into a draggable state. Dragging it over another card triggers a morphing transition where both cards stack inside an &#x27;Add to folder&#x27; container. Releasing the drag snaps the items into a newly created folder with a springy settle, while the UI smoothly updates the folder name and item count.
 

@@ -8,6 +8,8 @@
 
 Bon Credit is an AI money agent app that monitors accounts, tracks credit, and flags forgotten subscriptions. It features a splash screen animation where a flower logo scales up to reveal the brand name.
 
+**OpenUI reference:** 2463125146
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.13 s
@@ -16,7 +18,7 @@ Fade (1) · Grow (1) · Icon (1) · Intro (1) · Logo (1) · Reveal (1) · Splas
 
 ## Patterns to study
 
-### [BON Splash](../../shots/1786/DESIGN.md)
+### [BON Splash](../../references/1017480859/DESIGN.md)
 
 [<img src="../../../library/by-app/BON/shots/1786-bon-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/BON/shots/1786-bon-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000000` `#030202` `#0A0A0A`
 
 ## All examples
 
-- [Shots 1786 · BON Splash](../../shots/1786/DESIGN.md) · [Video](../../../library/by-app/BON/shots/1786-bon-splash/video.mp4)
+- [Shots 1017480859 · BON Splash](../../references/1017480859/DESIGN.md) · [Video](../../../library/by-app/BON/shots/1786-bon-splash/video.mp4)

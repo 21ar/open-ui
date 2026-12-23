@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4"><img src="../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-cofounder-99d3de58.md"><strong>Cofounder</strong></a><br><a href="../browse/motion-3.md#entry-045">Cofounder by Altalogy</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/video.mp4"><img src="../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-cofounder-99d3de58.md"><strong>Cofounder</strong></a><br><a href="../browse/motion-3.md#entry-4613500951">Cofounder by Altalogy</a></td></tr>
 </table>
 

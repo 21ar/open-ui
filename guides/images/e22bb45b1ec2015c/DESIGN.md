@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [Hily](../../apps/hily-a1c2b98a/DESIGN.md)
-- Supporting image · [Motion 154 · Hily by O0](../../motion/154/DESIGN.md)
+- Supporting image · [Motion 4096410236 · Hily by O0](../../references/4096410236/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [F1 TV](../../apps/f1-tv-54e66795/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1597)
+[Open UI](../../../README.md) · [F1 TV](../../apps/f1-tv-54e66795/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1959292184)
 
-# Shots 1597 · F1 TV Multiview Video Interaction
+# Shots 1959292184 · F1 TV Multiview Video Interaction
 
 [<img src="../../../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/video.mp4)
 

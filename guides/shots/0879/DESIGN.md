@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0879)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1803058471)
 
-# Shots 0879 · Apple Playground Generation Scale Transform
+# Shots 1803058471 · Apple Playground Generation Scale Transform
 
 [<img src="../../../library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0879-apple-playground-generation-scale-transform/video.mp4)
 

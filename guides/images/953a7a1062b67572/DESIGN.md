@@ -1,4 +1,4 @@
-# Shots 0095 · Timepage Theme Selection Interaction · Poster
+# Shots 1523750695 · Timepage Theme Selection Interaction · Poster
 
 <img src="../../../library/by-app/Timepage/shots/0095-timepage-theme-selection-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0095 · Timepage Theme Selection Interaction](../../shots/0095/DESIGN.md)
+- Poster · [Shots 1523750695 · Timepage Theme Selection Interaction](../../references/1523750695/DESIGN.md)
 
 In Timepage, scrolling the bottom category slider scatters the color swatches across the screen before they reassemble into new configurations. Tapping a swatch scales it up, reveals a checkmark, and updates the theme name and top text pill.
 

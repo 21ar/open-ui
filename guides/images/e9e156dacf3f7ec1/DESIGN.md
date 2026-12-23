@@ -1,4 +1,4 @@
-# Motion 136 · Globe-Trotter by Ragged Edge · Poster
+# Motion 4944581314 · Globe-Trotter by Ragged Edge · Poster
 
 <img src="../../../library/by-app/Globe-Trotter/motion/136-globe-trotter-by-ragged-edge/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 136 · Globe-Trotter by Ragged Edge](../../motion/136/DESIGN.md)
+- Poster · [Motion 4944581314 · Globe-Trotter by Ragged Edge](../../references/4944581314/DESIGN.md)
 
 The identity revolves around a 3D-faceted &#x27;North Star&#x27; logo that rotates and collapses into a flat graphic, symbolizing direction and precision. This central motif is surrounded by a grid of heritage-focused scenes including close-up leather stitching, rugged outdoor product shots, and vintage-inspired editorial layouts that emphasize the brand&#x27;s luxury travel positioning through tactile materials and classic layouts.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-2089)
+[Open UI](../../../README.md) · [Sudoku](../../apps/sudoku-bc3caaac/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1067735088)
 
-# Shots 2089 · Sudoku Select Level Interaction
+# Shots 1067735088 · Sudoku Select Level Interaction
 
 [<img src="../../../library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Sudoku/shots/2089-sudoku-select-level-interaction/video.mp4)
 

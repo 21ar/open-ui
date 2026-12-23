@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Corner](../../apps/corner-fb4cc55a/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1825)
+[Open UI](../../../README.md) · [Corner](../../apps/corner-fb4cc55a/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1947666006)
 
-# Shots 1825 · Corner Map Getting Ready Animation
+# Shots 1947666006 · Corner Map Getting Ready Animation
 
 [<img src="../../../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Corner/shots/1825-corner-map-getting-ready-animation/video.mp4)
 

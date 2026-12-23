@@ -1,4 +1,4 @@
-# Shots 0930 · Arc Search Add Widget Animation · Poster
+# Shots 1084560169 · Arc Search Add Widget Animation · Poster
 
 <img src="../../../library/by-app/Arc%20Search/shots/0930-arc-search-add-widget-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0930 · Arc Search Add Widget Animation](../../shots/0930/DESIGN.md)
+- Poster · [Shots 1084560169 · Arc Search Add Widget Animation](../../references/1084560169/DESIGN.md)
 
 This onboarding sequence guides users through adding a widget on iOS. It starts with an introductory card displaying the widget, which transitions into a step-by-step simulated walkthrough. A blue touch indicator mimics user actions, first performing a long-press to trigger the home screen&#x27;s wiggle mode, and then tapping the add button to slide up the widget gallery. The smooth transitions, realistic icon wiggling, and clear step-by-step progress make this an excellent reference for interactive tutorials and setup guides.
 

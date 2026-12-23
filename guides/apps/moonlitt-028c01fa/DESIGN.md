@@ -8,6 +8,8 @@
 
 Moonlitt is a weather and moon tracker app for following lunar cycles and timings. Its interactions depend on vertical dragging, orbiting 3D models, and color shifting.
 
+**OpenUI reference:** 2340686276
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 11.62 s
@@ -16,26 +18,26 @@ Fade (3) · Slide (3) · 3D (2) · Button (2) · Color (2) · Drag (2) · Illust
 
 ## Input and response
 
-- [Shots 1170](../../shots/1170/DESIGN.md) · Upon tapping the &#x27;Let&#x27;s go&#x27; button, the welcome text fades out to reveal a starry night background.
-- [Shots 1173](../../shots/1173/DESIGN.md) · In the Moonlitt app, dragging to scrub through time triggers a highly responsive, real-time animation of the lunar cycle.
-- [Shots 1176](../../shots/1176/DESIGN.md) · Tapping the calendar icon triggers a smooth bottom-sheet transition, sliding up a detailed monthly moon phase calendar.
-- [Shots 1178](../../shots/1178/DESIGN.md) · Tapping &#x27;Continue&#x27; reveals a tooltip with a hand gesture indicator and a time badge.
+- [Shots 1769846050](../../references/1769846050/DESIGN.md) · Upon tapping the &#x27;Let&#x27;s go&#x27; button, the welcome text fades out to reveal a starry night background.
+- [Shots 1960639940](../../references/1960639940/DESIGN.md) · In the Moonlitt app, dragging to scrub through time triggers a highly responsive, real-time animation of the lunar cycle.
+- [Shots 1584867880](../../references/1584867880/DESIGN.md) · Tapping the calendar icon triggers a smooth bottom-sheet transition, sliding up a detailed monthly moon phase calendar.
+- [Shots 1236667765](../../references/1236667765/DESIGN.md) · Tapping &#x27;Continue&#x27; reveals a tooltip with a hand gesture indicator and a time badge.
 
 ## Patterns to study
 
-### [Moonlitt Intro Scale In Animation](../../shots/1170/DESIGN.md)
+### [Moonlitt Intro Scale In Animation](../../references/1769846050/DESIGN.md)
 
 [<img src="../../../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4)
 
 Upon tapping the &#x27;Let&#x27;s go&#x27; button, the welcome text fades out to reveal a starry night background. A small moon illustration appears in the center and scales up dynamically, settling with a subtle spring bounce. Once the moon reaches its final size, a dark card container fades in behind it, followed by a staggered fade-in of the lunar phase text, description, and a &#x27;Continue&#x27; button at the bottom.
 
-### [Moonlitt Time Scroll Interaction](../../shots/1173/DESIGN.md)
+### [Moonlitt Time Scroll Interaction](../../references/1960639940/DESIGN.md)
 
 [<img src="../../../library/by-app/Moonlitt/shots/1173-moonlitt-time-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Moonlitt/shots/1173-moonlitt-time-scroll-interaction/video.mp4)
 
 In the Moonlitt app, dragging to scrub through time triggers a highly responsive, real-time animation of the lunar cycle. As the user scrubs, a floating time badge updates its values while the 3D moon orbits around a central geometric earth model. Simultaneously, the background dynamically transitions through a rich color gradient, shifting from a bright daytime blue to a deep, star-speckled night-sky indigo. The smooth, direct mapping of the gesture to the orbital position and background theme provides a tactile and delightful way to visualize astronomical data.
 
-### [Moonlitt Swipe to Reveal Bottom Actions Interaction](../../shots/1176/DESIGN.md)
+### [Moonlitt Swipe to Reveal Bottom Actions Interaction](../../references/1584867880/DESIGN.md)
 
 [<img src="../../../library/by-app/Moonlitt/shots/1176-moonlitt-swipe-to-reveal-bottom-actions-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Moonlitt/shots/1176-moonlitt-swipe-to-reveal-bottom-actions-interaction/video.mp4)
 
@@ -53,7 +55,7 @@ Frequently sampled colors across the clips include `#0A0F27` `#0B0F28` `#3B48BB`
 
 ## All examples
 
-- [Shots 1178 · Moonlitt Gestures Tooltip](../../shots/1178/DESIGN.md) · [Video](../../../library/by-app/Moonlitt/shots/1178-moonlitt-gestures-tooltip/video.mp4)
-- [Shots 1176 · Moonlitt Swipe to Reveal Bottom Actions Interaction](../../shots/1176/DESIGN.md) · [Video](../../../library/by-app/Moonlitt/shots/1176-moonlitt-swipe-to-reveal-bottom-actions-interaction/video.mp4)
-- [Shots 1173 · Moonlitt Time Scroll Interaction](../../shots/1173/DESIGN.md) · [Video](../../../library/by-app/Moonlitt/shots/1173-moonlitt-time-scroll-interaction/video.mp4)
-- [Shots 1170 · Moonlitt Intro Scale In Animation](../../shots/1170/DESIGN.md) · [Video](../../../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4)
+- [Shots 1236667765 · Moonlitt Gestures Tooltip](../../references/1236667765/DESIGN.md) · [Video](../../../library/by-app/Moonlitt/shots/1178-moonlitt-gestures-tooltip/video.mp4)
+- [Shots 1584867880 · Moonlitt Swipe to Reveal Bottom Actions Interaction](../../references/1584867880/DESIGN.md) · [Video](../../../library/by-app/Moonlitt/shots/1176-moonlitt-swipe-to-reveal-bottom-actions-interaction/video.mp4)
+- [Shots 1960639940 · Moonlitt Time Scroll Interaction](../../references/1960639940/DESIGN.md) · [Video](../../../library/by-app/Moonlitt/shots/1173-moonlitt-time-scroll-interaction/video.mp4)
+- [Shots 1769846050 · Moonlitt Intro Scale In Animation](../../references/1769846050/DESIGN.md) · [Video](../../../library/by-app/Moonlitt/shots/1170-moonlitt-intro-scale-in-animation/video.mp4)

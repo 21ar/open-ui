@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1799)
+[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-77.md#entry-1311582383)
 
-# Shots 1799 · FocusFlight Boarding Pass Check in Scroll Interaction
+# Shots 1311582383 · FocusFlight Boarding Pass Check in Scroll Interaction
 
 [<img src="../../../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4)
 

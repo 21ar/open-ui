@@ -14,11 +14,11 @@ Bold (1) · Children (1) · Digital (1) · Icons (1) · Identity (1) · Logo (1)
 
 ## Input and response
 
-- [Motion 091](../../motion/091/DESIGN.md) · The identity is built around a bold, rounded wordmark and a library of organic, jagged shapes reminiscent of dragon scales or tropical foliage.
+- [Motion 4901429501](../../references/4901429501/DESIGN.md) · The identity is built around a bold, rounded wordmark and a library of organic, jagged shapes reminiscent of dragon scales or tropical foliage.
 
 ## Patterns to study
 
-### [Hatching Dragons by Kind Studio](../../motion/091/DESIGN.md)
+### [Hatching Dragons by Kind Studio](../../references/4901429501/DESIGN.md)
 
 [<img src="../../../library/by-app/Hatching%20Dragons/motion/091-hatching-dragons-by-kind-studio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Hatching%20Dragons/motion/091-hatching-dragons-by-kind-studio/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#462931` `#767056` `#CED4DC`
 
 ## All examples
 
-- [Motion 091 · Hatching Dragons by Kind Studio](../../motion/091/DESIGN.md) · [Video](../../../library/by-app/Hatching%20Dragons/motion/091-hatching-dragons-by-kind-studio/video.mp4)
+- [Motion 4901429501 · Hatching Dragons by Kind Studio](../../references/4901429501/DESIGN.md) · [Video](../../../library/by-app/Hatching%20Dragons/motion/091-hatching-dragons-by-kind-studio/video.mp4)

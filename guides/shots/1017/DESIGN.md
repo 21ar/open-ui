@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1017)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1818681204)
 
-# Shots 1017 · Blinkit 2024 Badges Story Interaction
+# Shots 1818681204 · Blinkit 2024 Badges Story Interaction
 
 [<img src="../../../library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/video.mp4)
 

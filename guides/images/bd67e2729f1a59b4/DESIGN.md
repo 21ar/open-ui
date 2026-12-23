@@ -1,4 +1,4 @@
-# Shots 2085 · Sudoku Sound Effect Slider Interaction · Poster
+# Shots 1986420216 · Sudoku Sound Effect Slider Interaction · Poster
 
 <img src="../../../library/by-app/Sudoku/shots/2085-sudoku-sound-effect-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2085 · Sudoku Sound Effect Slider Interaction](../../shots/2085/DESIGN.md)
+- Poster · [Shots 1986420216 · Sudoku Sound Effect Slider Interaction](../../references/1986420216/DESIGN.md)
 
 In a Sudoku onboarding bottom sheet modal, users select sound preferences using a horizontal audio mode control bar. Direct taps on the audio mode icons (Off, Effects Only, Simple, Dynamic) trigger the slider thumb to snap fluidly to the selected position with spring motion. Simultaneously, the heading, description text, and top musical illustration crossfade to reflect the chosen setting. Tapping the Continue button smoothly slides the entire sheet down off-screen, revealing the main game dashboard.
 

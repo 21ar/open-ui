@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cassette](../../apps/cassette-a0138b1e/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1529)
+[Open UI](../../../README.md) · [Cassette](../../apps/cassette-a0138b1e/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1936996608)
 
-# Shots 1529 · Cassette Pick VHS Slide Interaction
+# Shots 1936996608 · Cassette Pick VHS Slide Interaction
 
 [<img src="../../../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cassette/shots/1529-cassette-pick-vhs-slide-interaction/video.mp4)
 

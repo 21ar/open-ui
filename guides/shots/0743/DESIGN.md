@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Air India](../../apps/air-india-f3154a0e/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-0743)
+[Open UI](../../../README.md) · [Air India](../../apps/air-india-f3154a0e/DESIGN.md) · [Prompt](../../../browse/shots-58.md#entry-1929686511)
 
-# Shots 0743 · Air India Parallax Card Scroll
+# Shots 1929686511 · Air India Parallax Card Scroll
 
 [<img src="../../../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/image-0.png" width="260" alt="Reference">](../../../library/by-app/Air%20India/shots/0743-air-india-parallax-card-scroll/video.mp4)
 

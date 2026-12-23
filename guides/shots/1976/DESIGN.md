@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GetYourGuide](../../apps/getyourguide-5cf0596b/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1976)
+[Open UI](../../../README.md) · [GetYourGuide](../../apps/getyourguide-5cf0596b/DESIGN.md) · [Prompt](../../../browse/shots-89.md#entry-1380898383)
 
-# Shots 1976 · GetYourGuide Logo Splash Animation
+# Shots 1380898383 · GetYourGuide Logo Splash Animation
 
 [<img src="../../../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/GetYourGuide/shots/1976-getyourguide-logo-splash-animation/video.mp4)
 

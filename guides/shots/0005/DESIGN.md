@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Health](../../apps/health-3703cd21/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-0005)
+[Open UI](../../../README.md) · [Health](../../apps/health-3703cd21/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1850845671)
 
-# Shots 0005 · Apple Health Emotion Slider
+# Shots 1850845671 · Apple Health Emotion Slider
 
 [<img src="../../../library/by-app/Health/shots/0005-apple-health-emotion-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Health/shots/0005-apple-health-emotion-slider/video.mp4)
 

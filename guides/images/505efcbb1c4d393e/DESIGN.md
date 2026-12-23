@@ -1,4 +1,4 @@
-# Shots 1276 · Uglycash Get Started Gyroscope Interaction · Poster
+# Shots 1651993846 · Uglycash Get Started Gyroscope Interaction · Poster
 
 <img src="../../../library/by-app/Uglycash/shots/1276-uglycash-get-started-gyroscope-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1276 · Uglycash Get Started Gyroscope Interaction](../../shots/1276/DESIGN.md)
+- Poster · [Shots 1651993846 · Uglycash Get Started Gyroscope Interaction](../../references/1651993846/DESIGN.md)
 
 The onboarding screen for Uglycash uses the device&#x27;s gyroscope to create a playful, interactive 3D depth effect. As the user tilts their phone, various sticker-like graphic elements, including a credit card, a butterfly, and colorful labels, shift dynamically. The elements utilize parallax layering, where items in the foreground move faster and cast shifting shadows, creating a tangible, tactile feel that enhances the neo-brutalist aesthetic.
 

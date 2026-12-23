@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Rube Header Text Animation](../../appsites/013/DESIGN.md)
+### [Rube Header Text Animation](../../references/3822594452/DESIGN.md)
 
 [<img src="../../../library/by-app/Rube/appsites/013-rube-header-text-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Rube/appsites/013-rube-header-text-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FCFCFC` `#FAFAFA`
 
 ## All examples
 
-- [App Sites 013 · Rube Header Text Animation](../../appsites/013/DESIGN.md) · [Video](../../../library/by-app/Rube/appsites/013-rube-header-text-animation/video.mp4)
+- [App Sites 3822594452 · Rube Header Text Animation](../../references/3822594452/DESIGN.md) · [Video](../../../library/by-app/Rube/appsites/013-rube-header-text-animation/video.mp4)

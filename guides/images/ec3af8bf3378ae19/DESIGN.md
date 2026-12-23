@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [MLB](../../apps/mlb-d4983f92/DESIGN.md)
-- Supporting image · [Motion 142 · MLB by Mother Design](../../motion/142/DESIGN.md)
+- Supporting image · [Motion 4251409533 · MLB by Mother Design](../../references/4251409533/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

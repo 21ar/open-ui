@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0174)
+[Open UI](../../../README.md) · [Waterllama](../../apps/waterllama-d957c1ff/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1895537174)
 
-# Shots 0174 · Waterllama Recommended Goal
+# Shots 1895537174 · Waterllama Recommended Goal
 
 [<img src="../../../library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/image-0.png" width="260" alt="Reference">](../../../library/by-app/Waterllama/shots/0174-waterllama-recommended-goal/video.mp4)
 

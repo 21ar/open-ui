@@ -1,4 +1,4 @@
-# Shots 0705 · Luminar Enhance AI Semicircular Slider · Poster
+# Shots 1810055957 · Luminar Enhance AI Semicircular Slider · Poster
 
 <img src="../../../library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0705 · Luminar Enhance AI Semicircular Slider](../../shots/0705/DESIGN.md)
+- Poster · [Shots 1810055957 · Luminar Enhance AI Semicircular Slider](../../references/1810055957/DESIGN.md)
 
 This interaction features a semicircular rotary dial used for photo adjustments. As the user drags the dial to rotate the indicator needle, the surrounding radiating tick marks dynamically adjust. The tick marks closest to the needle grow longer and brighter, while those further away shrink and dim. This creates a responsive, wave-like visual feedback loop that makes the adjustment feel tactile, organic, and highly precise.
 

@@ -14,11 +14,11 @@ Advertising (1) · App (1) · Black (1) · Colourful (1) · Digital (1) · Icons
 
 ## Input and response
 
-- [Motion 046](../../motion/046/DESIGN.md) · Live order status bars tick down minutes and gate arrivals in lockstep with rapid product catalog scrolls.
+- [Motion 4322335026](../../references/4322335026/DESIGN.md) · Live order status bars tick down minutes and gate arrivals in lockstep with rapid product catalog scrolls.
 
 ## Patterns to study
 
-### [Duffle by BR*Studio](../../motion/046/DESIGN.md)
+### [Duffle by BR*Studio](../../references/4322335026/DESIGN.md)
 
 [<img src="../../../library/by-app/Duffle/motion/046-duffle-by-br-studio/image-1.png" width="184" alt="Reference">](../../../library/by-app/Duffle/motion/046-duffle-by-br-studio/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FBF9FB` `#6F30F9` `#B3A5CB`
 
 ## All examples
 
-- [Motion 046 · Duffle by BR*Studio](../../motion/046/DESIGN.md) · [Video](../../../library/by-app/Duffle/motion/046-duffle-by-br-studio/video.mp4)
+- [Motion 4322335026 · Duffle by BR*Studio](../../references/4322335026/DESIGN.md) · [Video](../../../library/by-app/Duffle/motion/046-duffle-by-br-studio/video.mp4)

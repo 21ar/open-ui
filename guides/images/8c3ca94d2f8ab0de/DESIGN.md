@@ -1,4 +1,4 @@
-# Shots 1999 · BurnBar Intro Animation · Poster
+# Shots 1057887236 · BurnBar Intro Animation · Poster
 
 <img src="../../../library/by-app/BurnBar/shots/1999-burnbar-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1999 · BurnBar Intro Animation](../../shots/1999/DESIGN.md)
+- Poster · [Shots 1057887236 · BurnBar Intro Animation](../../references/1057887236/DESIGN.md)
 
 The intro sequence opens with a flame emblem resting on a dual-color status bar within a dark blue 3D grid perspective. The bar scales inward as bold typography reading &#x27;Earn your Drinks&#x27; animates into view. The flame emblem transforms into a fast-moving streak that shoots across the screen, resolving into expanding concentric orange rings. These rings reveal an empty glass graphic that swiftly fills with carbonated golden liquid and foam, completing the app&#x27;s brand onboarding intro.
 

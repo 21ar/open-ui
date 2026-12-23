@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-0240)
+[Open UI](../../../README.md) · [Tilt](../../apps/tilt-e7f61791/DESIGN.md) · [Prompt](../../../browse/shots-43.md#entry-1263984128)
 
-# Shots 0240 · Tilt Number Input
+# Shots 1263984128 · Tilt Number Input
 
 [<img src="../../../library/by-app/Tilt/shots/0240-tilt-number-input/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tilt/shots/0240-tilt-number-input/video.mp4)
 

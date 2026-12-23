@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1987)
+[Open UI](../../../README.md) · [BurnBar](../../apps/burnbar-38163aac/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1263276078)
 
-# Shots 1987 · BurnBar Progress and Confetti Animation
+# Shots 1263276078 · BurnBar Progress and Confetti Animation
 
 [<img src="../../../library/by-app/BurnBar/shots/1987-burnbar-progress-and-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/BurnBar/shots/1987-burnbar-progress-and-confetti-animation/video.mp4)
 

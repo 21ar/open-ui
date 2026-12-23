@@ -1,4 +1,4 @@
-# Shots 0629 · Emphasis Calendar Swipe Interaction · Poster
+# Shots 1648920930 · Emphasis Calendar Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0629 · Emphasis Calendar Swipe Interaction](../../shots/0629/DESIGN.md)
+- Poster · [Shots 1648920930 · Emphasis Calendar Swipe Interaction](../../references/1648920930/DESIGN.md)
 
 This interaction showcases navigating between months in a calendar view using horizontal swipe gestures or tapping the side arrow buttons. Swiping triggers a smooth, springy horizontal translation of the calendar grid. Simultaneously, the month name and total time display transition with a subtle crossfade and slide, while the grid of days slides into place with a satisfying, slightly bouncy settling effect. The overall motion is highly responsive, giving tactile feedback to the user as they browse through different months.
 

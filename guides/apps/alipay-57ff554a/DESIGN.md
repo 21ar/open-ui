@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Alipay+ by Further](../../motion/036/DESIGN.md)
+### [Alipay+ by Further](../../references/4767646934/DESIGN.md)
 
 [<img src="../../../library/by-app/Alipay%2B/motion/036-alipay-by-further/image-2.png" width="184" alt="Reference">](../../../library/by-app/Alipay%2B/motion/036-alipay-by-further/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#5579DD` `#52B3EA`
 
 ## All examples
 
-- [Motion 036 · Alipay+ by Further](../../motion/036/DESIGN.md) · [Video](../../../library/by-app/Alipay%2B/motion/036-alipay-by-further/video.mp4)
+- [Motion 4767646934 · Alipay+ by Further](../../references/4767646934/DESIGN.md) · [Video](../../../library/by-app/Alipay%2B/motion/036-alipay-by-further/video.mp4)

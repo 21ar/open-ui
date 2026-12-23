@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tide Guide](../../apps/tide-guide-26e292d2/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1531)
+[Open UI](../../../README.md) · [Tide Guide](../../apps/tide-guide-26e292d2/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1822296839)
 
-# Shots 1531 · Tide Guide Pricing Sheet Value Prop Slide Interaction
+# Shots 1822296839 · Tide Guide Pricing Sheet Value Prop Slide Interaction
 
 [<img src="../../../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tide%20Guide/shots/1531-tide-guide-pricing-sheet-value-prop-slide-interaction/video.mp4)
 

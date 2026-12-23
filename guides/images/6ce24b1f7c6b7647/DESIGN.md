@@ -1,4 +1,4 @@
-# Shots 0687 · Duolingo Drag and Drop Cents Interaction · Poster
+# Shots 1893192386 · Duolingo Drag and Drop Cents Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0687-duolingo-drag-and-drop-cents-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0687 · Duolingo Drag and Drop Cents Interaction](../../shots/0687/DESIGN.md)
+- Poster · [Shots 1893192386 · Duolingo Drag and Drop Cents Interaction](../../references/1893192386/DESIGN.md)
 
 This interaction demonstrates a drag-and-drop mechanic in an educational context. Users drag coin elements (5¢, 10¢, 25¢) from a bottom dock into a central drop zone. As a coin is dragged, it lifts with a subtle scale increase and shadow effect. Upon release, it snaps into the target area with a gentle spring settling motion. The bottom dock coins act as infinite generators, instantly replenishing. When the first coin is placed, the primary &#x27;Check&#x27; button at the bottom transitions smoothly from disabled gray to active green, signaling readiness.
 

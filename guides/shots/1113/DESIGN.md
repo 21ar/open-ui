@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Arts &amp; Culture](../../apps/google-arts-culture-05d46d4a/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1113)
+[Open UI](../../../README.md) · [Google Arts &amp; Culture](../../apps/google-arts-culture-05d46d4a/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1128022660)
 
-# Shots 1113 · Google Arts &amp; Culture Interests Drop Pop Interaction
+# Shots 1128022660 · Google Arts &amp; Culture Interests Drop Pop Interaction
 
 [<img src="../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/video.mp4)
 

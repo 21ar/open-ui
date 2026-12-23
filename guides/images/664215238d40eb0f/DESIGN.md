@@ -1,4 +1,4 @@
-# Motion 095 · TheCookies by Reliquia Studio · Poster
+# Motion 4416080441 · TheCookies by Reliquia Studio · Poster
 
 <img src="../../../library/by-app/TheCookies/motion/095-thecookies-by-reliquia-studio/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 095 · TheCookies by Reliquia Studio](../../motion/095/DESIGN.md)
+- Poster · [Motion 4416080441 · TheCookies by Reliquia Studio](../../references/4416080441/DESIGN.md)
 
 The brand system centers on a coiled, looped oval glyph that compresses and stretches horizontally like a mechanical spring before resolving into the triple-ring monogram alongside the extended sans-serif wordmark. Around the primary animated mark, identity touchpoints extend through pixelated/dithered halftone portrait photography, oversized editorial typography posters, and modular barcode-accented swatch cards in saturated matcha green, deep olive, and black.
 

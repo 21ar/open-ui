@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [855-HOW-TO-QUIT](../../apps/855-how-to-quit-f173079a/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-015)
+[Open UI](../../../README.md) · [855-HOW-TO-QUIT](../../apps/855-how-to-quit-f173079a/DESIGN.md) · [Prompt](../../../browse/motion-7.md#entry-4667708716)
 
-# Motion 015 · 855-HOW-TO-QUIT by Raw Materials
+# Motion 4667708716 · 855-HOW-TO-QUIT by Raw Materials
 
 [<img src="../../../library/by-app/855-HOW-TO-QUIT/motion/015-855-how-to-quit-by-raw-materials/image-2.png" width="260" alt="Reference">](../../../library/by-app/855-HOW-TO-QUIT/motion/015-855-how-to-quit-by-raw-materials/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-2034)
+[Open UI](../../../README.md) · [Opal](../../apps/opal-13dc0b64/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1171175552)
 
-# Shots 2034 · Opal Hold to Leave Button Interaction
+# Shots 1171175552 · Opal Hold to Leave Button Interaction
 
 [<img src="../../../library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Opal/shots/2034-opal-hold-to-leave-button-interaction/video.mp4)
 

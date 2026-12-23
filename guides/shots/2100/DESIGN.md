@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2100)
+[Open UI](../../../README.md) · [X](../../apps/x-c032adc1/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1601041007)
 
-# Shots 2100 · X NFL Games Tab Switch Interaction
+# Shots 1601041007 · X NFL Games Tab Switch Interaction
 
 [<img src="../../../library/by-app/X/shots/2100-x-nfl-games-tab-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/X/shots/2100-x-nfl-games-tab-switch-interaction/video.mp4)
 

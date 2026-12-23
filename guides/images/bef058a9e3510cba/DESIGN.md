@@ -1,4 +1,4 @@
-# Shots 1027 · Apple Folder Expand Interaction · Poster
+# Shots 1745417042 · Apple Folder Expand Interaction · Poster
 
 <img src="../../../library/by-app/Apple/shots/1027-apple-folder-expand-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1027 · Apple Folder Expand Interaction](../../shots/1027/DESIGN.md)
+- Poster · [Shots 1745417042 · Apple Folder Expand Interaction](../../references/1745417042/DESIGN.md)
 
 A tap on an iOS home screen folder triggers a smooth expansion transition. The folder icon scales up and morphs into a large container, while the background wallpaper blurs and darkens to focus attention. Inside the folder, the app icons scale up and spread out into a larger grid layout, accompanied by the folder title fading in at the top. Tapping the blurred background reverses the transition with matching spring physics, collapsing the folder back into its original icon state on the home screen.
 

@@ -8,6 +8,8 @@
 
 Tiempo Fitness provides workout tracking and timer synchronization between the iPhone and Apple Watch. The interface features a live watch mockup with a pulsing heart rate and a circular progress ring.
 
+**OpenUI reference:** 2365938323
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 10.27 s
@@ -16,7 +18,7 @@ Apple (1) · Counter (1) · Draw (1) · Idle Animation (1) · Progress (1) · Pu
 
 ## Patterns to study
 
-### [Tiempo Watch Screen Animation](../../shots/1807/DESIGN.md)
+### [Tiempo Watch Screen Animation](../../references/1963894149/DESIGN.md)
 
 [<img src="../../../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/video.mp4)
 
@@ -32,4 +34,4 @@ Frequently sampled colors across the clips include `#121212` `#060606` `#070707`
 
 ## All examples
 
-- [Shots 1807 · Tiempo Watch Screen Animation](../../shots/1807/DESIGN.md) · [Video](../../../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/video.mp4)
+- [Shots 1963894149 · Tiempo Watch Screen Animation](../../references/1963894149/DESIGN.md) · [Video](../../../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/video.mp4)

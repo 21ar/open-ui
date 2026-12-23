@@ -8,6 +8,8 @@
 
 Vocabulary is an education app for students and professionals who want to learn new words daily at their own pace. The interactions use looping animations on habit sheets to display streak progress.
 
+**OpenUI reference:** 2931013956
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.93 s
@@ -16,7 +18,7 @@ Bottom Sheet (1) · Fade (1) · Gamification (1) · Goal (1) · Grow (1) · Idle
 
 ## Patterns to study
 
-### [Vocabulary Streak Sheet Interaction](../../shots/1128/DESIGN.md)
+### [Vocabulary Streak Sheet Interaction](../../references/1696001888/DESIGN.md)
 
 [<img src="../../../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#EFE7DE` `#AFB2AE` `#F8F3F0`
 
 ## All examples
 
-- [Shots 1128 · Vocabulary Streak Sheet Interaction](../../shots/1128/DESIGN.md) · [Video](../../../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4)
+- [Shots 1696001888 · Vocabulary Streak Sheet Interaction](../../references/1696001888/DESIGN.md) · [Video](../../../library/by-app/Vocabulary/shots/1128-vocabulary-streak-sheet-interaction/video.mp4)

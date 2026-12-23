@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Train](../../apps/train-3b278ea9/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0538)
+[Open UI](../../../README.md) · [Train](../../apps/train-3b278ea9/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1643010002)
 
-# Shots 0538 · Train Workout Recovery Graph
+# Shots 1643010002 · Train Workout Recovery Graph
 
 [<img src="../../../library/by-app/Train/shots/0538-train-workout-recovery-graph/image-0.png" width="260" alt="Reference">](../../../library/by-app/Train/shots/0538-train-workout-recovery-graph/video.mp4)
 

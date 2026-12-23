@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1189)
+[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1300852530)
 
-# Shots 1189 · Lume Load Weather Interaction
+# Shots 1300852530 · Lume Load Weather Interaction
 
 [<img src="../../../library/by-app/Lume/shots/1189-lume-load-weather-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lume/shots/1189-lume-load-weather-interaction/video.mp4)
 

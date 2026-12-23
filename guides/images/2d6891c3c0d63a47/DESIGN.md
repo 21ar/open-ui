@@ -1,4 +1,4 @@
-# Shots 1847 · Cosmos 3D Pebbles Intro Spin Animation · Poster
+# Shots 1390684614 · Cosmos 3D Pebbles Intro Spin Animation · Poster
 
 <img src="../../../library/by-app/Cosmos/shots/1847-cosmos-3d-pebbles-intro-spin-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1847 · Cosmos 3D Pebbles Intro Spin Animation](../../shots/1847/DESIGN.md)
+- Poster · [Shots 1390684614 · Cosmos 3D Pebbles Intro Spin Animation](../../references/1390684614/DESIGN.md)
 
 An elegant onboarding splash screen featuring a central ring of six highly detailed, textured 3D pebbles that continuously spin in a circular orbit while slowly rotating on their individual axes. The dark background, minimal typography, and smooth, ambient loop create a premium and mysterious atmosphere. The sequence concludes with a soft fade-out of all elements.
 

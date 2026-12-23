@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 046](../../appsites/046/DESIGN.md) · Tapping the card triggers a smooth spring expansion upwards into a detailed modal list showing live visitor counts by country.
+- [App Sites 3769060802](../../references/3769060802/DESIGN.md) · Tapping the card triggers a smooth spring expansion upwards into a detailed modal list showing live visitor counts by country.
 
 ## Patterns to study
 
-### [Visitors 3D Globe Interaction](../../appsites/046/DESIGN.md)
+### [Visitors 3D Globe Interaction](../../references/3769060802/DESIGN.md)
 
 [<img src="../../../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#DCDCDC` `#3D3C44`
 
 ## All examples
 
-- [App Sites 046 · Visitors 3D Globe Interaction](../../appsites/046/DESIGN.md) · [Video](../../../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4)
+- [App Sites 3769060802 · Visitors 3D Globe Interaction](../../references/3769060802/DESIGN.md) · [Video](../../../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4)

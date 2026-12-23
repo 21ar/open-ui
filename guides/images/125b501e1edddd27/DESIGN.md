@@ -1,4 +1,4 @@
-# Shots 1447 · Duolingo 30 Day Streak Animation · Poster
+# Shots 1841900938 · Duolingo 30 Day Streak Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1447-duolingo-30-day-streak-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1447 · Duolingo 30 Day Streak Animation](../../shots/1447/DESIGN.md)
+- Poster · [Shots 1841900938 · Duolingo 30 Day Streak Animation](../../references/1841900938/DESIGN.md)
 
 The streak celebration starts with a muted grey screen that ignites as Duo hatches inside an energetic yellow bubble, bursting into flame particle effects that flood the background with orange. The flame character with sunglasses settles with a spring overshoot, while the counter ticks up from 29 to 30 with a satisfying bounce. Following the focal hero animation, the weekly calendar tracker slides up into view with animated checkmarks, followed by action buttons popping up at the bottom.
 

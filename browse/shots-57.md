@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0704-duolingo-3-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0704-duolingo-3-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-57.md#entry-0704">Duolingo 3 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/video.mp4"><img src="../library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-57.md#entry-0692">Duolingo Practice Complete Strong</a></td><td width="33%" valign="top"><a href="../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4"><img src="../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clubhouse-8e9158ac.md"><strong>Clubhouse</strong></a><br><a href="../browse/shots-57.md#entry-0693">Clubhouse Make Friends Card Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4"><img src="../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clubhouse-8e9158ac.md"><strong>Clubhouse</strong></a><br><a href="../browse/shots-57.md#entry-0694">Clubhouse Tab Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/video.mp4"><img src="../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lottiefiles-f92933ac.md"><strong>LottieFiles</strong></a><br><a href="../browse/shots-57.md#entry-0702">LottieFiles Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/video.mp4"><img src="../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lottiefiles-f92933ac.md"><strong>LottieFiles</strong></a><br><a href="../browse/shots-57.md#entry-0696">LottieFiles Value Prop Swipes</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/video.mp4"><img src="../library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-57.md#entry-0698">Apple iPhone MagSafe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-57.md#entry-0697">Instagram Browser Swipe Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/video.mp4"><img src="../library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luminar-ff949288.md"><strong>Luminar</strong></a><br><a href="../browse/shots-57.md#entry-0695">Luminar Saturation and Vibrance Graph Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/video.mp4"><img src="../library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luminar-ff949288.md"><strong>Luminar</strong></a><br><a href="../browse/shots-57.md#entry-0700">Luminar Contrast Wiggly Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/video.mp4"><img src="../library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luminar-ff949288.md"><strong>Luminar</strong></a><br><a href="../browse/shots-57.md#entry-0705">Luminar Enhance AI Semicircular Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/video.mp4"><img src="../library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-57.md#entry-0710">Retro Text Flip Animation in Page Transition</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-57.md#entry-0712">Revolut Coin Lightspeed Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/video.mp4"><img src="../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-57.md#entry-0713">Apple Fitness Empty State Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/video.mp4"><img src="../library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-57.md#entry-0715">Zomato Tab Icon Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/video.mp4"><img src="../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-0717">Queue Podcast Detail Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4"><img src="../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-0718">Queue Chapter Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4"><img src="../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-0719">Queue Emoji Pop Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/World%20App/shots/0720-world-app-register-number-flip-animation/video.mp4"><img src="../library/by-app/World%20App/shots/0720-world-app-register-number-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-app-3a922e48.md"><strong>World App</strong></a><br><a href="../browse/shots-57.md#entry-0720">World App Register Number Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-57.md#entry-0721">Gentler Streak Sleep Goal Slider and Button Color Change Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0729-cred-sending-sms-animation/video.mp4"><img src="../library/by-app/CRED/shots/0729-cred-sending-sms-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-57.md#entry-0729">CRED Sending SMS Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/video.mp4"><img src="../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-0725">Queue Podcast Detail Sheet Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/video.mp4"><img src="../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-0726">Queue Bottom Mini Player Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/video.mp4"><img src="../library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-0727">Queue Podcast Timeline Scroll</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0704-duolingo-3-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0704-duolingo-3-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-57.md#entry-1709681421">Duolingo 3 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/video.mp4"><img src="../library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-57.md#entry-1889665039">Duolingo Practice Complete Strong</a></td><td width="33%" valign="top"><a href="../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4"><img src="../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clubhouse-8e9158ac.md"><strong>Clubhouse</strong></a><br><a href="../browse/shots-57.md#entry-1823170855">Clubhouse Make Friends Card Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4"><img src="../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clubhouse-8e9158ac.md"><strong>Clubhouse</strong></a><br><a href="../browse/shots-57.md#entry-1120301160">Clubhouse Tab Icon Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/video.mp4"><img src="../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lottiefiles-f92933ac.md"><strong>LottieFiles</strong></a><br><a href="../browse/shots-57.md#entry-1252077177">LottieFiles Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/video.mp4"><img src="../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lottiefiles-f92933ac.md"><strong>LottieFiles</strong></a><br><a href="../browse/shots-57.md#entry-1109855559">LottieFiles Value Prop Swipes</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/video.mp4"><img src="../library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-57.md#entry-1382963364">Apple iPhone MagSafe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-57.md#entry-1624482375">Instagram Browser Swipe Up Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/video.mp4"><img src="../library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luminar-ff949288.md"><strong>Luminar</strong></a><br><a href="../browse/shots-57.md#entry-1364794449">Luminar Saturation and Vibrance Graph Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/video.mp4"><img src="../library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luminar-ff949288.md"><strong>Luminar</strong></a><br><a href="../browse/shots-57.md#entry-1435726604">Luminar Contrast Wiggly Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/video.mp4"><img src="../library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-luminar-ff949288.md"><strong>Luminar</strong></a><br><a href="../browse/shots-57.md#entry-1810055957">Luminar Enhance AI Semicircular Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/video.mp4"><img src="../library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-retro-0bd923f6.md"><strong>Retro</strong></a><br><a href="../browse/shots-57.md#entry-1990791359">Retro Text Flip Animation in Page Transition</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/video.mp4"><img src="../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-57.md#entry-1505408890">Revolut Coin Lightspeed Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/video.mp4"><img src="../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-57.md#entry-1300061703">Apple Fitness Empty State Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/video.mp4"><img src="../library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-57.md#entry-1935176376">Zomato Tab Icon Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/video.mp4"><img src="../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-1653210219">Queue Podcast Detail Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4"><img src="../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-1687966263">Queue Chapter Switch Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4"><img src="../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-1813007753">Queue Emoji Pop Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/World%20App/shots/0720-world-app-register-number-flip-animation/video.mp4"><img src="../library/by-app/World%20App/shots/0720-world-app-register-number-flip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-world-app-3a922e48.md"><strong>World App</strong></a><br><a href="../browse/shots-57.md#entry-1938802408">World App Register Number Flip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Gentler%20Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/video.mp4"><img src="../library/by-app/Gentler%20Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gentler-streak-20654782.md"><strong>Gentler Streak</strong></a><br><a href="../browse/shots-57.md#entry-1246765491">Gentler Streak Sleep Goal Slider and Button Color Change Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/0729-cred-sending-sms-animation/video.mp4"><img src="../library/by-app/CRED/shots/0729-cred-sending-sms-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-57.md#entry-1610403064">CRED Sending SMS Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/video.mp4"><img src="../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-1411541574">Queue Podcast Detail Sheet Scroll</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/video.mp4"><img src="../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-1436629275">Queue Bottom Mini Player Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/video.mp4"><img src="../library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-57.md#entry-1436989863">Queue Podcast Timeline Scroll</a></td></tr>
 </table>
 
 [1](shots.md)　 [54](shots-54.md)　 [55](shots-55.md)　 [56](shots-56.md)　 **57**　 [58](shots-58.md)　 [59](shots-59.md)　 [60](shots-60.md)　 [91](shots-91.md)
 
-## Entry 0704
+<a id="entry-0704"></a>
+## Entry 1709681421
 
 **Duolingo 3 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0704-duolingo-3-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0704/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1709681421/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 3 Day Streak Animation” for my current project. Read Shots ID 0704 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0704-duolingo-3-day-streak-animation/video.mp4. Review guides/shots/0704/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 3 Day Streak Animation” for my current project. Look up OpenUI reference 1709681421 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0704-duolingo-3-day-streak-animation/video.mp4. Review guides/references/1709681421/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -44,15 +45,16 @@ Motivation, Retention, Sense of progress, Memorable
 
 </details>
 
-## Entry 0692
+<a id="entry-0692"></a>
+## Entry 1889665039
 
 **Duolingo Practice Complete Strong**　 ·　 [Play video](../library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/0692/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1889665039/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Practice Complete Strong” for my current project. Read Shots ID 0692 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/video.mp4. Review guides/shots/0692/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Practice Complete Strong” for my current project. Look up OpenUI reference 1889665039 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0692-duolingo-practice-complete-strong/video.mp4. Review guides/references/1889665039/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -63,15 +65,16 @@ Upon completing a practice session, the screen transition triggers a sequential 
 
 </details>
 
-## Entry 0693
+<a id="entry-0693"></a>
+## Entry 1823170855
 
 **Clubhouse Make Friends Card Swipe Interaction**　 ·　 [Play video](../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 14.1 s
 
-[Design guide](../guides/shots/0693/DESIGN.md) · [App design](../guides/apps/clubhouse-8e9158ac/DESIGN.md)
+[Design guide](../guides/references/1823170855/DESIGN.md) · [App design](../guides/apps/clubhouse-8e9158ac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clubhouse Make Friends Card Swipe Interaction” for my current project. Read Shots ID 0693 in library/index/shots.json and inspect library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4. Review guides/shots/0693/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clubhouse Make Friends Card Swipe Interaction” for my current project. Look up OpenUI reference 1823170855 in library/index/shots.json and inspect library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4. Review guides/references/1823170855/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -86,15 +89,16 @@ Habit Forming
 
 </details>
 
-## Entry 0694
+<a id="entry-0694"></a>
+## Entry 1120301160
 
 **Clubhouse Tab Icon Animation**　 ·　 [Play video](../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.6 s
 
-[Design guide](../guides/shots/0694/DESIGN.md) · [App design](../guides/apps/clubhouse-8e9158ac/DESIGN.md)
+[Design guide](../guides/references/1120301160/DESIGN.md) · [App design](../guides/apps/clubhouse-8e9158ac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clubhouse Tab Icon Animation” for my current project. Read Shots ID 0694 in library/index/shots.json and inspect library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4. Review guides/shots/0694/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clubhouse Tab Icon Animation” for my current project. Look up OpenUI reference 1120301160 in library/index/shots.json and inspect library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4. Review guides/references/1120301160/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -105,15 +109,16 @@ This interaction showcases the bottom tab bar navigation in the Clubhouse app. W
 
 </details>
 
-## Entry 0702
+<a id="entry-0702"></a>
+## Entry 1252077177
 
 **LottieFiles Splash**　 ·　 [Play video](../library/by-app/LottieFiles/shots/0702-lottiefiles-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0702/DESIGN.md) · [App design](../guides/apps/lottiefiles-f92933ac/DESIGN.md)
+[Design guide](../guides/references/1252077177/DESIGN.md) · [App design](../guides/apps/lottiefiles-f92933ac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LottieFiles Splash” for my current project. Read Shots ID 0702 in library/index/shots.json and inspect library/by-app/LottieFiles/shots/0702-lottiefiles-splash/video.mp4. Review guides/shots/0702/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LottieFiles Splash” for my current project. Look up OpenUI reference 1252077177 in library/index/shots.json and inspect library/by-app/LottieFiles/shots/0702-lottiefiles-splash/video.mp4. Review guides/references/1252077177/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -124,15 +129,16 @@ Upon launching the app, the LottieFiles brand mark is displayed on a clean white
 
 </details>
 
-## Entry 0696
+<a id="entry-0696"></a>
+## Entry 1109855559
 
 **LottieFiles Value Prop Swipes**　 ·　 [Play video](../library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 14.0 s
 
-[Design guide](../guides/shots/0696/DESIGN.md) · [App design](../guides/apps/lottiefiles-f92933ac/DESIGN.md)
+[Design guide](../guides/references/1109855559/DESIGN.md) · [App design](../guides/apps/lottiefiles-f92933ac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LottieFiles Value Prop Swipes” for my current project. Read Shots ID 0696 in library/index/shots.json and inspect library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/video.mp4. Review guides/shots/0696/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LottieFiles Value Prop Swipes” for my current project. Look up OpenUI reference 1109855559 in library/index/shots.json and inspect library/by-app/LottieFiles/shots/0696-lottiefiles-value-prop-swipes/video.mp4. Review guides/references/1109855559/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -143,15 +149,16 @@ This onboarding flow guides users through LottieFiles&#x27; value propositions. 
 
 </details>
 
-## Entry 0698
+<a id="entry-0698"></a>
+## Entry 1382963364
 
 **Apple iPhone MagSafe Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/0698/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1382963364/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iPhone MagSafe Animation” for my current project. Read Shots ID 0698 in library/index/shots.json and inspect library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/video.mp4. Review guides/shots/0698/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple iPhone MagSafe Animation” for my current project. Look up OpenUI reference 1382963364 in library/index/shots.json and inspect library/by-app/Apple/shots/0698-apple-iphone-magsafe-animation/video.mp4. Review guides/references/1382963364/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -162,15 +169,16 @@ When a MagSafe charger is connected, the lock screen dims to reveal a faint circ
 
 </details>
 
-## Entry 0697
+<a id="entry-0697"></a>
+## Entry 1624482375
 
 **Instagram Browser Swipe Up Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0697/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1624482375/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Browser Swipe Up Interaction” for my current project. Read Shots ID 0697 in library/index/shots.json and inspect library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/video.mp4. Review guides/shots/0697/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Browser Swipe Up Interaction” for my current project. Look up OpenUI reference 1624482375 in library/index/shots.json and inspect library/by-app/Instagram/shots/0697-instagram-browser-swipe-up-interaction/video.mp4. Review guides/references/1624482375/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -181,15 +189,16 @@ When interacting with a sponsored post, a bottom sheet preview of the destinatio
 
 </details>
 
-## Entry 0695
+<a id="entry-0695"></a>
+## Entry 1364794449
 
 **Luminar Saturation and Vibrance Graph Slider**　 ·　 [Play video](../library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/0695/DESIGN.md) · [App design](../guides/apps/luminar-ff949288/DESIGN.md)
+[Design guide](../guides/references/1364794449/DESIGN.md) · [App design](../guides/apps/luminar-ff949288/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luminar Saturation and Vibrance Graph Slider” for my current project. Read Shots ID 0695 in library/index/shots.json and inspect library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/video.mp4. Review guides/shots/0695/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luminar Saturation and Vibrance Graph Slider” for my current project. Look up OpenUI reference 1364794449 in library/index/shots.json and inspect library/by-app/Luminar/shots/0695-luminar-saturation-and-vibrance-graph-slider/video.mp4. Review guides/references/1364794449/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -200,15 +209,16 @@ This interaction showcases a dual-axis adjustment tool where the user drags a fo
 
 </details>
 
-## Entry 0700
+<a id="entry-0700"></a>
+## Entry 1435726604
 
 **Luminar Contrast Wiggly Slider**　 ·　 [Play video](../library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/0700/DESIGN.md) · [App design](../guides/apps/luminar-ff949288/DESIGN.md)
+[Design guide](../guides/references/1435726604/DESIGN.md) · [App design](../guides/apps/luminar-ff949288/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luminar Contrast Wiggly Slider” for my current project. Read Shots ID 0700 in library/index/shots.json and inspect library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/video.mp4. Review guides/shots/0700/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luminar Contrast Wiggly Slider” for my current project. Look up OpenUI reference 1435726604 in library/index/shots.json and inspect library/by-app/Luminar/shots/0700-luminar-contrast-wiggly-slider/video.mp4. Review guides/references/1435726604/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -219,15 +229,16 @@ In the Luminar photo editing interface, adjusting the contrast slider dynamicall
 
 </details>
 
-## Entry 0705
+<a id="entry-0705"></a>
+## Entry 1810055957
 
 **Luminar Enhance AI Semicircular Slider**　 ·　 [Play video](../library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0705/DESIGN.md) · [App design](../guides/apps/luminar-ff949288/DESIGN.md)
+[Design guide](../guides/references/1810055957/DESIGN.md) · [App design](../guides/apps/luminar-ff949288/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luminar Enhance AI Semicircular Slider” for my current project. Read Shots ID 0705 in library/index/shots.json and inspect library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/video.mp4. Review guides/shots/0705/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Luminar Enhance AI Semicircular Slider” for my current project. Look up OpenUI reference 1810055957 in library/index/shots.json and inspect library/by-app/Luminar/shots/0705-luminar-enhance-ai-semicircular-slider/video.mp4. Review guides/references/1810055957/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -238,15 +249,16 @@ This interaction features a semicircular rotary dial used for photo adjustments.
 
 </details>
 
-## Entry 0710
+<a id="entry-0710"></a>
+## Entry 1990791359
 
 **Retro Text Flip Animation in Page Transition**　 ·　 [Play video](../library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0710/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
+[Design guide](../guides/references/1990791359/DESIGN.md) · [App design](../guides/apps/retro-0bd923f6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Text Flip Animation in Page Transition” for my current project. Read Shots ID 0710 in library/index/shots.json and inspect library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/video.mp4. Review guides/shots/0710/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Retro Text Flip Animation in Page Transition” for my current project. Look up OpenUI reference 1990791359 in library/index/shots.json and inspect library/by-app/Retro/shots/0710-retro-text-flip-animation-in-page-transition/video.mp4. Review guides/references/1990791359/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -257,15 +269,16 @@ During an onboarding flow, selecting an option triggers a page transition where 
 
 </details>
 
-## Entry 0712
+<a id="entry-0712"></a>
+## Entry 1505408890
 
 **Revolut Coin Lightspeed Animation**　 ·　 [Play video](../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0712/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1505408890/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Coin Lightspeed Animation” for my current project. Read Shots ID 0712 in library/index/shots.json and inspect library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/video.mp4. Review guides/shots/0712/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut Coin Lightspeed Animation” for my current project. Look up OpenUI reference 1505408890 in library/index/shots.json and inspect library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/video.mp4. Review guides/references/1505408890/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -276,15 +289,16 @@ An auto-playing onboarding screen featuring a metallic 3D Revolut coin that scal
 
 </details>
 
-## Entry 0713
+<a id="entry-0713"></a>
+## Entry 1300061703
 
 **Apple Fitness Empty State Animation**　 ·　 [Play video](../library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0713/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
+[Design guide](../guides/references/1300061703/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Empty State Animation” for my current project. Read Shots ID 0713 in library/index/shots.json and inspect library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/video.mp4. Review guides/shots/0713/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Empty State Animation” for my current project. Look up OpenUI reference 1300061703 in library/index/shots.json and inspect library/by-app/Fitness/shots/0713-apple-fitness-empty-state-animation/video.mp4. Review guides/references/1300061703/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -295,15 +309,16 @@ An empty state screen in the Apple Fitness app displays a personalized setup mes
 
 </details>
 
-## Entry 0715
+<a id="entry-0715"></a>
+## Entry 1935176376
 
 **Zomato Tab Icon Animation**　 ·　 [Play video](../library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0715/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1935176376/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Tab Icon Animation” for my current project. Read Shots ID 0715 in library/index/shots.json and inspect library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/video.mp4. Review guides/shots/0715/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Tab Icon Animation” for my current project. Look up OpenUI reference 1935176376 in library/index/shots.json and inspect library/by-app/Zomato/shots/0715-zomato-tab-icon-animation/video.mp4. Review guides/references/1935176376/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -314,15 +329,16 @@ When switching between tabs in the bottom navigation bar, each icon performs a u
 
 </details>
 
-## Entry 0717
+<a id="entry-0717"></a>
+## Entry 1653210219
 
 **Queue Podcast Detail Sheet**　 ·　 [Play video](../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/0717/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1653210219/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Podcast Detail Sheet” for my current project. Read Shots ID 0717 in library/index/shots.json and inspect library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/video.mp4. Review guides/shots/0717/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Podcast Detail Sheet” for my current project. Look up OpenUI reference 1653210219 in library/index/shots.json and inspect library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/video.mp4. Review guides/references/1653210219/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -333,15 +349,16 @@ This transition showcases the content loading state of a podcast detail bottom s
 
 </details>
 
-## Entry 0718
+<a id="entry-0718"></a>
+## Entry 1687966263
 
 **Queue Chapter Switch Interaction**　 ·　 [Play video](../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 17.4 s
 
-[Design guide](../guides/shots/0718/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1687966263/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Chapter Switch Interaction” for my current project. Read Shots ID 0718 in library/index/shots.json and inspect library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4. Review guides/shots/0718/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Chapter Switch Interaction” for my current project. Look up OpenUI reference 1687966263 in library/index/shots.json and inspect library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4. Review guides/references/1687966263/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -352,15 +369,16 @@ This interaction showcases a refined podcast player interface. Users can skip ch
 
 </details>
 
-## Entry 0719
+<a id="entry-0719"></a>
+## Entry 1813007753
 
 **Queue Emoji Pop Animation**　 ·　 [Play video](../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0719/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1813007753/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Emoji Pop Animation” for my current project. Read Shots ID 0719 in library/index/shots.json and inspect library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4. Review guides/shots/0719/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Emoji Pop Animation” for my current project. Look up OpenUI reference 1813007753 in library/index/shots.json and inspect library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4. Review guides/references/1813007753/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -371,15 +389,16 @@ In the Queue podcast player, when playback reaches a timestamped comment or reac
 
 </details>
 
-## Entry 0720
+<a id="entry-0720"></a>
+## Entry 1938802408
 
 **World App Register Number Flip Animation**　 ·　 [Play video](../library/by-app/World%20App/shots/0720-world-app-register-number-flip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0720/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
+[Design guide](../guides/references/1938802408/DESIGN.md) · [App design](../guides/apps/world-app-3a922e48/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “World App Register Number Flip Animation” for my current project. Read Shots ID 0720 in library/index/shots.json and inspect library/by-app/World App/shots/0720-world-app-register-number-flip-animation/video.mp4. Review guides/shots/0720/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “World App Register Number Flip Animation” for my current project. Look up OpenUI reference 1938802408 in library/index/shots.json and inspect library/by-app/World App/shots/0720-world-app-register-number-flip-animation/video.mp4. Review guides/references/1938802408/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -390,15 +409,16 @@ The World App balance card displays a real-time updating token balance. As the v
 
 </details>
 
-## Entry 0721
+<a id="entry-0721"></a>
+## Entry 1246765491
 
 **Gentler Streak Sleep Goal Slider and Button Color Change Interaction**　 ·　 [Play video](../library/by-app/Gentler%20Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 16.1 s
 
-[Design guide](../guides/shots/0721/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
+[Design guide](../guides/references/1246765491/DESIGN.md) · [App design](../guides/apps/gentler-streak-20654782/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Sleep Goal Slider and Button Color Change Interaction” for my current project. Read Shots ID 0721 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/video.mp4. Review guides/shots/0721/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gentler Streak Sleep Goal Slider and Button Color Change Interaction” for my current project. Look up OpenUI reference 1246765491 in library/index/shots.json and inspect library/by-app/Gentler Streak/shots/0721-gentler-streak-sleep-goal-slider-and-button-color-change-interaction/video.mp4. Review guides/references/1246765491/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -409,15 +429,16 @@ This interaction showcases a highly responsive sleep goal slider in a bottom she
 
 </details>
 
-## Entry 0729
+<a id="entry-0729"></a>
+## Entry 1610403064
 
 **CRED Sending SMS Animation**　 ·　 [Play video](../library/by-app/CRED/shots/0729-cred-sending-sms-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/0729/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1610403064/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Sending SMS Animation” for my current project. Read Shots ID 0729 in library/index/shots.json and inspect library/by-app/CRED/shots/0729-cred-sending-sms-animation/video.mp4. Review guides/shots/0729/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Sending SMS Animation” for my current project. Look up OpenUI reference 1610403064 in library/index/shots.json and inspect library/by-app/CRED/shots/0729-cred-sending-sms-animation/video.mp4. Review guides/references/1610403064/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -428,15 +449,16 @@ This screen visualizes the background process of sending a verification SMS duri
 
 </details>
 
-## Entry 0725
+<a id="entry-0725"></a>
+## Entry 1411541574
 
 **Queue Podcast Detail Sheet Scroll**　 ·　 [Play video](../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0725/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1411541574/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Podcast Detail Sheet Scroll” for my current project. Read Shots ID 0725 in library/index/shots.json and inspect library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/video.mp4. Review guides/shots/0725/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Podcast Detail Sheet Scroll” for my current project. Look up OpenUI reference 1411541574 in library/index/shots.json and inspect library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/video.mp4. Review guides/references/1411541574/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ This interaction demonstrates a bottom sheet in-app browser displaying a podcast
 
 </details>
 
-## Entry 0726
+<a id="entry-0726"></a>
+## Entry 1436629275
 
 **Queue Bottom Mini Player Morph**　 ·　 [Play video](../library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0726/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1436629275/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Bottom Mini Player Morph” for my current project. Read Shots ID 0726 in library/index/shots.json and inspect library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/video.mp4. Review guides/shots/0726/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Bottom Mini Player Morph” for my current project. Look up OpenUI reference 1436629275 in library/index/shots.json and inspect library/by-app/Queue/shots/0726-queue-bottom-mini-player-morph/video.mp4. Review guides/references/1436629275/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ When the green queue button on the floating bottom mini-player is tapped, it per
 
 </details>
 
-## Entry 0727
+<a id="entry-0727"></a>
+## Entry 1436989863
 
 **Queue Podcast Timeline Scroll**　 ·　 [Play video](../library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/video.mp4)　 ·　 2000 × 2000　 ·　 28.4 s
 
-[Design guide](../guides/shots/0727/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1436989863/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Podcast Timeline Scroll” for my current project. Read Shots ID 0727 in library/index/shots.json and inspect library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/video.mp4. Review guides/shots/0727/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Podcast Timeline Scroll” for my current project. Look up OpenUI reference 1436989863 in library/index/shots.json and inspect library/by-app/Queue/shots/0727-queue-podcast-timeline-scroll/video.mp4. Review guides/references/1436989863/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

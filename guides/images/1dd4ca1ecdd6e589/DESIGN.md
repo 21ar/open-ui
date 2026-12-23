@@ -1,4 +1,4 @@
-# Shots 0042 · Airbnb Icons Countdown · Poster
+# Shots 1492232941 · Airbnb Icons Countdown · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/0042-airbnb-icons-countdown/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0042 · Airbnb Icons Countdown](../../shots/0042/DESIGN.md)
+- Poster · [Shots 1492232941 · Airbnb Icons Countdown](../../references/1492232941/DESIGN.md)
 
 An overlay countdown timer on an Airbnb listing card features a smooth vertical ticker animation for changing seconds. As each second passes, the old digit slides down and out of view while the new digit slides down into place from above. In the background, the listing&#x27;s image carousel automatically transitions to the next image with a horizontal slide, accompanied by the pagination dots updating at the bottom.
 

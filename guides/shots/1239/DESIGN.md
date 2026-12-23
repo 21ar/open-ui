@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Slice](../../apps/slice-0c8525a3/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1239)
+[Open UI](../../../README.md) · [Slice](../../apps/slice-0c8525a3/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1397623368)
 
-# Shots 1239 · Slice Splash Intro
+# Shots 1397623368 · Slice Splash Intro
 
 [<img src="../../../library/by-app/Slice/shots/1239-slice-splash-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Slice/shots/1239-slice-splash-intro/video.mp4)
 

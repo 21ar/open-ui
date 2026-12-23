@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1366)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1488382551)
 
-# Shots 1366 · Family Logo Spin in Sheet Animation
+# Shots 1488382551 · Family Logo Spin in Sheet Animation
 
 [<img src="../../../library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/video.mp4)
 

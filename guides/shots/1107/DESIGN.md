@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1107)
+[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1162096301)
 
-# Shots 1107 · Queue Subscribe Button Animation
+# Shots 1162096301 · Queue Subscribe Button Animation
 
 [<img src="../../../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Fit](../../apps/google-fit-e910aaae/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0466)
+[Open UI](../../../README.md) · [Google Fit](../../apps/google-fit-e910aaae/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1734920950)
 
-# Shots 0466 · Google Fit Sleep Clock Ring Animation
+# Shots 1734920950 · Google Fit Sleep Clock Ring Animation
 
 [<img src="../../../library/by-app/Google%20Fit/shots/0466-google-fit-sleep-clock-ring-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Fit/shots/0466-google-fit-sleep-clock-ring-animation/video.mp4)
 

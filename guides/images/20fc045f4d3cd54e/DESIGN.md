@@ -1,4 +1,4 @@
-# Shots 1626 · Strong Set Input Add Delete Interaction · Poster
+# Shots 1502040981 · Strong Set Input Add Delete Interaction · Poster
 
 <img src="../../../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1626 · Strong Set Input Add Delete Interaction](../../shots/1626/DESIGN.md)
+- Poster · [Shots 1502040981 · Strong Set Input Add Delete Interaction](../../references/1502040981/DESIGN.md)
 
 This interaction showcases the fluid entry and management of workout sets. When a user completes a set and taps the checkmark, the row briefly flashes green with a subtle color transition to indicate completion. Swiping left on a row smoothly slides in a red delete button. Tapping delete triggers a vertical collapse of the row&#x27;s height while fading it out, shifting subsequent elements upward. Tapping the add set button inserts a new row with a clean vertical expansion.
 

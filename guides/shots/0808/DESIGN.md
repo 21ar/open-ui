@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0808)
+[Open UI](../../../README.md) · [Airlearn](../../apps/airlearn-d9352bde/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1373906369)
 
-# Shots 0808 · Airlearn Page Loading Animation
+# Shots 1373906369 · Airlearn Page Loading Animation
 
 [<img src="../../../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/video.mp4)
 

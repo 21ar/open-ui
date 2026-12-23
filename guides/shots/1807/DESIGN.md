@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Tiempo](../../apps/tiempo-936ef427/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1807)
+[Open UI](../../../README.md) · [Tiempo](../../apps/tiempo-936ef427/DESIGN.md) · [Prompt](../../../browse/shots-80.md#entry-1963894149)
 
-# Shots 1807 · Tiempo Watch Screen Animation
+# Shots 1963894149 · Tiempo Watch Screen Animation
 
 [<img src="../../../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Tiempo/shots/1807-tiempo-watch-screen-animation/video.mp4)
 

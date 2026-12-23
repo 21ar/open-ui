@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Corner](../../apps/corner-fb4cc55a/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-0404)
+[Open UI](../../../README.md) · [Corner](../../apps/corner-fb4cc55a/DESIGN.md) · [Prompt](../../../browse/shots-48.md#entry-1811155843)
 
-# Shots 0404 · Corner Intro Background Shuffle
+# Shots 1811155843 · Corner Intro Background Shuffle
 
 [<img src="../../../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/image-0.png" width="260" alt="Reference">](../../../library/by-app/Corner/shots/0404-corner-intro-background-shuffle/video.mp4)
 

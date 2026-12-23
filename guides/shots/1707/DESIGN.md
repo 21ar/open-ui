@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1707)
+[Open UI](../../../README.md) · [Retro](../../apps/retro-0bd923f6/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1544459245)
 
-# Shots 1707 · Retro Add Widget Animation
+# Shots 1544459245 · Retro Add Widget Animation
 
 [<img src="../../../library/by-app/Retro/shots/1707-retro-add-widget-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Retro/shots/1707-retro-add-widget-animation/video.mp4)
 

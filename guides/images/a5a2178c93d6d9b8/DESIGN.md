@@ -1,4 +1,4 @@
-# Shots 2104 · Aave Intro Value Prop 3D Coin Spin Animation · Poster
+# Shots 1524720877 · Aave Intro Value Prop 3D Coin Spin Animation · Poster
 
 <img src="../../../library/by-app/Aave/shots/2104-aave-intro-value-prop-3d-coin-spin-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2104 · Aave Intro Value Prop 3D Coin Spin Animation](../../shots/2104/DESIGN.md)
+- Poster · [Shots 1524720877 · Aave Intro Value Prop 3D Coin Spin Animation](../../references/1524720877/DESIGN.md)
 
 On screen entrance, a stylized 3D purple Aave coin drops into view and tilts smoothly from a flat perspective to an upright facing angle. As the 3D coin completes its rotational settling motion, the supporting headline, value proposition copy, page dots, and &#x27;Get Started&#x27; action button fade and slide upward into place.
 

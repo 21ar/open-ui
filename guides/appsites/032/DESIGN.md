@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Net](../../apps/net-9bb81c2e/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-032)
+[Open UI](../../../README.md) · [Net](../../apps/net-9bb81c2e/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3862826177)
 
-# App Sites 032 · Net Contextual Elements Text Animation
+# App Sites 3862826177 · Net Contextual Elements Text Animation
 
 [<img src="../../../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Net/appsites/032-net-contextual-elements-text-animation/video.mp4)
 

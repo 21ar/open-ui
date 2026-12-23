@@ -1,4 +1,4 @@
-# Shots 0332 · Duolingo ABC Reaction · Poster
+# Shots 1542722999 · Duolingo ABC Reaction · Poster
 
 <img src="../../../library/by-app/Duolingo%20ABC/shots/0332-duolingo-abc-reaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0332 · Duolingo ABC Reaction](../../shots/0332/DESIGN.md)
+- Poster · [Shots 1542722999 · Duolingo ABC Reaction](../../references/1542722999/DESIGN.md)
 
 When a user taps an emoji reaction from the bottom grid, the selected character instantly zooms to the center of the screen with a bouncy scale-up animation. The background transforms into a radiating sunburst pattern, and multiple instances of the selected emoji float upwards and outward, scaling and fading away. Simultaneously, a primary action button slides up from the bottom of the screen to guide the user forward.
 

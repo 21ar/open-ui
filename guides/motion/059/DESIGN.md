@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ElevenLabs](../../apps/elevenlabs-fc64b48c/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-059)
+[Open UI](../../../README.md) · [ElevenLabs](../../apps/elevenlabs-fc64b48c/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4270661345)
 
-# Motion 059 · ElevenLabs by THRU
+# Motion 4270661345 · ElevenLabs by THRU
 
 [<img src="../../../library/by-app/ElevenLabs/motion/059-elevenlabs-by-thru/image-2.png" width="260" alt="Reference">](../../../library/by-app/ElevenLabs/motion/059-elevenlabs-by-thru/video.mp4)
 

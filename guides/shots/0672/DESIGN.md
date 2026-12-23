@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0672)
+[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1435972342)
 
-# Shots 0672 · Smallcase Interest Rate Illustration Shimmer Animation
+# Shots 1435972342 · Smallcase Interest Rate Illustration Shimmer Animation
 
 [<img src="../../../library/by-app/Smallcase/shots/0672-smallcase-interest-rate-illustration-shimmer-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Smallcase/shots/0672-smallcase-interest-rate-illustration-shimmer-animation/video.mp4)
 

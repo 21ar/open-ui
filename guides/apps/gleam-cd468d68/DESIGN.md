@@ -8,6 +8,8 @@
 
 Gleam is a social intelligence and communication coach for improving conversation and interview skills. The interface uses party popper particle effects and atmospheric text typewriter reveals.
 
+**OpenUI reference:** 2449123182
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 12.30 s
@@ -16,13 +18,13 @@ Button (2) · Fade (2) · Onboarding (2) · Blur (1) · Confetti (1) · Gamifica
 
 ## Patterns to study
 
-### [Gleam Confetti Pop Animation](../../shots/1472/DESIGN.md)
+### [Gleam Confetti Pop Animation](../../references/1041977395/DESIGN.md)
 
 [<img src="../../../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/video.mp4)
 
 Upon reaching the halfway milestone in an onboarding quiz, a central party horn illustration triggers a celebratory pop. Colorful confetti pieces, consisting of stars, squares, and specks, burst upwards and outward before gently tumbling, spinning, and drifting downward across the screen with natural gravity and fading away.
 
-### [Gleam Intro Text Typewriter Fade Animation](../../shots/1471/DESIGN.md)
+### [Gleam Intro Text Typewriter Fade Animation](../../references/1101705175/DESIGN.md)
 
 [<img src="../../../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/video.mp4)
 
@@ -40,5 +42,5 @@ Frequently sampled colors across the clips include `#000001` `#030002` `#0B0407`
 
 ## All examples
 
-- [Shots 1472 · Gleam Confetti Pop Animation](../../shots/1472/DESIGN.md) · [Video](../../../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/video.mp4)
-- [Shots 1471 · Gleam Intro Text Typewriter Fade Animation](../../shots/1471/DESIGN.md) · [Video](../../../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/video.mp4)
+- [Shots 1041977395 · Gleam Confetti Pop Animation](../../references/1041977395/DESIGN.md) · [Video](../../../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/video.mp4)
+- [Shots 1101705175 · Gleam Intro Text Typewriter Fade Animation](../../references/1101705175/DESIGN.md) · [Video](../../../library/by-app/Gleam/shots/1471-gleam-intro-text-typewriter-fade-animation/video.mp4)

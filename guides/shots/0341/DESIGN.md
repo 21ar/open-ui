@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0341)
+[Open UI](../../../README.md) · [Must](../../apps/must-ea641fd7/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1087589328)
 
-# Shots 0341 · Must Review Sheet Slider
+# Shots 1087589328 · Must Review Sheet Slider
 
 [<img src="../../../library/by-app/Must/shots/0341-must-review-sheet-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Must/shots/0341-must-review-sheet-slider/video.mp4)
 

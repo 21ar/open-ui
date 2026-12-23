@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1452)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1188853640)
 
-# Shots 1452 · Perplexity Plan Tab Switcher Interaction
+# Shots 1188853640 · Perplexity Plan Tab Switcher Interaction
 
 [<img src="../../../library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/1452-perplexity-plan-tab-switcher-interaction/video.mp4)
 

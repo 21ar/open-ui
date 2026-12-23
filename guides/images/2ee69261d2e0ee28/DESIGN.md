@@ -1,4 +1,4 @@
-# Shots 1006 · Lampa Onboarding Film Profiles Carousel · Poster
+# Shots 1570682363 · Lampa Onboarding Film Profiles Carousel · Poster
 
 <img src="../../../library/by-app/Lampa/shots/1006-lampa-onboarding-film-profiles-carousel/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1006 · Lampa Onboarding Film Profiles Carousel](../../shots/1006/DESIGN.md)
+- Poster · [Shots 1570682363 · Lampa Onboarding Film Profiles Carousel](../../references/1570682363/DESIGN.md)
 
 During onboarding, users swipe through a horizontal carousel of film profile cards. Each card features a rich preview image, a profile code, and a descriptive label. The transition uses high-fidelity spring physics to snap the active card cleanly into the center, while the page indicator dots in the bottom-left corner update in sync with the active card.
 

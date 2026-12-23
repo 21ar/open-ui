@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1975)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1444729309)
 
-# Shots 1975 · Bevel Biological Age Dot Pattern Locked Animation
+# Shots 1444729309 · Bevel Biological Age Dot Pattern Locked Animation
 
 [<img src="../../../library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/1975-bevel-biological-age-dot-pattern-locked-animation/video.mp4)
 

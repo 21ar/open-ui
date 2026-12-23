@@ -8,6 +8,8 @@
 
 Microsoft Copilot is an AI assistant built for work to help users create documents, manage projects, and find information from one place. Its interface features a brand logo animation that transitions into a loading progress bar.
 
+**OpenUI reference:** 2200702308
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.35 s
@@ -16,7 +18,7 @@ AI (1) · Assistant (1) · Color (1) · Fade (1) · Icon (1) · Loading (1) · L
 
 ## Patterns to study
 
-### [Microsoft Copilot Splash](../../shots/0101/DESIGN.md)
+### [Microsoft Copilot Splash](../../references/1951539890/DESIGN.md)
 
 [<img src="../../../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#E6EEF0` `#F8EFEC`
 
 ## All examples
 
-- [Shots 0101 · Microsoft Copilot Splash](../../shots/0101/DESIGN.md) · [Video](../../../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4)
+- [Shots 1951539890 · Microsoft Copilot Splash](../../references/1951539890/DESIGN.md) · [Video](../../../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/video.mp4)

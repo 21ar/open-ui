@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0265)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1161884402)
 
-# Shots 0265 · Duolingo Loading Music Course
+# Shots 1161884402 · Duolingo Loading Music Course
 
 [<img src="../../../library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/video.mp4)
 

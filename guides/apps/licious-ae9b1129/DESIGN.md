@@ -8,6 +8,8 @@
 
 Licious is a food and drink app for ordering fresh snacks, meals, and meat products. The interface uses looping delivery illustrations with spinning wheels and idle wiggle animations on tabs.
 
+**OpenUI reference:** 2354927727
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 9.43 s
@@ -16,17 +18,17 @@ Idle Animation (2) · Badge (1) · Bounce (1) · Button (1) · Card (1) · Grow 
 
 ## Input and response
 
-- [Shots 1041](../../shots/1041/DESIGN.md) · This micro-interaction persists while the user scrolls through the main category list, serving as an effective visual cue for a promotional campaign without disrupting the primary browsing experience.
+- [Shots 1177607948](../../references/1177607948/DESIGN.md) · This micro-interaction persists while the user scrolls through the main category list, serving as an effective visual cue for a promotional campaign without disrupting the primary browsing experience.
 
 ## Patterns to study
 
-### [Licious Campaign Tab Animation](../../shots/1041/DESIGN.md)
+### [Licious Campaign Tab Animation](../../references/1177607948/DESIGN.md)
 
 [<img src="../../../library/by-app/Licious/shots/1041-licious-campaign-tab-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Licious/shots/1041-licious-campaign-tab-animation/video.mp4)
 
 The central tab bar icon in the bottom navigation menu features a continuous, playful idle animation designed to capture attention. Periodically, the icon scales up, wiggles side-to-side with a springy rotation, and pulses slightly before settling back into its resting state. This micro-interaction persists while the user scrolls through the main category list, serving as an effective visual cue for a promotional campaign without disrupting the primary browsing experience.
 
-### [Licious Out for Delivery Animation](../../shots/1042/DESIGN.md)
+### [Licious Out for Delivery Animation](../../references/1784919575/DESIGN.md)
 
 [<img src="../../../library/by-app/Licious/shots/1042-licious-out-for-delivery-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Licious/shots/1042-licious-out-for-delivery-animation/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FBFBFB` `#D7D6DA`
 
 ## All examples
 
-- [Shots 1042 · Licious Out for Delivery Animation](../../shots/1042/DESIGN.md) · [Video](../../../library/by-app/Licious/shots/1042-licious-out-for-delivery-animation/video.mp4)
-- [Shots 1041 · Licious Campaign Tab Animation](../../shots/1041/DESIGN.md) · [Video](../../../library/by-app/Licious/shots/1041-licious-campaign-tab-animation/video.mp4)
+- [Shots 1784919575 · Licious Out for Delivery Animation](../../references/1784919575/DESIGN.md) · [Video](../../../library/by-app/Licious/shots/1042-licious-out-for-delivery-animation/video.mp4)
+- [Shots 1177607948 · Licious Campaign Tab Animation](../../references/1177607948/DESIGN.md) · [Video](../../../library/by-app/Licious/shots/1041-licious-campaign-tab-animation/video.mp4)

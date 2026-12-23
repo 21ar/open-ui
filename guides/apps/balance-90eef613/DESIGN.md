@@ -8,6 +8,8 @@
 
 Balance is a personal meditation and sleep coach that builds custom daily programs based on your goals. The interactions include color shifting onboarding animations that transition through text states to reveal calls to action.
 
+**OpenUI reference:** 2630432449
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 9.57 s
@@ -16,11 +18,11 @@ Button (1) · Color (1) · Fade (1) · Get Started (1) · Grow (1) · Icon (1) �
 
 ## Input and response
 
-- [Shots 0368](../../shots/0368/DESIGN.md) · This onboarding animation guides the user through the final steps of program generation.
+- [Shots 1316790325](../../references/1316790325/DESIGN.md) · This onboarding animation guides the user through the final steps of program generation.
 
 ## Patterns to study
 
-### [Balance Creating Program Animation](../../shots/0368/DESIGN.md)
+### [Balance Creating Program Animation](../../references/1316790325/DESIGN.md)
 
 [<img src="../../../library/by-app/Balance/shots/0368-balance-creating-program-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#E3E3E3`
 
 ## All examples
 
-- [Shots 0368 · Balance Creating Program Animation](../../shots/0368/DESIGN.md) · [Video](../../../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4)
+- [Shots 1316790325 · Balance Creating Program Animation](../../references/1316790325/DESIGN.md) · [Video](../../../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4)

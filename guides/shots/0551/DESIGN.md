@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Qewie](../../apps/qewie-dd8bf3bc/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0551)
+[Open UI](../../../README.md) · [Qewie](../../apps/qewie-dd8bf3bc/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1414003760)
 
-# Shots 0551 · Qewie Swap Colors Interaction
+# Shots 1414003760 · Qewie Swap Colors Interaction
 
 [<img src="../../../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4)
 

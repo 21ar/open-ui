@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1445)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1374894084)
 
-# Shots 1445 · CRED Join Group Level Slider Animation
+# Shots 1374894084 · CRED Join Group Level Slider Animation
 
 [<img src="../../../library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1445-cred-join-group-level-slider-animation/video.mp4)
 

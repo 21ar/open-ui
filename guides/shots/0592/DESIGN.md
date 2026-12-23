@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0592)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1640181442)
 
-# Shots 0592 · Monopoly Go Invitation Open Interaction
+# Shots 1640181442 · Monopoly Go Invitation Open Interaction
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0592-monopoly-go-invitation-open-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0592-monopoly-go-invitation-open-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-2177)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/shots-76.md#entry-1102625241)
 
-# Shots 2177 · Wabi Assistant Icons Shuffle Copy Prompt Interaction
+# Shots 1102625241 · Wabi Assistant Icons Shuffle Copy Prompt Interaction
 
 [<img src="../../../library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Wabi/shots/2177-wabi-assistant-icons-shuffle-copy-prompt-interaction/video.mp4)
 

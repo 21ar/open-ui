@@ -1,4 +1,4 @@
-# Shots 1662 · TikTok Streak Pet Animation · Poster
+# Shots 1946827354 · TikTok Streak Pet Animation · Poster
 
 <img src="../../../library/by-app/TikTok/shots/1662-tiktok-streak-pet-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1662 · TikTok Streak Pet Animation](../../shots/1662/DESIGN.md)
+- Poster · [Shots 1946827354 · TikTok Streak Pet Animation](../../references/1946827354/DESIGN.md)
 
 Within a bottom-sheet interface inviting users to hatch a Streak Pet, a playful idle animation loops on a card. A golden egg shell cracks open, and a cute yellow mascot pops out with a springy bounce. The character wiggles playfully, blinks, and then retreats back into the shell as the egg closes. This delightful loop repeats to draw attention to the gamified streak feature.
 

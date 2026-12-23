@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shazam](../../apps/shazam-dc3fb878/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1837)
+[Open UI](../../../README.md) · [Shazam](../../apps/shazam-dc3fb878/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1314039430)
 
-# Shots 1837 · Shazam Button Pulse Background Gradient Animation
+# Shots 1314039430 · Shazam Button Pulse Background Gradient Animation
 
 [<img src="../../../library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shazam/shots/1837-shazam-button-pulse-background-gradient-animation/video.mp4)
 

@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-46.md#entry-0333">Duolingo ABC Get Started</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-46.md#entry-0334">Duolingo ABC Loading and Permission Popup</a></td><td width="33%" valign="top"><a href="../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4"><img src="../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lookup-0b247a49.md"><strong>LookUp</strong></a><br><a href="../browse/shots-46.md#entry-0336">LookUp Notification Time Curve Picker</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-46.md#entry-0337">Arc Search Incognito Toggle</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/video.mp4"><img src="../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-46.md#entry-0338">Google Chrome Pull Down to Reload and New Tab</a></td><td width="33%" valign="top"><a href="../library/by-app/Must/shots/0341-must-review-sheet-slider/video.mp4"><img src="../library/by-app/Must/shots/0341-must-review-sheet-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-46.md#entry-0341">Must Review Sheet Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/video.mp4"><img src="../library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-46.md#entry-0342">Apple AirPods Pro Noise Control Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0343-ok-video-delete-clips-sheet/video.mp4"><img src="../library/by-app/OK%20Video/shots/0343-ok-video-delete-clips-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-0343">OK Video Delete Clips Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Tayasui%20Sketches/shots/0345-tayasui-sketches-intro/video.mp4"><img src="../library/by-app/Tayasui%20Sketches/shots/0345-tayasui-sketches-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tayasui-sketches-1f5e37a6.md"><strong>Tayasui Sketches</strong></a><br><a href="../browse/shots-46.md#entry-0345">Tayasui Sketches Intro</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tayasui%20Sketches/shots/0346-tayasui-sketches-tools-color-picker/video.mp4"><img src="../library/by-app/Tayasui%20Sketches/shots/0346-tayasui-sketches-tools-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tayasui-sketches-1f5e37a6.md"><strong>Tayasui Sketches</strong></a><br><a href="../browse/shots-46.md#entry-0346">Tayasui Sketches Tools Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Tayasui%20Sketches/shots/0347-tayasui-sketches-eraser-settings/video.mp4"><img src="../library/by-app/Tayasui%20Sketches/shots/0347-tayasui-sketches-eraser-settings/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tayasui-sketches-1f5e37a6.md"><strong>Tayasui Sketches</strong></a><br><a href="../browse/shots-46.md#entry-0347">Tayasui Sketches Eraser Settings</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0348-ok-video-focus-action/video.mp4"><img src="../library/by-app/OK%20Video/shots/0348-ok-video-focus-action/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-0348">OK Video Focus Action</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0349-ok-video-zoom-slider/video.mp4"><img src="../library/by-app/OK%20Video/shots/0349-ok-video-zoom-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-0349">OK Video Zoom Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0350-ok-video-delete-clip-action/video.mp4"><img src="../library/by-app/OK%20Video/shots/0350-ok-video-delete-clip-action/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-0350">OK Video Delete Clip Action</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0351-ok-video-action-menu/video.mp4"><img src="../library/by-app/OK%20Video/shots/0351-ok-video-action-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-0351">OK Video Action Menu</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4"><img src="../library/by-app/Shop/shots/0354-shop-get-started-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-46.md#entry-0354">Shop Get Started Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/video.mp4"><img src="../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-46.md#entry-0355">Shop Add to Cart Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0356-endel-intro/video.mp4"><img src="../library/by-app/Endel/shots/0356-endel-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-46.md#entry-0356">Endel Intro</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0357-endel-splash/video.mp4"><img src="../library/by-app/Endel/shots/0357-endel-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-46.md#entry-0357">Endel Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4"><img src="../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-46.md#entry-0358">Elevate Workout Detail Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4"><img src="../library/by-app/Elevate/shots/0359-elevate-math-workout-input/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-46.md#entry-0359">Elevate Math Workout Input</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4"><img src="../library/by-app/Elevate/shots/0360-elevate-correct-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-46.md#entry-0360">Elevate Correct Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4"><img src="../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-46.md#entry-0361">Elevate Explain Sheet to Page Conversation</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4"><img src="../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-46.md#entry-0362">Asana Animated Emoji in Comments</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-46.md#entry-1384305483">Duolingo ABC Get Started</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-46.md#entry-1189090252">Duolingo ABC Loading and Permission Popup</a></td><td width="33%" valign="top"><a href="../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4"><img src="../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lookup-0b247a49.md"><strong>LookUp</strong></a><br><a href="../browse/shots-46.md#entry-1414418684">LookUp Notification Time Curve Picker</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-46.md#entry-1811862746">Arc Search Incognito Toggle</a></td><td width="33%" valign="top"><a href="../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/video.mp4"><img src="../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chrome-218e75c7.md"><strong>Chrome</strong></a><br><a href="../browse/shots-46.md#entry-1832147650">Google Chrome Pull Down to Reload and New Tab</a></td><td width="33%" valign="top"><a href="../library/by-app/Must/shots/0341-must-review-sheet-slider/video.mp4"><img src="../library/by-app/Must/shots/0341-must-review-sheet-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-must-ea641fd7.md"><strong>Must</strong></a><br><a href="../browse/shots-46.md#entry-1087589328">Must Review Sheet Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/video.mp4"><img src="../library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-46.md#entry-1304148941">Apple AirPods Pro Noise Control Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0343-ok-video-delete-clips-sheet/video.mp4"><img src="../library/by-app/OK%20Video/shots/0343-ok-video-delete-clips-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-1539240680">OK Video Delete Clips Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Tayasui%20Sketches/shots/0345-tayasui-sketches-intro/video.mp4"><img src="../library/by-app/Tayasui%20Sketches/shots/0345-tayasui-sketches-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tayasui-sketches-1f5e37a6.md"><strong>Tayasui Sketches</strong></a><br><a href="../browse/shots-46.md#entry-1643190997">Tayasui Sketches Intro</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tayasui%20Sketches/shots/0346-tayasui-sketches-tools-color-picker/video.mp4"><img src="../library/by-app/Tayasui%20Sketches/shots/0346-tayasui-sketches-tools-color-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tayasui-sketches-1f5e37a6.md"><strong>Tayasui Sketches</strong></a><br><a href="../browse/shots-46.md#entry-1125934912">Tayasui Sketches Tools Color Picker</a></td><td width="33%" valign="top"><a href="../library/by-app/Tayasui%20Sketches/shots/0347-tayasui-sketches-eraser-settings/video.mp4"><img src="../library/by-app/Tayasui%20Sketches/shots/0347-tayasui-sketches-eraser-settings/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tayasui-sketches-1f5e37a6.md"><strong>Tayasui Sketches</strong></a><br><a href="../browse/shots-46.md#entry-1529962505">Tayasui Sketches Eraser Settings</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0348-ok-video-focus-action/video.mp4"><img src="../library/by-app/OK%20Video/shots/0348-ok-video-focus-action/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-1400678641">OK Video Focus Action</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0349-ok-video-zoom-slider/video.mp4"><img src="../library/by-app/OK%20Video/shots/0349-ok-video-zoom-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-1922836257">OK Video Zoom Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0350-ok-video-delete-clip-action/video.mp4"><img src="../library/by-app/OK%20Video/shots/0350-ok-video-delete-clip-action/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-1929050738">OK Video Delete Clip Action</a></td><td width="33%" valign="top"><a href="../library/by-app/OK%20Video/shots/0351-ok-video-action-menu/video.mp4"><img src="../library/by-app/OK%20Video/shots/0351-ok-video-action-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ok-video-979fe3d2.md"><strong>OK Video</strong></a><br><a href="../browse/shots-46.md#entry-1951427957">OK Video Action Menu</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4"><img src="../library/by-app/Shop/shots/0354-shop-get-started-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-46.md#entry-1340196945">Shop Get Started Intro</a></td><td width="33%" valign="top"><a href="../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/video.mp4"><img src="../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shop-55de8870.md"><strong>Shop</strong></a><br><a href="../browse/shots-46.md#entry-1266376332">Shop Add to Cart Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0356-endel-intro/video.mp4"><img src="../library/by-app/Endel/shots/0356-endel-intro/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-46.md#entry-1052272034">Endel Intro</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0357-endel-splash/video.mp4"><img src="../library/by-app/Endel/shots/0357-endel-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-46.md#entry-1786330158">Endel Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4"><img src="../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-46.md#entry-1473827573">Elevate Workout Detail Morph</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4"><img src="../library/by-app/Elevate/shots/0359-elevate-math-workout-input/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-46.md#entry-1384434801">Elevate Math Workout Input</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4"><img src="../library/by-app/Elevate/shots/0360-elevate-correct-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-46.md#entry-1075281309">Elevate Correct Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4"><img src="../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="../browse/shots-46.md#entry-1597478255">Elevate Explain Sheet to Page Conversation</a></td><td width="33%" valign="top"><a href="../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4"><img src="../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-asana-409f3527.md"><strong>Asana</strong></a><br><a href="../browse/shots-46.md#entry-1394493437">Asana Animated Emoji in Comments</a></td></tr>
 </table>
 
 [1](shots.md)　 [43](shots-43.md)　 [44](shots-44.md)　 [45](shots-45.md)　 **46**　 [47](shots-47.md)　 [48](shots-48.md)　 [49](shots-49.md)　 [91](shots-91.md)
 
-## Entry 0333
+<a id="entry-0333"></a>
+## Entry 1384305483
 
 **Duolingo ABC Get Started**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0333-duolingo-abc-get-started/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/0333/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/references/1384305483/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Get Started” for my current project. Read Shots ID 0333 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0333-duolingo-abc-get-started/video.mp4. Review guides/shots/0333/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Get Started” for my current project. Look up OpenUI reference 1384305483 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0333-duolingo-abc-get-started/video.mp4. Review guides/references/1384305483/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ The onboarding flow begins with a lively splash screen that transitions to a cle
 
 </details>
 
-## Entry 0334
+<a id="entry-0334"></a>
+## Entry 1189090252
 
 **Duolingo ABC Loading and Permission Popup**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0334/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/references/1189090252/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Loading and Permission Popup” for my current project. Read Shots ID 0334 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4. Review guides/shots/0334/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo ABC Loading and Permission Popup” for my current project. Look up OpenUI reference 1189090252 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0334-duolingo-abc-loading-and-permission-popup/video.mp4. Review guides/references/1189090252/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ The interaction begins with a loading screen where the Duolingo mascot gently wi
 
 </details>
 
-## Entry 0336
+<a id="entry-0336"></a>
+## Entry 1414418684
 
 **LookUp Notification Time Curve Picker**　 ·　 [Play video](../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0336/DESIGN.md) · [App design](../guides/apps/lookup-0b247a49/DESIGN.md)
+[Design guide](../guides/references/1414418684/DESIGN.md) · [App design](../guides/apps/lookup-0b247a49/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LookUp Notification Time Curve Picker” for my current project. Read Shots ID 0336 in library/index/shots.json and inspect library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4. Review guides/shots/0336/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “LookUp Notification Time Curve Picker” for my current project. Look up OpenUI reference 1414418684 in library/index/shots.json and inspect library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4. Review guides/references/1414418684/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction replaces a standard time picker with a custom wave curve repres
 
 </details>
 
-## Entry 0337
+<a id="entry-0337"></a>
+## Entry 1811862746
 
 **Arc Search Incognito Toggle**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0337/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1811862746/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Incognito Toggle” for my current project. Read Shots ID 0337 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0337-arc-search-incognito-toggle/video.mp4. Review guides/shots/0337/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Incognito Toggle” for my current project. Look up OpenUI reference 1811862746 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0337-arc-search-incognito-toggle/video.mp4. Review guides/references/1811862746/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ Improved User Trust, Reduction in Anxiety
 
 </details>
 
-## Entry 0338
+<a id="entry-0338"></a>
+## Entry 1832147650
 
 **Google Chrome Pull Down to Reload and New Tab**　 ·　 [Play video](../library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0338/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
+[Design guide](../guides/references/1832147650/DESIGN.md) · [App design](../guides/apps/chrome-218e75c7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Pull Down to Reload and New Tab” for my current project. Read Shots ID 0338 in library/index/shots.json and inspect library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/video.mp4. Review guides/shots/0338/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Chrome Pull Down to Reload and New Tab” for my current project. Look up OpenUI reference 1832147650 in library/index/shots.json and inspect library/by-app/Chrome/shots/0338-google-chrome-pull-down-to-reload-and-new-tab/video.mp4. Review guides/references/1832147650/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ This interaction showcases Google Chrome&#x27;s elegant pull-to-action gesture o
 
 </details>
 
-## Entry 0341
+<a id="entry-0341"></a>
+## Entry 1087589328
 
 **Must Review Sheet Slider**　 ·　 [Play video](../library/by-app/Must/shots/0341-must-review-sheet-slider/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0341/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
+[Design guide](../guides/references/1087589328/DESIGN.md) · [App design](../guides/apps/must-ea641fd7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Review Sheet Slider” for my current project. Read Shots ID 0341 in library/index/shots.json and inspect library/by-app/Must/shots/0341-must-review-sheet-slider/video.mp4. Review guides/shots/0341/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Must Review Sheet Slider” for my current project. Look up OpenUI reference 1087589328 in library/index/shots.json and inspect library/by-app/Must/shots/0341-must-review-sheet-slider/video.mp4. Review guides/references/1087589328/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ Upon tapping the watched button, a bottom sheet slides up to prompt a movie revi
 
 </details>
 
-## Entry 0342
+<a id="entry-0342"></a>
+## Entry 1304148941
 
 **Apple AirPods Pro Noise Control Slider**　 ·　 [Play video](../library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/video.mp4)　 ·　 2000 × 2000　 ·　 9.1 s
 
-[Design guide](../guides/shots/0342/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1304148941/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple AirPods Pro Noise Control Slider” for my current project. Read Shots ID 0342 in library/index/shots.json and inspect library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/video.mp4. Review guides/shots/0342/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple AirPods Pro Noise Control Slider” for my current project. Look up OpenUI reference 1304148941 in library/index/shots.json and inspect library/by-app/Apple/shots/0342-apple-airpods-pro-noise-control-slider/video.mp4. Review guides/references/1304148941/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ This interaction showcases the noise control selection bar at the bottom of the 
 
 </details>
 
-## Entry 0343
+<a id="entry-0343"></a>
+## Entry 1539240680
 
 **OK Video Delete Clips Sheet**　 ·　 [Play video](../library/by-app/OK%20Video/shots/0343-ok-video-delete-clips-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/0343/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
+[Design guide](../guides/references/1539240680/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Delete Clips Sheet” for my current project. Read Shots ID 0343 in library/index/shots.json and inspect library/by-app/OK Video/shots/0343-ok-video-delete-clips-sheet/video.mp4. Review guides/shots/0343/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Delete Clips Sheet” for my current project. Look up OpenUI reference 1539240680 in library/index/shots.json and inspect library/by-app/OK Video/shots/0343-ok-video-delete-clips-sheet/video.mp4. Review guides/references/1539240680/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ Upon tapping the delete icon, a bold red bottom sheet slides up from the bottom 
 
 </details>
 
-## Entry 0345
+<a id="entry-0345"></a>
+## Entry 1643190997
 
 **Tayasui Sketches Intro**　 ·　 [Play video](../library/by-app/Tayasui%20Sketches/shots/0345-tayasui-sketches-intro/video.mp4)　 ·　 2000 × 2000　 ·　 22.2 s
 
-[Design guide](../guides/shots/0345/DESIGN.md) · [App design](../guides/apps/tayasui-sketches-1f5e37a6/DESIGN.md)
+[Design guide](../guides/references/1643190997/DESIGN.md) · [App design](../guides/apps/tayasui-sketches-1f5e37a6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tayasui Sketches Intro” for my current project. Read Shots ID 0345 in library/index/shots.json and inspect library/by-app/Tayasui Sketches/shots/0345-tayasui-sketches-intro/video.mp4. Review guides/shots/0345/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tayasui Sketches Intro” for my current project. Look up OpenUI reference 1643190997 in library/index/shots.json and inspect library/by-app/Tayasui Sketches/shots/0345-tayasui-sketches-intro/video.mp4. Review guides/references/1643190997/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ This onboarding flow guides users through the app&#x27;s core features using a s
 
 </details>
 
-## Entry 0346
+<a id="entry-0346"></a>
+## Entry 1125934912
 
 **Tayasui Sketches Tools Color Picker**　 ·　 [Play video](../library/by-app/Tayasui%20Sketches/shots/0346-tayasui-sketches-tools-color-picker/video.mp4)　 ·　 2000 × 2000　 ·　 14.3 s
 
-[Design guide](../guides/shots/0346/DESIGN.md) · [App design](../guides/apps/tayasui-sketches-1f5e37a6/DESIGN.md)
+[Design guide](../guides/references/1125934912/DESIGN.md) · [App design](../guides/apps/tayasui-sketches-1f5e37a6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tayasui Sketches Tools Color Picker” for my current project. Read Shots ID 0346 in library/index/shots.json and inspect library/by-app/Tayasui Sketches/shots/0346-tayasui-sketches-tools-color-picker/video.mp4. Review guides/shots/0346/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tayasui Sketches Tools Color Picker” for my current project. Look up OpenUI reference 1125934912 in library/index/shots.json and inspect library/by-app/Tayasui Sketches/shots/0346-tayasui-sketches-tools-color-picker/video.mp4. Review guides/references/1125934912/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ The interaction begins with a bottom sheet sliding up to display a grid of skeuo
 
 </details>
 
-## Entry 0347
+<a id="entry-0347"></a>
+## Entry 1529962505
 
 **Tayasui Sketches Eraser Settings**　 ·　 [Play video](../library/by-app/Tayasui%20Sketches/shots/0347-tayasui-sketches-eraser-settings/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0347/DESIGN.md) · [App design](../guides/apps/tayasui-sketches-1f5e37a6/DESIGN.md)
+[Design guide](../guides/references/1529962505/DESIGN.md) · [App design](../guides/apps/tayasui-sketches-1f5e37a6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tayasui Sketches Eraser Settings” for my current project. Read Shots ID 0347 in library/index/shots.json and inspect library/by-app/Tayasui Sketches/shots/0347-tayasui-sketches-eraser-settings/video.mp4. Review guides/shots/0347/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tayasui Sketches Eraser Settings” for my current project. Look up OpenUI reference 1529962505 in library/index/shots.json and inspect library/by-app/Tayasui Sketches/shots/0347-tayasui-sketches-eraser-settings/video.mp4. Review guides/references/1529962505/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ In Tayasui Sketches, adjusting the eraser settings provides instant visual feedb
 
 </details>
 
-## Entry 0348
+<a id="entry-0348"></a>
+## Entry 1400678641
 
 **OK Video Focus Action**　 ·　 [Play video](../library/by-app/OK%20Video/shots/0348-ok-video-focus-action/video.mp4)　 ·　 2000 × 2000　 ·　 7.1 s
 
-[Design guide](../guides/shots/0348/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
+[Design guide](../guides/references/1400678641/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Focus Action” for my current project. Read Shots ID 0348 in library/index/shots.json and inspect library/by-app/OK Video/shots/0348-ok-video-focus-action/video.mp4. Review guides/shots/0348/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Focus Action” for my current project. Look up OpenUI reference 1400678641 in library/index/shots.json and inspect library/by-app/OK Video/shots/0348-ok-video-focus-action/video.mp4. Review guides/references/1400678641/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ In the OK Video app, tapping the camera preview to focus triggers a custom dashe
 
 </details>
 
-## Entry 0349
+<a id="entry-0349"></a>
+## Entry 1922836257
 
 **OK Video Zoom Slider**　 ·　 [Play video](../library/by-app/OK%20Video/shots/0349-ok-video-zoom-slider/video.mp4)　 ·　 2000 × 2000　 ·　 24.3 s
 
-[Design guide](../guides/shots/0349/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
+[Design guide](../guides/references/1922836257/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Zoom Slider” for my current project. Read Shots ID 0349 in library/index/shots.json and inspect library/by-app/OK Video/shots/0349-ok-video-zoom-slider/video.mp4. Review guides/shots/0349/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Zoom Slider” for my current project. Look up OpenUI reference 1922836257 in library/index/shots.json and inspect library/by-app/OK Video/shots/0349-ok-video-zoom-slider/video.mp4. Review guides/references/1922836257/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ In the OK Video app, interacting with the zoom presets reveals a precise horizon
 
 </details>
 
-## Entry 0350
+<a id="entry-0350"></a>
+## Entry 1929050738
 
 **OK Video Delete Clip Action**　 ·　 [Play video](../library/by-app/OK%20Video/shots/0350-ok-video-delete-clip-action/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0350/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
+[Design guide](../guides/references/1929050738/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Delete Clip Action” for my current project. Read Shots ID 0350 in library/index/shots.json and inspect library/by-app/OK Video/shots/0350-ok-video-delete-clip-action/video.mp4. Review guides/shots/0350/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Delete Clip Action” for my current project. Look up OpenUI reference 1929050738 in library/index/shots.json and inspect library/by-app/OK Video/shots/0350-ok-video-delete-clip-action/video.mp4. Review guides/references/1929050738/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ Tapping the scissor icon deletes the latest video clip. The corresponding segmen
 
 </details>
 
-## Entry 0351
+<a id="entry-0351"></a>
+## Entry 1951427957
 
 **OK Video Action Menu**　 ·　 [Play video](../library/by-app/OK%20Video/shots/0351-ok-video-action-menu/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/0351/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
+[Design guide](../guides/references/1951427957/DESIGN.md) · [App design](../guides/apps/ok-video-979fe3d2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Action Menu” for my current project. Read Shots ID 0351 in library/index/shots.json and inspect library/by-app/OK Video/shots/0351-ok-video-action-menu/video.mp4. Review guides/shots/0351/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OK Video Action Menu” for my current project. Look up OpenUI reference 1951427957 in library/index/shots.json and inspect library/by-app/OK Video/shots/0351-ok-video-action-menu/video.mp4. Review guides/references/1951427957/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The interaction begins with a compact progress bar displaying &#x27;81%&#x27; at
 
 </details>
 
-## Entry 0354
+<a id="entry-0354"></a>
+## Entry 1340196945
 
 **Shop Get Started Intro**　 ·　 [Play video](../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4)　 ·　 2000 × 2000　 ·　 10.5 s
 
-[Design guide](../guides/shots/0354/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/references/1340196945/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Get Started Intro” for my current project. Read Shots ID 0354 in library/index/shots.json and inspect library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4. Review guides/shots/0354/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Get Started Intro” for my current project. Look up OpenUI reference 1340196945 in library/index/shots.json and inspect library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4. Review guides/references/1340196945/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -333,15 +349,16 @@ Trust, Engagement, Memorable
 
 </details>
 
-## Entry 0355
+<a id="entry-0355"></a>
+## Entry 1266376332
 
 **Shop Add to Cart Interaction**　 ·　 [Play video](../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/video.mp4)　 ·　 1080 × 1080　 ·　 3.5 s
 
-[Design guide](../guides/shots/0355/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
+[Design guide](../guides/references/1266376332/DESIGN.md) · [App design](../guides/apps/shop-55de8870/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Add to Cart Interaction” for my current project. Read Shots ID 0355 in library/index/shots.json and inspect library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/video.mp4. Review guides/shots/0355/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shop Add to Cart Interaction” for my current project. Look up OpenUI reference 1266376332 in library/index/shots.json and inspect library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/video.mp4. Review guides/references/1266376332/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -352,15 +369,16 @@ Upon tapping the &#x27;Add to cart&#x27; button, the button text quickly fades o
 
 </details>
 
-## Entry 0356
+<a id="entry-0356"></a>
+## Entry 1052272034
 
 **Endel Intro**　 ·　 [Play video](../library/by-app/Endel/shots/0356-endel-intro/video.mp4)　 ·　 2000 × 2000　 ·　 31.9 s
 
-[Design guide](../guides/shots/0356/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/references/1052272034/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Intro” for my current project. Read Shots ID 0356 in library/index/shots.json and inspect library/by-app/Endel/shots/0356-endel-intro/video.mp4. Review guides/shots/0356/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Intro” for my current project. Look up OpenUI reference 1052272034 in library/index/shots.json and inspect library/by-app/Endel/shots/0356-endel-intro/video.mp4. Review guides/references/1052272034/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -371,15 +389,16 @@ The onboarding flow uses a series of minimalist, dark-themed screens to introduc
 
 </details>
 
-## Entry 0357
+<a id="entry-0357"></a>
+## Entry 1786330158
 
 **Endel Splash**　 ·　 [Play video](../library/by-app/Endel/shots/0357-endel-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.6 s
 
-[Design guide](../guides/shots/0357/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/references/1786330158/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Splash” for my current project. Read Shots ID 0357 in library/index/shots.json and inspect library/by-app/Endel/shots/0357-endel-splash/video.mp4. Review guides/shots/0357/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Splash” for my current project. Look up OpenUI reference 1786330158 in library/index/shots.json and inspect library/by-app/Endel/shots/0357-endel-splash/video.mp4. Review guides/references/1786330158/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -390,15 +409,16 @@ Upon launching the app, a dark splash screen displays a staggered, elegant fade-
 
 </details>
 
-## Entry 0358
+<a id="entry-0358"></a>
+## Entry 1473827573
 
 **Elevate Workout Detail Morph**　 ·　 [Play video](../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4)　 ·　 2000 × 2000　 ·　 3.1 s
 
-[Design guide](../guides/shots/0358/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1473827573/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Workout Detail Morph” for my current project. Read Shots ID 0358 in library/index/shots.json and inspect library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4. Review guides/shots/0358/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Workout Detail Morph” for my current project. Look up OpenUI reference 1473827573 in library/index/shots.json and inspect library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4. Review guides/references/1473827573/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -409,15 +429,16 @@ Upon tapping a workout card, the card morphs and expands to occupy the entire sc
 
 </details>
 
-## Entry 0359
+<a id="entry-0359"></a>
+## Entry 1384434801
 
 **Elevate Math Workout Input**　 ·　 [Play video](../library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4)　 ·　 2000 × 2000　 ·　 18.2 s
 
-[Design guide](../guides/shots/0359/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1384434801/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Math Workout Input” for my current project. Read Shots ID 0359 in library/index/shots.json and inspect library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4. Review guides/shots/0359/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Math Workout Input” for my current project. Look up OpenUI reference 1384434801 in library/index/shots.json and inspect library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4. Review guides/references/1384434801/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -428,15 +449,16 @@ Upon entering a correct answer, the input number is instantly enclosed in a gree
 
 </details>
 
-## Entry 0360
+<a id="entry-0360"></a>
+## Entry 1075281309
 
 **Elevate Correct Animation**　 ·　 [Play video](../library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4)　 ·　 2000 × 2000　 ·　 11.5 s
 
-[Design guide](../guides/shots/0360/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1075281309/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Correct Animation” for my current project. Read Shots ID 0360 in library/index/shots.json and inspect library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4. Review guides/shots/0360/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Correct Animation” for my current project. Look up OpenUI reference 1075281309 in library/index/shots.json and inspect library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4. Review guides/references/1075281309/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ Upon tapping submit on a correct answer, the input field flashes green before ex
 
 </details>
 
-## Entry 0361
+<a id="entry-0361"></a>
+## Entry 1597478255
 
 **Elevate Explain Sheet to Page Conversation**　 ·　 [Play video](../library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4)　 ·　 2000 × 2000　 ·　 19.6 s
 
-[Design guide](../guides/shots/0361/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
+[Design guide](../guides/references/1597478255/DESIGN.md) · [App design](../guides/apps/elevate-e9b226c9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Explain Sheet to Page Conversation” for my current project. Read Shots ID 0361 in library/index/shots.json and inspect library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4. Review guides/shots/0361/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Elevate Explain Sheet to Page Conversation” for my current project. Look up OpenUI reference 1597478255 in library/index/shots.json and inspect library/by-app/Elevate/shots/0361-elevate-explain-sheet-to-page-conversation/video.mp4. Review guides/references/1597478255/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ Upon tapping the &#x27;Tell Me More&#x27; button, the dark purple game screen is
 
 </details>
 
-## Entry 0362
+<a id="entry-0362"></a>
+## Entry 1394493437
 
 **Asana Animated Emoji in Comments**　 ·　 [Play video](../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4)　 ·　 2000 × 2000　 ·　 6.9 s
 
-[Design guide](../guides/shots/0362/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
+[Design guide](../guides/references/1394493437/DESIGN.md) · [App design](../guides/apps/asana-409f3527/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Asana Animated Emoji in Comments” for my current project. Read Shots ID 0362 in library/index/shots.json and inspect library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4. Review guides/shots/0362/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Asana Animated Emoji in Comments” for my current project. Look up OpenUI reference 1394493437 in library/index/shots.json and inspect library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4. Review guides/references/1394493437/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

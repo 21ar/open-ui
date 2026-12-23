@@ -1,4 +1,4 @@
-# Motion 139 · Purple Garden by Mother Design · Poster
+# Motion 4680709680 · Purple Garden by Mother Design · Poster
 
 <img src="../../../library/by-app/Purple%20Garden/motion/139-purple-garden-by-mother-design/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 139 · Purple Garden by Mother Design](../../motion/139/DESIGN.md)
+- Poster · [Motion 4680709680 · Purple Garden by Mother Design](../../references/4680709680/DESIGN.md)
 
 The brand system is built around a modular eight-petaled mark that pulses and expands, transitioning between flat graphic forms and tactile 3D extrusions. This motion is applied across mobile interfaces, tote bags, and lifestyle photography, using a palette of deep plum and lavender to evoke a sense of serene, organic growth. The motion design focuses on a rhythmic &#x27;blooming&#x27; effect, where the logo petals scale and rotate in a synchronized, breathing pattern.
 

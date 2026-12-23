@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Luma](../../apps/luma-c202f0fb/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-0020)
+[Open UI](../../../README.md) · [Luma](../../apps/luma-c202f0fb/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1003411745)
 
-# Shots 0020 · Luma Splash
+# Shots 1003411745 · Luma Splash
 
 [<img src="../../../library/by-app/Luma/shots/0020-luma-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Luma/shots/0020-luma-splash/video.mp4)
 

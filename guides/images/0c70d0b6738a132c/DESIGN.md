@@ -1,4 +1,4 @@
-# App Sites 098 · Apple iPad Mini Pencil Color Reveal Animation · Poster
+# App Sites 3864642428 · Apple iPad Mini Pencil Color Reveal Animation · Poster
 
 <img src="../../../library/by-app/Apple/appsites/098-apple-ipad-mini-pencil-color-reveal-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 098 · Apple iPad Mini Pencil Color Reveal Animation](../../appsites/098/DESIGN.md)
+- Poster · [App Sites 3864642428 · Apple iPad Mini Pencil Color Reveal Animation](../../references/3864642428/DESIGN.md)
 
 On the Apple iPad mini landing page, an Apple Pencil rotates and glides diagonally across a complex sketch. The pencil&#x27;s edge serves as the dynamic wipe boundary: behind it, the illustration reveals rich, saturated colors, while ahead of it remains uncolored monochrome line art. As the animation resolves, the pencil stands vertically in the center and the artwork is fully revealed in full color.
 

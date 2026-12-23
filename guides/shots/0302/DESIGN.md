@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Super](../../apps/super-f6889fc9/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-0302)
+[Open UI](../../../README.md) · [Super](../../apps/super-f6889fc9/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1803585588)
 
-# Shots 0302 · Super Story Download Progress
+# Shots 1803585588 · Super Story Download Progress
 
 [<img src="../../../library/by-app/Super/shots/0302-super-story-download-progress/image-0.png" width="260" alt="Reference">](../../../library/by-app/Super/shots/0302-super-story-download-progress/video.mp4)
 

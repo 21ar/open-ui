@@ -1,4 +1,4 @@
-# Motion 024 · Skyline by Mude · Poster
+# Motion 4384827615 · Skyline by Mude · Poster
 
 <img src="../../../library/by-app/Skyline/motion/024-skyline-by-mude/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 024 · Skyline by Mude](../../motion/024/DESIGN.md)
+- Poster · [Motion 4384827615 · Skyline by Mude](../../references/4384827615/DESIGN.md)
 
 Skyline&#x27;s visual identity centers on an aerodynamic, dual-curve &#x27;S&#x27; emblem mapped onto winding asphalt roads and performance cycling apparel. Editorial panels juxtapose rapid-fire typography iterations with motion-tracked graphic overlays, digital mockups, and stark monochromatic collateral.
 

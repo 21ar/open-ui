@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1859)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1159969159)
 
-# Shots 1859 · District Play Card Icon Animation
+# Shots 1159969159 · District Play Card Icon Animation
 
 [<img src="../../../library/by-app/District/shots/1859-district-play-card-icon-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/1859-district-play-card-icon-animation/video.mp4)
 

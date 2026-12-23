@@ -1,4 +1,4 @@
-# Shots 0266 · Duolingo Loading Language · Poster
+# Shots 1744778301 · Duolingo Loading Language · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0266-duolingo-loading-language/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0266 · Duolingo Loading Language](../../shots/0266/DESIGN.md)
+- Poster · [Shots 1744778301 · Duolingo Loading Language](../../references/1744778301/DESIGN.md)
 
 Upon tapping a course card, the app transitions to a dark loading screen. The central focus is an animated illustration of the Duolingo mascot, Duo, reading a book. Duo gently bobs up and down in a looping idle animation, occasionally blinking, while the pages of the book subtly shift. Below the mascot, a loading text indicator pulses, accompanied by a helpful tip about the course standard. The transition into the loading state is a smooth fade, keeping the user engaged during the wait.
 

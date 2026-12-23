@@ -1,4 +1,4 @@
-# Shots 0955 · Remy AI Bedroom Items Sheet Swipe Interaction · Poster
+# Shots 1275182783 · Remy AI Bedroom Items Sheet Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Remy%20AI/shots/0955-remy-ai-bedroom-items-sheet-swipe-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0955 · Remy AI Bedroom Items Sheet Swipe Interaction](../../shots/0955/DESIGN.md)
+- Poster · [Shots 1275182783 · Remy AI Bedroom Items Sheet Swipe Interaction](../../references/1275182783/DESIGN.md)
 
 Users swipe horizontally to cycle through bedroom items presented on a bottom sheet card. As each card snaps into focus, the corresponding element in the 3D isometric bedroom illustration above is highlighted with a subtle glow and visual state change (such as the humidifier emitting vapor, curtains closing, or a lamp dimming). The transition is smooth, highly responsive, and uses spring physics to snap the cards and animate the illustration highlights in sync.
 

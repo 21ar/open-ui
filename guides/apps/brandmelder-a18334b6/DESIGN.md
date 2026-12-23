@@ -14,7 +14,7 @@ Black (1) · Blue (1) · Bold (1) · Climate Change (1) · Digital (1) · Geomet
 
 ## Patterns to study
 
-### [Brandmelder by NEW STANDARD.S](../../motion/070/DESIGN.md)
+### [Brandmelder by NEW STANDARD.S](../../references/4755896443/DESIGN.md)
 
 [<img src="../../../library/by-app/Brandmelder/motion/070-brandmelder-by-new-standard-s/image-2.png" width="184" alt="Reference">](../../../library/by-app/Brandmelder/motion/070-brandmelder-by-new-standard-s/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FC8C6B` `#100F11` `#EBEFF4`
 
 ## All examples
 
-- [Motion 070 · Brandmelder by NEW STANDARD.S](../../motion/070/DESIGN.md) · [Video](../../../library/by-app/Brandmelder/motion/070-brandmelder-by-new-standard-s/video.mp4)
+- [Motion 4755896443 · Brandmelder by NEW STANDARD.S](../../references/4755896443/DESIGN.md) · [Video](../../../library/by-app/Brandmelder/motion/070-brandmelder-by-new-standard-s/video.mp4)

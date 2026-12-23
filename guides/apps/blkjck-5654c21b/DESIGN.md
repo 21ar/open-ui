@@ -8,6 +8,8 @@
 
 BLKJCK is a casual blackjack card game for players seeking a clean and simple experience without casino clutter. The interactions rely on spring physics for card slides, rolling odometer counters for betting chips, and wiggling alerts for game over sequences.
 
+**OpenUI reference:** 2153231318
+
 ## Interaction vocabulary
 
 6 distinct recordings · median clip length 5.07 s
@@ -16,26 +18,26 @@ Fade (6) · Button (5) · Card (5) · Tap (5) · Text (5) · Sequence (4) · Wig
 
 ## Input and response
 
-- [Shots 1034](../../shots/1034/DESIGN.md) · Tapping the Get button triggers a subtle shrink response.
-- [Shots 1035](../../shots/1035/DESIGN.md) · Tapping &#x27;Done&#x27; resets the controls, and tapping the trophy icon slides up a springy high-score modal from the bottom.
-- [Shots 1036](../../shots/1036/DESIGN.md) · In this betting interface, tapping any of the chip buttons at the bottom triggers a physical-feeling motion sequence.
-- [Shots 1038](../../shots/1038/DESIGN.md) · Upon tapping the &#x27;Learn the basics&#x27; button on the onboarding screen, the welcome header and buttons slide downwards and fade out.
+- [Shots 1679676740](../../references/1679676740/DESIGN.md) · Tapping the Get button triggers a subtle shrink response.
+- [Shots 1027769892](../../references/1027769892/DESIGN.md) · Tapping &#x27;Done&#x27; resets the controls, and tapping the trophy icon slides up a springy high-score modal from the bottom.
+- [Shots 1458585794](../../references/1458585794/DESIGN.md) · In this betting interface, tapping any of the chip buttons at the bottom triggers a physical-feeling motion sequence.
+- [Shots 1818141015](../../references/1818141015/DESIGN.md) · Upon tapping the &#x27;Learn the basics&#x27; button on the onboarding screen, the welcome header and buttons slide downwards and fade out.
 
 ## Patterns to study
 
-### [BLKJCK Busted Sequence Animation](../../shots/1037/DESIGN.md)
+### [BLKJCK Busted Sequence Animation](../../references/1967027743/DESIGN.md)
 
 [<img src="../../../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/video.mp4)
 
 Upon busting, the dealer&#x27;s face-down card flips to reveal its value. A bold BUSTED alert scales up and wiggles, accompanied by a floating score deduction. The action buttons smoothly transition from gameplay options to a Done state, and finally back to the betting layout.
 
-### [BLKJCK Intro Hit Action Animation](../../shots/1039/DESIGN.md)
+### [BLKJCK Intro Hit Action Animation](../../references/1830951149/DESIGN.md)
 
 [<img src="../../../library/by-app/BLKJCK/shots/1039-blkjck-intro-hit-action-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/BLKJCK/shots/1039-blkjck-intro-hit-action-animation/video.mp4)
 
 During a blackjack onboarding sequence, a text block explaining card values smoothly slides up and fades into view between the dealer and player cards.
 
-### [BLKJCK Winner Sequence Animation](../../shots/1035/DESIGN.md)
+### [BLKJCK Winner Sequence Animation](../../references/1027769892/DESIGN.md)
 
 [<img src="../../../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/video.mp4)
 
@@ -53,9 +55,9 @@ Frequently sampled colors across the clips include `#FCDFCF` `#FBC3B7` `#FDFBFE`
 
 ## All examples
 
-- [Shots 1039 · BLKJCK Intro Hit Action Animation](../../shots/1039/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1039-blkjck-intro-hit-action-animation/video.mp4)
-- [Shots 1038 · BLKJCK Intro Card Slide Animation](../../shots/1038/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/video.mp4)
-- [Shots 1037 · BLKJCK Busted Sequence Animation](../../shots/1037/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/video.mp4)
-- [Shots 1036 · BLKJCK Bet Chips Interaction](../../shots/1036/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/video.mp4)
-- [Shots 1035 · BLKJCK Winner Sequence Animation](../../shots/1035/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/video.mp4)
-- [Shots 1034 · BLKJCK Get Chips Popup Animation](../../shots/1034/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/video.mp4)
+- [Shots 1830951149 · BLKJCK Intro Hit Action Animation](../../references/1830951149/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1039-blkjck-intro-hit-action-animation/video.mp4)
+- [Shots 1818141015 · BLKJCK Intro Card Slide Animation](../../references/1818141015/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/video.mp4)
+- [Shots 1967027743 · BLKJCK Busted Sequence Animation](../../references/1967027743/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/video.mp4)
+- [Shots 1458585794 · BLKJCK Bet Chips Interaction](../../references/1458585794/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1036-blkjck-bet-chips-interaction/video.mp4)
+- [Shots 1027769892 · BLKJCK Winner Sequence Animation](../../references/1027769892/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1035-blkjck-winner-sequence-animation/video.mp4)
+- [Shots 1679676740 · BLKJCK Get Chips Popup Animation](../../references/1679676740/DESIGN.md) · [Video](../../../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/video.mp4)

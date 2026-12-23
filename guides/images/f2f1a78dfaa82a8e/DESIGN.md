@@ -1,4 +1,4 @@
-# Shots 0505 · Speechify Onboarding · Poster
+# Shots 1079206688 · Speechify Onboarding · Poster
 
 <img src="../../../library/by-app/Speechify/shots/0505-speechify-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0505 · Speechify Onboarding](../../shots/0505/DESIGN.md)
+- Poster · [Shots 1079206688 · Speechify Onboarding](../../references/1079206688/DESIGN.md)
 
 The onboarding experience uses delightful, high-energy animations to communicate value. On the first screen, a stack of books representing reading speed rapidly builds itself book-by-book with a bouncy, staggered animation, while key text is highlighted with a smooth background draw-in. On the second screen, a cute yellow mascot wearing headphones gently bounces with pulsing soundwave graphics to create a friendly, welcoming atmosphere during the setup process.
 

@@ -8,6 +8,8 @@
 
 AliExpress is a shopping marketplace for finding and buying a wide variety of items. The interface uses a gamified 3D mystery box opening animation with a rewarding modal reveal.
 
+**OpenUI reference:** 2355231025
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 18.70 s
@@ -16,11 +18,11 @@ AliExpress is a shopping marketplace for finding and buying a wide variety of it
 
 ## Input and response
 
-- [Shots 1658](../../shots/1658/DESIGN.md) · When the user taps the &#x27;Open&#x27; button, the main interface dims as a 3D mystery box scales up to the center of the screen.
+- [Shots 1219993221](../../references/1219993221/DESIGN.md) · When the user taps the &#x27;Open&#x27; button, the main interface dims as a 3D mystery box scales up to the center of the screen.
 
 ## Patterns to study
 
-### [AliExpress Mystery Box Open Animation](../../shots/1658/DESIGN.md)
+### [AliExpress Mystery Box Open Animation](../../references/1219993221/DESIGN.md)
 
 [<img src="../../../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#58AAE5` `#58ABE6` `#CDD9FC`
 
 ## All examples
 
-- [Shots 1658 · AliExpress Mystery Box Open Animation](../../shots/1658/DESIGN.md) · [Video](../../../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/video.mp4)
+- [Shots 1219993221 · AliExpress Mystery Box Open Animation](../../references/1219993221/DESIGN.md) · [Video](../../../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/video.mp4)

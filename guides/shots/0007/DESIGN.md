@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-0007)
+[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-37.md#entry-1820891685)
 
-# Shots 0007 · Canopi Date Picker
+# Shots 1820891685 · Canopi Date Picker
 
 [<img src="../../../library/by-app/Canopi/shots/0007-canopi-date-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/Canopi/shots/0007-canopi-date-picker/video.mp4)
 

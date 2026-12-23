@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1530)
+[Open UI](../../../README.md) · [Timepage](../../apps/timepage-d66159be/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1088232814)
 
-# Shots 1530 · Timepage Rain Alert Umbrella Animation
+# Shots 1088232814 · Timepage Rain Alert Umbrella Animation
 
 [<img src="../../../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Timepage/shots/1530-timepage-rain-alert-umbrella-animation/video.mp4)
 

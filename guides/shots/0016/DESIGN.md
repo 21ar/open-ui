@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0016)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1485750447)
 
-# Shots 0016 · Bevel Onboarding
+# Shots 1485750447 · Bevel Onboarding
 
 [<img src="../../../library/by-app/Bevel/shots/0016-bevel-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/0016-bevel-onboarding/video.mp4)
 

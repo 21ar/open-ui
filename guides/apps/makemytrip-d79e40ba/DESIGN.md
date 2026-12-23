@@ -8,6 +8,8 @@
 
 MakeMyTrip is a travel app for booking flights, hotels, buses, and trains in India. A splash screen features a loading spinner that transitions into a full-screen logo zoom.
 
+**OpenUI reference:** 2853658736
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.33 s
@@ -16,7 +18,7 @@ Fade (1) · Grow (1) · Loading (1) · Logo (1) · Spin (1) · Splash (1) · Tex
 
 ## Patterns to study
 
-### [MakeMyTrip App Logo Splash Animation](../../shots/0889/DESIGN.md)
+### [MakeMyTrip App Logo Splash Animation](../../references/1738121114/DESIGN.md)
 
 [<img src="../../../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#BC2314` `#BD2516` `#BC2317`
 
 ## All examples
 
-- [Shots 0889 · MakeMyTrip App Logo Splash Animation](../../shots/0889/DESIGN.md) · [Video](../../../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/video.mp4)
+- [Shots 1738121114 · MakeMyTrip App Logo Splash Animation](../../references/1738121114/DESIGN.md) · [Video](../../../library/by-app/MakeMyTrip/shots/0889-makemytrip-app-logo-splash-animation/video.mp4)

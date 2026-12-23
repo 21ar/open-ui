@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Munchie Stash](../../apps/munchie-stash-bc924cc0/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-198)
+[Open UI](../../../README.md) · [Munchie Stash](../../apps/munchie-stash-bc924cc0/DESIGN.md) · [Prompt](../../../browse/motion-4.md#entry-4755201841)
 
-# Motion 198 · Munchie Stash by Bandit® Branding &amp; Design Project
+# Motion 4755201841 · Munchie Stash by Bandit® Branding &amp; Design Project
 
 [<img src="../../../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/image-2.png" width="260" alt="Reference">](../../../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/video.mp4)
 

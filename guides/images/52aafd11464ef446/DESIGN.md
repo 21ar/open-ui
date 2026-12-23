@@ -1,4 +1,4 @@
-# Shots 0288 · Duolingo Play Notes Interaction · Poster
+# Shots 1354987105 · Duolingo Play Notes Interaction · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0288-duolingo-play-notes-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0288 · Duolingo Play Notes Interaction](../../shots/0288/DESIGN.md)
+- Poster · [Shots 1354987105 · Duolingo Play Notes Interaction](../../references/1354987105/DESIGN.md)
 
 An interactive music lesson in Duolingo. Users tap piano keys, drag notes, and play along with a scrolling staff. Correct actions trigger vibrant color changes, particle bursts, and springy animations, while incorrect actions show subtle shakes. The mascot Duo slides up with a bouncy transition to guide reviews.
 

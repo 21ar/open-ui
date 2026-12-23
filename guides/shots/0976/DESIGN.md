@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0976)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1502722102)
 
-# Shots 0976 · District 2025 Theme Banner Animation
+# Shots 1502722102 · District 2025 Theme Banner Animation
 
 [<img src="../../../library/by-app/District/shots/0976-district-2025-theme-banner-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/0976-district-2025-theme-banner-animation/video.mp4)
 

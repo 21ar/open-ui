@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0277)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1857928936)
 
-# Shots 0277 · Duolingo Math Slider
+# Shots 1857928936 · Duolingo Math Slider
 
 [<img src="../../../library/by-app/Duolingo/shots/0277-duolingo-math-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0277-duolingo-math-slider/video.mp4)
 

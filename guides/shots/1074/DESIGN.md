@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1074)
+[Open UI](../../../README.md) · [Ultrahuman](../../apps/ultrahuman-1a460f53/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1628713599)
 
-# Shots 1074 · Ultrahuman X Logo Spin Animation
+# Shots 1628713599 · Ultrahuman X Logo Spin Animation
 
 [<img src="../../../library/by-app/Ultrahuman/shots/1074-ultrahuman-x-logo-spin-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1074-ultrahuman-x-logo-spin-animation/video.mp4)
 

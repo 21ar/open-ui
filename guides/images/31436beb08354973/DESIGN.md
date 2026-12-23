@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Sky Money](../../apps/sky-money-05c2611e/DESIGN.md)
-- Supporting image · [Motion 014 · Sky Money by Clay](../../motion/014/DESIGN.md)
+- Supporting image · [Motion 4071822704 · Sky Money by Clay](../../references/4071822704/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

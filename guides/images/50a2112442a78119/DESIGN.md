@@ -1,4 +1,4 @@
-# Shots 0101 · Microsoft Copilot Splash · Poster
+# Shots 1951539890 · Microsoft Copilot Splash · Poster
 
 <img src="../../../library/by-app/Microsoft%20Copilot/shots/0101-microsoft-copilot-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0101 · Microsoft Copilot Splash](../../shots/0101/DESIGN.md)
+- Poster · [Shots 1951539890 · Microsoft Copilot Splash](../../references/1951539890/DESIGN.md)
 
 The Microsoft Copilot splash screen begins with two separate, colorful ribbon elements that gracefully rotate and merge into the unified Copilot loop logo. Once formed, a subtle horizontal progress bar slides up and fades in below the logo alongside &#x27;Just a moment...&#x27; text. While loading, the logo performs a continuous, fluid morphing rotation, shifting its gradient colors before settling back into its final state.
 

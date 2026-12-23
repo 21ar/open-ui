@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Agentic UI](../../apps/agentic-ui-95607f41/DESIGN.md)
-- Supporting image · [App Sites 050 · Agentic UI Logo Glitch Spin Animation](../../appsites/050/DESIGN.md)
+- Supporting image · [App Sites 3912296678 · Agentic UI Logo Glitch Spin Animation](../../references/3912296678/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

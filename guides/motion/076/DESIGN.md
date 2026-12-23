@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Twitch](../../apps/twitch-e8ea5fe2/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-076)
+[Open UI](../../../README.md) · [Twitch](../../apps/twitch-e8ea5fe2/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4397302894)
 
-# Motion 076 · Twitch by Porto Rocha
+# Motion 4397302894 · Twitch by Porto Rocha
 
 [<img src="../../../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/image-2.png" width="260" alt="Reference">](../../../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/video.mp4)
 

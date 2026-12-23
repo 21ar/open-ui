@@ -8,6 +8,8 @@
 
 Mimo is an education app for people who want to learn programming languages like Python and JavaScript. The interface uses interactive onboarding sliders, reward unlocks with horizontal slide transitions, and curved progress paths with springy milestone nodes.
 
+**OpenUI reference:** 2965103497
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 4.57 s
@@ -16,24 +18,24 @@ Fade (3) · Badge (2) · Button (2) · Gamification (2) · Grow (2) · Icon (2) 
 
 ## Input and response
 
-- [Shots 0456](../../shots/0456/DESIGN.md) · This gamified reward sequence guides the user through unlocking a daily goal, starting a streak, and joining a leaderboard.
-- [Shots 0458](../../shots/0458/DESIGN.md) · As the user drags or taps the slider to select &#x27;None&#x27;, &#x27;A Little&#x27;, or &#x27;A Lot&#x27;, the central robot mascot dynamically changes its pose and surrounding elements.
+- [Shots 1504645525](../../references/1504645525/DESIGN.md) · This gamified reward sequence guides the user through unlocking a daily goal, starting a streak, and joining a leaderboard.
+- [Shots 1232315753](../../references/1232315753/DESIGN.md) · As the user drags or taps the slider to select &#x27;None&#x27;, &#x27;A Little&#x27;, or &#x27;A Lot&#x27;, the central robot mascot dynamically changes its pose and surrounding elements.
 
 ## Patterns to study
 
-### [Mimo End of Chapter Reward Unlock Streak](../../shots/0456/DESIGN.md)
+### [Mimo End of Chapter Reward Unlock Streak](../../references/1504645525/DESIGN.md)
 
 [<img src="../../../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4)
 
 This gamified reward sequence guides the user through unlocking a daily goal, starting a streak, and joining a leaderboard. When the user taps the primary button to get their reward, the safe dial rotates and swings open to reveal gold coins with a satisfying bounce. Tapping continue triggers a clean horizontal slide-in transition to the streak screen, where a flame icon subtly scales up. Another tap slides in the leaderboard screen, maintaining a cohesive, playful, and highly rewarding user experience.
 
-### [Mimo Onboarding Step Progress Animation](../../shots/0455/DESIGN.md)
+### [Mimo Onboarding Step Progress Animation](../../references/1046264606/DESIGN.md)
 
 [<img src="../../../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4)
 
 Upon entering the onboarding screen, a curved progress line dynamically draws itself from left to right. As the line reaches specific coordinates, milestone nodes (a play button, a step &#x27;1&#x27; badge, and a code badge) scale up with a springy bounce. Accompanying text descriptions and timeline markers below fade in sequentially, aligning with the progress of the drawing line. The animation culminates in an arrow head at the end of the curve and the activation of the primary action button at the bottom.
 
-### [Mimo Experience Slider](../../shots/0458/DESIGN.md)
+### [Mimo Experience Slider](../../references/1232315753/DESIGN.md)
 
 [<img src="../../../library/by-app/Mimo/shots/0458-mimo-experience-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#F6F6FC` `#DAD0F0` `#F6F6FA`
 
 ## All examples
 
-- [Shots 0458 · Mimo Experience Slider](../../shots/0458/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4)
-- [Shots 0456 · Mimo End of Chapter Reward Unlock Streak](../../shots/0456/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4)
-- [Shots 0455 · Mimo Onboarding Step Progress Animation](../../shots/0455/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4)
+- [Shots 1232315753 · Mimo Experience Slider](../../references/1232315753/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4)
+- [Shots 1504645525 · Mimo End of Chapter Reward Unlock Streak](../../references/1504645525/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4)
+- [Shots 1046264606 · Mimo Onboarding Step Progress Animation](../../references/1046264606/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4)

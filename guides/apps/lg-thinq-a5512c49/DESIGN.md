@@ -8,6 +8,8 @@
 
 LG ThinQ is a lifestyle app for controlling smart home appliances and automation. Its interactions use 3D hand gestures, animated tooltips, and carousel walkthroughs.
 
+**OpenUI reference:** 2229575637
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 8.70 s
@@ -16,25 +18,25 @@ Card (3) · Illustration (3) · Onboarding (3) · 3D (2) · Button (2) · Fade (
 
 ## Input and response
 
-- [Shots 1177](../../shots/1177/DESIGN.md) · This onboarding flow uses a horizontal carousel transition triggered by tapping &#x27;Next&#x27; or &#x27;Previous&#x27;.
-- [Shots 1191](../../shots/1191/DESIGN.md) · Tapping Next transitions the tooltip with smooth fade and slide animations, ending with a success card.
-- [Shots 1204](../../shots/1204/DESIGN.md) · An onboarding coachmark card displays a 3D hand illustration that loops a horizontal drag gesture.
+- [Shots 1637388995](../../references/1637388995/DESIGN.md) · This onboarding flow uses a horizontal carousel transition triggered by tapping &#x27;Next&#x27; or &#x27;Previous&#x27;.
+- [Shots 1950562351](../../references/1950562351/DESIGN.md) · Tapping Next transitions the tooltip with smooth fade and slide animations, ending with a success card.
+- [Shots 1391931485](../../references/1391931485/DESIGN.md) · An onboarding coachmark card displays a 3D hand illustration that loops a horizontal drag gesture.
 
 ## Patterns to study
 
-### [LG ThinQ Coachmarks Onboarding Interaction](../../shots/1191/DESIGN.md)
+### [LG ThinQ Coachmarks Onboarding Interaction](../../references/1950562351/DESIGN.md)
 
 [<img src="../../../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/video.mp4)
 
 This onboarding sequence guides users through key features using sequential tooltips. Each step dims the background, highlights a specific UI element, and uses a bouncing arrow indicator. Tapping Next transitions the tooltip with smooth fade and slide animations, ending with a success card.
 
-### [LG ThinQ Onboarding Assets 3D Animation](../../shots/1177/DESIGN.md)
+### [LG ThinQ Onboarding Assets 3D Animation](../../references/1637388995/DESIGN.md)
 
 [<img src="../../../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/video.mp4)
 
 This onboarding flow uses a horizontal carousel transition triggered by tapping &#x27;Next&#x27; or &#x27;Previous&#x27;. Each slide features a dark-themed card containing a custom 3D illustration. Once a slide settles, a contextual 3D animation plays automatically: a hand interacting with a virtual phone, a progress indicator simulating a smart diagnosis, floating energy icons for usage reports, or a rotating clock that dims the room lights for smart routines. The page indicator dots and primary buttons smoothly transition to reflect the current step.
 
-### [LG ThinQ Remote Drag Coachmark Animation](../../shots/1204/DESIGN.md)
+### [LG ThinQ Remote Drag Coachmark Animation](../../references/1391931485/DESIGN.md)
 
 [<img src="../../../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#000001` `#38384A` `#0C0B0D`
 
 ## All examples
 
-- [Shots 1204 · LG ThinQ Remote Drag Coachmark Animation](../../shots/1204/DESIGN.md) · [Video](../../../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4)
-- [Shots 1191 · LG ThinQ Coachmarks Onboarding Interaction](../../shots/1191/DESIGN.md) · [Video](../../../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/video.mp4)
-- [Shots 1177 · LG ThinQ Onboarding Assets 3D Animation](../../shots/1177/DESIGN.md) · [Video](../../../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/video.mp4)
+- [Shots 1391931485 · LG ThinQ Remote Drag Coachmark Animation](../../references/1391931485/DESIGN.md) · [Video](../../../library/by-app/LG%20ThinQ/shots/1204-lg-thinq-remote-drag-coachmark-animation/video.mp4)
+- [Shots 1950562351 · LG ThinQ Coachmarks Onboarding Interaction](../../references/1950562351/DESIGN.md) · [Video](../../../library/by-app/LG%20ThinQ/shots/1191-lg-thinq-coachmarks-onboarding-interaction/video.mp4)
+- [Shots 1637388995 · LG ThinQ Onboarding Assets 3D Animation](../../references/1637388995/DESIGN.md) · [Video](../../../library/by-app/LG%20ThinQ/shots/1177-lg-thinq-onboarding-assets-3d-animation/video.mp4)

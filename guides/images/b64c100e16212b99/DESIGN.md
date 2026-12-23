@@ -1,4 +1,4 @@
-# Shots 1666 · Habitastic Realistic Page Turn Onboarding Interaction · Poster
+# Shots 1948390343 · Habitastic Realistic Page Turn Onboarding Interaction · Poster
 
 <img src="../../../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1666 · Habitastic Realistic Page Turn Onboarding Interaction](../../shots/1666/DESIGN.md)
+- Poster · [Shots 1948390343 · Habitastic Realistic Page Turn Onboarding Interaction](../../references/1948390343/DESIGN.md)
 
 This onboarding flow uses a highly realistic 3D page-curl transition to mimic reading a physical book. Triggered by a horizontal swipe or drag, the page lifts from the bottom-right corner, bending and casting a soft, dynamic drop shadow onto the page beneath it. As the page flips, its backside is rendered with a mirrored, semi-translucent version of the front content. The movement responds fluidly to user input, allowing the page to be peeled back slowly or flipped quickly with natural physics and springy settling.
 

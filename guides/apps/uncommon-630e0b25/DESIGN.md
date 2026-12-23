@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Uncommon Image Generating Blur Animation](../../appsites/044/DESIGN.md)
+### [Uncommon Image Generating Blur Animation](../../references/3495347633/DESIGN.md)
 
 [<img src="../../../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#F3F3F3` `#FCFCFC`
 
 ## All examples
 
-- [App Sites 044 · Uncommon Image Generating Blur Animation](../../appsites/044/DESIGN.md) · [Video](../../../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4)
+- [App Sites 3495347633 · Uncommon Image Generating Blur Animation](../../references/3495347633/DESIGN.md) · [Video](../../../library/by-app/Uncommon/appsites/044-uncommon-image-generating-blur-animation/video.mp4)

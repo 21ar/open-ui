@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Magnific by AREA 17](../../motion/028/DESIGN.md)
+### [Magnific by AREA 17](../../references/4048176466/DESIGN.md)
 
 [<img src="../../../library/by-app/Magnific/motion/028-magnific-by-area-17/image-2.png" width="184" alt="Reference">](../../../library/by-app/Magnific/motion/028-magnific-by-area-17/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#101010` `#9B4E72` `#D7D3D4`
 
 ## All examples
 
-- [Motion 028 · Magnific by AREA 17](../../motion/028/DESIGN.md) · [Video](../../../library/by-app/Magnific/motion/028-magnific-by-area-17/video.mp4)
+- [Motion 4048176466 · Magnific by AREA 17](../../references/4048176466/DESIGN.md) · [Video](../../../library/by-app/Magnific/motion/028-magnific-by-area-17/video.mp4)

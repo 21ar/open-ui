@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0663)
+[Open UI](../../../README.md) · [Marathon](../../apps/marathon-cfba05cc/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1820916430)
 
-# Shots 0663 · Marathon Show Thumbnail Scroll Stretch Interaction
+# Shots 1820916430 · Marathon Show Thumbnail Scroll Stretch Interaction
 
 [<img src="../../../library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/video.mp4)
 

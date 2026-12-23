@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Smithy](../../apps/smithy-46b4f9d3/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-176)
+[Open UI](../../../README.md) · [Smithy](../../apps/smithy-46b4f9d3/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-4767767754)
 
-# Motion 176 · Smithy by Lovework Studio
+# Motion 4767767754 · Smithy by Lovework Studio
 
 [<img src="../../../library/by-app/Smithy/motion/176-smithy-by-lovework-studio/image-1.png" width="260" alt="Reference">](../../../library/by-app/Smithy/motion/176-smithy-by-lovework-studio/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FirstClub](../../apps/firstclub-6f450057/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1575)
+[Open UI](../../../README.md) · [FirstClub](../../apps/firstclub-6f450057/DESIGN.md) · [Prompt](../../../browse/shots-81.md#entry-1405107526)
 
-# Shots 1575 · FirstClub Splash
+# Shots 1405107526 · FirstClub Splash
 
 [<img src="../../../library/by-app/FirstClub/shots/1575-firstclub-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/FirstClub/shots/1575-firstclub-splash/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1892)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1099903945)
 
-# Shots 1892 · Threads End Scroll to Swipe Back Interaction
+# Shots 1099903945 · Threads End Scroll to Swipe Back Interaction
 
 [<img src="../../../library/by-app/Threads/shots/1892-threads-end-scroll-to-swipe-back-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/1892-threads-end-scroll-to-swipe-back-interaction/video.mp4)
 

@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 052](../../appsites/052/DESIGN.md) · On the realfood.gov mobile site, scrolling down dynamically assembles an inverted food pyramid composed of rich illustrations with staggered scale and position transitions.
+- [App Sites 3782346455](../../references/3782346455/DESIGN.md) · On the realfood.gov mobile site, scrolling down dynamically assembles an inverted food pyramid composed of rich illustrations with staggered scale and position transitions.
 
 ## Patterns to study
 
-### [Real Food Scroll Morph Animation](../../appsites/052/DESIGN.md)
+### [Real Food Scroll Morph Animation](../../references/3782346455/DESIGN.md)
 
 [<img src="../../../library/by-app/Real%20Food/appsites/052-real-food-scroll-morph-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Real%20Food/appsites/052-real-food-scroll-morph-animation/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#FAF7E5` `#6C645C` `#EDEAD9`
 
 ## All examples
 
-- [App Sites 052 · Real Food Scroll Morph Animation](../../appsites/052/DESIGN.md) · [Video](../../../library/by-app/Real%20Food/appsites/052-real-food-scroll-morph-animation/video.mp4)
+- [App Sites 3782346455 · Real Food Scroll Morph Animation](../../references/3782346455/DESIGN.md) · [Video](../../../library/by-app/Real%20Food/appsites/052-real-food-scroll-morph-animation/video.mp4)

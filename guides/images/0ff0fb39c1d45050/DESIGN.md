@@ -1,4 +1,4 @@
-# Shots 1496 · Google Todo Check Interaction · Poster
+# Shots 1548189896 · Google Todo Check Interaction · Poster
 
 <img src="../../../library/by-app/Google/shots/1496-google-todo-check-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1496 · Google Todo Check Interaction](../../shots/1496/DESIGN.md)
+- Poster · [Shots 1548189896 · Google Todo Check Interaction](../../references/1548189896/DESIGN.md)
 
 This interaction demonstrates a setup flow within the Google app. It features a circular loading spinner that transitions into a blue checkmark icon using a springy scale-up animation. The flow proceeds to a widget customization modal where users can toggle between sizes using a segmented control and reveal additional settings with a slide-and-fade motion. Upon returning to the main screen, a final task completion is signaled by another loading-to-checkmark transition, providing clear visual feedback of progress.
 

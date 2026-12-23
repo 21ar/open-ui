@@ -14,7 +14,7 @@ Apparel (1) · Bag (1) · Black (1) · Bold (1) · Brand Guidelines (1) · Busin
 
 ## Patterns to study
 
-### [Mews by Koto](../../motion/011/DESIGN.md)
+### [Mews by Koto](../../references/4794935427/DESIGN.md)
 
 [<img src="../../../library/by-app/Mews/motion/011-mews-by-koto/image-2.png" width="184" alt="Reference">](../../../library/by-app/Mews/motion/011-mews-by-koto/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FD82D9` `#1E171C` `#CC97B1`
 
 ## All examples
 
-- [Motion 011 · Mews by Koto](../../motion/011/DESIGN.md) · [Video](../../../library/by-app/Mews/motion/011-mews-by-koto/video.mp4)
+- [Motion 4794935427 · Mews by Koto](../../references/4794935427/DESIGN.md) · [Video](../../../library/by-app/Mews/motion/011-mews-by-koto/video.mp4)

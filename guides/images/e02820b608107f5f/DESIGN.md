@@ -1,4 +1,4 @@
-# Shots 1890 · Elevate Correct Answer Words Morph Interaction · Poster
+# Shots 1708496120 · Elevate Correct Answer Words Morph Interaction · Poster
 
 <img src="../../../library/by-app/Elevate/shots/1890-elevate-correct-answer-words-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1890 · Elevate Correct Answer Words Morph Interaction](../../shots/1890/DESIGN.md)
+- Poster · [Shots 1708496120 · Elevate Correct Answer Words Morph Interaction](../../references/1708496120/DESIGN.md)
 
 Upon tapping the &#x27;ERROR&#x27; button to identify a spelling mistake, the misspelled word &#x27;shoos&#x27; morphs into the correct spelling &#x27;shoes&#x27; with a green highlight. Instantly, the active progress dot at the bottom pulses and shoots a vertical trail of dots upward. These dots then burst and scatter across the screen, dynamically assembling into the letters of the next sentence, creating a seamless and highly engaging transition between quiz questions.
 

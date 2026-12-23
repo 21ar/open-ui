@@ -8,6 +8,8 @@
 
 Pure is a dating app for curious people to post personal ads and connect with others in a safe space. Users swipe horizontally through a dark value proposition carousel with embedded animations and parallax transitions.
 
+**OpenUI reference:** 2823229907
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 19.00 s
@@ -16,11 +18,11 @@ Bottom Sheet (1) · Card (1) · Carousel (1) · Illustration (1) · Mascot (1) �
 
 ## Input and response
 
-- [Shots 0789](../../shots/0789/DESIGN.md) · Triggered by tapping a feature or expanding a bottom sheet, a full-screen carousel displays stylized cards framed in a high-contrast animal print.
+- [Shots 1156422414](../../references/1156422414/DESIGN.md) · Triggered by tapping a feature or expanding a bottom sheet, a full-screen carousel displays stylized cards framed in a high-contrast animal print.
 
 ## Patterns to study
 
-### [Pure Value Prop Carousel Sheet](../../shots/0789/DESIGN.md)
+### [Pure Value Prop Carousel Sheet](../../references/1156422414/DESIGN.md)
 
 [<img src="../../../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#171416` `#302B2A` `#040304`
 
 ## All examples
 
-- [Shots 0789 · Pure Value Prop Carousel Sheet](../../shots/0789/DESIGN.md) · [Video](../../../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4)
+- [Shots 1156422414 · Pure Value Prop Carousel Sheet](../../references/1156422414/DESIGN.md) · [Video](../../../library/by-app/Pure/shots/0789-pure-value-prop-carousel-sheet/video.mp4)

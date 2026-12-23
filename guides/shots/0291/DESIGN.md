@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0291)
+[Open UI](../../../README.md) · [Telegram](../../apps/telegram-edbea9ff/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1007910161)
 
-# Shots 0291 · Telegram Emoji Menu
+# Shots 1007910161 · Telegram Emoji Menu
 
 [<img src="../../../library/by-app/Telegram/shots/0291-telegram-emoji-menu/image-0.png" width="260" alt="Reference">](../../../library/by-app/Telegram/shots/0291-telegram-emoji-menu/video.mp4)
 

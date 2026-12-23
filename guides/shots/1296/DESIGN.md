@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1296)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-6.md#entry-1237790252)
 
-# Shots 1296 · Honk Find Someone Terms Sign Interaction
+# Shots 1237790252 · Honk Find Someone Terms Sign Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1296-honk-find-someone-terms-sign-interaction/video.mp4)
 

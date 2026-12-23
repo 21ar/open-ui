@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0327)
+[Open UI](../../../README.md) · [Duolingo ABC](../../apps/duolingo-abc-5f0a63ff/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1281765302)
 
-# Shots 0327 · Duolingo ABC Onboarding
+# Shots 1281765302 · Duolingo ABC Onboarding
 
 [<img src="../../../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo%20ABC/shots/0327-duolingo-abc-onboarding/video.mp4)
 

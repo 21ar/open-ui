@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1779)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1504485564)
 
-# Shots 1779 · Duolingo Weekend Quest Sculpture Pop Animation
+# Shots 1504485564 · Duolingo Weekend Quest Sculpture Pop Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1779-duolingo-weekend-quest-sculpture-pop-animation/video.mp4)
 

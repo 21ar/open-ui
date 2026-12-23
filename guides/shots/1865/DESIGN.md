@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Alyx](../../apps/alyx-b6e339d6/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1865)
+[Open UI](../../../README.md) · [Alyx](../../apps/alyx-b6e339d6/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1275814792)
 
-# Shots 1865 · Alyx Limit Picker Interaction
+# Shots 1275814792 · Alyx Limit Picker Interaction
 
 [<img src="../../../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Alyx/shots/1865-alyx-limit-picker-interaction/video.mp4)
 

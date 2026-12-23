@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Wildy Riftian Text Animation](../../appsites/010/DESIGN.md)
+### [Wildy Riftian Text Animation](../../references/3613687469/DESIGN.md)
 
 [<img src="../../../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FCD927` `#F4D227` `#8E8868`
 
 ## All examples
 
-- [App Sites 010 · Wildy Riftian Text Animation](../../appsites/010/DESIGN.md) · [Video](../../../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/video.mp4)
+- [App Sites 3613687469 · Wildy Riftian Text Animation](../../references/3613687469/DESIGN.md) · [Video](../../../library/by-app/Wildy%20Riftian/appsites/010-wildy-riftian-text-animation/video.mp4)

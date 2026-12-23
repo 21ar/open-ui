@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1057)
+[Open UI](../../../README.md) · [Music](../../apps/music-131260cb/DESIGN.md) · [Prompt](../../../browse/shots-67.md#entry-1928555160)
 
-# Shots 1057 · Apple Music Emoji Reaction Interaction
+# Shots 1928555160 · Apple Music Emoji Reaction Interaction
 
 [<img src="../../../library/by-app/Music/shots/1057-apple-music-emoji-reaction-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Music/shots/1057-apple-music-emoji-reaction-interaction/video.mp4)
 

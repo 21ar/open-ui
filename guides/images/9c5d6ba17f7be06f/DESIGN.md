@@ -1,4 +1,4 @@
-# Shots 0463 · Open Enable Notifications Step · Poster
+# Shots 1265225544 · Open Enable Notifications Step · Poster
 
 <img src="../../../library/by-app/Open/shots/0463-open-enable-notifications-step/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0463 · Open Enable Notifications Step](../../shots/0463/DESIGN.md)
+- Poster · [Shots 1265225544 · Open Enable Notifications Step](../../references/1265225544/DESIGN.md)
 
 On the &#x27;Build your practice&#x27; onboarding screen, a wireframe iPhone illustration displays a mock notification. The notification card fades in, fills with a warm amber hue, and then smoothly expands vertically to reveal a rich photographic image of a person meditating. This elegant transition visually connects the concept of receiving a notification with the actual experience of the practice.
 

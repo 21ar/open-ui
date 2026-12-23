@@ -1,4 +1,4 @@
-# Shots 0571 · Lake Mood Picker Interaction · Poster
+# Shots 1628342775 · Lake Mood Picker Interaction · Poster
 
 <img src="../../../library/by-app/Lake/shots/0571-lake-mood-picker-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0571 · Lake Mood Picker Interaction](../../shots/0571/DESIGN.md)
+- Poster · [Shots 1628342775 · Lake Mood Picker Interaction](../../references/1628342775/DESIGN.md)
 
 The user selects an emoji representing their mood, which scales up and centers as descriptive tags fade in. Selecting tags and proceeding collapses the elements into a central point, which then expands into a semicircular color palette.
 

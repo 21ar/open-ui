@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Hily](../../apps/hily-a1c2b98a/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-154)
+[Open UI](../../../README.md) · [Hily](../../apps/hily-a1c2b98a/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4096410236)
 
-# Motion 154 · Hily by O0
+# Motion 4096410236 · Hily by O0
 
 [<img src="../../../library/by-app/Hily/motion/154-hily-by-o0/image-2.png" width="260" alt="Reference">](../../../library/by-app/Hily/motion/154-hily-by-o0/video.mp4)
 

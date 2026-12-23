@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Clubhouse](../../apps/clubhouse-8e9158ac/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0693)
+[Open UI](../../../README.md) · [Clubhouse](../../apps/clubhouse-8e9158ac/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1823170855)
 
-# Shots 0693 · Clubhouse Make Friends Card Swipe Interaction
+# Shots 1823170855 · Clubhouse Make Friends Card Swipe Interaction
 
 [<img src="../../../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0588)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1621499982)
 
-# Shots 0588 · CRED Paid Check Animation
+# Shots 1621499982 · CRED Paid Check Animation
 
 [<img src="../../../library/by-app/CRED/shots/0588-cred-paid-check-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0588-cred-paid-check-animation/video.mp4)
 

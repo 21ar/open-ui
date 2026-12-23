@@ -14,7 +14,7 @@ Black (1) · Envelope (1) · Folder (1) · Identity (1) · Logo (1) · Minimalis
 
 ## Patterns to study
 
-### [AgentMail by HEX](../../motion/126/DESIGN.md)
+### [AgentMail by HEX](../../references/4343041138/DESIGN.md)
 
 [<img src="../../../library/by-app/AgentMail/motion/126-agentmail-by-hex/image-2.png" width="184" alt="Reference">](../../../library/by-app/AgentMail/motion/126-agentmail-by-hex/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E8E5E2` `#111010` `#E6E6E2`
 
 ## All examples
 
-- [Motion 126 · AgentMail by HEX](../../motion/126/DESIGN.md) · [Video](../../../library/by-app/AgentMail/motion/126-agentmail-by-hex/video.mp4)
+- [Motion 4343041138 · AgentMail by HEX](../../references/4343041138/DESIGN.md) · [Video](../../../library/by-app/AgentMail/motion/126-agentmail-by-hex/video.mp4)

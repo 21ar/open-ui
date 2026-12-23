@@ -1,4 +1,4 @@
-# Shots 2071 · LEGO Package Address Highlight Interaction · Poster
+# Shots 1385603045 · LEGO Package Address Highlight Interaction · Poster
 
 <img src="../../../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2071 · LEGO Package Address Highlight Interaction](../../shots/2071/DESIGN.md)
+- Poster · [Shots 1385603045 · LEGO Package Address Highlight Interaction](../../references/1385603045/DESIGN.md)
 
 As search input changes from text to set numbers, the address label highlight on the 3D LEGO package graphic instantly shifts down to the corresponding line without explicit crossfade or reveal animation.
 

@@ -1,4 +1,4 @@
-# Shots 0140 · Retro New Album Creation · Poster
+# Shots 1433109020 · Retro New Album Creation · Poster
 
 <img src="../../../library/by-app/Retro/shots/0140-retro-new-album-creation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0140 · Retro New Album Creation](../../shots/0140/DESIGN.md)
+- Poster · [Shots 1433109020 · Retro New Album Creation](../../references/1433109020/DESIGN.md)
 
 During the album creation process, typing in the input field dynamically renders the text onto the 3D album cover in real-time. Tapping &#x27;Next&#x27; triggers a seamless transition where the album cover scales up and centers, while the input field and keyboard slide out. Tapping the font customization button slides up a horizontal font picker, and selecting different options smoothly updates the typography on the 3D cover.
 

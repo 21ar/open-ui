@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0445)
+[Open UI](../../../README.md) · [Canopi](../../apps/canopi-57c80978/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1084052920)
 
-# Shots 0445 · Canopi Add Stickers to Date
+# Shots 1084052920 · Canopi Add Stickers to Date
 
 [<img src="../../../library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/image-0.png" width="260" alt="Reference">](../../../library/by-app/Canopi/shots/0445-canopi-add-stickers-to-date/video.mp4)
 

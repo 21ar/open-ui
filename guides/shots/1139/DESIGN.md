@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1139)
+[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1241866288)
 
-# Shots 1139 · Unfold Write Captions Intro Animation
+# Shots 1241866288 · Unfold Write Captions Intro Animation
 
 [<img src="../../../library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unfold/shots/1139-unfold-write-captions-intro-animation/video.mp4)
 

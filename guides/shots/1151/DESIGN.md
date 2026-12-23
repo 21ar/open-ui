@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GitHub](../../apps/github-5442e2b6/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1151)
+[Open UI](../../../README.md) · [GitHub](../../apps/github-5442e2b6/DESIGN.md) · [Prompt](../../../browse/shots-16.md#entry-1717747837)
 
-# Shots 1151 · GitHub Badges Showcase Interaction
+# Shots 1717747837 · GitHub Badges Showcase Interaction
 
 [<img src="../../../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4)
 

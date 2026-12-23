@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1980)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1363214394)
 
-# Shots 1980 · Duolingo Duo Cup Suit Reveal Interaction
+# Shots 1363214394 · Duolingo Duo Cup Suit Reveal Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 0625 · Shuffles Animator Fine Tune Tooltip Animation · Poster
+# Shots 1845510702 · Shuffles Animator Fine Tune Tooltip Animation · Poster
 
 <img src="../../../library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0625 · Shuffles Animator Fine Tune Tooltip Animation](../../shots/0625/DESIGN.md)
+- Poster · [Shots 1845510702 · Shuffles Animator Fine Tune Tooltip Animation](../../references/1845510702/DESIGN.md)
 
 This interactive onboarding flow guides users through fine-tuning animations. Tapping the speed button triggers a smooth morphing transition that expands the button into a horizontal slider. Selecting a speed value collapses the slider back into a compact badge. Similarly, tapping the style button expands it into a horizontal list of animation styles like Linear, Smooth, and Bounce. Selecting a style collapses it back into a badge. The transitions are highly playful, utilizing spring physics, bouncy scaling, and celebratory confetti bursts to create a delightful learning experience.
 

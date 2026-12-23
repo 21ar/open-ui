@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Visitors](../../apps/visitors-f8f3b6f9/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-046)
+[Open UI](../../../README.md) · [Visitors](../../apps/visitors-f8f3b6f9/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3769060802)
 
-# App Sites 046 · Visitors 3D Globe Interaction
+# App Sites 3769060802 · Visitors 3D Globe Interaction
 
 [<img src="../../../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Visitors/appsites/046-visitors-3d-globe-interaction/video.mp4)
 

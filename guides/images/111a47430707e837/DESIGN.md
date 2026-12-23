@@ -1,4 +1,4 @@
-# Motion 127 · Sanamekan by FUHA · Supporting image
+# Motion 4677123497 · Sanamekan by FUHA · Supporting image
 
 <img src="../../../library/by-app/Sanamekan/motion/127-sanamekan-by-fuha/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Supporting image · [Motion 127 · Sanamekan by FUHA](../../motion/127/DESIGN.md)
+- Supporting image · [Motion 4677123497 · Sanamekan by FUHA](../../references/4677123497/DESIGN.md)
 
 Built around a custom geometric variable font with negative-space icons carved into key letterforms, the identity centers on a vibrant Ember orange color scheme paired with clean mobile UI components. Motion drives the identity through rapid typographic scrambles, expanding letter shapes, and synchronized color palette reveals that showcase the brand&#x27;s modular character.
 

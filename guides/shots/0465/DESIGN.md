@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Fit](../../apps/google-fit-e910aaae/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-0465)
+[Open UI](../../../README.md) · [Google Fit](../../apps/google-fit-e910aaae/DESIGN.md) · [Prompt](../../../browse/shots-50.md#entry-1830731252)
 
-# Shots 0465 · Google Fit Rings Animation
+# Shots 1830731252 · Google Fit Rings Animation
 
 [<img src="../../../library/by-app/Google%20Fit/shots/0465-google-fit-rings-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Fit/shots/0465-google-fit-rings-animation/video.mp4)
 

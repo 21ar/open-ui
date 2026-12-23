@@ -1,4 +1,4 @@
-# Motion 076 · Twitch by Porto Rocha · Supporting image
+# Motion 4397302894 · Twitch by Porto Rocha · Supporting image
 
 <img src="../../../library/by-app/Twitch/motion/076-twitch-by-porto-rocha/image-1.png" width="320" alt="Reference">
 
@@ -8,8 +8,8 @@
 
 ## Context
 
-- Supporting image · [Motion 076 · Twitch by Porto Rocha](../../motion/076/DESIGN.md)
-- Supporting image · [Motion 075 · Shop by Porto Rocha](../../motion/075/DESIGN.md)
+- Supporting image · [Motion 4397302894 · Twitch by Porto Rocha](../../references/4397302894/DESIGN.md)
+- Supporting image · [Motion 4327469649 · Shop by Porto Rocha](../../references/4327469649/DESIGN.md)
 
 Porto Rocha presents Twitch&#x27;s identity through 3D assets, energetic typography, and neon visual effects. Motion features continuous 3D object rotations, elastic bounces, and radiant background bursts across digital UI cards and brand assets.
 

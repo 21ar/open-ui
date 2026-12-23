@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Powershop](../../apps/powershop-91252a07/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-175)
+[Open UI](../../../README.md) · [Powershop](../../apps/powershop-91252a07/DESIGN.md) · [Prompt](../../../browse/motion-5.md#entry-4769784678)
 
-# Motion 175 · Powershop by Lovework Studio
+# Motion 4769784678 · Powershop by Lovework Studio
 
 [<img src="../../../library/by-app/Powershop/motion/175-powershop-by-lovework-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/Powershop/motion/175-powershop-by-lovework-studio/video.mp4)
 

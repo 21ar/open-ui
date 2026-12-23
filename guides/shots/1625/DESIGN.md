@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Strong](../../apps/strong-cf846870/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1625)
+[Open UI](../../../README.md) · [Strong](../../apps/strong-cf846870/DESIGN.md) · [Prompt](../../../browse/shots-91.md#entry-1509953338)
 
-# Shots 1625 · Strong Start Workout Sheet Slide Interaction
+# Shots 1509953338 · Strong Start Workout Sheet Slide Interaction
 
 [<img src="../../../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/video.mp4)
 

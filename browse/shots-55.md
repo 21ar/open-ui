@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0623-airbnb-listing-onboarding-setup-home-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0623-airbnb-listing-onboarding-setup-home-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-55.md#entry-0623">Airbnb Listing Onboarding Setup Home Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-55.md#entry-0625">Shuffles Animator Fine Tune Tooltip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0626-shuffles-animator-fine-tune-layer-tooltip-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0626-shuffles-animator-fine-tune-layer-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-55.md#entry-0626">Shuffles Animator Fine Tune Layer Tooltip Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-55.md#entry-0627">Shuffles Animator Make Changes Tooltip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/video.mp4"><img src="../library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-55.md#entry-0628">Emphasis Get Started Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/video.mp4"><img src="../library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-55.md#entry-0629">Emphasis Calendar Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/video.mp4"><img src="../library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-55.md#entry-0631">Emphasis Commit Circular Timer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/video.mp4"><img src="../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ecg-c5be730b.md"><strong>ECG</strong></a><br><a href="../browse/shots-55.md#entry-0633">Apple ECG Pulse Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/video.mp4"><img src="../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ecg-c5be730b.md"><strong>ECG</strong></a><br><a href="../browse/shots-55.md#entry-0634">Apple ECG Heart Animation to Graph</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4"><img src="../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tides-67e1eda0.md"><strong>Tides</strong></a><br><a href="../browse/shots-55.md#entry-0637">Apple Tides Raise Fall Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/video.mp4"><img src="../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-55.md#entry-0649">Apple Fitness Effort Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/video.mp4"><img src="../library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-55.md#entry-0651">Craft Background Preset Selection Sheet</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/video.mp4"><img src="../library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-55.md#entry-0652">Craft Zoom Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/video.mp4"><img src="../library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-55.md#entry-0653">Zomato AR Intro Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Home/shots/0655-google-home-looking-for-devices-animation/video.mp4"><img src="../library/by-app/Google%20Home/shots/0655-google-home-looking-for-devices-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-home-ca5ed30d.md"><strong>Google Home</strong></a><br><a href="../browse/shots-55.md#entry-0655">Google Home Looking for Devices Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Home/shots/0656-google-home-welcome-screen-animation/video.mp4"><img src="../library/by-app/Google%20Home/shots/0656-google-home-welcome-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-home-ca5ed30d.md"><strong>Google Home</strong></a><br><a href="../browse/shots-55.md#entry-0656">Google Home Welcome Screen Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Home/shots/0657-google-home-location-access-animation/video.mp4"><img src="../library/by-app/Google%20Home/shots/0657-google-home-location-access-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-home-ca5ed30d.md"><strong>Google Home</strong></a><br><a href="../browse/shots-55.md#entry-0657">Google Home Location Access Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-55.md#entry-0658">Swiggy Location Unavailable Empty Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/video.mp4"><img src="../library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-55.md#entry-0659">Threads Swipe to Like Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4"><img src="../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phantom-023f16c0.md"><strong>Phantom</strong></a><br><a href="../browse/shots-55.md#entry-0660">Phantom Splash to Welcome</a></td><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0661-endel-premium-screen-animation/video.mp4"><img src="../library/by-app/Endel/shots/0661-endel-premium-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-55.md#entry-0661">Endel Premium Screen Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0666-marathon-onboarding-start-text-transition/video.mp4"><img src="../library/by-app/Marathon/shots/0666-marathon-onboarding-start-text-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-55.md#entry-0666">Marathon Onboarding Start Text Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/video.mp4"><img src="../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-55.md#entry-0667">Threads Invite Card 3D Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/video.mp4"><img src="../library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-55.md#entry-0668">Marathon Ratings Hold Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0623-airbnb-listing-onboarding-setup-home-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0623-airbnb-listing-onboarding-setup-home-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-55.md#entry-1034788183">Airbnb Listing Onboarding Setup Home Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-55.md#entry-1845510702">Shuffles Animator Fine Tune Tooltip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0626-shuffles-animator-fine-tune-layer-tooltip-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0626-shuffles-animator-fine-tune-layer-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-55.md#entry-1653911243">Shuffles Animator Fine Tune Layer Tooltip Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/video.mp4"><img src="../library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shuffles-75c54f9b.md"><strong>Shuffles</strong></a><br><a href="../browse/shots-55.md#entry-1986137049">Shuffles Animator Make Changes Tooltip Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/video.mp4"><img src="../library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-55.md#entry-1887528965">Emphasis Get Started Splash Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/video.mp4"><img src="../library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-55.md#entry-1648920930">Emphasis Calendar Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/video.mp4"><img src="../library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-emphasis-0bbeff65.md"><strong>Emphasis</strong></a><br><a href="../browse/shots-55.md#entry-1074427887">Emphasis Commit Circular Timer Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/video.mp4"><img src="../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ecg-c5be730b.md"><strong>ECG</strong></a><br><a href="../browse/shots-55.md#entry-1612005466">Apple ECG Pulse Graph Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/video.mp4"><img src="../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ecg-c5be730b.md"><strong>ECG</strong></a><br><a href="../browse/shots-55.md#entry-1005110291">Apple ECG Heart Animation to Graph</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4"><img src="../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tides-67e1eda0.md"><strong>Tides</strong></a><br><a href="../browse/shots-55.md#entry-1669446509">Apple Tides Raise Fall Scroll Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/video.mp4"><img src="../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-55.md#entry-1760224540">Apple Fitness Effort Slider</a></td><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/video.mp4"><img src="../library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-55.md#entry-1384999457">Craft Background Preset Selection Sheet</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/video.mp4"><img src="../library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-craft-99adcab2.md"><strong>Craft</strong></a><br><a href="../browse/shots-55.md#entry-1654338123">Craft Zoom Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/video.mp4"><img src="../library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-55.md#entry-1909625658">Zomato AR Intro Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Home/shots/0655-google-home-looking-for-devices-animation/video.mp4"><img src="../library/by-app/Google%20Home/shots/0655-google-home-looking-for-devices-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-home-ca5ed30d.md"><strong>Google Home</strong></a><br><a href="../browse/shots-55.md#entry-1775578009">Google Home Looking for Devices Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google%20Home/shots/0656-google-home-welcome-screen-animation/video.mp4"><img src="../library/by-app/Google%20Home/shots/0656-google-home-welcome-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-home-ca5ed30d.md"><strong>Google Home</strong></a><br><a href="../browse/shots-55.md#entry-1432078921">Google Home Welcome Screen Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Google%20Home/shots/0657-google-home-location-access-animation/video.mp4"><img src="../library/by-app/Google%20Home/shots/0657-google-home-location-access-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-home-ca5ed30d.md"><strong>Google Home</strong></a><br><a href="../browse/shots-55.md#entry-1418538888">Google Home Location Access Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-55.md#entry-1885676770">Swiggy Location Unavailable Empty Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/video.mp4"><img src="../library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-55.md#entry-1478166566">Threads Swipe to Like Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4"><img src="../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phantom-023f16c0.md"><strong>Phantom</strong></a><br><a href="../browse/shots-55.md#entry-1212008500">Phantom Splash to Welcome</a></td><td width="33%" valign="top"><a href="../library/by-app/Endel/shots/0661-endel-premium-screen-animation/video.mp4"><img src="../library/by-app/Endel/shots/0661-endel-premium-screen-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-endel-e9e5e392.md"><strong>Endel</strong></a><br><a href="../browse/shots-55.md#entry-1375253622">Endel Premium Screen Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0666-marathon-onboarding-start-text-transition/video.mp4"><img src="../library/by-app/Marathon/shots/0666-marathon-onboarding-start-text-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-55.md#entry-1840715286">Marathon Onboarding Start Text Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/video.mp4"><img src="../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-55.md#entry-1681754380">Threads Invite Card 3D Spin Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/video.mp4"><img src="../library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-marathon-cfba05cc.md"><strong>Marathon</strong></a><br><a href="../browse/shots-55.md#entry-1797267961">Marathon Ratings Hold Swipe Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [52](shots-52.md)　 [53](shots-53.md)　 [54](shots-54.md)　 **55**　 [56](shots-56.md)　 [57](shots-57.md)　 [58](shots-58.md)　 [91](shots-91.md)
 
-## Entry 0623
+<a id="entry-0623"></a>
+## Entry 1034788183
 
 **Airbnb Listing Onboarding Setup Home Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0623-airbnb-listing-onboarding-setup-home-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0623/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1034788183/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Listing Onboarding Setup Home Animation” for my current project. Read Shots ID 0623 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0623-airbnb-listing-onboarding-setup-home-animation/video.mp4. Review guides/shots/0623/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Listing Onboarding Setup Home Animation” for my current project. Look up OpenUI reference 1034788183 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0623-airbnb-listing-onboarding-setup-home-animation/video.mp4. Review guides/references/1034788183/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon loading the onboarding step, a 3D isometric floor plan sequentially builds 
 
 </details>
 
-## Entry 0625
+<a id="entry-0625"></a>
+## Entry 1845510702
 
 **Shuffles Animator Fine Tune Tooltip Animation**　 ·　 [Play video](../library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.2 s
 
-[Design guide](../guides/shots/0625/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
+[Design guide](../guides/references/1845510702/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Animator Fine Tune Tooltip Animation” for my current project. Read Shots ID 0625 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/video.mp4. Review guides/shots/0625/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Animator Fine Tune Tooltip Animation” for my current project. Look up OpenUI reference 1845510702 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/video.mp4. Review guides/references/1845510702/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ This interactive onboarding flow guides users through fine-tuning animations. Ta
 
 </details>
 
-## Entry 0626
+<a id="entry-0626"></a>
+## Entry 1653911243
 
 **Shuffles Animator Fine Tune Layer Tooltip Animation**　 ·　 [Play video](../library/by-app/Shuffles/shots/0626-shuffles-animator-fine-tune-layer-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.7 s
 
-[Design guide](../guides/shots/0626/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
+[Design guide](../guides/references/1653911243/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Animator Fine Tune Layer Tooltip Animation” for my current project. Read Shots ID 0626 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0626-shuffles-animator-fine-tune-layer-tooltip-animation/video.mp4. Review guides/shots/0626/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Animator Fine Tune Layer Tooltip Animation” for my current project. Look up OpenUI reference 1653911243 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0626-shuffles-animator-fine-tune-layer-tooltip-animation/video.mp4. Review guides/references/1653911243/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This onboarding tooltip card utilizes a simulated hand cursor to demonstrate how
 
 </details>
 
-## Entry 0627
+<a id="entry-0627"></a>
+## Entry 1986137049
 
 **Shuffles Animator Make Changes Tooltip Animation**　 ·　 [Play video](../library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/0627/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
+[Design guide](../guides/references/1986137049/DESIGN.md) · [App design](../guides/apps/shuffles-75c54f9b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Animator Make Changes Tooltip Animation” for my current project. Read Shots ID 0627 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/video.mp4. Review guides/shots/0627/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shuffles Animator Make Changes Tooltip Animation” for my current project. Look up OpenUI reference 1986137049 in library/index/shots.json and inspect library/by-app/Shuffles/shots/0627-shuffles-animator-make-changes-tooltip-animation/video.mp4. Review guides/references/1986137049/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ In this onboarding or tutorial sequence, tapping a frame in the animation timeli
 
 </details>
 
-## Entry 0628
+<a id="entry-0628"></a>
+## Entry 1887528965
 
 **Emphasis Get Started Splash Animation**　 ·　 [Play video](../library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.8 s
 
-[Design guide](../guides/shots/0628/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
+[Design guide](../guides/references/1887528965/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Get Started Splash Animation” for my current project. Read Shots ID 0628 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/video.mp4. Review guides/shots/0628/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Get Started Splash Animation” for my current project. Look up OpenUI reference 1887528965 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0628-emphasis-get-started-splash-animation/video.mp4. Review guides/references/1887528965/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ Upon entering the onboarding flow, the minimalist outline logo centered on a dar
 
 </details>
 
-## Entry 0629
+<a id="entry-0629"></a>
+## Entry 1648920930
 
 **Emphasis Calendar Swipe Interaction**　 ·　 [Play video](../library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/0629/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
+[Design guide](../guides/references/1648920930/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Calendar Swipe Interaction” for my current project. Read Shots ID 0629 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/video.mp4. Review guides/shots/0629/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Calendar Swipe Interaction” for my current project. Look up OpenUI reference 1648920930 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0629-emphasis-calendar-swipe-interaction/video.mp4. Review guides/references/1648920930/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ This interaction showcases navigating between months in a calendar view using ho
 
 </details>
 
-## Entry 0631
+<a id="entry-0631"></a>
+## Entry 1074427887
 
 **Emphasis Commit Circular Timer Animation**　 ·　 [Play video](../library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0631/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
+[Design guide](../guides/references/1074427887/DESIGN.md) · [App design](../guides/apps/emphasis-0bbeff65/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Commit Circular Timer Animation” for my current project. Read Shots ID 0631 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/video.mp4. Review guides/shots/0631/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Emphasis Commit Circular Timer Animation” for my current project. Look up OpenUI reference 1074427887 in library/index/shots.json and inspect library/by-app/Emphasis/shots/0631-emphasis-commit-circular-timer-animation/video.mp4. Review guides/references/1074427887/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When the user taps the prominent circular play button on the &#x27;Commit to the
 
 </details>
 
-## Entry 0633
+<a id="entry-0633"></a>
+## Entry 1612005466
 
 **Apple ECG Pulse Graph Animation**　 ·　 [Play video](../library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/video.mp4)　 ·　 960 × 960　 ·　 13.2 s
 
-[Design guide](../guides/shots/0633/DESIGN.md) · [App design](../guides/apps/ecg-c5be730b/DESIGN.md)
+[Design guide](../guides/references/1612005466/DESIGN.md) · [App design](../guides/apps/ecg-c5be730b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple ECG Pulse Graph Animation” for my current project. Read Shots ID 0633 in library/index/shots.json and inspect library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/video.mp4. Review guides/shots/0633/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple ECG Pulse Graph Animation” for my current project. Look up OpenUI reference 1612005466 in library/index/shots.json and inspect library/by-app/ECG/shots/0633-apple-ecg-pulse-graph-animation/video.mp4. Review guides/references/1612005466/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ The interaction showcases a live ECG reading on an Apple Watch interface. A whit
 
 </details>
 
-## Entry 0634
+<a id="entry-0634"></a>
+## Entry 1005110291
 
 **Apple ECG Heart Animation to Graph**　 ·　 [Play video](../library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/video.mp4)　 ·　 960 × 960　 ·　 7.9 s
 
-[Design guide](../guides/shots/0634/DESIGN.md) · [App design](../guides/apps/ecg-c5be730b/DESIGN.md)
+[Design guide](../guides/references/1005110291/DESIGN.md) · [App design](../guides/apps/ecg-c5be730b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple ECG Heart Animation to Graph” for my current project. Read Shots ID 0634 in library/index/shots.json and inspect library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/video.mp4. Review guides/shots/0634/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple ECG Heart Animation to Graph” for my current project. Look up OpenUI reference 1005110291 in library/index/shots.json and inspect library/by-app/ECG/shots/0634-apple-ecg-heart-animation-to-graph/video.mp4. Review guides/references/1005110291/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ The interaction begins with a fluid, swirling heart shape made of red particles,
 
 </details>
 
-## Entry 0637
+<a id="entry-0637"></a>
+## Entry 1669446509
 
 **Apple Tides Raise Fall Scroll Interaction**　 ·　 [Play video](../library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4)　 ·　 960 × 960　 ·　 18.1 s
 
-[Design guide](../guides/shots/0637/DESIGN.md) · [App design](../guides/apps/tides-67e1eda0/DESIGN.md)
+[Design guide](../guides/references/1669446509/DESIGN.md) · [App design](../guides/apps/tides-67e1eda0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Tides Raise Fall Scroll Interaction” for my current project. Read Shots ID 0637 in library/index/shots.json and inspect library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4. Review guides/shots/0637/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Tides Raise Fall Scroll Interaction” for my current project. Look up OpenUI reference 1669446509 in library/index/shots.json and inspect library/by-app/Tides/shots/0637-apple-tides-raise-fall-scroll-interaction/video.mp4. Review guides/references/1669446509/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ A watchOS tide tracker where scrolling scrubs a circular indicator along a wave 
 
 </details>
 
-## Entry 0649
+<a id="entry-0649"></a>
+## Entry 1760224540
 
 **Apple Fitness Effort Slider**　 ·　 [Play video](../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0649/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
+[Design guide](../guides/references/1760224540/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Effort Slider” for my current project. Read Shots ID 0649 in library/index/shots.json and inspect library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/video.mp4. Review guides/shots/0649/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Effort Slider” for my current project. Look up OpenUI reference 1760224540 in library/index/shots.json and inspect library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/video.mp4. Review guides/references/1760224540/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ This interaction showcases the effort rating slider in Apple Fitness. Tapping th
 
 </details>
 
-## Entry 0651
+<a id="entry-0651"></a>
+## Entry 1384999457
 
 **Craft Background Preset Selection Sheet**　 ·　 [Play video](../library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/0651/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/references/1384999457/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Background Preset Selection Sheet” for my current project. Read Shots ID 0651 in library/index/shots.json and inspect library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/video.mp4. Review guides/shots/0651/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Background Preset Selection Sheet” for my current project. Look up OpenUI reference 1384999457 in library/index/shots.json and inspect library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/video.mp4. Review guides/references/1384999457/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ When a user taps a preset card within the bottom sheet, the document background 
 
 </details>
 
-## Entry 0652
+<a id="entry-0652"></a>
+## Entry 1654338123
 
 **Craft Zoom Slider Interaction**　 ·　 [Play video](../library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.1 s
 
-[Design guide](../guides/shots/0652/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
+[Design guide](../guides/references/1654338123/DESIGN.md) · [App design](../guides/apps/craft-99adcab2/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Zoom Slider Interaction” for my current project. Read Shots ID 0652 in library/index/shots.json and inspect library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/video.mp4. Review guides/shots/0652/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Craft Zoom Slider Interaction” for my current project. Look up OpenUI reference 1654338123 in library/index/shots.json and inspect library/by-app/Craft/shots/0652-craft-zoom-slider-interaction/video.mp4. Review guides/references/1654338123/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ In the Craft document editor, tapping the zoom action reveals a horizontal slide
 
 </details>
 
-## Entry 0653
+<a id="entry-0653"></a>
+## Entry 1909625658
 
 **Zomato AR Intro Sheet**　 ·　 [Play video](../library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 5.1 s
 
-[Design guide](../guides/shots/0653/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1909625658/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato AR Intro Sheet” for my current project. Read Shots ID 0653 in library/index/shots.json and inspect library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/video.mp4. Review guides/shots/0653/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato AR Intro Sheet” for my current project. Look up OpenUI reference 1909625658 in library/index/shots.json and inspect library/by-app/Zomato/shots/0653-zomato-ar-intro-sheet/video.mp4. Review guides/references/1909625658/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ This interaction features an onboarding bottom sheet introducing an Augmented Re
 
 </details>
 
-## Entry 0655
+<a id="entry-0655"></a>
+## Entry 1775578009
 
 **Google Home Looking for Devices Animation**　 ·　 [Play video](../library/by-app/Google%20Home/shots/0655-google-home-looking-for-devices-animation/video.mp4)　 ·　 2000 × 2000　 ·　 12.9 s
 
-[Design guide](../guides/shots/0655/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
+[Design guide](../guides/references/1775578009/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Home Looking for Devices Animation” for my current project. Read Shots ID 0655 in library/index/shots.json and inspect library/by-app/Google Home/shots/0655-google-home-looking-for-devices-animation/video.mp4. Review guides/shots/0655/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Home Looking for Devices Animation” for my current project. Look up OpenUI reference 1775578009 in library/index/shots.json and inspect library/by-app/Google Home/shots/0655-google-home-looking-for-devices-animation/video.mp4. Review guides/references/1775578009/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ An abstract geometric illustration representing smart home devices animates in a
 
 </details>
 
-## Entry 0656
+<a id="entry-0656"></a>
+## Entry 1432078921
 
 **Google Home Welcome Screen Animation**　 ·　 [Play video](../library/by-app/Google%20Home/shots/0656-google-home-welcome-screen-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0656/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
+[Design guide](../guides/references/1432078921/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Home Welcome Screen Animation” for my current project. Read Shots ID 0656 in library/index/shots.json and inspect library/by-app/Google Home/shots/0656-google-home-welcome-screen-animation/video.mp4. Review guides/shots/0656/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Home Welcome Screen Animation” for my current project. Look up OpenUI reference 1432078921 in library/index/shots.json and inspect library/by-app/Google Home/shots/0656-google-home-welcome-screen-animation/video.mp4. Review guides/references/1432078921/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ The onboarding screen features a central vector illustration composed of minimal
 
 </details>
 
-## Entry 0657
+<a id="entry-0657"></a>
+## Entry 1418538888
 
 **Google Home Location Access Animation**　 ·　 [Play video](../library/by-app/Google%20Home/shots/0657-google-home-location-access-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.9 s
 
-[Design guide](../guides/shots/0657/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
+[Design guide](../guides/references/1418538888/DESIGN.md) · [App design](../guides/apps/google-home-ca5ed30d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Home Location Access Animation” for my current project. Read Shots ID 0657 in library/index/shots.json and inspect library/by-app/Google Home/shots/0657-google-home-location-access-animation/video.mp4. Review guides/shots/0657/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Home Location Access Animation” for my current project. Look up OpenUI reference 1418538888 in library/index/shots.json and inspect library/by-app/Google Home/shots/0657-google-home-location-access-animation/video.mp4. Review guides/references/1418538888/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ This onboarding screen uses a clean, looping vector illustration to explain loca
 
 </details>
 
-## Entry 0658
+<a id="entry-0658"></a>
+## Entry 1885676770
 
 **Swiggy Location Unavailable Empty Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.2 s
 
-[Design guide](../guides/shots/0658/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1885676770/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Location Unavailable Empty Animation” for my current project. Read Shots ID 0658 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/video.mp4. Review guides/shots/0658/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Location Unavailable Empty Animation” for my current project. Look up OpenUI reference 1885676770 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/video.mp4. Review guides/references/1885676770/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ An empathetic and delightful empty state animation featuring a burger mascot on 
 
 </details>
 
-## Entry 0659
+<a id="entry-0659"></a>
+## Entry 1478166566
 
 **Threads Swipe to Like Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.0 s
 
-[Design guide](../guides/shots/0659/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1478166566/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Swipe to Like Interaction” for my current project. Read Shots ID 0659 in library/index/shots.json and inspect library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/video.mp4. Review guides/shots/0659/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Swipe to Like Interaction” for my current project. Look up OpenUI reference 1478166566 in library/index/shots.json and inspect library/by-app/Threads/shots/0659-threads-swipe-to-like-interaction/video.mp4. Review guides/references/1478166566/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ Swiping left on a post card reveals a hidden red heart icon on the left margin. 
 
 </details>
 
-## Entry 0660
+<a id="entry-0660"></a>
+## Entry 1212008500
 
 **Phantom Splash to Welcome**　 ·　 [Play video](../library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4)　 ·　 2000 × 2000　 ·　 2.0 s
 
-[Design guide](../guides/shots/0660/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md)
+[Design guide](../guides/references/1212008500/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Phantom Splash to Welcome” for my current project. Read Shots ID 0660 in library/index/shots.json and inspect library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4. Review guides/shots/0660/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Phantom Splash to Welcome” for my current project. Look up OpenUI reference 1212008500 in library/index/shots.json and inspect library/by-app/Phantom/shots/0660-phantom-splash-to-welcome/video.mp4. Review guides/references/1212008500/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ The interaction begins on a solid purple splash screen featuring the white Phant
 
 </details>
 
-## Entry 0661
+<a id="entry-0661"></a>
+## Entry 1375253622
 
 **Endel Premium Screen Animation**　 ·　 [Play video](../library/by-app/Endel/shots/0661-endel-premium-screen-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/0661/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
+[Design guide](../guides/references/1375253622/DESIGN.md) · [App design](../guides/apps/endel-e9e5e392/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Premium Screen Animation” for my current project. Read Shots ID 0661 in library/index/shots.json and inspect library/by-app/Endel/shots/0661-endel-premium-screen-animation/video.mp4. Review guides/shots/0661/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Endel Premium Screen Animation” for my current project. Look up OpenUI reference 1375253622 in library/index/shots.json and inspect library/by-app/Endel/shots/0661-endel-premium-screen-animation/video.mp4. Review guides/references/1375253622/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ On the Endel Premium paywall screen, a stylized, multi-layered flower illustrati
 
 </details>
 
-## Entry 0666
+<a id="entry-0666"></a>
+## Entry 1840715286
 
 **Marathon Onboarding Start Text Transition**　 ·　 [Play video](../library/by-app/Marathon/shots/0666-marathon-onboarding-start-text-transition/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0666/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
+[Design guide](../guides/references/1840715286/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Onboarding Start Text Transition” for my current project. Read Shots ID 0666 in library/index/shots.json and inspect library/by-app/Marathon/shots/0666-marathon-onboarding-start-text-transition/video.mp4. Review guides/shots/0666/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Onboarding Start Text Transition” for my current project. Look up OpenUI reference 1840715286 in library/index/shots.json and inspect library/by-app/Marathon/shots/0666-marathon-onboarding-start-text-transition/video.mp4. Review guides/references/1840715286/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ This interaction showcases a clean, minimal text transition at the start of an o
 
 </details>
 
-## Entry 0667
+<a id="entry-0667"></a>
+## Entry 1681754380
 
 **Threads Invite Card 3D Spin Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 12.2 s
 
-[Design guide](../guides/shots/0667/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1681754380/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Invite Card 3D Spin Interaction” for my current project. Read Shots ID 0667 in library/index/shots.json and inspect library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/video.mp4. Review guides/shots/0667/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Invite Card 3D Spin Interaction” for my current project. Look up OpenUI reference 1681754380 in library/index/shots.json and inspect library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/video.mp4. Review guides/references/1681754380/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ A premium 3D ticket invite card rotates smoothly in 3D space. The front of the c
 
 </details>
 
-## Entry 0668
+<a id="entry-0668"></a>
+## Entry 1797267961
 
 **Marathon Ratings Hold Swipe Interaction**　 ·　 [Play video](../library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.6 s
 
-[Design guide](../guides/shots/0668/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
+[Design guide](../guides/references/1797267961/DESIGN.md) · [App design](../guides/apps/marathon-cfba05cc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Ratings Hold Swipe Interaction” for my current project. Read Shots ID 0668 in library/index/shots.json and inspect library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/video.mp4. Review guides/shots/0668/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Marathon Ratings Hold Swipe Interaction” for my current project. Look up OpenUI reference 1797267961 in library/index/shots.json and inspect library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/video.mp4. Review guides/references/1797267961/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

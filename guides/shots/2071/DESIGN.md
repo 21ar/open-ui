@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LEGO](../../apps/lego-db1439f4/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-2071)
+[Open UI](../../../README.md) · [LEGO](../../apps/lego-db1439f4/DESIGN.md) · [Prompt](../../../browse/shots-83.md#entry-1385603045)
 
-# Shots 2071 · LEGO Package Address Highlight Interaction
+# Shots 1385603045 · LEGO Package Address Highlight Interaction
 
 [<img src="../../../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/LEGO/shots/2071-lego-package-address-highlight-interaction/video.mp4)
 

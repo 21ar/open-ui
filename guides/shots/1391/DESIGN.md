@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1391)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-28.md#entry-1176022961)
 
-# Shots 1391 · Family Contextual Spinner Move to Sheet Morph Interaction
+# Shots 1176022961 · Family Contextual Spinner Move to Sheet Morph Interaction
 
 [<img src="../../../library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1391-family-contextual-spinner-move-to-sheet-morph-interaction/video.mp4)
 

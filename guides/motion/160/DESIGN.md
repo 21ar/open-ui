@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Likeweiß](../../apps/likewei-52815883/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-160)
+[Open UI](../../../README.md) · [Likeweiß](../../apps/likewei-52815883/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4606717684)
 
-# Motion 160 · Likeweiß by Olssøn Barbieri
+# Motion 4606717684 · Likeweiß by Olssøn Barbieri
 
 [<img src="../../../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/image-1.png" width="260" alt="Reference">](../../../library/by-app/Likewei%C3%9F/motion/160-likeweiss-by-olsson-barbieri/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Desktop FM](../../apps/desktop-fm-dacdcca6/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-043)
+[Open UI](../../../README.md) · [Desktop FM](../../apps/desktop-fm-dacdcca6/DESIGN.md) · [Prompt](../../../browse/appsites.md#entry-3972163748)
 
-# App Sites 043 · Desktop FM 3D Disk Spin Swipe Interaction
+# App Sites 3972163748 · Desktop FM 3D Disk Spin Swipe Interaction
 
 [<img src="../../../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Desktop%20FM/appsites/043-desktop-fm-3d-disk-spin-swipe-interaction/video.mp4)
 

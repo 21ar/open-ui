@@ -1,4 +1,4 @@
-# Shots 1105 · Revolut Graph Trail Load Animation · Poster
+# Shots 1162890713 · Revolut Graph Trail Load Animation · Poster
 
 <img src="../../../library/by-app/Revolut/shots/1105-revolut-graph-trail-load-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1105 · Revolut Graph Trail Load Animation](../../shots/1105/DESIGN.md)
+- Poster · [Shots 1162890713 · Revolut Graph Trail Load Animation](../../references/1162890713/DESIGN.md)
 
 Upon loading the Bitcoin asset page, the price graph animates into view using a progressive draw effect. The orange line chart traces its path from left to right across the horizontal axis, while a subtle gradient fill fades in underneath to anchor the visualization. This system-triggered animation provides a polished way to transition from a loading state to active data visualization, making the data feel freshly fetched and dynamic.
 

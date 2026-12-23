@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Safari](../../apps/safari-424dd456/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-0967)
+[Open UI](../../../README.md) · [Safari](../../apps/safari-424dd456/DESIGN.md) · [Prompt](../../../browse/shots-64.md#entry-1282639889)
 
-# Shots 0967 · Apple Safari Tab Switch Interaction
+# Shots 1282639889 · Apple Safari Tab Switch Interaction
 
 [<img src="../../../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Safari/shots/0967-apple-safari-tab-switch-interaction/video.mp4)
 

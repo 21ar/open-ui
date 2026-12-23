@@ -1,4 +1,4 @@
-# Shots 0573 · Family Creating Wallet Card Animation · Poster
+# Shots 1392622663 · Family Creating Wallet Card Animation · Poster
 
 <img src="../../../library/by-app/Family/shots/0573-family-creating-wallet-card-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0573 · Family Creating Wallet Card Animation](../../shots/0573/DESIGN.md)
+- Poster · [Shots 1392622663 · Family Creating Wallet Card Animation](../../references/1392622663/DESIGN.md)
 
 This onboarding animation begins with a loading state displaying &#x27;Creating Your Wallet&#x27;. A blue cryptographic grid visualization fades in and pulses, representing the creation process. Once complete, the grid fades out, and a vibrant blue wallet card slides up from the bottom with a springy overshoot. Simultaneously, the header text updates to &#x27;Your wallet is ready.&#x27; with a colorful accent on the word &#x27;ready&#x27;.
 

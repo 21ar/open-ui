@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Crouton](../../apps/crouton-2964bdf3/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0205)
+[Open UI](../../../README.md) · [Crouton](../../apps/crouton-2964bdf3/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1925281100)
 
-# Shots 0205 · Crouton Pick Meal Type Menu
+# Shots 1925281100 · Crouton Pick Meal Type Menu
 
 [<img src="../../../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/image-0.png" width="260" alt="Reference">](../../../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4)
 

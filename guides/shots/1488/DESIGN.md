@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [OpenCam](../../apps/opencam-cc653703/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1488)
+[Open UI](../../../README.md) · [OpenCam](../../apps/opencam-cc653703/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1053825272)
 
-# Shots 1488 · OpenCam Allow Permissions Interaction
+# Shots 1053825272 · OpenCam Allow Permissions Interaction
 
 [<img src="../../../library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/OpenCam/shots/1488-opencam-allow-permissions-interaction/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0289)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1951888103)
 
-# Shots 0289 · Monopoly Go Community Chest
+# Shots 1951888103 · Monopoly Go Community Chest
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0289-monopoly-go-community-chest/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0289-monopoly-go-community-chest/video.mp4)
 

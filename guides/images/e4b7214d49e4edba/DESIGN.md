@@ -1,4 +1,4 @@
-# Shots 1672 · Sesame Allow Location Permission Pulse Animation · Poster
+# Shots 1718203181 · Sesame Allow Location Permission Pulse Animation · Poster
 
 <img src="../../../library/by-app/Sesame/shots/1672-sesame-allow-location-permission-pulse-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1672 · Sesame Allow Location Permission Pulse Animation](../../shots/1672/DESIGN.md)
+- Poster · [Shots 1718203181 · Sesame Allow Location Permission Pulse Animation](../../references/1718203181/DESIGN.md)
 
 On the location permission onboarding screen, a small circular button at the bottom displays a pulsing location icon to draw the user&#x27;s attention. The button then smoothly expands horizontally into a wide, pill-shaped &#x27;Allow Location&#x27; button. This transition is fluid, shifting from an icon-only idle state to a clear text-based call-to-action, guiding the user&#x27;s next step in the onboarding flow.
 

@@ -1,4 +1,4 @@
-# Shots 1559 · AllTrails Plan Selection Interaction · Poster
+# Shots 1301484419 · AllTrails Plan Selection Interaction · Poster
 
 <img src="../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1559 · AllTrails Plan Selection Interaction](../../shots/1559/DESIGN.md)
+- Poster · [Shots 1301484419 · AllTrails Plan Selection Interaction](../../references/1301484419/DESIGN.md)
 
 This interaction features a subscription selection screen for AllTrails. Users can toggle between two plans, Peak and Plus, using a tap gesture. Upon selection, the chosen card expands vertically with a smooth morphing animation to reveal a detailed trial timeline, while the previously selected card shrinks. The transition includes a subtle scale effect and a change in border prominence. Below the cards, a feature comparison table is accessible via scrolling, and the entire view can be dismissed with a downward slide or by tapping the close button.
 

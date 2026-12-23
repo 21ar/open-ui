@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Google Home](../../apps/google-home-ca5ed30d/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-0654)
+[Open UI](../../../README.md) · [Google Home](../../apps/google-home-ca5ed30d/DESIGN.md) · [Prompt](../../../browse/shots-18.md#entry-1666018771)
 
-# Shots 0654 · Google Home Plug Device Animation
+# Shots 1666018771 · Google Home Plug Device Animation
 
 [<img src="../../../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/video.mp4)
 

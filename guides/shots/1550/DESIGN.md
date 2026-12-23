@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1550)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1982329639)
 
-# Shots 1550 · Arc Search Gradient Transition on Button Tap Interaction
+# Shots 1982329639 · Arc Search Gradient Transition on Button Tap Interaction
 
 [<img src="../../../library/by-app/Arc%20Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/1550-arc-search-gradient-transition-on-button-tap-interaction/video.mp4)
 

@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Enroute by Tinloof](../../motion/149/DESIGN.md)
+### [Enroute by Tinloof](../../references/4285956144/DESIGN.md)
 
 [<img src="../../../library/by-app/Enroute/motion/149-enroute-by-tinloof/image-2.png" width="184" alt="Reference">](../../../library/by-app/Enroute/motion/149-enroute-by-tinloof/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#000000` `#D3D4D5` `#656565`
 
 ## All examples
 
-- [Motion 149 · Enroute by Tinloof](../../motion/149/DESIGN.md) · [Video](../../../library/by-app/Enroute/motion/149-enroute-by-tinloof/video.mp4)
+- [Motion 4285956144 · Enroute by Tinloof](../../references/4285956144/DESIGN.md) · [Video](../../../library/by-app/Enroute/motion/149-enroute-by-tinloof/video.mp4)

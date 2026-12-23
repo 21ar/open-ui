@@ -1,4 +1,4 @@
-# Shots 1361 · Family Fluid Tab Switch Text Morph Interaction · Poster
+# Shots 1010964595 · Family Fluid Tab Switch Text Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1361-family-fluid-tab-switch-text-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1361 · Family Fluid Tab Switch Text Morph Interaction](../../shots/1361/DESIGN.md)
+- Poster · [Shots 1010964595 · Family Fluid Tab Switch Text Morph Interaction](../../references/1010964595/DESIGN.md)
 
 Tapping between the Tokens and Collectibles tabs triggers a fluid state transition. The active tab label transitions in weight and opacity with spring physics, while the content area crossfades and subtly slides between the token list view and the collectibles empty state grid.
 

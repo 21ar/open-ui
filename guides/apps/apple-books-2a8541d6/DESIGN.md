@@ -8,6 +8,8 @@
 
 Apple Books is a reading app for users to discover and read books and audiobooks. The interactions feature skeuomorphic 3D page flip transitions and menus that collapse into corner buttons.
 
+**OpenUI reference:** 2434745365
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 5.70 s
@@ -16,17 +18,17 @@ Apple (2) · 3D (1) · Button (1) · Drag (1) · Fade (1) · Flick (1) · Flip (
 
 ## Input and response
 
-- [Shots 0804](../../shots/0804/DESIGN.md) · As the user drags across the screen, the page curls and lifts in 3D space, casting realistic shadows on the page beneath.
+- [Shots 1734602785](../../references/1734602785/DESIGN.md) · As the user drags across the screen, the page curls and lifts in 3D space, casting realistic shadows on the page beneath.
 
 ## Patterns to study
 
-### [Apple Books Menu Pop Interaction](../../shots/0807/DESIGN.md)
+### [Apple Books Menu Pop Interaction](../../references/1313653372/DESIGN.md)
 
 [<img src="../../../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4)
 
 When the menu is closed, the multi-layered stacked menu items collapse, shrink, and fade away simultaneously. They gracefully morph and translate towards the bottom-right corner, condensing into a single, compact circular menu icon. The transition is incredibly smooth, utilizing a spring-like easing that makes the complex menu feel lightweight and responsive.
 
-### [Apple Books Page Flip Interaction](../../shots/0804/DESIGN.md)
+### [Apple Books Page Flip Interaction](../../references/1734602785/DESIGN.md)
 
 [<img src="../../../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#3A3129` `#473F37` `#3D352C`
 
 ## All examples
 
-- [Shots 0807 · Apple Books Menu Pop Interaction](../../shots/0807/DESIGN.md) · [Video](../../../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4)
-- [Shots 0804 · Apple Books Page Flip Interaction](../../shots/0804/DESIGN.md) · [Video](../../../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4)
+- [Shots 1313653372 · Apple Books Menu Pop Interaction](../../references/1313653372/DESIGN.md) · [Video](../../../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4)
+- [Shots 1734602785 · Apple Books Page Flip Interaction](../../references/1734602785/DESIGN.md) · [Video](../../../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4)

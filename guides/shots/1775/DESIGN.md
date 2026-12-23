@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1775)
+[Open UI](../../../README.md) · [Blinkit](../../apps/blinkit-723ec402/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1962890251)
 
-# Shots 1775 · Blinkit Secret Santa Match Animation
+# Shots 1962890251 · Blinkit Secret Santa Match Animation
 
 [<img src="../../../library/by-app/Blinkit/shots/1775-blinkit-secret-santa-match-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Blinkit/shots/1775-blinkit-secret-santa-match-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [AliExpress](../../apps/aliexpress-d5268432/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1658)
+[Open UI](../../../README.md) · [AliExpress](../../apps/aliexpress-d5268432/DESIGN.md) · [Prompt](../../../browse/shots-84.md#entry-1219993221)
 
-# Shots 1658 · AliExpress Mystery Box Open Animation
+# Shots 1219993221 · AliExpress Mystery Box Open Animation
 
 [<img src="../../../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/AliExpress/shots/1658-aliexpress-mystery-box-open-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-0893)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-62.md#entry-1601022019)
 
-# Shots 0893 · Duolingo 5 in a Row Thunder Animation
+# Shots 1601022019 · Duolingo 5 in a Row Thunder Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0893-duolingo-5-in-a-row-thunder-animation/video.mp4)
 

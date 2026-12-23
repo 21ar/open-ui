@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-051)
+[Open UI](../../../README.md) · [Aave](../../apps/aave-0df21ad0/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3776165833)
 
-# App Sites 051 · Aave Tab Scale Interaction
+# App Sites 3776165833 · Aave Tab Scale Interaction
 
 [<img src="../../../library/by-app/Aave/appsites/051-aave-tab-scale-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Aave/appsites/051-aave-tab-scale-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# Motion 143 · BMG by Wolff Olins · Poster
+# Motion 4590815740 · BMG by Wolff Olins · Poster
 
 <img src="../../../library/by-app/BMG/motion/143-bmg-by-wolff-olins/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 143 · BMG by Wolff Olins](../../motion/143/DESIGN.md)
+- Poster · [Motion 4590815740 · BMG by Wolff Olins](../../references/4590815740/DESIGN.md)
 
 The motion system utilizes rapid, rhythmic cuts to showcase artist names in diverse typographic styles, often using sliding masks and vertical wipes. The central faceted logo rotates and expands into complex geometric patterns, while physical applications like acoustic foam panels and vinyl record mats emphasize a tactile, music-centric environment.
 

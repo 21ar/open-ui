@@ -1,4 +1,4 @@
-# Shots 1632 · Alma Hold to Accept Goals Interaction · Poster
+# Shots 1598977408 · Alma Hold to Accept Goals Interaction · Poster
 
 <img src="../../../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1632 · Alma Hold to Accept Goals Interaction](../../shots/1632/DESIGN.md)
+- Poster · [Shots 1598977408 · Alma Hold to Accept Goals Interaction](../../references/1598977408/DESIGN.md)
 
 The interaction begins with a smooth scroll through a personalized health goals dashboard featuring colorful bubble graphs. At the bottom, a sticky &#x27;Hold to accept&#x27; button prompts the user. When long-pressed, the entire dashboard content fades out and blurs into a soft, multi-colored gradient background. A large, green success badge with a white checkmark then scales up in the center of the screen with a delightful spring bounce, confirming the user&#x27;s action.
 

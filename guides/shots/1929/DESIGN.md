@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Urban Company](../../apps/urban-company-d48bc040/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1929)
+[Open UI](../../../README.md) · [Urban Company](../../apps/urban-company-d48bc040/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1132914629)
 
-# Shots 1929 · Urban Company Campaign Banner Text Animation
+# Shots 1132914629 · Urban Company Campaign Banner Text Animation
 
 [<img src="../../../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Urban%20Company/shots/1929-urban-company-campaign-banner-text-animation/video.mp4)
 

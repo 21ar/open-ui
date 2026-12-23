@@ -4,7 +4,7 @@
 
 # Solos
 
-[Read DESIGN.md](../guides/apps/solos-29f14a94/DESIGN.md)
+**Reference 2097440625** · [Read DESIGN.md](../guides/references/2097440625/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/video.mp4"><img src="../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-solos-29f14a94.md"><strong>Solos</strong></a><br><a href="../browse/shots-58.md#entry-0759">Solos Intro Sticker Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Solos/shots/0758-solos-tactic-player-controls/video.mp4"><img src="../library/by-app/Solos/shots/0758-solos-tactic-player-controls/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-solos-29f14a94.md"><strong>Solos</strong></a><br><a href="../browse/shots-3.md#entry-0758">Solos Tactic Player Controls</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/video.mp4"><img src="../library/by-app/Solos/shots/0759-solos-intro-sticker-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-solos-29f14a94.md"><strong>Solos</strong></a><br><a href="../browse/shots-58.md#entry-1828518552">Solos Intro Sticker Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Solos/shots/0758-solos-tactic-player-controls/video.mp4"><img src="../library/by-app/Solos/shots/0758-solos-tactic-player-controls/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-solos-29f14a94.md"><strong>Solos</strong></a><br><a href="../browse/shots-3.md#entry-1260626167">Solos Tactic Player Controls</a></td></tr>
 </table>
 

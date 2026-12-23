@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0883)
+[Open UI](../../../README.md) · [Jupiter](../../apps/jupiter-88d1577d/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1162870942)
 
-# Shots 0883 · Jupiter Track All Cards Animation
+# Shots 1162870942 · Jupiter Track All Cards Animation
 
 [<img src="../../../library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Jupiter/shots/0883-jupiter-track-all-cards-animation/video.mp4)
 

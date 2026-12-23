@@ -1,4 +1,4 @@
-# Shots 1436 · CRED All in Jackpot Spin Interaction · Poster
+# Shots 1549141014 · CRED All in Jackpot Spin Interaction · Poster
 
 <img src="../../../library/by-app/CRED/shots/1436-cred-all-in-jackpot-spin-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1436 · CRED All in Jackpot Spin Interaction](../../shots/1436/DESIGN.md)
+- Poster · [Shots 1549141014 · CRED All in Jackpot Spin Interaction](../../references/1549141014/DESIGN.md)
 
 Tapping the main button initiates a 3D slot machine reel spin animation inside a dark purple gamified container. The reels spin vertically with motion blur and snap to a stop on winning icons. Upon completion, gold sparkle particles burst behind the machine and a win modal updates with the awarded coin balance.
 

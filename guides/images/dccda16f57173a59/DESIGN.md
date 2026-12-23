@@ -1,4 +1,4 @@
-# Shots 1753 · ChatGPT Your Year Chat Stats Flip Animation · Poster
+# Shots 1940858377 · ChatGPT Your Year Chat Stats Flip Animation · Poster
 
 <img src="../../../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1753 · ChatGPT Your Year Chat Stats Flip Animation](../../shots/1753/DESIGN.md)
+- Poster · [Shots 1940858377 · ChatGPT Your Year Chat Stats Flip Animation](../../references/1940858377/DESIGN.md)
 
 Six circular cards featuring the ChatGPT logo flip in a staggered sequence to reveal personalized usage statistics. The 3D rotation features a subtle spring bounce upon completion, creating an engaging recap experience.
 

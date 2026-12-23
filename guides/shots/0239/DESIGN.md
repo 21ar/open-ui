@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-0239)
+[Open UI](../../../README.md) · [Mindllama](../../apps/mindllama-920d3943/DESIGN.md) · [Prompt](../../../browse/shots-8.md#entry-1732880135)
 
-# Shots 0239 · Mindllama Streak
+# Shots 1732880135 · Mindllama Streak
 
 [<img src="../../../library/by-app/Mindllama/shots/0239-mindllama-streak/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mindllama/shots/0239-mindllama-streak/video.mp4)
 

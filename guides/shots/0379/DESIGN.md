@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Freeletics](../../apps/freeletics-289e60cb/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0379)
+[Open UI](../../../README.md) · [Freeletics](../../apps/freeletics-289e60cb/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1594197565)
 
-# Shots 0379 · Freeletics Stats Text Animation
+# Shots 1594197565 · Freeletics Stats Text Animation
 
 [<img src="../../../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Freeletics/shots/0379-freeletics-stats-text-animation/video.mp4)
 

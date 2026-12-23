@@ -4,7 +4,7 @@
 
 # Offsuit
 
-[Read DESIGN.md](../guides/apps/offsuit-b66f1589/DESIGN.md)
+**Reference 2201605102** · [Read DESIGN.md](../guides/references/2201605102/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/video.mp4"><img src="../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-offsuit-b66f1589.md"><strong>Offsuit</strong></a><br><a href="../browse/shots-85.md#entry-0058">Offsuit Stake Buy In Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/video.mp4"><img src="../library/by-app/Offsuit/shots/0058-offsuit-stake-buy-in-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-offsuit-b66f1589.md"><strong>Offsuit</strong></a><br><a href="../browse/shots-85.md#entry-1196949270">Offsuit Stake Buy In Slider</a></td></tr>
 </table>
 

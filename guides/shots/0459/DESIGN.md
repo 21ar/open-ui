@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0459)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1657347007)
 
-# Shots 0459 · Spotify for Podcasters Splash
+# Shots 1657347007 · Spotify for Podcasters Splash
 
 [<img src="../../../library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/0459-spotify-for-podcasters-splash/video.mp4)
 

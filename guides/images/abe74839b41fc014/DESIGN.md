@@ -1,4 +1,4 @@
-# Shots 0958 · Remy AI Health Permission Animation · Poster
+# Shots 1487648601 · Remy AI Health Permission Animation · Poster
 
 <img src="../../../library/by-app/Remy%20AI/shots/0958-remy-ai-health-permission-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0958 · Remy AI Health Permission Animation](../../shots/0958/DESIGN.md)
+- Poster · [Shots 1487648601 · Remy AI Health Permission Animation](../../references/1487648601/DESIGN.md)
 
 The interaction begins in a chat interface where a mascot, represented by two glowing white circular eyes, guides the user. Upon tapping to start the Apple Health analysis, the chat fades out, and a bottom sheet slides up. The mascot&#x27;s eyes blink and briefly show a protective shield outline to emphasize privacy. When the user initiates the permission flow, the eyes scale down and move to the top of the screen while a simulated iOS Health permission modal appears. Tapping &#x27;Turn on all&#x27; triggers a staggered, sequential activation of the permission toggles, which then morphs into a success state with a green checkmark.
 

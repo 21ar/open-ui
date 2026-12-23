@@ -8,6 +8,8 @@
 
 Asana helps teams and individuals manage projects and track tasks across devices. The app uses playful sticker pickers, celebratory mascot animations, and auto-playing carousels during onboarding.
 
+**OpenUI reference:** 2064962586
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 10.18 s
@@ -16,25 +18,25 @@ Illustration (4) · Slide (3) · Tap (3) · Bottom Sheet (2) · Button (2) · Ca
 
 ## Input and response
 
-- [Shots 0309](../../shots/0309/DESIGN.md) · Upon tapping the checkbox to complete a milestone task, a colorful unicorn mascot with a rainbow trail emerges from the bottom of the screen.
-- [Shots 0315](../../shots/0315/DESIGN.md) · Tapping the primary button on this success card triggers a smooth height collapse, sliding the rest of the home screen content upwards into its final position.
-- [Shots 0362](../../shots/0362/DESIGN.md) · The grid scrolls smoothly, maintaining high-fidelity rendering for each animated element.
+- [Shots 1799135501](../../references/1799135501/DESIGN.md) · Upon tapping the checkbox to complete a milestone task, a colorful unicorn mascot with a rainbow trail emerges from the bottom of the screen.
+- [Shots 1872003996](../../references/1872003996/DESIGN.md) · Tapping the primary button on this success card triggers a smooth height collapse, sliding the rest of the home screen content upwards into its final position.
+- [Shots 1394493437](../../references/1394493437/DESIGN.md) · The grid scrolls smoothly, maintaining high-fidelity rendering for each animated element.
 
 ## Patterns to study
 
-### [Asana Get Started Checkpoints](../../shots/0315/DESIGN.md)
+### [Asana Get Started Checkpoints](../../references/1872003996/DESIGN.md)
 
 [<img src="../../../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/image-0.png" width="184" alt="Reference">](../../../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4)
 
 Upon completing the final onboarding task, a celebratory unicorn mascot flies across the screen with a rainbow trail. The checklist card then crossfades and morphs into a purple success card. Tapping the primary button on this success card triggers a smooth height collapse, sliding the rest of the home screen content upwards into its final position.
 
-### [Asana Onboarding](../../shots/0308/DESIGN.md)
+### [Asana Onboarding](../../references/1207462652/DESIGN.md)
 
 [<img src="../../../library/by-app/Asana/shots/0308-asana-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4)
 
 The onboarding flow guides users through Asana&#x27;s value propositions using an auto-playing slideshow. The first slide features list items that check off, triggering playful, bouncy character illustrations that scale up and down. The transition to the second slide slides the device frame out while bringing in a new screen where tasks slide up in a staggered sequence. The final slide morphs the mobile device frame into a wider web browser layout, expanding cards outward while abstract background shapes shift in a parallax motion to create depth.
 
-### [Asana Animated Emoji in Comments](../../shots/0362/DESIGN.md)
+### [Asana Animated Emoji in Comments](../../references/1394493437/DESIGN.md)
 
 [<img src="../../../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/image-0.png" width="184" alt="Reference">](../../../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4)
 
@@ -52,7 +54,7 @@ Frequently sampled colors across the clips include `#FDFBFE` `#DDD8D7` `#FAF5F6`
 
 ## All examples
 
-- [Shots 0362 · Asana Animated Emoji in Comments](../../shots/0362/DESIGN.md) · [Video](../../../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4)
-- [Shots 0315 · Asana Get Started Checkpoints](../../shots/0315/DESIGN.md) · [Video](../../../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4)
-- [Shots 0309 · Asana Task Done Unicorn](../../shots/0309/DESIGN.md) · [Video](../../../library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4)
-- [Shots 0308 · Asana Onboarding](../../shots/0308/DESIGN.md) · [Video](../../../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4)
+- [Shots 1394493437 · Asana Animated Emoji in Comments](../../references/1394493437/DESIGN.md) · [Video](../../../library/by-app/Asana/shots/0362-asana-animated-emoji-in-comments/video.mp4)
+- [Shots 1872003996 · Asana Get Started Checkpoints](../../references/1872003996/DESIGN.md) · [Video](../../../library/by-app/Asana/shots/0315-asana-get-started-checkpoints/video.mp4)
+- [Shots 1799135501 · Asana Task Done Unicorn](../../references/1799135501/DESIGN.md) · [Video](../../../library/by-app/Asana/shots/0309-asana-task-done-unicorn/video.mp4)
+- [Shots 1207462652 · Asana Onboarding](../../references/1207462652/DESIGN.md) · [Video](../../../library/by-app/Asana/shots/0308-asana-onboarding/video.mp4)

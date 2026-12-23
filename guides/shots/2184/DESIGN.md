@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Atlas](../../apps/atlas-8bd28d90/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-2184)
+[Open UI](../../../README.md) · [Atlas](../../apps/atlas-8bd28d90/DESIGN.md) · [Prompt](../../../browse/shots-82.md#entry-1405436630)
 
-# Shots 2184 · Atlas Intro 3D Animation
+# Shots 1405436630 · Atlas Intro 3D Animation
 
 [<img src="../../../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Atlas/shots/2184-atlas-intro-3d-animation/video.mp4)
 

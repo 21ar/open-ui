@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Hostelworld](../../apps/hostelworld-a2c5e535/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1809)
+[Open UI](../../../README.md) · [Hostelworld](../../apps/hostelworld-a2c5e535/DESIGN.md) · [Prompt](../../../browse/shots-87.md#entry-1802647242)
 
-# Shots 1809 · Hostelworld Notification Arrow Pop Animation
+# Shots 1802647242 · Hostelworld Notification Arrow Pop Animation
 
 [<img src="../../../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Hostelworld/shots/1809-hostelworld-notification-arrow-pop-animation/video.mp4)
 

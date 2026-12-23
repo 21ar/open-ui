@@ -1,4 +1,4 @@
-# Shots 1790 · Duolingo Happy Mascot Animation · Poster
+# Shots 1066664730 · Duolingo Happy Mascot Animation · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/1790-duolingo-happy-mascot-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1790 · Duolingo Happy Mascot Animation](../../shots/1790/DESIGN.md)
+- Poster · [Shots 1066664730 · Duolingo Happy Mascot Animation](../../references/1066664730/DESIGN.md)
 
 When the user successfully completes a puzzle, the mascot character dynamically transitions from a neutral state to an ecstatic, blushing pose. The character&#x27;s body squashes and stretches with bouncy spring physics, while his hands fly up to his face. Simultaneously, a green success banner slides up from the bottom of the screen, a combo badge fades in at the top, and the progress bar advances. The mascot&#x27;s animated reaction provides instant, delightful positive reinforcement.
 

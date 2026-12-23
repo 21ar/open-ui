@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1108)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1667894422)
 
-# Shots 1108 · Revolut Graph Glow Drag Interaction
+# Shots 1667894422 · Revolut Graph Glow Drag Interaction
 
 [<img src="../../../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/video.mp4)
 

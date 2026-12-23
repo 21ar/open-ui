@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/video.mp4"><img src="../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-sequence-5c8f4e0e.md"><strong>Sequence</strong></a><br><a href="../browse/appsites-2.md#entry-014">Sequence Polaroid Photos Expand Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/video.mp4"><img src="../library/by-app/Sequence/appsites/014-sequence-polaroid-photos-expand-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-sequence-5c8f4e0e.md"><strong>Sequence</strong></a><br><a href="../browse/appsites-2.md#entry-3141988644">Sequence Polaroid Photos Expand Interaction</a></td></tr>
 </table>
 

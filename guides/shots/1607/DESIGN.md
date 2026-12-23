@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1607)
+[Open UI](../../../README.md) · [Revolut](../../apps/revolut-36d4b291/DESIGN.md) · [Prompt](../../../browse/shots-90.md#entry-1329335136)
 
-# Shots 1607 · Revolut RevPoints Circular Slider Interaction
+# Shots 1329335136 · Revolut RevPoints Circular Slider Interaction
 
 [<img src="../../../library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Revolut/shots/1607-revolut-revpoints-circular-slider-interaction/video.mp4)
 

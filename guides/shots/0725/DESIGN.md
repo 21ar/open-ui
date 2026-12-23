@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-0725)
+[Open UI](../../../README.md) · [Queue · Podcasts](../../apps/queue-podcasts-6a129e82/DESIGN.md) · [Prompt](../../../browse/shots-57.md#entry-1411541574)
 
-# Shots 0725 · Queue Podcast Detail Sheet Scroll
+# Shots 1411541574 · Queue Podcast Detail Sheet Scroll
 
 [<img src="../../../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/image-0.png" width="260" alt="Reference">](../../../library/by-app/Queue/shots/0725-queue-podcast-detail-sheet-scroll/video.mp4)
 

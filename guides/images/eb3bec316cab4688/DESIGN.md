@@ -1,4 +1,4 @@
-# Shots 1186 · Stompers Bottom Sheet Onboarding · Poster
+# Shots 1135615911 · Stompers Bottom Sheet Onboarding · Poster
 
 <img src="../../../library/by-app/Stompers/shots/1186-stompers-bottom-sheet-onboarding/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1186 · Stompers Bottom Sheet Onboarding](../../shots/1186/DESIGN.md)
+- Poster · [Shots 1135615911 · Stompers Bottom Sheet Onboarding](../../references/1135615911/DESIGN.md)
 
 This onboarding flow is presented inside a bottom sheet overlaying the main app interface. Tapping the &#x27;Next&#x27; button triggers a horizontal slide transition for the comic-style illustrations, accompanied by crossfading text descriptions. Upon reaching the final step, the button text changes to &#x27;Let&#x27;s go!&#x27;. Tapping this dismisses the bottom sheet by sliding it downwards off the screen, seamlessly revealing the active, gamified step-tracking map underneath.
 

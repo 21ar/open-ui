@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Yazio](../../apps/yazio-ff6e02ae/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-039)
+[Open UI](../../../README.md) · [Yazio](../../apps/yazio-ff6e02ae/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4237786072)
 
-# Motion 039 · Yazio by Koto
+# Motion 4237786072 · Yazio by Koto
 
 [<img src="../../../library/by-app/Yazio/motion/039-yazio-by-koto/image-2.png" width="260" alt="Reference">](../../../library/by-app/Yazio/motion/039-yazio-by-koto/video.mp4)
 

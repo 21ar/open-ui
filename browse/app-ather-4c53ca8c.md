@@ -4,7 +4,7 @@
 
 # Ather
 
-[Read DESIGN.md](../guides/apps/ather-4c53ca8c/DESIGN.md)
+**Reference 2467381145** · [Read DESIGN.md](../guides/references/2467381145/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ather/shots/0029-ather-tutorial/video.mp4"><img src="../library/by-app/Ather/shots/0029-ather-tutorial/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ather-4c53ca8c.md"><strong>Ather</strong></a><br><a href="../browse/shots-38.md#entry-0029">Ather Tutorial</a></td><td width="33%" valign="top"><a href="../library/by-app/Ather/shots/0028-ather-splash/video.mp4"><img src="../library/by-app/Ather/shots/0028-ather-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ather-4c53ca8c.md"><strong>Ather</strong></a><br><a href="../browse/shots-38.md#entry-0028">Ather Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ather/shots/0029-ather-tutorial/video.mp4"><img src="../library/by-app/Ather/shots/0029-ather-tutorial/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ather-4c53ca8c.md"><strong>Ather</strong></a><br><a href="../browse/shots-38.md#entry-1181002554">Ather Tutorial</a></td><td width="33%" valign="top"><a href="../library/by-app/Ather/shots/0028-ather-splash/video.mp4"><img src="../library/by-app/Ather/shots/0028-ather-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-ather-4c53ca8c.md"><strong>Ather</strong></a><br><a href="../browse/shots-38.md#entry-1094543957">Ather Splash</a></td></tr>
 </table>
 

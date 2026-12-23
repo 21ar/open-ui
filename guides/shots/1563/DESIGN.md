@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1563)
+[Open UI](../../../README.md) · [GO Club](../../apps/go-club-e1720e84/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1985160189)
 
-# Shots 1563 · GO Club AI Plan Creation Dots Animation
+# Shots 1985160189 · GO Club AI Plan Creation Dots Animation
 
 [<img src="../../../library/by-app/GO%20Club/shots/1563-go-club-ai-plan-creation-dots-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/GO%20Club/shots/1563-go-club-ai-plan-creation-dots-animation/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [World Clock](../../apps/world-clock-70dae520/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-0475)
+[Open UI](../../../README.md) · [World Clock](../../apps/world-clock-70dae520/DESIGN.md) · [Prompt](../../../browse/shots-32.md#entry-1701804999)
 
-# Shots 0475 · Apple World Clock Time Scroll
+# Shots 1701804999 · Apple World Clock Time Scroll
 
 [<img src="../../../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/image-0.png" width="260" alt="Reference">](../../../library/by-app/World%20Clock/shots/0475-apple-world-clock-time-scroll/video.mp4)
 

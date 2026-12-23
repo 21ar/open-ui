@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0564)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1653666622)
 
-# Shots 0564 · Lake Journal Card Revel Animation
+# Shots 1653666622 · Lake Journal Card Revel Animation
 
 [<img src="../../../library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/0564-lake-journal-card-revel-animation/video.mp4)
 

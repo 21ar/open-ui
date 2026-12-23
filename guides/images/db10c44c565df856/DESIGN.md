@@ -1,4 +1,4 @@
-# Shots 1135 · Unfold Intro Animation · Poster
+# Shots 1342226747 · Unfold Intro Animation · Poster
 
 <img src="../../../library/by-app/Unfold/shots/1135-unfold-intro-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1135 · Unfold Intro Animation](../../shots/1135/DESIGN.md)
+- Poster · [Shots 1342226747 · Unfold Intro Animation](../../references/1342226747/DESIGN.md)
 
 The onboarding screen starts with a dark purple background featuring a metallic, reflective 3D logo surrounded by subtle floating particles. Automatically, the logo scales up and fades away, acting as a portal that reveals a dense, multi-layered collage of cards and images. These cards burst forward from the center, scaling up and spreading across the screen with a staggered, parallax effect. Once in place, they continue to drift and float gently in 3D space, creating a rich, living background while the onboarding text and buttons remain static and legible in the foreground.
 

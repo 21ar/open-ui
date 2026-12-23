@@ -1,4 +1,4 @@
-# Shots 1656 · Thru Connect Apple Health Mascot Walk Animation · Poster
+# Shots 1303534044 · Thru Connect Apple Health Mascot Walk Animation · Poster
 
 <img src="../../../library/by-app/Thru/shots/1656-thru-connect-apple-health-mascot-walk-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1656 · Thru Connect Apple Health Mascot Walk Animation](../../shots/1656/DESIGN.md)
+- Poster · [Shots 1303534044 · Thru Connect Apple Health Mascot Walk Animation](../../references/1303534044/DESIGN.md)
 
 On this onboarding screen for the &#x27;thru&#x27; app, a circular frame contains a pixel-art mascot walking in place. The background within the circle smoothly crossfades between different outdoor environments, a waterfall, a mountain sunset, a serene lake, and a snowy meadow. This looping idle animation visually represents the concept of a &#x27;thru-hike&#x27; and daily movement, encouraging the user to tap the &#x27;Connect Apple Health&#x27; button below.
 

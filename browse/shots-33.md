@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/video.mp4"><img src="../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-prisma-b8b9e012.md"><strong>Prisma</strong></a><br><a href="../browse/shots-33.md#entry-0365">Prisma Magic Avatars Intro Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0319-amie-pricing/video.mp4"><img src="../library/by-app/Amie/shots/0319-amie-pricing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-33.md#entry-0319">Amie Pricing</a></td><td width="33%" valign="top"><a href="../library/by-app/Super/shots/0302-super-story-download-progress/video.mp4"><img src="../library/by-app/Super/shots/0302-super-story-download-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-super-f6889fc9.md"><strong>Super</strong></a><br><a href="../browse/shots-33.md#entry-0302">Super Story Download Progress</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0300-supersonic-hold-to-stop-interaction/video.mp4"><img src="../library/by-app/Supersonic/shots/0300-supersonic-hold-to-stop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-33.md#entry-0300">Supersonic Hold to Stop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0260-nike-run-club-achievements/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0260-nike-run-club-achievements/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-33.md#entry-0260">Nike Run Club Achievements</a></td><td width="33%" valign="top"><a href="../library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/video.mp4"><img src="../library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shazam-dc3fb878.md"><strong>Shazam</strong></a><br><a href="../browse/shots-33.md#entry-0232">Shazam Dynamic Island Listening</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-33.md#entry-2150">Airbnb Gift Feature Intro Card Split Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2141-runmo-readiness-meter-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2141-runmo-readiness-meter-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-33.md#entry-2141">Runmo Readiness Meter Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/video.mp4"><img src="../library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-33.md#entry-2121">CRED Printing Tickets Shuffle Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-33.md#entry-2118">Revolut RevPoints Feature Coachmark Border Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-33.md#entry-2083">Duolingo Family Plan Free Super Comparison Table Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/video.mp4"><img src="../library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-33.md#entry-2075">District Spiderman Movie Feature Interstitial Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/video.mp4"><img src="../library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-33.md#entry-2072">Apple Music Share Audio Devices Swipe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/video.mp4"><img src="../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-33.md#entry-0208">Mindllama Mindful Reminders</a></td><td width="33%" valign="top"><a href="../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/video.mp4"><img src="../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-claude-f60dab43.md"><strong>Claude</strong></a><br><a href="../browse/shots-33.md#entry-2055">Claude Voice Selection Border Pulse Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-33.md#entry-2049">Opal Code Copied Text Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/2019-pool-importing-screenshots-animation/video.mp4"><img src="../library/by-app/Pool/shots/2019-pool-importing-screenshots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-33.md#entry-2019">Pool Importing Screenshots Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/video.mp4"><img src="../library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-33.md#entry-2008">Pool Widgets Size Swipe Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4"><img src="../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pico-cam-dfdc3016.md"><strong>Pico Cam</strong></a><br><a href="../browse/shots-33.md#entry-2007">Pico Cam Shake and Swipe Coach Mark Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/video.mp4"><img src="../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spark-85f5955f.md"><strong>Spark</strong></a><br><a href="../browse/shots-33.md#entry-1997">Spark Correct Card Slide Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/video.mp4"><img src="../library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-33.md#entry-1991">Grok Tool Connected Pulse Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-33.md#entry-1980">Duolingo Duo Cup Suit Reveal Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/video.mp4"><img src="../library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-33.md#entry-1970">Pool Duck Mascot Gyro Floating Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-33.md#entry-1962">Instagram Instant Feature Coachmark Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/video.mp4"><img src="../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-prisma-b8b9e012.md"><strong>Prisma</strong></a><br><a href="../browse/shots-33.md#entry-1834839935">Prisma Magic Avatars Intro Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Amie/shots/0319-amie-pricing/video.mp4"><img src="../library/by-app/Amie/shots/0319-amie-pricing/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-amie-d9d84d01.md"><strong>Amie</strong></a><br><a href="../browse/shots-33.md#entry-1541978559">Amie Pricing</a></td><td width="33%" valign="top"><a href="../library/by-app/Super/shots/0302-super-story-download-progress/video.mp4"><img src="../library/by-app/Super/shots/0302-super-story-download-progress/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-super-f6889fc9.md"><strong>Super</strong></a><br><a href="../browse/shots-33.md#entry-1803585588">Super Story Download Progress</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Supersonic/shots/0300-supersonic-hold-to-stop-interaction/video.mp4"><img src="../library/by-app/Supersonic/shots/0300-supersonic-hold-to-stop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-supersonic-e19b5304.md"><strong>Supersonic</strong></a><br><a href="../browse/shots-33.md#entry-1191720531">Supersonic Hold to Stop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike%20Run%20Club/shots/0260-nike-run-club-achievements/video.mp4"><img src="../library/by-app/Nike%20Run%20Club/shots/0260-nike-run-club-achievements/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-run-club-5dfab6be.md"><strong>Nike Run Club</strong></a><br><a href="../browse/shots-33.md#entry-1355925763">Nike Run Club Achievements</a></td><td width="33%" valign="top"><a href="../library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/video.mp4"><img src="../library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-shazam-dc3fb878.md"><strong>Shazam</strong></a><br><a href="../browse/shots-33.md#entry-1361995344">Shazam Dynamic Island Listening</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/video.mp4"><img src="../library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-33.md#entry-1238029878">Airbnb Gift Feature Intro Card Split Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Runmo/shots/2141-runmo-readiness-meter-interaction/video.mp4"><img src="../library/by-app/Runmo/shots/2141-runmo-readiness-meter-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-runmo-faf98baf.md"><strong>Runmo</strong></a><br><a href="../browse/shots-33.md#entry-1170541626">Runmo Readiness Meter Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/video.mp4"><img src="../library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-33.md#entry-1719717383">CRED Printing Tickets Shuffle Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/video.mp4"><img src="../library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-revolut-36d4b291.md"><strong>Revolut</strong></a><br><a href="../browse/shots-33.md#entry-1928142439">Revolut RevPoints Feature Coachmark Border Pulse Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-33.md#entry-1601675989">Duolingo Family Plan Free Super Comparison Table Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/video.mp4"><img src="../library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-district-c0cb139c.md"><strong>District</strong></a><br><a href="../browse/shots-33.md#entry-1950248049">District Spiderman Movie Feature Interstitial Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/video.mp4"><img src="../library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-music-131260cb.md"><strong>Music</strong></a><br><a href="../browse/shots-33.md#entry-1906697064">Apple Music Share Audio Devices Swipe Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/video.mp4"><img src="../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mindllama-920d3943.md"><strong>Mindllama</strong></a><br><a href="../browse/shots-33.md#entry-1813268301">Mindllama Mindful Reminders</a></td><td width="33%" valign="top"><a href="../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/video.mp4"><img src="../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-claude-f60dab43.md"><strong>Claude</strong></a><br><a href="../browse/shots-33.md#entry-1337818283">Claude Voice Selection Border Pulse Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/video.mp4"><img src="../library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opal-13dc0b64.md"><strong>Opal</strong></a><br><a href="../browse/shots-33.md#entry-1138196736">Opal Code Copied Text Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/2019-pool-importing-screenshots-animation/video.mp4"><img src="../library/by-app/Pool/shots/2019-pool-importing-screenshots-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-33.md#entry-1423415002">Pool Importing Screenshots Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/video.mp4"><img src="../library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-33.md#entry-1649654424">Pool Widgets Size Swipe Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4"><img src="../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pico-cam-dfdc3016.md"><strong>Pico Cam</strong></a><br><a href="../browse/shots-33.md#entry-1349404486">Pico Cam Shake and Swipe Coach Mark Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/video.mp4"><img src="../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-spark-85f5955f.md"><strong>Spark</strong></a><br><a href="../browse/shots-33.md#entry-1343942209">Spark Correct Card Slide Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/video.mp4"><img src="../library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-33.md#entry-1256782441">Grok Tool Connected Pulse Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-33.md#entry-1363214394">Duolingo Duo Cup Suit Reveal Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/video.mp4"><img src="../library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pool-77862741.md"><strong>Pool</strong></a><br><a href="../browse/shots-33.md#entry-1041843802">Pool Duck Mascot Gyro Floating Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/video.mp4"><img src="../library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-instagram-5721bbef.md"><strong>Instagram</strong></a><br><a href="../browse/shots-33.md#entry-1856153517">Instagram Instant Feature Coachmark Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [30](shots-30.md)　 [31](shots-31.md)　 [32](shots-32.md)　 **33**　 [34](shots-34.md)　 [35](shots-35.md)　 [36](shots-36.md)　 [91](shots-91.md)
 
-## Entry 0365
+<a id="entry-0365"></a>
+## Entry 1834839935
 
 **Prisma Magic Avatars Intro Sheet**　 ·　 [Play video](../library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0365/DESIGN.md) · [App design](../guides/apps/prisma-b8b9e012/DESIGN.md)
+[Design guide](../guides/references/1834839935/DESIGN.md) · [App design](../guides/apps/prisma-b8b9e012/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Prisma Magic Avatars Intro Sheet” for my current project. Read Shots ID 0365 in library/index/shots.json and inspect library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/video.mp4. Review guides/shots/0365/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Prisma Magic Avatars Intro Sheet” for my current project. Look up OpenUI reference 1834839935 in library/index/shots.json and inspect library/by-app/Prisma/shots/0365-prisma-magic-avatars-intro-sheet/video.mp4. Review guides/references/1834839935/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ This interaction showcases an automated onboarding or feature introduction seque
 
 </details>
 
-## Entry 0319
+<a id="entry-0319"></a>
+## Entry 1541978559
 
 **Amie Pricing**　 ·　 [Play video](../library/by-app/Amie/shots/0319-amie-pricing/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/0319/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
+[Design guide](../guides/references/1541978559/DESIGN.md) · [App design](../guides/apps/amie-d9d84d01/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Pricing” for my current project. Read Shots ID 0319 in library/index/shots.json and inspect library/by-app/Amie/shots/0319-amie-pricing/video.mp4. Review guides/shots/0319/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Amie Pricing” for my current project. Look up OpenUI reference 1541978559 in library/index/shots.json and inspect library/by-app/Amie/shots/0319-amie-pricing/video.mp4. Review guides/references/1541978559/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Upon tapping the bottom sheet peek at the bottom of the screen, the container sm
 
 </details>
 
-## Entry 0302
+<a id="entry-0302"></a>
+## Entry 1803585588
 
 **Super Story Download Progress**　 ·　 [Play video](../library/by-app/Super/shots/0302-super-story-download-progress/video.mp4)　 ·　 2000 × 2000　 ·　 19.1 s
 
-[Design guide](../guides/shots/0302/DESIGN.md) · [App design](../guides/apps/super-f6889fc9/DESIGN.md)
+[Design guide](../guides/references/1803585588/DESIGN.md) · [App design](../guides/apps/super-f6889fc9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Super Story Download Progress” for my current project. Read Shots ID 0302 in library/index/shots.json and inspect library/by-app/Super/shots/0302-super-story-download-progress/video.mp4. Review guides/shots/0302/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Super Story Download Progress” for my current project. Look up OpenUI reference 1803585588 in library/index/shots.json and inspect library/by-app/Super/shots/0302-super-story-download-progress/video.mp4. Review guides/references/1803585588/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ The interaction begins on a grid of vibrant story cards. Tapping a card initiate
 
 </details>
 
-## Entry 0300
+<a id="entry-0300"></a>
+## Entry 1191720531
 
 **Supersonic Hold to Stop Interaction**　 ·　 [Play video](../library/by-app/Supersonic/shots/0300-supersonic-hold-to-stop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/0300/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
+[Design guide](../guides/references/1191720531/DESIGN.md) · [App design](../guides/apps/supersonic-e19b5304/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Hold to Stop Interaction” for my current project. Read Shots ID 0300 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0300-supersonic-hold-to-stop-interaction/video.mp4. Review guides/shots/0300/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Supersonic Hold to Stop Interaction” for my current project. Look up OpenUI reference 1191720531 in library/index/shots.json and inspect library/by-app/Supersonic/shots/0300-supersonic-hold-to-stop-interaction/video.mp4. Review guides/references/1191720531/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ When the user presses and holds the stop button, a circular progress ring draws 
 
 </details>
 
-## Entry 0260
+<a id="entry-0260"></a>
+## Entry 1355925763
 
 **Nike Run Club Achievements**　 ·　 [Play video](../library/by-app/Nike%20Run%20Club/shots/0260-nike-run-club-achievements/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/0260/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
+[Design guide](../guides/references/1355925763/DESIGN.md) · [App design](../guides/apps/nike-run-club-5dfab6be/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Achievements” for my current project. Read Shots ID 0260 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0260-nike-run-club-achievements/video.mp4. Review guides/shots/0260/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Nike Run Club Achievements” for my current project. Look up OpenUI reference 1355925763 in library/index/shots.json and inspect library/by-app/Nike Run Club/shots/0260-nike-run-club-achievements/video.mp4. Review guides/references/1355925763/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ In the Nike Run Club app, tapping an achievement card from a horizontal carousel
 
 </details>
 
-## Entry 0232
+<a id="entry-0232"></a>
+## Entry 1361995344
 
 **Shazam Dynamic Island Listening**　 ·　 [Play video](../library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/video.mp4)　 ·　 2000 × 2000　 ·　 5.8 s
 
-[Design guide](../guides/shots/0232/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
+[Design guide](../guides/references/1361995344/DESIGN.md) · [App design](../guides/apps/shazam-dc3fb878/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shazam Dynamic Island Listening” for my current project. Read Shots ID 0232 in library/index/shots.json and inspect library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/video.mp4. Review guides/shots/0232/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Shazam Dynamic Island Listening” for my current project. Look up OpenUI reference 1361995344 in library/index/shots.json and inspect library/by-app/Shazam/shots/0232-shazam-dynamic-island-listening/video.mp4. Review guides/references/1361995344/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ While Shazam listens in the background, the Dynamic Island displays an active st
 
 </details>
 
-## Entry 2150
+<a id="entry-2150"></a>
+## Entry 1238029878
 
 **Airbnb Gift Feature Intro Card Split Interaction**　 ·　 [Play video](../library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 1.2 s
 
-[Design guide](../guides/shots/2150/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1238029878/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Gift Feature Intro Card Split Interaction” for my current project. Read Shots ID 2150 in library/index/shots.json and inspect library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/video.mp4. Review guides/shots/2150/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Gift Feature Intro Card Split Interaction” for my current project. Look up OpenUI reference 1238029878 in library/index/shots.json and inspect library/by-app/Airbnb/shots/2150-airbnb-gift-feature-intro-card-split-interaction/video.mp4. Review guides/references/1238029878/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ On loading the gift card intro screen, a compact stack of illustrated cards spli
 
 </details>
 
-## Entry 2141
+<a id="entry-2141"></a>
+## Entry 1170541626
 
 **Runmo Readiness Meter Interaction**　 ·　 [Play video](../library/by-app/Runmo/shots/2141-runmo-readiness-meter-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.6 s
 
-[Design guide](../guides/shots/2141/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
+[Design guide](../guides/references/1170541626/DESIGN.md) · [App design](../guides/apps/runmo-faf98baf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Readiness Meter Interaction” for my current project. Read Shots ID 2141 in library/index/shots.json and inspect library/by-app/Runmo/shots/2141-runmo-readiness-meter-interaction/video.mp4. Review guides/shots/2141/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Runmo Readiness Meter Interaction” for my current project. Look up OpenUI reference 1170541626 in library/index/shots.json and inspect library/by-app/Runmo/shots/2141-runmo-readiness-meter-interaction/video.mp4. Review guides/references/1170541626/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ On the readiness screen, a dark-themed semi-circular gauge features an animated 
 
 </details>
 
-## Entry 2121
+<a id="entry-2121"></a>
+## Entry 1719717383
 
 **CRED Printing Tickets Shuffle Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.8 s
 
-[Design guide](../guides/shots/2121/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1719717383/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Printing Tickets Shuffle Interaction” for my current project. Read Shots ID 2121 in library/index/shots.json and inspect library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/video.mp4. Review guides/shots/2121/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Printing Tickets Shuffle Interaction” for my current project. Look up OpenUI reference 1719717383 in library/index/shots.json and inspect library/by-app/CRED/shots/2121-cred-printing-tickets-shuffle-interaction/video.mp4. Review guides/references/1719717383/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ Upon completing a ticket transaction on CRED, the primary action button transiti
 
 </details>
 
-## Entry 2118
+<a id="entry-2118"></a>
+## Entry 1928142439
 
 **Revolut RevPoints Feature Coachmark Border Pulse Interaction**　 ·　 [Play video](../library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 11.8 s
 
-[Design guide](../guides/shots/2118/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
+[Design guide](../guides/references/1928142439/DESIGN.md) · [App design](../guides/apps/revolut-36d4b291/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut RevPoints Feature Coachmark Border Pulse Interaction” for my current project. Read Shots ID 2118 in library/index/shots.json and inspect library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/video.mp4. Review guides/shots/2118/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Revolut RevPoints Feature Coachmark Border Pulse Interaction” for my current project. Look up OpenUI reference 1928142439 in library/index/shots.json and inspect library/by-app/Revolut/shots/2118-revolut-revpoints-feature-coachmark-border-pulse-interaction/video.mp4. Review guides/references/1928142439/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ The interaction begins with a full-screen modal overlay introducing the RevPoint
 
 </details>
 
-## Entry 2083
+<a id="entry-2083"></a>
+## Entry 1601675989
 
 **Duolingo Family Plan Free Super Comparison Table Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/video.mp4)　 ·　 2160 × 2160　 ·　 7.9 s
 
-[Design guide](../guides/shots/2083/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1601675989/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Family Plan Free Super Comparison Table Animation” for my current project. Read Shots ID 2083 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/video.mp4. Review guides/shots/2083/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Family Plan Free Super Comparison Table Animation” for my current project. Look up OpenUI reference 1601675989 in library/index/shots.json and inspect library/by-app/Duolingo/shots/2083-duolingo-family-plan-free-super-comparison-table-animation/video.mp4. Review guides/references/1601675989/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ On screen entrance, the hero promo header updates its copy while the mascot anim
 
 </details>
 
-## Entry 2075
+<a id="entry-2075"></a>
+## Entry 1950248049
 
 **District Spiderman Movie Feature Interstitial Animation**　 ·　 [Play video](../library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.2 s
 
-[Design guide](../guides/shots/2075/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
+[Design guide](../guides/references/1950248049/DESIGN.md) · [App design](../guides/apps/district-c0cb139c/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Spiderman Movie Feature Interstitial Animation” for my current project. Read Shots ID 2075 in library/index/shots.json and inspect library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/video.mp4. Review guides/shots/2075/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “District Spiderman Movie Feature Interstitial Animation” for my current project. Look up OpenUI reference 1950248049 in library/index/shots.json and inspect library/by-app/District/shots/2075-district-spiderman-movie-feature-interstitial-animation/video.mp4. Review guides/references/1950248049/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ A promotional movie detail and ticketing screen enhanced with themed Spider-Man 
 
 </details>
 
-## Entry 2072
+<a id="entry-2072"></a>
+## Entry 1906697064
 
 **Apple Music Share Audio Devices Swipe Animation**　 ·　 [Play video](../library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/video.mp4)　 ·　 2160 × 2160　 ·　 19.9 s
 
-[Design guide](../guides/shots/2072/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
+[Design guide](../guides/references/1906697064/DESIGN.md) · [App design](../guides/apps/music-131260cb/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Share Audio Devices Swipe Animation” for my current project. Read Shots ID 2072 in library/index/shots.json and inspect library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/video.mp4. Review guides/shots/2072/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Music Share Audio Devices Swipe Animation” for my current project. Look up OpenUI reference 1906697064 in library/index/shots.json and inspect library/by-app/Music/shots/2072-apple-music-share-audio-devices-swipe-animation/video.mp4. Review guides/references/1906697064/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ Within the Share Audio modal sheet in Apple Music, a centered hardware graphic a
 
 </details>
 
-## Entry 0208
+<a id="entry-0208"></a>
+## Entry 1813268301
 
 **Mindllama Mindful Reminders**　 ·　 [Play video](../library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0208/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
+[Design guide](../guides/references/1813268301/DESIGN.md) · [App design](../guides/apps/mindllama-920d3943/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Mindful Reminders” for my current project. Read Shots ID 0208 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/video.mp4. Review guides/shots/0208/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Mindllama Mindful Reminders” for my current project. Look up OpenUI reference 1813268301 in library/index/shots.json and inspect library/by-app/Mindllama/shots/0208-mindllama-mindful-reminders/video.mp4. Review guides/references/1813268301/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ The onboarding experience of Mindllama features a card carousel with cute mascot
 
 </details>
 
-## Entry 2055
+<a id="entry-2055"></a>
+## Entry 1337818283
 
 **Claude Voice Selection Border Pulse Interaction**　 ·　 [Play video](../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.8 s
 
-[Design guide](../guides/shots/2055/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md)
+[Design guide](../guides/references/1337818283/DESIGN.md) · [App design](../guides/apps/claude-f60dab43/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Claude Voice Selection Border Pulse Interaction” for my current project. Read Shots ID 2055 in library/index/shots.json and inspect library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/video.mp4. Review guides/shots/2055/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Claude Voice Selection Border Pulse Interaction” for my current project. Look up OpenUI reference 1337818283 in library/index/shots.json and inspect library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/video.mp4. Review guides/references/1337818283/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ In the Claude voice settings screen, swiping through the voice options centers e
 
 </details>
 
-## Entry 2049
+<a id="entry-2049"></a>
+## Entry 1138196736
 
 **Opal Code Copied Text Pop Interaction**　 ·　 [Play video](../library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 4.9 s
 
-[Design guide](../guides/shots/2049/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
+[Design guide](../guides/references/1138196736/DESIGN.md) · [App design](../guides/apps/opal-13dc0b64/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Code Copied Text Pop Interaction” for my current project. Read Shots ID 2049 in library/index/shots.json and inspect library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/video.mp4. Review guides/shots/2049/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Opal Code Copied Text Pop Interaction” for my current project. Look up OpenUI reference 1138196736 in library/index/shots.json and inspect library/by-app/Opal/shots/2049-opal-code-copied-text-pop-interaction/video.mp4. Review guides/references/1138196736/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ Upon tapping the referral code element, the alphanumeric code characters scale u
 
 </details>
 
-## Entry 2019
+<a id="entry-2019"></a>
+## Entry 1423415002
 
 **Pool Importing Screenshots Animation**　 ·　 [Play video](../library/by-app/Pool/shots/2019-pool-importing-screenshots-animation/video.mp4)　 ·　 2160 × 2160　 ·　 19.5 s
 
-[Design guide](../guides/shots/2019/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
+[Design guide](../guides/references/1423415002/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Importing Screenshots Animation” for my current project. Read Shots ID 2019 in library/index/shots.json and inspect library/by-app/Pool/shots/2019-pool-importing-screenshots-animation/video.mp4. Review guides/shots/2019/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Importing Screenshots Animation” for my current project. Look up OpenUI reference 1423415002 in library/index/shots.json and inspect library/by-app/Pool/shots/2019-pool-importing-screenshots-animation/video.mp4. Review guides/references/1423415002/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ After the user taps the continue button, the permission modal slides down out of
 
 </details>
 
-## Entry 2008
+<a id="entry-2008"></a>
+## Entry 1649654424
 
 **Pool Widgets Size Swipe Interaction**　 ·　 [Play video](../library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 2.9 s
 
-[Design guide](../guides/shots/2008/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
+[Design guide](../guides/references/1649654424/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Widgets Size Swipe Interaction” for my current project. Read Shots ID 2008 in library/index/shots.json and inspect library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/video.mp4. Review guides/shots/2008/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Widgets Size Swipe Interaction” for my current project. Look up OpenUI reference 1649654424 in library/index/shots.json and inspect library/by-app/Pool/shots/2008-pool-widgets-size-swipe-interaction/video.mp4. Review guides/references/1649654424/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ Swiping horizontally across the widget preview carousel transitions smoothly bet
 
 </details>
 
-## Entry 2007
+<a id="entry-2007"></a>
+## Entry 1349404486
 
 **Pico Cam Shake and Swipe Coach Mark Animation**　 ·　 [Play video](../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4)　 ·　 2160 × 2160　 ·　 13.9 s
 
-[Design guide](../guides/shots/2007/DESIGN.md) · [App design](../guides/apps/pico-cam-dfdc3016/DESIGN.md)
+[Design guide](../guides/references/1349404486/DESIGN.md) · [App design](../guides/apps/pico-cam-dfdc3016/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pico Cam Shake and Swipe Coach Mark Animation” for my current project. Read Shots ID 2007 in library/index/shots.json and inspect library/by-app/Pico Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4. Review guides/shots/2007/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pico Cam Shake and Swipe Coach Mark Animation” for my current project. Look up OpenUI reference 1349404486 in library/index/shots.json and inspect library/by-app/Pico Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4. Review guides/references/1349404486/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ A newly captured polaroid develops in center screen while an illustrated hand wi
 
 </details>
 
-## Entry 1997
+<a id="entry-1997"></a>
+## Entry 1343942209
 
 **Spark Correct Card Slide Animation**　 ·　 [Play video](../library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/video.mp4)　 ·　 2160 × 2160　 ·　 2.1 s
 
-[Design guide](../guides/shots/1997/DESIGN.md) · [App design](../guides/apps/spark-85f5955f/DESIGN.md)
+[Design guide](../guides/references/1343942209/DESIGN.md) · [App design](../guides/apps/spark-85f5955f/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spark Correct Card Slide Animation” for my current project. Read Shots ID 1997 in library/index/shots.json and inspect library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/video.mp4. Review guides/shots/1997/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Spark Correct Card Slide Animation” for my current project. Look up OpenUI reference 1343942209 in library/index/shots.json and inspect library/by-app/Spark/shots/1997-spark-correct-card-slide-animation/video.mp4. Review guides/references/1343942209/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ Upon tapping the Next Round button, the quiz screen smoothly transitions to the 
 
 </details>
 
-## Entry 1991
+<a id="entry-1991"></a>
+## Entry 1256782441
 
 **Grok Tool Connected Pulse Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/video.mp4)　 ·　 2160 × 2160　 ·　 3.3 s
 
-[Design guide](../guides/shots/1991/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1256782441/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Tool Connected Pulse Animation” for my current project. Read Shots ID 1991 in library/index/shots.json and inspect library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/video.mp4. Review guides/shots/1991/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Tool Connected Pulse Animation” for my current project. Look up OpenUI reference 1256782441 in library/index/shots.json and inspect library/by-app/Grok/shots/1991-grok-tool-connected-pulse-animation/video.mp4. Review guides/references/1256782441/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ When connecting a service like Gmail to Grok, a modal sheet displays the service
 
 </details>
 
-## Entry 1980
+<a id="entry-1980"></a>
+## Entry 1363214394
 
 **Duolingo Duo Cup Suit Reveal Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 16.0 s
 
-[Design guide](../guides/shots/1980/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1363214394/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Duo Cup Suit Reveal Interaction” for my current project. Read Shots ID 1980 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/video.mp4. Review guides/shots/1980/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Duo Cup Suit Reveal Interaction” for my current project. Look up OpenUI reference 1363214394 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1980-duolingo-duo-cup-suit-reveal-interaction/video.mp4. Review guides/references/1363214394/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ The experience opens with a glowing blue mystery silhouette floating upward whil
 
 </details>
 
-## Entry 1970
+<a id="entry-1970"></a>
+## Entry 1041843802
 
 **Pool Duck Mascot Gyro Floating Interaction**　 ·　 [Play video](../library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 10.2 s
 
-[Design guide](../guides/shots/1970/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
+[Design guide](../guides/references/1041843802/DESIGN.md) · [App design](../guides/apps/pool-77862741/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Duck Mascot Gyro Floating Interaction” for my current project. Read Shots ID 1970 in library/index/shots.json and inspect library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/video.mp4. Review guides/shots/1970/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pool Duck Mascot Gyro Floating Interaction” for my current project. Look up OpenUI reference 1041843802 in library/index/shots.json and inspect library/by-app/Pool/shots/1970-pool-duck-mascot-gyro-floating-interaction/video.mp4. Review guides/references/1041843802/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ On an invite code passcode screen, a 3D rubber duck floatie mascot drifts across
 
 </details>
 
-## Entry 1962
+<a id="entry-1962"></a>
+## Entry 1856153517
 
 **Instagram Instant Feature Coachmark Interaction**　 ·　 [Play video](../library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 8.8 s
 
-[Design guide](../guides/shots/1962/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
+[Design guide](../guides/references/1856153517/DESIGN.md) · [App design](../guides/apps/instagram-5721bbef/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Instant Feature Coachmark Interaction” for my current project. Read Shots ID 1962 in library/index/shots.json and inspect library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/video.mp4. Review guides/shots/1962/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Instagram Instant Feature Coachmark Interaction” for my current project. Look up OpenUI reference 1856153517 in library/index/shots.json and inspect library/by-app/Instagram/shots/1962-instagram-instant-feature-coachmark-interaction/video.mp4. Review guides/references/1856153517/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

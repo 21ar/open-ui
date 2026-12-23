@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0360)
+[Open UI](../../../README.md) · [Elevate](../../apps/elevate-e9b226c9/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1075281309)
 
-# Shots 0360 · Elevate Correct Animation
+# Shots 1075281309 · Elevate Correct Animation
 
 [<img src="../../../library/by-app/Elevate/shots/0360-elevate-correct-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4)
 

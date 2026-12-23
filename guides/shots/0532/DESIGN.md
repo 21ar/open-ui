@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0532)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1940182063)
 
-# Shots 0532 · Duolingo Music Note Drag Interaction
+# Shots 1940182063 · Duolingo Music Note Drag Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/video.mp4)
 

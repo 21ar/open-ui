@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-0184)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-41.md#entry-1609547505)
 
-# Shots 0184 · CRED Claim Reward Slide Down
+# Shots 1609547505 · CRED Claim Reward Slide Down
 
 [<img src="../../../library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0184-cred-claim-reward-slide-down/video.mp4)
 

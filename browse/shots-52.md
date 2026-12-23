@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Safari/shots/0528-safari-hide-items-animation/video.mp4"><img src="../library/by-app/Safari/shots/0528-safari-hide-items-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-safari-424dd456.md"><strong>Safari</strong></a><br><a href="../browse/shots-52.md#entry-0528">Apple Safari Hide Items Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/video.mp4"><img src="../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-52.md#entry-0529">Outlook Fab Button Expand</a></td><td width="33%" valign="top"><a href="../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/video.mp4"><img src="../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vitals-3743df37.md"><strong>Vitals</strong></a><br><a href="../browse/shots-52.md#entry-0530">Apple Vitals Watch Graph Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0533-duolingo-super-score-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0533-duolingo-super-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-52.md#entry-0533">Duolingo Super Score Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-52.md#entry-0531">Duolingo Add Widget Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-52.md#entry-0532">Duolingo Music Note Drag Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Google/shots/0534-google-find-song-animation/video.mp4"><img src="../library/by-app/Google/shots/0534-google-find-song-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-52.md#entry-0534">Google Find Song Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0535-telegram-folders-animation/video.mp4"><img src="../library/by-app/Telegram/shots/0535-telegram-folders-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-52.md#entry-0535">Telegram Folders Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-52.md#entry-0536">Telegram Business 3D Rotate Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Train/shots/0538-train-workout-recovery-graph/video.mp4"><img src="../library/by-app/Train/shots/0538-train-workout-recovery-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-train-3b278ea9.md"><strong>Train</strong></a><br><a href="../browse/shots-52.md#entry-0538">Train Workout Recovery Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/video.mp4"><img src="../library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-52.md#entry-0539">Duolingo Splash to Super Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/video.mp4"><img src="../library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-52.md#entry-0677">Apple Fitness Watch Effort Slider</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-52.md#entry-0542">Blinkit Add Remove Cart Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/video.mp4"><img src="../library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-52.md#entry-0543">Zomato Bottom Sticky Discount Confetti</a></td><td width="33%" valign="top"><a href="../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4"><img src="../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phantom-023f16c0.md"><strong>Phantom</strong></a><br><a href="../browse/shots-52.md#entry-0546">Phantom Wallet Creation Successful Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/video.mp4"><img src="../library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-52.md#entry-0544">Pinterest Align Markers Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0554-family-backup-confetti-animation/video.mp4"><img src="../library/by-app/Family/shots/0554-family-backup-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-52.md#entry-0554">Family Backup Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0547-family-stripe-connection-animation/video.mp4"><img src="../library/by-app/Family/shots/0547-family-stripe-connection-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-52.md#entry-0547">Family Stripe Connection Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0548-family-star-animation/video.mp4"><img src="../library/by-app/Family/shots/0548-family-star-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-52.md#entry-0548">Family Star Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0549-family-remove-wallet-interaction/video.mp4"><img src="../library/by-app/Family/shots/0549-family-remove-wallet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-52.md#entry-0549">Family Remove Wallet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4"><img src="../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-52.md#entry-0553">Slack Pull Down Funny Quotes Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4"><img src="../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qewie-dd8bf3bc.md"><strong>Qewie</strong></a><br><a href="../browse/shots-52.md#entry-0551">Qewie Swap Colors Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0556-lake-splash/video.mp4"><img src="../library/by-app/Lake/shots/0556-lake-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-52.md#entry-0556">Lake Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/video.mp4"><img src="../library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-52.md#entry-0557">Lake Upgrade Card Scribble Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Safari/shots/0528-safari-hide-items-animation/video.mp4"><img src="../library/by-app/Safari/shots/0528-safari-hide-items-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-safari-424dd456.md"><strong>Safari</strong></a><br><a href="../browse/shots-52.md#entry-1619147948">Apple Safari Hide Items Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/video.mp4"><img src="../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-outlook-f4d6b594.md"><strong>Outlook</strong></a><br><a href="../browse/shots-52.md#entry-1496420209">Outlook Fab Button Expand</a></td><td width="33%" valign="top"><a href="../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/video.mp4"><img src="../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-vitals-3743df37.md"><strong>Vitals</strong></a><br><a href="../browse/shots-52.md#entry-1497644652">Apple Vitals Watch Graph Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0533-duolingo-super-score-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0533-duolingo-super-score-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-52.md#entry-1682712142">Duolingo Super Score Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/video.mp4"><img src="../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-abc-5f0a63ff.md"><strong>Duolingo ABC</strong></a><br><a href="../browse/shots-52.md#entry-1221406700">Duolingo Add Widget Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-52.md#entry-1940182063">Duolingo Music Note Drag Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Google/shots/0534-google-find-song-animation/video.mp4"><img src="../library/by-app/Google/shots/0534-google-find-song-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-google-2b681c0a.md"><strong>Google</strong></a><br><a href="../browse/shots-52.md#entry-1207918743">Google Find Song Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0535-telegram-folders-animation/video.mp4"><img src="../library/by-app/Telegram/shots/0535-telegram-folders-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-52.md#entry-1731981197">Telegram Folders Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/video.mp4"><img src="../library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-telegram-edbea9ff.md"><strong>Telegram</strong></a><br><a href="../browse/shots-52.md#entry-1482787264">Telegram Business 3D Rotate Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Train/shots/0538-train-workout-recovery-graph/video.mp4"><img src="../library/by-app/Train/shots/0538-train-workout-recovery-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-train-3b278ea9.md"><strong>Train</strong></a><br><a href="../browse/shots-52.md#entry-1643010002">Train Workout Recovery Graph</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/video.mp4"><img src="../library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-52.md#entry-1923849142">Duolingo Splash to Super Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/video.mp4"><img src="../library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fitness-aae59f9d.md"><strong>Fitness</strong></a><br><a href="../browse/shots-52.md#entry-1833923684">Apple Fitness Watch Effort Slider</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-52.md#entry-1100277946">Blinkit Add Remove Cart Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/video.mp4"><img src="../library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-52.md#entry-1345970641">Zomato Bottom Sticky Discount Confetti</a></td><td width="33%" valign="top"><a href="../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4"><img src="../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-phantom-023f16c0.md"><strong>Phantom</strong></a><br><a href="../browse/shots-52.md#entry-1122319340">Phantom Wallet Creation Successful Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/video.mp4"><img src="../library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-pinterest-a45a7994.md"><strong>Pinterest</strong></a><br><a href="../browse/shots-52.md#entry-1176541743">Pinterest Align Markers Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0554-family-backup-confetti-animation/video.mp4"><img src="../library/by-app/Family/shots/0554-family-backup-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-52.md#entry-1628931021">Family Backup Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0547-family-stripe-connection-animation/video.mp4"><img src="../library/by-app/Family/shots/0547-family-stripe-connection-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-52.md#entry-1392484540">Family Stripe Connection Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0548-family-star-animation/video.mp4"><img src="../library/by-app/Family/shots/0548-family-star-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-52.md#entry-1284269262">Family Star Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/0549-family-remove-wallet-interaction/video.mp4"><img src="../library/by-app/Family/shots/0549-family-remove-wallet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-52.md#entry-1652307974">Family Remove Wallet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4"><img src="../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-slack-430b38bf.md"><strong>Slack</strong></a><br><a href="../browse/shots-52.md#entry-1390802964">Slack Pull Down Funny Quotes Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4"><img src="../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-qewie-dd8bf3bc.md"><strong>Qewie</strong></a><br><a href="../browse/shots-52.md#entry-1414003760">Qewie Swap Colors Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0556-lake-splash/video.mp4"><img src="../library/by-app/Lake/shots/0556-lake-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-52.md#entry-1064423279">Lake Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/video.mp4"><img src="../library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-52.md#entry-1720732451">Lake Upgrade Card Scribble Animation</a></td></tr>
 </table>
 
 [1](shots.md)　 [49](shots-49.md)　 [50](shots-50.md)　 [51](shots-51.md)　 **52**　 [53](shots-53.md)　 [54](shots-54.md)　 [55](shots-55.md)　 [91](shots-91.md)
 
-## Entry 0528
+<a id="entry-0528"></a>
+## Entry 1619147948
 
 **Apple Safari Hide Items Animation**　 ·　 [Play video](../library/by-app/Safari/shots/0528-safari-hide-items-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.0 s
 
-[Design guide](../guides/shots/0528/DESIGN.md) · [App design](../guides/apps/safari-424dd456/DESIGN.md)
+[Design guide](../guides/references/1619147948/DESIGN.md) · [App design](../guides/apps/safari-424dd456/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Safari Hide Items Animation” for my current project. Read Shots ID 0528 in library/index/shots.json and inspect library/by-app/Safari/shots/0528-safari-hide-items-animation/video.mp4. Review guides/shots/0528/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Safari Hide Items Animation” for my current project. Look up OpenUI reference 1619147948 in library/index/shots.json and inspect library/by-app/Safari/shots/0528-safari-hide-items-animation/video.mp4. Review guides/references/1619147948/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ When a user selects &#x27;Hide Distracting Items&#x27; in Safari and taps an ele
 
 </details>
 
-## Entry 0529
+<a id="entry-0529"></a>
+## Entry 1496420209
 
 **Outlook Fab Button Expand**　 ·　 [Play video](../library/by-app/Outlook/shots/0529-outlook-fab-button-expand/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/0529/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
+[Design guide](../guides/references/1496420209/DESIGN.md) · [App design](../guides/apps/outlook-f4d6b594/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Fab Button Expand” for my current project. Read Shots ID 0529 in library/index/shots.json and inspect library/by-app/Outlook/shots/0529-outlook-fab-button-expand/video.mp4. Review guides/shots/0529/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Outlook Fab Button Expand” for my current project. Look up OpenUI reference 1496420209 in library/index/shots.json and inspect library/by-app/Outlook/shots/0529-outlook-fab-button-expand/video.mp4. Review guides/references/1496420209/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -59,15 +61,16 @@ Upon tapping the floating action button, the background blurs to focus attention
 
 </details>
 
-## Entry 0530
+<a id="entry-0530"></a>
+## Entry 1497644652
 
 **Apple Vitals Watch Graph Animation**　 ·　 [Play video](../library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/video.mp4)　 ·　 960 × 960　 ·　 21.8 s
 
-[Design guide](../guides/shots/0530/DESIGN.md) · [App design](../guides/apps/vitals-3743df37/DESIGN.md)
+[Design guide](../guides/references/1497644652/DESIGN.md) · [App design](../guides/apps/vitals-3743df37/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Vitals Watch Graph Animation” for my current project. Read Shots ID 0530 in library/index/shots.json and inspect library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/video.mp4. Review guides/shots/0530/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Vitals Watch Graph Animation” for my current project. Look up OpenUI reference 1497644652 in library/index/shots.json and inspect library/by-app/Vitals/shots/0530-apple-vitals-watch-graph-animation/video.mp4. Review guides/references/1497644652/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -78,15 +81,16 @@ This interaction showcases the fluid transitions within the Apple Watch Vitals a
 
 </details>
 
-## Entry 0533
+<a id="entry-0533"></a>
+## Entry 1682712142
 
 **Duolingo Super Score Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0533-duolingo-super-score-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0533/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1682712142/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Super Score Animation” for my current project. Read Shots ID 0533 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0533-duolingo-super-score-animation/video.mp4. Review guides/shots/0533/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Super Score Animation” for my current project. Look up OpenUI reference 1682712142 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0533-duolingo-super-score-animation/video.mp4. Review guides/references/1682712142/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -97,15 +101,16 @@ Upon completing a lesson, the score celebration screen animates dynamically. A c
 
 </details>
 
-## Entry 0531
+<a id="entry-0531"></a>
+## Entry 1221406700
 
 **Duolingo Add Widget Animation**　 ·　 [Play video](../library/by-app/Duolingo%20ABC/shots/0531-duolingo-add-widget-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/0531/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
+[Design guide](../guides/references/1221406700/DESIGN.md) · [App design](../guides/apps/duolingo-abc-5f0a63ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Add Widget Animation” for my current project. Read Shots ID 0531 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0531-duolingo-add-widget-animation/video.mp4. Review guides/shots/0531/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Add Widget Animation” for my current project. Look up OpenUI reference 1221406700 in library/index/shots.json and inspect library/by-app/Duolingo ABC/shots/0531-duolingo-add-widget-animation/video.mp4. Review guides/references/1221406700/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -116,15 +121,16 @@ This onboarding screen promotes the Duolingo widget by displaying a mock iOS hom
 
 </details>
 
-## Entry 0532
+<a id="entry-0532"></a>
+## Entry 1940182063
 
 **Duolingo Music Note Drag Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0532/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1940182063/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Music Note Drag Interaction” for my current project. Read Shots ID 0532 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/video.mp4. Review guides/shots/0532/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Music Note Drag Interaction” for my current project. Look up OpenUI reference 1940182063 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0532-duolingo-music-note-drag-interaction/video.mp4. Review guides/references/1940182063/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -135,15 +141,16 @@ In Duolingo&#x27;s music curriculum, users learn note placement through a highly
 
 </details>
 
-## Entry 0534
+<a id="entry-0534"></a>
+## Entry 1207918743
 
 **Google Find Song Animation**　 ·　 [Play video](../library/by-app/Google/shots/0534-google-find-song-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/0534/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
+[Design guide](../guides/references/1207918743/DESIGN.md) · [App design](../guides/apps/google-2b681c0a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Find Song Animation” for my current project. Read Shots ID 0534 in library/index/shots.json and inspect library/by-app/Google/shots/0534-google-find-song-animation/video.mp4. Review guides/shots/0534/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Google Find Song Animation” for my current project. Look up OpenUI reference 1207918743 in library/index/shots.json and inspect library/by-app/Google/shots/0534-google-find-song-animation/video.mp4. Review guides/references/1207918743/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -154,15 +161,16 @@ When the user initiates a song search by playing, singing, or humming, a circula
 
 </details>
 
-## Entry 0535
+<a id="entry-0535"></a>
+## Entry 1731981197
 
 **Telegram Folders Animation**　 ·　 [Play video](../library/by-app/Telegram/shots/0535-telegram-folders-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.6 s
 
-[Design guide](../guides/shots/0535/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1731981197/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Folders Animation” for my current project. Read Shots ID 0535 in library/index/shots.json and inspect library/by-app/Telegram/shots/0535-telegram-folders-animation/video.mp4. Review guides/shots/0535/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Folders Animation” for my current project. Look up OpenUI reference 1731981197 in library/index/shots.json and inspect library/by-app/Telegram/shots/0535-telegram-folders-animation/video.mp4. Review guides/references/1731981197/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -173,15 +181,16 @@ In the Telegram folder settings screen, a prominent vector illustration of a man
 
 </details>
 
-## Entry 0536
+<a id="entry-0536"></a>
+## Entry 1482787264
 
 **Telegram Business 3D Rotate Interaction**　 ·　 [Play video](../library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.8 s
 
-[Design guide](../guides/shots/0536/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
+[Design guide](../guides/references/1482787264/DESIGN.md) · [App design](../guides/apps/telegram-edbea9ff/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Business 3D Rotate Interaction” for my current project. Read Shots ID 0536 in library/index/shots.json and inspect library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/video.mp4. Review guides/shots/0536/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Telegram Business 3D Rotate Interaction” for my current project. Look up OpenUI reference 1482787264 in library/index/shots.json and inspect library/by-app/Telegram/shots/0536-telegram-business-3d-rotate-interaction/video.mp4. Review guides/references/1482787264/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -192,15 +201,16 @@ On the Telegram Business subscription screen, a central 3D circular badge contin
 
 </details>
 
-## Entry 0538
+<a id="entry-0538"></a>
+## Entry 1643010002
 
 **Train Workout Recovery Graph**　 ·　 [Play video](../library/by-app/Train/shots/0538-train-workout-recovery-graph/video.mp4)　 ·　 2000 × 2000　 ·　 6.4 s
 
-[Design guide](../guides/shots/0538/DESIGN.md) · [App design](../guides/apps/train-3b278ea9/DESIGN.md)
+[Design guide](../guides/references/1643010002/DESIGN.md) · [App design](../guides/apps/train-3b278ea9/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Train Workout Recovery Graph” for my current project. Read Shots ID 0538 in library/index/shots.json and inspect library/by-app/Train/shots/0538-train-workout-recovery-graph/video.mp4. Review guides/shots/0538/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Train Workout Recovery Graph” for my current project. Look up OpenUI reference 1643010002 in library/index/shots.json and inspect library/by-app/Train/shots/0538-train-workout-recovery-graph/video.mp4. Review guides/references/1643010002/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -211,15 +221,16 @@ In this workout tracking app, users swipe horizontally to cycle through differen
 
 </details>
 
-## Entry 0539
+<a id="entry-0539"></a>
+## Entry 1923849142
 
 **Duolingo Splash to Super Transition**　 ·　 [Play video](../library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/video.mp4)　 ·　 2000 × 2000　 ·　 4.1 s
 
-[Design guide](../guides/shots/0539/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1923849142/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Splash to Super Transition” for my current project. Read Shots ID 0539 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/video.mp4. Review guides/shots/0539/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Splash to Super Transition” for my current project. Look up OpenUI reference 1923849142 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0539-duolingo-splash-to-super-transition/video.mp4. Review guides/references/1923849142/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -230,15 +241,16 @@ The transition begins on the standard green Duolingo splash screen. The bright g
 
 </details>
 
-## Entry 0677
+<a id="entry-0677"></a>
+## Entry 1833923684
 
 **Apple Fitness Watch Effort Slider**　 ·　 [Play video](../library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/video.mp4)　 ·　 960 × 960　 ·　 11.7 s
 
-[Design guide](../guides/shots/0677/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
+[Design guide](../guides/references/1833923684/DESIGN.md) · [App design](../guides/apps/fitness-aae59f9d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Watch Effort Slider” for my current project. Read Shots ID 0677 in library/index/shots.json and inspect library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/video.mp4. Review guides/shots/0677/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Fitness Watch Effort Slider” for my current project. Look up OpenUI reference 1833923684 in library/index/shots.json and inspect library/by-app/Fitness/shots/0677-apple-fitness-watch-effort-slider/video.mp4. Review guides/references/1833923684/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -249,15 +261,16 @@ The interaction begins by tapping the Add Effort button on a workout summary scr
 
 </details>
 
-## Entry 0542
+<a id="entry-0542"></a>
+## Entry 1100277946
 
 **Blinkit Add Remove Cart Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0542/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1100277946/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Add Remove Cart Animation” for my current project. Read Shots ID 0542 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/video.mp4. Review guides/shots/0542/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Add Remove Cart Animation” for my current project. Look up OpenUI reference 1100277946 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/video.mp4. Review guides/references/1100277946/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -268,15 +281,16 @@ When the user taps the minus button on the quantity selector, the button smoothl
 
 </details>
 
-## Entry 0543
+<a id="entry-0543"></a>
+## Entry 1345970641
 
 **Zomato Bottom Sticky Discount Confetti**　 ·　 [Play video](../library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0543/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1345970641/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Bottom Sticky Discount Confetti” for my current project. Read Shots ID 0543 in library/index/shots.json and inspect library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/video.mp4. Review guides/shots/0543/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato Bottom Sticky Discount Confetti” for my current project. Look up OpenUI reference 1345970641 in library/index/shots.json and inspect library/by-app/Zomato/shots/0543-zomato-bottom-sticky-discount-confetti/video.mp4. Review guides/references/1345970641/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -287,15 +301,16 @@ When the cart is updated, a sticky bottom bar displays the item count and discou
 
 </details>
 
-## Entry 0546
+<a id="entry-0546"></a>
+## Entry 1122319340
 
 **Phantom Wallet Creation Successful Animation**　 ·　 [Play video](../library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0546/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md)
+[Design guide](../guides/references/1122319340/DESIGN.md) · [App design](../guides/apps/phantom-023f16c0/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Phantom Wallet Creation Successful Animation” for my current project. Read Shots ID 0546 in library/index/shots.json and inspect library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4. Review guides/shots/0546/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Phantom Wallet Creation Successful Animation” for my current project. Look up OpenUI reference 1122319340 in library/index/shots.json and inspect library/by-app/Phantom/shots/0546-phantom-wallet-creation-successful-animation/video.mp4. Review guides/references/1122319340/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -306,15 +321,16 @@ Upon completing the wallet creation process, the success screen displays a centr
 
 </details>
 
-## Entry 0544
+<a id="entry-0544"></a>
+## Entry 1176541743
 
 **Pinterest Align Markers Interaction**　 ·　 [Play video](../library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/0544/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
+[Design guide](../guides/references/1176541743/DESIGN.md) · [App design](../guides/apps/pinterest-a45a7994/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Align Markers Interaction” for my current project. Read Shots ID 0544 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/video.mp4. Review guides/shots/0544/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Pinterest Align Markers Interaction” for my current project. Look up OpenUI reference 1176541743 in library/index/shots.json and inspect library/by-app/Pinterest/shots/0544-pinterest-align-markers-interaction/video.mp4. Review guides/references/1176541743/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -325,15 +341,16 @@ While dragging cards on a digital canvas, purple alignment guides dynamically ap
 
 </details>
 
-## Entry 0554
+<a id="entry-0554"></a>
+## Entry 1628931021
 
 **Family Backup Confetti Animation**　 ·　 [Play video](../library/by-app/Family/shots/0554-family-backup-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0554/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1628931021/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Backup Confetti Animation” for my current project. Read Shots ID 0554 in library/index/shots.json and inspect library/by-app/Family/shots/0554-family-backup-confetti-animation/video.mp4. Review guides/shots/0554/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Backup Confetti Animation” for my current project. Look up OpenUI reference 1628931021 in library/index/shots.json and inspect library/by-app/Family/shots/0554-family-backup-confetti-animation/video.mp4. Review guides/references/1628931021/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -344,15 +361,16 @@ Upon completing the final step of the backup confirmation, a vibrant burst of mu
 
 </details>
 
-## Entry 0547
+<a id="entry-0547"></a>
+## Entry 1392484540
 
 **Family Stripe Connection Animation**　 ·　 [Play video](../library/by-app/Family/shots/0547-family-stripe-connection-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.2 s
 
-[Design guide](../guides/shots/0547/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1392484540/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Stripe Connection Animation” for my current project. Read Shots ID 0547 in library/index/shots.json and inspect library/by-app/Family/shots/0547-family-stripe-connection-animation/video.mp4. Review guides/shots/0547/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Stripe Connection Animation” for my current project. Look up OpenUI reference 1392484540 in library/index/shots.json and inspect library/by-app/Family/shots/0547-family-stripe-connection-animation/video.mp4. Review guides/references/1392484540/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -363,15 +381,16 @@ The animation begins with the Family app logo centered on a white screen. The lo
 
 </details>
 
-## Entry 0548
+<a id="entry-0548"></a>
+## Entry 1284269262
 
 **Family Star Animation**　 ·　 [Play video](../library/by-app/Family/shots/0548-family-star-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0548/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1284269262/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Star Animation” for my current project. Read Shots ID 0548 in library/index/shots.json and inspect library/by-app/Family/shots/0548-family-star-animation/video.mp4. Review guides/shots/0548/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Star Animation” for my current project. Look up OpenUI reference 1284269262 in library/index/shots.json and inspect library/by-app/Family/shots/0548-family-star-animation/video.mp4. Review guides/references/1284269262/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -382,15 +401,16 @@ When tapped to favorite, the grey outline star icon scales up, rotates, and fill
 
 </details>
 
-## Entry 0549
+<a id="entry-0549"></a>
+## Entry 1652307974
 
 **Family Remove Wallet Interaction**　 ·　 [Play video](../library/by-app/Family/shots/0549-family-remove-wallet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/0549/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1652307974/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Remove Wallet Interaction” for my current project. Read Shots ID 0549 in library/index/shots.json and inspect library/by-app/Family/shots/0549-family-remove-wallet-interaction/video.mp4. Review guides/shots/0549/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Remove Wallet Interaction” for my current project. Look up OpenUI reference 1652307974 in library/index/shots.json and inspect library/by-app/Family/shots/0549-family-remove-wallet-interaction/video.mp4. Review guides/references/1652307974/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -401,15 +421,16 @@ This interaction showcases a secure, multi-step wallet deletion flow. It begins 
 
 </details>
 
-## Entry 0553
+<a id="entry-0553"></a>
+## Entry 1390802964
 
 **Slack Pull Down Funny Quotes Interaction**　 ·　 [Play video](../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 18.9 s
 
-[Design guide](../guides/shots/0553/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
+[Design guide](../guides/references/1390802964/DESIGN.md) · [App design](../guides/apps/slack-430b38bf/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Pull Down Funny Quotes Interaction” for my current project. Read Shots ID 0553 in library/index/shots.json and inspect library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4. Review guides/shots/0553/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Slack Pull Down Funny Quotes Interaction” for my current project. Look up OpenUI reference 1390802964 in library/index/shots.json and inspect library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4. Review guides/references/1390802964/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -420,15 +441,16 @@ When pulling down on the main channel list, the entire interface offsets downwar
 
 </details>
 
-## Entry 0551
+<a id="entry-0551"></a>
+## Entry 1414003760
 
 **Qewie Swap Colors Interaction**　 ·　 [Play video](../library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 15.0 s
 
-[Design guide](../guides/shots/0551/DESIGN.md) · [App design](../guides/apps/qewie-dd8bf3bc/DESIGN.md)
+[Design guide](../guides/references/1414003760/DESIGN.md) · [App design](../guides/apps/qewie-dd8bf3bc/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qewie Swap Colors Interaction” for my current project. Read Shots ID 0551 in library/index/shots.json and inspect library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4. Review guides/shots/0551/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Qewie Swap Colors Interaction” for my current project. Look up OpenUI reference 1414003760 in library/index/shots.json and inspect library/by-app/Qewie/shots/0551-qewie-swap-colors-interaction/video.mp4. Review guides/references/1414003760/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -439,15 +461,16 @@ The interaction begins with typing a URL to generate a QR code, after which a bo
 
 </details>
 
-## Entry 0556
+<a id="entry-0556"></a>
+## Entry 1064423279
 
 **Lake Splash**　 ·　 [Play video](../library/by-app/Lake/shots/0556-lake-splash/video.mp4)　 ·　 2000 × 2000　 ·　 3.3 s
 
-[Design guide](../guides/shots/0556/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1064423279/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Splash” for my current project. Read Shots ID 0556 in library/index/shots.json and inspect library/by-app/Lake/shots/0556-lake-splash/video.mp4. Review guides/shots/0556/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Splash” for my current project. Look up OpenUI reference 1064423279 in library/index/shots.json and inspect library/by-app/Lake/shots/0556-lake-splash/video.mp4. Review guides/references/1064423279/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -458,15 +481,16 @@ This splash screen animation begins with a simple, rotating circular loading spi
 
 </details>
 
-## Entry 0557
+<a id="entry-0557"></a>
+## Entry 1720732451
 
 **Lake Upgrade Card Scribble Animation**　 ·　 [Play video](../library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.2 s
 
-[Design guide](../guides/shots/0557/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1720732451/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Upgrade Card Scribble Animation” for my current project. Read Shots ID 0557 in library/index/shots.json and inspect library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/video.mp4. Review guides/shots/0557/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Upgrade Card Scribble Animation” for my current project. Look up OpenUI reference 1720732451 in library/index/shots.json and inspect library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/video.mp4. Review guides/references/1720732451/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

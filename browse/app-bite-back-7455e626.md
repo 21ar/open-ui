@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Bite%20Back/motion/191-bite-back-by-brand-strategy-and-more/video.mp4"><img src="../library/by-app/Bite%20Back/motion/191-bite-back-by-brand-strategy-and-more/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-bite-back-7455e626.md"><strong>Bite Back</strong></a><br><a href="../browse/motion-4.md#entry-191">Bite Back by Wolff Olins</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Bite%20Back/motion/191-bite-back-by-brand-strategy-and-more/video.mp4"><img src="../library/by-app/Bite%20Back/motion/191-bite-back-by-brand-strategy-and-more/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-bite-back-7455e626.md"><strong>Bite Back</strong></a><br><a href="../browse/motion-4.md#entry-4106130202">Bite Back by Wolff Olins</a></td></tr>
 </table>
 

@@ -1,4 +1,4 @@
-# Shots 0335 · Outlook Intro Story · Poster
+# Shots 1164360235 · Outlook Intro Story · Poster
 
 <img src="../../../library/by-app/Outlook/shots/0335-outlook-intro-story/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0335 · Outlook Intro Story](../../shots/0335/DESIGN.md)
+- Poster · [Shots 1164360235 · Outlook Intro Story](../../references/1164360235/DESIGN.md)
 
 This onboarding flow uses a story-style format with a segmented progress bar at the top that automatically advances. Each slide features a central vector illustration that dynamically assembles itself. For instance, email provider logos fly together to form an envelope, calendar blocks stack to form a calendar, and a protective shield builds itself piece-by-piece before a padlock snaps shut. The transitions between slides are driven by a timer, while the illustrations use playful spring physics, staggered entry, and scale/fade effects to feel energetic and welcoming.
 

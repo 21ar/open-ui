@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-0765)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-4.md#entry-1664886709)
 
-# Shots 0765 · CRED Button Loader Animation
+# Shots 1664886709 · CRED Button Loader Animation
 
 [<img src="../../../library/by-app/CRED/shots/0765-cred-button-loader-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0765-cred-button-loader-animation/video.mp4)
 

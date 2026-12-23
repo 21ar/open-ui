@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0989)
+[Open UI](../../../README.md) · [Perplexity](../../apps/perplexity-585f8713/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1877890708)
 
-# Shots 0989 · Perplexity Hold Mic Tooltip Pulse Animation
+# Shots 1877890708 · Perplexity Hold Mic Tooltip Pulse Animation
 
 [<img src="../../../library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Perplexity/shots/0989-perplexity-hold-mic-tooltip-pulse-animation/video.mp4)
 

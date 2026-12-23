@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Gemini 3](../../apps/gemini-3-836f50dd/DESIGN.md)
-- Supporting image · [Motion 005 · Gemini 3 by Art&amp;Graft](../../motion/005/DESIGN.md)
+- Supporting image · [Motion 4793157958 · Gemini 3 by Art&amp;Graft](../../references/4793157958/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

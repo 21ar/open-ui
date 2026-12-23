@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Balance](../../apps/balance-90eef613/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-0368)
+[Open UI](../../../README.md) · [Balance](../../apps/balance-90eef613/DESIGN.md) · [Prompt](../../../browse/shots-47.md#entry-1316790325)
 
-# Shots 0368 · Balance Creating Program Animation
+# Shots 1316790325 · Balance Creating Program Animation
 
 [<img src="../../../library/by-app/Balance/shots/0368-balance-creating-program-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Balance/shots/0368-balance-creating-program-animation/video.mp4)
 

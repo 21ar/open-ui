@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2053)
+[Open UI](../../../README.md) · [ChatGPT](../../apps/chatgpt-49526526/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1226705455)
 
-# Shots 2053 · ChatGPT Model Intensity Slider Interaction
+# Shots 1226705455 · ChatGPT Model Intensity Slider Interaction
 
 [<img src="../../../library/by-app/ChatGPT/shots/2053-chatgpt-model-intensity-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/ChatGPT/shots/2053-chatgpt-model-intensity-slider-interaction/video.mp4)
 

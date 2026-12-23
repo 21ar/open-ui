@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Kraken](../../apps/kraken-3515dc3d/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-0486)
+[Open UI](../../../README.md) · [Kraken](../../apps/kraken-3515dc3d/DESIGN.md) · [Prompt](../../../browse/shots-19.md#entry-1188200184)
 
-# Shots 0486 · Kraken Welcome Value Prop
+# Shots 1188200184 · Kraken Welcome Value Prop
 
 [<img src="../../../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/image-0.png" width="260" alt="Reference">](../../../library/by-app/Kraken/shots/0486-kraken-welcome-value-prop/video.mp4)
 

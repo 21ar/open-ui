@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2113)
+[Open UI](../../../README.md) · [Threads](../../apps/threads-bb12e8aa/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1606136448)
 
-# Shots 2113 · Threads Splash Logo Animation
+# Shots 1606136448 · Threads Splash Logo Animation
 
 [<img src="../../../library/by-app/Threads/shots/2113-threads-splash-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Threads/shots/2113-threads-splash-logo-animation/video.mp4)
 

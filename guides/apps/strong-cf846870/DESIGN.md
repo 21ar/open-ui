@@ -8,6 +8,8 @@
 
 Strong is a workout tracker and exercise log for people aiming to build fitness routines and gain strength. The interface features swipe-to-delete row collapses, bottom sheets that slide down, and nested menu transitions with dynamic height changes.
 
+**OpenUI reference:** 2554513428
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 11.22 s
@@ -16,25 +18,25 @@ Button (3) · Fade (3) · Slide (3) · Tap (3) · Workout (3) · Show/Hide (2) �
 
 ## Input and response
 
-- [Shots 0643](../../shots/0643/DESIGN.md) · When a menu item with a sub-menu is tapped, the main menu content slides out to the left and fades, while the sub-menu content slides in from the right and fades in.
-- [Shots 1625](../../shots/1625/DESIGN.md) · When the user taps the &#x27;Start Workout&#x27; button inside the &#x27;Legs&#x27; bottom sheet, the sheet quickly slides down out of view, briefly revealing the background template screen.
-- [Shots 1626](../../shots/1626/DESIGN.md) · When a user completes a set and taps the checkmark, the row briefly flashes green with a subtle color transition to indicate completion.
+- [Shots 1024957013](../../references/1024957013/DESIGN.md) · When a menu item with a sub-menu is tapped, the main menu content slides out to the left and fades, while the sub-menu content slides in from the right and fades in.
+- [Shots 1509953338](../../references/1509953338/DESIGN.md) · When the user taps the &#x27;Start Workout&#x27; button inside the &#x27;Legs&#x27; bottom sheet, the sheet quickly slides down out of view, briefly revealing the background template screen.
+- [Shots 1502040981](../../references/1502040981/DESIGN.md) · When a user completes a set and taps the checkmark, the row briefly flashes green with a subtle color transition to indicate completion.
 
 ## Patterns to study
 
-### [Strong Set Input Add Delete Interaction](../../shots/1626/DESIGN.md)
+### [Strong Set Input Add Delete Interaction](../../references/1502040981/DESIGN.md)
 
 [<img src="../../../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/video.mp4)
 
 This interaction showcases the fluid entry and management of workout sets. When a user completes a set and taps the checkmark, the row briefly flashes green with a subtle color transition to indicate completion. Swiping left on a row smoothly slides in a red delete button. Tapping delete triggers a vertical collapse of the row&#x27;s height while fading it out, shifting subsequent elements upward. Tapping the add set button inserts a new row with a clean vertical expansion.
 
-### [Strong Menu Interaction](../../shots/0643/DESIGN.md)
+### [Strong Menu Interaction](../../references/1024957013/DESIGN.md)
 
 [<img src="../../../library/by-app/Strong/shots/0643-strong-menu-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Strong/shots/0643-strong-menu-interaction/video.mp4)
 
 This interaction demonstrates a nested menu navigation pattern within a workout app. When a menu item with a sub-menu is tapped, the main menu content slides out to the left and fades, while the sub-menu content slides in from the right and fades in. Crucially, the dark menu container dynamically and smoothly morphs its height to match the height of the incoming sub-menu content. Tapping the back button reverses this animation, sliding the sub-menu out to the right and sliding the main menu back in from the left, with the container height resizing accordingly.
 
-### [Strong Start Workout Sheet Slide Interaction](../../shots/1625/DESIGN.md)
+### [Strong Start Workout Sheet Slide Interaction](../../references/1509953338/DESIGN.md)
 
 [<img src="../../../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#FDFDFD` `#1A2021` `#E0F4EC`
 
 ## All examples
 
-- [Shots 1626 · Strong Set Input Add Delete Interaction](../../shots/1626/DESIGN.md) · [Video](../../../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/video.mp4)
-- [Shots 1625 · Strong Start Workout Sheet Slide Interaction](../../shots/1625/DESIGN.md) · [Video](../../../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/video.mp4)
-- [Shots 0643 · Strong Menu Interaction](../../shots/0643/DESIGN.md) · [Video](../../../library/by-app/Strong/shots/0643-strong-menu-interaction/video.mp4)
+- [Shots 1502040981 · Strong Set Input Add Delete Interaction](../../references/1502040981/DESIGN.md) · [Video](../../../library/by-app/Strong/shots/1626-strong-set-input-add-delete-interaction/video.mp4)
+- [Shots 1509953338 · Strong Start Workout Sheet Slide Interaction](../../references/1509953338/DESIGN.md) · [Video](../../../library/by-app/Strong/shots/1625-strong-start-workout-sheet-slide-interaction/video.mp4)
+- [Shots 1024957013 · Strong Menu Interaction](../../references/1024957013/DESIGN.md) · [Video](../../../library/by-app/Strong/shots/0643-strong-menu-interaction/video.mp4)

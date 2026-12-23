@@ -1,4 +1,4 @@
-# Shots 2066 · Recollect Value Prop Morph Interaction · Poster
+# Shots 1595844694 · Recollect Value Prop Morph Interaction · Poster
 
 <img src="../../../library/by-app/Recollect/shots/2066-recollect-value-prop-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2066 · Recollect Value Prop Morph Interaction](../../shots/2066/DESIGN.md)
+- Poster · [Shots 1595844694 · Recollect Value Prop Morph Interaction](../../references/1595844694/DESIGN.md)
 
 During an onboarding flow, the initial sync status card collapses into a compact pill showing an &#x27;Analysing&#x27; state. A cloud of saved content thumbnails bursts outward and swirls inward before zooming past the viewport. A single highlighted card emerges in the center, after which three category pill tags spring outward and anchor around its edges to demonstrate automated AI classification.
 

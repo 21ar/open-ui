@@ -8,6 +8,8 @@
 
 MD Calculator is a widget based calculator for quick computations. The interface features horizontal color palette pickers and real time theme previews.
 
+**OpenUI reference:** 2770309804
+
 ## Interaction vocabulary
 
 4 distinct recordings · median clip length 11.71 s
@@ -16,25 +18,25 @@ Color (3) · Onboarding (3) · Picker (3) · Theme (3) · Button (2) · Drag (2)
 
 ## Input and response
 
-- [Shots 0491](../../shots/0491/DESIGN.md) · In this pricing screen for MD Calculator Pro, users can preview different themes by scrolling through a horizontal carousel.
-- [Shots 0497](../../shots/0497/DESIGN.md) · During the onboarding flow, users can customize their calculator&#x27;s theme by dragging a horizontal color slider.
-- [Shots 0512](../../shots/0512/DESIGN.md) · A customization screen where dragging a horizontal slider dynamically updates the calculator preview&#x27;s color scheme.
+- [Shots 1745069739](../../references/1745069739/DESIGN.md) · In this pricing screen for MD Calculator Pro, users can preview different themes by scrolling through a horizontal carousel.
+- [Shots 1930216166](../../references/1930216166/DESIGN.md) · During the onboarding flow, users can customize their calculator&#x27;s theme by dragging a horizontal color slider.
+- [Shots 1721186042](../../references/1721186042/DESIGN.md) · A customization screen where dragging a horizontal slider dynamically updates the calculator preview&#x27;s color scheme.
 
 ## Patterns to study
 
-### [MD Calculator Pricing Theme Picker](../../shots/0491/DESIGN.md)
+### [MD Calculator Pricing Theme Picker](../../references/1745069739/DESIGN.md)
 
 [<img src="../../../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/video.mp4)
 
 In this pricing screen for MD Calculator Pro, users can preview different themes by scrolling through a horizontal carousel. As each theme thumbnail snaps into the active center position, the large calculator preview above it dynamically morphs its layout, buttons, fonts, and skeuomorphic details. Simultaneously, the entire screen&#x27;s background color and the primary CTA button fluidly crossfade to match the selected theme&#x27;s color palette, creating a highly immersive and tactile preview experience.
 
-### [MD Calculator Color Picker](../../shots/0497/DESIGN.md)
+### [MD Calculator Color Picker](../../references/1930216166/DESIGN.md)
 
 [<img src="../../../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/video.mp4)
 
 During the onboarding flow, users can customize their calculator&#x27;s theme by dragging a horizontal color slider. As the user scrubs through the slider, the calculator mockup&#x27;s background, buttons, and text colors transition smoothly in real-time to match the selected palette. The color transitions are fluid, providing instant visual feedback that makes the customization process feel highly interactive and satisfying.
 
-### [MD Calculator Splash](../../shots/0490/DESIGN.md)
+### [MD Calculator Splash](../../references/1067424389/DESIGN.md)
 
 [<img src="../../../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/video.mp4)
 
@@ -52,7 +54,7 @@ Frequently sampled colors across the clips include `#FCF7F0` `#EDE5DB` `#816564`
 
 ## All examples
 
-- [Shots 0512 · MD Calculator Customize Slider Picker](../../shots/0512/DESIGN.md) · [Video](../../../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/video.mp4)
-- [Shots 0497 · MD Calculator Color Picker](../../shots/0497/DESIGN.md) · [Video](../../../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/video.mp4)
-- [Shots 0491 · MD Calculator Pricing Theme Picker](../../shots/0491/DESIGN.md) · [Video](../../../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/video.mp4)
-- [Shots 0490 · MD Calculator Splash](../../shots/0490/DESIGN.md) · [Video](../../../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/video.mp4)
+- [Shots 1721186042 · MD Calculator Customize Slider Picker](../../references/1721186042/DESIGN.md) · [Video](../../../library/by-app/MD%20Calculator/shots/0512-md-calculator-customize-slider-picker/video.mp4)
+- [Shots 1930216166 · MD Calculator Color Picker](../../references/1930216166/DESIGN.md) · [Video](../../../library/by-app/MD%20Calculator/shots/0497-md-calculator-color-picker/video.mp4)
+- [Shots 1745069739 · MD Calculator Pricing Theme Picker](../../references/1745069739/DESIGN.md) · [Video](../../../library/by-app/MD%20Calculator/shots/0491-md-calculator-pricing-theme-picker/video.mp4)
+- [Shots 1067424389 · MD Calculator Splash](../../references/1067424389/DESIGN.md) · [Video](../../../library/by-app/MD%20Calculator/shots/0490-md-calculator-splash/video.mp4)

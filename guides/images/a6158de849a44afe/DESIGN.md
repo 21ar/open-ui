@@ -1,4 +1,4 @@
-# Shots 0317 · Apple Messages Audio Interaction · Poster
+# Shots 1791171226 · Apple Messages Audio Interaction · Poster
 
 <img src="../../../library/by-app/Messages/shots/0317-apple-messages-audio-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0317 · Apple Messages Audio Interaction](../../shots/0317/DESIGN.md)
+- Poster · [Shots 1791171226 · Apple Messages Audio Interaction](../../references/1791171226/DESIGN.md)
 
 The interaction begins with a tap on the plus button, which smoothly slides up an options menu while blurring the background. Selecting &#x27;Audio&#x27; morphs the text input field into a red recording bar with a live waveform. Pausing the recording transitions the bar into a gray playback state with play, delete, and send actions. The waveform dynamically fills during playback, demonstrating a seamless morphing and scrubbing experience designed for messaging.
 

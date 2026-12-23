@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1307)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1615665869)
 
-# Shots 1307 · Honk Button Tap Stickers Burst Interaction
+# Shots 1615665869 · Honk Button Tap Stickers Burst Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1307-honk-button-tap-stickers-burst-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1307-honk-button-tap-stickers-burst-interaction/video.mp4)
 

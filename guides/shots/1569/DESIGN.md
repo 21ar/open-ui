@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1569)
+[Open UI](../../../README.md) · [FocusFlight](../../apps/focusflight-759e8bd5/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1343577782)
 
-# Shots 1569 · FocusFlight Get Started Map Zoom In Animation
+# Shots 1343577782 · FocusFlight Get Started Map Zoom In Animation
 
 [<img src="../../../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4)
 

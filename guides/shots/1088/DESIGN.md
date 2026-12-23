@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1088)
+[Open UI](../../../README.md) · [Outlook](../../apps/outlook-f4d6b594/DESIGN.md) · [Prompt](../../../browse/shots-68.md#entry-1985145808)
 
-# Shots 1088 · Outlook Swipe Right Autocomplete Tooltip Sheet Animation
+# Shots 1985145808 · Outlook Swipe Right Autocomplete Tooltip Sheet Animation
 
 [<img src="../../../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Outlook/shots/1088-outlook-swipe-right-autocomplete-tooltip-sheet-animation/video.mp4)
 

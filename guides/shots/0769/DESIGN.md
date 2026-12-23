@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0769)
+[Open UI](../../../README.md) · [Bump](../../apps/bump-87bec85d/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1947149401)
 
-# Shots 0769 · Bump Friend Scratch Map Switch Interaction
+# Shots 1947149401 · Bump Friend Scratch Map Switch Interaction
 
 [<img src="../../../library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bump/shots/0769-bump-friend-scratch-map-switch-interaction/video.mp4)
 

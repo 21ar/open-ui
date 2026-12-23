@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0580)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1029203425)
 
-# Shots 0580 · Family Key to Lock Animation
+# Shots 1029203425 · Family Key to Lock Animation
 
 [<img src="../../../library/by-app/Family/shots/0580-family-key-to-lock-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0580-family-key-to-lock-animation/video.mp4)
 

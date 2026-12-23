@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1728)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1542422528)
 
-# Shots 1728 · Duolingo 2025 Recap Animation
+# Shots 1542422528 · Duolingo 2025 Recap Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1728-duolingo-2025-recap-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1728-duolingo-2025-recap-animation/video.mp4)
 

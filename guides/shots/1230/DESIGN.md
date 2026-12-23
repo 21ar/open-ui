@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1230)
+[Open UI](../../../README.md) · [Starbucks](../../apps/starbucks-cb232a7a/DESIGN.md) · [Prompt](../../../browse/shots-72.md#entry-1196617290)
 
-# Shots 1230 · Starbucks Kenya Theme Splash
+# Shots 1196617290 · Starbucks Kenya Theme Splash
 
 [<img src="../../../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Starbucks/shots/1230-starbucks-kenya-theme-splash/video.mp4)
 

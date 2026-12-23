@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1510)
+[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-24.md#entry-1432767247)
 
-# Shots 1510 · Spielwerk Splash Cards Scale Animation
+# Shots 1432767247 · Spielwerk Splash Cards Scale Animation
 
 [<img src="../../../library/by-app/Spielwerk/shots/1510-spielwerk-splash-cards-scale-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spielwerk/shots/1510-spielwerk-splash-cards-scale-animation/video.mp4)
 

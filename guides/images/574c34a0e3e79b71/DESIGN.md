@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Lebara](../../apps/lebara-a3d50ea2/DESIGN.md)
-- Supporting image · [Motion 071 · Lebara by Verve](../../motion/071/DESIGN.md)
+- Supporting image · [Motion 4496016134 · Lebara by Verve](../../references/4496016134/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

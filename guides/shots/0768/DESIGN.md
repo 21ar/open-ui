@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-0768)
+[Open UI](../../../README.md) · [Spotify](../../apps/spotify-2a0cb6b4/DESIGN.md) · [Prompt](../../../browse/shots-59.md#entry-1178424159)
 
-# Shots 0768 · Spotify Podcast Card Preview Sound Wave Animation
+# Shots 1178424159 · Spotify Podcast Card Preview Sound Wave Animation
 
 [<img src="../../../library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spotify/shots/0768-spotify-podcast-card-preview-sound-wave-animation/video.mp4)
 

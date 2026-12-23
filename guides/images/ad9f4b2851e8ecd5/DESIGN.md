@@ -1,4 +1,4 @@
-# Shots 1518 · Easlo Experiments Upgrade Sheet Text Animation · Poster
+# Shots 1473447157 · Easlo Experiments Upgrade Sheet Text Animation · Poster
 
 <img src="../../../library/by-app/Easlo%20Experiments/shots/1518-easlo-experiments-upgrade-sheet-text-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1518 · Easlo Experiments Upgrade Sheet Text Animation](../../shots/1518/DESIGN.md)
+- Poster · [Shots 1473447157 · Easlo Experiments Upgrade Sheet Text Animation](../../references/1473447157/DESIGN.md)
 
 When the upgrade sheet presents, the Pro feature list items animate sequentially from top to bottom. Each row fades in while sliding upward with a subtle stagger delay, drawing the user&#x27;s visual focus down toward the purchase button.
 

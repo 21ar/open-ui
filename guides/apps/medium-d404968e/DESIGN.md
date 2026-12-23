@@ -8,6 +8,8 @@
 
 Medium is a social publishing platform for reading and writing stories on various topics. Its interactions use springy counters, particle sparks, and staggered slide-up elements.
 
+**OpenUI reference:** 2667932201
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 5.80 s
@@ -16,18 +18,18 @@ Button (2) · Badge (1) · Bounce (1) · Counter (1) · Fade (1) · Grow (1) · 
 
 ## Input and response
 
-- [Shots 0430](../../shots/0430/DESIGN.md) · The interaction begins with a minimalist black splash screen featuring the white &#x27;Medium&#x27; wordmark and a blinking text cursor.
-- [Shots 0443](../../shots/0443/DESIGN.md) · When holding down the clap button, a green circular badge emerges above the icon, displaying the incremental clap count (e.g., +2, +4, +8).
+- [Shots 1033339314](../../references/1033339314/DESIGN.md) · The interaction begins with a minimalist black splash screen featuring the white &#x27;Medium&#x27; wordmark and a blinking text cursor.
+- [Shots 1100685695](../../references/1100685695/DESIGN.md) · When holding down the clap button, a green circular badge emerges above the icon, displaying the incremental clap count (e.g., +2, +4, +8).
 
 ## Patterns to study
 
-### [Medium Clap Count Pop](../../shots/0443/DESIGN.md)
+### [Medium Clap Count Pop](../../references/1100685695/DESIGN.md)
 
 [<img src="../../../library/by-app/Medium/shots/0443-medium-clap-count-pop/image-0.png" width="184" alt="Reference">](../../../library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4)
 
 When holding down the clap button, a green circular badge emerges above the icon, displaying the incremental clap count (e.g., +2, +4, +8). The badge scales up with a springy overshoot on each increment. Simultaneously, small green circular particles shoot outwards and float upwards, fading out like sparks. The main clap counter text also updates in real-time. Once the hold gesture is released, the temporary green badge scales up and fades away.
 
-### [Medium Splash](../../shots/0430/DESIGN.md)
+### [Medium Splash](../../references/1033339314/DESIGN.md)
 
 [<img src="../../../library/by-app/Medium/shots/0430-medium-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Medium/shots/0430-medium-splash/video.mp4)
 
@@ -45,5 +47,5 @@ Frequently sampled colors across the clips include `#FDFBFE` `#CCCACD` `#EBE9ED`
 
 ## All examples
 
-- [Shots 0443 · Medium Clap Count Pop](../../shots/0443/DESIGN.md) · [Video](../../../library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4)
-- [Shots 0430 · Medium Splash](../../shots/0430/DESIGN.md) · [Video](../../../library/by-app/Medium/shots/0430-medium-splash/video.mp4)
+- [Shots 1100685695 · Medium Clap Count Pop](../../references/1100685695/DESIGN.md) · [Video](../../../library/by-app/Medium/shots/0443-medium-clap-count-pop/video.mp4)
+- [Shots 1033339314 · Medium Splash](../../references/1033339314/DESIGN.md) · [Video](../../../library/by-app/Medium/shots/0430-medium-splash/video.mp4)

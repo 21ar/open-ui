@@ -14,7 +14,7 @@ Bag (1) · Bold (1) · Box (1) · Brown (1) · Colourful (1) · Digital (1) · E
 
 ## Patterns to study
 
-### [Cob by Saint-Urbain](../../motion/043/DESIGN.md)
+### [Cob by Saint-Urbain](../../references/4523751555/DESIGN.md)
 
 [<img src="../../../library/by-app/Cob/motion/043-cob-by-saint-urbain/image-2.png" width="184" alt="Reference">](../../../library/by-app/Cob/motion/043-cob-by-saint-urbain/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#4C1A1F` `#F7F7E1` `#F9F8E4`
 
 ## All examples
 
-- [Motion 043 · Cob by Saint-Urbain](../../motion/043/DESIGN.md) · [Video](../../../library/by-app/Cob/motion/043-cob-by-saint-urbain/video.mp4)
+- [Motion 4523751555 · Cob by Saint-Urbain](../../references/4523751555/DESIGN.md) · [Video](../../../library/by-app/Cob/motion/043-cob-by-saint-urbain/video.mp4)

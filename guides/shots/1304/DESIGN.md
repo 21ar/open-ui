@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1304)
+[Open UI](../../../README.md) · [Honk](../../apps/honk-bcb18f25/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1325771388)
 
-# Shots 1304 · Honk Rage Tap Emoji Spam Interaction
+# Shots 1325771388 · Honk Rage Tap Emoji Spam Interaction
 
 [<img src="../../../library/by-app/Honk/shots/1304-honk-rage-tap-emoji-spam-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Honk/shots/1304-honk-rage-tap-emoji-spam-interaction/video.mp4)
 

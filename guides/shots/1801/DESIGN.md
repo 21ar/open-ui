@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Dreams](../../apps/dreams-000184c1/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1801)
+[Open UI](../../../README.md) · [Dreams](../../apps/dreams-000184c1/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1614122909)
 
-# Shots 1801 · Dreams Intro Video Background Text Animation
+# Shots 1614122909 · Dreams Intro Video Background Text Animation
 
 [<img src="../../../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Dreams/shots/1801-dreams-intro-video-background-text-animation/video.mp4)
 

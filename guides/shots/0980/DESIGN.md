@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0980)
+[Open UI](../../../README.md) · [Monopoly Go](../../apps/monopoly-go-1463762d/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1240249280)
 
-# Shots 0980 · Monopoly Go Roll Dice Tooltip Animation
+# Shots 1240249280 · Monopoly Go Roll Dice Tooltip Animation
 
 [<img src="../../../library/by-app/Monopoly%20Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Monopoly%20Go/shots/0980-monopoly-go-roll-dice-tooltip-animation/video.mp4)
 

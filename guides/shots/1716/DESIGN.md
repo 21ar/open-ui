@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Polar](../../apps/polar-b64fba63/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1716)
+[Open UI](../../../README.md) · [Polar](../../apps/polar-b64fba63/DESIGN.md) · [Prompt](../../../browse/shots-22.md#entry-1216974924)
 
-# Shots 1716 · Polar Splash Intro Animation
+# Shots 1216974924 · Polar Splash Intro Animation
 
 [<img src="../../../library/by-app/Polar/shots/1716-polar-splash-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Polar/shots/1716-polar-splash-intro-animation/video.mp4)
 

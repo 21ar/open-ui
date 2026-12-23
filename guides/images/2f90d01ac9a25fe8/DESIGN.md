@@ -9,7 +9,7 @@
 ## Context
 
 - App or product icon · [Super Random Studio](../../apps/super-random-studio-f9db84f2/DESIGN.md)
-- Supporting image · [App Sites 040 · Super Random Studio Toggle Read Receipts Interaction](../../appsites/040/DESIGN.md)
-- Supporting image · [App Sites 015 · Super Random Studio Venn Diagram Swipe to Generate Interaction](../../appsites/015/DESIGN.md)
+- Supporting image · [App Sites 3875683105 · Super Random Studio Toggle Read Receipts Interaction](../../references/3875683105/DESIGN.md)
+- Supporting image · [App Sites 3409462009 · Super Random Studio Venn Diagram Swipe to Generate Interaction](../../references/3409462009/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

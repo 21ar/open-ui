@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-0264)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-44.md#entry-1840190716)
 
-# Shots 0264 · Fold Intro Story
+# Shots 1840190716 · Fold Intro Story
 
 [<img src="../../../library/by-app/Fold/shots/0264-fold-intro-story/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0264-fold-intro-story/video.mp4)
 

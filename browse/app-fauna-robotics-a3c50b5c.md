@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/video.mp4"><img src="../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-fauna-robotics-a3c50b5c.md"><strong>Fauna Robotics</strong></a><br><a href="../browse/motion-3.md#entry-044">Fauna Robotics by O0</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/video.mp4"><img src="../library/by-app/Fauna%20Robotics/motion/044-fauna-robotics-by-o0/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-fauna-robotics-a3c50b5c.md"><strong>Fauna Robotics</strong></a><br><a href="../browse/motion-3.md#entry-4349230295">Fauna Robotics by O0</a></td></tr>
 </table>
 

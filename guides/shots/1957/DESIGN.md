@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1957)
+[Open UI](../../../README.md) · [Cosmos](../../apps/cosmos-b1cdcb55/DESIGN.md) · [Prompt](../../../browse/shots-34.md#entry-1896947338)
 
-# Shots 1957 · Cosmos Social Logos Circle Animation
+# Shots 1896947338 · Cosmos Social Logos Circle Animation
 
 [<img src="../../../library/by-app/Cosmos/shots/1957-cosmos-social-logos-circle-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cosmos/shots/1957-cosmos-social-logos-circle-animation/video.mp4)
 

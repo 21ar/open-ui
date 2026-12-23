@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [LookUp](../../apps/lookup-0b247a49/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0336)
+[Open UI](../../../README.md) · [LookUp](../../apps/lookup-0b247a49/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1414418684)
 
-# Shots 0336 · LookUp Notification Time Curve Picker
+# Shots 1414418684 · LookUp Notification Time Curve Picker
 
 [<img src="../../../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/image-0.png" width="260" alt="Reference">](../../../library/by-app/LookUp/shots/0336-lookup-notification-time-curve-picker/video.mp4)
 

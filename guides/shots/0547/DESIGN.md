@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0547)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1392484540)
 
-# Shots 0547 · Family Stripe Connection Animation
+# Shots 1392484540 · Family Stripe Connection Animation
 
 [<img src="../../../library/by-app/Family/shots/0547-family-stripe-connection-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/0547-family-stripe-connection-animation/video.mp4)
 

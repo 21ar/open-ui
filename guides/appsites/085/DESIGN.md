@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-085)
+[Open UI](../../../README.md) · [Wabi](../../apps/wabi-f3eff5a7/DESIGN.md) · [Prompt](../../../browse/appsites-3.md#entry-3469774452)
 
-# App Sites 085 · Wabi Hero Intro Asset Swap Animation
+# App Sites 3469774452 · Wabi Hero Intro Asset Swap Animation
 
 [<img src="../../../library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/image-1.png" width="260" alt="Reference">](../../../library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/video.mp4)
 

@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-63.md#entry-0904">Airbnb Rare Find Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-63.md#entry-0905">ChatGPT Choose Santa Voice Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/video.mp4"><img src="../library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-63.md#entry-0907">Riveo Move Handles to Edit Tooltip</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/video.mp4"><img src="../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dji-mimo-178e7358.md"><strong>DJI Mimo</strong></a><br><a href="../browse/shots-63.md#entry-0910">DJI Mimo Device Connection Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/video.mp4"><img src="../library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-63.md#entry-0911">Riveo Video Style Delete Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-63.md#entry-0914">Blinkit Secret Santa Child Picker Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/video.mp4"><img src="../library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-63.md#entry-0931">Threads Snow Gyroscope Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/video.mp4"><img src="../library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-0916">Apple Messages Send With Effect Bubble Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/video.mp4"><img src="../library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-0917">Apple Messages Send With Balloons Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/video.mp4"><img src="../library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-0919">Apple Messages Send With Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0921-apple-messages-send-with-celebration-animation/video.mp4"><img src="../library/by-app/Messages/shots/0921-apple-messages-send-with-celebration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-0921">Apple Messages Send With Celebration Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0922-apple-messages-send-with-lasers-animation/video.mp4"><img src="../library/by-app/Messages/shots/0922-apple-messages-send-with-lasers-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-0922">Apple Messages Send With Lasers Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/video.mp4"><img src="../library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-0923">Apple Messages Send With Spotlight Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/video.mp4"><img src="../library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-0924">Apple Messages Send With Echo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/video.mp4"><img src="../library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-63.md#entry-0926">Apple Apps Wiggle Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/video.mp4"><img src="../library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-63.md#entry-0927">Apple Widget Sheet Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4"><img src="../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-weather-284af3e8.md"><strong>Weather</strong></a><br><a href="../browse/shots-63.md#entry-0928">Apple Weather Widget Forecast Location Flip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0929-arc-search-app-icon-dock-picker/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0929-arc-search-app-icon-dock-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-63.md#entry-0929">Arc Search App Icon Dock Picker</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0930-arc-search-add-widget-animation/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0930-arc-search-add-widget-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-63.md#entry-0930">Arc Search Add Widget Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0940-duolingo-longest-ever-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0940-duolingo-longest-ever-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-63.md#entry-0940">Duolingo Longest Ever Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-63.md#entry-0932">Duolingo Friend Streaks Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/video.mp4"><img src="../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots-63.md#entry-0933">Clear Support Mail Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/video.mp4"><img src="../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tips-4cf1b54b.md"><strong>Tips</strong></a><br><a href="../browse/shots-63.md#entry-0934">Tips Discover Apple Intelligence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/video.mp4"><img src="../library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-63.md#entry-0935">Swiggy How India Swiggy&#x27;d Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/video.mp4"><img src="../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="../browse/shots-63.md#entry-1915177781">Airbnb Rare Find Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4"><img src="../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="../browse/shots-63.md#entry-1300099451">ChatGPT Choose Santa Voice Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/video.mp4"><img src="../library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-63.md#entry-1659162359">Riveo Move Handles to Edit Tooltip</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/video.mp4"><img src="../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-dji-mimo-178e7358.md"><strong>DJI Mimo</strong></a><br><a href="../browse/shots-63.md#entry-1416473494">DJI Mimo Device Connection Sheet</a></td><td width="33%" valign="top"><a href="../library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/video.mp4"><img src="../library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-riveo-2d24a680.md"><strong>Riveo</strong></a><br><a href="../browse/shots-63.md#entry-1362999963">Riveo Video Style Delete Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/video.mp4"><img src="../library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-63.md#entry-1539113219">Blinkit Secret Santa Child Picker Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/video.mp4"><img src="../library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-threads-bb12e8aa.md"><strong>Threads</strong></a><br><a href="../browse/shots-63.md#entry-1224681200">Threads Snow Gyroscope Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/video.mp4"><img src="../library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-1304665609">Apple Messages Send With Effect Bubble Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/video.mp4"><img src="../library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-1151514968">Apple Messages Send With Balloons Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/video.mp4"><img src="../library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-1540527720">Apple Messages Send With Confetti Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0921-apple-messages-send-with-celebration-animation/video.mp4"><img src="../library/by-app/Messages/shots/0921-apple-messages-send-with-celebration-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-1380135864">Apple Messages Send With Celebration Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0922-apple-messages-send-with-lasers-animation/video.mp4"><img src="../library/by-app/Messages/shots/0922-apple-messages-send-with-lasers-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-1801155608">Apple Messages Send With Lasers Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/video.mp4"><img src="../library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-1958381528">Apple Messages Send With Spotlight Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/video.mp4"><img src="../library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-messages-f1702b46.md"><strong>Messages</strong></a><br><a href="../browse/shots-63.md#entry-1525214690">Apple Messages Send With Echo Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/video.mp4"><img src="../library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-63.md#entry-1371176906">Apple Apps Wiggle Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/video.mp4"><img src="../library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-63.md#entry-1628062630">Apple Widget Sheet Swipes</a></td><td width="33%" valign="top"><a href="../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4"><img src="../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-weather-284af3e8.md"><strong>Weather</strong></a><br><a href="../browse/shots-63.md#entry-1780253368">Apple Weather Widget Forecast Location Flip Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0929-arc-search-app-icon-dock-picker/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0929-arc-search-app-icon-dock-picker/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-63.md#entry-1220533565">Arc Search App Icon Dock Picker</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Arc%20Search/shots/0930-arc-search-add-widget-animation/video.mp4"><img src="../library/by-app/Arc%20Search/shots/0930-arc-search-add-widget-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-arc-search-c21a9d06.md"><strong>Arc Search</strong></a><br><a href="../browse/shots-63.md#entry-1084560169">Arc Search Add Widget Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0940-duolingo-longest-ever-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0940-duolingo-longest-ever-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-63.md#entry-1899144947">Duolingo Longest Ever Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-63.md#entry-1256275053">Duolingo Friend Streaks Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/video.mp4"><img src="../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-clear-719ea396.md"><strong>Clear</strong></a><br><a href="../browse/shots-63.md#entry-1889047730">Clear Support Mail Sheet Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/video.mp4"><img src="../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-tips-4cf1b54b.md"><strong>Tips</strong></a><br><a href="../browse/shots-63.md#entry-1073039619">Tips Discover Apple Intelligence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/video.mp4"><img src="../library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-63.md#entry-1949091285">Swiggy How India Swiggy&#x27;d Splash</a></td></tr>
 </table>
 
 [1](shots.md)　 [60](shots-60.md)　 [61](shots-61.md)　 [62](shots-62.md)　 **63**　 [64](shots-64.md)　 [65](shots-65.md)　 [66](shots-66.md)　 [91](shots-91.md)
 
-## Entry 0904
+<a id="entry-0904"></a>
+## Entry 1915177781
 
 **Airbnb Rare Find Pop Animation**　 ·　 [Play video](../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/0904/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
+[Design guide](../guides/references/1915177781/DESIGN.md) · [App design](../guides/apps/airbnb-6d785501/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Rare Find Pop Animation” for my current project. Read Shots ID 0904 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/video.mp4. Review guides/shots/0904/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Airbnb Rare Find Pop Animation” for my current project. Look up OpenUI reference 1915177781 in library/index/shots.json and inspect library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/video.mp4. Review guides/references/1915177781/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -44,15 +45,16 @@ Trust, Engagement, Focus
 
 </details>
 
-## Entry 0905
+<a id="entry-0905"></a>
+## Entry 1300099451
 
 **ChatGPT Choose Santa Voice Animation**　 ·　 [Play video](../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4)　 ·　 2000 × 2000　 ·　 13.6 s
 
-[Design guide](../guides/shots/0905/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
+[Design guide](../guides/references/1300099451/DESIGN.md) · [App design](../guides/apps/chatgpt-49526526/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Choose Santa Voice Animation” for my current project. Read Shots ID 0905 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4. Review guides/shots/0905/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “ChatGPT Choose Santa Voice Animation” for my current project. Look up OpenUI reference 1300099451 in library/index/shots.json and inspect library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4. Review guides/references/1300099451/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -63,15 +65,16 @@ When selecting a voice in ChatGPT, a set of four circular dots morphs into dynam
 
 </details>
 
-## Entry 0907
+<a id="entry-0907"></a>
+## Entry 1659162359
 
 **Riveo Move Handles to Edit Tooltip**　 ·　 [Play video](../library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/video.mp4)　 ·　 2000 × 2000　 ·　 9.6 s
 
-[Design guide](../guides/shots/0907/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/references/1659162359/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Move Handles to Edit Tooltip” for my current project. Read Shots ID 0907 in library/index/shots.json and inspect library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/video.mp4. Review guides/shots/0907/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Move Handles to Edit Tooltip” for my current project. Look up OpenUI reference 1659162359 in library/index/shots.json and inspect library/by-app/Riveo/shots/0907-riveo-move-handles-to-edit-tooltip/video.mp4. Review guides/references/1659162359/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -82,15 +85,16 @@ A simulated hand cursor guides the user by fading in, snapping to the timeline h
 
 </details>
 
-## Entry 0910
+<a id="entry-0910"></a>
+## Entry 1416473494
 
 **DJI Mimo Device Connection Sheet**　 ·　 [Play video](../library/by-app/DJI%20Mimo/shots/0910-dji-mimo-device-connection-sheet/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/0910/DESIGN.md) · [App design](../guides/apps/dji-mimo-178e7358/DESIGN.md)
+[Design guide](../guides/references/1416473494/DESIGN.md) · [App design](../guides/apps/dji-mimo-178e7358/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “DJI Mimo Device Connection Sheet” for my current project. Read Shots ID 0910 in library/index/shots.json and inspect library/by-app/DJI Mimo/shots/0910-dji-mimo-device-connection-sheet/video.mp4. Review guides/shots/0910/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “DJI Mimo Device Connection Sheet” for my current project. Look up OpenUI reference 1416473494 in library/index/shots.json and inspect library/by-app/DJI Mimo/shots/0910-dji-mimo-device-connection-sheet/video.mp4. Review guides/references/1416473494/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ The interaction begins with a bottom sheet modal appearing on screen to search f
 
 </details>
 
-## Entry 0911
+<a id="entry-0911"></a>
+## Entry 1362999963
 
 **Riveo Video Style Delete Interaction**　 ·　 [Play video](../library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/0911/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
+[Design guide](../guides/references/1362999963/DESIGN.md) · [App design](../guides/apps/riveo-2d24a680/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Video Style Delete Interaction” for my current project. Read Shots ID 0911 in library/index/shots.json and inspect library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/video.mp4. Review guides/shots/0911/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Riveo Video Style Delete Interaction” for my current project. Look up OpenUI reference 1362999963 in library/index/shots.json and inspect library/by-app/Riveo/shots/0911-riveo-video-style-delete-interaction/video.mp4. Review guides/references/1362999963/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ In the Riveo video editor, deleting an effect track is initiated by dragging the
 
 </details>
 
-## Entry 0914
+<a id="entry-0914"></a>
+## Entry 1539113219
 
 **Blinkit Secret Santa Child Picker Animation**　 ·　 [Play video](../library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.4 s
 
-[Design guide](../guides/shots/0914/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1539113219/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Secret Santa Child Picker Animation” for my current project. Read Shots ID 0914 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/video.mp4. Review guides/shots/0914/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit Secret Santa Child Picker Animation” for my current project. Look up OpenUI reference 1539113219 in library/index/shots.json and inspect library/by-app/Blinkit/shots/0914-blinkit-secret-santa-child-picker-animation/video.mp4. Review guides/references/1539113219/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ The interaction begins with a rapid, slot-machine-style sequence cycling through
 
 </details>
 
-## Entry 0931
+<a id="entry-0931"></a>
+## Entry 1224681200
 
 **Threads Snow Gyroscope Interaction**　 ·　 [Play video](../library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/video.mp4)　 ·　 1500 × 1500　 ·　 16.9 s
 
-[Design guide](../guides/shots/0931/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
+[Design guide](../guides/references/1224681200/DESIGN.md) · [App design](../guides/apps/threads-bb12e8aa/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Snow Gyroscope Interaction” for my current project. Read Shots ID 0931 in library/index/shots.json and inspect library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/video.mp4. Review guides/shots/0931/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Threads Snow Gyroscope Interaction” for my current project. Look up OpenUI reference 1224681200 in library/index/shots.json and inspect library/by-app/Threads/shots/0931-threads-snow-gyroscope-interaction/video.mp4. Review guides/references/1224681200/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ This seasonal easter egg in the Threads app introduces falling snowflake particl
 
 </details>
 
-## Entry 0916
+<a id="entry-0916"></a>
+## Entry 1304665609
 
 **Apple Messages Send With Effect Bubble Slider Interaction**　 ·　 [Play video](../library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.9 s
 
-[Design guide](../guides/shots/0916/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1304665609/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Effect Bubble Slider Interaction” for my current project. Read Shots ID 0916 in library/index/shots.json and inspect library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/video.mp4. Review guides/shots/0916/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Effect Bubble Slider Interaction” for my current project. Look up OpenUI reference 1304665609 in library/index/shots.json and inspect library/by-app/Messages/shots/0916-apple-messages-send-with-effect-bubble-slider-interaction/video.mp4. Review guides/references/1304665609/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ This interaction allows users to select a bubble effect (Invisible Ink, Gentle, 
 
 </details>
 
-## Entry 0917
+<a id="entry-0917"></a>
+## Entry 1151514968
 
 **Apple Messages Send With Balloons Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/0917/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1151514968/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Balloons Animation” for my current project. Read Shots ID 0917 in library/index/shots.json and inspect library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/video.mp4. Review guides/shots/0917/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Balloons Animation” for my current project. Look up OpenUI reference 1151514968 in library/index/shots.json and inspect library/by-app/Messages/shots/0917-apple-messages-send-with-balloons-animation/video.mp4. Review guides/references/1151514968/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ When previewing or sending a message with the Balloons effect in Apple Messages,
 
 </details>
 
-## Entry 0919
+<a id="entry-0919"></a>
+## Entry 1540527720
 
 **Apple Messages Send With Confetti Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.4 s
 
-[Design guide](../guides/shots/0919/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1540527720/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Confetti Animation” for my current project. Read Shots ID 0919 in library/index/shots.json and inspect library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/video.mp4. Review guides/shots/0919/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Confetti Animation” for my current project. Look up OpenUI reference 1540527720 in library/index/shots.json and inspect library/by-app/Messages/shots/0919-apple-messages-send-with-confetti-animation/video.mp4. Review guides/references/1540527720/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ When previewing the Confetti screen effect, a vibrant burst of multi-colored con
 
 </details>
 
-## Entry 0921
+<a id="entry-0921"></a>
+## Entry 1380135864
 
 **Apple Messages Send With Celebration Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0921-apple-messages-send-with-celebration-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/0921/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1380135864/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Celebration Animation” for my current project. Read Shots ID 0921 in library/index/shots.json and inspect library/by-app/Messages/shots/0921-apple-messages-send-with-celebration-animation/video.mp4. Review guides/shots/0921/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Celebration Animation” for my current project. Look up OpenUI reference 1380135864 in library/index/shots.json and inspect library/by-app/Messages/shots/0921-apple-messages-send-with-celebration-animation/video.mp4. Review guides/references/1380135864/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ This interaction showcases the &#x27;Send with Celebration&#x27; screen effect i
 
 </details>
 
-## Entry 0922
+<a id="entry-0922"></a>
+## Entry 1801155608
 
 **Apple Messages Send With Lasers Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0922-apple-messages-send-with-lasers-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.4 s
 
-[Design guide](../guides/shots/0922/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1801155608/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Lasers Animation” for my current project. Read Shots ID 0922 in library/index/shots.json and inspect library/by-app/Messages/shots/0922-apple-messages-send-with-lasers-animation/video.mp4. Review guides/shots/0922/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Lasers Animation” for my current project. Look up OpenUI reference 1801155608 in library/index/shots.json and inspect library/by-app/Messages/shots/0922-apple-messages-send-with-lasers-animation/video.mp4. Review guides/references/1801155608/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This full-screen effect in Apple Messages triggers a dynamic light show of laser
 
 </details>
 
-## Entry 0923
+<a id="entry-0923"></a>
+## Entry 1958381528
 
 **Apple Messages Send With Spotlight Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.2 s
 
-[Design guide](../guides/shots/0923/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1958381528/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Spotlight Animation” for my current project. Read Shots ID 0923 in library/index/shots.json and inspect library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/video.mp4. Review guides/shots/0923/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Spotlight Animation” for my current project. Look up OpenUI reference 1958381528 in library/index/shots.json and inspect library/by-app/Messages/shots/0923-apple-messages-send-with-spotlight-animation/video.mp4. Review guides/references/1958381528/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ This interaction demonstrates the &#x27;Send with Spotlight&#x27; screen effect 
 
 </details>
 
-## Entry 0924
+<a id="entry-0924"></a>
+## Entry 1525214690
 
 **Apple Messages Send With Echo Animation**　 ·　 [Play video](../library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0924/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
+[Design guide](../guides/references/1525214690/DESIGN.md) · [App design](../guides/apps/messages-f1702b46/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Echo Animation” for my current project. Read Shots ID 0924 in library/index/shots.json and inspect library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/video.mp4. Review guides/shots/0924/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Messages Send With Echo Animation” for my current project. Look up OpenUI reference 1525214690 in library/index/shots.json and inspect library/by-app/Messages/shots/0924-apple-messages-send-with-echo-animation/video.mp4. Review guides/references/1525214690/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ When previewing the &#x27;Echo&#x27; screen effect in Apple Messages, the centra
 
 </details>
 
-## Entry 0926
+<a id="entry-0926"></a>
+## Entry 1371176906
 
 **Apple Apps Wiggle Animation**　 ·　 [Play video](../library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/0926/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1371176906/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Apps Wiggle Animation” for my current project. Read Shots ID 0926 in library/index/shots.json and inspect library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/video.mp4. Review guides/shots/0926/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Apps Wiggle Animation” for my current project. Look up OpenUI reference 1371176906 in library/index/shots.json and inspect library/by-app/Apple/shots/0926-apple-apps-wiggle-animation/video.mp4. Review guides/references/1371176906/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ The iconic iOS home screen edit mode animation where app icons wiggle continuous
 
 </details>
 
-## Entry 0927
+<a id="entry-0927"></a>
+## Entry 1628062630
 
 **Apple Widget Sheet Swipes**　 ·　 [Play video](../library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/0927/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1628062630/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Widget Sheet Swipes” for my current project. Read Shots ID 0927 in library/index/shots.json and inspect library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/video.mp4. Review guides/shots/0927/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Widget Sheet Swipes” for my current project. Look up OpenUI reference 1628062630 in library/index/shots.json and inspect library/by-app/Apple/shots/0927-apple-widget-sheet-swipes/video.mp4. Review guides/references/1628062630/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ A horizontal swipe gesture navigates through different widget options within the
 
 </details>
 
-## Entry 0928
+<a id="entry-0928"></a>
+## Entry 1780253368
 
 **Apple Weather Widget Forecast Location Flip Interaction**　 ·　 [Play video](../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0928/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md)
+[Design guide](../guides/references/1780253368/DESIGN.md) · [App design](../guides/apps/weather-284af3e8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Weather Widget Forecast Location Flip Interaction” for my current project. Read Shots ID 0928 in library/index/shots.json and inspect library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4. Review guides/shots/0928/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Weather Widget Forecast Location Flip Interaction” for my current project. Look up OpenUI reference 1780253368 in library/index/shots.json and inspect library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4. Review guides/references/1780253368/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ When the user taps the Weather widget in edit mode, the widget performs a smooth
 
 </details>
 
-## Entry 0929
+<a id="entry-0929"></a>
+## Entry 1220533565
 
 **Arc Search App Icon Dock Picker**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0929-arc-search-app-icon-dock-picker/video.mp4)　 ·　 2000 × 2000　 ·　 8.5 s
 
-[Design guide](../guides/shots/0929/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1220533565/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search App Icon Dock Picker” for my current project. Read Shots ID 0929 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0929-arc-search-app-icon-dock-picker/video.mp4. Review guides/shots/0929/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search App Icon Dock Picker” for my current project. Look up OpenUI reference 1220533565 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0929-arc-search-app-icon-dock-picker/video.mp4. Review guides/references/1220533565/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ This interaction showcases a custom app icon picker designed as a classic skeuom
 
 </details>
 
-## Entry 0930
+<a id="entry-0930"></a>
+## Entry 1084560169
 
 **Arc Search Add Widget Animation**　 ·　 [Play video](../library/by-app/Arc%20Search/shots/0930-arc-search-add-widget-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.5 s
 
-[Design guide](../guides/shots/0930/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
+[Design guide](../guides/references/1084560169/DESIGN.md) · [App design](../guides/apps/arc-search-c21a9d06/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Add Widget Animation” for my current project. Read Shots ID 0930 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0930-arc-search-add-widget-animation/video.mp4. Review guides/shots/0930/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Arc Search Add Widget Animation” for my current project. Look up OpenUI reference 1084560169 in library/index/shots.json and inspect library/by-app/Arc Search/shots/0930-arc-search-add-widget-animation/video.mp4. Review guides/references/1084560169/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ This onboarding sequence guides users through adding a widget on iOS. It starts 
 
 </details>
 
-## Entry 0940
+<a id="entry-0940"></a>
+## Entry 1899144947
 
 **Duolingo Longest Ever Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0940-duolingo-longest-ever-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/0940/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1899144947/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Longest Ever Streak Animation” for my current project. Read Shots ID 0940 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0940-duolingo-longest-ever-streak-animation/video.mp4. Review guides/shots/0940/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Longest Ever Streak Animation” for my current project. Look up OpenUI reference 1899144947 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0940-duolingo-longest-ever-streak-animation/video.mp4. Review guides/references/1899144947/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ The interaction begins with a dormant golden egg resting above a dimmed &#x27;18
 
 </details>
 
-## Entry 0932
+<a id="entry-0932"></a>
+## Entry 1256275053
 
 **Duolingo Friend Streaks Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/0932/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1256275053/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Friend Streaks Animation” for my current project. Read Shots ID 0932 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/video.mp4. Review guides/shots/0932/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Friend Streaks Animation” for my current project. Look up OpenUI reference 1256275053 in library/index/shots.json and inspect library/by-app/Duolingo/shots/0932-duolingo-friend-streaks-animation/video.mp4. Review guides/references/1256275053/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ The animation begins with two stylized flame icons on a dark background. These f
 
 </details>
 
-## Entry 0933
+<a id="entry-0933"></a>
+## Entry 1889047730
 
 **Clear Support Mail Sheet Interaction**　 ·　 [Play video](../library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/0933/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
+[Design guide](../guides/references/1889047730/DESIGN.md) · [App design](../guides/apps/clear-719ea396/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Support Mail Sheet Interaction” for my current project. Read Shots ID 0933 in library/index/shots.json and inspect library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/video.mp4. Review guides/shots/0933/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Clear Support Mail Sheet Interaction” for my current project. Look up OpenUI reference 1889047730 in library/index/shots.json and inspect library/by-app/Clear/shots/0933-clear-support-mail-sheet-interaction/video.mp4. Review guides/references/1889047730/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ When the user taps the Cancel button on the iOS mail compose sheet, the sheet sl
 
 </details>
 
-## Entry 0934
+<a id="entry-0934"></a>
+## Entry 1073039619
 
 **Tips Discover Apple Intelligence Animation**　 ·　 [Play video](../library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/video.mp4)　 ·　 2000 × 2000　 ·　 15.7 s
 
-[Design guide](../guides/shots/0934/DESIGN.md) · [App design](../guides/apps/tips-4cf1b54b/DESIGN.md)
+[Design guide](../guides/references/1073039619/DESIGN.md) · [App design](../guides/apps/tips-4cf1b54b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tips Discover Apple Intelligence Animation” for my current project. Read Shots ID 0934 in library/index/shots.json and inspect library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/video.mp4. Review guides/shots/0934/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Tips Discover Apple Intelligence Animation” for my current project. Look up OpenUI reference 1073039619 in library/index/shots.json and inspect library/by-app/Tips/shots/0934-tips-discover-apple-intelligence-animation/video.mp4. Review guides/references/1073039619/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ This onboarding animation in the iOS Tips app introduces Apple Intelligence. It 
 
 </details>
 
-## Entry 0935
+<a id="entry-0935"></a>
+## Entry 1949091285
 
 **Swiggy How India Swiggy&#x27;d Splash**　 ·　 [Play video](../library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.6 s
 
-[Design guide](../guides/shots/0935/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1949091285/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy How India Swiggy'd Splash” for my current project. Read Shots ID 0935 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/video.mp4. Review guides/shots/0935/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy How India Swiggy'd Splash” for my current project. Look up OpenUI reference 1949091285 in library/index/shots.json and inspect library/by-app/Swiggy/shots/0935-swiggy-how-india-swiggy-d-splash/video.mp4. Review guides/references/1949091285/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/video.mp4"><img src="../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-whisky-exchange-4e5f6cf6.md"><strong>The Whisky Exchange</strong></a><br><a href="../browse/motion-7.md#entry-144">The Whisky Exchange by Otherway</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/video.mp4"><img src="../library/by-app/The%20Whisky%20Exchange/motion/144-the-whisky-exchange-by-otherway/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-the-whisky-exchange-4e5f6cf6.md"><strong>The Whisky Exchange</strong></a><br><a href="../browse/motion-7.md#entry-4915779110">The Whisky Exchange by Otherway</a></td></tr>
 </table>
 

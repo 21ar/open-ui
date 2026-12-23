@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-0304)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-20.md#entry-1066783716)
 
-# Shots 0304 · Fold Fetch Accounts Card Reveal
+# Shots 1066783716 · Fold Fetch Accounts Card Reveal
 
 [<img src="../../../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0304-fold-fetch-accounts-card-reveal/video.mp4)
 

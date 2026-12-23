@@ -1,4 +1,4 @@
-# Shots 1378 · Family Action on Sheet to Sheet Morph Interaction · Poster
+# Shots 1544002577 · Family Action on Sheet to Sheet Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1378-family-action-on-sheet-to-sheet-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1378 · Family Action on Sheet to Sheet Morph Interaction](../../shots/1378/DESIGN.md)
+- Poster · [Shots 1544002577 · Family Action on Sheet to Sheet Morph Interaction](../../references/1544002577/DESIGN.md)
 
 The interaction begins with a transaction detail bottom sheet. Upon tapping Learn More within the context menu, the sheet container fluidly morphs its dimensions and background color to become a larger educational modal. This transition uses high-quality spring physics, making the expansion feel elastic and responsive. The new view features a vibrant green header containing a looping, bouncing arrow illustration that provides visual feedback for the Receive action, while the text content fades in below.
 

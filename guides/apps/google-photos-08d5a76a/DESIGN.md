@@ -8,6 +8,8 @@
 
 Google Photos stores, backs up, and edits pictures and videos using automated tools for mobile users. The interactions feature expanding backup status pills, organic wiggly progress spinners, and horizontal search view toggles.
 
+**OpenUI reference:** 2979280384
+
 ## Interaction vocabulary
 
 6 distinct recordings · median clip length 6.68 s
@@ -16,24 +18,24 @@ Google (6) · Card (5) · Morph (4) · Fade (3) · Icon (3) · Loading (3) · Pr
 
 ## Input and response
 
-- [Shots 0019](../../shots/0019/DESIGN.md) · Once stacked, the grid scrolls vertically to reveal the next set of photos (e.g., dogs, tropical landscapes), which repeat the stacking sequence.
-- [Shots 0157](../../shots/0157/DESIGN.md) · Tapping the top toggle switch transitions the app between the standard Google Search feed and the Gemini AI assistant interface.
+- [Shots 1131982282](../../references/1131982282/DESIGN.md) · Once stacked, the grid scrolls vertically to reveal the next set of photos (e.g., dogs, tropical landscapes), which repeat the stacking sequence.
+- [Shots 1803750432](../../references/1803750432/DESIGN.md) · Tapping the top toggle switch transitions the app between the standard Google Search feed and the Gemini AI assistant interface.
 
 ## Patterns to study
 
-### [Google Photos Logo Spin to Backup Loader Animation](../../shots/1441/DESIGN.md)
+### [Google Photos Logo Spin to Backup Loader Animation](../../references/1798839735/DESIGN.md)
 
 [<img src="../../../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4)
 
 In the Google Photos header, a small dark status pill displays backup status accompanied by a spinning circular loader icon. When interacted with, the compact pill animates smoothly downwards, expanding into a full-width card container that reveals details such as photo count, an animated progress ring, and remaining time. The main view header slides down to accommodate the newly opened status card.
 
-### [Google Photos Feature Intro Bottom Sheet](../../shots/0019/DESIGN.md)
+### [Google Photos Feature Intro Bottom Sheet](../../references/1131982282/DESIGN.md)
 
 [<img src="../../../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4)
 
 This onboarding bottom sheet introduces the photo stacking feature in Google Photos using a looping preview animation. A grid of individual, similar photos smoothly shrinks and collapses into a single stacked card, accompanied by a badge displaying the count of stacked items. Once stacked, the grid scrolls vertically to reveal the next set of photos (e.g., dogs, tropical landscapes), which repeat the stacking sequence. This dynamic illustration clearly communicates the benefit of clutter reduction before the user taps the primary action button.
 
-### [Google Search Gemini Toggle](../../shots/0157/DESIGN.md)
+### [Google Search Gemini Toggle](../../references/1803750432/DESIGN.md)
 
 [<img src="../../../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/image-0.png" width="184" alt="Reference">](../../../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/video.mp4)
 
@@ -51,9 +53,9 @@ Frequently sampled colors across the clips include `#000001` `#232326` `#FDFBFE`
 
 ## All examples
 
-- [Shots 2183 · Google Photos Feature Intro Swipe Interaction](../../shots/2183/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/2183-google-photos-feature-intro-swipe-interaction/video.mp4)
-- [Shots 1441 · Google Photos Logo Spin to Backup Loader Animation](../../shots/1441/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4)
-- [Shots 1438 · Google Photos Infinite Wiggly Circular Progress](../../shots/1438/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/video.mp4)
-- [Shots 1370 · Google Photos Wiggly Circular Progress](../../shots/1370/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/1370-google-photos-wiggly-circular-progress/video.mp4)
-- [Shots 0157 · Google Search Gemini Toggle](../../shots/0157/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/video.mp4)
-- [Shots 0019 · Google Photos Feature Intro Bottom Sheet](../../shots/0019/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4)
+- [Shots 1807894780 · Google Photos Feature Intro Swipe Interaction](../../references/1807894780/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/2183-google-photos-feature-intro-swipe-interaction/video.mp4)
+- [Shots 1798839735 · Google Photos Logo Spin to Backup Loader Animation](../../references/1798839735/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4)
+- [Shots 1230323638 · Google Photos Infinite Wiggly Circular Progress](../../references/1230323638/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/1438-google-photos-infinite-wiggly-circular-progress/video.mp4)
+- [Shots 1314583089 · Google Photos Wiggly Circular Progress](../../references/1314583089/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/1370-google-photos-wiggly-circular-progress/video.mp4)
+- [Shots 1803750432 · Google Search Gemini Toggle](../../references/1803750432/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/video.mp4)
+- [Shots 1131982282 · Google Photos Feature Intro Bottom Sheet](../../references/1131982282/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4)

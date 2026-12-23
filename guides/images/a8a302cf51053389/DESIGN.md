@@ -1,4 +1,4 @@
-# Shots 0685 · Duolingo Perfect Lesson · Poster
+# Shots 1151629967 · Duolingo Perfect Lesson · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0685-duolingo-perfect-lesson/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0685 · Duolingo Perfect Lesson](../../shots/0685/DESIGN.md)
+- Poster · [Shots 1151629967 · Duolingo Perfect Lesson](../../references/1151629967/DESIGN.md)
 
 Upon completing a perfect lesson, a celebratory sequence triggers. Characters jump and pose amidst colorful confetti, while three reward cards slide up sequentially from the bottom with a springy overshoot.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Cobot](../../apps/cobot-10ec2a14/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1351)
+[Open UI](../../../README.md) · [Cobot](../../apps/cobot-10ec2a14/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1050602659)
 
-# Shots 1351 · Cobot Get Started Value Props Carousel Swipe Interaction
+# Shots 1050602659 · Cobot Get Started Value Props Carousel Swipe Interaction
 
 [<img src="../../../library/by-app/Cobot/shots/1351-cobot-get-started-value-props-carousel-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Cobot/shots/1351-cobot-get-started-value-props-carousel-swipe-interaction/video.mp4)
 

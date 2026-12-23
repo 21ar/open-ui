@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Brex by Studio Freight](../../motion/068/DESIGN.md)
+### [Brex by Studio Freight](../../references/4681734766/DESIGN.md)
 
 [<img src="../../../library/by-app/Brex/motion/068-brex-by-studio-freight/image-2.png" width="184" alt="Reference">](../../../library/by-app/Brex/motion/068-brex-by-studio-freight/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#0D0D0D` `#FCFCFB` `#0F0F0F`
 
 ## All examples
 
-- [Motion 068 · Brex by Studio Freight](../../motion/068/DESIGN.md) · [Video](../../../library/by-app/Brex/motion/068-brex-by-studio-freight/video.mp4)
+- [Motion 4681734766 · Brex by Studio Freight](../../references/4681734766/DESIGN.md) · [Video](../../../library/by-app/Brex/motion/068-brex-by-studio-freight/video.mp4)

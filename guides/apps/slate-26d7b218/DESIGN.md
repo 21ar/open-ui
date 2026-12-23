@@ -8,6 +8,8 @@
 
 Slate is a utility app designed to help users navigate their tasks. The app features an interactive onboarding flow that guides users through keyboard shortcuts with real-time feedback.
 
+**OpenUI reference:** 2342255748
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 15.75 s
@@ -16,11 +18,11 @@ AI (1) · Assistant (1) · Button (1) · Card (1) · Fade (1) · Get Started (1)
 
 ## Input and response
 
-- [Shots 0792](../../shots/0792/DESIGN.md) · It starts with a call-to-action to tap the assistant icon, which triggers a smooth fade and slide transition to the next step.
+- [Shots 1054260540](../../references/1054260540/DESIGN.md) · It starts with a call-to-action to tap the assistant icon, which triggers a smooth fade and slide transition to the next step.
 
 ## Patterns to study
 
-### [Slate Interactive Onboarding](../../shots/0792/DESIGN.md)
+### [Slate Interactive Onboarding](../../references/1054260540/DESIGN.md)
 
 [<img src="../../../library/by-app/Slate/shots/0792-slate-interactive-onboarding/image-0.png" width="184" alt="Reference">](../../../library/by-app/Slate/shots/0792-slate-interactive-onboarding/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#F3F0F4` `#F0ECE8` `#F6F6F8`
 
 ## All examples
 
-- [Shots 0792 · Slate Interactive Onboarding](../../shots/0792/DESIGN.md) · [Video](../../../library/by-app/Slate/shots/0792-slate-interactive-onboarding/video.mp4)
+- [Shots 1054260540 · Slate Interactive Onboarding](../../references/1054260540/DESIGN.md) · [Video](../../../library/by-app/Slate/shots/0792-slate-interactive-onboarding/video.mp4)

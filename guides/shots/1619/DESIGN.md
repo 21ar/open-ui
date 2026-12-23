@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1619)
+[Open UI](../../../README.md) · [I am](../../apps/i-am-e3683d05/DESIGN.md) · [Prompt](../../../browse/shots-23.md#entry-1186709702)
 
-# Shots 1619 · I am Feature Illustration Animation
+# Shots 1186709702 · I am Feature Illustration Animation
 
 [<img src="../../../library/by-app/I%20am/shots/1619-i-am-feature-illustration-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/I%20am/shots/1619-i-am-feature-illustration-animation/video.mp4)
 

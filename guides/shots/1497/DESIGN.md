@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fi Money](../../apps/fi-money-75c849b5/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1497)
+[Open UI](../../../README.md) · [Fi Money](../../apps/fi-money-75c849b5/DESIGN.md) · [Prompt](../../../browse/shots-10.md#entry-1487012690)
 
-# Shots 1497 · Fi Money Splash
+# Shots 1487012690 · Fi Money Splash
 
 [<img src="../../../library/by-app/Fi%20Money/shots/1497-fi-money-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fi%20Money/shots/1497-fi-money-splash/video.mp4)
 

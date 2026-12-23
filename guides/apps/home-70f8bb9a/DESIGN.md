@@ -8,6 +8,8 @@
 
 Home helps users control, organize, and monitor smart home accessories from Apple devices. The interface features tactile controllers with elastic slider stretching and color transitions.
 
+**OpenUI reference:** 2893333873
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.42 s
@@ -16,11 +18,11 @@ Apple (1) · Color (1) · Drag (1) · Grow (1) · Icon (1) · Morph (1) · Picke
 
 ## Input and response
 
-- [Shots 0148](../../shots/0148/DESIGN.md) · Tapping the slider toggles the lamp on and off with a smooth transition of the fill color and icon state.
+- [Shots 1707900816](../../references/1707900816/DESIGN.md) · Tapping the slider toggles the lamp on and off with a smooth transition of the fill color and icon state.
 
 ## Patterns to study
 
-### [Apple Home Lamp Slider](../../shots/0148/DESIGN.md)
+### [Apple Home Lamp Slider](../../references/1707900816/DESIGN.md)
 
 [<img src="../../../library/by-app/Home/shots/0148-apple-home-lamp-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#3F414F` `#626C85` `#5D5A6A`
 
 ## All examples
 
-- [Shots 0148 · Apple Home Lamp Slider](../../shots/0148/DESIGN.md) · [Video](../../../library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4)
+- [Shots 1707900816 · Apple Home Lamp Slider](../../references/1707900816/DESIGN.md) · [Video](../../../library/by-app/Home/shots/0148-apple-home-lamp-slider/video.mp4)

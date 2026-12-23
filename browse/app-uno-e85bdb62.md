@@ -4,7 +4,7 @@
 
 # UNO
 
-[Read DESIGN.md](../guides/apps/uno-e85bdb62/DESIGN.md)
+**Reference 2933056324** · [Read DESIGN.md](../guides/references/2933056324/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1051-uno-win-animation/video.mp4"><img src="../library/by-app/UNO/shots/1051-uno-win-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-67.md#entry-1051">UNO Win Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/video.mp4"><img src="../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-65.md#entry-1009">UNO Shuffle Cards Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/video.mp4"><img src="../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-65.md#entry-1005">UNO Drag and Drop Card Interaction Tooltip</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1051-uno-win-animation/video.mp4"><img src="../library/by-app/UNO/shots/1051-uno-win-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-67.md#entry-1290836936">UNO Win Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/video.mp4"><img src="../library/by-app/UNO/shots/1009-uno-shuffle-cards-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-65.md#entry-1002800680">UNO Shuffle Cards Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/video.mp4"><img src="../library/by-app/UNO/shots/1005-uno-drag-and-drop-card-interaction-tooltip/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-uno-e85bdb62.md"><strong>UNO</strong></a><br><a href="../browse/shots-65.md#entry-1847741452">UNO Drag and Drop Card Interaction Tooltip</a></td></tr>
 </table>
 

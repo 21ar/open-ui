@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Brex](../../apps/brex-568327b9/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-068)
+[Open UI](../../../README.md) · [Brex](../../apps/brex-568327b9/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4681734766)
 
-# Motion 068 · Brex by Studio Freight
+# Motion 4681734766 · Brex by Studio Freight
 
 [<img src="../../../library/by-app/Brex/motion/068-brex-by-studio-freight/image-2.png" width="260" alt="Reference">](../../../library/by-app/Brex/motion/068-brex-by-studio-freight/video.mp4)
 

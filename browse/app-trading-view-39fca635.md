@@ -4,7 +4,7 @@
 
 # Trading View
 
-[Read DESIGN.md](../guides/apps/trading-view-39fca635/DESIGN.md)
+**Reference 2952607894** · [Read DESIGN.md](../guides/references/2952607894/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4"><img src="../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trading-view-39fca635.md"><strong>Trading View</strong></a><br><a href="../browse/shots-40.md#entry-0138">Trading View Stock Graph</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/video.mp4"><img src="../library/by-app/Trading%20View/shots/0138-trading-view-stock-graph/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-trading-view-39fca635.md"><strong>Trading View</strong></a><br><a href="../browse/shots-40.md#entry-1991653654">Trading View Stock Graph</a></td></tr>
 </table>
 

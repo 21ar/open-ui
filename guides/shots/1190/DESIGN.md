@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1190)
+[Open UI](../../../README.md) · [Lume](../../apps/lume-b396efa3/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1018397752)
 
-# Shots 1190 · Lume Bottom Tab Interaction
+# Shots 1018397752 · Lume Bottom Tab Interaction
 
 [<img src="../../../library/by-app/Lume/shots/1190-lume-bottom-tab-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lume/shots/1190-lume-bottom-tab-interaction/video.mp4)
 

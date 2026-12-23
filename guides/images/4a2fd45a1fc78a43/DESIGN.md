@@ -1,4 +1,4 @@
-# Shots 0275 · Duolingo Allow Notifications Sheet · Poster
+# Shots 1693923315 · Duolingo Allow Notifications Sheet · Poster
 
 <img src="../../../library/by-app/Duolingo/shots/0275-duolingo-allow-notifications-sheet/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0275 · Duolingo Allow Notifications Sheet](../../shots/0275/DESIGN.md)
+- Poster · [Shots 1693923315 · Duolingo Allow Notifications Sheet](../../references/1693923315/DESIGN.md)
 
 Upon tapping a lesson node, a bottom sheet slides up from the bottom of the screen to prompt the user for notification permissions. Simultaneously, a dark semi-transparent scrim fades in to dim the background. Inside the bottom sheet, the Duolingo mascot (Duo) animates, playfully ringing a yellow bell to draw attention to the prompt. The bottom sheet uses a smooth ease-out transition, while the mascot&#x27;s animation adds a delightful, character-driven touch to a standard permission request.
 

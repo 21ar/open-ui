@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Ojala by Wedge](../../motion/119/DESIGN.md)
+### [Ojala by Wedge](../../references/4434307167/DESIGN.md)
 
 [<img src="../../../library/by-app/Ojala/motion/119-ojala-by-wedge/image-1.png" width="184" alt="Reference">](../../../library/by-app/Ojala/motion/119-ojala-by-wedge/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#9E924E` `#61371A` `#E5CA9C`
 
 ## All examples
 
-- [Motion 119 · Ojala by Wedge](../../motion/119/DESIGN.md) · [Video](../../../library/by-app/Ojala/motion/119-ojala-by-wedge/video.mp4)
+- [Motion 4434307167 · Ojala by Wedge](../../references/4434307167/DESIGN.md) · [Video](../../../library/by-app/Ojala/motion/119-ojala-by-wedge/video.mp4)

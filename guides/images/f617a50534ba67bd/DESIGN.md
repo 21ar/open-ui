@@ -1,4 +1,4 @@
-# Motion 045 · Cofounder by Altalogy · Poster
+# Motion 4613500951 · Cofounder by Altalogy · Poster
 
 <img src="../../../library/by-app/Cofounder/motion/045-cofounder-by-altalogy/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 045 · Cofounder by Altalogy](../../motion/045/DESIGN.md)
+- Poster · [Motion 4613500951 · Cofounder by Altalogy](../../references/4613500951/DESIGN.md)
 
 Cofounder pairs hand-painted, storybook sunflower motifs with sharp editorial typography and clean software modules. Motion showcases highlight word-search pill selections drawing sequentially around tech concepts, while surrounding tiles alternate through product documentation, task cards, and atmospheric nature scenes.
 

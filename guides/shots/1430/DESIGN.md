@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1430)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-26.md#entry-1369993358)
 
-# Shots 1430 · Duolingo How to Add Widget Gesture Animation
+# Shots 1369993358 · Duolingo How to Add Widget Gesture Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1430-duolingo-how-to-add-widget-gesture-animation/video.mp4)
 

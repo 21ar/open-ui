@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Linear](../../apps/linear-af502f2b/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-0511)
+[Open UI](../../../README.md) · [Linear](../../apps/linear-af502f2b/DESIGN.md) · [Prompt](../../../browse/shots-51.md#entry-1231284127)
 
-# Shots 0511 · Linear Splash Gyroscope
+# Shots 1231284127 · Linear Splash Gyroscope
 
 [<img src="../../../library/by-app/Linear/shots/0511-linear-splash-gyroscope/image-0.png" width="260" alt="Reference">](../../../library/by-app/Linear/shots/0511-linear-splash-gyroscope/video.mp4)
 

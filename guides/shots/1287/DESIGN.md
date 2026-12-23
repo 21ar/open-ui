@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1287)
+[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1186950257)
 
-# Shots 1287 · Not Boring Camera Dial Swipe Interaction
+# Shots 1186950257 · Not Boring Camera Dial Swipe Interaction
 
 [<img src="../../../library/by-app/Not%20Boring%20Camera/shots/1287-not-boring-camera-dial-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Camera/shots/1287-not-boring-camera-dial-swipe-interaction/video.mp4)
 

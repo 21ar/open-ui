@@ -8,6 +8,8 @@
 
 Moods Faster lets people record daily emotions and sync entries with Apple Health. Its design centers on expanding compact elements into detailed views. When you tap a mood pill, it stretches into a full vertical card, shifting the background color to match the selected state.
 
+**OpenUI reference:** 2004107194
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 6.98 s
@@ -16,11 +18,11 @@ Button (1) · Card (1) · Color (1) · Glow (1) · Grow (1) · Morph (1) · Pick
 
 ## Input and response
 
-- [Shots 2074](../../shots/2074/DESIGN.md) · Tapping any pill initiates a fluid spring-driven morph: the pill vertically stretches and expands into a large card revealing contextual sub-options (&#x27;Emotions&#x27;, &#x27;Context&#x27;, and a submit arrow), while unselected pills dim into the background.
+- [Shots 1372240287](../../references/1372240287/DESIGN.md) · Tapping any pill initiates a fluid spring-driven morph: the pill vertically stretches and expands into a large card revealing contextual sub-options (&#x27;Emotions&#x27;, &#x27;Context&#x27;, and a submit arrow), while unselected pills dim into the background.
 
 ## Patterns to study
 
-### [Moods Faster Pills Morph Expand Interaction](../../shots/2074/DESIGN.md)
+### [Moods Faster Pills Morph Expand Interaction](../../references/1372240287/DESIGN.md)
 
 [<img src="../../../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000000` `#131211` `#060609`
 
 ## All examples
 
-- [Shots 2074 · Moods Faster Pills Morph Expand Interaction](../../shots/2074/DESIGN.md) · [Video](../../../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4)
+- [Shots 1372240287 · Moods Faster Pills Morph Expand Interaction](../../references/1372240287/DESIGN.md) · [Video](../../../library/by-app/Moods%20Faster/shots/2074-moods-faster-pills-morph-expand-interaction/video.mp4)

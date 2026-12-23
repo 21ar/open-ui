@@ -1,4 +1,4 @@
-# Shots 1265 · Schema Splash Continue Icon Drop Animation · Poster
+# Shots 1831885285 · Schema Splash Continue Icon Drop Animation · Poster
 
 <img src="../../../library/by-app/Schema/shots/1265-schema-splash-continue-icon-drop-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1265 · Schema Splash Continue Icon Drop Animation](../../shots/1265/DESIGN.md)
+- Poster · [Shots 1831885285 · Schema Splash Continue Icon Drop Animation](../../references/1831885285/DESIGN.md)
 
 Upon tapping the &#x27;Continue&#x27; button on the welcome screen, the interface transitions to a clean canvas where large, colorful icons (a user profile and a key) drop from the top of the screen. They collide and settle using bouncy spring physics. Shortly after, the entire illustration layer blurs into the background, and a text block explaining data security fades in alongside a new action button. This sequence creates a delightful, tactile introduction to the app&#x27;s security features.
 

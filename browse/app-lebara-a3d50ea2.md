@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Lebara/motion/071-lebara-by-verve/video.mp4"><img src="../library/by-app/Lebara/motion/071-lebara-by-verve/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-lebara-a3d50ea2.md"><strong>Lebara</strong></a><br><a href="../browse/motion-2.md#entry-071">Lebara by Verve</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Lebara/motion/071-lebara-by-verve/video.mp4"><img src="../library/by-app/Lebara/motion/071-lebara-by-verve/image-2.png" width="240" alt="Preview"></a><br><a href="../browse/app-lebara-a3d50ea2.md"><strong>Lebara</strong></a><br><a href="../browse/motion-2.md#entry-4496016134">Lebara by Verve</a></td></tr>
 </table>
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Thesis](../../apps/thesis-fae48a8f/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-158)
+[Open UI](../../../README.md) · [Thesis](../../apps/thesis-fae48a8f/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4398177593)
 
-# Motion 158 · Thesis by Studio Freight
+# Motion 4398177593 · Thesis by Studio Freight
 
 [<img src="../../../library/by-app/Thesis/motion/158-thesis-by-studio-freight/image-2.png" width="260" alt="Reference">](../../../library/by-app/Thesis/motion/158-thesis-by-studio-freight/video.mp4)
 

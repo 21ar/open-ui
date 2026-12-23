@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [De Koffiejongens](../../apps/de-koffiejongens-a5e39d14/DESIGN.md)
-- Supporting image · [Motion 089 · De Koffiejongens by Never Thought Studio](../../motion/089/DESIGN.md)
+- Supporting image · [Motion 4367267234 · De Koffiejongens by Never Thought Studio](../../references/4367267234/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

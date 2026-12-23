@@ -8,6 +8,8 @@
 
 MacroFactor is a nutrition coach and calorie counter for people aiming to lose weight or gain muscle. Its onboarding uses a horizontal story format with animated vector illustrations and a dotted progress bar to explain core features.
 
+**OpenUI reference:** 2410761778
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 45.95 s
@@ -16,11 +18,11 @@ Button (1) · Carousel (1) · Fade (1) · Get Started (1) · Illustration (1) ·
 
 ## Input and response
 
-- [Shots 0480](../../shots/0480/DESIGN.md) · Users transition between slides via a horizontal swipe or by tapping the &#x27;Next&#x27; button at the bottom.
+- [Shots 1061044130](../../references/1061044130/DESIGN.md) · Users transition between slides via a horizontal swipe or by tapping the &#x27;Next&#x27; button at the bottom.
 
 ## Patterns to study
 
-### [MacroFactor Value Prop Story Interaction](../../shots/0480/DESIGN.md)
+### [MacroFactor Value Prop Story Interaction](../../references/1061044130/DESIGN.md)
 
 [<img src="../../../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#F6F4F7` `#F5F3F6` `#FDFBFE`
 
 ## All examples
 
-- [Shots 0480 · MacroFactor Value Prop Story Interaction](../../shots/0480/DESIGN.md) · [Video](../../../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4)
+- [Shots 1061044130 · MacroFactor Value Prop Story Interaction](../../references/1061044130/DESIGN.md) · [Video](../../../library/by-app/MacroFactor/shots/0480-macrofactor-value-prop-story-interaction/video.mp4)

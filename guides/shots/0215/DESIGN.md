@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-0215)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-42.md#entry-1613344432)
 
-# Shots 0215 · CRED No Internet Snake Game
+# Shots 1613344432 · CRED No Internet Snake Game
 
 [<img src="../../../library/by-app/CRED/shots/0215-cred-no-internet-snake-game/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0215-cred-no-internet-snake-game/video.mp4)
 

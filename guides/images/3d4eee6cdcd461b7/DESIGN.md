@@ -9,6 +9,6 @@ Inspect the linked image for color and proportion.
 ## Context
 
 - App or product icon · [UTURN](../../apps/uturn-a99b32d2/DESIGN.md)
-- Supporting image · [Motion 189 · UTURN by Nick Zoutendijk](../../motion/189/DESIGN.md)
+- Supporting image · [Motion 4761709059 · UTURN by Nick Zoutendijk](../../references/4761709059/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

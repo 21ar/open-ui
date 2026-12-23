@@ -4,7 +4,7 @@
 
 # Compass
 
-[Read DESIGN.md](../guides/apps/compass-9d5c8e51/DESIGN.md)
+**Reference 2281971446** · [Read DESIGN.md](../guides/references/2281971446/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4"><img src="../library/by-app/Compass/shots/0469-apple-compass-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-compass-9d5c8e51.md"><strong>Compass</strong></a><br><a href="../browse/shots-50.md#entry-0469">Apple Compass Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4"><img src="../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-compass-9d5c8e51.md"><strong>Compass</strong></a><br><a href="../browse/shots-49.md#entry-0437">Apple Compass Watch Gyroscope</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Compass/shots/0469-apple-compass-gyroscope/video.mp4"><img src="../library/by-app/Compass/shots/0469-apple-compass-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-compass-9d5c8e51.md"><strong>Compass</strong></a><br><a href="../browse/shots-50.md#entry-1365767495">Apple Compass Gyroscope</a></td><td width="33%" valign="top"><a href="../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/video.mp4"><img src="../library/by-app/Compass/shots/0437-apple-compass-watch-gyroscope/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-compass-9d5c8e51.md"><strong>Compass</strong></a><br><a href="../browse/shots-49.md#entry-1787026837">Apple Compass Watch Gyroscope</a></td></tr>
 </table>
 

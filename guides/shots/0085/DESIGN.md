@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [ClearPro](../../apps/clearpro-e58c15a0/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-0085)
+[Open UI](../../../README.md) · [ClearPro](../../apps/clearpro-e58c15a0/DESIGN.md) · [Prompt](../../../browse/shots-31.md#entry-1237294897)
 
-# Shots 0085 · ClearPro Splash
+# Shots 1237294897 · ClearPro Splash
 
 [<img src="../../../library/by-app/ClearPro/shots/0085-clearpro-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/ClearPro/shots/0085-clearpro-splash/video.mp4)
 

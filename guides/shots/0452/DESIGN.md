@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Mindfulness](../../apps/mindfulness-19303e1f/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0452)
+[Open UI](../../../README.md) · [Mindfulness](../../apps/mindfulness-19303e1f/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1829105567)
 
-# Shots 0452 · Mindfulness Inhale Exhale Animation
+# Shots 1829105567 · Mindfulness Inhale Exhale Animation
 
 [<img src="../../../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Mindfulness/shots/0452-mindfulness-inhale-exhale-animation/video.mp4)
 

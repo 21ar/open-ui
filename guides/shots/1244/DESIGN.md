@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Julienne](../../apps/julienne-e65bca3d/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1244)
+[Open UI](../../../README.md) · [Julienne](../../apps/julienne-e65bca3d/DESIGN.md) · [Prompt](../../../browse/shots-73.md#entry-1984773191)
 
-# Shots 1244 · Julienne Swipe Cards Interaction
+# Shots 1984773191 · Julienne Swipe Cards Interaction
 
 [<img src="../../../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Julienne/shots/1244-julienne-swipe-cards-interaction/video.mp4)
 

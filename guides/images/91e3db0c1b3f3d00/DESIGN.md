@@ -1,4 +1,4 @@
-# App Sites 045 · Interface Craft Card Stack Swipe Interaction · Poster
+# App Sites 3925722292 · Interface Craft Card Stack Swipe Interaction · Poster
 
 <img src="../../../library/by-app/Interface%20Craft/appsites/045-interface-craft-card-stack-swipe-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 045 · Interface Craft Card Stack Swipe Interaction](../../appsites/045/DESIGN.md)
+- Poster · [App Sites 3925722292 · Interface Craft Card Stack Swipe Interaction](../../references/3925722292/DESIGN.md)
 
 On the Interface Craft website, a featured content section presents a deck of overlapping colored cards. Users can swipe or drag the active card off-screen. As the front card slides away with a slight tilt and arc, the remaining deck spring-animates forward, elevating the next card into focus while pushing the dismissed card to the back of the stack.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Replit](../../apps/replit-8f5d7a29/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-040)
+[Open UI](../../../README.md) · [Replit](../../apps/replit-8f5d7a29/DESIGN.md) · [Prompt](../../../browse/motion-3.md#entry-4740856235)
 
-# Motion 040 · Replit by Oddfellows
+# Motion 4740856235 · Replit by Oddfellows
 
 [<img src="../../../library/by-app/Replit/motion/040-replit-by-oddfellows/image-2.png" width="260" alt="Reference">](../../../library/by-app/Replit/motion/040-replit-by-oddfellows/video.mp4)
 

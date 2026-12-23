@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1136)
+[Open UI](../../../README.md) · [Unfold](../../apps/unfold-02d85ea4/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1467761276)
 
-# Shots 1136 · Unfold Plan Instagram Feed Intro Animation
+# Shots 1467761276 · Unfold Plan Instagram Feed Intro Animation
 
 [<img src="../../../library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Unfold/shots/1136-unfold-plan-instagram-feed-intro-animation/video.mp4)
 

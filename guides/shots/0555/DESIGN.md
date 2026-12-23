@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-0555)
+[Open UI](../../../README.md) · [Airbnb](../../apps/airbnb-6d785501/DESIGN.md) · [Prompt](../../../browse/shots-7.md#entry-1156432232)
 
-# Shots 0555 · Airbnb Host Reveal Animation
+# Shots 1156432232 · Airbnb Host Reveal Animation
 
 [<img src="../../../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/video.mp4)
 

@@ -14,11 +14,11 @@
 
 ## Input and response
 
-- [App Sites 009](../../appsites/009/DESIGN.md) · A full-screen grid of poster thumbnails warps dynamically under touch or cursor drag using a spherical fisheye lens distortion effect.
+- [App Sites 3796786302](../../references/3796786302/DESIGN.md) · A full-screen grid of poster thumbnails warps dynamically under touch or cursor drag using a spherical fisheye lens distortion effect.
 
 ## Patterns to study
 
-### [Nothing to Watch Voronoi Diagram Swipe Interaction](../../appsites/009/DESIGN.md)
+### [Nothing to Watch Voronoi Diagram Swipe Interaction](../../references/3796786302/DESIGN.md)
 
 [<img src="../../../library/by-app/Nothing%20to%20Watch/appsites/009-nothing-to-watch-voronoi-diagram-swipe-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Nothing%20to%20Watch/appsites/009-nothing-to-watch-voronoi-diagram-swipe-interaction/video.mp4)
 
@@ -34,4 +34,4 @@ Frequently sampled colors across the clips include `#020202` `#030303` `#040404`
 
 ## All examples
 
-- [App Sites 009 · Nothing to Watch Voronoi Diagram Swipe Interaction](../../appsites/009/DESIGN.md) · [Video](../../../library/by-app/Nothing%20to%20Watch/appsites/009-nothing-to-watch-voronoi-diagram-swipe-interaction/video.mp4)
+- [App Sites 3796786302 · Nothing to Watch Voronoi Diagram Swipe Interaction](../../references/3796786302/DESIGN.md) · [Video](../../../library/by-app/Nothing%20to%20Watch/appsites/009-nothing-to-watch-voronoi-diagram-swipe-interaction/video.mp4)

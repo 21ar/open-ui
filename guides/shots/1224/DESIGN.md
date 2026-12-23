@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1224)
+[Open UI](../../../README.md) · [CapWords](../../apps/capwords-1bd62ca5/DESIGN.md) · [Prompt](../../../browse/shots-2.md#entry-1991710727)
 
-# Shots 1224 · CapWords Practice Complete Confetti Interaction
+# Shots 1991710727 · CapWords Practice Complete Confetti Interaction
 
 [<img src="../../../library/by-app/CapWords/shots/1224-capwords-practice-complete-confetti-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/CapWords/shots/1224-capwords-practice-complete-confetti-interaction/video.mp4)
 

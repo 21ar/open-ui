@@ -1,4 +1,4 @@
-# Shots 0071 · Perplexity AI Audio Player · Poster
+# Shots 1514408791 · Perplexity AI Audio Player · Poster
 
 <img src="../../../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0071 · Perplexity AI Audio Player](../../shots/0071/DESIGN.md)
+- Poster · [Shots 1514408791 · Perplexity AI Audio Player](../../references/1514408791/DESIGN.md)
 
 The Perplexity AI audio player features a stylized audio visualizer represented by vertical bars of varying heights. As the voiceover plays, these bars dynamically scale vertically and shift horizontally, creating a fluid, real-time representation of the sound. A clean progress slider at the bottom tracks playback, while the background features a subtle, thematic matrix-style digital rain animation.
 

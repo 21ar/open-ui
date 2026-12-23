@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stripe](../../apps/stripe-4d08ec58/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-057)
+[Open UI](../../../README.md) · [Stripe](../../apps/stripe-4d08ec58/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4761887645)
 
-# Motion 057 · Stripe by Play Studio
+# Motion 4761887645 · Stripe by Play Studio
 
 [<img src="../../../library/by-app/Stripe/motion/057-stripe-by-play-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/Stripe/motion/057-stripe-by-play-studio/video.mp4)
 

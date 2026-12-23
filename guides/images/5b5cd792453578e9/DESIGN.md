@@ -1,4 +1,4 @@
-# Shots 1448 · Wise Share with 3 Friends Animation · Poster
+# Shots 1930003484 · Wise Share with 3 Friends Animation · Poster
 
 <img src="../../../library/by-app/Wise/shots/1448-wise-share-with-3-friends-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1448 · Wise Share with 3 Friends Animation](../../shots/1448/DESIGN.md)
+- Poster · [Shots 1930003484 · Wise Share with 3 Friends Animation](../../references/1930003484/DESIGN.md)
 
 On the referral screen, an inline animated visual continuously cycles through several stages to explain the invite process. Starting as a green circular dot, it scales and morphs into a gift icon badge, expands into a card with friend avatars, transitions into a paper airplane illustration, and finally condenses into a money bag icon badge. Smooth scale shifts and spring physics make the morphing feel fluid and playful.
 

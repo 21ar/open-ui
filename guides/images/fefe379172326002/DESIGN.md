@@ -1,4 +1,4 @@
-# Shots 1630 · Alma Track Interaction · Poster
+# Shots 1358680700 · Alma Track Interaction · Poster
 
 <img src="../../../library/by-app/Alma/shots/1630-alma-track-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1630 · Alma Track Interaction](../../shots/1630/DESIGN.md)
+- Poster · [Shots 1358680700 · Alma Track Interaction](../../references/1358680700/DESIGN.md)
 
 Upon tapping the floating action button, the screen transitions into a search and input interface. The button morphs into the input container while the keyboard slides up from the bottom. Simultaneously, a series of text suggestion tags slide in horizontally as a continuous ticker, creating a dynamic and guided onboarding experience.
 

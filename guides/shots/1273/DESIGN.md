@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Particle News](../../apps/particle-news-7810f6e5/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1273)
+[Open UI](../../../README.md) · [Particle News](../../apps/particle-news-7810f6e5/DESIGN.md) · [Prompt](../../../browse/shots-74.md#entry-1176599391)
 
-# Shots 1273 · Particle News Splash
+# Shots 1176599391 · Particle News Splash
 
 [<img src="../../../library/by-app/Particle%20News/shots/1273-particle-news-splash/image-0.png" width="260" alt="Reference">](../../../library/by-app/Particle%20News/shots/1273-particle-news-splash/video.mp4)
 

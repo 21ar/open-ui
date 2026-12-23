@@ -14,7 +14,7 @@ Advertising (1) · Blue (1) · Colourful (1) · Digital (1) · Editorial (1) · 
 
 ## Patterns to study
 
-### [Findest by Verve](../../motion/002/DESIGN.md)
+### [Findest by Verve](../../references/4178395511/DESIGN.md)
 
 [<img src="../../../library/by-app/Findest/motion/002-findest-by-verve/image-2.png" width="184" alt="Reference">](../../../library/by-app/Findest/motion/002-findest-by-verve/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#06495D` `#031F28` `#1B2E3A`
 
 ## All examples
 
-- [Motion 002 · Findest by Verve](../../motion/002/DESIGN.md) · [Video](../../../library/by-app/Findest/motion/002-findest-by-verve/video.mp4)
+- [Motion 4178395511 · Findest by Verve](../../references/4178395511/DESIGN.md) · [Video](../../../library/by-app/Findest/motion/002-findest-by-verve/video.mp4)

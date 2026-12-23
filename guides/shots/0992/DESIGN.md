@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0992)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1367648048)
 
-# Shots 0992 · Gentler Streak Activity Recap Time Spent
+# Shots 1367648048 · Gentler Streak Activity Recap Time Spent
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/0992-gentler-streak-activity-recap-time-spent/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/0992-gentler-streak-activity-recap-time-spent/video.mp4)
 

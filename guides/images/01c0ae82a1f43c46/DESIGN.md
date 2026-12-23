@@ -1,4 +1,4 @@
-# Shots 1684 · How We Feel Seasonal Snapshot Blobs Scale Color Animation · Poster
+# Shots 1782483302 · How We Feel Seasonal Snapshot Blobs Scale Color Animation · Poster
 
 <img src="../../../library/by-app/How%20We%20Feel/shots/1684-how-we-feel-seasonal-snapshot-blobs-scale-color-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1684 · How We Feel Seasonal Snapshot Blobs Scale Color Animation](../../shots/1684/DESIGN.md)
+- Poster · [Shots 1782483302 · How We Feel Seasonal Snapshot Blobs Scale Color Animation](../../references/1782483302/DESIGN.md)
 
 A cluster of circular blobs continuously scales, pulses, and transitions through vibrant color palettes. The organic motion simulates a shifting emotional landscape, serving as an engaging visual anchor within an onboarding bottom sheet.
 

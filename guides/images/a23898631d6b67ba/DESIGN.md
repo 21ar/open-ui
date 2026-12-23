@@ -1,4 +1,4 @@
-# Shots 1704 · Quartr Preferences Checkbox Pulse Interaction · Poster
+# Shots 1860547486 · Quartr Preferences Checkbox Pulse Interaction · Poster
 
 <img src="../../../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1704 · Quartr Preferences Checkbox Pulse Interaction](../../shots/1704/DESIGN.md)
+- Poster · [Shots 1860547486 · Quartr Preferences Checkbox Pulse Interaction](../../references/1860547486/DESIGN.md)
 
 Tapping on notification category toggles triggers a springy micro-interaction. The icon scales down slightly before popping outward with a slight spring overshoot, smoothly swapping between a plus icon and a solid filled checkmark state.
 

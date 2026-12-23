@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Wildy Riftian](../../apps/wildy-riftian-5cc66b6b/DESIGN.md)
-- Supporting image · [App Sites 010 · Wildy Riftian Text Animation](../../appsites/010/DESIGN.md)
+- Supporting image · [App Sites 3613687469 · Wildy Riftian Text Animation](../../references/3613687469/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

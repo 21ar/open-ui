@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1000)
+[Open UI](../../../README.md) · [Gentler Streak](../../apps/gentler-streak-20654782/DESIGN.md) · [Prompt](../../../browse/shots-29.md#entry-1116199782)
 
-# Shots 1000 · Gentler Streak Activity Recap Intro
+# Shots 1116199782 · Gentler Streak Activity Recap Intro
 
 [<img src="../../../library/by-app/Gentler%20Streak/shots/1000-gentler-streak-activity-recap-intro/image-0.png" width="260" alt="Reference">](../../../library/by-app/Gentler%20Streak/shots/1000-gentler-streak-activity-recap-intro/video.mp4)
 

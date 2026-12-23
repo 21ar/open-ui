@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Good Air](../../apps/good-air-7cdb958e/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-2012)
+[Open UI](../../../README.md) · [Good Air](../../apps/good-air-7cdb958e/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1490070453)
 
-# Shots 2012 · Good Air Time Slider Dynamic Weather Interaction
+# Shots 1490070453 · Good Air Time Slider Dynamic Weather Interaction
 
 [<img src="../../../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Good%20Air/shots/2012-good-air-time-slider-dynamic-weather-interaction/video.mp4)
 

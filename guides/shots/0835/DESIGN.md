@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-0835)
+[Open UI](../../../README.md) · [Pokémon TCG Pocket](../../apps/poke-mon-tcg-pocket-0d6d15fc/DESIGN.md) · [Prompt](../../../browse/shots-60.md#entry-1027718837)
 
-# Shots 0835 · Pokémon TCG Pocket 3D Spin Packet Picker Interaction
+# Shots 1027718837 · Pokémon TCG Pocket 3D Spin Packet Picker Interaction
 
 [<img src="../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0835-poke-mon-tcg-pocket-3d-spin-packet-picker-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Poke%CC%81mon%20TCG%20Pocket/shots/0835-poke-mon-tcg-pocket-3d-spin-packet-picker-interaction/video.mp4)
 

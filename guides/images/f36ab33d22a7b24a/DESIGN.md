@@ -1,4 +1,4 @@
-# Shots 1167 · Toss Accept Terms Check Interaction · Poster
+# Shots 1025110028 · Toss Accept Terms Check Interaction · Poster
 
 <img src="../../../library/by-app/Toss/shots/1167-toss-accept-terms-check-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1167 · Toss Accept Terms Check Interaction](../../shots/1167/DESIGN.md)
+- Poster · [Shots 1025110028 · Toss Accept Terms Check Interaction](../../references/1025110028/DESIGN.md)
 
 Upon tapping the primary agreement button, the red &#x27;Required&#x27; text labels next to each term quickly transition into blue checkmarks. Simultaneously, the button text fades out to reveal a three-dot loading animation. Once the action is processed, the bottom sheet smoothly slides down, dismissing to reveal the main screen with a matching loading state on its bottom button.
 

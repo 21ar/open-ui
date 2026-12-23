@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1186)
+[Open UI](../../../README.md) · [Stompers](../../apps/stompers-3136fc2c/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1135615911)
 
-# Shots 1186 · Stompers Bottom Sheet Onboarding
+# Shots 1135615911 · Stompers Bottom Sheet Onboarding
 
 [<img src="../../../library/by-app/Stompers/shots/1186-stompers-bottom-sheet-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Stompers/shots/1186-stompers-bottom-sheet-onboarding/video.mp4)
 

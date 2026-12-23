@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Reset by Studio Kiln](../../motion/090/DESIGN.md)
+### [Reset by Studio Kiln](../../references/4013800047/DESIGN.md)
 
 [<img src="../../../library/by-app/Reset/motion/090-reset-by-studio-kiln/image-2.png" width="184" alt="Reference">](../../../library/by-app/Reset/motion/090-reset-by-studio-kiln/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#654C4A` `#E9E5DC` `#C5CAC3`
 
 ## All examples
 
-- [Motion 090 · Reset by Studio Kiln](../../motion/090/DESIGN.md) · [Video](../../../library/by-app/Reset/motion/090-reset-by-studio-kiln/video.mp4)
+- [Motion 4013800047 · Reset by Studio Kiln](../../references/4013800047/DESIGN.md) · [Video](../../../library/by-app/Reset/motion/090-reset-by-studio-kiln/video.mp4)

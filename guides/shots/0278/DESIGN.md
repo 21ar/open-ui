@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-0278)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-3.md#entry-1927470201)
 
-# Shots 0278 · Duolingo Lesson Complete Interaction
+# Shots 1927470201 · Duolingo Lesson Complete Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/0278-duolingo-lesson-complete-interaction/video.mp4)
 

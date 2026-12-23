@@ -1,4 +1,4 @@
-# Shots 1965 · Threads Music Lyrics Highlight Sync Animation · Poster
+# Shots 1506067874 · Threads Music Lyrics Highlight Sync Animation · Poster
 
 <img src="../../../library/by-app/Threads/shots/1965-threads-music-lyrics-highlight-sync-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1965 · Threads Music Lyrics Highlight Sync Animation](../../shots/1965/DESIGN.md)
+- Poster · [Shots 1506067874 · Threads Music Lyrics Highlight Sync Animation](../../references/1506067874/DESIGN.md)
 
 In a Threads post featuring a music track, lyrics are displayed within a card. As the audio plays, a yellow background highlight snaps vertically to the current line being sung. The highlight does not slide or stretch continuously; instead, it jumps discretely to match the bounding box of each new line of text, creating a rhythmic, karaoke-like experience synchronized to the beat.
 

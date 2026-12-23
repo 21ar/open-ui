@@ -1,4 +1,4 @@
-# Shots 0036 · CRED Interest Selection · Poster
+# Shots 1639757637 · CRED Interest Selection · Poster
 
 <img src="../../../library/by-app/CRED/shots/0036-cred-interest-selection/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0036 · CRED Interest Selection](../../shots/0036/DESIGN.md)
+- Poster · [Shots 1639757637 · CRED Interest Selection](../../references/1639757637/DESIGN.md)
 
 In this investment plan selection screen, tapping on a plan card triggers a smooth transition where the selected card is highlighted with an animated, glowing gradient border. The interest rate text inside the selected card shifts to a vibrant green, while unselected cards dim into the dark background. The gradient border flows seamlessly around the card&#x27;s perimeter, providing a premium, high-contrast visual cue of the active state.
 

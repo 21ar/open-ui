@@ -1,4 +1,4 @@
-# Shots 1354 · Family Sheet Morph Interaction · Poster
+# Shots 1151963549 · Family Sheet Morph Interaction · Poster
 
 <img src="../../../library/by-app/Family/shots/1354-family-sheet-morph-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1354 · Family Sheet Morph Interaction](../../shots/1354/DESIGN.md)
+- Poster · [Shots 1151963549 · Family Sheet Morph Interaction](../../references/1151963549/DESIGN.md)
 
 In the Family crypto wallet interface, tapping interactive elements within a transaction request dynamically morphs the bottom sheet container. As the user moves between the transaction summary, full preview, estimated fee breakdown, and domain verification modal, the container resizes fluidly with responsive spring physics while internal elements crossfade and slide into position.
 

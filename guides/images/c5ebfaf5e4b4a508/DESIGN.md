@@ -1,4 +1,4 @@
-# Shots 1207 · Queue Update Button Shimmer Animation · Poster
+# Shots 1010749802 · Queue Update Button Shimmer Animation · Poster
 
 <img src="../../../library/by-app/Queue/shots/1207-queue-update-button-shimmer-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1207 · Queue Update Button Shimmer Animation](../../shots/1207/DESIGN.md)
+- Poster · [Shots 1010749802 · Queue Update Button Shimmer Animation](../../references/1010749802/DESIGN.md)
 
 An idle animation on a pill-shaped blue &#x27;Update&#x27; button where a soft, diagonal white light streak sweeps from left to right. The motion is smooth and periodic, serving as a non-intrusive visual cue to prompt the user to take action without disrupting the clean typography and layout of the podcast queue screen.
 

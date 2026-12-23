@@ -14,7 +14,7 @@ Brand Identity (1) · Brand Strategy (1) · Digital Experiences (1) · Motion Gr
 
 ## Patterns to study
 
-### [TwelveLabs by Pentagram](../../motion/051/DESIGN.md)
+### [TwelveLabs by Pentagram](../../references/4856368463/DESIGN.md)
 
 [<img src="../../../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/image-2.png" width="184" alt="Reference">](../../../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E6E6E4` `#E7E5E5` `#EBE9E8`
 
 ## All examples
 
-- [Motion 051 · TwelveLabs by Pentagram](../../motion/051/DESIGN.md) · [Video](../../../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/video.mp4)
+- [Motion 4856368463 · TwelveLabs by Pentagram](../../references/4856368463/DESIGN.md) · [Video](../../../library/by-app/TwelveLabs/motion/051-twelvelabs-by-pentagram/video.mp4)

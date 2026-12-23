@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Roll Camera](../../apps/roll-camera-6326e687/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2006)
+[Open UI](../../../README.md) · [Roll Camera](../../apps/roll-camera-6326e687/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1507244484)
 
-# Shots 2006 · Roll Camera 3D Film Box Open Interaction
+# Shots 1507244484 · Roll Camera 3D Film Box Open Interaction
 
 [<img src="../../../library/by-app/Roll%20Camera/shots/2006-roll-camera-3d-film-box-open-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Roll%20Camera/shots/2006-roll-camera-3d-film-box-open-interaction/video.mp4)
 

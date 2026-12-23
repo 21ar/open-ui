@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1332)
+[Open UI](../../../README.md) · [Not Boring Camera](../../apps/not-boring-camera-81904b9e/DESIGN.md) · [Prompt](../../../browse/shots-12.md#entry-1646308129)
 
-# Shots 1332 · Not Boring Camera Customize Tabs Swipe Interaction
+# Shots 1646308129 · Not Boring Camera Customize Tabs Swipe Interaction
 
 [<img src="../../../library/by-app/Not%20Boring%20Camera/shots/1332-not-boring-camera-customize-tabs-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Camera/shots/1332-not-boring-camera-customize-tabs-swipe-interaction/video.mp4)
 

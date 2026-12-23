@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Neuecast](../../apps/neuecast-c87256b6/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1023)
+[Open UI](../../../README.md) · [Neuecast](../../apps/neuecast-c87256b6/DESIGN.md) · [Prompt](../../../browse/shots-66.md#entry-1817742964)
 
-# Shots 1023 · Neuecast Bottom Tabs Swipe Interaction
+# Shots 1817742964 · Neuecast Bottom Tabs Swipe Interaction
 
 [<img src="../../../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4)
 

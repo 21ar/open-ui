@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Picky](../../apps/picky-d4444b55/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-2002)
+[Open UI](../../../README.md) · [Picky](../../apps/picky-d4444b55/DESIGN.md) · [Prompt](../../../browse/shots-9.md#entry-1888917455)
 
-# Shots 2002 · Picky 3D Button Spin Interaction
+# Shots 1888917455 · Picky 3D Button Spin Interaction
 
 [<img src="../../../library/by-app/Picky/shots/2002-picky-3d-button-spin-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Picky/shots/2002-picky-3d-button-spin-interaction/video.mp4)
 

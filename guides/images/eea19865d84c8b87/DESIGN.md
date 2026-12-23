@@ -1,4 +1,4 @@
-# Shots 1227 · CapWords Streak Confetti Animation · Poster
+# Shots 1984411091 · CapWords Streak Confetti Animation · Poster
 
 <img src="../../../library/by-app/CapWords/shots/1227-capwords-streak-confetti-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1227 · CapWords Streak Confetti Animation](../../shots/1227/DESIGN.md)
+- Poster · [Shots 1984411091 · CapWords Streak Confetti Animation](../../references/1984411091/DESIGN.md)
 
 The interaction begins with a voice input completion that triggers a spinning circular progress wheel settling at 100%. A success message fades in, followed by a celebratory burst of colorful confetti. Tapping the &#x27;Finish&#x27; button smoothly transitions the interface upward, morphing into a comprehensive streak recap screen. This final screen displays a large &#x27;1 Day streak&#x27; badge, colorful stat chips, a &#x27;Review Again&#x27; button, and an interactive calendar grid, all while confetti continues to gently drift down.
 

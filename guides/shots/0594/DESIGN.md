@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-0594)
+[Open UI](../../../README.md) · [Apple](../../apps/apple-476432a3/DESIGN.md) · [Prompt](../../../browse/shots-54.md#entry-1505364367)
 
-# Shots 0594 · Apple App Clips Scan Sheet Interaction
+# Shots 1505364367 · Apple App Clips Scan Sheet Interaction
 
 [<img src="../../../library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Apple/shots/0594-apple-app-clips-scan-sheet-interaction/video.mp4)
 

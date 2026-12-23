@@ -1,4 +1,4 @@
-# App Sites 085 · Wabi Hero Intro Asset Swap Animation · Poster
+# App Sites 3469774452 · Wabi Hero Intro Asset Swap Animation · Poster
 
 <img src="../../../library/by-app/Wabi/appsites/085-wabi-hero-intro-asset-swap-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 085 · Wabi Hero Intro Asset Swap Animation](../../appsites/085/DESIGN.md)
+- Poster · [App Sites 3469774452 · Wabi Hero Intro Asset Swap Animation](../../references/3469774452/DESIGN.md)
 
 In the hero section of the Wabi website, a timed dynamic sequence automatically cycles through different product theme use cases. As each theme changes, the highlighted word in the headline smoothly morphs and slides vertically, while floating 3D assets surrounding the mobile device frame scale, rotate, and swap out for contextual stickers (e.g., travel accessories, plant care items, game controllers, audio gear). Concurrently, the screen content inside the central phone mockup scrolls and updates to reflect the matching theme cards.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [SoundCloud](../../apps/soundcloud-8720319e/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-0448)
+[Open UI](../../../README.md) · [SoundCloud](../../apps/soundcloud-8720319e/DESIGN.md) · [Prompt](../../../browse/shots-49.md#entry-1365151233)
 
-# Shots 0448 · SoundCloud Drag Waveform Seekbar
+# Shots 1365151233 · SoundCloud Drag Waveform Seekbar
 
 [<img src="../../../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/image-0.png" width="260" alt="Reference">](../../../library/by-app/SoundCloud/shots/0448-soundcloud-drag-waveform-seekbar/video.mp4)
 

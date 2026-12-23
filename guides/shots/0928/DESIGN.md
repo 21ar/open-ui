@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Weather](../../apps/weather-284af3e8/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-0928)
+[Open UI](../../../README.md) · [Weather](../../apps/weather-284af3e8/DESIGN.md) · [Prompt](../../../browse/shots-63.md#entry-1780253368)
 
-# Shots 0928 · Apple Weather Widget Forecast Location Flip Interaction
+# Shots 1780253368 · Apple Weather Widget Forecast Location Flip Interaction
 
 [<img src="../../../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Weather/shots/0928-apple-weather-widget-forecast-location-flip-interaction/video.mp4)
 

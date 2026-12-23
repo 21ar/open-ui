@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Measure](../../apps/measure-d4fd0a23/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-0070)
+[Open UI](../../../README.md) · [Measure](../../apps/measure-d4fd0a23/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1412845561)
 
-# Shots 0070 · Apple Measure Level Interaction
+# Shots 1412845561 · Apple Measure Level Interaction
 
 [<img src="../../../library/by-app/Measure/shots/0070-apple-measure-level-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Measure/shots/0070-apple-measure-level-interaction/video.mp4)
 

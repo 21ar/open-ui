@@ -8,6 +8,8 @@
 
 Daylights is a lightweight visual bullet journal for tracking daily highlights and moods. The interaction uses a staggered color transition across a grid of swatches when you select a theme.
 
+**OpenUI reference:** 2428927109
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 14.08 s
@@ -16,11 +18,11 @@ Checkmark (1) · Color (1) · Fade (1) · Onboarding (1) · Picker (1) · Setup 
 
 ## Input and response
 
-- [Shots 0413](../../shots/0413/DESIGN.md) · When the user taps a color option in the theme picker, a checkmark animates to the selected color circle.
+- [Shots 1019454266](../../references/1019454266/DESIGN.md) · When the user taps a color option in the theme picker, a checkmark animates to the selected color circle.
 
 ## Patterns to study
 
-### [Daylights Color Picker](../../shots/0413/DESIGN.md)
+### [Daylights Color Picker](../../references/1019454266/DESIGN.md)
 
 [<img src="../../../library/by-app/Daylights/shots/0413-daylights-color-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/Daylights/shots/0413-daylights-color-picker/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#000001` `#655277` `#170C22`
 
 ## All examples
 
-- [Shots 0413 · Daylights Color Picker](../../shots/0413/DESIGN.md) · [Video](../../../library/by-app/Daylights/shots/0413-daylights-color-picker/video.mp4)
+- [Shots 1019454266 · Daylights Color Picker](../../references/1019454266/DESIGN.md) · [Video](../../../library/by-app/Daylights/shots/0413-daylights-color-picker/video.mp4)

@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Nothing to Watch](../../apps/nothing-to-watch-1b779565/DESIGN.md)
-- Supporting image · [App Sites 009 · Nothing to Watch Voronoi Diagram Swipe Interaction](../../appsites/009/DESIGN.md)
+- Supporting image · [App Sites 3796786302 · Nothing to Watch Voronoi Diagram Swipe Interaction](../../references/3796786302/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-0690)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-56.md#entry-1635602299)
 
-# Shots 0690 · CRED Check Animation
+# Shots 1635602299 · CRED Check Animation
 
 [<img src="../../../library/by-app/CRED/shots/0690-cred-check-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0690-cred-check-animation/video.mp4)
 

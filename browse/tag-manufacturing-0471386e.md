@@ -2,4 +2,4 @@
 
 # Manufacturing
 
-- Motion · [Omega Yeast by Love and Money](motion-8.md#entry-107)
+- Motion · [Omega Yeast by Love and Money](motion-8.md#entry-4894027840)

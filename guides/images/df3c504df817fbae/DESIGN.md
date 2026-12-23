@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Caixa](../../apps/caixa-36757c92/DESIGN.md)
-- Supporting image · [Motion 094 · Caixa by Tátil](../../motion/094/DESIGN.md)
+- Supporting image · [Motion 4090835260 · Caixa by Tátil](../../references/4090835260/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

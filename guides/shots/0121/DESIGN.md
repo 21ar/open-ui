@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-0121)
+[Open UI](../../../README.md) · [Instagram](../../apps/instagram-5721bbef/DESIGN.md) · [Prompt](../../../browse/shots-39.md#entry-1862182173)
 
-# Shots 0121 · Instagram Video Editor Tooltip
+# Shots 1862182173 · Instagram Video Editor Tooltip
 
 [<img src="../../../library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/image-0.png" width="260" alt="Reference">](../../../library/by-app/Instagram/shots/0121-instagram-video-editor-tooltip/video.mp4)
 

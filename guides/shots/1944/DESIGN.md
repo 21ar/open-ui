@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1944)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1636238134)
 
-# Shots 1944 · CRED Pay with Face ID Animation
+# Shots 1636238134 · CRED Pay with Face ID Animation
 
 [<img src="../../../library/by-app/CRED/shots/1944-cred-pay-with-face-id-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1944-cred-pay-with-face-id-animation/video.mp4)
 

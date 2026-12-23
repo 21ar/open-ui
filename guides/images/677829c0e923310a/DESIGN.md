@@ -1,4 +1,4 @@
-# Shots 0222 · Craft Floating Menu · Poster
+# Shots 1418286611 · Craft Floating Menu · Poster
 
 <img src="../../../library/by-app/Craft/shots/0222-craft-floating-menu/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0222 · Craft Floating Menu](../../shots/0222/DESIGN.md)
+- Poster · [Shots 1418286611 · Craft Floating Menu](../../references/1418286611/DESIGN.md)
 
 Tapping the central action button opens a bottom-aligned floating menu with a background blur. Tapping &#x27;More&#x27; triggers a staggered, springy expansion that reveals additional options sliding up from the bottom. Tapping &#x27;Less&#x27; smoothly collapses the extra options back down, returning the menu to its compact state with matching easing.
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-2030)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-86.md#entry-1636241443)
 
-# Shots 2030 · Duolingo Shocked Mascot Zero Mistakes Animation
+# Shots 1636241443 · Duolingo Shocked Mascot Zero Mistakes Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/2030-duolingo-shocked-mascot-zero-mistakes-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2030-duolingo-shocked-mascot-zero-mistakes-animation/video.mp4)
 

@@ -1,4 +1,4 @@
-# Shots 1228 · Zero Fasting Setup Sequence Animation · Poster
+# Shots 1598232294 · Zero Fasting Setup Sequence Animation · Poster
 
 <img src="../../../library/by-app/Zero/shots/1228-zero-fasting-setup-sequence-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1228 · Zero Fasting Setup Sequence Animation](../../shots/1228/DESIGN.md)
+- Poster · [Shots 1598232294 · Zero Fasting Setup Sequence Animation](../../references/1598232294/DESIGN.md)
 
 Upon entering the summary screen, the app sequentially reveals the user&#x27;s customized onboarding goals. Each text bullet point slides up and fades in, accompanied by a corresponding segment of a path illustration being drawn at the top of the screen. The path starts as a straight line, bends, and finally transforms into a winding dotted road adorned with animated starbursts, visually reinforcing the journey towards the user&#x27;s target date.
 

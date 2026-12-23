@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Indicium AI](../../apps/indicium-ai-bae9153c/DESIGN.md) · [Prompt](../../../browse/motion-9.md#entry-010)
+[Open UI](../../../README.md) · [Indicium AI](../../apps/indicium-ai-bae9153c/DESIGN.md) · [Prompt](../../../browse/motion-9.md#entry-4464665723)
 
-# Motion 010 · Indicium AI by Justified Studio
+# Motion 4464665723 · Indicium AI by Justified Studio
 
 [<img src="../../../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/Indicium%20AI/motion/010-indicium-ai-by-justified-studio/video.mp4)
 

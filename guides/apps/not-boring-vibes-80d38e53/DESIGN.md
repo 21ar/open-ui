@@ -8,6 +8,8 @@
 
 Not Boring Vibes is a utility app that offers a daily timer with a distinct aesthetic. The app uses physics based pickers, 3D landscape transitions, and gesture driven state changes.
 
+**OpenUI reference:** 2498293268
+
 ## Interaction vocabulary
 
 9 distinct recordings · median clip length 8.93 s
@@ -16,26 +18,26 @@ Not Boring Vibes is a utility app that offers a daily timer with a distinct aest
 
 ## Input and response
 
-- [Shots 0159](../../shots/0159/DESIGN.md) · Tapping the &#x27;Enable Activity&#x27; button triggers a loading spinner inside the button before prompting the native iOS permission dialog.
-- [Shots 0160](../../shots/0160/DESIGN.md) · Users drag or flick the vertical columns of hours and minutes.
-- [Shots 0162](../../shots/0162/DESIGN.md) · Tapping the screen triggers a smooth fade-out of these shapes, transitioning to a minimalist screen with a single, gently morphing gradient capsule.
-- [Shots 0163](../../shots/0163/DESIGN.md) · Upon tapping the floating action button in the bottom right corner, the button dynamically expands to reveal a full-screen menu overlay.
+- [Shots 1934361177](../../references/1934361177/DESIGN.md) · Tapping the &#x27;Enable Activity&#x27; button triggers a loading spinner inside the button before prompting the native iOS permission dialog.
+- [Shots 1160609195](../../references/1160609195/DESIGN.md) · Users drag or flick the vertical columns of hours and minutes.
+- [Shots 1347423503](../../references/1347423503/DESIGN.md) · Tapping the screen triggers a smooth fade-out of these shapes, transitioning to a minimalist screen with a single, gently morphing gradient capsule.
+- [Shots 1416921542](../../references/1416921542/DESIGN.md) · Upon tapping the floating action button in the bottom right corner, the button dynamically expands to reveal a full-screen menu overlay.
 
 ## Patterns to study
 
-### [Not Boring Vibes Menu Fab](../../shots/0163/DESIGN.md)
+### [Not Boring Vibes Menu Fab](../../references/1416921542/DESIGN.md)
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/image-0.png" width="184" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4)
 
 Upon tapping the floating action button in the bottom right corner, the button dynamically expands to reveal a full-screen menu overlay. The underlying illustrated landscape blurs and darkens behind a dark gradient. The menu title and subtitle slide down into view, while five colorful, rounded-square menu items scale up and fade in with a distinct springy bounce and subtle stagger. Tapping the close button reverses the animation, collapsing the full-screen overlay back into the compact floating action button.
 
-### [Not Boring Vibes Time Picker](../../shots/0160/DESIGN.md)
+### [Not Boring Vibes Time Picker](../../references/1160609195/DESIGN.md)
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/video.mp4)
 
 This interaction showcases a custom time picker used during onboarding. Users drag or flick the vertical columns of hours and minutes. The numbers scroll with realistic momentum, fading out as they move away from the center selection band and snapping into place with a subtle, satisfying spring bounce. When transitioning to the next question, the header text smoothly crossfades while the picker values update to a default starting point.
 
-### [Not Boring Vibes Boost Interaction](../../shots/0164/DESIGN.md)
+### [Not Boring Vibes Boost Interaction](../../references/1006656907/DESIGN.md)
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/video.mp4)
 
@@ -53,12 +55,12 @@ Frequently sampled colors across the clips include `#010002` `#000001` `#020003`
 
 ## All examples
 
-- [Shots 0194 · Not Boring Vibes Sleep Zoom](../../shots/0194/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/video.mp4)
-- [Shots 0193 · Not Boring Vibes Energy Swipe](../../shots/0193/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/video.mp4)
-- [Shots 0191 · Not Boring Vibes Stops at Timer Slider](../../shots/0191/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/video.mp4)
-- [Shots 0165 · Not Boring Vibes Presence Meter Interaction](../../shots/0165/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/video.mp4)
-- [Shots 0164 · Not Boring Vibes Boost Interaction](../../shots/0164/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/video.mp4)
-- [Shots 0163 · Not Boring Vibes Menu Fab](../../shots/0163/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4)
-- [Shots 0162 · Not Boring Vibes Onboarding](../../shots/0162/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/video.mp4)
-- [Shots 0160 · Not Boring Vibes Time Picker](../../shots/0160/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/video.mp4)
-- [Shots 0159 · Not Boring Vibes Permissions](../../shots/0159/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/video.mp4)
+- [Shots 1364507553 · Not Boring Vibes Sleep Zoom](../../references/1364507553/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0194-not-boring-vibes-sleep-zoom/video.mp4)
+- [Shots 1805767374 · Not Boring Vibes Energy Swipe](../../references/1805767374/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0193-not-boring-vibes-energy-swipe/video.mp4)
+- [Shots 1903781410 · Not Boring Vibes Stops at Timer Slider](../../references/1903781410/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0191-not-boring-vibes-stops-at-timer-slider/video.mp4)
+- [Shots 1783996583 · Not Boring Vibes Presence Meter Interaction](../../references/1783996583/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0165-not-boring-vibes-presence-meter-interaction/video.mp4)
+- [Shots 1006656907 · Not Boring Vibes Boost Interaction](../../references/1006656907/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0164-not-boring-vibes-boost-interaction/video.mp4)
+- [Shots 1416921542 · Not Boring Vibes Menu Fab](../../references/1416921542/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0163-not-boring-vibes-menu-fab/video.mp4)
+- [Shots 1347423503 · Not Boring Vibes Onboarding](../../references/1347423503/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/video.mp4)
+- [Shots 1160609195 · Not Boring Vibes Time Picker](../../references/1160609195/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0160-not-boring-vibes-time-picker/video.mp4)
+- [Shots 1934361177 · Not Boring Vibes Permissions](../../references/1934361177/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Vibes/shots/0159-not-boring-vibes-permissions/video.mp4)

@@ -14,7 +14,7 @@ Blue (1) · Brand Identity (1) · Colourful (1) · Geometric (1) · Gradient (1)
 
 ## Patterns to study
 
-### [Unravel by White Bear](../../motion/180/DESIGN.md)
+### [Unravel by White Bear](../../references/4740208880/DESIGN.md)
 
 [<img src="../../../library/by-app/Unravel/motion/180-unravel-by-white-bear/image-2.png" width="184" alt="Reference">](../../../library/by-app/Unravel/motion/180-unravel-by-white-bear/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#4C32BD` `#281752` `#EFF0F3`
 
 ## All examples
 
-- [Motion 180 · Unravel by White Bear](../../motion/180/DESIGN.md) · [Video](../../../library/by-app/Unravel/motion/180-unravel-by-white-bear/video.mp4)
+- [Motion 4740208880 · Unravel by White Bear](../../references/4740208880/DESIGN.md) · [Video](../../../library/by-app/Unravel/motion/180-unravel-by-white-bear/video.mp4)

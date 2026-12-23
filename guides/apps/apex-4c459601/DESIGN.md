@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Apex by Gold Front](../../motion/164/DESIGN.md)
+### [Apex by Gold Front](../../references/4026602654/DESIGN.md)
 
 [<img src="../../../library/by-app/Apex/motion/164-apex-by-gold-front/image-1.png" width="184" alt="Reference">](../../../library/by-app/Apex/motion/164-apex-by-gold-front/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#010101` `#000000` `#080809`
 
 ## All examples
 
-- [Motion 164 · Apex by Gold Front](../../motion/164/DESIGN.md) · [Video](../../../library/by-app/Apex/motion/164-apex-by-gold-front/video.mp4)
+- [Motion 4026602654 · Apex by Gold Front](../../references/4026602654/DESIGN.md) · [Video](../../../library/by-app/Apex/motion/164-apex-by-gold-front/video.mp4)

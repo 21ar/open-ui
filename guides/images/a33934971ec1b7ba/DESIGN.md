@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Olla](../../apps/olla-f1234c2d/DESIGN.md)
-- Supporting image · [Motion 021 · Olla by Recent](../../motion/021/DESIGN.md)
+- Supporting image · [Motion 4763188253 · Olla by Recent](../../references/4763188253/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

@@ -1,4 +1,4 @@
-# Shots 1280 · Airbnb Tab Icon Animation · Poster
+# Shots 1418019681 · Airbnb Tab Icon Animation · Poster
 
 <img src="../../../library/by-app/Airbnb/shots/1280-airbnb-tab-icon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1280 · Airbnb Tab Icon Animation](../../shots/1280/DESIGN.md)
+- Poster · [Shots 1418019681 · Airbnb Tab Icon Animation](../../references/1418019681/DESIGN.md)
 
 The Experiences tab icon features a 3D-rendered globe that continuously spins on its vertical axis. This subtle, looping rotation acts as an idle animation, pairing with a small &#x27;NEW&#x27; badge to guide the user&#x27;s attention to the newly introduced section without being overly disruptive.
 

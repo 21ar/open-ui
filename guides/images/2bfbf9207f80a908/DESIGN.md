@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Wiwa](../../apps/wiwa-f0b28bdb/DESIGN.md)
-- Supporting image · [Motion 192 · Wiwa by Luna Lunares](../../motion/192/DESIGN.md)
+- Supporting image · [Motion 4476935562 · Wiwa by Luna Lunares](../../references/4476935562/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

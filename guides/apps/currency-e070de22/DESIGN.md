@@ -8,6 +8,8 @@
 
 Currency is a travel app that provides up-to-date exchange rates for over 160 currencies and countries. The app features a vector morphing graph that transitions shape and color when switching time intervals.
 
+**OpenUI reference:** 2123472857
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.58 s
@@ -16,7 +18,7 @@ Color (1) · Graph (1) · Morph (1) · Slide (1) · Tabs (1) · Tap (1) · Text 
 
 ## Patterns to study
 
-### [Currency Graph Animation](../../shots/0763/DESIGN.md)
+### [Currency Graph Animation](../../references/1428794780/DESIGN.md)
 
 [<img src="../../../library/by-app/Currency/shots/0763-currency-graph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#000001` `#0B0C09` `#1E2D13`
 
 ## All examples
 
-- [Shots 0763 · Currency Graph Animation](../../shots/0763/DESIGN.md) · [Video](../../../library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4)
+- [Shots 1428794780 · Currency Graph Animation](../../references/1428794780/DESIGN.md) · [Video](../../../library/by-app/Currency/shots/0763-currency-graph-animation/video.mp4)

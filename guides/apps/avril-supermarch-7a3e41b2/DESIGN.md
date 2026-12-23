@@ -14,7 +14,7 @@ Editorial (1) · Food (1) · Green (1) · Identity (1) · Illustration (1) · Lo
 
 ## Patterns to study
 
-### [Avril Supermarché by Caserne](../../motion/084/DESIGN.md)
+### [Avril Supermarché by Caserne](../../references/4848884022/DESIGN.md)
 
 [<img src="../../../library/by-app/Avril%20Supermarch%C3%A9/motion/084-avril-supermarche-by-caserne/image-2.png" width="184" alt="Reference">](../../../library/by-app/Avril%20Supermarch%C3%A9/motion/084-avril-supermarche-by-caserne/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#00301C` `#00311C` `#A3A364`
 
 ## All examples
 
-- [Motion 084 · Avril Supermarché by Caserne](../../motion/084/DESIGN.md) · [Video](../../../library/by-app/Avril%20Supermarch%C3%A9/motion/084-avril-supermarche-by-caserne/video.mp4)
+- [Motion 4848884022 · Avril Supermarché by Caserne](../../references/4848884022/DESIGN.md) · [Video](../../../library/by-app/Avril%20Supermarch%C3%A9/motion/084-avril-supermarche-by-caserne/video.mp4)

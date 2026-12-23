@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1481)
+[Open UI](../../../README.md) · [Spielwerk](../../apps/spielwerk-9a57bae6/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1056321945)
 
-# Shots 1481 · Spielwerk Swipe to Play Games Interaction
+# Shots 1056321945 · Spielwerk Swipe to Play Games Interaction
 
 [<img src="../../../library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/video.mp4)
 

@@ -1,4 +1,4 @@
-# App Sites 067 · Ferrari Luce Multigraph Tabs Fade Interaction · Poster
+# App Sites 3325970406 · Ferrari Luce Multigraph Tabs Fade Interaction · Poster
 
 <img src="../../../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 067 · Ferrari Luce Multigraph Tabs Fade Interaction](../../appsites/067/DESIGN.md)
+- Poster · [App Sites 3325970406 · Ferrari Luce Multigraph Tabs Fade Interaction](../../references/3325970406/DESIGN.md)
 
 A tabbed instrument cluster demo switches between Clock, Stopwatch, and Compass modes. Each selection initiates a soft fade to black of dial graphics and telemetry before the next skeuomorphic digital dial and HUD metrics fade into view.
 

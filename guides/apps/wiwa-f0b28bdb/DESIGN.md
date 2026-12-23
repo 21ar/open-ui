@@ -14,7 +14,7 @@ Blue (1) · Brand Identity (1) · Climate & Sustainability (1) · Community (1) 
 
 ## Patterns to study
 
-### [Wiwa by Luna Lunares](../../motion/192/DESIGN.md)
+### [Wiwa by Luna Lunares](../../references/4476935562/DESIGN.md)
 
 [<img src="../../../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/image-2.png" width="184" alt="Reference">](../../../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#595834` `#E3E4DF` `#5990AC`
 
 ## All examples
 
-- [Motion 192 · Wiwa by Luna Lunares](../../motion/192/DESIGN.md) · [Video](../../../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/video.mp4)
+- [Motion 4476935562 · Wiwa by Luna Lunares](../../references/4476935562/DESIGN.md) · [Video](../../../library/by-app/Wiwa/motion/192-wiwa-by-luna-lunares/video.mp4)

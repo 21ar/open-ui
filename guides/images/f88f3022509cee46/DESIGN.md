@@ -1,4 +1,4 @@
-# Shots 1827 · Habitastic Daily Check in Timeline Scroll Interaction · Poster
+# Shots 1320137824 · Habitastic Daily Check in Timeline Scroll Interaction · Poster
 
 <img src="../../../library/by-app/Habitastic/shots/1827-habitastic-daily-check-in-timeline-scroll-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1827 · Habitastic Daily Check in Timeline Scroll Interaction](../../shots/1827/DESIGN.md)
+- Poster · [Shots 1320137824 · Habitastic Daily Check in Timeline Scroll Interaction](../../references/1320137824/DESIGN.md)
 
 The interaction features a horizontal ruler-style timeline picker used to navigate daily check-ins. As the user drags or scrubs horizontally, the ruler slides smoothly with realistic momentum and deceleration. A green highlight bar represents active check-in periods, which moves dynamically off-screen as the timeline is scrolled to higher numbers (such as 50, 75, and 300). The tick marks and numeric labels scale and slide fluidly, providing a tactile, high-precision feel for navigating historical data.
 

@@ -8,6 +8,8 @@
 
 Amie is a productivity app for scheduling todos, calendar events, and contacts. The interface uses springy bottom sheets, morphing quick-action docks, and custom circular time pickers.
 
+**OpenUI reference:** 2494043873
+
 ## Interaction vocabulary
 
 11 distinct recordings · median clip length 4.50 s
@@ -16,26 +18,26 @@ Spring Physics (11) · Tap (10) · Button (9) · Bottom Sheet (8) · Calendar (6
 
 ## Input and response
 
-- [Shots 0025](../../shots/0025/DESIGN.md) · When the user taps the custom option, a bottom sheet slides up to reveal a circular dial picker.
-- [Shots 0061](../../shots/0061/DESIGN.md) · Upon tapping the add button on the bottom navigation bar, the pill-shaped container fluidly morphs and expands into three distinct action buttons: Event, Email, and Todo.
-- [Shots 0318](../../shots/0318/DESIGN.md) · Located at the bottom of a creation sheet, tapping the toggle switches the user&#x27;s status between &#x27;Free&#x27; and &#x27;Busy&#x27;.
-- [Shots 0319](../../shots/0319/DESIGN.md) · Upon tapping the bottom sheet peek at the bottom of the screen, the container smoothly expands upwards to cover the screen.
+- [Shots 1188604555](../../references/1188604555/DESIGN.md) · When the user taps the custom option, a bottom sheet slides up to reveal a circular dial picker.
+- [Shots 1999661265](../../references/1999661265/DESIGN.md) · Upon tapping the add button on the bottom navigation bar, the pill-shaped container fluidly morphs and expands into three distinct action buttons: Event, Email, and Todo.
+- [Shots 1165406904](../../references/1165406904/DESIGN.md) · Located at the bottom of a creation sheet, tapping the toggle switches the user&#x27;s status between &#x27;Free&#x27; and &#x27;Busy&#x27;.
+- [Shots 1541978559](../../references/1541978559/DESIGN.md) · Upon tapping the bottom sheet peek at the bottom of the screen, the container smoothly expands upwards to cover the screen.
 
 ## Patterns to study
 
-### [Amie Custom Time Circular Slider](../../shots/0025/DESIGN.md)
+### [Amie Custom Time Circular Slider](../../references/1188604555/DESIGN.md)
 
 [<img src="../../../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4)
 
 When the user taps the custom option, a bottom sheet slides up to reveal a circular dial picker. Dragging along the dial rotates the tick marks and dynamically updates the central time display, shifting units from minutes to hours with smooth text transitions. Tapping quick-select pills at the bottom snaps the dial to preset values. Saving the selection dismisses the sheet and smoothly inserts the new custom option into the main list with a layout transition.
 
-### [Amie Actions](../../shots/0061/DESIGN.md)
+### [Amie Actions](../../references/1999661265/DESIGN.md)
 
 [<img src="../../../library/by-app/Amie/shots/0061-amie-actions/image-0.png" width="184" alt="Reference">](../../../library/by-app/Amie/shots/0061-amie-actions/video.mp4)
 
 Upon tapping the add button on the bottom navigation bar, the pill-shaped container fluidly morphs and expands into three distinct action buttons: Event, Email, and Todo. Each button features a unique color and icon that scales up with a springy bounce. Simultaneously, the background calendar view dims to focus the user&#x27;s attention. Tapping again collapses the buttons back into the single compact pill shape with a smooth, reversed spring transition.
 
-### [Amie Pricing](../../shots/0319/DESIGN.md)
+### [Amie Pricing](../../references/1541978559/DESIGN.md)
 
 [<img src="../../../library/by-app/Amie/shots/0319-amie-pricing/image-0.png" width="184" alt="Reference">](../../../library/by-app/Amie/shots/0319-amie-pricing/video.mp4)
 
@@ -53,14 +55,14 @@ Frequently sampled colors across the clips include `#222023` `#1E1B1F` `#1F1C20`
 
 ## All examples
 
-- [Shots 0326 · Amie Calendar View Picker Sheet](../../shots/0326/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/video.mp4)
-- [Shots 0325 · Amie Search Sheet](../../shots/0325/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0325-amie-search-sheet/video.mp4)
-- [Shots 0324 · Amie New List Color Picker](../../shots/0324/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0324-amie-new-list-color-picker/video.mp4)
-- [Shots 0323 · Amie List Accordion and Menu Sheet](../../shots/0323/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/video.mp4)
-- [Shots 0322 · Amie Drag to Calendar Morph](../../shots/0322/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/video.mp4)
-- [Shots 0321 · Amie Todo Actions](../../shots/0321/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0321-amie-todo-actions/video.mp4)
-- [Shots 0320 · Amie Actions Morph](../../shots/0320/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0320-amie-actions-morph/video.mp4)
-- [Shots 0319 · Amie Pricing](../../shots/0319/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0319-amie-pricing/video.mp4)
-- [Shots 0318 · Amie Free Busy Toggle](../../shots/0318/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4)
-- [Shots 0061 · Amie Actions](../../shots/0061/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0061-amie-actions/video.mp4)
-- [Shots 0025 · Amie Custom Time Circular Slider](../../shots/0025/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4)
+- [Shots 1551272824 · Amie Calendar View Picker Sheet](../../references/1551272824/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0326-amie-calendar-view-picker-sheet/video.mp4)
+- [Shots 1262776232 · Amie Search Sheet](../../references/1262776232/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0325-amie-search-sheet/video.mp4)
+- [Shots 1221792371 · Amie New List Color Picker](../../references/1221792371/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0324-amie-new-list-color-picker/video.mp4)
+- [Shots 1317709420 · Amie List Accordion and Menu Sheet](../../references/1317709420/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0323-amie-list-accordion-and-menu-sheet/video.mp4)
+- [Shots 1847992053 · Amie Drag to Calendar Morph](../../references/1847992053/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0322-amie-drag-to-calendar-morph/video.mp4)
+- [Shots 1266568882 · Amie Todo Actions](../../references/1266568882/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0321-amie-todo-actions/video.mp4)
+- [Shots 1207517234 · Amie Actions Morph](../../references/1207517234/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0320-amie-actions-morph/video.mp4)
+- [Shots 1541978559 · Amie Pricing](../../references/1541978559/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0319-amie-pricing/video.mp4)
+- [Shots 1165406904 · Amie Free Busy Toggle](../../references/1165406904/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4)
+- [Shots 1999661265 · Amie Actions](../../references/1999661265/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0061-amie-actions/video.mp4)
+- [Shots 1188604555 · Amie Custom Time Circular Slider](../../references/1188604555/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4)

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0035)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1487948725)
 
-# Shots 0035 · CRED Investment Slider
+# Shots 1487948725 · CRED Investment Slider
 
 [<img src="../../../library/by-app/CRED/shots/0035-cred-investment-slider/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/0035-cred-investment-slider/video.mp4)
 

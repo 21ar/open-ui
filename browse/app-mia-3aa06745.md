@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4"><img src="../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mia-3aa06745.md"><strong>Mia</strong></a><br><a href="../browse/appsites-3.md#entry-088">Mia Headshot Stop Motion Pick Brain Explode Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/video.mp4"><img src="../library/by-app/Mia/appsites/088-mia-headshot-stop-motion-pick-brain-explode-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-mia-3aa06745.md"><strong>Mia</strong></a><br><a href="../browse/appsites-3.md#entry-3815375427">Mia Headshot Stop Motion Pick Brain Explode Interaction</a></td></tr>
 </table>
 

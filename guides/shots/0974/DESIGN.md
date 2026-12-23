@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-0974)
+[Open UI](../../../README.md) · [Swiggy](../../apps/swiggy-25569ff8/DESIGN.md) · [Prompt](../../../browse/shots-65.md#entry-1511704138)
 
-# Shots 0974 · Swiggy Christmas Theme Footer Interaction
+# Shots 1511704138 · Swiggy Christmas Theme Footer Interaction
 
 [<img src="../../../library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Swiggy/shots/0974-swiggy-christmas-theme-footer-interaction/video.mp4)
 

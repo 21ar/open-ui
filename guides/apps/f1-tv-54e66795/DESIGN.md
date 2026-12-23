@@ -8,6 +8,8 @@
 
 F1 TV is a sports app for racing fans to watch live and on-demand Formula One sessions, access race data, and view custom multi-feed streams. The video player uses sliding side panels and window resizing to change the layout.
 
+**OpenUI reference:** 2557466763
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 49.52 s
@@ -16,11 +18,11 @@ Card (1) · Fade (1) · Grow (1) · Menu (1) · Player (1) · Reveal (1) · Scro
 
 ## Input and response
 
-- [Shots 1597](../../shots/1597/DESIGN.md) · In landscape mode, tapping the multiview icon slides in a right-hand sidebar containing live feed options (onboard cameras, tracking data, international feeds) and reveals a top bar with layout presets.
+- [Shots 1959292184](../../references/1959292184/DESIGN.md) · In landscape mode, tapping the multiview icon slides in a right-hand sidebar containing live feed options (onboard cameras, tracking data, international feeds) and reveals a top bar with layout presets.
 
 ## Patterns to study
 
-### [F1 TV Multiview Video Interaction](../../shots/1597/DESIGN.md)
+### [F1 TV Multiview Video Interaction](../../references/1959292184/DESIGN.md)
 
 [<img src="../../../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#FDFDFD` `#191821` `#000000`
 
 ## All examples
 
-- [Shots 1597 · F1 TV Multiview Video Interaction](../../shots/1597/DESIGN.md) · [Video](../../../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/video.mp4)
+- [Shots 1959292184 · F1 TV Multiview Video Interaction](../../references/1959292184/DESIGN.md) · [Video](../../../library/by-app/F1%20TV/shots/1597-f1-tv-multiview-video-interaction/video.mp4)

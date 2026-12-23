@@ -1,4 +1,4 @@
-# Shots 0742 · Swiggy IPO Story Interaction · Poster
+# Shots 1977632943 · Swiggy IPO Story Interaction · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/0742-swiggy-ipo-story-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0742 · Swiggy IPO Story Interaction](../../shots/0742/DESIGN.md)
+- Poster · [Shots 1977632943 · Swiggy IPO Story Interaction](../../references/1977632943/DESIGN.md)
 
 This interaction showcases a company milestone timeline styled as a story. The user progress through the timeline by tapping a central &#x27;bell&#x27; button at the bottom. Upon tapping, the bell button performs a playful wiggle animation accompanied by a ringing sound, and the active illustration card slides rapidly upward and off-screen to reveal the next card in the stack. Simultaneously, the supporting text at the bottom crossfades to update the year and description, and a back button slides in from the left to allow reverse navigation.
 

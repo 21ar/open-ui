@@ -4,7 +4,7 @@
 
 # TravelPerk
 
-[Read DESIGN.md](../guides/apps/travelperk-6f940e9b/DESIGN.md)
+**Reference 2272661464** · [Read DESIGN.md](../guides/references/2272661464/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4"><img src="../library/by-app/TravelPerk/shots/1528-travelperk-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-travelperk-6f940e9b.md"><strong>TravelPerk</strong></a><br><a href="../browse/shots-23.md#entry-1528">TravelPerk Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/TravelPerk/shots/1528-travelperk-splash/video.mp4"><img src="../library/by-app/TravelPerk/shots/1528-travelperk-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-travelperk-6f940e9b.md"><strong>TravelPerk</strong></a><br><a href="../browse/shots-23.md#entry-1163669225">TravelPerk Splash</a></td></tr>
 </table>
 

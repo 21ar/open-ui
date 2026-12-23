@@ -1,4 +1,4 @@
-# Shots 2070 · LEGO Timelapse Slider Interaction · Poster
+# Shots 1643463131 · LEGO Timelapse Slider Interaction · Poster
 
 <img src="../../../library/by-app/LEGO/shots/2070-lego-timelapse-slider-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2070 · LEGO Timelapse Slider Interaction](../../shots/2070/DESIGN.md)
+- Poster · [Shots 1643463131 · LEGO Timelapse Slider Interaction](../../references/1643463131/DESIGN.md)
 
 A horizontal timeline slider allows users to scrub back and forth through a complex 3D model build. As the thumb moves, step indicators float above the track and the 3D object dynamically updates its structure in real time. Reaching the final step transforms the action button into a green checkmark. Tapping on a specific step zooms the view into a detailed step-by-step instruction pop-up.
 

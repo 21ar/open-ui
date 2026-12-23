@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/video.mp4"><img src="../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-ferrari-luce-7306039f.md"><strong>Ferrari Luce</strong></a><br><a href="../browse/appsites-4.md#entry-067">Ferrari Luce Multigraph Tabs Fade Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/video.mp4"><img src="../library/by-app/Ferrari%20Luce/appsites/067-ferrari-luce-multigraph-tabs-fade-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-ferrari-luce-7306039f.md"><strong>Ferrari Luce</strong></a><br><a href="../browse/appsites-4.md#entry-3325970406">Ferrari Luce Multigraph Tabs Fade Interaction</a></td></tr>
 </table>
 

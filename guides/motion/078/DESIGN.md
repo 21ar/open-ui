@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lyft](../../apps/lyft-de773d7e/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-078)
+[Open UI](../../../README.md) · [Lyft](../../apps/lyft-de773d7e/DESIGN.md) · [Prompt](../../../browse/motion.md#entry-4593454112)
 
-# Motion 078 · Lyft by Koto
+# Motion 4593454112 · Lyft by Koto
 
 [<img src="../../../library/by-app/Lyft/motion/078-lyft-by-koto/image-2.png" width="260" alt="Reference">](../../../library/by-app/Lyft/motion/078-lyft-by-koto/video.mp4)
 

@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1199)
+[Open UI](../../../README.md) · [Smallcase](../../apps/smallcase-7fbd36ad/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1842857576)
 
-# Shots 1199 · Smallcase Credit Limit Black Hole Button Animation
+# Shots 1842857576 · Smallcase Credit Limit Black Hole Button Animation
 
 [<img src="../../../library/by-app/Smallcase/shots/1199-smallcase-credit-limit-black-hole-button-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Smallcase/shots/1199-smallcase-credit-limit-black-hole-button-animation/video.mp4)
 

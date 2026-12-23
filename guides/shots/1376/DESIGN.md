@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1376)
+[Open UI](../../../README.md) · [Family](../../apps/family-4efb6cb7/DESIGN.md) · [Prompt](../../../browse/shots-75.md#entry-1644004465)
 
-# Shots 1376 · Family Scrubbing Graph Arrow Direction Up Down Interaction
+# Shots 1644004465 · Family Scrubbing Graph Arrow Direction Up Down Interaction
 
 [<img src="../../../library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Family/shots/1376-family-scrubbing-graph-arrow-direction-up-down-interaction/video.mp4)
 

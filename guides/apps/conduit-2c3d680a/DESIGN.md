@@ -14,7 +14,7 @@ Colourful (1) · Digital (1) · Geometric (1) · Glass (1) · Gradient (1) · Ic
 
 ## Patterns to study
 
-### [Conduit by Hex](../../motion/067/DESIGN.md)
+### [Conduit by Hex](../../references/4751416611/DESIGN.md)
 
 [<img src="../../../library/by-app/Conduit/motion/067-conduit-by-hex/image-2.png" width="184" alt="Reference">](../../../library/by-app/Conduit/motion/067-conduit-by-hex/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#FCFDFC` `#8AD0D5` `#484930`
 
 ## All examples
 
-- [Motion 067 · Conduit by Hex](../../motion/067/DESIGN.md) · [Video](../../../library/by-app/Conduit/motion/067-conduit-by-hex/video.mp4)
+- [Motion 4751416611 · Conduit by Hex](../../references/4751416611/DESIGN.md) · [Video](../../../library/by-app/Conduit/motion/067-conduit-by-hex/video.mp4)

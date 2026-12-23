@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-2141)
+[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-33.md#entry-1170541626)
 
-# Shots 2141 · Runmo Readiness Meter Interaction
+# Shots 1170541626 · Runmo Readiness Meter Interaction
 
 [<img src="../../../library/by-app/Runmo/shots/2141-runmo-readiness-meter-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runmo/shots/2141-runmo-readiness-meter-interaction/video.mp4)
 

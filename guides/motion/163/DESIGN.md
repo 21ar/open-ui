@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Aptos](../../apps/aptos-4690926a/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-163)
+[Open UI](../../../README.md) · [Aptos](../../apps/aptos-4690926a/DESIGN.md) · [Prompt](../../../browse/motion-6.md#entry-4612260317)
 
-# Motion 163 · Aptos by Ashfall Studio
+# Motion 4612260317 · Aptos by Ashfall Studio
 
 [<img src="../../../library/by-app/Aptos/motion/163-aptos-by-asfall-studio/image-2.png" width="260" alt="Reference">](../../../library/by-app/Aptos/motion/163-aptos-by-asfall-studio/video.mp4)
 

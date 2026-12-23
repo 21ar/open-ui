@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1480)
+[Open UI](../../../README.md) · [CRED](../../apps/cred-6a3a0ee4/DESIGN.md) · [Prompt](../../../browse/shots-15.md#entry-1262924467)
 
-# Shots 1480 · CRED Tab Icons Animation
+# Shots 1262924467 · CRED Tab Icons Animation
 
 [<img src="../../../library/by-app/CRED/shots/1480-cred-tab-icons-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/CRED/shots/1480-cred-tab-icons-animation/video.mp4)
 

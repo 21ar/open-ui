@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-0162)
+[Open UI](../../../README.md) · [Not Boring Vibes](../../apps/not-boring-vibes-80d38e53/DESIGN.md) · [Prompt](../../../browse/shots-40.md#entry-1347423503)
 
-# Shots 0162 · Not Boring Vibes Onboarding
+# Shots 1347423503 · Not Boring Vibes Onboarding
 
 [<img src="../../../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/image-0.png" width="260" alt="Reference">](../../../library/by-app/Not%20Boring%20Vibes/shots/0162-not-boring-vibes-onboarding/video.mp4)
 

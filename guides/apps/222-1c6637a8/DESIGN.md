@@ -8,6 +8,8 @@
 
 222 arranges in-person social meetups for people who want to connect with compatible locals offline. The app skips traditional profiles and feeds, focusing instead on real-world gatherings. Its onboarding relies on rapid video montages, revealing text one word at a time over quick cuts of burning matches, film photographs, and fireworks particles.
 
+**OpenUI reference:** 2593309409
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 53.23 s
@@ -16,7 +18,7 @@ Fade (1) · Intro (1) · Onboarding (1) · Particles (1) · Reveal (1) · Sequen
 
 ## Patterns to study
 
-### [222 Intro Video Sequence](../../shots/1879/DESIGN.md)
+### [222 Intro Video Sequence](../../references/1984467191/DESIGN.md)
 
 [<img src="../../../library/by-app/222/shots/1879-222-intro-video-sequence/image-0.png" width="184" alt="Reference">](../../../library/by-app/222/shots/1879-222-intro-video-sequence/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#111311` `#101210` `#191F1B`
 
 ## All examples
 
-- [Shots 1879 · 222 Intro Video Sequence](../../shots/1879/DESIGN.md) · [Video](../../../library/by-app/222/shots/1879-222-intro-video-sequence/video.mp4)
+- [Shots 1984467191 · 222 Intro Video Sequence](../../references/1984467191/DESIGN.md) · [Video](../../../library/by-app/222/shots/1879-222-intro-video-sequence/video.mp4)

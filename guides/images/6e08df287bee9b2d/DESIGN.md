@@ -1,4 +1,4 @@
-# Shots 1254 · Finma Import Transactions Onboarding Animation · Poster
+# Shots 1060160754 · Finma Import Transactions Onboarding Animation · Poster
 
 <img src="../../../library/by-app/Finma/shots/1254-finma-import-transactions-onboarding-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1254 · Finma Import Transactions Onboarding Animation](../../shots/1254/DESIGN.md)
+- Poster · [Shots 1060160754 · Finma Import Transactions Onboarding Animation](../../references/1060160754/DESIGN.md)
 
 During onboarding, a looping idle animation demonstrates importing transactions. Text labels representing transaction names and amounts slide out horizontally from behind a grouped icon container, fading in as they emerge and fading out as they exit.
 

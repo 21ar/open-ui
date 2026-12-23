@@ -1,4 +1,4 @@
-# Shots 2185 · CMRA Bottom Sheet Logo Variant Flip Interaction · Poster
+# Shots 1376132590 · CMRA Bottom Sheet Logo Variant Flip Interaction · Poster
 
 <img src="../../../library/by-app/CMRA/shots/2185-cmra-bottom-sheet-logo-variant-flip-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 2185 · CMRA Bottom Sheet Logo Variant Flip Interaction](../../shots/2185/DESIGN.md)
+- Poster · [Shots 1376132590 · CMRA Bottom Sheet Logo Variant Flip Interaction](../../references/1376132590/DESIGN.md)
 
 At the top of an onboarding bottom sheet, the central app icon performs a snappy 3D horizontal flip. During the 180-degree y-axis rotation, the element transitions from a vibrant blue camera badge to a bright yellow brand logo badge.
 

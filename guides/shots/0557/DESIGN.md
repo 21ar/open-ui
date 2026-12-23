@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-0557)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-52.md#entry-1720732451)
 
-# Shots 0557 · Lake Upgrade Card Scribble Animation
+# Shots 1720732451 · Lake Upgrade Card Scribble Animation
 
 [<img src="../../../library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/0557-lake-upgrade-card-scribble-animation/video.mp4)
 

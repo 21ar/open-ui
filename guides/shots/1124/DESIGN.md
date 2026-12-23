@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Numo](../../apps/numo-21c064b0/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1124)
+[Open UI](../../../README.md) · [Numo](../../apps/numo-21c064b0/DESIGN.md) · [Prompt](../../../browse/shots-69.md#entry-1327502499)
 
-# Shots 1124 · Numo Confetti Animation
+# Shots 1327502499 · Numo Confetti Animation
 
 [<img src="../../../library/by-app/Numo/shots/1124-numo-confetti-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Numo/shots/1124-numo-confetti-animation/video.mp4)
 

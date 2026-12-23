@@ -1,4 +1,4 @@
-# Shots 1754 · Swiggy Instamart Long Press Summarise Interaction · Poster
+# Shots 1866342686 · Swiggy Instamart Long Press Summarise Interaction · Poster
 
 <img src="../../../library/by-app/Swiggy/shots/1754-swiggy-instamart-long-press-summarise-interaction/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 1754 · Swiggy Instamart Long Press Summarise Interaction](../../shots/1754/DESIGN.md)
+- Poster · [Shots 1866342686 · Swiggy Instamart Long Press Summarise Interaction](../../references/1866342686/DESIGN.md)
 
 This interaction begins with a long press on a product card in Swiggy Instamart, isolating the card and revealing a &#x27;Summarise&#x27; button against a heavily blurred background. Tapping &#x27;Summarise&#x27; triggers a morphing transition where the card scales and centers itself on a vibrant, pastel gradient canvas. An elegant loading state with a pulsing AI icon appears, which then expands vertically to reveal structured, bulleted product insights. The text content fades and slides up in a staggered sequence, creating a premium, intelligent reading experience.
 

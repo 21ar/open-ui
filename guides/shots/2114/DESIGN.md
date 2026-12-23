@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-2114)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-85.md#entry-1464571919)
 
-# Shots 2114 · Duolingo Battery Fill Up Interaction
+# Shots 1464571919 · Duolingo Battery Fill Up Interaction
 
 [<img src="../../../library/by-app/Duolingo/shots/2114-duolingo-battery-fill-up-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/2114-duolingo-battery-fill-up-interaction/video.mp4)
 

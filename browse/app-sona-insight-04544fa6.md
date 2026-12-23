@@ -4,7 +4,7 @@
 
 # Sona Insight
 
-[Read DESIGN.md](../guides/apps/sona-insight-04544fa6/DESIGN.md)
+**Reference 2027730043** · [Read DESIGN.md](../guides/references/2027730043/DESIGN.md)
 
 
 ```text
@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4"><img src="../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sona-insight-04544fa6.md"><strong>Sona Insight</strong></a><br><a href="../browse/shots-58.md#entry-0739">Sona Insight Slide to Record Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/video.mp4"><img src="../library/by-app/Sona%20Insight/shots/0739-sona-insight-slide-to-record-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sona-insight-04544fa6.md"><strong>Sona Insight</strong></a><br><a href="../browse/shots-58.md#entry-1179005213">Sona Insight Slide to Record Interaction</a></td></tr>
 </table>
 

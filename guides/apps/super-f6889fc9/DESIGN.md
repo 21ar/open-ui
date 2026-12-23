@@ -8,6 +8,8 @@
 
 Super is a children&#x27;s book app for young readers and families. The interface uses bottom sheets that slide up to reveal grids, circular progress indicators on cards, and depth-based carousels for character selection.
 
+**OpenUI reference:** 2380257547
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 6.20 s
@@ -16,25 +18,25 @@ Card (3) · Button (2) · Gallery (2) · Grow (2) · Slide (2) · Story (2) · T
 
 ## Input and response
 
-- [Shots 0301](../../shots/0301/DESIGN.md) · In this character creation screen, users swipe horizontally to cycle through character cards.
-- [Shots 0302](../../shots/0302/DESIGN.md) · Tapping a card initiates a download, displaying a circular progress ring with a central cancel button.
-- [Shots 0303](../../shots/0303/DESIGN.md) · When the user taps the grid icon, a bottom sheet slides up from the bottom of the screen with a springy, responsive motion, revealing a scrollable grid of story slide thumbnails.
+- [Shots 1871601956](../../references/1871601956/DESIGN.md) · In this character creation screen, users swipe horizontally to cycle through character cards.
+- [Shots 1803585588](../../references/1803585588/DESIGN.md) · Tapping a card initiates a download, displaying a circular progress ring with a central cancel button.
+- [Shots 1975280723](../../references/1975280723/DESIGN.md) · When the user taps the grid icon, a bottom sheet slides up from the bottom of the screen with a springy, responsive motion, revealing a scrollable grid of story slide thumbnails.
 
 ## Patterns to study
 
-### [Super Story Download Progress](../../shots/0302/DESIGN.md)
+### [Super Story Download Progress](../../references/1803585588/DESIGN.md)
 
 [<img src="../../../library/by-app/Super/shots/0302-super-story-download-progress/image-0.png" width="184" alt="Reference">](../../../library/by-app/Super/shots/0302-super-story-download-progress/video.mp4)
 
 The interaction begins on a grid of vibrant story cards. Tapping a card initiates a download, displaying a circular progress ring with a central cancel button. As the download completes, the progress ring fills, and the cancel icon smoothly transitions into a checkmark before fading away. Tapping a fully downloaded card triggers a delightful transition where the card&#x27;s artwork is masked into a circle, zooms in rapidly to fill the screen, and seamlessly opens the interactive story player.
 
-### [Super Create Character Swipes](../../shots/0301/DESIGN.md)
+### [Super Create Character Swipes](../../references/1871601956/DESIGN.md)
 
 [<img src="../../../library/by-app/Super/shots/0301-super-create-character-swipes/image-0.png" width="184" alt="Reference">](../../../library/by-app/Super/shots/0301-super-create-character-swipes/video.mp4)
 
 In this character creation screen, users swipe horizontally to cycle through character cards. The cards are positioned on illustrated tree stumps, creating a sense of physical depth. As a card is dragged into the center position, it scales up dynamically, while the adjacent cards shrink and recede into the background. The transition features a highly responsive spring physics model, causing the cards to bounce slightly as they snap into place. Text labels above the cards fade in and out in sync with the active selection.
 
-### [Super Story Slides Picker Sheet](../../shots/0303/DESIGN.md)
+### [Super Story Slides Picker Sheet](../../references/1975280723/DESIGN.md)
 
 [<img src="../../../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/image-0.png" width="184" alt="Reference">](../../../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/video.mp4)
 
@@ -52,6 +54,6 @@ Frequently sampled colors across the clips include `#FDFDFD` `#54363E` `#E2E1E0`
 
 ## All examples
 
-- [Shots 0303 · Super Story Slides Picker Sheet](../../shots/0303/DESIGN.md) · [Video](../../../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/video.mp4)
-- [Shots 0302 · Super Story Download Progress](../../shots/0302/DESIGN.md) · [Video](../../../library/by-app/Super/shots/0302-super-story-download-progress/video.mp4)
-- [Shots 0301 · Super Create Character Swipes](../../shots/0301/DESIGN.md) · [Video](../../../library/by-app/Super/shots/0301-super-create-character-swipes/video.mp4)
+- [Shots 1975280723 · Super Story Slides Picker Sheet](../../references/1975280723/DESIGN.md) · [Video](../../../library/by-app/Super/shots/0303-super-story-slides-picker-sheet/video.mp4)
+- [Shots 1803585588 · Super Story Download Progress](../../references/1803585588/DESIGN.md) · [Video](../../../library/by-app/Super/shots/0302-super-story-download-progress/video.mp4)
+- [Shots 1871601956 · Super Create Character Swipes](../../references/1871601956/DESIGN.md) · [Video](../../../library/by-app/Super/shots/0301-super-create-character-swipes/video.mp4)

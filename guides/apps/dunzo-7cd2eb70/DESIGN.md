@@ -8,6 +8,8 @@
 
 Dunzo is a shopping app. The launch screen features orbiting grocery icons and a pulsing central logo.
 
+**OpenUI reference:** 2676589959
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 3.45 s
@@ -16,7 +18,7 @@ Grow (1) · Icon (1) · Idle Animation (1) · Illustration (1) · Loading (1) ·
 
 ## Patterns to study
 
-### [Dunzo Splash](../../shots/1271/DESIGN.md)
+### [Dunzo Splash](../../references/1466999630/DESIGN.md)
 
 [<img src="../../../library/by-app/Dunzo/shots/1271-dunzo-splash/image-0.png" width="184" alt="Reference">](../../../library/by-app/Dunzo/shots/1271-dunzo-splash/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#141926` `#309473` `#1E2B32`
 
 ## All examples
 
-- [Shots 1271 · Dunzo Splash](../../shots/1271/DESIGN.md) · [Video](../../../library/by-app/Dunzo/shots/1271-dunzo-splash/video.mp4)
+- [Shots 1466999630 · Dunzo Splash](../../references/1466999630/DESIGN.md) · [Video](../../../library/by-app/Dunzo/shots/1271-dunzo-splash/video.mp4)

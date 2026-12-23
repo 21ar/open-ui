@@ -8,6 +8,8 @@
 
 Exoplan is an artificial intelligence planner for people who want to match their daily tasks with their personal energy levels. It reads health data to schedule work and rest around your natural rhythms. The app uses organic shape morphs and glowing elements, along with sliding transitions on buttons and sheets, to guide you through setup and paywalls.
 
+**OpenUI reference:** 2852604974
+
 ## Interaction vocabulary
 
 3 distinct recordings · median clip length 4.05 s
@@ -16,24 +18,24 @@ Button (3) · Fade (3) · Spring Physics (3) · Bottom Sheet (2) · Glow (2) · 
 
 ## Input and response
 
-- [Shots 1691](../../shots/1691/DESIGN.md) · When the user taps the &#x27;Free trial&#x27; toggle switch, the switch slides to the active state with a green track color.
-- [Shots 1700](../../shots/1700/DESIGN.md) · Tapping or scrubbing across the five-star rating scale triggers a smooth expansion of the bottom sheet, morphing the &#x27;Cancel&#x27; button into a &#x27;Submit&#x27; button and revealing contextual feedback tags.
+- [Shots 1541220078](../../references/1541220078/DESIGN.md) · When the user taps the &#x27;Free trial&#x27; toggle switch, the switch slides to the active state with a green track color.
+- [Shots 1978419650](../../references/1978419650/DESIGN.md) · Tapping or scrubbing across the five-star rating scale triggers a smooth expansion of the bottom sheet, morphing the &#x27;Cancel&#x27; button into a &#x27;Submit&#x27; button and revealing contextual feedback tags.
 
 ## Patterns to study
 
-### [Exoplan Rate Experience Gradient Slider Interaction](../../shots/1700/DESIGN.md)
+### [Exoplan Rate Experience Gradient Slider Interaction](../../references/1978419650/DESIGN.md)
 
 [<img src="../../../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4)
 
 This interaction showcases a delightful rating experience. Tapping or scrubbing across the five-star rating scale triggers a smooth expansion of the bottom sheet, morphing the &#x27;Cancel&#x27; button into a &#x27;Submit&#x27; button and revealing contextual feedback tags. A vibrant green gradient glow follows the user&#x27;s finger as they scrub across the stars. The feedback prompt dynamically crossfades between &#x27;What did you like the most?&#x27; (for high ratings) and &#x27;What can be improved?&#x27; (for low ratings), providing a highly responsive and personalized feedback loop.
 
-### [Exoplan Splash to Plus Fab Morph Animation](../../shots/1696/DESIGN.md)
+### [Exoplan Splash to Plus Fab Morph Animation](../../references/1162983390/DESIGN.md)
 
 [<img src="../../../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4)
 
 The interaction begins with a dark splash screen featuring a soft, multi-colored glowing circle in the center. As the app loads, the logo &#x27;exoplan&#x27; fades in, and the glowing circle moves downward, expanding to form a curved horizon at the bottom. This horizon then smoothly morphs and shrinks into a circular floating action button (FAB) with a plus icon in the bottom-right corner. Simultaneously, the main calendar interface elements, including the top weekly calendar, timeline grid, and event blocks, fade and slide into view, creating a seamless transition from launch to active state.
 
-### [Exoplan Pricing Free Trial Toggle Text Button Animation](../../shots/1691/DESIGN.md)
+### [Exoplan Pricing Free Trial Toggle Text Button Animation](../../references/1541220078/DESIGN.md)
 
 [<img src="../../../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/video.mp4)
 
@@ -51,6 +53,6 @@ Frequently sampled colors across the clips include `#21362B` `#1F1F21` `#001A18`
 
 ## All examples
 
-- [Shots 1700 · Exoplan Rate Experience Gradient Slider Interaction](../../shots/1700/DESIGN.md) · [Video](../../../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4)
-- [Shots 1696 · Exoplan Splash to Plus Fab Morph Animation](../../shots/1696/DESIGN.md) · [Video](../../../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4)
-- [Shots 1691 · Exoplan Pricing Free Trial Toggle Text Button Animation](../../shots/1691/DESIGN.md) · [Video](../../../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/video.mp4)
+- [Shots 1978419650 · Exoplan Rate Experience Gradient Slider Interaction](../../references/1978419650/DESIGN.md) · [Video](../../../library/by-app/Exoplan/shots/1700-exoplan-rate-experience-gradient-slider-interaction/video.mp4)
+- [Shots 1162983390 · Exoplan Splash to Plus Fab Morph Animation](../../references/1162983390/DESIGN.md) · [Video](../../../library/by-app/Exoplan/shots/1696-exoplan-splash-to-plus-fab-morph-animation/video.mp4)
+- [Shots 1541220078 · Exoplan Pricing Free Trial Toggle Text Button Animation](../../references/1541220078/DESIGN.md) · [Video](../../../library/by-app/Exoplan/shots/1691-exoplan-pricing-free-trial-toggle-text-button-animation/video.mp4)

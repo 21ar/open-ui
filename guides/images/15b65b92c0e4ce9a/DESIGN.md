@@ -1,4 +1,4 @@
-# Shots 0464 · Open Splash · Poster
+# Shots 1578634156 · Open Splash · Poster
 
 <img src="../../../library/by-app/Open/shots/0464-open-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0464 · Open Splash](../../shots/0464/DESIGN.md)
+- Poster · [Shots 1578634156 · Open Splash](../../references/1578634156/DESIGN.md)
 
 Upon launching, the app displays a dark screen where faint, organic blobs fluidly morph and scale up to form the letters of the word &#x27;Open&#x27;. As the letters settle into their final geometric, sans-serif typeface, a rounded &#x27;Begin&#x27; button smoothly fades in at the bottom of the screen. The entire sequence is soft, deliberate, and highly premium, establishing a calm and focused brand identity right from the start.
 

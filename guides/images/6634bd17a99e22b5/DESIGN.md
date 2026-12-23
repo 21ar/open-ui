@@ -1,4 +1,4 @@
-# App Sites 020 · Evervault Circular Slider Text Encryption Animation · Poster
+# App Sites 3711165966 · Evervault Circular Slider Text Encryption Animation · Poster
 
 <img src="../../../library/by-app/Evervault/appsites/020-evervault-circular-slider-text-encryption-animation/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [App Sites 020 · Evervault Circular Slider Text Encryption Animation](../../appsites/020/DESIGN.md)
+- Poster · [App Sites 3711165966 · Evervault Circular Slider Text Encryption Animation](../../references/3711165966/DESIGN.md)
 
 A hero illustration card showcasing data encryption where central text scrambles into encrypted strings and periodically resolves back to clear text (&#x27;Credentials&#x27;). Surrounding concentric circular letter rings rotate in alternating directions, visually embodying a modern digital cipher wheel.
 

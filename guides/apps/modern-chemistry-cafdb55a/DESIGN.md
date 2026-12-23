@@ -14,7 +14,7 @@ Black (1) · Editorial (1) · Geometric (1) · Identity (1) · Logo (1) · Minim
 
 ## Patterns to study
 
-### [Modern Chemistry by SOCIO](../../motion/133/DESIGN.md)
+### [Modern Chemistry by SOCIO](../../references/4687223035/DESIGN.md)
 
 [<img src="../../../library/by-app/Modern%20Chemistry/motion/133-modern-chemistry-by-socio/image-2.png" width="184" alt="Reference">](../../../library/by-app/Modern%20Chemistry/motion/133-modern-chemistry-by-socio/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#ADBBB8` `#B2BDB8` `#5F5F5E`
 
 ## All examples
 
-- [Motion 133 · Modern Chemistry by SOCIO](../../motion/133/DESIGN.md) · [Video](../../../library/by-app/Modern%20Chemistry/motion/133-modern-chemistry-by-socio/video.mp4)
+- [Motion 4687223035 · Modern Chemistry by SOCIO](../../references/4687223035/DESIGN.md) · [Video](../../../library/by-app/Modern%20Chemistry/motion/133-modern-chemistry-by-socio/video.mp4)

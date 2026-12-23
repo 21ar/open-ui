@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlocal](../../apps/superlocal-601295dc/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-002)
+[Open UI](../../../README.md) · [Superlocal](../../apps/superlocal-601295dc/DESIGN.md) · [Prompt](../../../browse/appsites-2.md#entry-3883806761)
 
-# App Sites 002 · Superlocal Playful Footer Elements Flick Interaction
+# App Sites 3883806761 · Superlocal Playful Footer Elements Flick Interaction
 
 [<img src="../../../library/by-app/Superlocal/appsites/002-superlocal-playful-footer-elements-flick-interaction/image-1.png" width="260" alt="Reference">](../../../library/by-app/Superlocal/appsites/002-superlocal-playful-footer-elements-flick-interaction/video.mp4)
 

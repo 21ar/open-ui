@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1560)
+[Open UI](../../../README.md) · [Whistle](../../apps/whistle-e76c5bf1/DESIGN.md) · [Prompt](../../../browse/shots-36.md#entry-1606983070)
 
-# Shots 1560 · Whistle Plan Selection Interaction
+# Shots 1606983070 · Whistle Plan Selection Interaction
 
 [<img src="../../../library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Whistle/shots/1560-whistle-plan-selection-interaction/video.mp4)
 

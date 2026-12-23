@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-0337)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-46.md#entry-1811862746)
 
-# Shots 0337 · Arc Search Incognito Toggle
+# Shots 1811862746 · Arc Search Incognito Toggle
 
 [<img src="../../../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/video.mp4)
 

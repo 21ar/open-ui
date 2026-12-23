@@ -1,4 +1,4 @@
-# Shots 0118 · Creme Splash · Poster
+# Shots 1215011262 · Creme Splash · Poster
 
 <img src="../../../library/by-app/Creme/shots/0118-creme-splash/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0118 · Creme Splash](../../shots/0118/DESIGN.md)
+- Poster · [Shots 1215011262 · Creme Splash](../../references/1215011262/DESIGN.md)
 
 Upon launching the app, a black splash screen displays an abstract, organic white shape in the center. This shape quickly morphs and wiggles, expanding into the playful, hand-drawn &#x27;CREME&#x27; wordmark logo. The movement is fluid and springy, giving the logo a squishy, liquid-like elasticity as it settles into its final stacked form.
 

@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/video.mp4"><img src="../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cobot-10ec2a14.md"><strong>Cobot</strong></a><br><a href="../browse/shots-16.md#entry-1477">Cobot Spinner Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4"><img src="../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fuse-cdc25e51.md"><strong>Fuse</strong></a><br><a href="../browse/shots-16.md#entry-1474">Fuse Intro Value Prop Cycle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/video.mp4"><img src="../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gleam-cd468d68.md"><strong>Gleam</strong></a><br><a href="../browse/shots-16.md#entry-1472">Gleam Confetti Pop Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1443-sudoku-pull-down-to-close-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1443-sudoku-pull-down-to-close-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-16.md#entry-1443">Sudoku Pull Down to Close Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-16.md#entry-1428">Duolingo 4 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-16.md#entry-1404">Duolingo Chess Section Complete Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-16.md#entry-1400">Duolingo Friends Congratulated Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenCam/shots/1397-opencam-splash/video.mp4"><img src="../library/by-app/OpenCam/shots/1397-opencam-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opencam-cc653703.md"><strong>OpenCam</strong></a><br><a href="../browse/shots-16.md#entry-1397">OpenCam Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/video.mp4"><img src="../library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1385">Family Stealth Mode Shimmer Effect Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/video.mp4"><img src="../library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1384">Family Collectibles Portraits Scale Down to Screen Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1378-family-action-on-sheet-to-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1378-family-action-on-sheet-to-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1378">Family Action on Sheet to Sheet Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1377-family-fluid-price-charts-animation/video.mp4"><img src="../library/by-app/Family/shots/1377-family-fluid-price-charts-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1377">Family Fluid Price Charts Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1375-family-dynamic-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1375-family-dynamic-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1375">Family Dynamic Sheet Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/video.mp4"><img src="../library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1366">Family Logo Spin in Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1365-family-button-to-sheet-button-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1365-family-button-to-sheet-button-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1365">Family Button to Sheet Button Morph Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1364-family-sheet-to-screen-transition/video.mp4"><img src="../library/by-app/Family/shots/1364-family-sheet-to-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1364">Family Sheet to Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-16.md#entry-1339">Duolingo Gems Chest Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-16.md#entry-1300">Honk Delete Account Sheet Stack Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-16.md#entry-1248">Edits Stickies Fab Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1238-family-password-strength-interaction/video.mp4"><img src="../library/by-app/Family/shots/1238-family-password-strength-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1238">Family Password Strength Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4"><img src="../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-github-5442e2b6.md"><strong>GitHub</strong></a><br><a href="../browse/shots-16.md#entry-1151">GitHub Badges Showcase Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-16.md#entry-1145">CRED Compass Target Score Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/video.mp4"><img src="../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-16.md#entry-1107">Queue Subscribe Button Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/0104-netflix-rate-interaction/video.mp4"><img src="../library/by-app/Netflix/shots/0104-netflix-rate-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-16.md#entry-0104">Netflix Rate Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/video.mp4"><img src="../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cobot-10ec2a14.md"><strong>Cobot</strong></a><br><a href="../browse/shots-16.md#entry-1594899153">Cobot Spinner Loader Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4"><img src="../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-fuse-cdc25e51.md"><strong>Fuse</strong></a><br><a href="../browse/shots-16.md#entry-1333758931">Fuse Intro Value Prop Cycle Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/video.mp4"><img src="../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-gleam-cd468d68.md"><strong>Gleam</strong></a><br><a href="../browse/shots-16.md#entry-1041977395">Gleam Confetti Pop Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Sudoku/shots/1443-sudoku-pull-down-to-close-interaction/video.mp4"><img src="../library/by-app/Sudoku/shots/1443-sudoku-pull-down-to-close-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-sudoku-bc3caaac.md"><strong>Sudoku</strong></a><br><a href="../browse/shots-16.md#entry-1231817132">Sudoku Pull Down to Close Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-16.md#entry-1317140399">Duolingo 4 Day Streak Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/video.mp4"><img src="../library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-16.md#entry-1745892282">Duolingo Chess Section Complete Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-16.md#entry-1433455302">Duolingo Friends Congratulated Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/OpenCam/shots/1397-opencam-splash/video.mp4"><img src="../library/by-app/OpenCam/shots/1397-opencam-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-opencam-cc653703.md"><strong>OpenCam</strong></a><br><a href="../browse/shots-16.md#entry-1226436854">OpenCam Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/video.mp4"><img src="../library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1797695740">Family Stealth Mode Shimmer Effect Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/video.mp4"><img src="../library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1910437460">Family Collectibles Portraits Scale Down to Screen Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1378-family-action-on-sheet-to-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1378-family-action-on-sheet-to-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1544002577">Family Action on Sheet to Sheet Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1377-family-fluid-price-charts-animation/video.mp4"><img src="../library/by-app/Family/shots/1377-family-fluid-price-charts-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1940261900">Family Fluid Price Charts Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1375-family-dynamic-sheet-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1375-family-dynamic-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1138593296">Family Dynamic Sheet Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/video.mp4"><img src="../library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1488382551">Family Logo Spin in Sheet Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1365-family-button-to-sheet-button-morph-interaction/video.mp4"><img src="../library/by-app/Family/shots/1365-family-button-to-sheet-button-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1911637659">Family Button to Sheet Button Morph Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1364-family-sheet-to-screen-transition/video.mp4"><img src="../library/by-app/Family/shots/1364-family-sheet-to-screen-transition/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1908988711">Family Sheet to Screen Transition</a></td><td width="33%" valign="top"><a href="../library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/video.mp4"><img src="../library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="../browse/shots-16.md#entry-1912584418">Duolingo Gems Chest Pop Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/video.mp4"><img src="../library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-honk-bcb18f25.md"><strong>Honk</strong></a><br><a href="../browse/shots-16.md#entry-1373947588">Honk Delete Account Sheet Stack Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/video.mp4"><img src="../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-edits-d9ff972a.md"><strong>Edits</strong></a><br><a href="../browse/shots-16.md#entry-1044706821">Edits Stickies Fab Morph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Family/shots/1238-family-password-strength-interaction/video.mp4"><img src="../library/by-app/Family/shots/1238-family-password-strength-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="../browse/shots-16.md#entry-1024169388">Family Password Strength Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4"><img src="../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-github-5442e2b6.md"><strong>GitHub</strong></a><br><a href="../browse/shots-16.md#entry-1717747837">GitHub Badges Showcase Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/video.mp4"><img src="../library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-cred-6a3a0ee4.md"><strong>CRED</strong></a><br><a href="../browse/shots-16.md#entry-1697257844">CRED Compass Target Score Slider Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/video.mp4"><img src="../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-queue-podcasts-6a129e82.md"><strong>Queue · Podcasts</strong></a><br><a href="../browse/shots-16.md#entry-1162096301">Queue Subscribe Button Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Netflix/shots/0104-netflix-rate-interaction/video.mp4"><img src="../library/by-app/Netflix/shots/0104-netflix-rate-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-netflix-ca024fd6.md"><strong>Netflix</strong></a><br><a href="../browse/shots-16.md#entry-1149118253">Netflix Rate Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [13](shots-13.md)　 [14](shots-14.md)　 [15](shots-15.md)　 **16**　 [17](shots-17.md)　 [18](shots-18.md)　 [19](shots-19.md)　 [91](shots-91.md)
 
-## Entry 1477
+<a id="entry-1477"></a>
+## Entry 1594899153
 
 **Cobot Spinner Loader Animation**　 ·　 [Play video](../library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.7 s
 
-[Design guide](../guides/shots/1477/DESIGN.md) · [App design](../guides/apps/cobot-10ec2a14/DESIGN.md)
+[Design guide](../guides/references/1594899153/DESIGN.md) · [App design](../guides/apps/cobot-10ec2a14/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cobot Spinner Loader Animation” for my current project. Read Shots ID 1477 in library/index/shots.json and inspect library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/video.mp4. Review guides/shots/1477/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Cobot Spinner Loader Animation” for my current project. Look up OpenUI reference 1594899153 in library/index/shots.json and inspect library/by-app/Cobot/shots/1477-cobot-spinner-loader-animation/video.mp4. Review guides/references/1594899153/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -40,15 +41,16 @@ Upon launching or completing a loading state, the centered robot brand icon seam
 
 </details>
 
-## Entry 1474
+<a id="entry-1474"></a>
+## Entry 1333758931
 
 **Fuse Intro Value Prop Cycle Animation**　 ·　 [Play video](../library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4)　 ·　 2000 × 2000　 ·　 8.0 s
 
-[Design guide](../guides/shots/1474/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md)
+[Design guide](../guides/references/1333758931/DESIGN.md) · [App design](../guides/apps/fuse-cdc25e51/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fuse Intro Value Prop Cycle Animation” for my current project. Read Shots ID 1474 in library/index/shots.json and inspect library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4. Review guides/shots/1474/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Fuse Intro Value Prop Cycle Animation” for my current project. Look up OpenUI reference 1333758931 in library/index/shots.json and inspect library/by-app/Fuse/shots/1474-fuse-intro-value-prop-cycle-animation/video.mp4. Review guides/references/1333758931/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -63,15 +65,16 @@ Brand Recognition, Attention, Memorable
 
 </details>
 
-## Entry 1472
+<a id="entry-1472"></a>
+## Entry 1041977395
 
 **Gleam Confetti Pop Animation**　 ·　 [Play video](../library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1472/DESIGN.md) · [App design](../guides/apps/gleam-cd468d68/DESIGN.md)
+[Design guide](../guides/references/1041977395/DESIGN.md) · [App design](../guides/apps/gleam-cd468d68/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gleam Confetti Pop Animation” for my current project. Read Shots ID 1472 in library/index/shots.json and inspect library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/video.mp4. Review guides/shots/1472/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Gleam Confetti Pop Animation” for my current project. Look up OpenUI reference 1041977395 in library/index/shots.json and inspect library/by-app/Gleam/shots/1472-gleam-confetti-pop-animation/video.mp4. Review guides/references/1041977395/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -82,15 +85,16 @@ Upon reaching the halfway milestone in an onboarding quiz, a central party horn 
 
 </details>
 
-## Entry 1443
+<a id="entry-1443"></a>
+## Entry 1231817132
 
 **Sudoku Pull Down to Close Interaction**　 ·　 [Play video](../library/by-app/Sudoku/shots/1443-sudoku-pull-down-to-close-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.7 s
 
-[Design guide](../guides/shots/1443/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
+[Design guide](../guides/references/1231817132/DESIGN.md) · [App design](../guides/apps/sudoku-bc3caaac/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Pull Down to Close Interaction” for my current project. Read Shots ID 1443 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1443-sudoku-pull-down-to-close-interaction/video.mp4. Review guides/shots/1443/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Sudoku Pull Down to Close Interaction” for my current project. Look up OpenUI reference 1231817132 in library/index/shots.json and inspect library/by-app/Sudoku/shots/1443-sudoku-pull-down-to-close-interaction/video.mp4. Review guides/references/1231817132/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ The user initiates a downward drag on the Sudoku game board to dismiss the curre
 
 </details>
 
-## Entry 1428
+<a id="entry-1428"></a>
+## Entry 1317140399
 
 **Duolingo 4 Day Streak Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/video.mp4)　 ·　 2000 × 2000　 ·　 17.2 s
 
-[Design guide](../guides/shots/1428/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1317140399/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 4 Day Streak Animation” for my current project. Read Shots ID 1428 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/video.mp4. Review guides/shots/1428/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo 4 Day Streak Animation” for my current project. Look up OpenUI reference 1317140399 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1428-duolingo-4-day-streak-animation/video.mp4. Review guides/references/1317140399/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ The interaction begins with a celebratory streak ignition where a grayed-out fla
 
 </details>
 
-## Entry 1404
+<a id="entry-1404"></a>
+## Entry 1745892282
 
 **Duolingo Chess Section Complete Interaction**　 ·　 [Play video](../library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/1404/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1745892282/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chess Section Complete Interaction” for my current project. Read Shots ID 1404 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/video.mp4. Review guides/shots/1404/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Chess Section Complete Interaction” for my current project. Look up OpenUI reference 1745892282 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1404-duolingo-chess-section-complete-interaction/video.mp4. Review guides/references/1745892282/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ Upon completing the final lesson of a section in Duolingo Chess, the inline prog
 
 </details>
 
-## Entry 1400
+<a id="entry-1400"></a>
+## Entry 1433455302
 
 **Duolingo Friends Congratulated Sheet Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 3.4 s
 
-[Design guide](../guides/shots/1400/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1433455302/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Friends Congratulated Sheet Animation” for my current project. Read Shots ID 1400 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/video.mp4. Review guides/shots/1400/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Friends Congratulated Sheet Animation” for my current project. Look up OpenUI reference 1433455302 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1400-duolingo-friends-congratulated-sheet-animation/video.mp4. Review guides/references/1433455302/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ A congratulatory modal pops into the center of the screen with a pronounced spri
 
 </details>
 
-## Entry 1397
+<a id="entry-1397"></a>
+## Entry 1226436854
 
 **OpenCam Splash**　 ·　 [Play video](../library/by-app/OpenCam/shots/1397-opencam-splash/video.mp4)　 ·　 2000 × 2000　 ·　 2.5 s
 
-[Design guide](../guides/shots/1397/DESIGN.md) · [App design](../guides/apps/opencam-cc653703/DESIGN.md)
+[Design guide](../guides/references/1226436854/DESIGN.md) · [App design](../guides/apps/opencam-cc653703/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenCam Splash” for my current project. Read Shots ID 1397 in library/index/shots.json and inspect library/by-app/OpenCam/shots/1397-opencam-splash/video.mp4. Review guides/shots/1397/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “OpenCam Splash” for my current project. Look up OpenUI reference 1226436854 in library/index/shots.json and inspect library/by-app/OpenCam/shots/1397-opencam-splash/video.mp4. Review guides/references/1226436854/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ On launch, the app displays its camera lens app icon and &#x27;OpenCam&#x27; tit
 
 </details>
 
-## Entry 1385
+<a id="entry-1385"></a>
+## Entry 1797695740
 
 **Family Stealth Mode Shimmer Effect Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/1385/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1797695740/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Stealth Mode Shimmer Effect Interaction” for my current project. Read Shots ID 1385 in library/index/shots.json and inspect library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/video.mp4. Review guides/shots/1385/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Stealth Mode Shimmer Effect Interaction” for my current project. Look up OpenUI reference 1797695740 in library/index/shots.json and inspect library/by-app/Family/shots/1385-family-stealth-mode-shimmer-effect-interaction/video.mp4. Review guides/references/1797695740/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ This interaction demonstrates a stealth mode for a financial application. When t
 
 </details>
 
-## Entry 1384
+<a id="entry-1384"></a>
+## Entry 1910437460
 
 **Family Collectibles Portraits Scale Down to Screen Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.9 s
 
-[Design guide](../guides/shots/1384/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1910437460/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Collectibles Portraits Scale Down to Screen Interaction” for my current project. Read Shots ID 1384 in library/index/shots.json and inspect library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/video.mp4. Review guides/shots/1384/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Collectibles Portraits Scale Down to Screen Interaction” for my current project. Look up OpenUI reference 1910437460 in library/index/shots.json and inspect library/by-app/Family/shots/1384-family-collectibles-portraits-scale-down-to-screen-interaction/video.mp4. Review guides/references/1910437460/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ When the user taps the &#x27;Continue&#x27; button, the entire &#x27;Send&#x27; 
 
 </details>
 
-## Entry 1378
+<a id="entry-1378"></a>
+## Entry 1544002577
 
 **Family Action on Sheet to Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1378-family-action-on-sheet-to-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.4 s
 
-[Design guide](../guides/shots/1378/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1544002577/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Action on Sheet to Sheet Morph Interaction” for my current project. Read Shots ID 1378 in library/index/shots.json and inspect library/by-app/Family/shots/1378-family-action-on-sheet-to-sheet-morph-interaction/video.mp4. Review guides/shots/1378/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Action on Sheet to Sheet Morph Interaction” for my current project. Look up OpenUI reference 1544002577 in library/index/shots.json and inspect library/by-app/Family/shots/1378-family-action-on-sheet-to-sheet-morph-interaction/video.mp4. Review guides/references/1544002577/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ The interaction begins with a transaction detail bottom sheet. Upon tapping Lear
 
 </details>
 
-## Entry 1377
+<a id="entry-1377"></a>
+## Entry 1940261900
 
 **Family Fluid Price Charts Animation**　 ·　 [Play video](../library/by-app/Family/shots/1377-family-fluid-price-charts-animation/video.mp4)　 ·　 2000 × 2000　 ·　 5.2 s
 
-[Design guide](../guides/shots/1377/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1940261900/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Fluid Price Charts Animation” for my current project. Read Shots ID 1377 in library/index/shots.json and inspect library/by-app/Family/shots/1377-family-fluid-price-charts-animation/video.mp4. Review guides/shots/1377/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Fluid Price Charts Animation” for my current project. Look up OpenUI reference 1940261900 in library/index/shots.json and inspect library/by-app/Family/shots/1377-family-fluid-price-charts-animation/video.mp4. Review guides/references/1940261900/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ This interaction showcases a highly fluid transition between financial data view
 
 </details>
 
-## Entry 1375
+<a id="entry-1375"></a>
+## Entry 1138593296
 
 **Family Dynamic Sheet Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1375-family-dynamic-sheet-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.5 s
 
-[Design guide](../guides/shots/1375/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1138593296/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Dynamic Sheet Morph Interaction” for my current project. Read Shots ID 1375 in library/index/shots.json and inspect library/by-app/Family/shots/1375-family-dynamic-sheet-morph-interaction/video.mp4. Review guides/shots/1375/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Dynamic Sheet Morph Interaction” for my current project. Look up OpenUI reference 1138593296 in library/index/shots.json and inspect library/by-app/Family/shots/1375-family-dynamic-sheet-morph-interaction/video.mp4. Review guides/references/1138593296/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ This interaction demonstrates a fluid container morph within a bottom sheet. Upo
 
 </details>
 
-## Entry 1366
+<a id="entry-1366"></a>
+## Entry 1488382551
 
 **Family Logo Spin in Sheet Animation**　 ·　 [Play video](../library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.8 s
 
-[Design guide](../guides/shots/1366/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1488382551/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Logo Spin in Sheet Animation” for my current project. Read Shots ID 1366 in library/index/shots.json and inspect library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/video.mp4. Review guides/shots/1366/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Logo Spin in Sheet Animation” for my current project. Look up OpenUI reference 1488382551 in library/index/shots.json and inspect library/by-app/Family/shots/1366-family-logo-spin-in-sheet-animation/video.mp4. Review guides/references/1488382551/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ Upon triggering an informational popup, a bottom sheet slides up from the bottom
 
 </details>
 
-## Entry 1365
+<a id="entry-1365"></a>
+## Entry 1911637659
 
 **Family Button to Sheet Button Morph Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1365-family-button-to-sheet-button-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/1365/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1911637659/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Button to Sheet Button Morph Interaction” for my current project. Read Shots ID 1365 in library/index/shots.json and inspect library/by-app/Family/shots/1365-family-button-to-sheet-button-morph-interaction/video.mp4. Review guides/shots/1365/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Button to Sheet Button Morph Interaction” for my current project. Look up OpenUI reference 1911637659 in library/index/shots.json and inspect library/by-app/Family/shots/1365-family-button-to-sheet-button-morph-interaction/video.mp4. Review guides/references/1911637659/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ When the user taps the &#x27;Continue&#x27; button, the button&#x27;s shape expa
 
 </details>
 
-## Entry 1364
+<a id="entry-1364"></a>
+## Entry 1908988711
 
 **Family Sheet to Screen Transition**　 ·　 [Play video](../library/by-app/Family/shots/1364-family-sheet-to-screen-transition/video.mp4)　 ·　 2000 × 2000　 ·　 5.7 s
 
-[Design guide](../guides/shots/1364/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1908988711/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Sheet to Screen Transition” for my current project. Read Shots ID 1364 in library/index/shots.json and inspect library/by-app/Family/shots/1364-family-sheet-to-screen-transition/video.mp4. Review guides/shots/1364/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Sheet to Screen Transition” for my current project. Look up OpenUI reference 1908988711 in library/index/shots.json and inspect library/by-app/Family/shots/1364-family-sheet-to-screen-transition/video.mp4. Review guides/references/1908988711/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -329,15 +345,16 @@ Tapping an item within the partial bottom sheet modal triggers a seamless fluid 
 
 </details>
 
-## Entry 1339
+<a id="entry-1339"></a>
+## Entry 1912584418
 
 **Duolingo Gems Chest Pop Animation**　 ·　 [Play video](../library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1339/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
+[Design guide](../guides/references/1912584418/DESIGN.md) · [App design](../guides/apps/duolingo-15b10c34/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Gems Chest Pop Animation” for my current project. Read Shots ID 1339 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/video.mp4. Review guides/shots/1339/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Duolingo Gems Chest Pop Animation” for my current project. Look up OpenUI reference 1912584418 in library/index/shots.json and inspect library/by-app/Duolingo/shots/1339-duolingo-gems-chest-pop-animation/video.mp4. Review guides/references/1912584418/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -348,15 +365,16 @@ Upon entering the reward screen, the treasure chest containing blue gems perform
 
 </details>
 
-## Entry 1300
+<a id="entry-1300"></a>
+## Entry 1373947588
 
 **Honk Delete Account Sheet Stack Interaction**　 ·　 [Play video](../library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/video.mp4)　 ·　 2160 × 2160　 ·　 3.1 s
 
-[Design guide](../guides/shots/1300/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
+[Design guide](../guides/references/1373947588/DESIGN.md) · [App design](../guides/apps/honk-bcb18f25/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Delete Account Sheet Stack Interaction” for my current project. Read Shots ID 1300 in library/index/shots.json and inspect library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/video.mp4. Review guides/shots/1300/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Honk Delete Account Sheet Stack Interaction” for my current project. Look up OpenUI reference 1373947588 in library/index/shots.json and inspect library/by-app/Honk/shots/1300-honk-delete-account-sheet-stack-interaction/video.mp4. Review guides/references/1373947588/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -367,15 +385,16 @@ When the user taps &#x27;Delete Account&#x27;, the active settings screen scales
 
 </details>
 
-## Entry 1248
+<a id="entry-1248"></a>
+## Entry 1044706821
 
 **Edits Stickies Fab Morph Interaction**　 ·　 [Play video](../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 9.8 s
 
-[Design guide](../guides/shots/1248/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
+[Design guide](../guides/references/1044706821/DESIGN.md) · [App design](../guides/apps/edits-d9ff972a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Stickies Fab Morph Interaction” for my current project. Read Shots ID 1248 in library/index/shots.json and inspect library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/video.mp4. Review guides/shots/1248/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Edits Stickies Fab Morph Interaction” for my current project. Look up OpenUI reference 1044706821 in library/index/shots.json and inspect library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/video.mp4. Review guides/references/1044706821/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -386,15 +405,16 @@ Tapping the bottom-right floating action button triggers a morphing transition t
 
 </details>
 
-## Entry 1238
+<a id="entry-1238"></a>
+## Entry 1024169388
 
 **Family Password Strength Interaction**　 ·　 [Play video](../library/by-app/Family/shots/1238-family-password-strength-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 11.3 s
 
-[Design guide](../guides/shots/1238/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
+[Design guide](../guides/references/1024169388/DESIGN.md) · [App design](../guides/apps/family-4efb6cb7/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Password Strength Interaction” for my current project. Read Shots ID 1238 in library/index/shots.json and inspect library/by-app/Family/shots/1238-family-password-strength-interaction/video.mp4. Review guides/shots/1238/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Family Password Strength Interaction” for my current project. Look up OpenUI reference 1024169388 in library/index/shots.json and inspect library/by-app/Family/shots/1238-family-password-strength-interaction/video.mp4. Review guides/references/1024169388/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -405,15 +425,16 @@ As the user types their password, the password strength indicator dynamically up
 
 </details>
 
-## Entry 1151
+<a id="entry-1151"></a>
+## Entry 1717747837
 
 **GitHub Badges Showcase Interaction**　 ·　 [Play video](../library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 8.8 s
 
-[Design guide](../guides/shots/1151/DESIGN.md) · [App design](../guides/apps/github-5442e2b6/DESIGN.md)
+[Design guide](../guides/references/1717747837/DESIGN.md) · [App design](../guides/apps/github-5442e2b6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GitHub Badges Showcase Interaction” for my current project. Read Shots ID 1151 in library/index/shots.json and inspect library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4. Review guides/shots/1151/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “GitHub Badges Showcase Interaction” for my current project. Look up OpenUI reference 1717747837 in library/index/shots.json and inspect library/by-app/GitHub/shots/1151-github-badges-showcase-interaction/video.mp4. Review guides/references/1717747837/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -424,15 +445,16 @@ This interaction showcases GitHub profile badges in a modal carousel. Swiping ho
 
 </details>
 
-## Entry 1145
+<a id="entry-1145"></a>
+## Entry 1697257844
 
 **CRED Compass Target Score Slider Interaction**　 ·　 [Play video](../library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 10.1 s
 
-[Design guide](../guides/shots/1145/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
+[Design guide](../guides/references/1697257844/DESIGN.md) · [App design](../guides/apps/cred-6a3a0ee4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Compass Target Score Slider Interaction” for my current project. Read Shots ID 1145 in library/index/shots.json and inspect library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/video.mp4. Review guides/shots/1145/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “CRED Compass Target Score Slider Interaction” for my current project. Look up OpenUI reference 1697257844 in library/index/shots.json and inspect library/by-app/CRED/shots/1145-cred-compass-target-score-slider-interaction/video.mp4. Review guides/references/1697257844/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -443,15 +465,16 @@ This interaction showcases a premium arc slider used to set a target credit scor
 
 </details>
 
-## Entry 1107
+<a id="entry-1107"></a>
+## Entry 1162096301
 
 **Queue Subscribe Button Animation**　 ·　 [Play video](../library/by-app/Queue/shots/1107-queue-subscribe-button-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.2 s
 
-[Design guide](../guides/shots/1107/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
+[Design guide](../guides/references/1162096301/DESIGN.md) · [App design](../guides/apps/queue-podcasts-6a129e82/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Subscribe Button Animation” for my current project. Read Shots ID 1107 in library/index/shots.json and inspect library/by-app/Queue/shots/1107-queue-subscribe-button-animation/video.mp4. Review guides/shots/1107/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Queue Subscribe Button Animation” for my current project. Look up OpenUI reference 1162096301 in library/index/shots.json and inspect library/by-app/Queue/shots/1107-queue-subscribe-button-animation/video.mp4. Review guides/references/1162096301/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -462,15 +485,16 @@ When tapped, the button shrinks slightly to acknowledge the press, then springs 
 
 </details>
 
-## Entry 0104
+<a id="entry-0104"></a>
+## Entry 1149118253
 
 **Netflix Rate Interaction**　 ·　 [Play video](../library/by-app/Netflix/shots/0104-netflix-rate-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/0104/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
+[Design guide](../guides/references/1149118253/DESIGN.md) · [App design](../guides/apps/netflix-ca024fd6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix Rate Interaction” for my current project. Read Shots ID 0104 in library/index/shots.json and inspect library/by-app/Netflix/shots/0104-netflix-rate-interaction/video.mp4. Review guides/shots/0104/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Netflix Rate Interaction” for my current project. Look up OpenUI reference 1149118253 in library/index/shots.json and inspect library/by-app/Netflix/shots/0104-netflix-rate-interaction/video.mp4. Review guides/references/1149118253/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

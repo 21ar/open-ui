@@ -1,4 +1,4 @@
-# Shots 0264 · Fold Intro Story · Poster
+# Shots 1840190716 · Fold Intro Story · Poster
 
 <img src="../../../library/by-app/Fold/shots/0264-fold-intro-story/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0264 · Fold Intro Story](../../shots/0264/DESIGN.md)
+- Poster · [Shots 1840190716 · Fold Intro Story](../../references/1840190716/DESIGN.md)
 
 This onboarding flow uses a horizontal carousel transition to guide users through key value propositions. When the user taps the continue button, the current screen&#x27;s illustrations, headline, and body text slide out to the left while the next screen&#x27;s elements slide in from the right. The illustrations, such as a pizza slice and a sneaker, feature subtle floating animations that give them a tactile, paper-like quality. The page indicator dots transition smoothly to reflect the current step, maintaining a clean and engaging introduction to the app.
 

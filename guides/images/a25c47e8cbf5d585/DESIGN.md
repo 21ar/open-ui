@@ -1,4 +1,4 @@
-# Shots 0501 · Fold Recurring Tab Coming Soon Animation · Poster
+# Shots 1099730465 · Fold Recurring Tab Coming Soon Animation · Poster
 
 <img src="../../../library/by-app/Fold/shots/0501-fold-recurring-tab-coming-soon-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0501 · Fold Recurring Tab Coming Soon Animation](../../shots/0501/DESIGN.md)
+- Poster · [Shots 1099730465 · Fold Recurring Tab Coming Soon Animation](../../references/1099730465/DESIGN.md)
 
 In the &#x27;Recurring&#x27; tab empty state, an arch of 3D coins serves as an engaging placeholder. The coins flip over one by one in a staggered, sequential wave from left to right, transitioning from light silver to dark navy. Once the wave completes, they flip back to their original state in the same direction, creating a continuous, playful loop that keeps the interface dynamic while communicating the concept of recurring cycles.
 

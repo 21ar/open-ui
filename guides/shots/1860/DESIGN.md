@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1860)
+[Open UI](../../../README.md) · [District](../../apps/district-c0cb139c/DESIGN.md) · [Prompt](../../../browse/shots-21.md#entry-1937456720)
 
-# Shots 1860 · District Icon Grid to Tabs Morph Interaction
+# Shots 1937456720 · District Icon Grid to Tabs Morph Interaction
 
 [<img src="../../../library/by-app/District/shots/1860-district-icon-grid-to-tabs-morph-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/District/shots/1860-district-icon-grid-to-tabs-morph-interaction/video.mp4)
 

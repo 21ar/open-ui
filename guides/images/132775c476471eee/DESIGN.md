@@ -1,4 +1,4 @@
-# Shots 0763 · Currency Graph Animation · Poster
+# Shots 1428794780 · Currency Graph Animation · Poster
 
 <img src="../../../library/by-app/Currency/shots/0763-currency-graph-animation/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0763 · Currency Graph Animation](../../shots/0763/DESIGN.md)
+- Poster · [Shots 1428794780 · Currency Graph Animation](../../references/1428794780/DESIGN.md)
 
 When switching between different time ranges, the line graph smoothly morphs its vector path to represent the new data. The color of the graph line, its underlying gradient fill, and the percentage indicator dynamically transition between red (negative) and green (positive) depending on the net change. The text values also animate to reflect the new rates, creating a fluid and continuous data visualization experience.
 

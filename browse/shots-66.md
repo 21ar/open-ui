@@ -9,27 +9,28 @@
 Select an image for the video or a title for its prompt.
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-habits-e22db8d3.md"><strong>Not Boring Habits</strong></a><br><a href="../browse/shots-66.md#entry-1010">Not Boring Habits Long Press Mark Habit Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/video.mp4"><img src="../library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-66.md#entry-1011">Lake Greetings Card Unlock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/video.mp4"><img src="../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-habits-e22db8d3.md"><strong>Not Boring Habits</strong></a><br><a href="../browse/shots-66.md#entry-1012">Not Boring Habits Reward Unlock Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4"><img src="../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-headspace-96e62a2b.md"><strong>Headspace</strong></a><br><a href="../browse/shots-66.md#entry-1013">Headspace Getting Started Video Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Lampa/shots/1014-lampa-splash/video.mp4"><img src="../library/by-app/Lampa/shots/1014-lampa-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lampa-914b3063.md"><strong>Lampa</strong></a><br><a href="../browse/shots-66.md#entry-1014">Lampa Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/1026-zomato-2025-splash/video.mp4"><img src="../library/by-app/Zomato/shots/1026-zomato-2025-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-66.md#entry-1026">Zomato 2025 Splash</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/video.mp4"><img src="../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-66.md#entry-1016">X 2025 Celebration Balloon Slide Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/video.mp4"><img src="../library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-66.md#entry-1017">Blinkit 2024 Badges Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-66.md#entry-1019">Swiggy 2025 Countdown Dance Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-66.md#entry-1020">Swiggy 2025 Countdown Pizza Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1028-swiggy-2025-countdown-party-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1028-swiggy-2025-countdown-party-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-66.md#entry-1028">Swiggy 2025 Countdown Party Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-66.md#entry-1022">Swiggy Search Indent Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4"><img src="../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-neuecast-c87256b6.md"><strong>Neuecast</strong></a><br><a href="../browse/shots-66.md#entry-1023">Neuecast Bottom Tabs Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-66.md#entry-1025">Grok New Chat Suggestions Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-66.md#entry-1015">Grok Chat Menu Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-66.md#entry-1021">Grok App Launch Fade Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/video.mp4"><img src="../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-66.md#entry-1029">Grok Sign In Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1027-apple-folder-expand-interaction/video.mp4"><img src="../library/by-app/Apple/shots/1027-apple-folder-expand-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-66.md#entry-1027">Apple Folder Expand Interaction</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/video.mp4"><img src="../library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-66.md#entry-1030">Jupiter Convert Jewels to Gold Drag Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Converter/shots/1032-currency-converter-graph-interaction/video.mp4"><img src="../library/by-app/Currency%20Converter/shots/1032-currency-converter-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-converter-755ca5a4.md"><strong>Currency Converter</strong></a><br><a href="../browse/shots-66.md#entry-1032">Currency Converter Graph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/video.mp4"><img src="../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-66.md#entry-1034">BLKJCK Get Chips Popup Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/video.mp4"><img src="../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-66.md#entry-1037">BLKJCK Busted Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/video.mp4"><img src="../library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-66.md#entry-1038">BLKJCK Intro Card Slide Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Converter/shots/1040-currency-converter-select-countries-interaction/video.mp4"><img src="../library/by-app/Currency%20Converter/shots/1040-currency-converter-select-countries-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-converter-755ca5a4.md"><strong>Currency Converter</strong></a><br><a href="../browse/shots-66.md#entry-1040">Currency Converter Select Countries Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/video.mp4"><img src="../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-habits-e22db8d3.md"><strong>Not Boring Habits</strong></a><br><a href="../browse/shots-66.md#entry-1821026793">Not Boring Habits Long Press Mark Habit Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/video.mp4"><img src="../library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lake-7c5c592b.md"><strong>Lake</strong></a><br><a href="../browse/shots-66.md#entry-1646545039">Lake Greetings Card Unlock Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/video.mp4"><img src="../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-not-boring-habits-e22db8d3.md"><strong>Not Boring Habits</strong></a><br><a href="../browse/shots-66.md#entry-1114170351">Not Boring Habits Reward Unlock Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4"><img src="../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-headspace-96e62a2b.md"><strong>Headspace</strong></a><br><a href="../browse/shots-66.md#entry-1091627124">Headspace Getting Started Video Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Lampa/shots/1014-lampa-splash/video.mp4"><img src="../library/by-app/Lampa/shots/1014-lampa-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-lampa-914b3063.md"><strong>Lampa</strong></a><br><a href="../browse/shots-66.md#entry-1871035483">Lampa Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Zomato/shots/1026-zomato-2025-splash/video.mp4"><img src="../library/by-app/Zomato/shots/1026-zomato-2025-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-zomato-10667b92.md"><strong>Zomato</strong></a><br><a href="../browse/shots-66.md#entry-1247708814">Zomato 2025 Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/video.mp4"><img src="../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-x-c032adc1.md"><strong>X</strong></a><br><a href="../browse/shots-66.md#entry-1196187111">X 2025 Celebration Balloon Slide Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/video.mp4"><img src="../library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blinkit-723ec402.md"><strong>Blinkit</strong></a><br><a href="../browse/shots-66.md#entry-1818681204">Blinkit 2024 Badges Story Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-66.md#entry-1801631493">Swiggy 2025 Countdown Dance Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-66.md#entry-1037112203">Swiggy 2025 Countdown Pizza Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1028-swiggy-2025-countdown-party-animation/video.mp4"><img src="../library/by-app/Swiggy/shots/1028-swiggy-2025-countdown-party-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-66.md#entry-1781546001">Swiggy 2025 Countdown Party Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/video.mp4"><img src="../library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-swiggy-25569ff8.md"><strong>Swiggy</strong></a><br><a href="../browse/shots-66.md#entry-1800117350">Swiggy Search Indent Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4"><img src="../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-neuecast-c87256b6.md"><strong>Neuecast</strong></a><br><a href="../browse/shots-66.md#entry-1817742964">Neuecast Bottom Tabs Swipe Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-66.md#entry-1318370325">Grok New Chat Suggestions Pop Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-66.md#entry-1127289636">Grok Chat Menu Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4"><img src="../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-66.md#entry-1547477524">Grok App Launch Fade Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/video.mp4"><img src="../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-grok-3096a55a.md"><strong>Grok</strong></a><br><a href="../browse/shots-66.md#entry-1843887053">Grok Sign In Text Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Apple/shots/1027-apple-folder-expand-interaction/video.mp4"><img src="../library/by-app/Apple/shots/1027-apple-folder-expand-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="../browse/shots-66.md#entry-1745417042">Apple Folder Expand Interaction</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/video.mp4"><img src="../library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-jupiter-88d1577d.md"><strong>Jupiter</strong></a><br><a href="../browse/shots-66.md#entry-1009186680">Jupiter Convert Jewels to Gold Drag Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Converter/shots/1032-currency-converter-graph-interaction/video.mp4"><img src="../library/by-app/Currency%20Converter/shots/1032-currency-converter-graph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-converter-755ca5a4.md"><strong>Currency Converter</strong></a><br><a href="../browse/shots-66.md#entry-1539098790">Currency Converter Graph Interaction</a></td><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/video.mp4"><img src="../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-66.md#entry-1679676740">BLKJCK Get Chips Popup Animation</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/video.mp4"><img src="../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-66.md#entry-1967027743">BLKJCK Busted Sequence Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/video.mp4"><img src="../library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-blkjck-5654c21b.md"><strong>BLKJCK</strong></a><br><a href="../browse/shots-66.md#entry-1818141015">BLKJCK Intro Card Slide Animation</a></td><td width="33%" valign="top"><a href="../library/by-app/Currency%20Converter/shots/1040-currency-converter-select-countries-interaction/video.mp4"><img src="../library/by-app/Currency%20Converter/shots/1040-currency-converter-select-countries-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-currency-converter-755ca5a4.md"><strong>Currency Converter</strong></a><br><a href="../browse/shots-66.md#entry-1235516055">Currency Converter Select Countries Interaction</a></td></tr>
 </table>
 
 [1](shots.md)　 [63](shots-63.md)　 [64](shots-64.md)　 [65](shots-65.md)　 **66**　 [67](shots-67.md)　 [68](shots-68.md)　 [69](shots-69.md)　 [91](shots-91.md)
 
-## Entry 1010
+<a id="entry-1010"></a>
+## Entry 1821026793
 
 **Not Boring Habits Long Press Mark Habit Interaction**　 ·　 [Play video](../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.6 s
 
-[Design guide](../guides/shots/1010/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
+[Design guide](../guides/references/1821026793/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Habits Long Press Mark Habit Interaction” for my current project. Read Shots ID 1010 in library/index/shots.json and inspect library/by-app/Not Boring Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/video.mp4. Review guides/shots/1010/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Habits Long Press Mark Habit Interaction” for my current project. Look up OpenUI reference 1821026793 in library/index/shots.json and inspect library/by-app/Not Boring Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/video.mp4. Review guides/references/1821026793/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -44,15 +45,16 @@ Motivation, Retention, Sense of Progress, Memorable
 
 </details>
 
-## Entry 1011
+<a id="entry-1011"></a>
+## Entry 1646545039
 
 **Lake Greetings Card Unlock Animation**　 ·　 [Play video](../library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1011/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
+[Design guide](../guides/references/1646545039/DESIGN.md) · [App design](../guides/apps/lake-7c5c592b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Greetings Card Unlock Animation” for my current project. Read Shots ID 1011 in library/index/shots.json and inspect library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/video.mp4. Review guides/shots/1011/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lake Greetings Card Unlock Animation” for my current project. Look up OpenUI reference 1646545039 in library/index/shots.json and inspect library/by-app/Lake/shots/1011-lake-greetings-card-unlock-animation/video.mp4. Review guides/references/1646545039/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -63,15 +65,16 @@ When the user taps a locked daily card, the card briefly shrinks to acknowledge 
 
 </details>
 
-## Entry 1012
+<a id="entry-1012"></a>
+## Entry 1114170351
 
 **Not Boring Habits Reward Unlock Animation**　 ·　 [Play video](../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.2 s
 
-[Design guide](../guides/shots/1012/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
+[Design guide](../guides/references/1114170351/DESIGN.md) · [App design](../guides/apps/not-boring-habits-e22db8d3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Habits Reward Unlock Animation” for my current project. Read Shots ID 1012 in library/index/shots.json and inspect library/by-app/Not Boring Habits/shots/1012-not-boring-habits-reward-unlock-animation/video.mp4. Review guides/shots/1012/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Not Boring Habits Reward Unlock Animation” for my current project. Look up OpenUI reference 1114170351 in library/index/shots.json and inspect library/by-app/Not Boring Habits/shots/1012-not-boring-habits-reward-unlock-animation/video.mp4. Review guides/references/1114170351/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -82,15 +85,16 @@ Upon tapping a completed calendar day, the bottom calendar row slides down and f
 
 </details>
 
-## Entry 1013
+<a id="entry-1013"></a>
+## Entry 1091627124
 
 **Headspace Getting Started Video Sequence**　 ·　 [Play video](../library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4)　 ·　 2000 × 2000　 ·　 84.0 s
 
-[Design guide](../guides/shots/1013/DESIGN.md) · [App design](../guides/apps/headspace-96e62a2b/DESIGN.md)
+[Design guide](../guides/references/1091627124/DESIGN.md) · [App design](../guides/apps/headspace-96e62a2b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Headspace Getting Started Video Sequence” for my current project. Read Shots ID 1013 in library/index/shots.json and inspect library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4. Review guides/shots/1013/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Headspace Getting Started Video Sequence” for my current project. Look up OpenUI reference 1091627124 in library/index/shots.json and inspect library/by-app/Headspace/shots/1013-headspace-getting-started-video-sequence/video.mp4. Review guides/references/1091627124/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -101,15 +105,16 @@ Starts with a loading spinner fading into an animated splash screen. A hand-draw
 
 </details>
 
-## Entry 1014
+<a id="entry-1014"></a>
+## Entry 1871035483
 
 **Lampa Splash**　 ·　 [Play video](../library/by-app/Lampa/shots/1014-lampa-splash/video.mp4)　 ·　 2000 × 2000　 ·　 8.4 s
 
-[Design guide](../guides/shots/1014/DESIGN.md) · [App design](../guides/apps/lampa-914b3063/DESIGN.md)
+[Design guide](../guides/references/1871035483/DESIGN.md) · [App design](../guides/apps/lampa-914b3063/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lampa Splash” for my current project. Read Shots ID 1014 in library/index/shots.json and inspect library/by-app/Lampa/shots/1014-lampa-splash/video.mp4. Review guides/shots/1014/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Lampa Splash” for my current project. Look up OpenUI reference 1871035483 in library/index/shots.json and inspect library/by-app/Lampa/shots/1014-lampa-splash/video.mp4. Review guides/references/1871035483/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -120,15 +125,16 @@ The splash screen starts with a minimalist black background displaying the app n
 
 </details>
 
-## Entry 1026
+<a id="entry-1026"></a>
+## Entry 1247708814
 
 **Zomato 2025 Splash**　 ·　 [Play video](../library/by-app/Zomato/shots/1026-zomato-2025-splash/video.mp4)　 ·　 2000 × 2000　 ·　 1.9 s
 
-[Design guide](../guides/shots/1026/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
+[Design guide](../guides/references/1247708814/DESIGN.md) · [App design](../guides/apps/zomato-10667b92/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato 2025 Splash” for my current project. Read Shots ID 1026 in library/index/shots.json and inspect library/by-app/Zomato/shots/1026-zomato-2025-splash/video.mp4. Review guides/shots/1026/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Zomato 2025 Splash” for my current project. Look up OpenUI reference 1247708814 in library/index/shots.json and inspect library/by-app/Zomato/shots/1026-zomato-2025-splash/video.mp4. Review guides/references/1247708814/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -139,15 +145,16 @@ Upon launching the app, the splash screen initiates a playful sequence. A cute t
 
 </details>
 
-## Entry 1016
+<a id="entry-1016"></a>
+## Entry 1196187111
 
 **X 2025 Celebration Balloon Slide Animation**　 ·　 [Play video](../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.8 s
 
-[Design guide](../guides/shots/1016/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
+[Design guide](../guides/references/1196187111/DESIGN.md) · [App design](../guides/apps/x-c032adc1/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X 2025 Celebration Balloon Slide Animation” for my current project. Read Shots ID 1016 in library/index/shots.json and inspect library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/video.mp4. Review guides/shots/1016/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “X 2025 Celebration Balloon Slide Animation” for my current project. Look up OpenUI reference 1196187111 in library/index/shots.json and inspect library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/video.mp4. Review guides/references/1196187111/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -158,15 +165,16 @@ When swiping horizontally to navigate between profile tabs, a delightful celebra
 
 </details>
 
-## Entry 1017
+<a id="entry-1017"></a>
+## Entry 1818681204
 
 **Blinkit 2024 Badges Story Interaction**　 ·　 [Play video](../library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 20.2 s
 
-[Design guide](../guides/shots/1017/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
+[Design guide](../guides/references/1818681204/DESIGN.md) · [App design](../guides/apps/blinkit-723ec402/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit 2024 Badges Story Interaction” for my current project. Read Shots ID 1017 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/video.mp4. Review guides/shots/1017/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Blinkit 2024 Badges Story Interaction” for my current project. Look up OpenUI reference 1818681204 in library/index/shots.json and inspect library/by-app/Blinkit/shots/1017-blinkit-2024-badges-story-interaction/video.mp4. Review guides/references/1818681204/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -177,15 +185,16 @@ This interaction showcases a yearly recap story interface where users cycle thro
 
 </details>
 
-## Entry 1019
+<a id="entry-1019"></a>
+## Entry 1801631493
 
 **Swiggy 2025 Countdown Dance Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/video.mp4)　 ·　 2000 × 2000　 ·　 6.6 s
 
-[Design guide](../guides/shots/1019/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1801631493/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy 2025 Countdown Dance Animation” for my current project. Read Shots ID 1019 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/video.mp4. Review guides/shots/1019/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy 2025 Countdown Dance Animation” for my current project. Look up OpenUI reference 1801631493 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1019-swiggy-2025-countdown-dance-animation/video.mp4. Review guides/references/1801631493/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -196,15 +205,16 @@ This interaction showcases an active idle state on a delivery app&#x27;s home sc
 
 </details>
 
-## Entry 1020
+<a id="entry-1020"></a>
+## Entry 1037112203
 
 **Swiggy 2025 Countdown Pizza Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/video.mp4)　 ·　 2000 × 2000　 ·　 9.9 s
 
-[Design guide](../guides/shots/1020/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1037112203/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy 2025 Countdown Pizza Animation” for my current project. Read Shots ID 1020 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/video.mp4. Review guides/shots/1020/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy 2025 Countdown Pizza Animation” for my current project. Look up OpenUI reference 1037112203 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1020-swiggy-2025-countdown-pizza-animation/video.mp4. Review guides/references/1037112203/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -215,15 +225,16 @@ On the Swiggy home screen, two key elements dynamically cycle through content us
 
 </details>
 
-## Entry 1028
+<a id="entry-1028"></a>
+## Entry 1781546001
 
 **Swiggy 2025 Countdown Party Animation**　 ·　 [Play video](../library/by-app/Swiggy/shots/1028-swiggy-2025-countdown-party-animation/video.mp4)　 ·　 2000 × 2000　 ·　 7.5 s
 
-[Design guide](../guides/shots/1028/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1781546001/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy 2025 Countdown Party Animation” for my current project. Read Shots ID 1028 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1028-swiggy-2025-countdown-party-animation/video.mp4. Review guides/shots/1028/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy 2025 Countdown Party Animation” for my current project. Look up OpenUI reference 1781546001 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1028-swiggy-2025-countdown-party-animation/video.mp4. Review guides/references/1781546001/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -234,15 +245,16 @@ On the home screen, the search bar placeholder text dynamically cycles through p
 
 </details>
 
-## Entry 1022
+<a id="entry-1022"></a>
+## Entry 1800117350
 
 **Swiggy Search Indent Interaction**　 ·　 [Play video](../library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.0 s
 
-[Design guide](../guides/shots/1022/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
+[Design guide](../guides/references/1800117350/DESIGN.md) · [App design](../guides/apps/swiggy-25569ff8/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Search Indent Interaction” for my current project. Read Shots ID 1022 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/video.mp4. Review guides/shots/1022/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Swiggy Search Indent Interaction” for my current project. Look up OpenUI reference 1800117350 in library/index/shots.json and inspect library/by-app/Swiggy/shots/1022-swiggy-search-indent-interaction/video.mp4. Review guides/references/1800117350/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -253,15 +265,16 @@ As the user types into the search bar, the suggestion list transitions from an e
 
 </details>
 
-## Entry 1023
+<a id="entry-1023"></a>
+## Entry 1817742964
 
 **Neuecast Bottom Tabs Swipe Interaction**　 ·　 [Play video](../library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.6 s
 
-[Design guide](../guides/shots/1023/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md)
+[Design guide](../guides/references/1817742964/DESIGN.md) · [App design](../guides/apps/neuecast-c87256b6/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Neuecast Bottom Tabs Swipe Interaction” for my current project. Read Shots ID 1023 in library/index/shots.json and inspect library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4. Review guides/shots/1023/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Neuecast Bottom Tabs Swipe Interaction” for my current project. Look up OpenUI reference 1817742964 in library/index/shots.json and inspect library/by-app/Neuecast/shots/1023-neuecast-bottom-tabs-swipe-interaction/video.mp4. Review guides/references/1817742964/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -272,15 +285,16 @@ In this bottom navigation bar interaction, switching tabs triggers a fluid trans
 
 </details>
 
-## Entry 1025
+<a id="entry-1025"></a>
+## Entry 1318370325
 
 **Grok New Chat Suggestions Pop Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 7.0 s
 
-[Design guide](../guides/shots/1025/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1318370325/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok New Chat Suggestions Pop Interaction” for my current project. Read Shots ID 1025 in library/index/shots.json and inspect library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4. Review guides/shots/1025/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok New Chat Suggestions Pop Interaction” for my current project. Look up OpenUI reference 1318370325 in library/index/shots.json and inspect library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4. Review guides/references/1318370325/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -291,15 +305,16 @@ In the Grok AI chat interface, suggestion pills located above the input field pe
 
 </details>
 
-## Entry 1015
+<a id="entry-1015"></a>
+## Entry 1127289636
 
 **Grok Chat Menu Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.9 s
 
-[Design guide](../guides/shots/1015/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1127289636/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Chat Menu Interaction” for my current project. Read Shots ID 1015 in library/index/shots.json and inspect library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4. Review guides/shots/1015/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Chat Menu Interaction” for my current project. Look up OpenUI reference 1127289636 in library/index/shots.json and inspect library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4. Review guides/references/1127289636/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -310,15 +325,16 @@ When the user taps the plus icon next to the chat input, the keyboard smoothly s
 
 </details>
 
-## Entry 1021
+<a id="entry-1021"></a>
+## Entry 1547477524
 
 **Grok App Launch Fade Interaction**　 ·　 [Play video](../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 4.0 s
 
-[Design guide](../guides/shots/1021/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1547477524/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok App Launch Fade Interaction” for my current project. Read Shots ID 1021 in library/index/shots.json and inspect library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4. Review guides/shots/1021/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok App Launch Fade Interaction” for my current project. Look up OpenUI reference 1547477524 in library/index/shots.json and inspect library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4. Review guides/references/1547477524/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -333,15 +349,16 @@ Speed, Accessibility
 
 </details>
 
-## Entry 1029
+<a id="entry-1029"></a>
+## Entry 1843887053
 
 **Grok Sign In Text Animation**　 ·　 [Play video](../library/by-app/Grok/shots/1029-grok-sign-in-text-animation/video.mp4)　 ·　 2000 × 2000　 ·　 4.7 s
 
-[Design guide](../guides/shots/1029/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
+[Design guide](../guides/references/1843887053/DESIGN.md) · [App design](../guides/apps/grok-3096a55a/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Sign In Text Animation” for my current project. Read Shots ID 1029 in library/index/shots.json and inspect library/by-app/Grok/shots/1029-grok-sign-in-text-animation/video.mp4. Review guides/shots/1029/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Grok Sign In Text Animation” for my current project. Look up OpenUI reference 1843887053 in library/index/shots.json and inspect library/by-app/Grok/shots/1029-grok-sign-in-text-animation/video.mp4. Review guides/references/1843887053/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -352,15 +369,16 @@ Upon opening the app, the &#x27;Grok&#x27; logo smoothly fades in from black. Im
 
 </details>
 
-## Entry 1027
+<a id="entry-1027"></a>
+## Entry 1745417042
 
 **Apple Folder Expand Interaction**　 ·　 [Play video](../library/by-app/Apple/shots/1027-apple-folder-expand-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 3.5 s
 
-[Design guide](../guides/shots/1027/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
+[Design guide](../guides/references/1745417042/DESIGN.md) · [App design](../guides/apps/apple-476432a3/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Folder Expand Interaction” for my current project. Read Shots ID 1027 in library/index/shots.json and inspect library/by-app/Apple/shots/1027-apple-folder-expand-interaction/video.mp4. Review guides/shots/1027/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Apple Folder Expand Interaction” for my current project. Look up OpenUI reference 1745417042 in library/index/shots.json and inspect library/by-app/Apple/shots/1027-apple-folder-expand-interaction/video.mp4. Review guides/references/1745417042/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -371,15 +389,16 @@ A tap on an iOS home screen folder triggers a smooth expansion transition. The f
 
 </details>
 
-## Entry 1030
+<a id="entry-1030"></a>
+## Entry 1009186680
 
 **Jupiter Convert Jewels to Gold Drag Interaction**　 ·　 [Play video](../library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 5.5 s
 
-[Design guide](../guides/shots/1030/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
+[Design guide](../guides/references/1009186680/DESIGN.md) · [App design](../guides/apps/jupiter-88d1577d/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Convert Jewels to Gold Drag Interaction” for my current project. Read Shots ID 1030 in library/index/shots.json and inspect library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/video.mp4. Review guides/shots/1030/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Jupiter Convert Jewels to Gold Drag Interaction” for my current project. Look up OpenUI reference 1009186680 in library/index/shots.json and inspect library/by-app/Jupiter/shots/1030-jupiter-convert-jewels-to-gold-drag-interaction/video.mp4. Review guides/references/1009186680/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -390,15 +409,16 @@ Users can drag a red hexagonal jewel badge containing their balance downwards in
 
 </details>
 
-## Entry 1032
+<a id="entry-1032"></a>
+## Entry 1539098790
 
 **Currency Converter Graph Interaction**　 ·　 [Play video](../library/by-app/Currency%20Converter/shots/1032-currency-converter-graph-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 6.1 s
 
-[Design guide](../guides/shots/1032/DESIGN.md) · [App design](../guides/apps/currency-converter-755ca5a4/DESIGN.md)
+[Design guide](../guides/references/1539098790/DESIGN.md) · [App design](../guides/apps/currency-converter-755ca5a4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Converter Graph Interaction” for my current project. Read Shots ID 1032 in library/index/shots.json and inspect library/by-app/Currency Converter/shots/1032-currency-converter-graph-interaction/video.mp4. Review guides/shots/1032/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Converter Graph Interaction” for my current project. Look up OpenUI reference 1539098790 in library/index/shots.json and inspect library/by-app/Currency Converter/shots/1032-currency-converter-graph-interaction/video.mp4. Review guides/references/1539098790/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -409,15 +429,16 @@ This interaction demonstrates a smooth, responsive scrubbing gesture on a financ
 
 </details>
 
-## Entry 1034
+<a id="entry-1034"></a>
+## Entry 1679676740
 
 **BLKJCK Get Chips Popup Animation**　 ·　 [Play video](../library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.5 s
 
-[Design guide](../guides/shots/1034/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
+[Design guide](../guides/references/1679676740/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Get Chips Popup Animation” for my current project. Read Shots ID 1034 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/video.mp4. Review guides/shots/1034/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Get Chips Popup Animation” for my current project. Look up OpenUI reference 1679676740 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1034-blkjck-get-chips-popup-animation/video.mp4. Review guides/references/1679676740/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -428,15 +449,16 @@ Tapping the Get button triggers a subtle shrink response. The entire card then s
 
 </details>
 
-## Entry 1037
+<a id="entry-1037"></a>
+## Entry 1967027743
 
 **BLKJCK Busted Sequence Animation**　 ·　 [Play video](../library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/video.mp4)　 ·　 2000 × 2000　 ·　 10.8 s
 
-[Design guide](../guides/shots/1037/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
+[Design guide](../guides/references/1967027743/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Busted Sequence Animation” for my current project. Read Shots ID 1037 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/video.mp4. Review guides/shots/1037/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Busted Sequence Animation” for my current project. Look up OpenUI reference 1967027743 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1037-blkjck-busted-sequence-animation/video.mp4. Review guides/references/1967027743/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -447,15 +469,16 @@ Upon busting, the dealer&#x27;s face-down card flips to reveal its value. A bold
 
 </details>
 
-## Entry 1038
+<a id="entry-1038"></a>
+## Entry 1818141015
 
 **BLKJCK Intro Card Slide Animation**　 ·　 [Play video](../library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/video.mp4)　 ·　 2000 × 2000　 ·　 1.7 s
 
-[Design guide](../guides/shots/1038/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
+[Design guide](../guides/references/1818141015/DESIGN.md) · [App design](../guides/apps/blkjck-5654c21b/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Intro Card Slide Animation” for my current project. Read Shots ID 1038 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/video.mp4. Review guides/shots/1038/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “BLKJCK Intro Card Slide Animation” for my current project. Look up OpenUI reference 1818141015 in library/index/shots.json and inspect library/by-app/BLKJCK/shots/1038-blkjck-intro-card-slide-animation/video.mp4. Review guides/references/1818141015/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>
@@ -466,15 +489,16 @@ Upon tapping the &#x27;Learn the basics&#x27; button on the onboarding screen, t
 
 </details>
 
-## Entry 1040
+<a id="entry-1040"></a>
+## Entry 1235516055
 
 **Currency Converter Select Countries Interaction**　 ·　 [Play video](../library/by-app/Currency%20Converter/shots/1040-currency-converter-select-countries-interaction/video.mp4)　 ·　 2000 × 2000　 ·　 2.4 s
 
-[Design guide](../guides/shots/1040/DESIGN.md) · [App design](../guides/apps/currency-converter-755ca5a4/DESIGN.md)
+[Design guide](../guides/references/1235516055/DESIGN.md) · [App design](../guides/apps/currency-converter-755ca5a4/DESIGN.md)
 
 
 ```text
-Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Converter Select Countries Interaction” for my current project. Read Shots ID 1040 in library/index/shots.json and inspect library/by-app/Currency Converter/shots/1040-currency-converter-select-countries-interaction/video.mp4. Review guides/shots/1040/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
+Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference workflow. Build an original version of “Currency Converter Select Countries Interaction” for my current project. Look up OpenUI reference 1235516055 in library/index/shots.json and inspect library/by-app/Currency Converter/shots/1040-currency-converter-select-countries-interaction/video.mp4. Review guides/references/1235516055/DESIGN.md. Adapt the layout, timing and state changes to my design system. Support reduced motion, test the result and report anything you could not verify.
 ```
 
 <details><summary>Design notes and tags</summary>

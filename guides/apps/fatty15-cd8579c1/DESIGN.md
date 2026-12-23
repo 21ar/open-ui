@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [fatty15 by Design Dept®](../../motion/099/DESIGN.md)
+### [fatty15 by Design Dept®](../../references/4210458294/DESIGN.md)
 
 [<img src="../../../library/by-app/fatty15/motion/099-fatty15-by-design-dept/image-2.png" width="184" alt="Reference">](../../../library/by-app/fatty15/motion/099-fatty15-by-design-dept/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#565749` `#D0CEC2` `#F3F3F1`
 
 ## All examples
 
-- [Motion 099 · fatty15 by Design Dept®](../../motion/099/DESIGN.md) · [Video](../../../library/by-app/fatty15/motion/099-fatty15-by-design-dept/video.mp4)
+- [Motion 4210458294 · fatty15 by Design Dept®](../../references/4210458294/DESIGN.md) · [Video](../../../library/by-app/fatty15/motion/099-fatty15-by-design-dept/video.mp4)

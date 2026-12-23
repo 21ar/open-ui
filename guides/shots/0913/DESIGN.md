@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-0913)
+[Open UI](../../../README.md) · [Riveo](../../apps/riveo-2d24a680/DESIGN.md) · [Prompt](../../../browse/shots-17.md#entry-1506552137)
 
-# Shots 0913 · Riveo Video Effects Slider Interaction
+# Shots 1506552137 · Riveo Video Effects Slider Interaction
 
 [<img src="../../../library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Riveo/shots/0913-riveo-video-effects-slider-interaction/video.mp4)
 

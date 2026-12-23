@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-0625)
+[Open UI](../../../README.md) · [Shuffles](../../apps/shuffles-75c54f9b/DESIGN.md) · [Prompt](../../../browse/shots-55.md#entry-1845510702)
 
-# Shots 0625 · Shuffles Animator Fine Tune Tooltip Animation
+# Shots 1845510702 · Shuffles Animator Fine Tune Tooltip Animation
 
 [<img src="../../../library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Shuffles/shots/0625-shuffles-animator-fine-tune-tooltip-animation/video.mp4)
 

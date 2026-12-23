@@ -1,4 +1,4 @@
-# Shots 0229 · Spoil Me Invite Accept and Birthday · Poster
+# Shots 1423528579 · Spoil Me Invite Accept and Birthday · Poster
 
 <img src="../../../library/by-app/Spoil%20Me/shots/0229-spoil-me-invite-accept-and-birthday/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0229 · Spoil Me Invite Accept and Birthday](../../shots/0229/DESIGN.md)
+- Poster · [Shots 1423528579 · Spoil Me Invite Accept and Birthday](../../references/1423528579/DESIGN.md)
 
 The interaction begins with an invitation screen where accepting the invite triggers a smooth transition to a birthday setup screen. The birthday screen features a classic wheel picker. Upon tapping &#x27;Confirm&#x27;, a modal dialog pops up with a springy scale animation, accompanied by a soft background blur that focuses the user&#x27;s attention on the final confirmation step.
 

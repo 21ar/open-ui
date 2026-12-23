@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-2174)
+[Open UI](../../../README.md) · [Arc Search](../../apps/arc-search-c21a9d06/DESIGN.md) · [Prompt](../../../browse/shots-78.md#entry-1628808463)
 
-# Shots 2174 · Arc Search Farewell Logo Animation
+# Shots 1628808463 · Arc Search Farewell Logo Animation
 
 [<img src="../../../library/by-app/Arc%20Search/shots/2174-arc-search-farewell-logo-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Arc%20Search/shots/2174-arc-search-farewell-logo-animation/video.mp4)
 

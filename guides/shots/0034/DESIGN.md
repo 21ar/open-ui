@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-0034)
+[Open UI](../../../README.md) · [Fold](../../apps/fold-b6ba0db1/DESIGN.md) · [Prompt](../../../browse/shots-38.md#entry-1974365890)
 
-# Shots 0034 · Fold Empty State
+# Shots 1974365890 · Fold Empty State
 
 [<img src="../../../library/by-app/Fold/shots/0034-fold-empty-state/image-0.png" width="260" alt="Reference">](../../../library/by-app/Fold/shots/0034-fold-empty-state/video.mp4)
 

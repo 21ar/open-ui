@@ -14,7 +14,7 @@ Inspect the linked image for color and proportion. · [Image notes](../../images
 
 ## Patterns to study
 
-### [Circuit by The Collected Works](../../motion/196/DESIGN.md)
+### [Circuit by The Collected Works](../../references/4273533652/DESIGN.md)
 
 [<img src="../../../library/by-app/Circuit/motion/196-circuit-by-the-collected-works/image-1.png" width="184" alt="Reference">](../../../library/by-app/Circuit/motion/196-circuit-by-the-collected-works/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#B2FCD8` `#C9FEE4` `#032120`
 
 ## All examples
 
-- [Motion 196 · Circuit by The Collected Works](../../motion/196/DESIGN.md) · [Video](../../../library/by-app/Circuit/motion/196-circuit-by-the-collected-works/video.mp4)
+- [Motion 4273533652 · Circuit by The Collected Works](../../references/4273533652/DESIGN.md) · [Video](../../../library/by-app/Circuit/motion/196-circuit-by-the-collected-works/video.mp4)

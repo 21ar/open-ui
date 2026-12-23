@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1955)
+[Open UI](../../../README.md) · [Bevel](../../apps/bevel-a2a7fc6a/DESIGN.md) · [Prompt](../../../browse/shots-79.md#entry-1442439473)
 
-# Shots 1955 · Bevel Fab Icon Rotate Menu Pop Interaction
+# Shots 1442439473 · Bevel Fab Icon Rotate Menu Pop Interaction
 
 [<img src="../../../library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Bevel/shots/1955-bevel-fab-icon-rotate-menu-pop-interaction/video.mp4)
 

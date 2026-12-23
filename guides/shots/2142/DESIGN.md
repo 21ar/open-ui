@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-2142)
+[Open UI](../../../README.md) · [Runmo](../../apps/runmo-faf98baf/DESIGN.md) · [Prompt](../../../browse/shots-30.md#entry-1529150351)
 
-# Shots 2142 · Runmo Enable Notifications Nudge Animation
+# Shots 1529150351 · Runmo Enable Notifications Nudge Animation
 
 [<img src="../../../library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Runmo/shots/2142-runmo-enable-notifications-nudge-animation/video.mp4)
 

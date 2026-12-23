@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-0560)
+[Open UI](../../../README.md) · [Lake](../../apps/lake-7c5c592b/DESIGN.md) · [Prompt](../../../browse/shots-53.md#entry-1156751931)
 
-# Shots 0560 · Lake Ink Fill Selection Effect
+# Shots 1156751931 · Lake Ink Fill Selection Effect
 
 [<img src="../../../library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/image-0.png" width="260" alt="Reference">](../../../library/by-app/Lake/shots/0560-lake-ink-fill-selection-effect/video.mp4)
 

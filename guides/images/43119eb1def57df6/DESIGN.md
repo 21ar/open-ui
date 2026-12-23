@@ -9,6 +9,6 @@
 ## Context
 
 - App or product icon · [Thesis](../../apps/thesis-fae48a8f/DESIGN.md)
-- Supporting image · [Motion 158 · Thesis by Studio Freight](../../motion/158/DESIGN.md)
+- Supporting image · [Motion 4398177593 · Thesis by Studio Freight](../../references/4398177593/DESIGN.md)
 
 Check silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.

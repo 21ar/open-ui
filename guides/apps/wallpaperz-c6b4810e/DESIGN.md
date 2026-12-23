@@ -8,6 +8,8 @@
 
 WallpaperZ is a design tool that provides custom backgrounds and lock screen art crafted by creators. Interactions use a 3D circular carousel slider with a tactile dial scrubber.
 
+**OpenUI reference:** 2411871875
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 5.20 s
@@ -16,11 +18,11 @@ WallpaperZ is a design tool that provides custom backgrounds and lock screen art
 
 ## Input and response
 
-- [Shots 0618](../../shots/0618/DESIGN.md) · As the user drags horizontally, the cards rotate along a curved 3D path, scaling down and fading as they recede into the background.
+- [Shots 1670940352](../../references/1670940352/DESIGN.md) · As the user drags horizontally, the cards rotate along a curved 3D path, scaling down and fading as they recede into the background.
 
 ## Patterns to study
 
-### [WallpaperZ 3D Circular Slider Interaction](../../shots/0618/DESIGN.md)
+### [WallpaperZ 3D Circular Slider Interaction](../../references/1670940352/DESIGN.md)
 
 [<img src="../../../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4)
 
@@ -38,4 +40,4 @@ Frequently sampled colors across the clips include `#1A181B` `#564541` `#42221D`
 
 ## All examples
 
-- [Shots 0618 · WallpaperZ 3D Circular Slider Interaction](../../shots/0618/DESIGN.md) · [Video](../../../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4)
+- [Shots 1670940352 · WallpaperZ 3D Circular Slider Interaction](../../references/1670940352/DESIGN.md) · [Video](../../../library/by-app/WallpaperZ/shots/0618-wallpaperz-3d-circular-slider-interaction/video.mp4)

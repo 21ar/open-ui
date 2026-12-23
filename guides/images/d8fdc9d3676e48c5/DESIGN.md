@@ -1,4 +1,4 @@
-# Shots 0590 · CRED Scanning Loader · Poster
+# Shots 1371539789 · CRED Scanning Loader · Poster
 
 <img src="../../../library/by-app/CRED/shots/0590-cred-scanning-loader/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0590 · CRED Scanning Loader](../../shots/0590/DESIGN.md)
+- Poster · [Shots 1371539789 · CRED Scanning Loader](../../references/1371539789/DESIGN.md)
 
 The loading screen displays a sleek, dark-themed scanning animation. At the center, a circular frame with a glowing, rotating purple ring houses a sequence of minimalist illustrations (a traffic light, followed by a receipt with a rupee symbol). The transition between these illustrations uses a vertical slide and mask effect, where the outgoing icon slides down and fades out, while the incoming icon slides down from the top into view. Below the illustration, a clean serif typeface displays status text.
 

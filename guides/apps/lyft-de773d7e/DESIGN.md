@@ -14,7 +14,7 @@ Advertising (1) · App (1) · Billboard (1) · Black (1) · Digital (1) · Ident
 
 ## Patterns to study
 
-### [Lyft by Koto](../../motion/078/DESIGN.md)
+### [Lyft by Koto](../../references/4593454112/DESIGN.md)
 
 [<img src="../../../library/by-app/Lyft/motion/078-lyft-by-koto/image-2.png" width="184" alt="Reference">](../../../library/by-app/Lyft/motion/078-lyft-by-koto/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#250B1D` `#F2EBEB` `#6C5571`
 
 ## All examples
 
-- [Motion 078 · Lyft by Koto](../../motion/078/DESIGN.md) · [Video](../../../library/by-app/Lyft/motion/078-lyft-by-koto/video.mp4)
+- [Motion 4593454112 · Lyft by Koto](../../references/4593454112/DESIGN.md) · [Video](../../../library/by-app/Lyft/motion/078-lyft-by-koto/video.mp4)

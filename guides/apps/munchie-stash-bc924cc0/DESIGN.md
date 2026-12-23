@@ -14,7 +14,7 @@
 
 ## Patterns to study
 
-### [Munchie Stash by Bandit® Branding &amp; Design Project](../../motion/198/DESIGN.md)
+### [Munchie Stash by Bandit® Branding &amp; Design Project](../../references/4755201841/DESIGN.md)
 
 [<img src="../../../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/image-2.png" width="184" alt="Reference">](../../../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/video.mp4)
 
@@ -30,4 +30,4 @@ Frequently sampled colors across the clips include `#E8C288` `#D4A071` `#678F95`
 
 ## All examples
 
-- [Motion 198 · Munchie Stash by Bandit® Branding &amp; Design Project](../../motion/198/DESIGN.md) · [Video](../../../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/video.mp4)
+- [Motion 4755201841 · Munchie Stash by Bandit® Branding &amp; Design Project](../../references/4755201841/DESIGN.md) · [Video](../../../library/by-app/Munchie%20Stash/motion/198-munchie-stash-by-bandit-branding-design-project/video.mp4)

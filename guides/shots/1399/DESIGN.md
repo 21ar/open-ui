@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1399)
+[Open UI](../../../README.md) · [Duolingo](../../apps/duolingo-15b10c34/DESIGN.md) · [Prompt](../../../browse/shots-27.md#entry-1491541098)
 
-# Shots 1399 · Duolingo Streak Society Progress and Shimmer Animation
+# Shots 1491541098 · Duolingo Streak Society Progress and Shimmer Animation
 
 [<img src="../../../library/by-app/Duolingo/shots/1399-duolingo-streak-society-progress-and-shimmer-animation/image-0.png" width="260" alt="Reference">](../../../library/by-app/Duolingo/shots/1399-duolingo-streak-society-progress-and-shimmer-animation/video.mp4)
 

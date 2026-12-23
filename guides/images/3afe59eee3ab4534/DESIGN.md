@@ -1,4 +1,4 @@
-# Shots 0407 · Dropset Workout Scroll Picker · Poster
+# Shots 1738005928 · Dropset Workout Scroll Picker · Poster
 
 <img src="../../../library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/image-0.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Shots 0407 · Dropset Workout Scroll Picker](../../shots/0407/DESIGN.md)
+- Poster · [Shots 1738005928 · Dropset Workout Scroll Picker](../../references/1738005928/DESIGN.md)
 
 A vertical scroll picker designed for selecting workout types. As the user scrolls through the list, the active item snaps into the center, scaling up and transitioning from a dimmed gray to a bright white text color. A circular arrow button smoothly fades and slides in next to the active item. Simultaneously, a helper text description at the bottom of the screen dynamically crossfades to match the selected workout type, while a progress indicator at the top tracks the step.
 

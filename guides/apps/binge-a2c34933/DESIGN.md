@@ -8,6 +8,8 @@
 
 Binge is a movie and TV show tracker for organizing watchlists and reading insights. Its motion features 3D gyroscope card tilts and springy physics for swipe gestures.
 
+**OpenUI reference:** 2812232602
+
 ## Interaction vocabulary
 
 2 distinct recordings · median clip length 7.62 s
@@ -16,17 +18,17 @@ Card (2) · Reveal (2) · 3D (1) · Badge (1) · Bounce (1) · Color (1) · Drag
 
 ## Input and response
 
-- [Shots 1720](../../shots/1720/DESIGN.md) · In this movie tracking interface, dragging the central movie poster card left or right reveals contextual action buckets on the screen edges.
+- [Shots 1187632636](../../references/1187632636/DESIGN.md) · In this movie tracking interface, dragging the central movie poster card left or right reveals contextual action buckets on the screen edges.
 
 ## Patterns to study
 
-### [Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction](../../shots/1720/DESIGN.md)
+### [Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction](../../references/1187632636/DESIGN.md)
 
 [<img src="../../../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4)
 
 In this movie tracking interface, dragging the central movie poster card left or right reveals contextual action buckets on the screen edges. Dragging to the left reveals a red &#x27;Add to Watchlist&#x27; bucket, while dragging to the right reveals a blue &#x27;Mark as Watched&#x27; bucket. As the card approaches either edge, it smoothly snaps into the corresponding bucket, which expands and intensifies in color. Releasing the card before completing the action triggers a bouncy spring animation that returns the card to the center and retracts the side buckets.
 
-### [Binge Movie Cover Gyro Glare Interaction](../../shots/1966/DESIGN.md)
+### [Binge Movie Cover Gyro Glare Interaction](../../references/1961148014/DESIGN.md)
 
 [<img src="../../../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4)
 
@@ -44,5 +46,5 @@ Frequently sampled colors across the clips include `#2F2F2F` `#FDFDFD` `#151313`
 
 ## All examples
 
-- [Shots 1966 · Binge Movie Cover Gyro Glare Interaction](../../shots/1966/DESIGN.md) · [Video](../../../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4)
-- [Shots 1720 · Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction](../../shots/1720/DESIGN.md) · [Video](../../../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4)
+- [Shots 1961148014 · Binge Movie Cover Gyro Glare Interaction](../../references/1961148014/DESIGN.md) · [Video](../../../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4)
+- [Shots 1187632636 · Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction](../../references/1187632636/DESIGN.md) · [Video](../../../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4)

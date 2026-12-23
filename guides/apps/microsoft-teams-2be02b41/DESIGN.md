@@ -8,6 +8,8 @@
 
 Microsoft Teams is a communication tool for groups and workplaces to chat, hold video meetings, and manage shared calendars or files. Its onboarding uses swipeable sheets that move between information cards. Clear visual milestones mark progress, ending with a centered checkmark animation once the setup steps are complete.
 
+**OpenUI reference:** 2907858298
+
 ## Interaction vocabulary
 
 1 distinct recordings · median clip length 7.95 s
@@ -16,7 +18,7 @@ Bottom Sheet (1) · Button (1) · Card (1) · Card Stack (1) · Chat (1) · Chec
 
 ## Patterns to study
 
-### [Microsoft Teams Catch up Feature Intro Sheet Animation](../../shots/2051/DESIGN.md)
+### [Microsoft Teams Catch up Feature Intro Sheet Animation](../../references/1109991401/DESIGN.md)
 
 [<img src="../../../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4)
 
@@ -34,4 +36,4 @@ Frequently sampled colors across the clips include `#FCFCFC` `#FBFBFB` `#454998`
 
 ## All examples
 
-- [Shots 2051 · Microsoft Teams Catch up Feature Intro Sheet Animation](../../shots/2051/DESIGN.md) · [Video](../../../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4)
+- [Shots 1109991401 · Microsoft Teams Catch up Feature Intro Sheet Animation](../../references/1109991401/DESIGN.md) · [Video](../../../library/by-app/Microsoft%20Teams/shots/2051-microsoft-teams-catch-up-feature-intro-sheet-animation/video.mp4)

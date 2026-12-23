@@ -1,4 +1,4 @@
-# Motion 132 · FreeGame by TinyWins · Poster
+# Motion 4880680191 · FreeGame by TinyWins · Poster
 
 <img src="../../../library/by-app/FreeGame/motion/132-freegame-by-tinywins/image-1.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 132 · FreeGame by TinyWins](../../motion/132/DESIGN.md)
+- Poster · [Motion 4880680191 · FreeGame by TinyWins](../../references/4880680191/DESIGN.md)
 
 The motion system emphasizes speed and impact, using horizontal ticker tapes and sliding panel transitions to cycle through branded basketballs, helmets, and athlete photography. The typography is treated as a structural element, often masking imagery or scrolling rapidly to create a sense of constant momentum typical of sports media, while 3D assets rotate smoothly to showcase texture and branding.
 

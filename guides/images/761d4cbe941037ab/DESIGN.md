@@ -1,4 +1,4 @@
-# Motion 180 · Unravel by White Bear · Supporting image
+# Motion 4740208880 · Unravel by White Bear · Supporting image
 
 <img src="../../../library/by-app/Unravel/motion/180-unravel-by-white-bear/image-1.png" width="320" alt="Reference">
 
@@ -8,8 +8,8 @@
 
 ## Context
 
-- Supporting image · [Motion 180 · Unravel by White Bear](../../motion/180/DESIGN.md)
-- Supporting image · [Motion 124 · Banam by White Bear](../../motion/124/DESIGN.md)
+- Supporting image · [Motion 4740208880 · Unravel by White Bear](../../references/4740208880/DESIGN.md)
+- Supporting image · [Motion 4069680508 · Banam by White Bear](../../references/4069680508/DESIGN.md)
 
 The motion system centers on a &#x27;unravelling&#x27; metaphor where a four-pointed compass logo morphs and scales to reveal travel content. Kinetic typography is used extensively, featuring vertical tickers of destination names and oversized letterforms that slide and snap into place, while imagery is presented through dynamic grid layouts and parallax transitions.
 

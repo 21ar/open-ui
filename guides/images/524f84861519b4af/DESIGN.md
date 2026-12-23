@@ -1,4 +1,4 @@
-# Motion 126 · AgentMail by HEX · Poster
+# Motion 4343041138 · AgentMail by HEX · Poster
 
 <img src="../../../library/by-app/AgentMail/motion/126-agentmail-by-hex/image-2.png" width="320" alt="Reference">
 
@@ -8,7 +8,7 @@
 
 ## Context
 
-- Poster · [Motion 126 · AgentMail by HEX](../../motion/126/DESIGN.md)
+- Poster · [Motion 4343041138 · AgentMail by HEX](../../references/4343041138/DESIGN.md)
 
 The brand identity for AgentMail blends traditional mail motifs with modern AI infrastructure, utilizing a modular system of stamps, envelopes, and monospaced type. Motion is characterized by rapid-fire cuts, mechanical typewriter reveals, and sliding UI components that mimic physical filing systems and digital terminal outputs.
 

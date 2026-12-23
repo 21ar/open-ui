@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Conduit](../../apps/conduit-2c3d680a/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-067)
+[Open UI](../../../README.md) · [Conduit](../../apps/conduit-2c3d680a/DESIGN.md) · [Prompt](../../../browse/motion-2.md#entry-4751416611)
 
-# Motion 067 · Conduit by Hex
+# Motion 4751416611 · Conduit by Hex
 
 [<img src="../../../library/by-app/Conduit/motion/067-conduit-by-hex/image-2.png" width="260" alt="Reference">](../../../library/by-app/Conduit/motion/067-conduit-by-hex/video.mp4)
 

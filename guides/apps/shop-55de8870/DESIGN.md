@@ -8,6 +8,8 @@
 
 Shop is a commerce app for tracking orders, following stores, and purchasing products. The interface uses depth and scale transitions, shrinking full-screen views back into card stacks when returning to previous pages. Primary purchase buttons morph into progress indicators and confirmation checks, while persistent sheets slide up from the bottom edge.
 
+**OpenUI reference:** 2862673489
+
 ## Interaction vocabulary
 
 10 distinct recordings · median clip length 7.15 s
@@ -16,26 +18,26 @@ Spin (6) · 3D (5) · Button (5) · Tap (5) · Card (4) · Fade (4) · Shrink (4
 
 ## Input and response
 
-- [Shots 0353](../../shots/0353/DESIGN.md) · When the user taps the floating shopping cart icon at the bottom of the screen, a bottom sheet smoothly slides up from the bottom edge.
-- [Shots 0355](../../shots/0355/DESIGN.md) · Upon tapping the &#x27;Add to cart&#x27; button, the button text quickly fades out to reveal a spinning loading indicator.
-- [Shots 1456](../../shots/1456/DESIGN.md) · Tapping the primary CTA triggers a spinner inside the button.
-- [Shots 1869](../../shots/1869/DESIGN.md) · When tapping the back navigation button in the floating bottom toolbar, the full-screen store view scales down smoothly and recedes into a card context within a vertical store feed layout.
+- [Shots 1935488273](../../references/1935488273/DESIGN.md) · When the user taps the floating shopping cart icon at the bottom of the screen, a bottom sheet smoothly slides up from the bottom edge.
+- [Shots 1266376332](../../references/1266376332/DESIGN.md) · Upon tapping the &#x27;Add to cart&#x27; button, the button text quickly fades out to reveal a spinning loading indicator.
+- [Shots 1661625660](../../references/1661625660/DESIGN.md) · Tapping the primary CTA triggers a spinner inside the button.
+- [Shots 1803198245](../../references/1803198245/DESIGN.md) · When tapping the back navigation button in the floating bottom toolbar, the full-screen store view scales down smoothly and recedes into a card context within a vertical store feed layout.
 
 ## Patterns to study
 
-### [Shop by Porto Rocha](../../motion/075/DESIGN.md)
+### [Shop by Porto Rocha](../../references/4327469649/DESIGN.md)
 
 [<img src="../../../library/by-app/Shop/motion/075-shop-by-porto-rocha/image-2.png" width="184" alt="Reference">](../../../library/by-app/Shop/motion/075-shop-by-porto-rocha/video.mp4)
 
 Porto Rocha&#x27;s identity for Shop centers on a dynamic, looping lowercase mark rooted in bezier construction lines, bold typography, and electric purple accents. The motion language demonstrates systemic flexibility by toggling between technical drafting views, complete with responsive curve handles and coordinate readouts, and polished digital applications across category cards, 3D product vessels, and tactile interface toggles.
 
-### [Shop Add to Cart Image Drop Interaction](../../shots/1456/DESIGN.md)
+### [Shop Add to Cart Image Drop Interaction](../../references/1661625660/DESIGN.md)
 
 [<img src="../../../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4)
 
 Tapping the primary CTA triggers a spinner inside the button. Once the request succeeds, the button content crossfades into a checkmark with &#x27;Added to cart&#x27; text. Simultaneously, a sticky bottom bar slides up from the screen edge, showing the updated cart item thumbnail, count, and a direct &#x27;Go to checkout&#x27; button. After a short pause, the primary CTA smoothly resets to its default state while the checkout bar remains available.
 
-### [Shop Get Started Intro](../../shots/0354/DESIGN.md)
+### [Shop Get Started Intro](../../references/1340196945/DESIGN.md)
 
 [<img src="../../../library/by-app/Shop/shots/0354-shop-get-started-intro/image-0.png" width="184" alt="Reference">](../../../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4)
 
@@ -53,13 +55,13 @@ Frequently sampled colors across the clips include `#F7F7F7` `#FCFCFC` `#FDFBFE`
 
 ## All examples
 
-- [Shots 2197 · Shop Surprise Me Gift Globe Interaction](../../shots/2197/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/2197-shop-surprise-me-gift-globe-interaction/video.mp4)
-- [Shots 2191 · Shop 3D Snow Globe Spin Look Around Animation](../../shots/2191/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/video.mp4)
-- [Shots 1869 · Shop Back Navigation Pop Interaction](../../shots/1869/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/1869-shop-back-navigation-pop-interaction/video.mp4)
-- [Shots 1456 · Shop Add to Cart Image Drop Interaction](../../shots/1456/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4)
-- [Shots 0364 · Shop Orders Animated Empty Screen](../../shots/0364/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/video.mp4)
-- [Shots 0355 · Shop Add to Cart Interaction](../../shots/0355/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/video.mp4)
-- [Shots 0354 · Shop Get Started Intro](../../shots/0354/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4)
-- [Shots 0353 · Shop Cart Sheet](../../shots/0353/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4)
-- [App Sites 056 · Shop 3D Illustration Timed Carousel Interaction](../../appsites/056/DESIGN.md) · [Video](../../../library/by-app/Shop/appsites/056-shop-3d-illustration-timed-carousel-interaction/video.mp4)
-- [Motion 075 · Shop by Porto Rocha](../../motion/075/DESIGN.md) · [Video](../../../library/by-app/Shop/motion/075-shop-by-porto-rocha/video.mp4)
+- [Shots 1460297646 · Shop Surprise Me Gift Globe Interaction](../../references/1460297646/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/2197-shop-surprise-me-gift-globe-interaction/video.mp4)
+- [Shots 1118758036 · Shop 3D Snow Globe Spin Look Around Animation](../../references/1118758036/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/2191-shop-3d-snow-globe-spin-look-around-animation/video.mp4)
+- [Shots 1803198245 · Shop Back Navigation Pop Interaction](../../references/1803198245/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/1869-shop-back-navigation-pop-interaction/video.mp4)
+- [Shots 1661625660 · Shop Add to Cart Image Drop Interaction](../../references/1661625660/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4)
+- [Shots 1654998547 · Shop Orders Animated Empty Screen](../../references/1654998547/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0364-shop-orders-animated-empty-screen/video.mp4)
+- [Shots 1266376332 · Shop Add to Cart Interaction](../../references/1266376332/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0355-shop-add-to-cart-interaction/video.mp4)
+- [Shots 1340196945 · Shop Get Started Intro](../../references/1340196945/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4)
+- [Shots 1935488273 · Shop Cart Sheet](../../references/1935488273/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4)
+- [App Sites 3706077884 · Shop 3D Illustration Timed Carousel Interaction](../../references/3706077884/DESIGN.md) · [Video](../../../library/by-app/Shop/appsites/056-shop-3d-illustration-timed-carousel-interaction/video.mp4)
+- [Motion 4327469649 · Shop by Porto Rocha](../../references/4327469649/DESIGN.md) · [Video](../../../library/by-app/Shop/motion/075-shop-by-porto-rocha/video.mp4)

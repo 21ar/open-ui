@@ -1,6 +1,6 @@
-[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1209)
+[Open UI](../../../README.md) · [Superlist](../../apps/superlist-f244c4df/DESIGN.md) · [Prompt](../../../browse/shots-71.md#entry-1033728725)
 
-# Shots 1209 · Superlist Get Started Actions Revel Interaction
+# Shots 1033728725 · Superlist Get Started Actions Revel Interaction
 
 [<img src="../../../library/by-app/Superlist/shots/1209-superlist-get-started-actions-revel-interaction/image-0.png" width="260" alt="Reference">](../../../library/by-app/Superlist/shots/1209-superlist-get-started-actions-revel-interaction/video.mp4)
 
