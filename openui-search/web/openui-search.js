@@ -23,8 +23,8 @@
     tap: ['press'], click: ['tap'], page: ['pagination', 'carousel'], slider: ['scrub', 'picker'],
     ripple: ['pulse']
   };
-  // catalog.js record keys: t title, tags, c category, n app, d description
-  var FIELDS = [['t', 10], ['tags', 5], ['c', 4], ['n', 4], ['d', 2]];
+  // catalog.js record keys: t title, tags, c category, n app, d description, psy, impact, reference_code, id
+  var FIELDS = [['t', 10], ['tags', 5], ['c', 4], ['n', 4], ['d', 2], ['psy', 2], ['impact', 2], ['reference_code', 3], ['id', 1]];
   var K1 = 1.2, B = 0.75;
 
   function fold(s) {
@@ -142,7 +142,7 @@
 
     function search(query, opts) {
       opts = opts || {};
-      var limit = Math.min(50, Math.max(1, opts.limit || 10));
+      var limit = Math.min(10000, Math.max(1, opts.limit || 10));
       var tokens = tokenize(query);
       if (!tokens.length) return [];
       var groups = tokens.map(expand);

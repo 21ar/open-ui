@@ -53,6 +53,33 @@ SYNONYMS = {
     "ripple": ["pulse"],
 }
 
+
+# Russian query terms -> English vocabulary used by the catalog (for query expansion).
+RU_EN = {
+    "карусель": "carousel", "карусели": "carousel", "шторка": "bottom sheet",
+    "шторку": "bottom sheet", "шит": "bottom sheet", "снизу": "bottom", "внизу": "bottom",
+    "модалка": "modal", "модальное": "modal", "попап": "popup", "тултип": "tooltip",
+    "подсказка": "tooltip", "тост": "toast", "снекбар": "toast", "конфетти": "confetti",
+    "партиклы": "particles", "онбординг": "onboarding", "анимация": "animation",
+    "свайп": "swipe", "драг": "drag", "тап": "tap", "загрузка": "loading",
+    "загрузчик": "loader", "скелетон": "skeleton", "переключатель": "segmented control",
+    "табы": "tabs", "вкладки": "tabs", "прогресс": "progress", "счётчик": "counter",
+    "счетчик": "counter", "пружина": "spring physics", "пульс": "pulse",
+    "свечение": "glow", "параллакс": "parallax", "морф": "morph", "слайдер": "slider",
+    "пикер": "picker", "клавиатура": "keyboard", "поиск": "search",
+    "уведомление": "notification", "меню": "menu", "дропдаун": "dropdown",
+}
+
+
+def expand_russian(text):
+    """Map Russian design terms to English vocabulary; other Cyrillic words are dropped by the tokenizer."""
+    words = []
+    for w in (text or "").lower().replace("ё", "е").split():
+        clean = "".join(ch for ch in w if ch.isalnum() or ch == "-")
+        words.append(RU_EN.get(clean, w))
+    return " ".join(words)
+
+
 STOP = {
     "the", "a", "an", "and", "or", "of", "to", "in", "on", "for", "with", "by",
     "from", "at", "as", "is", "it", "this", "that", "these", "those", "be",
@@ -204,6 +231,7 @@ class Search:
 
     def query(self, q, limit=10, section=None, app=None, category=None, tag=None,
               content_only=True):
+        q = expand_russian(q)
         tokens = tokenize(q)
         if not tokens:
             return []

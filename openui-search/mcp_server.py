@@ -17,29 +17,11 @@ import os
 import sys
 from pathlib import Path
 
-from search_core import Search
+from search_core import Search, expand_russian
 
 SERVER = {"name": "openui-search", "version": "0.1.0"}
 DEFAULT_PROTOCOL = "2024-11-05"
 RAW = "https://raw.githubusercontent.com/21ar/open-ui/main/"
-
-RU_EN = {
-    "карусель": "carousel", "карусели": "carousel",
-    "шторка": "bottom sheet", "шторку": "bottom sheet", "шит": "bottom sheet",
-    "модалка": "modal", "модальное": "modal", "попап": "popup",
-    "тултип": "tooltip", "подсказка": "tooltip",
-    "тост": "toast", "снекбар": "toast",
-    "конфетти": "confetti", "партиклы": "particles",
-    "онбординг": "onboarding", "анимация": "animation",
-    "свайп": "swipe", "драг": "drag", "тап": "tap",
-    "загрузка": "loading", "загрузчик": "loader", "скелетон": "skeleton",
-    "переключатель": "segmented control", "табы": "tabs", "вкладки": "tabs",
-    "прогресс": "progress", "счётчик": "counter", "счетчик": "counter",
-    "пружина": "spring physics", "пульс": "pulse", "свечение": "glow",
-    "параллакс": "parallax", "морф": "morph", "слайдер": "slider",
-    "пикер": "picker", "клавиатура": "keyboard", "поиск": "search",
-    "уведомление": "notification", "меню": "menu", "дропдаун": "dropdown",
-}
 
 TOOLS = [
     {
@@ -99,13 +81,7 @@ TOOLS = [
 OPENUI_ROOT = os.environ.get("OPENUI_ROOT", "")
 
 
-def _translate(task):
-    words = task.lower().replace("ё", "е").split()
-    out = []
-    for w in words:
-        clean = "".join(ch for ch in w if ch.isalnum() or ch == "-")
-        out.append(RU_EN.get(clean, w))
-    return " ".join(out)
+_translate = expand_russian
 
 
 class Server:
