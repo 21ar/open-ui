@@ -116,7 +116,7 @@ for x in sorted(letters):
 Path('APPS.md').write_text(directory)
 featured=['ChatGPT','Instagram','YouTube','Spotify','Netflix','TikTok','WhatsApp','Uber','Airbnb','Duolingo','Pinterest','Slack','X']
 top=[n for n in featured if n in names]+sorted(set(names)-set(featured),key=str.casefold)
-preview='https://openui.ar9999.chatgpt.site/'
+preview='https://openui.lol/'
 md=f"""[![Open UI · 500+ apps](design/cover.svg)]({preview})
 
 **Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project.

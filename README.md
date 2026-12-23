@@ -1,8 +1,8 @@
-[![Open UI · 500+ apps](design/cover.svg)](https://openui.ar9999.chatgpt.site/)
+[![Open UI · 500+ apps](design/cover.svg)](https://openui.lol/)
 
 **Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project.
 
-**[Open the gallery](https://openui.ar9999.chatgpt.site/)**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
+**[Open the gallery](https://openui.lol/)**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
 
 ⭐ If Open UI helps you build, give the repo a star.
 
@@ -13,7 +13,7 @@
 Use 21ar/open-ui on GitHub to design and build the interaction I'm working on. Read AI.md and use guides/index.json to find two relevant examples. Study their recordings and DESIGN.md files. Identify the trigger, what stays anchored, and how the transition settles. Adapt those patterns to my existing components and design tokens. Test touch, keyboard, and reduced motion. Show me what changed and link the examples you used.
 ```
 
-[![Browse Open UI recordings by app, interaction, or category](design/gallery.png)](https://openui.ar9999.chatgpt.site/)
+[![Browse Open UI recordings by app, interaction, or category](design/gallery.png)](https://openui.lol/)
 
 ### From recording to implementation
 
